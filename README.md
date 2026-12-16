@@ -36,6 +36,15 @@ What failed first: on the first test set the first version wrongly flagged 5 of 
 
 Paste a candidate's GitHub account (it checks their 8 most recently updated repositories of their own) or one repository URL. On any GitHub page you can also put `hk-hackthehalls.fly.dev/` in front of `github.com` in the address bar. No account, no install, no setup.
 
+### From an applicant tracking system or a script
+
+```bash
+curl -s -X POST https://hk-hackthehalls.fly.dev/api/check -H 'content-type: application/json' -d '{"repo":"github.com/owner/name"}'
+# -> {"id": "..."}; then poll:
+curl -s https://hk-hackthehalls.fly.dev/api/check/<id>    # state, progress, report.summary.level = red | amber | green | grey
+```
+Every report has a stable link (`/r/owner/name`) to paste into a candidate's ATS notes.
+
 ## A real case
 
 `GithubRealFan/ninja-trader-8` belongs to an account listed in The Raven File's report "DPRK IT workers unveiled" (28 Aug 2025, https://theravenfile.com/2025/08/28/dprk-it-workers-unveiled/) among suspected North Korean IT-worker accounts. Its public history shows 976 commits dated from November 2017 to April 2023 that were all recorded between 15:17 and 15:32 UTC on 1 May 2023, with messages in the format of a public contribution-graph generator ("Contribution: 2023-04-27 20:00"). Carbon Date reads only that public history.

@@ -136,5 +136,11 @@
    }
   ],
   "note": "Held-out test set of 124 git histories written and labelled by a separate agent from the challenge brief alone (testset2/ in the repository), run once with the method frozen beforehand. Honest histories include repositories moved from CVS, SVN and Mercurial, renamed and forked projects, and rebased histories. Faked histories include 22 real public repositories made with contribution-graph tools."
+ },
+ "persona_case": {
+  "commits": 976,
+  "from": "2017",
+  "to": "2023",
+  "minutes": 15
  }
 }

@@ -31,3 +31,18 @@ rows = out['eval']['rows']
 tbl = '| Method (held-out set, %d histories) | Faked histories caught | Honest histories wrongly flagged |\n|---|---|---|\n' % h['cases'] + ''.join('| %s | %s | %s |\n' % (r['name'], r['caught'], r['false_flags']) for r in rows)
 tbl += '\n' + out['eval']['note'] + ' Clocks and the model reading together caught %d of %d with %d of %d flagged; the deployed demo has no model access, so it runs the clocks only.' % (h['together']['caught'], h['together']['faked'], h['together']['false_flags'], h['together']['honest'])
 open(os.path.join(H, '..', '..', 'README.md'), 'w').write(tpl.replace('{{EVAL_TABLE}}', tbl))
+
+# SUBMISSION.md from its template with the same numbers
+P = json.load(open(os.path.join(H, '..', 'reports', 'githubrealfan__ninja-trader-8.json')))['summary'].get('one_sitting') or {}
+import datetime as _dt
+def _t(s): return _dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+sub = open(os.path.join(H, '..', '..', 'SUBMISSION.template.md')).read()
+rep = {'HOLDOUT_CASES': h['cases'], 'CAUGHT': h['carbon_date']['caught'], 'FAKED': h['carbon_date']['faked'], 'FF': h['carbon_date']['false_flags'], 'HONEST': h['carbon_date']['honest'],
+       'LLM_CAUGHT': h['model_reading_log']['caught'], 'LLM_FF': h['model_reading_log']['false_flags'],
+       'PERS_N': P.get('commits'), 'PERS_FROM': (P.get('author_from') or '')[:4], 'PERS_TO': (P.get('author_to') or '')[:4],
+       'PERS_MIN': round((_t(P['committed_to']) - _t(P['committed_from'])).total_seconds() / 60) if P else None}
+for k, v in rep.items(): sub = sub.replace('{{%s}}' % k, str(v))
+open(os.path.join(H, '..', '..', 'SUBMISSION.md'), 'w').write(sub)
+out['persona_case'] = {'commits': rep['PERS_N'], 'from': rep['PERS_FROM'], 'to': rep['PERS_TO'], 'minutes': rep['PERS_MIN']}
+json.dump(out, open(os.path.join(H, '..', '..', 'numbers.json'), 'w'), indent=1)
+json.dump(out, open(os.path.join(H, '..', '..', 'web', 'public', 'numbers.json'), 'w'), indent=1)

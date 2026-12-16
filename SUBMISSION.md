@@ -1,6 +1,6 @@
 # Carbon Date — submission text (Hack the Halls, "Prove the Candidate Is Real")
 
-**Tagline:** Is this GitHub history as old as it looks? Carbon Date dates every commit against clocks the candidate cannot set.
+**Tagline:** Is this GitHub history as old as it looks? Check a candidate's repositories against dates nobody can change.
 
 **Challenge area:** Resume and profile authenticity.
 
@@ -8,9 +8,11 @@
 
 In July 2024 KnowBe4 hired a software engineer after four video interviews and a clean background check. The day his laptop arrived it started loading malware; he was a North Korean operative. Fake engineers need a past, and git lets anyone write any date on their work.
 
-Carbon Date (https://hk-hackthehalls.fly.dev) takes a public repository and checks each commit against dates nobody can change: the day every package version in its lock file was first published on npm, PyPI, crates.io or the Go proxy, and the release dates of the tools its config names. A commit recorded before something inside it existed is shown with the public record that proves it. It also shows histories written after the work (hundreds of commits spread over years, recorded within one hour), as context for a question, never as a verdict.
+Carbon Date (https://hk-hackthehalls.fly.dev) reads a candidate's public GitHub repositories and gives two kinds of evidence, each with its source:
+- Proof: a commit recorded before something inside it existed: a package version first published later (npm, PyPI, crates.io, Go proxy), a tool version not yet released, a licence naming a year that had not started.
+- Questions: hundreds of commits spread over years but recorded in one sitting, typed timestamps, messages from contribution-graph generators. Honest imports and rebuilds can look like this, so the report asks the candidate instead of judging.
 
-On a held-out set of 124 git histories written and labelled by a separate agent from this brief, it caught 34 of 59 faked histories and flagged 0 of 65 honest ones, including projects moved from CVS and SVN, renamed, forked and rebased. A strong AI model reading the same logs caught 35 and wrongly flagged 1 honest history.
+On a held-out set of 124 git histories written and labelled by a separate agent from this brief, it caught 34 of 59 faked histories and wrongly flagged 0 of 65 honest ones (projects moved from CVS and SVN, renamed, forked, rebased). A strong AI model reading the same logs caught 35 and flagged 1; Carbon Date gets there without sending anyone's data to a model, and every finding has a reason you can check.
 
 A real case: a GitHub account listed in The Raven File's report on North Korean IT workers has 976 commits dated 2017 to 2023, all recorded in 15 minutes on 1 May 2023.
 
