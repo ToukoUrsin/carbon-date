@@ -68,7 +68,7 @@ def npm(name, want=None):
     if k in CACHE:
         c = CACHE[k]
         if want is None or all(v in c or ('-' + v) in c for v in want): return c
-    if DEADLINE and time.time() > DEADLINE: return CACHE.get(k, {})
+    if _dl() and time.time() > _dl(): return CACHE.get(k, {})
     with _npm_sem:
         d = http_json('https://registry.npmjs.org/' + name.replace('/', '%2f'))
     out = dict(CACHE.get(k, {}))
@@ -84,11 +84,14 @@ def npm(name, want=None):
     with _lock: CACHE[k] = out
     return out
 DEADLINE = None
+_tl = threading.local()
+def _dl():
+    return getattr(_tl, 'deadline', None)
 
 def pypi(name):
     k = 'pypi:' + name.lower().replace('_', '-')
     if k in CACHE: return CACHE[k]
-    if DEADLINE and time.time() > DEADLINE: return {}
+    if _dl() and time.time() > _dl(): return {}
     d = http_json('https://pypi.org/pypi/%s/json' % name)
     out = {}
     if d:
@@ -110,9 +113,9 @@ _crates_lock = threading.Lock()
 def crates(name):
     k = 'crates:' + name
     if k in CACHE: return CACHE[k]
-    if DEADLINE and time.time() > DEADLINE: return {}
+    if _dl() and time.time() > _dl(): return {}
     with _crates_lock:   # crates.io asks for at most 1 request per second
-        if DEADLINE and time.time() > DEADLINE: return {}
+        if _dl() and time.time() > _dl(): return {}
         time.sleep(1.0)
         d = http_json('https://crates.io/api/v1/crates/%s/versions' % name)
     out = {}
@@ -125,7 +128,7 @@ def crates(name):
 def gomod(mod, ver):
     k = 'go:%s@%s' % (mod, ver)
     if k in CACHE: return CACHE[k]
-    if DEADLINE and time.time() > DEADLINE: return None
+    if _dl() and time.time() > _dl(): return None
     esc = re.sub(r'[A-Z]', lambda m: '!' + m.group(0).lower(), mod)
     d = http_json('https://proxy.golang.org/%s/@v/%s.info' % (esc, ver))
     out = ts(d['Time']) if d and d.get('Time') else None
@@ -359,9 +362,9 @@ def prefetch(repo, oids):
                         '--filter=blob:none', 'origin', *need[i:i + 250]], capture_output=True, timeout=180)
 
 def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_blobs=None):
-    global DEADLINE
     t0 = time.time()
-    DEADLINE = (t0 + budget) if budget else None
+    deadline = (t0 + budget) if budget else None
+    _tl.deadline = deadline
     scope = [ref] if ref else ['--all']
     raw = git(repo, 'log', *scope, '--date-order', '--format=%H\x1f%P\x1f%at\x1f%ct\x1f%s', '-n', str(max_commits))
     commits = []
@@ -456,6 +459,7 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
             if e == 'npm': npm_want.setdefault(n, set()).add(v)
     if progress: progress('looking up %d packages' % len(names))
     def fetch(x):
+        _tl.deadline = deadline
         if x[0] == 'npm': npm(x[1], npm_want.get(x[1]))
         elif x[0] == 'pypi': pypi(x[1])
         elif x[0] == 'crates': crates(x[1])
@@ -580,9 +584,9 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         'first_author_date': iso(min(c['at'] for c in commits)) if commits else None,
         'last_author_date': iso(max(c['at'] for c in commits)) if commits else None,
         'seconds': round(time.time() - t0, 1), **stats,
-        'partial': bool(DEADLINE and time.time() > DEADLINE) or sampled,
+        'partial': bool(deadline and time.time() > deadline) or sampled,
     }
-    DEADLINE = None
+    _tl.deadline = None
     if summary['impossible']:
         level = 'red'
     elif sitting or shift or tool or machine:
