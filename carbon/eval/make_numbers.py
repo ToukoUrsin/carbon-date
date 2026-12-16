@@ -24,3 +24,10 @@ out['eval'] = {'rows': [
 json.dump(out, open(os.path.join(H, '..', '..', 'numbers.json'), 'w'), indent=1)
 json.dump(out, open(os.path.join(H, '..', '..', 'web', 'public', 'numbers.json'), 'w'), indent=1)
 print(json.dumps(out['eval'], indent=1))
+
+# README with the table filled from these numbers
+tpl = open(os.path.join(H, '..', '..', 'README.template.md')).read()
+rows = out['eval']['rows']
+tbl = '| Method (held-out set, %d histories) | Faked histories caught | Honest histories wrongly flagged |\n|---|---|---|\n' % h['cases'] + ''.join('| %s | %s | %s |\n' % (r['name'], r['caught'], r['false_flags']) for r in rows)
+tbl += '\n' + out['eval']['note'] + ' Clocks and the model reading together caught %d of %d with %d of %d flagged; the deployed demo has no model access, so it runs the clocks only.' % (h['together']['caught'], h['together']['faked'], h['together']['false_flags'], h['together']['honest'])
+open(os.path.join(H, '..', '..', 'README.md'), 'w').write(tpl.replace('{{EVAL_TABLE}}', tbl))

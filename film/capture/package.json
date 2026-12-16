@@ -1,0 +1,9 @@
+{
+  "name": "hackpipe-video-kit",
+  "private": true,
+  "type": "module",
+  "description": "Video kit for hackathon-entry demo films: capture -> script -> vo -> compose -> render -> review -> publish",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

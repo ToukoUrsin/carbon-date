@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Edits the Carbon Date film from rendered shots, live captures, the music and the voice. Runs in a sandbox (ffmpeg + Pillow).
+Every number in captions comes from numbers.json and the report JSONs (passed through film/edit.json, which build_edit.py writes)."""
+import json, os, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont
+E = json.load(open('edit.json'))
+W, H, FPS = 1920, 1080, 24
+os.makedirs('/tmp/ov', exist_ok=True)
+FONT = 'fonts/HankenGrotesk.ttf'; MONO = 'fonts/IBMPlexMono-Medium.ttf'
+def font(path, size, wght=None):
+    f = ImageFont.truetype(path, size)
+    if wght:
+        try: f.set_variation_by_axes([wght])
+        except Exception: pass
+    return f
+INK = (20, 22, 26); PAPER = (251, 251, 248)
+def card(text_lines, out, kind='caption'):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if kind == 'caption':
+        f = font(FONT, 46, 560); x, y = 96, H - 150
+        tw = max(d.textlength(t, font=f) for t in text_lines); th = 60 * len(text_lines)
+        d.rounded_rectangle((x - 26, y - 20 - (th - 60), x + tw + 26, y + 64), 14, fill=(251, 251, 248, 225))
+        for i, t in enumerate(text_lines): d.text((x, y - (len(text_lines) - 1 - i) * 60), t, font=f, fill=INK)
+    elif kind == 'headline':
+        f = font(FONT, 112, 680)
+        y = 120
+        for t in text_lines:
+            col = INK
+            if t.startswith('!'): t = t[1:]; col = (196, 52, 31)
+            tw = d.textlength(t, font=f); d.text(((W - tw) / 2, y), t, font=f, fill=col); y += 130
+    elif kind == 'source':
+        f = font(FONT, 26, 500); t = text_lines[0]; tw = d.textlength(t, font=f)
+        d.rounded_rectangle((W - 96 - tw - 18, 56, W - 96 + 18, 104), 10, fill=(251, 251, 248, 210))
+        d.text((W - 96 - tw, 64), t, font=f, fill=(70, 78, 92))
+    elif kind == 'end':
+        f = font(FONT, 64, 600); f2 = font(MONO, 40)
+        t = text_lines[0]; tw = d.textlength(t, font=f); d.text(((W - tw) / 2, H - 300), t, font=f, fill=INK)
+        t = text_lines[1]; tw = d.textlength(t, font=f2); d.text(((W - tw) / 2, H - 200), t, font=f2, fill=(70, 78, 92))
+    im.save(out)
+# 1) video segments, all to 1920x1080 @24
+segs = []
+for i, s in enumerate(E['segments']):
+    out = '/tmp/seg_%02d.mp4' % i
+    vf = 'scale=%d:%d:flags=lanczos,fps=%d,setsar=1' % (W, H, FPS)
+    if s.get('zoom'):
+        z = s['zoom']; vf = 'scale=%d:%d:flags=lanczos,zoompan=z=\'min(1+%f*on/(%d),%f)\':x=\'iw/2-(iw/zoom/2)\':y=\'ih/2-(ih/zoom/2)\':d=1:s=%dx%d:fps=%d,setsar=1' % (W * 2, H * 2, z - 1, int(s['dur'] * FPS), z, W, H, FPS)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(s.get('from', 0)), '-i', s['src'], '-t', str(s['dur']), '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '15', '-pix_fmt', 'yuv420p', out], check=True)
+    segs.append(out)
+open('/tmp/list.txt', 'w').write(''.join("file '%s'\n" % p for p in segs))
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', '/tmp/list.txt', '-c', 'copy', '/tmp/video.mp4'], check=True)
+# 2) overlays
+inputs = ['-i', '/tmp/video.mp4']; chain = '[0:v]'; filt = []; k = 1
+for j, o in enumerate(E['overlays']):
+    p = '/tmp/ov/o%02d.png' % j; card(o['lines'], p, o['kind']); inputs += ['-loop', '1', '-t', str(E['total']), '-i', p]
+    nxt = '[v%d]' % k
+    filt.append('%s[%d:v]overlay=0:0:enable=\'between(t,%.2f,%.2f)\'%s' % (chain, k, o['from'], o['to'], nxt)); chain = nxt; k += 1
+# 3) audio: music bed ducked under the voice, voice lines placed at their times
+ai = k; inputs += ['-i', E['music']]
+vo_idx = []
+for v in E['vo']:
+    inputs += ['-i', v['file']]; vo_idx.append((k + 1 + len(vo_idx), v['at']))
+amix = []
+for idx, at in vo_idx:
+    filt.append('[%d:a]adelay=%d|%d,apad[a%d]' % (idx, int(at * 1000), int(at * 1000), idx)); amix.append('[a%d]' % idx)
+filt.append('%samix=inputs=%d:normalize=0,atrim=0:%.2f[vo]' % (''.join(amix), len(amix), E['total']))
+filt.append('[vo]asplit=2[vo1][vo2]')
+filt.append('[%d:a]atrim=0:%.2f,volume=0.55[mus]' % (ai, E['total']))
+filt.append('[mus][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck]')
+filt.append('[duck][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
+cmd = ['ffmpeg', '-y', '-loglevel', 'error'] + inputs + ['-filter_complex', ';'.join(filt), '-map', chain, '-map', '[aout]', '-t', str(E['total']),
+       '-c:v', 'libx264', '-crf', '17', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', E['out']]
+subprocess.run(cmd, check=True)
+print('wrote', E['out'])

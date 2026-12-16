@@ -1,0 +1,133 @@
+{
+ "dpr": 1,
+ "fps": 30,
+ "clock": "real",
+ "seed": 11,
+ "shots": [
+  {
+   "id": "home",
+   "url": "https://hk-hackthehalls.fly.dev/",
+   "steps": [
+    {
+     "do": "wait",
+     "ms": 4000
+    },
+    {
+     "do": "record"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "#repo"
+    },
+    {
+     "do": "type",
+     "sel": "#repo",
+     "text": "github.com/GithubRealFan/ninja-trader-8"
+    },
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "click",
+     "sel": "form.check button"
+    },
+    {
+     "do": "wait",
+     "ms": 7000
+    },
+    {
+     "do": "mark",
+     "label": "report"
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "url": "https://hk-hackthehalls.fly.dev/r/example/backdated-portfolio",
+   "steps": [
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "record"
+    },
+    {
+     "do": "wait",
+     "ms": 5000
+    },
+    {
+     "do": "scroll",
+     "dy": 560
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "hover",
+     "sel": "table.receipts tbody tr:first-child td:last-child a"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    }
+   ]
+  },
+  {
+   "id": "npm",
+   "url": "https://www.npmjs.com/package/accepts/v/1.3.9",
+   "steps": [
+    {
+     "do": "wait",
+     "ms": 3000
+    },
+    {
+     "do": "record"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "scroll",
+     "dy": 300
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    }
+   ]
+  },
+  {
+   "id": "candidate",
+   "url": "https://hk-hackthehalls.fly.dev/r/GithubRealFan/ninja-trader-8?view=candidate",
+   "steps": [
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "record"
+    },
+    {
+     "do": "wait",
+     "ms": 4500
+    },
+    {
+     "do": "scroll",
+     "dy": 420
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    }
+   ]
+  }
+ ]
+}

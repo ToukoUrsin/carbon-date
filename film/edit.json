@@ -1,0 +1,315 @@
+{
+ "total": 104.0,
+ "music": "audio/music.wav",
+ "out": "out/carbon-date-film.mp4",
+ "segments": [
+  {
+   "src": "shots/s1.mp4",
+   "from": 0,
+   "dur": 8
+  },
+  {
+   "src": "shots/s2.mp4",
+   "from": 0,
+   "dur": 8
+  },
+  {
+   "src": "shots/s3.mp4",
+   "from": 0,
+   "dur": 8
+  },
+  {
+   "src": "capture/out/home.mp4",
+   "from": 0.8,
+   "dur": 8
+  },
+  {
+   "src": "shots/s5.mp4",
+   "from": 0,
+   "dur": 8
+  },
+  {
+   "src": "shots/s6.mp4",
+   "from": 0,
+   "dur": 16
+  },
+  {
+   "src": "shots/s7.mp4",
+   "from": 0,
+   "dur": 15
+  },
+  {
+   "src": "shots/s9.mp4",
+   "from": 0,
+   "dur": 9
+  },
+  {
+   "src": "capture/out/portfolio.mp4",
+   "from": 3.2,
+   "dur": 8
+  },
+  {
+   "src": "shots/s8.mp4",
+   "from": 0,
+   "dur": 5
+  },
+  {
+   "src": "capture/out/candidate.mp4",
+   "from": 1.0,
+   "dur": 3
+  },
+  {
+   "src": "shots/s11.mp4",
+   "from": 0,
+   "dur": 8
+  }
+ ],
+ "vo": [
+  {
+   "file": "audio/vo-v1.wav",
+   "at": 0.3
+  },
+  {
+   "file": "audio/vo-v2.wav",
+   "at": 9.5
+  },
+  {
+   "file": "audio/vo-v3.wav",
+   "at": 16.4
+  },
+  {
+   "file": "audio/vo-v4.wav",
+   "at": 24.1
+  },
+  {
+   "file": "audio/vo-v5.wav",
+   "at": 32.6
+  },
+  {
+   "file": "audio/vo-v6.wav",
+   "at": 52.2
+  },
+  {
+   "file": "audio/vo-v7.wav",
+   "at": 56.6
+  },
+  {
+   "file": "audio/vo-v8.wav",
+   "at": 71.2
+  },
+  {
+   "file": "audio/vo-v8b.wav",
+   "at": 82.0
+  },
+  {
+   "file": "audio/vo-v9a.wav",
+   "at": 88.4
+  },
+  {
+   "file": "audio/vo-v9b.wav",
+   "at": 92.9
+  },
+  {
+   "file": "audio/vo-v10.wav",
+   "at": 97.2
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "caption",
+   "lines": [
+    "July 2024. A security company",
+    "hires a software engineer."
+   ],
+   "from": 0.68,
+   "to": 5.58
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Four video interviews."
+   ],
+   "from": 5.58,
+   "to": 7.31
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "A clean background check."
+   ],
+   "from": 7.31,
+   "to": 9.53
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "The day his laptop arrives, it",
+    "starts loading malware."
+   ],
+   "from": 9.85,
+   "to": 13.57
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "He was a North Korean operative."
+   ],
+   "from": 13.57,
+   "to": 16.05
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Fake engineers need a past."
+   ],
+   "from": 16.77,
+   "to": 18.82
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "And git lets anyone write any date",
+    "on their work."
+   ],
+   "from": 18.82,
+   "to": 22.07
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Carbon Date checks every commit",
+    "against dates nobody can change:"
+   ],
+   "from": 24.43,
+   "to": 28.41
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "the day each package inside it was",
+    "published."
+   ],
+   "from": 28.41,
+   "to": 31.83
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "This portfolio says 2019."
+   ],
+   "from": 32.95,
+   "to": 35.48
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Its packages say December 2026."
+   ],
+   "from": 35.48,
+   "to": 38.83
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "And a real account, named in a",
+    "threat report on North"
+   ],
+   "from": 56.95,
+   "to": 60.24
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Korean IT workers:"
+   ],
+   "from": 60.24,
+   "to": 62.33
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Every finding links to the public",
+    "record that proves it."
+   ],
+   "from": 82.35,
+   "to": 86.12
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "An honest history does not move."
+   ],
+   "from": 88.75,
+   "to": 91.38
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "And the candidate sees exactly",
+    "what you see."
+   ],
+   "from": 93.23,
+   "to": 96.2
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Carbon Date."
+   ],
+   "from": 97.55,
+   "to": 98.95
+  },
+  {
+   "kind": "source",
+   "lines": [
+    "Source: KnowBe4 blog, 23 July 2024"
+   ],
+   "from": 0.5,
+   "to": 15.8
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "48 commits.",
+    "!One day."
+   ],
+   "from": 51.6,
+   "to": 55.9
+  },
+  {
+   "kind": "source",
+   "lines": [
+    "Source: The Raven File, 28 Aug 2025"
+   ],
+   "from": 56.8,
+   "to": 70.8
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "976 commits.",
+    "!15 minutes."
+   ],
+   "from": 66.4,
+   "to": 70.9
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "34 of 59 fakes caught",
+    "0 of 65 honest flagged"
+   ],
+   "from": 73.6,
+   "to": 79.9
+  },
+  {
+   "kind": "end",
+   "lines": [
+    "Is this history as old as it looks?",
+    "hk-hackthehalls.fly.dev"
+   ],
+   "from": 99.0,
+   "to": 104.0
+  }
+ ]
+}

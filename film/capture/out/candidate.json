@@ -1,0 +1,62 @@
+{
+ "id": "candidate",
+ "url": "https://hk-hackthehalls.fly.dev/r/GithubRealFan/ninja-trader-8?view=candidate",
+ "start_url": "https://hk-hackthehalls.fly.dev/r/GithubRealFan/ninja-trader-8?view=candidate",
+ "captured_at": "2026-12-16T09:22:41.575Z",
+ "clock": "real",
+ "dpr": 1,
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "video": "candidate.mp4",
+ "video_px": [
+  1920,
+  1080
+ ],
+ "frames": 252,
+ "duration": 8.402,
+ "painted_frames": 309,
+ "motion_fps": 53,
+ "note": "boxes and cursor are in CSS px of the 1920x1080 viewport; t is seconds from the first filmed frame",
+ "steps": [
+  {
+   "i": 0,
+   "do": "wait",
+   "at": 0,
+   "end": 0,
+   "label": ""
+  },
+  {
+   "i": 1,
+   "do": "record",
+   "at": 0,
+   "end": 0.001,
+   "label": ""
+  },
+  {
+   "i": 2,
+   "do": "wait",
+   "at": 0.001,
+   "end": 4.5,
+   "label": ""
+  },
+  {
+   "i": 3,
+   "do": "scroll",
+   "at": 4.5,
+   "end": 5.401,
+   "label": ""
+  },
+  {
+   "i": 4,
+   "do": "wait",
+   "at": 5.401,
+   "end": 8.402,
+   "label": ""
+  }
+ ],
+ "marks": [],
+ "boxes": [],
+ "cursor": [],
+ "page_errors": []
+}
