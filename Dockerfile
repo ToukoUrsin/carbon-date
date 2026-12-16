@@ -5,7 +5,7 @@ RUN npm install --no-audit --no-fund
 COPY web/ ./
 RUN npm run build
 
-FROM python:3.12-slim
+FROM python:3.12-slim-trixie
 RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/* && pip install --no-cache-dir orjson==3.10.15
 WORKDIR /app/carbon
 COPY carbon/analyze.py carbon/server.py ./

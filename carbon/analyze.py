@@ -351,7 +351,8 @@ def pin_fact(e, n, v, integ):
 
 def prefetch(repo, oids):
     """Partial clones fetch missing blobs one at a time; ask for them in a few batched fetches instead."""
-    missing = subprocess.run(['git', '-C', repo, 'cat-file', '--batch-check'], input=('\n'.join(oids) + '\n').encode(), capture_output=True).stdout.decode()
+    env = {**os.environ, 'GIT_NO_LAZY_FETCH': '1'}
+    missing = subprocess.run(['git', '-C', repo, 'cat-file', '--batch-check'], input=('\n'.join(oids) + '\n').encode(), capture_output=True, env=env).stdout.decode()
     need = [l.split()[0] for l in missing.split('\n') if l.endswith(' missing')]
     for i in range(0, len(need), 250):
         subprocess.run(['git', '-C', repo, '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head',
@@ -437,7 +438,7 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     if blobs:
         # one batch read (partial clones fetch missing blobs on demand)
         inp = '\n'.join(blobs.keys()) + '\n'
-        out = subprocess.run(['git', '-C', repo, 'cat-file', '--batch'], input=inp.encode(), capture_output=True).stdout
+        out = subprocess.run(['git', '-C', repo, 'cat-file', '--batch'], input=inp.encode(), capture_output=True, env={**os.environ, 'GIT_NO_LAZY_FETCH': '1'}).stdout
         i = 0
         while i < len(out):
             j = out.index(b'\n', i)
