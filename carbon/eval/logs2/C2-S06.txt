@@ -1,0 +1,300 @@
+1efd0bd | author 2025-12-13T20:21:32+00:00 | commit 2025-12-13T20:21:32+00:00 | Use the European Portuguese plural rule for pt_PT (#552)
+30010d5 | author 2025-12-14T01:34:09+05:30 | commit 2025-12-13T20:04:09+00:00 | Better translation for hi_IN billion word (#551)
+3b7b8fb | author 2025-12-13T13:08:17+05:30 | commit 2025-12-13T07:38:17+00:00 | Add Tamil (ta_IN) translation (#550)
+80ede58 | author 2025-12-10T15:08:48+05:30 | commit 2025-12-10T09:38:48+00:00 | Add Hindi (hi_IN) locale (#546)
+c5e5f47 | author 2025-12-09T10:05:29+02:00 | commit 2025-12-09T08:05:29+00:00 | Stop testing PyPy3.11 (#547)
+ea928ad | author 2025-12-03T23:17:20+02:00 | commit 2025-12-03T21:17:20+00:00 | Remove Tidelift links (#543)
+a572273 | author 2025-12-01T11:22:39+00:00 | commit 2025-12-01T11:22:39+00:00 | Update github-actions and reduce frequency to quarterly (#531)
+36f8075 | author 2025-12-01T08:45:05+00:00 | commit 2025-12-01T08:45:05+00:00 | Update dependency pymdown-extensions to v13 (#533)
+3b606fd | author 2025-12-01T10:24:40+02:00 | commit 2025-12-01T10:24:40+02:00 | Update dependency mypy to v2.4.1 (#530)
+4ff210f | author 2025-11-30T01:54:56+09:00 | commit 2025-11-29T18:54:56+02:00 | Fix and complete the Korean translations (#528)
+21331d1 | author 2025-11-12T14:21:16+02:00 | commit 2025-11-12T12:21:16+00:00 | Correct clamp annotations for callable formatters and None (#516)
+ef071fb | author 2025-11-12T14:14:29+02:00 | commit 2025-11-12T12:14:29+00:00 | Omit `.po` line numbers to prevent churn when code shifts (#517)
+4eb692e | author 2025-11-12T17:22:00+05:30 | commit 2025-11-12T11:52:00+00:00 | Docstrings: correct locale activation return type and thread scope (#442)
+714437f | author 2025-11-12T19:51:31+08:00 | commit 2025-11-12T11:51:31+00:00 | Docs: clarify metric prefix selection examples (#469)
+e16d3cd | author 2025-11-12T06:47:52-05:00 | commit 2025-11-12T11:47:52+00:00 | Complete missing Simplified Chinese translations (#472)
+e3e1237 | author 2025-11-12T06:36:27-05:00 | commit 2025-11-12T13:36:27+02:00 | Correct Chinese quadrillion translations (#473)
+19d7548 | author 2025-11-12T13:31:32+02:00 | commit 2025-11-12T13:31:32+02:00 | Add support for Python 3.16 (#515)
+5898cfc | author 2025-11-12T13:20:18+02:00 | commit 2025-11-12T13:20:18+02:00 | Re-enable doctest
+d1a72a8 | author 2025-11-12T13:18:13+02:00 | commit 2025-11-12T13:18:13+02:00 | Fix untranslated `filesize` units and compile catalogs in tox (#514)
+6c8ea77 | author 2025-11-12T13:16:31+02:00 | commit 2025-11-12T13:16:31+02:00 | Add support for Python 3.16
+7778175 | author 2025-11-12T12:48:36+02:00 | commit 2025-11-12T13:08:32+02:00 | Add catalogues check to CI
+6bdaecb | author 2025-11-12T12:44:56+02:00 | commit 2025-11-12T13:08:32+02:00 | Use Babel to compile catalogues via tox.ini
+19d8471 | author 2025-11-12T12:21:06+02:00 | commit 2025-11-12T12:44:10+02:00 | scripts/update-translations.sh
+86d26c5 | author 2025-11-12T12:11:53+02:00 | commit 2025-11-12T12:44:10+02:00 | Use _N to localise filesize suffixes
+16bd61b | author 2025-11-12T11:46:35+02:00 | commit 2025-11-12T09:46:35+00:00 | Lock GitHub Actions workflows (#513)
+8ca8d12 | author 2025-11-12T12:29:36+03:00 | commit 2025-11-12T09:29:36+00:00 | README: fix the new locale catalog path (#445)
+5a6b963 | author 2025-11-12T11:13:41+02:00 | commit 2025-11-12T11:13:41+02:00 | Fix `OverflowError` in `naturaltime`/`precisedelta` for far-future dates (#479)
+44caf0c | author 2025-11-02T23:59:51+03:00 | commit 2025-11-02T20:59:51+00:00 | Use "sonra" for future times in Turkish (#501)
+1e4a23c | author 2025-11-01T14:12:24+02:00 | commit 2025-11-01T14:12:24+02:00 | Update github-actions (#499)
+c7db3ef | author 2025-11-01T07:29:55+00:00 | commit 2025-11-01T07:29:55+00:00 | Update docs/requirements.txt (#494)
+a1f07fe | author 2025-11-01T09:28:25+02:00 | commit 2025-11-01T09:28:25+02:00 | Update dependency mypy to v2.4.0 (#495)
+0b8f83b | author 2025-10-25T15:33:35+02:00 | commit 2025-10-25T13:33:35+00:00 | Benchmark with Python 3.15 (#483)
+7af2493 | author 2025-10-25T13:23:17+00:00 | commit 2025-10-25T13:23:17+00:00 | Update github-actions (#482)
+999148b | author 2025-10-25T16:17:34+03:00 | commit 2025-10-25T13:17:34+00:00 | Document local test setup and pytest commands (#435)
+880a345 | author 2025-10-26T00:12:43+11:00 | commit 2025-10-25T13:12:43+00:00 | docs: align the naturaldelta example with minute rounding (#410)
+c3f727f | author 2025-10-22T15:37:26+03:00 | commit 2025-10-22T12:37:26+00:00 | Use Turkish numeric separators (#465)
+86fac44 | author 2025-10-22T16:02:07+03:30 | commit 2025-10-22T12:32:07+00:00 | Fix Persian future-time wording and locale metadata (#461)
+6b60aa4 | author 2025-10-22T16:00:15+03:30 | commit 2025-10-22T15:30:15+03:00 | Translate byte-size labels into Persian (#464)
+124a657 | author 2025-10-22T17:54:09+05:30 | commit 2025-10-22T15:24:09+03:00 | Complete and fix the Bengali (bn_BD) translation (#471)
+68fbf78 | author 2025-10-06T09:04:32+03:00 | commit 2025-10-06T09:04:32+03:00 | [pre-commit.ci] pre-commit autoupdate (#444)
+f63ca54 | author 2025-10-03T22:02:46+03:00 | commit 2025-10-03T22:02:46+03:00 | Drop support for EOL Python 3.10 (#440)
+beb34c4 | author 2025-10-03T21:59:17+03:00 | commit 2025-10-03T21:59:17+03:00 | Update config
+cbede63 | author 2025-10-03T21:47:24+03:00 | commit 2025-10-03T21:47:24+03:00 | Test PyPy3.12
+bd39264 | author 2025-10-03T21:46:06+03:00 | commit 2025-10-03T21:46:06+03:00 | Drop support for EOL Python 3.10
+aedf62b | author 2025-10-01T08:37:27+03:00 | commit 2025-10-01T08:37:27+03:00 | Update dependency pymdown-extensions to v12 (#422)
+cbe3f55 | author 2025-10-01T08:36:29+03:00 | commit 2025-10-01T08:36:29+03:00 | Update github-actions (#421)
+416a948 | author 2025-09-16T23:33:13+05:30 | commit 2025-09-16T21:03:13+03:00 | Fix `naturaldelta` truncating years instead of rounding (#295)
+850a06b | author 2025-09-16T19:44:16+02:00 | commit 2025-09-16T20:44:16+03:00 | Fix `intword()` rounding carry for very large numbers (#346)
+d12a583 | author 2025-09-16T20:16:09+03:00 | commit 2025-09-16T20:16:09+03:00 | Fix `naturaldelta` doctest (#402)
+11e9399 | author 2025-09-16T14:06:24-03:00 | commit 2025-09-16T20:06:24+03:00 | Support general iterables in `natural_list` (#381)
+1c3f843 | author 2025-09-16T12:13:44-04:00 | commit 2025-09-16T16:13:44+00:00 | Fix translation loss during catalog updates (#391)
+1e72857 | author 2025-09-16T21:25:12+05:30 | commit 2025-09-16T15:55:12+00:00 | Fix `metric()` showing an extra significant digit on rounding carry (#359)
+9ac1f1f | author 2025-09-16T23:46:33+08:00 | commit 2025-09-16T18:46:33+03:00 | Fix intcomma overflow for large Python integers (#392)
+3507cf8 | author 2025-09-16T21:09:19+05:30 | commit 2025-09-16T15:39:19+00:00 | Remove the leftover format placeholder from `intword` units (#382)
+2a5bf6f | author 2025-09-16T10:26:30-05:00 | commit 2025-09-16T15:26:30+00:00 | Use a comma as the fr_FR decimal separator (#378)
+84c9bfb | author 2025-09-16T14:26:13+03:00 | commit 2025-09-16T14:26:13+03:00 | Defer importing `math` in `filesize.py` (#397)
+c614e9b | author 2025-09-01T10:19:14+03:00 | commit 2025-09-01T10:19:14+03:00 | Update dependency mypy to v2.3.1 (#386)
+c6d3b4d | author 2025-09-01T10:19:08+03:00 | commit 2025-09-01T10:19:08+03:00 | Update github-actions (#388)
+f9cf76d | author 2025-09-01T10:09:53+03:00 | commit 2025-09-01T10:09:53+03:00 | Update dependency pymdown-extensions to v11.0.2 (#387)
+d5b5a35 | author 2025-08-29T22:57:04+05:30 | commit 2025-08-29T17:27:04+00:00 | Return non-finite floats unchanged from naturaldelta (#334)
+9303d70 | author 2025-08-29T21:12:23+04:00 | commit 2025-08-29T17:12:23+00:00 | Fix fractional() emitting degenerate output when the fraction rounds to a whole (#354)
+90f9e3c | author 2025-08-29T20:01:58+03:00 | commit 2025-08-29T17:01:58+00:00 | Re-profile contributors on re-open (#385)
+0a0974c | author 2025-08-29T19:50:42+03:00 | commit 2025-08-29T16:50:42+00:00 | Update deploy actions for metadata version 2.5 (#384)
+7411494 | author 2025-08-29T19:34:41+03:00 | commit 2025-08-29T19:34:41+03:00 | Profile contributors (#383)
+0679f7d | author 2025-08-01T12:18:44+03:00 | commit 2025-08-01T12:18:44+03:00 | Update github-actions (#370)
+73d93fa | author 2025-08-01T10:49:22+03:00 | commit 2025-08-01T10:49:22+03:00 | Update dependency mypy to v2.3.0 (#369)
+88fce1a | author 2025-08-01T10:49:06+03:00 | commit 2025-08-01T10:49:06+03:00 | Update docs/requirements.txt (#368)
+fe1bb6c | author 2025-07-25T19:28:38+05:30 | commit 2025-07-25T13:58:38+00:00 | Add Sinhala (si_LK) locale (#360)
+d48bdd9 | author 2025-07-06T21:53:37+00:00 | commit 2025-07-06T21:53:37+00:00 | [pre-commit.ci] pre-commit autoupdate (#347)
+99ab7fd | author 2025-07-02T08:18:45+03:00 | commit 2025-07-02T08:18:45+03:00 | Update CodSpeedHQ/action action to v4.18.1 (#341)
+11e9c44 | author 2025-07-01T09:11:31+03:00 | commit 2025-07-01T09:11:31+03:00 | Update actions/setup-python action to v6.3.0 (#340)
+80ff816 | author 2025-07-01T08:46:42+03:00 | commit 2025-07-01T08:46:42+03:00 | Update dependency pymdown-extensions to v11 (#337)
+5ea9464 | author 2025-07-01T08:42:30+03:00 | commit 2025-07-01T08:42:30+03:00 | Update github-actions (#338)
+487a762 | author 2025-07-01T00:12:53+08:00 | commit 2025-06-30T19:12:53+03:00 | Add test for exact googol (10**100) in `intword()` (#304)
+8be783c | author 2025-06-30T19:10:59+03:00 | commit 2025-06-30T16:10:59+00:00 | Drop experimental Python 3.13 free-threaded (#336)
+bf5d51a | author 2025-06-30T19:00:36+03:00 | commit 2025-06-30T19:00:36+03:00 | Lazy imports for Python 3.15+ (#335)
+2b5a176 | author 2025-06-30T17:36:42+02:00 | commit 2025-06-30T15:36:42+00:00 | Fix `naturalsize()` rounding rollover at unit boundaries (#329)
+03781a9 | author 2025-06-30T17:34:12+02:00 | commit 2025-06-30T15:34:12+00:00 | Carry `metric()` to the next SI prefix when rounding reaches 1000 (#328)
+0d4a57a | author 2025-06-25T16:38:22-04:00 | commit 2025-06-25T23:38:22+03:00 | Stop printing two minus signs in fractional for a negative mixed number (#320)
+68cf7e7 | author 2025-06-09T10:52:24+01:00 | commit 2025-06-09T09:52:24+00:00 | Fix typo in i18n.activate() docstring (#325)
+5ca1848 | author 2025-06-02T00:00:41+03:00 | commit 2025-06-02T00:00:41+03:00 | Update release-drafter/release-drafter action to v7.3.1 (#324)
+8d7f444 | author 2025-06-01T11:52:01+03:00 | commit 2025-06-01T11:52:01+03:00 | Update dependency mypy to v2 (#323)
+b2eff29 | author 2025-06-01T11:51:44+03:00 | commit 2025-06-01T11:51:44+03:00 | Update github-actions (#322)
+e1b2cb5 | author 2025-05-22T01:37:13-04:00 | commit 2025-05-22T08:37:13+03:00 | Return an empty string from `natural_list` for an empty list (#318)
+9648cd9 | author 2025-05-21T09:47:14+03:00 | commit 2025-05-21T09:47:14+03:00 | Update dependency pymdown-extensions to v10.21.3 [SECURITY] (#317)
+43cb277 | author 2025-05-17T00:02:51+03:00 | commit 2025-05-17T00:02:51+03:00 | Performance improvements: 1.07x - 8.4x (#315)
+881ecc6 | author 2025-05-14T12:15:48-04:00 | commit 2025-05-14T19:15:48+03:00 | Refactor: simplify `scientific()` and extract `_SUPERSCRIPT_MAP` constant (#313)
+7e1c8f1 | author 2025-05-14T13:56:05+03:00 | commit 2025-05-14T13:56:05+03:00 | Benchmark on CodSpeed (#314)
+43ff9d7 | author 2025-05-01T07:19:41+03:00 | commit 2025-05-01T07:19:41+03:00 | Update dependency mkdocstrings to v1.0.4 (#311)
+3c5f154 | author 2025-05-01T07:19:18+03:00 | commit 2025-05-01T07:19:18+03:00 | Update dependency mypy to v1.20.2 (#312)
+14a350f | author 2025-04-25T00:17:51+03:00 | commit 2025-04-25T00:17:51+03:00 | Hash pin GitHub Actions (#310)
+453dddf | author 2025-04-22T16:38:28+03:00 | commit 2025-04-22T16:38:28+03:00 | Update github-actions (#309)
+97a996e | author 2025-04-11T11:20:06+03:00 | commit 2025-04-11T11:20:06+03:00 | Fix Arabic translation (#307)
+654b6eb | author 2025-04-10T21:46:01+00:00 | commit 2025-04-10T21:46:01+00:00 | [pre-commit.ci] pre-commit autoupdate (#306)
+6b235a0 | author 2025-04-01T22:18:08+03:00 | commit 2025-04-01T22:18:08+03:00 | Update github-actions (#305)
+f5c1200 | author 2025-03-31T14:43:12+03:00 | commit 2025-03-31T14:43:12+03:00 | Add Latvian language localization (#301)
+2d49559 | author 2025-03-31T11:59:32+03:00 | commit 2025-03-31T11:59:32+03:00 | Update dependency pymdown-extensions to v10.21.2 (#303)
+9c527d3 | author 2025-03-24T17:13:28+11:00 | commit 2025-03-24T08:13:28+02:00 | Fix Spanish large number translations to use long scale (#302)
+66624dd | author 2025-03-01T10:59:27+02:00 | commit 2025-03-01T10:59:27+02:00 | Update docs/requirements.txt (#298)
+7c5a173 | author 2025-02-22T16:13:48+03:00 | commit 2025-02-22T15:13:48+02:00 | fix: handle tz-aware datetimes in naturalday and naturaldate (#297)
+e164049 | author 2025-02-22T06:45:05-05:00 | commit 2025-02-22T13:45:05+02:00 | Add i18n support for `naturalsize()` and French translation (#294)
+712c43b | author 2025-02-01T07:25:28+01:00 | commit 2025-02-01T07:25:28+01:00 | Update docs/requirements.txt (#293)
+7e19bac | author 2025-02-01T01:51:53+00:00 | commit 2025-02-01T01:51:53+00:00 | Update docs/requirements.txt
+732cd36 | author 2025-01-05T23:36:46+02:00 | commit 2025-01-05T23:36:46+02:00 | [pre-commit.ci] pre-commit autoupdate (#292)
+f561226 | author 2025-01-05T21:30:25+00:00 | commit 2025-01-05T21:30:25+00:00 | [pre-commit.ci] pre-commit autoupdate
+5c01452 | author 2025-01-01T13:32:40+02:00 | commit 2025-01-01T13:32:40+02:00 | Migrate Renovate config (#291)
+79324a4 | author 2025-01-01T11:23:01+00:00 | commit 2025-01-01T11:23:02+00:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+5b7a8ac | author 2025-01-01T11:22:40+00:00 | commit 2025-01-01T11:22:40+00:00 | Migrate config .github/renovate.json
+1361367 | author 2025-01-01T13:21:45+02:00 | commit 2025-01-01T13:21:45+02:00 | Update actions/download-artifact action to v7 (#290)
+3db6a4e | author 2025-01-01T13:21:29+02:00 | commit 2025-01-01T13:21:29+02:00 | Update dependency pymdown-extensions to v10.19.1 (#289)
+2ec8372 | author 2025-01-01T13:21:21+02:00 | commit 2025-01-01T13:21:21+02:00 | Update dependency mypy to v1.19.1 (#288)
+6d3a751 | author 2025-01-01T08:55:18+00:00 | commit 2025-01-01T08:55:18+00:00 | Update actions/download-artifact action to v7
+f256485 | author 2025-01-01T04:51:35+00:00 | commit 2025-01-01T04:51:35+00:00 | Update dependency pymdown-extensions to v10.19.1
+9a2f00c | author 2025-01-01T04:51:31+00:00 | commit 2025-01-01T04:51:31+00:00 | Update dependency mypy to v1.19.1
+03f190e | author 2024-12-20T22:03:38+02:00 | commit 2024-12-20T22:03:38+02:00 | Replace `Exception` with more specific `FileNotFoundError` (#286)
+61e5910 | author 2024-12-20T18:07:43+02:00 | commit 2024-12-20T18:07:43+02:00 | Add locale support for decimal separator in `intword` (#287)
+a393d79 | author 2024-12-20T18:02:54+02:00 | commit 2024-12-20T18:02:54+02:00 | Add locale support for decimal separator in intword
+ea94914 | author 2024-12-20T17:41:57+02:00 | commit 2024-12-20T17:41:57+02:00 | Update config (#285)
+ec6cdb6 | author 2024-12-20T17:37:18+02:00 | commit 2024-12-20T17:37:18+02:00 | Replace Exception with more specific FileNotFoundError
+cd007a8 | author 2024-12-20T17:34:45+02:00 | commit 2024-12-20T17:34:45+02:00 | Don't ignore UP038, it's been removed from Ruff
+366d090 | author 2024-12-20T16:40:45+02:00 | commit 2024-12-20T16:40:45+02:00 | Add seven-day cooldown to Renovate
+a03f363 | author 2024-12-20T16:39:50+02:00 | commit 2024-12-20T16:39:50+02:00 | No need for setup-python with prek-action
+2a0277e | author 2024-12-20T16:35:47+02:00 | commit 2024-12-20T16:35:47+02:00 | `naturaldelta`: round the value to nearest unit that makes sense (#272)
+5e620d2 | author 2024-12-20T10:36:22+01:00 | commit 2024-12-20T10:36:22+01:00 | Apply suggestion from @hugovk
+5e8e60d | author 2024-12-01T10:29:53+02:00 | commit 2024-12-01T10:29:53+02:00 | Update dependency mkdocstrings to v1 (#281)
+16610b8 | author 2024-12-01T10:25:11+02:00 | commit 2024-12-01T10:25:11+02:00 | Update dependency pymdown-extensions to v10.17.2 (#279)
+536f38a | author 2024-12-01T10:24:39+02:00 | commit 2024-12-01T10:24:39+02:00 | Group major and minor updates together
+10150d6 | author 2024-12-01T10:20:31+02:00 | commit 2024-12-01T10:20:31+02:00 | Update actions/checkout action to v6 (#280)
+5e08fec | author 2024-12-01T07:07:50+00:00 | commit 2024-12-01T07:07:50+00:00 | Update dependency mkdocstrings to v1
+cb5e780 | author 2024-12-01T07:07:46+00:00 | commit 2024-12-01T07:07:46+00:00 | Update actions/checkout action to v6
+7ef2e84 | author 2024-12-01T09:07:19+02:00 | commit 2024-12-01T09:07:19+02:00 | Update dependency mypy to v1.19.0 (#278)
+5c66681 | author 2024-12-01T00:36:29+00:00 | commit 2024-12-01T00:36:29+00:00 | Update dependency pymdown-extensions to v10.17.2
+cc1bd2e | author 2024-12-01T00:36:24+00:00 | commit 2024-12-01T00:36:24+00:00 | Update dependency mypy to v1.19.0
+36abb48 | author 2024-11-13T20:38:37+01:00 | commit 2024-11-13T20:38:37+01:00 | naturaltime rounds to nearest when provided with a float value.
+bf26480 | author 2024-11-11T16:00:49+02:00 | commit 2024-11-11T16:00:49+02:00 | Replace pre-commit with prek (#276)
+5abc642 | author 2024-11-11T15:43:17+02:00 | commit 2024-11-11T15:43:17+02:00 | Add support for Python 3.15 (#275)
+8607326 | author 2024-11-01T16:11:07+01:00 | commit 2024-11-10T16:44:47+01:00 | naturaldelta rounds the value to the nearest unit that makes sense
+c54e2d5 | author 2024-11-07T21:25:19+01:00 | commit 2024-11-07T22:25:19+02:00 | Fix plural form for `intword` and improve performance (#273)
+b85db74 | author 2024-11-01T08:03:53+01:00 | commit 2024-11-01T08:03:53+01:00 | Update github-actions (#271)
+2d2ad8a | author 2024-10-13T18:00:06+05:00 | commit 2024-10-13T16:00:06+03:00 | Add Uzbek language (#264)
+e7e161b | author 2024-10-07T08:51:20+03:00 | commit 2024-10-07T08:51:20+03:00 | [pre-commit.ci] pre-commit autoupdate (#269)
+fcafc28 | author 2024-10-04T15:32:38+03:00 | commit 2024-10-04T15:32:38+03:00 | Drop support for Python 3.9 (#268)
+46a1fe8 | author 2024-10-01T08:53:45+00:00 | commit 2024-10-01T08:53:45+00:00 | Update github-actions (#267)
+ac50daf | author 2024-10-01T11:18:45+03:00 | commit 2024-10-01T11:18:45+03:00 | Update dependency mypy to v1.18.2 (#266)
+9866fe0 | author 2024-10-01T11:18:36+03:00 | commit 2024-10-01T11:18:36+03:00 | Update dependency mkdocstrings to v0.30.1 (#265)
+1b947a0 | author 2024-08-25T12:33:38+03:00 | commit 2024-08-25T09:33:38+00:00 | Update config (#262)
+96586d5 | author 2024-08-25T12:27:11+03:00 | commit 2024-08-25T12:27:11+03:00 | Test free-threaded Python 3.13t and 3.14t (#261)
+5c9c740 | author 2024-08-25T17:00:31+08:00 | commit 2024-08-25T12:00:31+03:00 | Precisedelta rounding (#254)
+2c28df5 | author 2024-08-01T12:01:56+03:00 | commit 2024-08-01T12:01:56+03:00 | Update docs/requirements.txt (#260)
+ab1b358 | author 2024-08-01T11:55:32+03:00 | commit 2024-08-01T11:55:32+03:00 | Update dependency mypy to v1.17.1 (#259)
+b0e6c7e | author 2024-07-07T21:24:40+00:00 | commit 2024-07-07T21:24:40+00:00 | [pre-commit.ci] pre-commit autoupdate (#258)
+7b2cd30 | author 2024-07-01T06:48:06+03:00 | commit 2024-07-01T06:48:06+03:00 | Update dependency pymdown-extensions to v10.16 (#257)
+5982c89 | author 2024-07-01T06:47:31+03:00 | commit 2024-07-01T06:47:31+03:00 | Update dependency mypy to v1.16.1 (#256)
+619a78d | author 2024-06-01T08:45:27+02:00 | commit 2024-06-01T08:45:27+02:00 | Update dependency mypy to v1.16.0 (#255)
+b96e794 | author 2024-05-23T16:45:12+02:00 | commit 2024-05-23T17:45:12+03:00 | Optimize `naturalsize` algorithm by using `math.log` (#253)
+9a9bb31 | author 2024-05-01T15:58:22+03:00 | commit 2024-05-01T15:58:22+03:00 | Update dependency pymdown-extensions to v10.15 (#251)
+e93d012 | author 2024-05-01T15:56:15+03:00 | commit 2024-05-01T15:56:15+03:00 | Update astral-sh/setup-uv action to v6 (#252)
+bddf35a | author 2024-05-01T02:00:46+00:00 | commit 2024-05-01T02:00:46+00:00 | Update astral-sh/setup-uv action to v6
+c08e5d8 | author 2024-05-01T02:00:40+00:00 | commit 2024-05-01T02:00:40+00:00 | Update dependency pymdown-extensions to v10.15
+0422359 | author 2024-04-10T11:39:15+03:00 | commit 2024-04-10T11:39:15+03:00 | Fix regression in `naturalsize` for float and str (#250)
+f58aab0 | author 2024-04-08T21:35:48+01:00 | commit 2024-04-10T09:23:22+01:00 | 1.0 Byte should be displayed as 1 Byte
+d6437ec | author 2024-04-08T09:13:12+03:00 | commit 2024-04-08T09:13:12+03:00 | [pre-commit.ci] pre-commit autoupdate (#249)
+d8d1c3a | author 2024-04-07T20:51:55+00:00 | commit 2024-04-07T20:51:55+00:00 | [pre-commit.ci] pre-commit autoupdate
+bef1d25 | author 2024-04-01T12:25:10-04:00 | commit 2024-04-01T21:39:07+03:00 | use proper decimal separator for french
+b5cccae | author 2024-04-01T12:23:30-04:00 | commit 2024-04-01T21:39:07+03:00 | fix some french translations
+96d8de4 | author 2024-04-01T12:24:35+03:00 | commit 2024-04-01T12:24:35+03:00 | Update dependency mkdocstrings to v0.29.1 (#246)
+fbf4252 | author 2024-03-24T18:42:38+02:00 | commit 2024-03-24T16:42:38+00:00 | Update config (#245)
+763ef65 | author 2024-03-24T15:57:43+01:00 | commit 2024-03-24T14:57:43+00:00 | Update license file reference from LICENSE to LICENCE in pyproject.toml (#243)
+4e19bb9 | author 2024-03-24T16:51:49+02:00 | commit 2024-03-24T14:51:49+00:00 | Ignore `sys.monitoring` warning for 3.11 and earlier in coverage.py config (#244)
+d4a4cfd | author 2024-03-16T06:07:49+01:00 | commit 2024-03-16T07:07:49+02:00 | Update docstring in naturaldelta (#242)
+7df385d | author 2024-03-01T07:28:46+02:00 | commit 2024-03-01T07:28:46+02:00 | Update dependency mkdocstrings to v0.28.2 (#241)
+534bc91 | author 2024-03-01T02:52:11+00:00 | commit 2024-03-01T02:52:11+00:00 | Update dependency mkdocstrings to v0.28.2
+6b0a026 | author 2024-02-19T18:48:51+02:00 | commit 2024-02-19T18:48:51+02:00 | Fix regression in `naturalsize` for float (#240)
+7205209 | author 2024-02-18T23:29:34+02:00 | commit 2024-02-18T23:29:34+02:00 | Fix regression in naturalsize for float
+9f16e82 | author 2024-02-15T16:52:43+02:00 | commit 2024-02-15T16:52:43+02:00 | Defer imports for faster overall import time: 5 ms -> 3 ms (#238)
+1129280 | author 2024-02-15T16:43:24+02:00 | commit 2024-02-15T16:43:24+02:00 | Defer importing datetime to improve startup speed
+6ec9fea | author 2024-02-15T16:43:10+02:00 | commit 2024-02-15T16:43:10+02:00 | Defer importing math to improve startup speed
+6dbaff5 | author 2024-02-15T16:32:05+02:00 | commit 2024-02-15T16:32:05+02:00 | Replace deprecated classifier with licence expression (PEP 639) (#236)
+6022e87 | author 2024-02-14T09:25:20+02:00 | commit 2024-02-14T09:25:20+02:00 | Replace deprecated classifier with licence expression (PEP 639)
+8c35382 | author 2024-02-14T09:22:06+02:00 | commit 2024-02-14T09:22:06+02:00 | Add support for Python 3.14 and test PyPy3.11 (#235)
+1de6370 | author 2024-02-14T09:21:16+02:00 | commit 2024-02-14T09:21:16+02:00 | Defer imports for faster overall import time: 19 ms -> 5 ms (#234)
+df4d43d | author 2024-02-14T00:25:57+02:00 | commit 2024-02-14T00:27:41+02:00 | yamllint
+c522c00 | author 2024-02-14T00:23:16+02:00 | commit 2024-02-14T00:27:41+02:00 | Add support for Python 3.14 and test PyPy3.11
+ac344b6 | author 2024-02-14T00:10:40+02:00 | commit 2024-02-14T00:18:01+02:00 | Defer other imports for faster overall import
+0943af8 | author 2024-02-14T00:01:38+02:00 | commit 2024-02-14T00:18:01+02:00 | Defer typing import for faster overall import
+c9a954c | author 2024-02-13T23:52:35+02:00 | commit 2024-02-13T23:52:35+02:00 | Move mypy dependency to autoupdateable requirements file
+c2041b5 | author 2024-02-13T23:51:31+02:00 | commit 2024-02-13T23:51:31+02:00 | Update config (#233)
+579c196 | author 2024-02-13T23:40:09+02:00 | commit 2024-02-13T23:40:09+02:00 | More testing with uv
+6df83e7 | author 2024-02-13T23:38:01+02:00 | commit 2024-02-13T23:38:01+02:00 | Remove redundant config: attestations is now default
+3f55fed | author 2024-02-13T23:32:51+02:00 | commit 2024-02-13T23:32:51+02:00 | Fix warning[excessive-permissions]: overly broad permissions
+488e95b | author 2024-02-13T23:24:36+02:00 | commit 2024-02-13T23:24:36+02:00 | Handle en_GB and en_US locale (#230)
+1d7587c | author 2024-02-13T23:22:06+02:00 | commit 2024-02-13T23:22:06+02:00 | Lowercase function name
+bd62ce1 | author 2024-02-13T21:27:43+01:00 | commit 2024-02-13T21:27:43+01:00 | Revert NOW fixture and use global NOW
+b3ece00 | author 2024-02-13T13:45:43+01:00 | commit 2024-02-13T13:49:55+01:00 | Remove Windows gettext binary installation
+d94f098 | author 2024-02-09T12:18:48+01:00 | commit 2024-02-13T13:49:55+01:00 | Move gettext installation to separate PS1 file
+76427da | author 2024-02-09T11:29:46+01:00 | commit 2024-02-13T13:49:55+01:00 | Add translation compilation for Windows in CI
+0e39270 | author 2024-02-09T10:35:15+01:00 | commit 2024-02-13T13:49:54+01:00 | Refactor test_i18n to use NOW as a fixture
+877fdea | author 2024-02-09T10:01:40+01:00 | commit 2024-02-13T13:49:54+01:00 | Allow i18n.activate(None)
+5327418 | author 2024-02-03T14:38:18+00:00 | commit 2024-02-13T13:49:54+01:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+093977a | author 2024-02-03T15:07:25+01:00 | commit 2024-02-13T13:49:54+01:00 | Add handling for en_GB and en_US locale
+af65383 | author 2023-12-15T08:13:04-05:00 | commit 2024-02-13T13:49:54+01:00 | Add == instead of =
+3b6b219 | author 2023-12-15T08:11:16-05:00 | commit 2024-02-13T13:49:54+01:00 | Add tests for en languages
+4fb5841 | author 2023-12-15T07:24:40-05:00 | commit 2024-02-13T13:49:54+01:00 | Add en_GB and en_US
+2a21cf9 | author 2024-02-12T19:08:19+02:00 | commit 2024-02-12T19:08:19+02:00 | Generate translation binaries during release (#232)
+f80c70c | author 2024-02-12T19:02:44+02:00 | commit 2024-02-12T19:02:44+02:00 | sudo
+7b767c3 | author 2024-02-12T19:00:27+02:00 | commit 2024-02-12T19:00:27+02:00 | apt-get install gettext
+6b0bf76 | author 2024-02-12T18:58:44+02:00 | commit 2024-02-12T18:58:44+02:00 | Generate translation binaries during release
+c55e02e | author 2024-02-03T00:08:37+02:00 | commit 2024-02-03T00:08:37+02:00 | Update dependency pymdown-extensions to v10.14.3 (#229)
+f9ca66b | author 2024-02-03T00:06:27+02:00 | commit 2024-02-03T00:06:27+02:00 | Update codecov/codecov-action action to v5 (#228)
+7e81024 | author 2024-02-03T00:04:49+02:00 | commit 2024-02-03T00:04:49+02:00 | Pin to codecov/codecov-action@v5
+6fa9e22 | author 2024-02-02T20:35:17+00:00 | commit 2024-02-02T20:35:17+00:00 | Update dependency pymdown-extensions to v10.14.3
+138be42 | author 2024-02-02T20:35:13+00:00 | commit 2024-02-02T20:35:13+00:00 | Update codecov/codecov-action action to v5.3.1
+4e7a84d | author 2024-01-08T12:05:03+02:00 | commit 2024-01-08T12:05:03+02:00 | Update pre-commit (#226)
+8c0aed3 | author 2024-01-02T08:49:24+02:00 | commit 2024-01-02T08:49:24+02:00 | Update dependency pymdown-extensions to v10.13 (#225)
+38a626d | author 2024-01-02T08:42:27+02:00 | commit 2024-01-02T08:42:27+02:00 | Update codecov/codecov-action action to v5.1.2 (#224)
+9bbcf0a | author 2024-01-02T01:15:32+00:00 | commit 2024-01-02T01:15:32+00:00 | Update dependency pymdown-extensions to v10.13
+0298675 | author 2024-01-02T01:15:27+00:00 | commit 2024-01-02T01:15:27+00:00 | Update codecov/codecov-action action to v5.1.2
+a2631d4 | author 2023-12-15T15:09:09+02:00 | commit 2023-12-15T15:09:09+02:00 | Don't cover `typing.TYPE_CHECKING` (#223)
+608fa04 | author 2023-12-15T15:01:06+02:00 | commit 2023-12-15T15:01:06+02:00 | Sentence case heading
+13a497b | author 2023-12-15T15:00:15+02:00 | commit 2023-12-15T15:00:27+02:00 | Add zizmor to pre-commit
+8d77fda | author 2023-12-15T14:57:30+02:00 | commit 2023-12-15T15:00:27+02:00 | Don't cover typing.TYPE_CHECKING
+ea394f9 | author 2023-12-09T00:37:46+02:00 | commit 2023-12-09T00:37:46+02:00 | Fix zizmor findings on CI (#221)
+02d12b2 | author 2023-12-09T00:34:43+02:00 | commit 2023-12-09T00:34:43+02:00 | Replace pre-commit/action with faster tox-dev/action-pre-commit-uv
+95b74b9 | author 2023-12-09T00:34:09+02:00 | commit 2023-12-09T00:34:09+02:00 | Fix zizmor findings on CI
+aa137d6 | author 2023-12-08T10:35:49+02:00 | commit 2023-12-08T10:35:49+02:00 | Update codecov/codecov-action action to v5 (#220)
+7c0926b | author 2023-12-08T08:31:46+00:00 | commit 2023-12-08T08:31:46+00:00 | Update codecov/codecov-action action to v5
+2cf7834 | author 2023-12-02T07:11:35+02:00 | commit 2023-12-02T07:11:35+02:00 | Update dependency mkdocstrings to v0.27.0 (#219)
+8a75d28 | author 2023-12-02T01:11:55+00:00 | commit 2023-12-02T01:11:55+00:00 | Update dependency mkdocstrings to v0.27.0
+6d92fa4 | author 2023-11-07T20:58:38+02:00 | commit 2023-11-07T20:58:38+02:00 | Fix overflow issue in naturalsize with np.int32 input (#218)
+d81f8e4 | author 2023-11-07T20:39:27+03:00 | commit 2023-11-07T20:39:27+03:00 | Fix overflow issue in naturalsize with np.int32 input
+3d99c42 | author 2023-11-03T20:50:38+02:00 | commit 2023-11-03T20:50:38+02:00 | Fix pt_BR locale (#216)
+3f9d60b | author 2023-11-03T13:34:47-04:00 | commit 2023-11-03T13:51:13-04:00 | Fixes pt_BR locale
+e3f9b6d | author 2023-11-02T07:16:40+02:00 | commit 2023-11-02T07:16:40+02:00 | Update docs/requirements.txt (#215)
+83eddd4 | author 2023-11-02T01:36:20+00:00 | commit 2023-11-02T01:36:20+00:00 | Update docs/requirements.txt
+910faa2 | author 2023-10-22T21:34:12+03:00 | commit 2023-10-22T21:34:12+03:00 | Release to PyPI using Trusted Publishing (#213)
+a50a3bd | author 2023-10-22T20:43:38+03:00 | commit 2023-10-22T20:43:38+03:00 | Lint and test with tox-uv (#212)
+e78a1cc | author 2023-10-06T16:56:05+03:00 | commit 2023-10-06T13:56:05+00:00 | Adjust docs order for lists (#209)
+0559e58 | author 2023-10-07T02:52:13+13:00 | commit 2023-10-06T16:52:13+03:00 | Add natural_list (#110)
+d2d882f | author 2023-10-03T10:36:21+03:00 | commit 2023-10-03T10:36:21+03:00 | Fix i18n _get_default_locale_path (#204)
+060f8bf | author 2023-10-03T09:24:03+02:00 | commit 2023-10-03T09:24:03+02:00 | Apply suggestions from code review
+9eecf25 | author 2023-10-02T21:56:55+03:00 | commit 2023-10-02T21:56:55+03:00 | Update dependency pymdown-extensions to v10.11.2 (#208)
+f41bf26 | author 2023-10-02T18:43:18+00:00 | commit 2023-10-02T18:43:18+00:00 | Update dependency pymdown-extensions to v10.11.2
+107c499 | author 2023-10-02T14:25:10+03:00 | commit 2023-10-02T14:25:10+03:00 | Fix rollover from ZB to 1.0 YB (#206)
+4c7f665 | author 2023-10-02T14:20:51+03:00 | commit 2023-10-02T14:20:51+03:00 | Fix mypy
+f5ee0a9 | author 2023-10-02T06:54:23+03:00 | commit 2023-10-02T06:54:23+03:00 | Update docs/requirements.txt (#207)
+7493731 | author 2023-10-02T00:41:03+00:00 | commit 2023-10-02T00:41:03+00:00 | Update docs/requirements.txt
+5ad3bfb | author 2023-09-29T19:04:33-07:00 | commit 2023-09-30T19:29:01+03:00 | Test naturalsize with str
+b0b39a0 | author 2023-09-29T17:28:47-07:00 | commit 2023-09-30T19:26:23+03:00 | Fix rollover from ZB to 1.0 YB
+1c9fcc2 | author 2023-09-29T17:25:00-07:00 | commit 2023-09-30T19:26:22+03:00 | Add failing test case
+fe73f63 | author 2023-09-29T17:24:35-07:00 | commit 2023-09-30T19:25:51+03:00 | Add passing test cases
+f3d1828 | author 2023-09-30T19:08:12+03:00 | commit 2023-09-30T19:08:12+03:00 | filesize: support the ronna and quetta prefixes (#142)
+251151b | author 2023-09-30T19:03:04+03:00 | commit 2023-09-30T19:03:04+03:00 | Merge branch 'main' into ronna
+4c59006 | author 2023-09-23T16:52:03+02:00 | commit 2023-09-27T18:17:30+02:00 | Fix i18n _get_default_locale_path
+a88cb6f | author 2023-09-15T08:57:52+03:00 | commit 2023-09-15T08:57:52+03:00 | Drop support for Python 3.8 (#202)
+d5a9c4a | author 2023-09-10T21:44:44+03:00 | commit 2023-09-10T21:48:18+03:00 | Drop support for Python 3.8
+e79fa41 | author 2023-09-10T21:35:16+03:00 | commit 2023-09-10T21:35:16+03:00 | Defer `fractions.Fraction` import to save 5ms (#201)
+1a53837 | author 2023-09-10T21:28:16+03:00 | commit 2023-09-10T21:28:16+03:00 | Defer fractions.Fraction import
+e2cec0d | author 2023-09-10T21:27:18+03:00 | commit 2023-09-10T21:27:18+03:00 | Speedup x 1.85: Generate `__version__` at build to avoid slow `importlib.metadata` import (#200)
+c08eee7 | author 2023-09-10T21:13:23+03:00 | commit 2023-09-10T21:13:23+03:00 | Generate __version__ at build to avoid slow importlib.metadata import
+8f25685 | author 2023-09-10T21:08:57+03:00 | commit 2023-09-10T21:08:57+03:00 | Move mypy from pre-commit to tox
+3cbd219 | author 2023-09-10T21:05:04+03:00 | commit 2023-09-10T21:05:04+03:00 | Add extra linting (#199)
+0b76c7d | author 2023-09-10T21:02:09+03:00 | commit 2023-09-10T21:02:09+03:00 | Update pyproject.toml
+9dd331d | author 2023-09-10T20:55:07+03:00 | commit 2023-09-10T20:55:07+03:00 | Update pre-commit
+4e2b0af | author 2023-09-03T07:48:19+03:00 | commit 2023-09-03T07:48:19+03:00 | Update dependency mkdocstrings to v0.26.0 (#198)
+b709112 | author 2023-09-02T23:10:38+00:00 | commit 2023-09-02T23:10:38+00:00 | Update dependency mkdocstrings to v0.26.0
+49e1ec2 | author 2023-09-02T09:46:18+03:00 | commit 2023-09-02T09:46:18+03:00 | Update dependency mkdocs to v1.6.1 (#197)
+40657a0 | author 2023-09-02T01:50:20+00:00 | commit 2023-09-02T01:50:20+00:00 | Update dependency mkdocs to v1.6.1
+8148744 | author 2023-08-21T13:48:50+03:00 | commit 2023-08-21T13:48:50+03:00 | Fix zh_CN/zh_HK translate for 1 year %d (#196)
+a846400 | author 2023-08-21T11:30:52+08:00 | commit 2023-08-21T11:30:52+08:00 | Fix zh_CN/zh_HK translate for 1 year %d
+486bcb6 | author 2023-08-02T08:32:48+03:00 | commit 2023-08-02T08:32:48+03:00 | Update docs/requirements.txt (#194)
+38cec69 | author 2023-08-02T00:38:31+00:00 | commit 2023-08-02T00:38:31+00:00 | Update docs/requirements.txt
+25ebab9 | author 2023-07-24T20:19:56+03:00 | commit 2023-07-24T20:19:56+03:00 | Update French translations for numbers. (#192)
+c32575b | author 2023-07-24T09:58:54-07:00 | commit 2023-07-24T09:58:54-07:00 | Update French translations.
+aa9d5cc | author 2023-07-03T00:09:32-06:00 | commit 2023-07-03T00:09:32-06:00 | [pre-commit.ci] pre-commit autoupdate (#190)
+740b4f4 | author 2023-07-03T09:06:31+03:00 | commit 2023-07-03T09:06:31+03:00 | Ruff updates
+206de49 | author 2023-07-03T09:04:23+03:00 | commit 2023-07-03T09:04:23+03:00 | Configure pyproject-fmt for 3.13 Trove classifier
+d29f1fe | author 2023-07-03T00:39:33+00:00 | commit 2023-07-03T00:39:33+00:00 | [pre-commit.ci] pre-commit autoupdate
+273c8f9 | author 2023-06-01T22:57:17-06:00 | commit 2023-06-01T22:57:17-06:00 | Update dependency mkdocstrings to v0.25.1 (#189)
+69a07dd | author 2023-06-02T01:26:03+00:00 | commit 2023-06-02T01:26:03+00:00 | Update dependency mkdocstrings to v0.25.1
+4642df7 | author 2023-05-29T23:53:42+03:00 | commit 2023-05-29T23:53:42+03:00 | Remove shebang from filesize.py (#188)
+bc2ae03 | author 2023-05-29T20:12:49+00:00 | commit 2023-05-29T20:12:50+00:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+e64fff5 | author 2023-05-29T22:09:40+02:00 | commit 2023-05-29T22:12:02+02:00 | Remove shebang from filesize.py
+8cd8c84 | author 2023-05-02T09:11:49+03:00 | commit 2023-05-02T09:11:49+03:00 | Update docs/requirements.txt (#186)
+5fb90e8 | author 2023-05-02T00:59:05+00:00 | commit 2023-05-02T00:59:05+00:00 | Update docs/requirements.txt
+e3d9fbf | author 2023-04-03T08:07:56+03:00 | commit 2023-04-03T08:07:56+03:00 | [pre-commit.ci] pre-commit autoupdate (#183)
+ae6b9ad | author 2023-04-02T22:26:33+00:00 | commit 2023-04-02T22:26:33+00:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+fa90935 | author 2023-04-02T22:26:13+00:00 | commit 2023-04-02T22:26:13+00:00 | [pre-commit.ci] pre-commit autoupdate
+862e835 | author 2023-04-02T08:25:58+03:00 | commit 2023-04-02T08:25:58+03:00 | Update dependency pymdown-extensions to v10.7.1 (#182)
+3e2868f | author 2023-04-02T00:17:44+00:00 | commit 2023-04-02T00:17:44+00:00 | Update dependency pymdown-extensions to v10.7.1
+935f2c7 | author 2023-03-02T07:35:56+01:00 | commit 2023-03-02T06:35:56+00:00 | Fix test failures on systems with 32-bit time_t (#177)
+ea2571c | author 2023-03-02T06:32:51+00:00 | commit 2023-03-02T06:32:51+00:00 | Update github-actions (#179)
+39983d7 | author 2023-03-02T08:15:30+02:00 | commit 2023-03-02T08:15:30+02:00 | Update dependency mkdocstrings to v0.24.1 (#178)
+0b8a827 | author 2023-03-02T01:55:32+00:00 | commit 2023-03-02T01:55:32+00:00 | Update dependency mkdocstrings to v0.24.1
+801a7d6 | author 2023-02-25T17:45:23+02:00 | commit 2023-02-25T17:45:23+02:00 | Fix handling of negative time deltas (#173)
+ce9fd00 | author 2023-02-24T13:24:53+02:00 | commit 2023-02-24T13:24:53+02:00 | Fix naturaldelta sub second precision (#169)
+4098692 | author 2023-02-24T04:12:20-07:00 | commit 2023-02-24T04:12:20-07:00 | Fix typo
+c58f788 | author 2023-02-24T12:56:01+02:00 | commit 2023-02-24T12:56:01+02:00 | Test time deltas as positive and negative
+2843b45 | author 2023-02-24T12:45:50+02:00 | commit 2023-02-24T12:45:50+02:00 | Use constant test values
+b80d66d | author 2023-02-24T12:39:00+02:00 | commit 2023-02-24T12:39:00+02:00 | Refactor
+5e6dd0d | author 2023-02-24T12:35:08+02:00 | commit 2023-02-24T12:35:08+02:00 | Call abs on the whole datetime, not just parts

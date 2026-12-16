@@ -450,6 +450,21 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
             hits = sum(1 for c in commits if re.match(pat, c['subject'].strip()))
             if hits >= 0.5 * n:
                 tool = {'tool': tname, 'commits': hits}; break
+    machine = None
+    if n >= 30:
+        # typed clocks: half the commits show the same time of day to the second on 14 or more different days.
+        # A real clock never repeats like that; midnight is left out because imports of date-only histories use it.
+        tod = {}
+        for c in commits:
+            d = datetime.datetime.fromtimestamp(c['at'], datetime.timezone.utc)
+            k = d.strftime('%H:%M:%S')
+            if k == '00:00:00': continue
+            tod.setdefault(k, set()).add(d.date())
+        if tod:
+            k, days = max(tod.items(), key=lambda kv: len(kv[1]))
+            same = sum(1 for c in commits if datetime.datetime.fromtimestamp(c['at'], datetime.timezone.utc).strftime('%H:%M:%S') == k)
+            if same >= 0.5 * n and len(days) >= 14:
+                machine = {'time': k + ' UTC', 'commits': same, 'days': len(days)}
     if n >= 5:
         # batch: many commits recorded within one hour while the dates they show are spread over two weeks or more
         cts = sorted(commits, key=lambda c: c['ct'])
@@ -477,14 +492,14 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
         'impossible': sum(1 for r in dat if r['impossible']),
         'own_change': sum(1 for r in dat if r.get('own_change')),
         'rebased_notes': sum(1 for r in dat if r.get('rebased_note')) + sum(1 for r in dat if r.get('kept_dates_note')),
-        'one_sitting': sitting, 'block_shift': shift, 'tool_signature': tool,
+        'one_sitting': sitting, 'block_shift': shift, 'tool_signature': tool, 'typed_clock': machine,
         'first_author_date': iso(min(c['at'] for c in commits)) if commits else None,
         'last_author_date': iso(max(c['at'] for c in commits)) if commits else None,
         'seconds': round(time.time() - t0, 1), **stats,
     }
     if summary['impossible']:
         level = 'red'
-    elif sitting or shift or tool:
+    elif sitting or shift or tool or machine:
         level = 'amber'
     elif dat:
         level = 'green'

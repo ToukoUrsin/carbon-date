@@ -1,0 +1,300 @@
+01d4252 | author 2026-03-01T03:03:27+00:00 | commit 2026-03-13T20:37:44+01:00 | Bump actions/upload-artifact from 6 to 7
+426ec9e | author 2026-03-01T03:03:37+00:00 | commit 2026-03-13T20:37:40+01:00 | Bump regex from 1.12.2 to 1.12.3
+18b9cf9 | author 2026-03-01T03:03:45+00:00 | commit 2026-03-13T20:37:33+01:00 | Bump clap_complete from 4.5.65 to 4.5.66
+314ba4c | author 2026-03-01T03:03:57+00:00 | commit 2026-03-13T20:37:18+01:00 | Bump clap from 4.5.56 to 4.5.60
+5e9f9c0 | author 2026-02-14T14:00:29+01:00 | commit 2026-02-14T14:00:29+01:00 | Bump to v0.12.0
+3121f6c | author 2026-02-14T13:52:54+01:00 | commit 2026-02-14T13:56:59+01:00 | Add ANSI 8-bit parsing
+74a0fc8 | author 2026-02-14T13:38:19+01:00 | commit 2026-02-14T13:38:30+01:00 | Fix #289
+7b9335f | author 2026-02-14T13:31:47+01:00 | commit 2026-02-14T13:31:47+01:00 | Update cargo_bin call, closes #288
+616bdd5 | author 2025-12-01T03:13:25+00:00 | commit 2026-02-14T13:15:55+01:00 | Bump actions/checkout from 5 to 6
+15cee26 | author 2026-02-12T12:18:35+00:00 | commit 2026-02-14T13:14:59+01:00 | Replace atty dependency with std::io::IsTerminal (breaking)
+1870844 | author 2026-02-01T03:03:35+00:00 | commit 2026-02-14T13:14:09+01:00 | Bump assert_cmd from 2.1.1 to 2.1.2
+50ba14f | author 2026-02-01T03:03:29+00:00 | commit 2026-02-14T13:13:57+01:00 | Bump clap from 4.5.51 to 4.5.56
+5cb0095 | author 2026-02-01T03:03:24+00:00 | commit 2026-02-14T13:13:47+01:00 | Bump clap_complete from 4.5.60 to 4.5.65
+a73bbad | author 2026-01-01T03:02:23+00:00 | commit 2026-02-14T13:13:30+01:00 | Bump actions/upload-artifact from 5 to 6
+b60e899 | author 2025-11-01T03:03:11+00:00 | commit 2025-11-09T22:36:35+01:00 | Bump regex from 1.11.3 to 1.12.2
+9583d9b | author 2025-11-01T03:03:05+00:00 | commit 2025-11-09T22:36:07+01:00 | Bump clap_complete from 4.5.58 to 4.5.60
+3410a96 | author 2025-11-01T03:02:59+00:00 | commit 2025-11-09T22:35:55+01:00 | Bump assert_cmd from 2.0.17 to 2.1.1
+288d82a | author 2025-11-01T03:02:54+00:00 | commit 2025-11-09T22:35:25+01:00 | Bump clap from 4.5.31 to 4.5.51
+e9a326e | author 2025-11-01T03:02:48+00:00 | commit 2025-11-09T22:35:10+01:00 | Bump clap_mangen from 0.2.29 to 0.2.31
+fdf8531 | author 2025-11-01T03:02:38+00:00 | commit 2025-11-09T22:34:42+01:00 | Bump actions/upload-artifact from 4 to 5
+9b46426 | author 2025-10-19T21:50:02+02:00 | commit 2025-10-19T21:50:02+02:00 | Bump to v0.11
+150d3e4 | author 2025-10-19T21:41:40+02:00 | commit 2025-10-19T21:46:33+02:00 | Folder for man pages
+4c80801 | author 2025-10-19T21:33:47+02:00 | commit 2025-10-19T21:46:33+02:00 | Add man pages to release
+2891408 | author 2025-10-19T21:27:53+02:00 | commit 2025-10-19T21:46:33+02:00 | Apple silicon builds
+5547bc3 | author 2025-05-01T02:18:09+00:00 | commit 2025-10-19T21:22:28+02:00 | Bump assert_cmd from 2.0.16 to 2.0.17
+d256271 | author 2025-10-01T02:04:07+00:00 | commit 2025-10-19T21:22:16+02:00 | Bump regex from 1.11.2 to 1.11.3
+1ee74cd | author 2025-09-17T17:34:33+02:00 | commit 2025-10-19T21:21:22+02:00 | Add man page generation
+0279d02 | author 2025-09-17T17:28:30+02:00 | commit 2025-10-19T21:21:22+02:00 | Upgrade clap dependency to v4
+c2079c8 | author 2025-09-16T16:28:10+03:00 | commit 2025-10-19T21:16:36+02:00 | Fix RGBA format in from_u32 documentation
+d634d9f | author 2025-09-22T16:07:21+03:00 | commit 2025-10-19T21:16:07+02:00 | Update version header format for 0.9.0 in CHANGELOG.md
+a92c583 | author 2025-09-01T05:01:57+00:00 | commit 2025-09-03T20:07:50+02:00 | Bump regex from 1.11.1 to 1.11.2
+7c5268a | author 2025-09-01T05:00:21+00:00 | commit 2025-09-03T20:07:39+02:00 | Bump criterion from 0.5.1 to 0.7.0
+3886513 | author 2025-09-01T04:01:24+00:00 | commit 2025-09-03T20:07:33+02:00 | Bump actions/checkout from 4 to 5
+f83148c | author 2025-08-31T21:15:00+02:00 | commit 2025-08-31T21:15:13+02:00 | Update Debian installation instructions, closes #265
+151a5b0 | author 2025-06-19T09:27:35+01:00 | commit 2025-08-31T20:50:33+02:00 | format
+579d8ef | author 2025-06-19T09:26:02+01:00 | commit 2025-08-31T20:50:33+02:00 | add mixing function to colorspace.rs
+d998b50 | author 2025-06-19T09:10:30+01:00 | commit 2025-08-31T20:50:33+02:00 | increase precision for oklch l,c,h formatting
+19742c3 | author 2025-06-19T09:05:56+01:00 | commit 2025-08-31T20:50:33+02:00 | add oklch support
+7ee906d | author 2025-08-31T20:47:29+02:00 | commit 2025-08-31T20:47:29+02:00 | Fix typo, closes #264
+22b644d | author 2025-08-01T02:11:22+00:00 | commit 2025-08-31T20:17:51+02:00 | Bump rand from 0.9.0 to 0.9.2
+e0b04f1 | author 2025-04-01T02:07:40+00:00 | commit 2025-08-31T20:16:41+02:00 | Bump once_cell from 1.20.3 to 1.21.3
+3e76053 | author 2025-06-07T17:32:56+01:00 | commit 2025-06-08T21:37:05+02:00 | feat: define new format type
+e6e2b0e | author 2025-06-07T17:32:45+01:00 | commit 2025-06-08T21:37:05+02:00 | feat: add subcommand to format color as just ansi escape code int alone
+2253161 | author 2025-04-29T03:29:04+05:30 | commit 2025-06-08T21:36:37+02:00 | updated possible values
+12d1cdb | author 2025-04-29T03:20:38+05:30 | commit 2025-06-08T21:36:37+02:00 | added rgb-r/g/b formats
+4e1074b | author 2025-03-02T20:05:53+01:00 | commit 2025-03-02T20:12:08+01:00 | Clippy
+b07387a | author 2025-03-02T20:04:55+01:00 | commit 2025-03-02T20:12:08+01:00 | Update rand dependency
+7cfb959 | author 2025-03-02T19:47:33+01:00 | commit 2025-03-02T19:52:46+01:00 | Update CI
+abec676 | author 2024-11-01T03:46:27+00:00 | commit 2024-11-10T20:44:02+01:00 | Bump once_cell from 1.19.0 to 1.20.2
+49ae751 | author 2024-11-01T03:46:16+00:00 | commit 2024-11-10T20:43:44+01:00 | Bump regex from 1.10.6 to 1.11.1
+9b684b3 | author 2024-10-02T09:58:33-07:00 | commit 2024-10-02T20:10:28+02:00 | fixed bug
+0ebdefe | author 2024-09-15T13:22:21+02:00 | commit 2024-10-01T10:05:55+02:00 | Add minor optimisations and general clippy cleanup
+ff86465 | author 2024-09-06T21:43:01+02:00 | commit 2024-09-06T21:43:18+02:00 | Update CHANGELOG
+7da44d4 | author 2024-09-06T21:36:09+02:00 | commit 2024-09-06T21:43:18+02:00 | Fix warnings
+2bace99 | author 2024-09-06T21:33:14+02:00 | commit 2024-09-06T21:43:18+02:00 | Bump version and MSRV
+4b782f5 | author 2024-09-06T21:25:52+02:00 | commit 2024-09-06T21:43:18+02:00 | Update dependencies
+b4cb708 | author 2024-09-01T02:12:06+00:00 | commit 2024-09-01T15:30:48+02:00 | Bump regex from 1.10.5 to 1.10.6
+71924c6 | author 2024-07-01T02:51:19+00:00 | commit 2024-07-01T13:21:31+02:00 | Bump regex from 1.10.4 to 1.10.5
+fc28c4a | author 2024-05-18T13:58:09-05:00 | commit 2024-06-22T22:29:26+02:00 | Added alpha property to set command
+ab47bdb | author 2024-04-01T02:26:47+00:00 | commit 2024-04-02T08:52:59+02:00 | Bump softprops/action-gh-release from 1 to 2
+e4456f9 | author 2024-04-01T02:28:51+00:00 | commit 2024-04-02T08:52:54+02:00 | Bump regex from 1.10.3 to 1.10.4
+970111e | author 2024-02-12T15:46:37+01:00 | commit 2024-02-13T08:47:26+01:00 | Fix a typo
+66958bb | author 2024-02-01T03:35:07+00:00 | commit 2024-02-01T08:35:01+01:00 | Bump assert_cmd from 2.0.12 to 2.0.13
+5821440 | author 2024-02-01T03:35:12+00:00 | commit 2024-02-01T08:34:54+01:00 | Bump regex from 1.10.2 to 1.10.3
+a7fcb49 | author 2024-01-16T20:20:05+01:00 | commit 2024-01-16T20:20:05+01:00 | Fix CI
+c30d50d | author 2023-12-01T03:06:55+00:00 | commit 2023-12-01T06:51:04+01:00 | Bump criterion from 0.4.0 to 0.5.1
+7c78777 | author 2023-12-01T03:06:50+00:00 | commit 2023-12-01T06:50:45+01:00 | Bump regex from 1.9.4 to 1.10.2
+b4f03f1 | author 2023-11-27T00:44:46+01:00 | commit 2023-11-27T08:36:41+01:00 | Implement Color::from_u32 for the rgba
+f205dec | author 2023-11-02T06:17:41-07:00 | commit 2023-11-02T20:13:55+01:00 | Add comment about kitty's text_fg_override_threshold
+c8766e1 | author 2023-10-30T13:18:48-07:00 | commit 2023-11-02T20:13:55+01:00 | cargo fmt
+f08cc80 | author 2023-10-30T12:29:32-07:00 | commit 2023-11-02T20:13:55+01:00 | Fix lines in kitty terminal with text_fg_override_threshold set
+6682241 | author 2023-11-02T07:40:36+00:00 | commit 2023-11-02T08:40:51+01:00 | Bump assert_cmd from 2.0.4 to 2.0.12
+d135ac4 | author 2023-11-02T07:34:28+00:00 | commit 2023-11-02T08:40:03+01:00 | Bump regex from 1.5.6 to 1.9.4
+5c22b6b | author 2023-11-02T08:17:18+01:00 | commit 2023-11-02T08:33:47+01:00 | CI updates
+afd32d1 | author 2023-11-01T03:06:00+00:00 | commit 2023-11-01T22:33:02+01:00 | Bump nom from 7.1.1 to 7.1.3
+99cc8e9 | author 2023-10-18T19:00:35+00:00 | commit 2023-10-21T13:08:24+02:00 | Bump once_cell from 1.12.0 to 1.18.0
+15164db | author 2023-10-18T19:00:24+00:00 | commit 2023-10-21T13:08:06+02:00 | Bump criterion from 0.3.5 to 0.4.0
+1293b17 | author 2023-10-18T19:00:22+00:00 | commit 2023-10-18T21:00:56+02:00 | Bump actions/checkout from 2 to 4
+5544c59 | author 2023-10-18T21:00:01+02:00 | commit 2023-10-18T21:00:01+02:00 | Add dependabot
+42256f4 | author 2023-10-07T12:43:35+08:00 | commit 2023-10-18T20:58:59+02:00 | Add Winget reference in the readme
+77823d8 | author 2023-10-07T12:42:11+08:00 | commit 2023-10-18T20:58:59+02:00 | Add Winget Releaser workflow
+5036fdb | author 2023-10-04T19:40:06+02:00 | commit 2023-10-04T22:32:19+02:00 | Add OkLab to applicable cli functions
+5630d75 | author 2023-10-04T19:12:10+02:00 | commit 2023-10-04T22:32:19+02:00 | Add OkLab colorspace implementation
+3d7c301 | author 2023-09-16T12:47:17-05:00 | commit 2023-09-26T12:51:21+02:00 | Added hyprpicker as `--color-picker`
+736fdf2 | author 2023-07-13T15:07:40+08:00 | commit 2023-07-23T13:02:42+02:00 | Fix Arch Linux package link in README.md
+30d56ab | author 2023-05-31T09:03:40+02:00 | commit 2023-05-31T09:03:40+02:00 | Update CICD.yml
+c5ddb17 | author 2023-04-27T01:28:57+01:00 | commit 2023-05-25T15:16:51+02:00 | Unhide colorcheck command
+95f9e7d | author 2023-03-01T20:51:13+01:00 | commit 2023-03-01T21:41:19+01:00 | Suggest to use `pastel pick --help` instead of `-h`
+cfd6b6a | author 2023-01-14T15:28:26+01:00 | commit 2023-01-14T15:28:26+01:00 | Update badge
+54f3fea | author 2022-09-30T23:10:57+10:00 | commit 2022-10-03T21:28:31+02:00 | Add colour as an alias for the colour command
+3517f45 | author 2022-09-25T17:28:43+08:00 | commit 2022-09-25T15:49:53+02:00 | Fix typos
+15897c5 | author 2022-08-27T16:44:57-04:00 | commit 2022-09-04T15:02:21+02:00 | Add support for HSV
+95296f9 | author 2022-08-09T15:21:52+02:00 | commit 2022-08-09T15:21:52+02:00 | Update changelog
+a0aa422 | author 2022-08-09T07:47:35+02:00 | commit 2022-08-09T15:20:50+02:00 | Rename from_str to from_mode_str
+7112362 | author 2022-08-03T17:56:01+02:00 | commit 2022-08-09T15:20:50+02:00 | Add Mode::from_str and improve error handling
+c5a5087 | author 2022-07-03T12:17:53+02:00 | commit 2022-08-09T15:20:50+02:00 | Use PASTEL_COLOR_MODE in ansi::Brush::from_environment
+3719824 | author 2022-06-04T14:31:57+02:00 | commit 2022-06-04T18:58:32+02:00 | Add change log for LCh parsing
+21a33d9 | author 2022-06-01T17:33:21+02:00 | commit 2022-06-04T18:58:32+02:00 | Add parse method from Lch format
+ed35893 | author 2022-05-29T22:54:16-07:00 | commit 2022-06-04T14:16:45+02:00 | change labs to lab_values and use clone() instead of copy
+047bcb8 | author 2022-05-28T17:23:54-07:00 | commit 2022-06-04T14:16:45+02:00 | seperate Lab and Color as two vectors to improve performance
+d44a3b6 | author 2022-05-28T17:07:28-07:00 | commit 2022-06-04T14:16:45+02:00 | seperate Lab and Color as two vectors to improve performance
+5c4e6d8 | author 2022-05-28T16:46:27-07:00 | commit 2022-06-04T14:16:45+02:00 | seperate Lab and Color as two vectors to improve performance
+125e68e | author 2022-05-23T19:36:17-07:00 | commit 2022-06-04T14:16:45+02:00 | optimization for eliminating redundant memory operations
+aef26fa | author 2022-05-23T19:33:00-07:00 | commit 2022-06-04T14:16:45+02:00 | optimization for eliminating redundant memory operations
+f453986 | author 2022-05-22T13:57:41-07:00 | commit 2022-06-04T14:16:45+02:00 | optimization for eliminating redundant memory operations
+03f6d5d | author 2022-05-22T13:48:10-07:00 | commit 2022-06-04T14:16:45+02:00 | optimization with redundant memory operations
+47f9ddd | author 2022-05-26T16:34:19+02:00 | commit 2022-05-26T16:34:19+02:00 | Prepare CHANGELOG for 0.9
+64619f4 | author 2022-05-26T16:32:58+02:00 | commit 2022-05-26T16:32:58+02:00 | Doc update
+6fb61b9 | author 2022-05-26T16:29:02+02:00 | commit 2022-05-26T16:29:02+02:00 | Remove codecoverage config
+3181dbe | author 2022-05-26T14:28:57+02:00 | commit 2022-05-26T16:26:52+02:00 | Bump MSRV
+1a10a12 | author 2022-05-26T14:26:17+02:00 | commit 2022-05-26T16:26:52+02:00 | Fix completion installation
+15042a8 | author 2022-05-26T14:15:53+02:00 | commit 2022-05-26T16:26:52+02:00 | Fix clippy suggestions
+78fed21 | author 2022-05-26T14:13:33+02:00 | commit 2022-05-26T16:26:52+02:00 | Update MSRV, version
+6c60bee | author 2022-05-26T14:10:18+02:00 | commit 2022-05-26T16:26:52+02:00 | Update GH workflow
+1c0fd48 | author 2022-05-26T14:06:48+02:00 | commit 2022-05-26T16:26:52+02:00 | Update to clap 3
+a302c9d | author 2022-05-26T13:28:18+02:00 | commit 2022-05-26T13:28:21+02:00 | Update CHANGELOG
+83e946b | author 2022-05-25T20:45:32-07:00 | commit 2022-05-26T13:18:26+02:00 | impl FromStr for Color, improve alpha precision test
+77290b7 | author 2022-05-23T17:48:18-07:00 | commit 2022-05-26T13:18:26+02:00 | add test to insure 3 precision is sufficient
+2027a37 | author 2022-05-15T16:40:15-07:00 | commit 2022-05-26T13:18:26+02:00 | fix comments
+526269a | author 2022-05-15T16:37:16-07:00 | commit 2022-05-26T13:18:26+02:00 | remove const generic
+f04b852 | author 2022-05-15T16:24:13-07:00 | commit 2022-05-26T13:18:26+02:00 | omit trailing zeroes from alpha values
+7975066 | author 2022-05-15T15:45:10-07:00 | commit 2022-05-26T13:18:26+02:00 | fix spacing in color --help
+7cb6305 | author 2022-05-15T15:43:08-07:00 | commit 2022-05-26T13:18:26+02:00 | remove support for `/`, update help for color
+ecd0e21 | author 2022-05-03T15:12:01-07:00 | commit 2022-05-26T13:18:26+02:00 | address review feedback
+7476c7a | author 2022-05-01T13:01:25-07:00 | commit 2022-05-26T13:18:26+02:00 | don't use local format string captures
+d63c7f9 | author 2022-05-01T01:07:26-07:00 | commit 2022-05-26T13:18:26+02:00 | alpha parsing/display support
+5ab4a2b | author 2022-05-01T00:13:25-07:00 | commit 2022-05-26T13:18:26+02:00 | support alpha compositing in draw_rect
+17fd2a9 | author 2022-02-05T10:56:26+05:30 | commit 2022-02-05T07:26:00+01:00 | Update README - AUR to official Arch package
+b3aa949 | author 2022-01-21T13:56:30+09:00 | commit 2022-01-23T12:45:28+01:00 | Replace `lazy_static` with `once_cell`
+bd5b5da | author 2021-12-11T00:33:28+05:30 | commit 2021-12-11T08:38:18+01:00 | Add wcolor as colorpicker tool
+1448ed1 | author 2021-11-10T20:25:46+01:00 | commit 2021-11-10T20:25:46+01:00 | Update changelog
+cf1de16 | author 2021-11-10T20:24:37+01:00 | commit 2021-11-10T20:24:37+01:00 | Add missing single quote
+d8f22e1 | author 2021-11-10T09:25:13+01:00 | commit 2021-11-10T20:21:38+01:00 | Verify that the `gdbus` color-picker can work on the host system
+10737ab | author 2021-10-26T21:28:03+01:00 | commit 2021-11-10T07:59:19+01:00 | Lower colorpickertool `gdbus` precedence
+6aad74b | author 2021-09-20T02:28:51+05:30 | commit 2021-09-20T08:39:43+02:00 | Add scoop install instruction
+ab35a44 | author 2021-09-04T16:32:50+04:30 | commit 2021-09-05T10:06:27+02:00 | Add zenity and yad to colorpicker tools
+e4f66ce | author 2021-08-23T19:01:30+01:00 | commit 2021-08-23T22:06:08+02:00 | fix one more clippy warning
+1b99f08 | author 2021-08-23T09:28:32+01:00 | commit 2021-08-23T22:06:08+02:00 | cargo fmt + clippy
+06a663d | author 2021-08-23T09:19:04+01:00 | commit 2021-08-23T22:06:08+02:00 | Update all dependencies
+3b6181b | author 2021-08-21T10:37:41+01:00 | commit 2021-08-22T15:09:37+02:00 | Add wayaland/gnome color picker support
+008a917 | author 2021-07-08T23:13:23+10:00 | commit 2021-07-25T16:36:16+02:00 | Add support for NO_COLOR environment variable
+230e214 | author 2021-07-09T06:40:33+02:00 | commit 2021-07-09T06:43:09+02:00 | Bump version to v0.8.1
+4bed587 | author 2021-07-05T17:13:18+02:00 | commit 2021-07-05T17:22:17+02:00 | Update architectures
+d5ef10b | author 2021-07-05T17:05:25+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Fix description of Debian package file
+973c955 | author 2021-07-05T16:59:03+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove i686-pc-windows-gnu build due to linking problems
+d38c31f | author 2021-07-05T16:58:19+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove clippy checks
+b1ddb57 | author 2021-07-04T21:56:00+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Full sync with bat
+5aca9e2 | author 2021-07-04T20:02:08+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: fix Cargo.toml parsing
+79cbd07 | author 2021-07-04T19:58:18+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Naming
+239a22a | author 2021-07-04T19:50:17+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Use 'cargo get' to extract crate metadata
+ffb7a85 | author 2021-07-04T19:47:03+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Use fixed OS versions instead of 'latest' ones
+2dea6df | author 2021-07-04T19:45:04+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Make 'Upload build artifacts' more like deploy
+9883867 | author 2021-07-04T19:42:53+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove 16.04 build
+4d801f3 | author 2021-07-04T19:41:26+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove unused variables
+5b6d513 | author 2021-07-04T19:39:56+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove CARGO_USE_CROSS var
+995a2ed | author 2021-07-04T19:37:29+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove unused REF_ variables
+ec61fb7 | author 2021-07-04T19:35:31+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove use-cross when host is target
+f5f3516 | author 2021-07-04T19:33:54+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove debug output
+aad0faf | author 2021-07-04T19:31:37+02:00 | commit 2021-07-05T17:22:17+02:00 | CICD: Remove coverage builds
+a85f873 | author 2021-07-04T19:20:13+02:00 | commit 2021-07-04T19:29:52+02:00 | Fix warning
+00fb2e5 | author 2021-07-04T19:19:56+02:00 | commit 2021-07-04T19:29:52+02:00 | Update dependencies to fix lexical-core build error on newer Rust versions
+17c5ce0 | author 2020-12-29T11:44:23+01:00 | commit 2020-12-29T11:44:23+01:00 | Rename cmyk variables
+faa048c | author 2020-12-29T11:42:02+01:00 | commit 2020-12-29T11:42:06+01:00 | Ignore clippy warning
+8639b17 | author 2020-12-29T11:41:52+01:00 | commit 2020-12-29T11:41:52+01:00 | Do not call mut function on const
+8db7631 | author 2020-12-29T11:41:23+01:00 | commit 2020-12-29T11:41:23+01:00 | Remove identity map
+7116e56 | author 2020-12-29T11:41:08+01:00 | commit 2020-12-29T11:41:08+01:00 | Use matches macro
+7746e89 | author 2020-12-29T11:40:52+01:00 | commit 2020-12-29T11:40:52+01:00 | Bump to Rust 1.43
+a0f5779 | author 2020-12-29T11:31:01+01:00 | commit 2020-12-29T11:31:01+01:00 | Fix MSRV
+3593052 | author 2020-12-29T11:27:15+01:00 | commit 2020-12-29T11:27:15+01:00 | Fix clippy suggestions
+f7fee3d | author 2020-12-29T11:24:28+01:00 | commit 2020-12-29T11:24:28+01:00 | Formatting
+9f0c882 | author 2020-12-29T11:05:08+01:00 | commit 2020-12-29T11:23:55+01:00 | `Display` trait shows more raw version or format
+557b3d5 | author 2020-12-29T10:46:22+01:00 | commit 2020-12-29T11:23:55+01:00 | Removes some useless comments
+c28c7c3 | author 2020-12-29T10:25:59+01:00 | commit 2020-12-29T11:23:55+01:00 | Added `display` for Color
+2398add | author 2020-12-29T09:11:08+01:00 | commit 2020-12-29T11:23:55+01:00 | Reverting `delta_e` changes, to add them in later
+bd036b2 | author 2020-12-29T00:06:03+01:00 | commit 2020-12-29T11:23:55+01:00 | Added traits: from and display to all color struct
+6155920 | author 2020-12-28T09:03:29+01:00 | commit 2020-12-28T09:03:29+01:00 | Add NetBSD instructions, see #132
+97018c2 | author 2020-12-02T08:25:37+05:30 | commit 2020-12-02T06:13:37+01:00 | update readme and changelog
+f62236c | author 2020-11-25T21:47:47+05:30 | commit 2020-12-02T06:13:37+01:00 | changing PR ticket number in changelog.md
+262c6d3 | author 2020-11-25T21:42:21+05:30 | commit 2020-12-02T06:13:37+01:00 | add snap installtion command
+96b82a0 | author 2020-05-25T20:21:40+02:00 | commit 2020-05-25T20:39:33+02:00 | Format code
+46e9d15 | author 2020-05-25T20:21:26+02:00 | commit 2020-05-25T20:39:33+02:00 | Update dependencies
+e259880 | author 2020-05-25T20:21:02+02:00 | commit 2020-05-25T20:39:33+02:00 | Bump version to 0.8.0
+33ad9d4 | author 2020-05-25T20:20:14+02:00 | commit 2020-05-25T20:39:33+02:00 | Add CHANGELOG file
+773d801 | author 2020-05-24T16:36:53-05:00 | commit 2020-05-25T08:56:20+02:00 | Maint/CI ~ make code coverage changes purely informational (no build breaks)
+1d7c48e | author 2020-05-24T16:34:53-05:00 | commit 2020-05-25T08:56:20+02:00 | Maint/CI ~ allow coverage upload failure without build break
+cb4e5fe | author 2020-04-17T14:09:03+03:00 | commit 2020-05-24T19:35:39+02:00 | Close #122 - Add CMYK representation
+a880d8f | author 2020-05-24T18:32:31+02:00 | commit 2020-05-24T19:00:13+02:00 | Remove TravisCI setup
+a45a7f5 | author 2020-05-01T10:57:43-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CICD ~ fix coverage build failures by pinning to known-working nightly toolchain
+267b461 | author 2020-04-28T19:51:38-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CICD ~ update i686-pc-windows-gnu build target to 'stable' (required stable == rust v1.43.0+)
+36ab1b2 | author 2020-04-28T19:50:13-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CICD ~ remove GHA:'Style' job
+c72b75f | author 2020-03-17T22:51:47-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ cleanup/polish GHA:CI (remove unneeded `cargo fmt` gating for windows)
+3ed842a | author 2020-03-17T00:17:53-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ cleanup/polish GHA:CI (remove unused 'features' support)
+8bfee91 | author 2020-03-17T00:05:52-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ cleanup/polish GHA:CI (remove comments & unused vars)
+6ee1214 | author 2020-03-10T20:48:29-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ add CICD code coverage (`grcov` to CodeCov.io)
+8390290 | author 2020-03-10T17:14:15-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ add additional CICD platform targets
+135c66a | author 2020-03-10T16:32:31-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ add debian packaging to GHA:CICD
+98f8157 | author 2020-05-01T11:25:35-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ *allow* `cargo clippy` complaint (float_cmp)
+105d592 | author 2020-03-10T15:38:06-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ *allow* `cargo clippy` complaint (identity_op)
+09b4117 | author 2020-03-09T23:28:35-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ *allow* `cargo clippy` complaint (many_single_char_names)
+30546f9 | author 2020-05-01T11:22:49-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (option_as_ref_deref); * MinSRV to '1.40.0'
+9759767 | author 2020-05-01T11:21:37-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (unused import)
+41dcfbf | author 2020-03-10T15:36:40-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (collapsible_if)
+7aed4b5 | author 2020-03-10T15:29:28-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (useless_format)
+a6b1a17 | author 2020-03-10T15:26:16-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (explicit_counter_loop)
+f222357 | author 2020-03-10T15:24:27-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (trivially_copy_pass_by_ref)
+b3b6887 | author 2020-03-10T15:22:04-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (needless_return)
+2ce33f3 | author 2020-03-10T15:20:58-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (redundant_field_name)
+3a357ba | author 2020-03-10T15:20:12-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (writeln_empty_string)
+d844654 | author 2020-03-10T14:42:27-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (redundant-static-lifetimes)
+413e752 | author 2020-03-09T23:56:21-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (fatal/approx_constant)
+153daa9 | author 2020-03-09T23:47:06-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (or_fun_call)
+e1d3237 | author 2020-03-09T23:37:14-05:00 | commit 2020-05-24T18:27:51+02:00 | refactor/polish ~ fix `cargo clippy` complaint (unreadable_literal)
+58953c5 | author 2020-03-09T23:08:42-05:00 | commit 2020-05-24T18:27:51+02:00 | Maint/CI ~ add GitHub-Actions CI (aka GHA)
+205c6bd | author 2020-03-16T07:52:36+01:00 | commit 2020-03-16T07:52:36+01:00 | Remove .github folder
+0d17293 | author 2020-03-15T11:32:34+01:00 | commit 2020-03-15T11:32:34+01:00 | Update links
+e14068b | author 2020-03-03T07:57:46+01:00 | commit 2020-03-15T11:32:23+01:00 | Bump version
+85266df | author 2020-03-09T20:53:37+01:00 | commit 2020-03-09T21:07:40+01:00 | Use -gnu for windows
+ff13e75 | author 2020-02-22T22:44:30+01:00 | commit 2020-03-09T21:07:40+01:00 | Re-enable Windows build
+c3cf91d | author 2020-03-03T07:55:43+01:00 | commit 2020-03-03T07:55:43+01:00 | Fix help text
+729c29f | author 2020-03-02T22:22:24-08:00 | commit 2020-03-03T07:55:11+01:00 | Make cli.rs use option ansi-(8|24)-bit-escapecode
+b4f7c2c | author 2020-02-25T21:31:31+01:00 | commit 2020-02-25T21:31:31+01:00 | Update reference in README
+87f94f6 | author 2020-02-25T21:19:51+01:00 | commit 2020-02-25T21:19:51+01:00 | Bump version
+3a2b9d2 | author 2020-02-25T21:19:27+01:00 | commit 2020-02-25T21:19:27+01:00 | cargo fmt
+4c89340 | author 2020-02-25T21:02:16+01:00 | commit 2020-02-25T21:02:16+01:00 | Update dependencies
+bb3d2ab | author 2020-02-25T20:39:10+01:00 | commit 2020-02-25T20:55:59+01:00 | Add new escaped ANSI formats, closes #113
+4807607 | author 2020-02-22T22:22:14+01:00 | commit 2020-02-22T22:43:41+01:00 | Temporarily disable Windows build
+db6022b | author 2020-02-22T22:11:56+01:00 | commit 2020-02-22T22:43:41+01:00 | Add test from CSS spec
+b38cda9 | author 2020-02-22T22:00:46+01:00 | commit 2020-02-22T22:43:41+01:00 | Add simple benchmark for parse_color
+f436583 | author 2020-02-22T22:00:28+01:00 | commit 2020-02-22T22:43:41+01:00 | Move parser to pastel library
+2270361 | author 2020-02-22T21:32:03+01:00 | commit 2020-02-22T22:43:41+01:00 | Add missing tests
+04b2766 | author 2019-10-22T22:01:37-04:00 | commit 2020-02-22T22:43:41+01:00 | Add combinator parsing to parser.rs
+282f462 | author 2019-11-12T22:48:15+01:00 | commit 2019-11-12T22:48:15+01:00 | Minor change
+d71e46b | author 2019-11-12T21:03:45+00:00 | commit 2019-11-12T21:03:45+00:00 | Add documentation on building using path
+4ec6719 | author 2019-10-13T22:48:45+02:00 | commit 2019-10-13T23:03:53+02:00 | Bump min. required Rust version to 1.35
+783baa3 | author 2019-10-06T19:51:51-03:00 | commit 2019-10-13T23:03:53+02:00 | Add multiple color stops for gradients
+04c5358 | author 2019-10-02T19:57:40+02:00 | commit 2019-10-08T23:43:29+02:00 | Add support for RGB space-separated syntax
+aeaf47a | author 2019-10-02T19:22:48+02:00 | commit 2019-10-08T23:43:29+02:00 | Add support for gray percent syntax
+8e4394f | author 2019-10-02T12:52:46+02:00 | commit 2019-10-08T23:43:29+02:00 | Add support for other angle units in HSL
+c072413 | author 2019-10-02T12:07:31+02:00 | commit 2019-10-08T23:43:29+02:00 | Add support for RGB percent syntax
+5785bd3 | author 2019-10-08T18:27:59+02:00 | commit 2019-10-08T18:27:59+02:00 | Add sponsor button as an experiment :-)
+098399d | author 2019-10-07T10:28:01+02:00 | commit 2019-10-08T15:11:03+02:00 | make color picker tools available at build time so that we don't have to repeat them in cli
+082b798 | author 2019-10-05T15:55:36+02:00 | commit 2019-10-08T15:11:03+02:00 | add option to force the use of a specified colorpicker
+57bea78 | author 2019-09-01T07:07:30-05:00 | commit 2019-10-08T08:26:46+02:00 | fix ~ avoid panic if running on early windows without ANSI escape console support
+b366456 | author 2019-10-07T19:31:54+02:00 | commit 2019-10-07T22:44:57+02:00 | Remove duplicated brush_stderr
+66ceb71 | author 2019-10-07T19:27:09+02:00 | commit 2019-10-07T22:44:57+02:00 | Lock stderr only once
+101b350 | author 2019-09-08T18:31:00-05:00 | commit 2019-10-07T22:44:57+02:00 | refactor distinct sub-command into externally usable function, `distinct_colors()`
+40cead2 | author 2019-10-02T11:44:16+02:00 | commit 2019-10-02T12:31:35+02:00 | Add new tests for CIELab parsing
+74d905d | author 2019-10-01T21:37:27+02:00 | commit 2019-10-02T12:31:35+02:00 | Add input support for CIELAB (#3)
+2c53d05 | author 2019-09-26T10:57:56+01:00 | commit 2019-09-28T10:37:29+02:00 | Mention Nix package in README
+4a140e8 | author 2019-09-25T10:09:28+01:00 | commit 2019-09-25T18:15:56+02:00 | Add force-color flag
+bbde4fd | author 2019-09-22T23:01:43+02:00 | commit 2019-09-22T23:01:43+02:00 | Disable 8bit output
+eaf8b01 | author 2019-09-22T22:37:42+02:00 | commit 2019-09-22T22:37:42+02:00 | Bump version
+6e97406 | author 2019-09-22T22:37:06+02:00 | commit 2019-09-22T22:37:06+02:00 | Switch to 8bit mode
+8919798 | author 2019-09-22T22:17:00+02:00 | commit 2019-09-22T22:35:07+02:00 | Remove unit test with precise floating point values
+78a7826 | author 2019-09-22T21:59:15+02:00 | commit 2019-09-22T22:35:07+02:00 | Add builds for i686, arm, aarch64
+8e72903 | author 2019-09-19T21:50:21+02:00 | commit 2019-09-19T21:50:21+02:00 | Re-apply changes from #81 that got lost in a merge of another PR
+5811ce4 | author 2019-09-19T21:33:39+02:00 | commit 2019-09-19T21:33:39+02:00 | Bump version
+1ae6631 | author 2019-09-19T21:30:59+02:00 | commit 2019-09-19T21:30:59+02:00 | Bump version, update dependencies
+df58d83 | author 2019-09-16T19:15:56+02:00 | commit 2019-09-16T19:15:56+02:00 | Add Homebrew install instructions, see #70
+ff3991c | author 2019-09-08T21:27:38+02:00 | commit 2019-09-15T23:02:43+02:00 | fixed colors do not contribute to the simulated annealing score
+1950e4f | author 2019-09-02T22:36:39+02:00 | commit 2019-09-15T23:02:43+02:00 | add a bit of tests for distinct
+f013d7a | author 2019-09-02T18:32:43+02:00 | commit 2019-09-15T23:02:43+02:00 | upgrade generate_with to trait method
+3c9056a | author 2019-09-02T18:21:51+02:00 | commit 2019-09-15T23:02:43+02:00 | fix distinct when (n-1) colors have to be generated
+9bdd6e8 | author 2019-09-02T12:09:25+02:00 | commit 2019-09-15T23:02:43+02:00 | add the rng as an attribute of simulated annealing
+9e1a996 | author 2019-09-02T12:01:17+02:00 | commit 2019-09-15T23:02:43+02:00 | add support for fixed colors in distinct
+987191e | author 2019-09-08T22:58:52+02:00 | commit 2019-09-08T22:58:52+02:00 | Add 'count' argument for 'pick', closes #90
+bc0ec98 | author 2019-09-08T22:31:46+02:00 | commit 2019-09-08T22:31:46+02:00 | Set sort-order and count to 'required'
+4149a96 | author 2019-09-08T17:10:30+02:00 | commit 2019-09-08T19:15:50+02:00 | Add distance matrix debug output
+72f2ab3 | author 2019-09-04T20:24:53+02:00 | commit 2019-09-04T20:24:53+02:00 | Run cargo fmt
+bac4391 | author 2019-09-03T22:38:59-05:00 | commit 2019-09-04T20:06:01+02:00 | fixup! refactor ~ pre-build Output for subcommands
+728c95f | author 2019-09-03T22:38:00-05:00 | commit 2019-09-04T20:06:01+02:00 | refactor ~ move `use ...::Output` to commands prelude
+39c04d7 | author 2019-09-02T23:07:59-05:00 | commit 2019-09-04T20:06:01+02:00 | refactor ~ pre-build Output for subcommands
+fcb6526 | author 2019-08-29T20:34:51-05:00 | commit 2019-09-04T20:06:01+02:00 | change ~ use Output structure in place of global `atomics` for vertical tracking
+2e66a79 | author 2019-08-28T15:03:14-05:00 | commit 2019-09-04T20:06:01+02:00 | change ~ add vertical padding between printed swatches
+8757ccc | author 2019-08-27T23:35:45-05:00 | commit 2019-09-04T20:06:01+02:00 | change ~ remove vertical padding between color swatches
+2389524 | author 2019-08-26T21:34:12-05:00 | commit 2019-09-04T20:06:01+02:00 | change swatch and checkerboard sizes to avoid vertical color bleed
+7e0456c | author 2019-09-01T22:10:23+02:00 | commit 2019-09-01T22:10:23+02:00 | Run 'cargo fmt'
+aebdd89 | author 2019-09-01T21:38:17+02:00 | commit 2019-09-01T21:38:26+02:00 | Add hidden option to print D_min after annealing, see #67
+1b401d9 | author 2019-09-01T15:21:37-04:00 | commit 2019-09-01T21:33:11+02:00 | Typo
+fa33fc2 | author 2019-09-01T15:15:09-04:00 | commit 2019-09-01T21:33:11+02:00 | Broke out colorblindness calculation to library function; made documentation better; changed abbrviations for colorblindness types
+9a12771 | author 2019-09-01T14:37:59-04:00 | commit 2019-09-01T21:33:11+02:00 | Changed colorblindness example usage to take in 3 distinct colors as opposed to a single random color
+a124dd6 | author 2019-08-29T18:14:41-04:00 | commit 2019-09-01T21:33:11+02:00 | Implemented simulation of colorblindness
+9995f8b | author 2019-08-29T18:14:24-04:00 | commit 2019-09-01T21:33:11+02:00 | Implemented LMS color space conversion
+8e7e660 | author 2019-08-30T17:17:38-04:00 | commit 2019-09-01T20:47:59+02:00 | Add macOS built-in color picker capability
+5c8fc9e | author 2019-09-01T11:40:11+02:00 | commit 2019-09-01T16:00:16+02:00 | fix closest dist calculation for changed point
+3661293 | author 2019-08-30T14:40:22+02:00 | commit 2019-09-01T16:00:16+02:00 | there's no need to recursively update distances after the first time
+9f55be6 | author 2019-08-30T12:34:27+02:00 | commit 2019-09-01T16:00:16+02:00 | optimize rearrange_sequence
+b0d0272 | author 2019-08-30T10:11:22+02:00 | commit 2019-09-01T16:00:16+02:00 | add a bit of comments to explain the simulated annealing optimization
+4bdbc2e | author 2019-08-29T15:47:40+02:00 | commit 2019-09-01T16:00:16+02:00 | cache key in rearrange_colors because it's expensive
+9c5d8ee | author 2019-08-29T15:41:28+02:00 | commit 2019-09-01T16:00:16+02:00 | speedup distinct
+4305363 | author 2019-09-01T12:11:12+02:00 | commit 2019-09-01T12:11:12+02:00 | Make sure that mixing with gray colors preserves the hue, closes #76
+e06e684 | author 2019-08-31T14:09:11+12:00 | commit 2019-09-01T09:10:51+02:00 | Specify that the working RGB colourspace is "sRGB".
+fdfaf9c | author 2019-08-29T13:55:04+02:00 | commit 2019-09-01T08:30:24+02:00 | show color name if any
+944653f | author 2019-08-29T13:54:10+02:00 | commit 2019-09-01T08:30:24+02:00 | remove useless map
+0db8ba1 | author 2019-08-29T21:35:31+02:00 | commit 2019-08-29T21:35:31+02:00 | Add 'pastel set' subcommand, closes #43
+21d0318 | author 2019-08-29T20:51:06+02:00 | commit 2019-08-29T20:51:06+02:00 | Move numeric range to the argument help text, closes #74
+012529a | author 2019-08-29T19:00:08+05:00 | commit 2019-08-29T19:49:30+02:00 | Add KColorChooser as supported tool
+a11b8c9 | author 2019-08-29T08:42:38-04:00 | commit 2019-08-29T18:33:53+02:00 | Add "than"
+31dc18f | author 2019-08-29T08:41:52-04:00 | commit 2019-08-29T18:33:53+02:00 | Upcase
+ff56bb8 | author 2019-08-29T07:36:37+02:00 | commit 2019-08-29T07:36:37+02:00 | Bump version

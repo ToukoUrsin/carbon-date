@@ -1,0 +1,300 @@
+b282bc0 | author 2026-12-15T08:25:49+01:00 | commit 2026-12-15T08:25:49+01:00 | [pre-commit.ci] pre-commit autoupdate (#865)
+0f8e206 | author 2026-12-14T23:01:31+01:00 | commit 2026-12-14T23:01:31+01:00 | build(deps): bump astral-sh/setup-uv (#864)
+7e2c065 | author 2026-12-13T11:52:20+01:00 | commit 2026-12-13T11:52:20+01:00 | Merge pull request #861 from luxiaoyu070/docs/eggsample-pluggy-1
+23f9101 | author 2026-12-13T16:53:02+08:00 | commit 2026-12-13T16:53:02+08:00 | Add documentation news fragment for #861
+ac3140b | author 2026-12-13T16:49:57+08:00 | commit 2026-12-13T16:49:57+08:00 | Use pluggy 1.x in the eggsample tutorial and release policy example
+463c151 | author 2026-12-10T13:19:26-03:00 | commit 2026-12-10T16:19:26+00:00 | Fix typos in test docstring and comment (#856)
+2812c0c | author 2026-12-06T16:39:00-05:00 | commit 2026-12-06T16:39:00-05:00 | Merge pull request #853 from pytest-dev/dependabot/github_actions/github-actions-ab053d56de
+38e558f | author 2026-11-30T23:41:33+01:00 | commit 2026-11-30T23:41:33+01:00 | [pre-commit.ci] pre-commit autoupdate (#854)
+609864b | author 2026-11-30T16:43:03+00:00 | commit 2026-11-30T16:43:03+00:00 | build(deps): bump astral-sh/setup-uv
+baa68a2 | author 2026-11-25T14:33:12-05:00 | commit 2026-11-25T14:33:12-05:00 | Merge pull request #844 from arieleven/fix/staticmethod-self-cls-param
+a0e4747 | author 2026-11-24T07:16:12+01:00 | commit 2026-11-24T07:16:12+01:00 | [pre-commit.ci] pre-commit autoupdate (#848)
+9d42e9d | author 2026-11-23T08:04:45+02:00 | commit 2026-11-23T08:04:45+02:00 | Exclude the never-called staticmethod spec stubs from coverage
+ae49d27 | author 2026-11-22T08:06:21+02:00 | commit 2026-11-22T08:06:21+02:00 | Detect a staticmethod hookspec on an instance namespace too
+be9d471 | author 2026-11-21T08:19:53+02:00 | commit 2026-11-21T08:19:53+02:00 | Add changelog entry for #844
+773d828 | author 2026-11-21T08:19:19+02:00 | commit 2026-11-21T08:19:19+02:00 | Keep a staticmethod's first parameter when it is named cls
+93de545 | author 2026-11-19T02:36:55-05:00 | commit 2026-11-19T02:36:55-05:00 | Merge pull request #772 from ekanshul/fix-762-unregister-asserts
+cd05478 | author 2026-11-17T03:59:04+01:00 | commit 2026-11-17T03:59:04+01:00 | [pre-commit.ci] pre-commit autoupdate (#841)
+4d504d8 | author 2026-11-16T18:39:44+01:00 | commit 2026-11-16T18:39:44+01:00 | build(deps): bump astral-sh/setup-uv (#828)
+46a8072 | author 2026-11-15T04:39:13-05:00 | commit 2026-11-15T04:39:13-05:00 | Merge pull request #837 from pytest-dev/claude/project-thread-7hd6bx
+4220422 | author 2026-11-15T09:12:31+00:00 | commit 2026-11-15T09:12:31+00:00 | Make Chronographer honour the 'skip news' label
+9585e23 | author 2026-11-15T03:34:16-05:00 | commit 2026-11-15T03:34:16-05:00 | Merge pull request #836 from pytest-dev/readme-discord-badge
+3388132 | author 2026-11-15T07:41:31+01:00 | commit 2026-11-15T07:41:31+01:00 | README: replace Gitter badge with pytest-dev Discord badge
+9d5cfaf | author 2026-11-09T23:47:50+01:00 | commit 2026-11-09T23:47:50+01:00 | [pre-commit.ci] pre-commit autoupdate (#829)
+30b8ae2 | author 2026-11-03T21:24:42+01:00 | commit 2026-11-03T21:24:42+01:00 | build(deps): bump the github-actions group with 5 updates (#826)
+5b523e3 | author 2026-11-03T21:12:33+01:00 | commit 2026-11-03T21:12:33+01:00 | build(deps): bump astral-sh/setup-uv from 10.2.0 to 10.3.2 (#819)
+83ecca4 | author 2026-11-03T21:10:45+01:00 | commit 2026-11-03T21:10:45+01:00 | Group dependabot updates for github actions and the uv lockfile (#823)
+6f948fe | author 2026-11-03T00:12:23+01:00 | commit 2026-11-03T00:12:23+01:00 | [pre-commit.ci] pre-commit autoupdate (#824)
+3fc9e56 | author 2026-10-27T06:45:01+01:00 | commit 2026-10-27T06:45:01+01:00 | [pre-commit.ci] pre-commit autoupdate (#813)
+ba2eaa2 | author 2026-10-25T12:05:36+01:00 | commit 2026-10-25T12:05:36+01:00 | build(deps): bump virtualenv from 21.7.13 to 21.14.13 (#812)
+49c0736 | author 2026-10-21T01:48:57-04:00 | commit 2026-10-21T01:48:57-04:00 | Merge pull request #809 from SIBTAIN-ASAD/fix-entrypoint-declined-distributions
+4d6b10d | author 2026-10-21T08:02:31+05:00 | commit 2026-10-21T08:02:31+05:00 | Fix declined entry point distribution tracking
+0224f79 | author 2026-10-20T08:04:31+02:00 | commit 2026-10-20T08:04:31+02:00 | [pre-commit.ci] pre-commit autoupdate (#802)
+20950ae | author 2026-10-18T08:42:29-04:00 | commit 2026-10-18T08:42:29-04:00 | Merge pull request #799 from RonnyPfannschmidt/fix-792-tracing-robust
+d57da14 | author 2026-10-17T09:06:34+02:00 | commit 2026-10-17T09:06:34+02:00 | Keep hook tracing from crashing on impostor values (#792)
+09fabb1 | author 2026-10-17T02:08:48-04:00 | commit 2026-10-17T02:08:48-04:00 | Merge pull request #767 from pytest-dev/claude/project-thread-p5dhgd
+50585e0 | author 2026-10-17T06:03:48+00:00 | commit 2026-10-17T06:03:58+00:00 | Drop entry-point distribution info when unregistering a plugin
+78e3f45 | author 2026-10-15T15:49:27+03:00 | commit 2026-10-15T15:49:27+03:00 | Merge pull request #788 from bluetech/release-1.7.0
+4c7f636 | author 2026-10-14T17:35:16+03:00 | commit 2026-10-14T17:53:56+03:00 | Preparing release 1.7.0
+21c7e16 | author 2026-10-14T17:49:09+03:00 | commit 2026-10-14T17:49:09+03:00 | Merge pull request #787 from pytest-dev/rm-outdated-doc
+628959b | author 2026-10-14T17:45:17+03:00 | commit 2026-10-14T17:46:38+03:00 | docs: remove outdated hookimpl default args paragraph
+2edab5e | author 2026-10-14T17:16:16+03:00 | commit 2026-10-14T17:16:16+03:00 | Merge pull request #752 from bluetech/register-none-allow
+6995073 | author 2026-10-13T00:25:47-04:00 | commit 2026-10-13T00:25:47-04:00 | Merge pull request #776 from RonnyPfannschmidt/fix/uv-lock-pytest-downgrade
+50c1ac9 | author 2026-10-13T05:56:43+02:00 | commit 2026-10-13T05:56:43+02:00 | [pre-commit.ci] pre-commit autoupdate (#781)
+6a7e84e | author 2026-10-12T22:08:57+02:00 | commit 2026-10-12T22:08:57+02:00 | Add changelog fragment for #776
+d22cfb5 | author 2026-10-11T10:57:16+02:00 | commit 2026-10-11T11:01:28+02:00 | Drop tox from the dev dependency group
+74cbfa2 | author 2026-10-11T10:33:20+02:00 | commit 2026-10-11T10:33:20+02:00 | Relock pytest and tox that dependabot downgraded
+87f130a | author 2026-10-10T05:10:51-04:00 | commit 2026-10-10T05:10:51-04:00 | Merge pull request #755 from harbinresearcher/codex/entrypoint-plugin-presence
+8051a4d | author 2026-10-09T17:38:42+00:00 | commit 2026-10-09T17:38:42+00:00 | Raise TypeError/ValueError from unregister() instead of assert
+8242055 | author 2026-10-09T08:22:10-04:00 | commit 2026-10-09T08:22:10-04:00 | Merge pull request #759 from pytest-dev/claude/project-thread-yz2zw2
+1729627 | author 2026-10-09T07:17:25-04:00 | commit 2026-10-09T07:17:25-04:00 | Merge pull request #729 from RonnyPfannschmidt/trace-value-heuristic
+742393e | author 2026-10-09T10:52:12+02:00 | commit 2026-10-09T10:52:12+02:00 | Treat every line break in a traced value as one
+00ae36a | author 2026-10-09T10:51:42+02:00 | commit 2026-10-09T10:51:42+02:00 | Show the member name of a traced StrEnum
+6a05326 | author 2026-10-09T10:51:22+02:00 | commit 2026-10-09T10:51:27+02:00 | Address review: indent blocks, trim changelog and docs
+b7ee918 | author 2026-10-08T09:19:29+00:00 | commit 2026-10-08T09:19:29+00:00 | Cover the falsy plugin's __len__ in its test
+44474dd | author 2026-10-08T09:16:44+00:00 | commit 2026-10-08T09:16:44+00:00 | Fully unregister falsy plugin objects
+0b7e46a | author 2026-10-08T09:13:38+00:00 | commit 2026-10-08T09:13:38+00:00 | Exercise the hookimpls in the mismatch test
+193477b | author 2026-10-08T09:11:00+00:00 | commit 2026-10-08T09:11:00+00:00 | Add changelog fragment
+ccae6b9 | author 2026-10-08T09:09:03+00:00 | commit 2026-10-08T09:09:03+00:00 | Raise ValueError when unregister's plugin and name disagree
+86670ff | author 2026-10-08T04:36:11-04:00 | commit 2026-10-08T04:36:11-04:00 | Merge pull request #758 from pytest-dev/claude/pluggy-757-htvrjz
+b3deb01 | author 2026-10-08T08:14:57+00:00 | commit 2026-10-08T08:14:57+00:00 | Restore project URLs in package metadata
+78a1d52 | author 2026-10-08T00:11:51-04:00 | commit 2026-10-08T00:11:51-04:00 | Merge pull request #756 from pytest-dev/dependabot/uv/virtualenv-21.7.13
+6f8fa68 | author 2026-10-08T02:48:00+00:00 | commit 2026-10-08T02:48:00+00:00 | build(deps): bump virtualenv from 21.3.0 to 21.7.13
+e3e34d8 | author 2026-10-07T17:14:35+08:00 | commit 2026-10-07T17:14:35+08:00 | test: verify plugin truthiness preconditions before entrypoint rescan
+073b406 | author 2026-10-07T17:10:52+08:00 | commit 2026-10-07T17:10:52+08:00 | docs: number entrypoint presence changelog for PR 755
+e108fa4 | author 2026-10-07T17:09:59+08:00 | commit 2026-10-07T17:09:59+08:00 | fix: skip registered entrypoint plugins without checking truthiness
+60b1525 | author 2026-10-06T07:12:30+02:00 | commit 2026-10-06T07:12:30+02:00 | [pre-commit.ci] pre-commit autoupdate (#754)
+1ca1d52 | author 2026-10-05T04:56:01-04:00 | commit 2026-10-05T04:56:01-04:00 | Merge pull request #753 from pytest-dev/claude/project-thread-4jy69u
+f974b13 | author 2026-10-05T08:37:35+00:00 | commit 2026-10-05T08:37:35+00:00 | Add stable .git_archival.txt for setuptools-scm
+7aa82ed | author 2026-09-30T19:01:45+03:00 | commit 2026-09-30T19:01:45+03:00 | Merge pull request #751 from bluetech/restore-manager-distfacade
+2e37743 | author 2026-09-30T16:13:31+03:00 | commit 2026-09-30T16:14:24+03:00 | manager: ignore `register(None)` instead of raising `TypeError`
+755339b | author 2026-09-30T15:54:49+03:00 | commit 2026-09-30T15:57:23+03:00 | Restore `pluggy._manager.DistFacade` - used by conda
+012fd24 | author 2026-09-29T09:13:06+02:00 | commit 2026-09-29T09:13:06+02:00 | [pre-commit.ci] pre-commit autoupdate (#746)
+6162b33 | author 2026-09-28T13:42:58-04:00 | commit 2026-09-28T13:42:58-04:00 | Merge pull request #745 from pytest-dev/dependabot/github_actions/astral-sh/setup-uv-10.2.0
+ace3fc0 | author 2026-09-28T19:38:20+02:00 | commit 2026-09-28T19:38:20+02:00 | build(deps): bump codecov/codecov-action from 7.1.0 to 7.1.1 (#744)
+3063ba3 | author 2026-09-28T16:43:10+00:00 | commit 2026-09-28T16:43:10+00:00 | build(deps): bump astral-sh/setup-uv from 10.1.0 to 10.2.0
+6abdcf6 | author 2026-09-27T17:10:02+08:00 | commit 2026-09-27T12:10:02+03:00 | Merge pull request #743 from feiiiiii5/fix-warn-defaulted-args
+54fb4dd | author 2026-09-25T09:16:08+02:00 | commit 2026-09-25T09:16:08+02:00 | Merge pull request #738 from bluetech/default-precedence
+f2c8133 | author 2026-09-25T07:45:06+02:00 | commit 2026-09-25T07:45:06+02:00 | Merge branch 'main' into default-precedence
+f51e3a7 | author 2026-09-25T06:58:38+02:00 | commit 2026-09-25T06:58:38+02:00 | Merge pull request #741 from RonnyPfannschmidt/register-two-pass
+a4df832 | author 2026-09-23T18:45:33+02:00 | commit 2026-09-24T19:43:45+02:00 | Verify hookimpls whose spec appears during historic replay
+629246a | author 2026-09-23T18:38:13+02:00 | commit 2026-09-24T19:43:45+02:00 | Validate all hookimpls before registering a plugin
+2143bb6 | author 2026-09-12T22:46:07+02:00 | commit 2026-09-24T18:15:42+02:00 | Cover the repr guards added for traced values
+7741ed9 | author 2026-09-12T22:40:56+02:00 | commit 2026-09-24T18:15:42+02:00 | Add changelog fragment for the traced value rendering
+d5220f7 | author 2026-09-12T22:40:30+02:00 | commit 2026-09-24T18:15:42+02:00 | Add detail to traced values where str() is ambiguous
+f91048b | author 2026-09-24T13:46:07+02:00 | commit 2026-09-24T13:46:07+02:00 | Merge pull request #703 from RonnyPfannschmidt/refactor/split-hook-modules
+17d4ee9 | author 2026-07-22T12:24:41+02:00 | commit 2026-09-24T12:49:08+02:00 | chore(structure): split hook modules into role-specific files
+d70fe18 | author 2026-09-24T12:39:59+02:00 | commit 2026-09-24T12:39:59+02:00 | Merge pull request #728 from RonnyPfannschmidt/fix/tracing-safe-repr
+c5e0e4a | author 2026-09-12T22:50:44+02:00 | commit 2026-09-24T12:26:33+02:00 | Drop an unused repr from a tracing test double
+0022c46 | author 2026-09-12T22:45:23+02:00 | commit 2026-09-24T12:26:33+02:00 | Cover the unpresentable object paths in tracing
+f75132c | author 2026-09-12T21:36:39+02:00 | commit 2026-09-24T12:12:13+02:00 | Keep trace output str-based
+1b23f2e | author 2026-09-12T21:27:47+02:00 | commit 2026-09-24T12:12:13+02:00 | Make hook tracing defensive about repr and surrogates
+080b7d3 | author 2026-09-23T18:12:23+03:00 | commit 2026-09-23T18:12:23+03:00 | Merge pull request #731 from Pitchfork-and-Torch/cook/reject-register-none
+d743752 | author 2026-09-18T02:20:55+00:00 | commit 2026-09-23T17:11:56+03:00 | Reject PluginManager.register(None)
+51ec448 | author 2026-09-22T22:57:06+03:00 | commit 2026-09-23T16:54:33+03:00 | Change precedence of hook call value, hookspec default, hookimpl default
+59bab5b | author 2026-09-23T16:24:55+03:00 | commit 2026-09-23T16:25:27+03:00 | hooks: improve docstring for HookImpl.kwargnames
+8df74a1 | author 2026-09-22T23:07:42+03:00 | commit 2026-09-22T23:12:32+03:00 | docs: add missing versionadded for hookspec argument defaults
+09868be | author 2026-09-22T22:37:24+03:00 | commit 2026-09-22T22:37:24+03:00 | benchmark: increase test_hook_and_wrappers_speed rounds
+87e4520 | author 2026-09-22T12:18:43+03:00 | commit 2026-09-22T12:18:43+03:00 | Merge pull request #732 from bluetech/hookspec-defaults
+6e836fd | author 2026-09-22T11:52:18+03:00 | commit 2026-09-22T11:52:18+03:00 | Merge pull request #715 from davidpavlovschi/fix/docs-nitpick-type-checking-annotations
+2ff7ef3 | author 2026-09-22T11:47:21+03:00 | commit 2026-09-22T11:47:21+03:00 | Merge pull request #737 from pytest-dev/pre-commit-ci-update-config
+83bae4d | author 2026-09-21T21:28:57+00:00 | commit 2026-09-21T21:28:57+00:00 | [pre-commit.ci] pre-commit autoupdate
+ab46a2a | author 2026-09-21T21:58:28+02:00 | commit 2026-09-21T21:58:28+02:00 | build(deps): bump codecov/codecov-action from 7.0.0 to 7.1.0 (#735)
+5a54fe6 | author 2026-09-21T21:58:15+02:00 | commit 2026-09-21T21:58:15+02:00 | build(deps): bump astral-sh/setup-uv from 10.0.1 to 10.1.0 (#736)
+a031c1c | author 2026-09-16T15:55:46+03:00 | commit 2026-09-19T14:01:47+03:00 | Allow hookspecs to declare default values for arguments
+9836e54 | author 2026-09-18T14:21:19+03:00 | commit 2026-09-18T14:21:19+03:00 | Merge pull request #695 from CodingFeng101/codex/subset-specname
+3d5417a | author 2026-06-30T17:43:27+08:00 | commit 2026-09-18T14:17:26+03:00 | Fix `subset_hook_caller` getting confused by `specname`
+2e916c2 | author 2026-09-17T21:55:56+03:00 | commit 2026-09-17T21:55:56+03:00 | Merge pull request #720 from pytest-dev/dependabot/github_actions/hynek/build-and-inspect-python-package-3.0.1
+0a49741 | author 2026-09-14T23:53:26+02:00 | commit 2026-09-14T23:53:26+02:00 | [pre-commit.ci] pre-commit autoupdate (#730)
+0744fd9 | author 2026-09-12T23:22:22+02:00 | commit 2026-09-12T23:22:22+02:00 | Merge pull request #727 from dylanpulver/fix/missing-arg-warning-stacklevel
+e1fe133 | author 2026-09-12T23:21:05+02:00 | commit 2026-09-12T23:21:05+02:00 | Merge pull request #446 from wahuneke/multi-impl-testing
+bc9bcac | author 2026-09-12T20:50:57+02:00 | commit 2026-09-12T20:50:57+02:00 | Merge pull request #701 from RonnyPfannschmidt/getattr-static-hook-discovery
+aa6e1f4 | author 2026-09-12T20:40:44+02:00 | commit 2026-09-12T20:40:44+02:00 | Do not bind callables stored on the plugin instance
+21186ba | author 2026-09-12T16:29:45+02:00 | commit 2026-09-12T16:29:45+02:00 | lint: adapt tests to newer ruff after rebase onto main
+679a27e | author 2026-07-21T10:31:29+02:00 | commit 2026-09-12T16:28:50+02:00 | Add changelog fragment for getattr_static hook discovery
+c1c39fe | author 2026-07-21T10:26:43+02:00 | commit 2026-09-12T16:28:50+02:00 | Discover hooks via inspect.getattr_static instead of getattr
+09676ee | author 2026-07-21T09:59:09+02:00 | commit 2026-09-12T16:28:42+02:00 | Address review: soften AttributeError comments and add descriptor test
+b2e3e23 | author 2024-10-24T17:44:31-04:00 | commit 2026-09-12T16:28:42+02:00 | Return None instead of falling back to getattr(type(plugin))
+c2899cc | author 2024-10-03T10:49:43-04:00 | commit 2026-09-12T16:28:42+02:00 | swap _attr_is_property arg Any type to object type
+4503678 | author 2024-10-01T13:41:35-07:00 | commit 2026-09-12T16:28:42+02:00 | explicitly test that properties are ignored on both classes and instances
+b2d1c4c | author 2024-10-01T13:17:55-07:00 | commit 2026-09-12T16:28:42+02:00 | remove pydantic-specific logic and support hookspecs too
+6dcbcbc | author 2024-09-26T23:01:53-07:00 | commit 2026-09-12T16:28:33+02:00 | Add exception handler to deal with proxy object attrs as well
+cbf58d5 | author 2024-09-26T20:39:13-07:00 | commit 2026-09-12T16:28:33+02:00 | Avoid triggering property methods when inspecting plugin attribute signatures
+0eaa530 | author 2026-09-09T00:03:37+02:00 | commit 2026-09-09T00:03:37+02:00 | Add changelog fragment for #727
+0f2614d | author 2026-09-09T00:03:09+02:00 | commit 2026-09-09T00:03:09+02:00 | Point the missing-argument warning at the code making the hook call
+6a7f896 | author 2026-09-08T11:18:11+02:00 | commit 2026-09-08T11:18:11+02:00 | [pre-commit.ci] pre-commit autoupdate (#726)
+4821148 | author 2026-09-01T06:24:49+02:00 | commit 2026-09-01T06:24:49+02:00 | [pre-commit.ci] pre-commit autoupdate (#725)
+3b6d46d | author 2026-08-25T11:57:18+02:00 | commit 2026-08-25T11:57:18+02:00 | [pre-commit.ci] pre-commit autoupdate (#724)
+2382cf3 | author 2026-08-24T18:56:36+02:00 | commit 2026-08-24T18:56:36+02:00 | build(deps): bump astral-sh/setup-uv from 9.0.0 to 10.0.1 (#723)
+e382e72 | author 2026-08-18T06:51:47+02:00 | commit 2026-08-18T06:51:47+02:00 | [pre-commit.ci] pre-commit autoupdate (#722)
+d23f110 | author 2026-08-12T13:12:12+02:00 | commit 2026-08-12T13:12:12+02:00 | Merge pull request #721 from RonnyPfannschmidt/fix/ruff-b018-dunder-getattr-test
+095da32 | author 2026-08-12T13:07:22+02:00 | commit 2026-08-12T13:07:22+02:00 | lint: silence B018 in test_dunder_getattr_missing_raises
+de34583 | author 2026-08-12T10:24:39+02:00 | commit 2026-08-12T10:24:39+02:00 | Merge pull request #718 from darrenhuai/test/cover-version-getattr-and-remove-plugin
+09baae8 | author 2026-08-12T08:46:12+02:00 | commit 2026-08-12T08:46:12+02:00 | Merge pull request #714 from pytest-dev/pre-commit-ci-update-config
+faadc71 | author 2026-08-12T08:12:07+02:00 | commit 2026-08-12T08:12:07+02:00 | lint: pin mypy to the oldest supported Python
+9564b0a | author 2026-08-12T07:40:05+02:00 | commit 2026-08-12T07:44:54+02:00 | lint: drop flake8, ruff covers it
+83c8fb1 | author 2026-08-12T07:23:41+02:00 | commit 2026-08-12T07:44:54+02:00 | lint: ignore TRY002 in the test suite
+041e9ca | author 2026-08-12T07:23:04+02:00 | commit 2026-08-12T07:44:54+02:00 | lint: ignore BLE001, catching anything is pluggy's job
+ce8bdb9 | author 2026-08-12T07:22:43+02:00 | commit 2026-08-12T07:44:54+02:00 | lint: silence PLR0124 on the deliberate self-equality assertion
+e7454ba | author 2026-08-12T07:22:27+02:00 | commit 2026-08-12T07:44:54+02:00 | lint: silence B004 where the __call__ attribute is the point
+55893b6 | author 2026-08-12T07:22:00+02:00 | commit 2026-08-12T07:44:54+02:00 | refactor: extend the argument list instead of appending in a loop
+85db995 | author 2026-08-12T07:21:47+02:00 | commit 2026-08-12T07:44:54+02:00 | refactor: stop shadowing the register() name argument
+c7d1880 | author 2026-08-12T07:21:20+02:00 | commit 2026-08-12T07:44:54+02:00 | refactor: import Set as AbstractSet
+54127a3 | author 2026-08-12T07:21:02+02:00 | commit 2026-08-12T07:44:54+02:00 | refactor: simplify conditionals flagged by flake8-simplify
+237edb6 | author 2026-08-12T07:20:16+02:00 | commit 2026-08-12T07:44:54+02:00 | test: raise explicitly instead of leaving a bare expression
+107f875 | author 2026-08-12T07:19:34+02:00 | commit 2026-08-12T07:44:54+02:00 | test: use dict literals instead of dict() calls
+1a2a8f4 | author 2026-08-10T21:33:54+00:00 | commit 2026-08-12T07:44:54+02:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+11ce4b9 | author 2026-08-10T21:33:17+00:00 | commit 2026-08-12T07:44:54+02:00 | [pre-commit.ci] pre-commit autoupdate
+54c9534 | author 2026-08-10T18:58:16+02:00 | commit 2026-08-10T18:58:16+02:00 | build(deps): bump pypa/gh-action-pypi-publish from 1.14.1 to 1.14.2 (#719)
+f530c74 | author 2026-08-10T16:43:32+00:00 | commit 2026-08-10T16:43:32+00:00 | build(deps): bump hynek/build-and-inspect-python-package
+79631fd | author 2026-07-23T15:58:39-07:00 | commit 2026-08-03T20:10:38-07:00 | test: cover pluggy.__version__ getattr and HookCaller._remove_plugin not-found path
+f632a4d | author 2026-08-03T19:43:38+02:00 | commit 2026-08-03T19:43:38+02:00 | build(deps): bump astral-sh/setup-uv from 8.3.2 to 9.0.0 (#717)
+958bd92 | author 2026-07-28T23:48:14+03:00 | commit 2026-07-28T23:48:14+03:00 | docs: fix nitpicky build broken by TYPE_CHECKING-only annotations
+21bb5d1 | author 2026-07-27T21:32:07+02:00 | commit 2026-07-27T21:32:07+02:00 | build(deps): bump actions/setup-python from 6.3.0 to 7.0.0 (#711)
+d7d724f | author 2026-07-27T21:31:36+02:00 | commit 2026-07-27T21:31:36+02:00 | build(deps): bump actions/checkout from 7.0.0 to 7.0.1 (#712)
+8d9ba39 | author 2026-07-27T21:31:19+02:00 | commit 2026-07-27T21:31:19+02:00 | build(deps): bump pypa/gh-action-pypi-publish from 1.14.0 to 1.14.1 (#713)
+735edb0 | author 2026-07-22T10:59:00+02:00 | commit 2026-07-22T10:59:00+02:00 | Merge pull request #617 from RonnyPfannschmidt/refactor/setuptools-compat-module
+53eeddf | author 2025-11-28T21:38:58+01:00 | commit 2026-07-21T19:32:21+02:00 | Add list_plugin_distributions() for direct importlib.metadata access
+cba86ad | author 2026-07-21T17:38:29+02:00 | commit 2026-07-21T17:38:29+02:00 | Merge pull request #677 from pytest-dev/dependabot/github_actions/hynek/build-and-inspect-python-package-2.18.0
+973b4d5 | author 2026-07-21T09:51:15+02:00 | commit 2026-07-21T09:51:15+02:00 | Merge pull request #700 from pytest-dev/pre-commit-ci-update-config
+9146d19 | author 2026-07-21T09:48:50+02:00 | commit 2026-07-21T09:48:50+02:00 | Merge pull request #699 from pytest-dev/dependabot/github_actions/astral-sh/setup-uv-8.3.2
+f9fb253 | author 2026-07-20T21:22:01+00:00 | commit 2026-07-20T21:22:01+00:00 | [pre-commit.ci] pre-commit autoupdate
+141cbbd | author 2026-07-20T16:43:15+00:00 | commit 2026-07-20T16:43:15+00:00 | build(deps): bump astral-sh/setup-uv from 8.3.0 to 8.3.2
+c1a5f3e | author 2026-07-14T06:32:32+02:00 | commit 2026-07-14T06:32:32+02:00 | [pre-commit.ci] pre-commit autoupdate (#698)
+85d89db | author 2026-07-13T20:00:14+02:00 | commit 2026-07-13T20:00:14+02:00 | build(deps): bump astral-sh/setup-uv from 8.2.0 to 8.3.0 (#697)
+7113740 | author 2026-07-11T09:45:00+02:00 | commit 2026-07-11T09:45:00+02:00 | build(deps): bump codecov/codecov-action from 6.0.1 to 7.0.0 (#686)
+6b0f329 | author 2026-07-06T22:14:20+02:00 | commit 2026-07-06T22:14:20+02:00 | build(deps): bump actions/setup-python from 6.2.0 to 6.3.0 (#696)
+ee65238 | author 2026-06-30T07:26:50+02:00 | commit 2026-06-30T07:26:50+02:00 | [pre-commit.ci] pre-commit autoupdate (#693)
+81676c1 | author 2026-06-29T19:24:24+02:00 | commit 2026-06-29T19:24:24+02:00 | build(deps): bump actions/checkout from 6.0.3 to 7.0.0 (#692)
+018dda6 | author 2026-06-25T13:25:10+05:30 | commit 2026-06-25T09:55:10+02:00 | Fix four outdated links in README.rst (#691)
+9b99b85 | author 2026-06-22T23:37:25+02:00 | commit 2026-06-22T23:37:25+02:00 | [pre-commit.ci] pre-commit autoupdate (#690)
+7fce99c | author 2026-06-16T06:31:22+02:00 | commit 2026-06-16T06:31:22+02:00 | [pre-commit.ci] pre-commit autoupdate (#689)
+aa8d461 | author 2026-06-15T20:15:47+02:00 | commit 2026-06-15T20:15:47+02:00 | build(deps): bump astral-sh/setup-uv from 8.1.0 to 8.2.0 (#687)
+9b1f685 | author 2026-06-15T20:15:28+02:00 | commit 2026-06-15T20:15:28+02:00 | build(deps): bump actions/checkout from 6.0.2 to 6.0.3 (#688)
+e2c9b6f | author 2026-06-09T05:03:37+02:00 | commit 2026-06-09T05:03:37+02:00 | [pre-commit.ci] pre-commit autoupdate (#685)
+6e518c7 | author 2026-06-02T11:36:15+02:00 | commit 2026-06-02T11:36:15+02:00 | [pre-commit.ci] pre-commit autoupdate (#683)
+dedb892 | author 2023-09-21T23:28:28-04:00 | commit 2026-05-27T11:57:56+02:00 | test tracer: add 2 tests, coverage for plugin tracing
+5d7bd2c | author 2026-05-27T10:00:07+02:00 | commit 2026-05-27T10:00:07+02:00 | Merge pull request #632 from RonnyPfannschmidt/varnames-no-resolve-types
+0258484 | author 2026-05-27T09:37:41+02:00 | commit 2026-05-27T09:37:41+02:00 | Address review: DeprecationWarning, add self to test, suppress pytest-timeout
+dd20a85 | author 2026-05-04T12:54:09+02:00 | commit 2026-05-27T09:05:59+02:00 | Warn from varnames for hookspec methods missing self
+1990b19 | author 2026-05-01T08:43:28+02:00 | commit 2026-05-27T09:05:59+02:00 | Reword changelog fragment to describe user-facing bug
+5631ed9 | author 2026-05-01T08:42:57+02:00 | commit 2026-05-27T09:05:59+02:00 | Improve varnames docstring: use 'parameter' and note keyword-only exclusion
+5656caa | author 2026-04-29T21:53:01+02:00 | commit 2026-05-27T09:05:59+02:00 | Add changelog fragment for #629
+a90470f | author 2026-04-29T21:29:59+02:00 | commit 2026-05-27T09:05:59+02:00 | Simplify unresolvable annotation test to use direct function definition
+0b7790e | author 2026-04-29T21:28:19+02:00 | commit 2026-05-27T09:05:59+02:00 | Fix varnames to strip self for bound methods without dotted qualname
+c1dfc0b | author 2026-04-29T21:27:45+02:00 | commit 2026-05-27T09:05:59+02:00 | Fix typo in varnames docstring: 'keywrord' -> 'keyword'
+fd62ef8 | author 2026-04-29T10:27:54+02:00 | commit 2026-05-27T09:05:59+02:00 | Add varnames benchmark comparing __code__ vs inspect.signature
+c4e254c | author 2025-11-28T22:03:49+01:00 | commit 2026-05-27T09:05:59+02:00 | Simplify varnames to use code object directly
+74876c4 | author 2025-11-28T21:57:49+01:00 | commit 2026-05-27T09:05:59+02:00 | Fix varnames to handle Python 3.14 deferred annotations
+59e66fd | author 2026-05-26T06:48:00+02:00 | commit 2026-05-26T06:48:00+02:00 | [pre-commit.ci] pre-commit autoupdate (#679)
+aedcad6 | author 2026-05-26T06:42:47+02:00 | commit 2026-05-26T06:42:47+02:00 | build(deps): bump codecov/codecov-action from 6.0.0 to 6.0.1 (#680)
+6d6297d | author 2026-05-19T02:21:46+00:00 | commit 2026-05-19T02:21:46+00:00 | build(deps): bump hynek/build-and-inspect-python-package
+ffa2778 | author 2026-05-19T00:06:36+02:00 | commit 2026-05-19T00:06:36+02:00 | [pre-commit.ci] pre-commit autoupdate (#676)
+7a700d0 | author 2026-05-17T08:35:45+02:00 | commit 2026-05-17T08:35:45+02:00 | Merge pull request #672 from RonnyPfannschmidt/downstream-driver
+2ca2419 | author 2026-05-17T08:21:21+02:00 | commit 2026-05-17T08:21:21+02:00 | fix(downstream): revert CONDARC tmpfile change in conda.bash
+5b9a37c | author 2026-05-17T08:07:18+02:00 | commit 2026-05-17T08:07:18+02:00 | Apply suggestions from code review
+e7ea796 | author 2026-05-17T13:43:16+08:00 | commit 2026-05-17T07:43:16+02:00 | docs: fix external project references (#674)
+8da5891 | author 2026-05-17T13:42:17+08:00 | commit 2026-05-17T07:42:17+02:00 | docs: clarify hook implementation default arguments (#675)
+40f3ab1 | author 2026-05-13T20:38:59+02:00 | commit 2026-05-13T20:38:59+02:00 | fix(downstream): fix RuntimeError from mutating dict during iteration
+fa2af2b | author 2026-05-12T15:09:40+02:00 | commit 2026-05-12T15:09:40+02:00 | cleanup(downstream): remove redundant type conversions in driver
+b6be9d9 | author 2026-05-12T15:00:02+02:00 | commit 2026-05-12T15:00:02+02:00 | refactor(downstream): flatten environment schema, distinguish by structure
+b8fceda | author 2026-05-12T14:42:59+02:00 | commit 2026-05-12T14:42:59+02:00 | refactor(downstream): simplify to uv-venv and script env kinds
+f418924 | author 2026-05-12T13:49:18+02:00 | commit 2026-05-12T14:33:47+02:00 | fix(downstream): deselect conda export-from-history test
+e56d977 | author 2026-05-12T11:26:33+02:00 | commit 2026-05-12T14:33:47+02:00 | fix(downstream): configure conda channels via condarc for test suite
+198eb6a | author 2026-05-12T09:31:17+02:00 | commit 2026-05-12T14:33:47+02:00 | fix(downstream): remove CI env vars for tox instead of overriding
+9102a49 | author 2026-05-11T22:08:54+02:00 | commit 2026-05-12T14:33:47+02:00 | fix(downstream): fix tox CI detection, devpi deselect, drop conda env hack
+b806ff9 | author 2026-05-10T10:03:41+02:00 | commit 2026-05-12T14:33:47+02:00 | fix(downstream): resolve env setup issues in downstream recipes
+f8fb1ee | author 2026-05-10T08:52:28+02:00 | commit 2026-05-12T14:33:47+02:00 | fix(downstream): install pytest-mock for hatch recipe
+895d3fe | author 2026-05-06T14:22:53+02:00 | commit 2026-05-12T14:33:47+02:00 | ci: use full git history for downstream workflow checkout
+82b714c | author 2026-05-06T14:19:16+02:00 | commit 2026-05-12T14:33:47+02:00 | ci: gate downstream PR runs on branch name containing downstream
+9b120a9 | author 2026-05-06T11:55:41+02:00 | commit 2026-05-12T14:33:47+02:00 | ci: run downstream workflow when PR has run-downstream label
+df2257b | author 2026-05-06T11:44:40+02:00 | commit 2026-05-12T14:33:47+02:00 | ci: add manual downstream workflow for recipe matrix
+7c9d0fa | author 2026-05-06T11:37:09+02:00 | commit 2026-05-12T14:33:47+02:00 | chore(downstream): uv driver and TOML recipes for downstream checks
+ab1d07e | author 2026-05-11T23:27:08+02:00 | commit 2026-05-11T23:27:08+02:00 | [pre-commit.ci] pre-commit autoupdate (#673)
+a469596 | author 2026-05-01T11:55:43+03:00 | commit 2026-05-01T11:55:43+03:00 | Merge pull request #367 from nicoddemus/split-workflows
+00ba431 | author 2026-05-01T11:48:11+03:00 | commit 2026-05-01T11:48:11+03:00 | ci: fix zizmor template-injection suggestions
+6a422b7 | author 2026-05-01T11:41:02+03:00 | commit 2026-05-01T11:41:02+03:00 | ci: pin github actions
+bbe0b33 | author 2026-05-01T11:31:37+03:00 | commit 2026-05-01T11:32:12+03:00 | dependabot: add 7 day cooldown period
+fbe42b5 | author 2026-05-01T11:29:51+03:00 | commit 2026-05-01T11:29:51+03:00 | ci: enable github build provenance attestation
+85173a0 | author 2026-05-01T11:24:53+03:00 | commit 2026-05-01T11:25:28+03:00 | ci: don't persist credentials from checkout
+63470b3 | author 2026-05-01T11:24:15+03:00 | commit 2026-05-01T11:25:28+03:00 | ci: tighten job permissions
+ac70302 | author 2022-11-15T08:59:53-03:00 | commit 2026-05-01T11:25:28+03:00 | Split CI workflows into 'test' and 'deploy'
+20b0144 | author 2026-05-01T10:56:11+03:00 | commit 2026-05-01T10:56:11+03:00 | Merge pull request #670 from bluetech/uv-upgrade-lock
+06beb14 | author 2026-05-01T10:45:16+03:00 | commit 2026-05-01T10:45:16+03:00 | uv.lock: update packages
+2c1fd62 | author 2026-04-29T12:05:33-04:00 | commit 2026-04-29T18:05:33+02:00 | chore: fix coverage report paths (#669)
+06e6b3b | author 2026-04-28T07:14:14+02:00 | commit 2026-04-28T07:14:14+02:00 | [pre-commit.ci] pre-commit autoupdate (#667)
+2a7fa51 | author 2026-04-20T22:54:33+02:00 | commit 2026-04-20T22:54:33+02:00 | [pre-commit.ci] pre-commit autoupdate (#665)
+7c173c8 | author 2026-04-13T23:20:48+02:00 | commit 2026-04-13T23:20:48+02:00 | build(deps): bump pypa/gh-action-pypi-publish from 1.13.0 to 1.14.0 (#663)
+53f1fd1 | author 2026-04-13T23:16:48+02:00 | commit 2026-04-13T23:16:48+02:00 | [pre-commit.ci] pre-commit autoupdate (#664)
+4cef8cb | author 2026-04-07T20:22:07+02:00 | commit 2026-04-07T20:22:07+02:00 | [pre-commit.ci] pre-commit autoupdate (#662)
+c22cc33 | author 2026-03-30T23:10:43+02:00 | commit 2026-03-30T23:10:43+02:00 | [pre-commit.ci] pre-commit autoupdate (#661)
+720204d | author 2026-03-30T20:34:34+02:00 | commit 2026-03-30T20:34:34+02:00 | build(deps): bump codecov/codecov-action from 5 to 6 (#660)
+1872864 | author 2026-03-23T22:28:32+01:00 | commit 2026-03-23T22:28:32+01:00 | [pre-commit.ci] pre-commit autoupdate (#658)
+1b1cb23 | author 2026-03-16T23:14:26+01:00 | commit 2026-03-16T23:14:26+01:00 | [pre-commit.ci] pre-commit autoupdate (#656)
+97355a5 | author 2026-03-09T23:21:34+01:00 | commit 2026-03-09T23:21:34+01:00 | [pre-commit.ci] pre-commit autoupdate (#655)
+dec0d3e | author 2026-03-03T06:33:09+01:00 | commit 2026-03-03T06:33:09+01:00 | [pre-commit.ci] pre-commit autoupdate (#654)
+0fc9586 | author 2026-03-02T20:20:12+01:00 | commit 2026-03-02T20:20:12+01:00 | build(deps): bump actions/download-artifact from 7 to 8 (#651)
+20d8143 | author 2026-02-25T01:33:37-08:00 | commit 2026-02-25T10:33:37+01:00 | Fix _remove_plugin to remove all hookimpls and get_hookcallers to deduplicate (#646)
+6e1d0f1 | author 2026-02-24T11:29:53+01:00 | commit 2026-02-24T11:29:53+01:00 | [pre-commit.ci] pre-commit autoupdate (#650)
+6ab917b | author 2026-02-16T23:14:25+01:00 | commit 2026-02-16T23:14:25+01:00 | [pre-commit.ci] pre-commit autoupdate (#647)
+4cc08c1 | author 2026-02-10T08:06:31+01:00 | commit 2026-02-10T08:06:31+01:00 | [pre-commit.ci] pre-commit autoupdate (#645)
+108f225 | author 2026-02-09T11:37:31+01:00 | commit 2026-02-09T11:37:31+01:00 | Merge pull request #639 from Priya-Yanamandra/test/downstream-python-lsp
+fd68617 | author 2026-01-26T22:22:06+01:00 | commit 2026-01-26T22:22:06+01:00 | [pre-commit.ci] pre-commit autoupdate (#644)
+2a4718a | author 2026-01-19T23:42:42+01:00 | commit 2026-01-19T23:42:42+01:00 | [pre-commit.ci] pre-commit autoupdate (#642)
+c74ddbc | author 2026-01-13T00:04:33+01:00 | commit 2026-01-13T00:04:33+01:00 | [pre-commit.ci] pre-commit autoupdate (#641)
+584be1e | author 2026-01-12T14:10:12+02:00 | commit 2026-01-12T14:10:12+02:00 | Merge pull request #640 from pytest-dev/cleanups
+fcee397 | author 2026-01-04T23:13:11+05:30 | commit 2026-01-04T23:13:11+05:30 | Add python-lsp-server to downstream tests
+fc40456 | author 2025-12-27T01:23:24-03:00 | commit 2025-12-27T01:23:24-03:00 | [pre-commit.ci] pre-commit autoupdate (#638)
+1288091 | author 2025-12-20T16:19:16+02:00 | commit 2025-12-20T16:28:44+02:00 | callers: avoid `cast` function call in runtime
+387c742 | author 2025-12-20T12:49:47+02:00 | commit 2025-12-20T12:51:58+02:00 | callers: remove useless try
+b181414 | author 2025-12-20T12:39:08+02:00 | commit 2025-12-20T12:51:42+02:00 | callers: simplify "hook call must provide argument" error handling
+0b047fd | author 2025-12-15T22:41:48+01:00 | commit 2025-12-15T22:41:48+01:00 | [pre-commit.ci] pre-commit autoupdate (#637)
+9e04451 | author 2025-12-15T18:32:41+01:00 | commit 2025-12-15T18:32:41+01:00 | build(deps): bump actions/download-artifact from 6 to 7 (#636)
+587848d | author 2025-12-10T08:28:15+01:00 | commit 2025-12-10T08:30:45+01:00 | [mypy] Fix better name for untyped decorator in mypy's new version
+5d57ff3 | author 2025-12-10T08:26:58+01:00 | commit 2025-12-10T08:30:45+01:00 | Fix rst-lint: error: unrecognized arguments: --encoding
+2173e7b | author 2025-12-08T21:26:36+00:00 | commit 2025-12-10T08:30:45+01:00 | [pre-commit.ci] pre-commit autoupdate
+dbe2131 | author 2025-11-28T14:45:19+01:00 | commit 2025-11-28T14:45:19+01:00 | Merge pull request #616 from RonnyPfannschmidt/refactor/require-python310
+009bdc3 | author 2025-10-27T10:44:17+01:00 | commit 2025-11-28T14:15:38+01:00 | Add TypeAlias annotations for improved type clarity
+f842d95 | author 2025-10-25T16:49:31+02:00 | commit 2025-11-28T14:15:38+01:00 | Modernize code with Python 3.10+ idioms
+4dd2443 | author 2025-10-25T16:26:30+02:00 | commit 2025-11-28T14:15:38+01:00 | Require Python 3.10+, modernize type annotations
+0c501ac | author 2025-11-28T14:11:24+01:00 | commit 2025-11-28T14:11:24+01:00 | Merge pull request #615 from RonnyPfannschmidt/docs/add-claude-guidance
+8f1f6af | author 2025-10-27T09:26:12+01:00 | commit 2025-11-28T14:06:04+01:00 | Add CLAUDE.md with development guidance and AGENTS.md reference
+ddb06db | author 2025-11-28T13:59:04+01:00 | commit 2025-11-28T13:59:04+01:00 | Merge pull request #614 from RonnyPfannschmidt/feature/add-uv-tooling
+b455996 | author 2025-11-24T22:39:52+01:00 | commit 2025-11-24T22:39:52+01:00 | [pre-commit.ci] pre-commit autoupdate (#631)
+42098af | author 2025-11-24T15:16:23-03:00 | commit 2025-11-24T15:16:23-03:00 | build(deps): bump actions/checkout from 5 to 6 (#630)
+5b24a4d | author 2025-11-17T22:08:10+01:00 | commit 2025-11-17T22:08:10+01:00 | [pre-commit.ci] pre-commit autoupdate (#625)
+b7a7e8a | author 2025-11-10T22:39:37+01:00 | commit 2025-11-10T22:39:37+01:00 | [pre-commit.ci] pre-commit autoupdate (#624)
+d26b1c5 | author 2025-11-09T18:18:34+02:00 | commit 2025-11-09T17:18:34+01:00 | Add support for Python 3.14 (#623)
+e03e818 | author 2025-11-06T08:23:59-03:00 | commit 2025-11-06T08:23:59-03:00 | [pre-commit.ci] pre-commit autoupdate (#622)
+9762d31 | author 2025-10-27T22:07:14+01:00 | commit 2025-10-27T22:07:14+01:00 | [pre-commit.ci] pre-commit autoupdate (#620)
+eddd37a | author 2025-10-27T17:51:38+01:00 | commit 2025-10-27T17:51:38+01:00 | build(deps): bump actions/download-artifact from 5 to 6 (#619)
+6c9d274 | author 2025-10-27T09:25:44+01:00 | commit 2025-10-27T10:15:36+01:00 | Add uv dependency management and dev tooling
+252184c | author 2025-10-20T20:57:01-03:00 | commit 2025-10-20T20:57:01-03:00 | [pre-commit.ci] pre-commit autoupdate (#612)
+37d3aa3 | author 2025-10-13T21:05:31-03:00 | commit 2025-10-13T21:05:31-03:00 | [pre-commit.ci] pre-commit autoupdate (#610)
+cbe1650 | author 2025-10-07T15:24:40+02:00 | commit 2025-10-07T15:24:40+02:00 | Merge pull request #609 from pytest-dev/pre-commit-ci-update-config
+2052645 | author 2025-10-07T09:01:48-03:00 | commit 2025-10-07T09:01:48-03:00 | Only build main branches on push
+74a8288 | author 2025-10-07T08:59:38-03:00 | commit 2025-10-07T08:59:38-03:00 | Use Python 3.10 for pytestmain job
+4d6eb2c | author 2025-10-06T21:57:48+00:00 | commit 2025-10-06T21:57:48+00:00 | [pre-commit.ci] pre-commit autoupdate
+92cacb2 | author 2025-09-16T09:22:59-03:00 | commit 2025-09-16T09:22:59-03:00 | [pre-commit.ci] pre-commit autoupdate (#607)
+6ccaabc | author 2025-09-08T18:48:14-03:00 | commit 2025-09-08T18:48:14-03:00 | [pre-commit.ci] pre-commit autoupdate (#606)
+1434d9a | author 2025-09-08T13:30:02-03:00 | commit 2025-09-08T13:30:02-03:00 | build(deps): bump actions/setup-python from 5 to 6 (#605)
+a151493 | author 2025-09-04T16:05:20-03:00 | commit 2025-09-04T16:05:20-03:00 | build(deps): bump pypa/gh-action-pypi-publish in /.github/workflows (#604)
+2d0d477 | author 2025-09-02T07:15:12+02:00 | commit 2025-09-02T07:15:12+02:00 | [pre-commit.ci] pre-commit autoupdate (#603)
+f2e9fa2 | author 2025-08-25T19:39:15-03:00 | commit 2025-08-25T19:39:15-03:00 | [pre-commit.ci] pre-commit autoupdate (#602)
+2d54873 | author 2025-08-18T23:00:00+02:00 | commit 2025-08-18T23:00:00+02:00 | [pre-commit.ci] pre-commit autoupdate (#601)
+67096f3 | author 2025-08-12T08:31:30+02:00 | commit 2025-08-12T08:31:30+02:00 | [pre-commit.ci] pre-commit autoupdate (#598)
+519f1e5 | author 2025-08-12T07:55:16+02:00 | commit 2025-08-12T07:55:16+02:00 | build(deps): bump actions/download-artifact from 4 to 5 (#599)
+5440d6e | author 2025-08-12T07:25:50+02:00 | commit 2025-08-12T07:25:50+02:00 | build(deps): bump actions/checkout from 4 to 5 (#600)
+f403ace | author 2025-08-05T06:37:39+02:00 | commit 2025-08-05T06:37:39+02:00 | [pre-commit.ci] pre-commit autoupdate (#597)
+bd4e24e | author 2025-07-28T22:40:29+02:00 | commit 2025-07-28T22:40:29+02:00 | [pre-commit.ci] pre-commit autoupdate (#596)
+63fba35 | author 2025-07-22T10:23:39+02:00 | commit 2025-07-22T10:23:39+02:00 | [pre-commit.ci] pre-commit autoupdate (#595)
+646fc4a | author 2025-07-14T22:50:31+02:00 | commit 2025-07-14T22:50:31+02:00 | [pre-commit.ci] pre-commit autoupdate (#594)
+0874329 | author 2025-07-08T08:44:44+02:00 | commit 2025-07-08T08:44:44+02:00 | [pre-commit.ci] pre-commit autoupdate (#593)
+189e335 | author 2025-06-30T18:34:32-03:00 | commit 2025-06-30T18:34:32-03:00 | [pre-commit.ci] pre-commit autoupdate (#592)
+1672de4 | author 2025-06-25T22:10:29+02:00 | commit 2025-06-25T22:10:29+02:00 | Merge pull request #590 from RonnyPfannschmidt/version-lazy
+cb69bac | author 2025-06-25T22:09:55+02:00 | commit 2025-06-25T22:09:55+02:00 | Update changelog/590.trivial.rst
+96e05d6 | author 2025-06-21T11:12:04+02:00 | commit 2025-06-25T17:36:52+02:00 | Remove version_file setting and migrate to lazy version loading
+1f48444 | author 2025-06-25T16:41:10+02:00 | commit 2025-06-25T16:41:10+02:00 | Merge pull request #589 from RonnyPfannschmidt/fix-url-kedro
+bd9ecb3 | author 2025-06-20T13:11:46+02:00 | commit 2025-06-25T15:44:53+02:00 | Fix Kedro documentation inventory URL
+5b803f9 | author 2025-06-25T00:59:42+02:00 | commit 2025-06-25T00:59:42+02:00 | Merge pull request #587 from RonnyPfannschmidt/ruff-hook-new-name
+b22e4fe | author 2025-06-21T18:06:56+02:00 | commit 2025-06-24T22:45:42+02:00 | Replace legacy ruff alias with ruff-check in pre-commit config

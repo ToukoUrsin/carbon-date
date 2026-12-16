@@ -1,0 +1,53 @@
+1acefe8 | author 2024-04-22T15:11:37-07:00 | commit 2024-04-22T15:11:37-07:00 | Merge pull request #67 from shubham0204/master
+45a0c2f | author 2024-04-22T07:04:59+05:30 | commit 2024-04-22T07:04:59+05:30 | add gnp/minbpe-rs as community extensions in README.md
+2963f82 | author 2024-02-26T15:56:33-08:00 | commit 2024-02-26T15:56:33-08:00 | Merge pull request #43 from AneeshBose/aneesh/lecture-md
+1fbc91c | author 2024-02-23T12:30:40+05:30 | commit 2024-02-23T12:30:40+05:30 | fix token count
+173b67f | author 2024-02-22T16:08:03-08:00 | commit 2024-02-22T16:08:03-08:00 | ugh fix image link
+d201df8 | author 2024-02-22T16:05:15-08:00 | commit 2024-02-22T16:05:15-08:00 | more work on lecture hehe. this is hard work! not sure an LLM can do this tbh
+9324a08 | author 2024-02-22T15:18:47-08:00 | commit 2024-02-22T15:19:44-08:00 | text version of the lecture
+966f46b | author 2024-02-21T07:38:59-08:00 | commit 2024-02-21T07:38:59-08:00 | Merge pull request #33 from richzw/master
+4520f7d | author 2024-02-21T19:42:45+08:00 | commit 2024-02-21T19:42:45+08:00 | update readme.md with video
+f50ad93 | author 2024-02-20T10:58:17-08:00 | commit 2024-02-20T10:58:17-08:00 | Merge pull request #24 from nobleaustine/pytest_modify
+24aa67b | author 2024-02-21T00:14:10+05:30 | commit 2024-02-21T00:14:10+05:30 | updated .gitignore
+a98e0a5 | author 2024-02-19T12:43:06-08:00 | commit 2024-02-19T12:43:06-08:00 | create exercise to rewrite minbpe for learners
+1cc9d06 | author 2024-02-19T10:07:01-08:00 | commit 2024-02-19T10:07:16-08:00 | add small amount of code to write out the gpt4 vocab in the same format as the base class, taking into account the byte shuffle
+872c086 | author 2024-02-19T09:47:21-08:00 | commit 2024-02-19T09:47:21-08:00 | Merge pull request #18 from ahmedivy/master
+f7122fe | author 2024-02-19T09:43:39-08:00 | commit 2024-02-19T09:45:13-08:00 | add link to another relevant issue here
+fa474de | author 2024-02-19T22:43:47+05:00 | commit 2024-02-19T22:43:47+05:00 | create requirements.txt
+29bee94 | author 2024-02-19T21:53:02+05:00 | commit 2024-02-19T21:53:02+05:00 | fix linter error
+aac75c8 | author 2024-02-19T08:15:00-08:00 | commit 2024-02-19T08:15:00-08:00 | Merge pull request #17 from eltociear/patch-1
+ade909f | author 2024-02-19T08:13:44-08:00 | commit 2024-02-19T08:13:44-08:00 | change the handling of special tokens inside encode of RegexTokenizer, make the default behavior consistent with tiktoken, i.e. the person has to explicitly declare intent to use or not use special tokens in encoding, if they are present
+4ccf644 | author 2024-02-19T07:52:37-08:00 | commit 2024-02-19T07:52:37-08:00 | refactor the readme file and adjust the API on how special tokens are handled
+a5ecf46 | author 2024-02-20T00:25:44+09:00 | commit 2024-02-20T00:25:44+09:00 | Update regex.py
+37b63c2 | author 2024-02-19T06:54:49-08:00 | commit 2024-02-19T06:54:49-08:00 | fix pytest -v, it was printing all of taylor swift text
+e82c123 | author 2024-02-19T06:45:36-08:00 | commit 2024-02-19T06:45:36-08:00 | meaty change: adding special tokens handling, so now we have full parity with the GPT-4 Tokenizer
+e0ed1bc | author 2024-02-18T08:11:21-08:00 | commit 2024-02-18T08:11:21-08:00 | add small warnings about gpt4 tokenizer just being a pretrained tokenizer
+9ab2500 | author 2024-02-18T07:50:54-08:00 | commit 2024-02-18T07:50:54-08:00 | maintain todos
+7843c96 | author 2024-02-18T07:24:17-08:00 | commit 2024-02-18T07:26:46-08:00 | optimization: allow get_stats to update an existing counts dict. train.py runtime goes from 32s to 22s doing this. ty @gklab for original suggestion in a PR
+ff20c92 | author 2024-02-18T07:15:35-08:00 | commit 2024-02-18T07:15:35-08:00 | Merge pull request #13 from gklab/spelling_error
+b52bf9b | author 2024-02-18T07:13:20-08:00 | commit 2024-02-18T07:13:20-08:00 | decompose long line here
+bbf845d | author 2024-02-18T07:13:02-08:00 | commit 2024-02-18T07:13:02-08:00 | let's add a version line. i learned this from llama2c, where not doing this caused a ton of chaos and suffering
+cf120a4 | author 2024-02-18T13:26:27+08:00 | commit 2024-02-18T13:26:27+08:00 | Adjust comments & block commit of the models folder
+a0a05f8 | author 2024-02-17T18:17:27-08:00 | commit 2024-02-17T18:17:27-08:00 | gitignore add
+f9e19ea | author 2024-02-17T18:16:10-08:00 | commit 2024-02-17T18:16:10-08:00 | add caution around save/load of gpt4 tokenizer
+a04b85a | author 2024-02-17T17:14:42-08:00 | commit 2024-02-17T17:14:42-08:00 | let's not clutter the main directory
+ac3ca85 | author 2024-02-17T17:02:17-08:00 | commit 2024-02-17T17:02:17-08:00 | major refactor to make this a sensible package with nice tests etc. we almost look legitimate now
+d278867 | author 2024-02-17T16:37:43-08:00 | commit 2024-02-17T16:37:43-08:00 | Merge branch 'ViswanathaReddyGajjala-master'
+45cb371 | author 2024-02-17T16:36:53-08:00 | commit 2024-02-17T16:36:53-08:00 | simplify pytest a lot
+743b3a8 | author 2024-02-17T23:05:01+00:00 | commit 2024-02-17T23:05:01+00:00 | Refactor testing code: Consolidated tests into a single file
+c86aece | author 2024-02-17T16:30:14-06:00 | commit 2024-02-17T16:30:14-06:00 | Update README.md with pytest installation instructions
+665b782 | author 2024-02-17T14:25:22-08:00 | commit 2024-02-17T14:25:22-08:00 | added unit tests for all the tokenizers
+3e68413 | author 2024-02-17T09:20:02-08:00 | commit 2024-02-17T09:20:02-08:00 | remove educational as constraint. i think we might be able to make this repo have teeth and have some more optimized versions. but we'd keep the simple reference code
+2c521cb | author 2024-02-17T09:18:33-08:00 | commit 2024-02-17T09:18:33-08:00 | major changes and refactoring, creating base class, joining the utility functions, and adding the save/load functionality in the base class
+02e9e20 | author 2024-02-16T17:20:41-08:00 | commit 2024-02-16T17:20:41-08:00 | Merge pull request #1 from cyrilzakka/master
+1abcd54 | author 2024-02-16T17:10:25-08:00 | commit 2024-02-16T17:10:25-08:00 | Fixes imports in train.py
+cc7fb34 | author 2024-02-16T16:01:21-08:00 | commit 2024-02-16T16:01:21-08:00 | mild improve docs
+43ffc2f | author 2024-02-16T15:47:02-08:00 | commit 2024-02-16T15:47:02-08:00 | bunch of changes that just make sense
+1c0520f | author 2024-02-16T14:57:49-08:00 | commit 2024-02-16T14:57:49-08:00 | add note of caution on parity
+aa2bfb9 | author 2024-02-16T14:55:12-08:00 | commit 2024-02-16T14:55:12-08:00 | add a bigger test too
+dd16086 | author 2024-02-16T14:53:18-08:00 | commit 2024-02-16T14:53:18-08:00 | add gpt4 compatibility test, that was pretty hairy...
+f603fcd | author 2024-02-16T09:50:36-08:00 | commit 2024-02-16T09:50:36-08:00 | rename var so it looks nice
+fce2415 | author 2024-02-16T09:49:50-08:00 | commit 2024-02-16T09:49:50-08:00 | generalize the pattern handling a bit
+c09ecad | author 2024-02-16T09:09:45-08:00 | commit 2024-02-16T09:09:45-08:00 | add call for action
+579340a | author 2024-02-16T08:49:50-08:00 | commit 2024-02-16T08:49:50-08:00 | initial code
+1faa94c | author 2024-02-16T08:18:16-08:00 | commit 2024-02-16T08:18:16-08:00 | Initial commit

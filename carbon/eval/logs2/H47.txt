@@ -1,0 +1,300 @@
+76dfda3d | author 2026-12-03T15:56:05-07:00 | commit 2026-12-03T15:56:05-07:00 | Bump the actions group with 2 updates (#7640)
+3c7baaa0 | author 2026-10-26T11:14:41-06:00 | commit 2026-10-26T11:14:41-06:00 | Bump the actions group with 4 updates (#7636)
+611c6162 | author 2026-09-21T13:22:33-07:00 | commit 2026-09-21T13:22:33-07:00 | Bump the actions group with 3 updates (#7628)
+dae7ef63 | author 2026-09-02T12:15:52-06:00 | commit 2026-09-02T12:15:52-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7616)
+5460f467 | author 2026-08-24T18:45:57-06:00 | commit 2026-08-24T18:45:57-06:00 | Update lock-issues.yml to latest dependencies (#7609)
+6af0b941 | author 2026-08-24T11:33:15-06:00 | commit 2026-08-24T11:33:15-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7608)
+8f8b212d | author 2026-08-17T13:03:13-06:00 | commit 2026-08-17T13:03:13-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7606)
+80683562 | author 2026-08-11T11:14:26-05:00 | commit 2026-08-11T11:14:26-05:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7603)
+1f6589ec | author 2026-08-03T11:52:44-06:00 | commit 2026-08-03T11:52:44-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7598)
+414f0513 | author 2026-07-27T11:25:09-06:00 | commit 2026-07-27T11:25:09-06:00 | Bump the actions group with 2 updates (#7596)
+ded32878 | author 2026-07-27T11:18:18-06:00 | commit 2026-07-27T11:18:18-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7597)
+69f84847 | author 2026-07-20T12:41:16-06:00 | commit 2026-07-20T12:41:16-06:00 | Bump the actions group with 3 updates (#7591)
+b17c61b6 | author 2026-07-20T11:55:26-06:00 | commit 2026-07-20T11:55:26-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7590)
+f361ead0 | author 2026-07-09T08:12:40-07:00 | commit 2026-07-09T08:12:40-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7562)
+d38495c9 | author 2026-07-09T18:10:39+03:00 | commit 2026-07-09T08:10:39-07:00 | Fix link to AI Policy in CONTRIBUTING.md (#7576)
+4c800e9a | author 2026-07-06T11:32:29-06:00 | commit 2026-07-06T11:32:29-06:00 | Bump actions/setup-python from 6.2.0 to 6.3.0 in the actions group (#7561)
+23953c0c | author 2026-06-29T10:37:19-07:00 | commit 2026-06-29T10:37:19-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7551)
+4ed3d1b3 | author 2026-06-24T15:47:15-07:00 | commit 2026-06-24T15:47:15-07:00 | Bump actions/checkout from 6.0.2 to 7.0.0 in the actions group (#7540)
+d44b67eb | author 2026-06-24T15:40:29-07:00 | commit 2026-06-24T15:40:29-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7536)
+74c56d5f | author 2026-06-24T16:40:12-06:00 | commit 2026-06-24T15:40:12-07:00 | Inline pre-commit linting (#7539)
+d64b9ad4 | author 2026-06-15T11:12:28-07:00 | commit 2026-06-15T11:12:28-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7515)
+6f66281a | author 2026-06-09T08:45:59-07:00 | commit 2026-06-09T08:45:59-07:00 | Add hasattr checks for remaining protocol isinstance checks (#7505)
+6f205ff4 | author 2026-06-08T22:52:51+02:00 | commit 2026-06-08T13:52:51-07:00 | Fix `_encode_files` detection for `__getattr__`-based file wrappers (#7502)
+661970d1 | author 2026-06-08T19:33:26+02:00 | commit 2026-06-08T10:33:26-07:00 | Disable commonly ignored Pyright linting rules (#7497)
+fbd0eb37 | author 2026-06-08T10:04:24-07:00 | commit 2026-06-08T10:04:24-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7503)
+1190afd1 | author 2026-06-04T23:43:21+02:00 | commit 2026-06-04T14:43:21-07:00 | Add type annotation for `Request.hooks` (#7498)
+e50e5945 | author 2026-06-04T19:20:33+02:00 | commit 2026-06-04T12:20:33-05:00 | Improve static typing of 3rd party imports  (#7496)
+3be097d4 | author 2026-06-02T17:45:34-07:00 | commit 2026-06-02T17:45:34-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7493)
+a634611d | author 2026-06-02T17:44:54-07:00 | commit 2026-06-02T17:44:54-07:00 | Bump github/codeql-action from 4.35.1 to 4.36.0 in the actions group (#7492)
+c4367f23 | author 2026-05-31T07:33:11-05:00 | commit 2026-05-31T08:35:04-05:00 | Add AI Policy
+cd90742e | author 2026-05-18T17:02:35+02:00 | commit 2026-05-18T08:02:35-07:00 | docs: indent continuation line in Session.get :param params: (#7460)
+6e83187b | author 2026-05-14T13:21:52-06:00 | commit 2026-05-14T12:21:52-07:00 | v2.34.2
+84d10f0b | author 2026-05-14T10:16:25-06:00 | commit 2026-05-14T09:16:25-07:00 | Move Request.headers back to Mapping (#7441)
+b7b549b5 | author 2026-05-13T13:17:24-06:00 | commit 2026-05-13T12:17:24-07:00 | v2.34.1
+e511bc72 | author 2026-05-13T13:16:50-06:00 | commit 2026-05-13T12:16:50-07:00 | Fix mutability issues with headers input types (#7431)
+5691f596 | author 2026-05-13T08:43:16-06:00 | commit 2026-05-13T08:43:16-06:00 | Update JsonType containers to read-based collections (#7436)
+2144213c | author 2026-05-13T08:42:42-06:00 | commit 2026-05-13T08:42:42-06:00 | Constrain Response.reason to str (#7437)
+6404f345 | author 2026-05-12T18:51:01+01:00 | commit 2026-05-12T10:51:01-07:00 | Fix `prepare_body` stream detection for `__getattr__`-based file wrappers (#7433)
+0b401c76 | author 2026-05-11T13:24:57-06:00 | commit 2026-05-11T12:24:57-07:00 | v2.34.0
+86b378d3 | author 2026-05-11T13:24:34-06:00 | commit 2026-05-11T12:24:34-07:00 | Align Session.get parameters with requests.get (#7429)
+a4f9a599 | author 2026-05-11T13:24:21-06:00 | commit 2026-05-11T12:24:21-07:00 | Port bpo-39057 to Requests (#7427)
+3816cfa1 | author 2026-05-11T11:33:17-06:00 | commit 2026-05-11T10:33:17-07:00 | Parameterize SupportsItems to handle Mapping key invariance (#7426)
+b684dcb9 | author 2026-05-11T18:14:13+02:00 | commit 2026-05-11T09:14:13-07:00 | sessions: fix hooks type (#7425)
+dc9dbdfb | author 2026-05-10T20:05:34-06:00 | commit 2026-05-10T19:05:34-07:00 | Formalize 3.15 support (#7422)
+25340eba | author 2026-05-10T20:05:15-06:00 | commit 2026-05-10T19:05:15-07:00 | Clear proxy env vars before every test run (#7423)
+fd628095 | author 2026-05-10T17:41:25-04:00 | commit 2026-05-10T14:41:25-07:00 | Preserve leading slashes in request path_url (#7315)
+e8d2c015 | author 2026-05-09T19:51:50+01:00 | commit 2026-05-09T12:51:50-06:00 | docs: Fix missing hook output in docs example (#7421)
+eb173bc8 | author 2026-05-08T14:18:00-06:00 | commit 2026-05-08T13:18:00-07:00 | Add 3.14t support to CI (#7419)
+d60f4773 | author 2026-05-07T15:47:07-06:00 | commit 2026-05-07T16:27:46-06:00 | Cleanup remaining http:// reference URIs
+f64a0d78 | author 2026-05-07T17:25:17-04:00 | commit 2026-05-07T16:27:46-06:00 | docs: update stale Sphinx link in contributing guide
+04d75050 | author 2026-05-04T14:42:06-07:00 | commit 2026-05-04T14:42:06-07:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7411)
+f7822f7c | author 2026-05-03T13:51:27-06:00 | commit 2026-05-03T12:51:27-07:00 | v2.34.0.dev1
+561e4b68 | author 2026-05-03T13:38:48-06:00 | commit 2026-05-03T12:38:48-07:00 | Add inline types to Requests (#7272)
+8f6cda99 | author 2026-04-30T11:05:37-06:00 | commit 2026-04-30T10:05:37-07:00 | Add tests for hasattr/getattr usage on LookupDict (#7401)
+27e09819 | author 2026-04-30T16:35:13+02:00 | commit 2026-04-30T07:35:13-07:00 | Fix remaining typos (#7395)
+6ec76b4a | author 2026-04-27T18:08:18+03:00 | commit 2026-04-27T08:08:18-07:00 | Ruff rule UP038 has been removed (#7393)
+f43f750e | author 2026-04-24T08:19:25-06:00 | commit 2026-04-24T08:19:25-06:00 | Bump https://github.com/astral-sh/ruff-pre-commit (#7390)
+9450dd51 | author 2026-04-24T04:52:01-06:00 | commit 2026-04-24T05:52:01-05:00 | Create groups for GHA and pre-commit dependabot PRs (#7387)
+93bf5331 | author 2026-04-23T14:53:48-06:00 | commit 2026-04-23T13:53:48-07:00 | Update index.rst to match README info (#7386)
+79f4df84 | author 2026-04-20T12:32:32-07:00 | commit 2026-04-20T12:32:32-07:00 | Bump pypa/gh-action-pypi-publish from 1.13.0 to 1.14.0 (#7378)
+b294b08f | author 2026-04-20T18:24:32+02:00 | commit 2026-04-20T09:24:32-07:00 | Consider urllib3 version has 3 numbers at most (#7375) (#7376)
+5f3ff9b9 | author 2026-04-19T20:34:20+02:00 | commit 2026-04-19T11:34:20-07:00 | Fix typos discovered by codespell (#7371)
+514c1623 | author 2026-04-15T12:30:57-06:00 | commit 2026-04-15T11:30:57-07:00 | Update README and remove extraneous images (#7366)
+d2f6bdec | author 2026-04-15T16:06:46+01:00 | commit 2026-04-15T08:06:46-07:00 | Clarify decode_unicode behaviour in iter_{content,lines} docstrings (#7365)
+a044b020 | author 2026-04-15T08:56:38-06:00 | commit 2026-04-15T07:56:38-07:00 | Move DigestAuth hash algorithms to use usedforsecurity=False (#7310)
+16df2a09 | author 2026-04-14T21:04:46-06:00 | commit 2026-04-14T20:04:46-07:00 | Move pytest pin to support 9.x series (#7364)
+fe2063be | author 2026-04-14T11:58:28-06:00 | commit 2026-04-14T10:58:28-07:00 | Don't hide navigation on mobile webpage (#7360)
+4b0b1a3e | author 2026-04-11T18:05:37-06:00 | commit 2026-04-11T19:05:37-05:00 | Update pre-commit versions (#7348)
+185f587a | author 2026-04-11T13:39:24-06:00 | commit 2026-04-11T13:39:24-06:00 | Cleanup docs and add i18n wrappers (#7354)
+ef439eb7 | author 2026-04-05T09:31:02-06:00 | commit 2026-04-05T08:31:02-07:00 | Prevent Response self-reference in redirect history (#7328)
+cbce0313 | author 2026-03-31T16:21:33-06:00 | commit 2026-03-31T21:28:16-05:00 | Add Zizmor workflow and make initial updates
+6360477c | author 2026-03-30T18:25:42+00:00 | commit 2026-03-30T12:33:02-06:00 | Bump github/codeql-action from 4.34.1 to 4.35.1
+111d2b77 | author 2026-03-30T10:07:00-06:00 | commit 2026-03-30T09:07:00-07:00 | v2.33.1
+f0198e6d | author 2026-03-30T09:27:35-06:00 | commit 2026-03-30T08:27:35-07:00 | Fix malformed value parsing for Content-Type (#7309)
+bc7dd0fc | author 2026-03-30T09:24:49-06:00 | commit 2026-03-30T08:24:49-07:00 | Fix cosmetic header validity parsing regex (#7308)
+4443b1a8 | author 2026-03-30T09:23:00-06:00 | commit 2026-03-30T08:23:00-07:00 | Fix unintended test extra (#7306)
+389eea58 | author 2026-03-30T09:21:38-06:00 | commit 2026-03-30T08:21:38-07:00 | Cleanup extracted file after extract_zipped_path test (#7305)
+7407309c | author 2026-03-30T00:07:31-04:00 | commit 2026-03-29T21:07:31-07:00 | Packaging: DRY out extras definition (#7277)
+bc04dfd6 | author 2026-03-25T09:06:17-06:00 | commit 2026-03-25T08:06:17-07:00 | v2.33.0
+66d21cb0 | author 2026-03-25T08:57:56-06:00 | commit 2026-03-25T07:57:56-07:00 | Merge commit from fork
+8b9bc8fc | author 2026-03-24T23:18:38-06:00 | commit 2026-03-25T05:18:38+00:00 | Move badges to top of README (#7293)
+e331a288 | author 2026-03-24T23:15:21-06:00 | commit 2026-03-24T22:15:21-07:00 | Remove unused extraction call (#7292)
+753fd08c | author 2026-02-27T17:30:09+08:00 | commit 2026-03-24T19:36:48-06:00 | docs: fix FAQ grammar in httplib2 example
+774a0b83 | author 2023-10-18T14:59:43+02:00 | commit 2026-03-24T19:26:47-06:00 | docs(socks): same block as other sections
+9c72a41b | author 2026-03-23T17:26:06+00:00 | commit 2026-03-23T11:43:09-06:00 | Bump github/codeql-action from 4.33.0 to 4.34.1
+ebf71906 | author 2026-03-16T17:38:50+00:00 | commit 2026-03-19T12:44:23-06:00 | Bump github/codeql-action from 4.32.0 to 4.33.0
+0e4ae38f | author 2026-03-05T14:14:29-06:00 | commit 2026-03-05T13:14:29-07:00 | docs: exclude Response.is_permanent_redirect from API docs (#7244)
+d568f472 | author 2026-03-03T11:59:47-08:00 | commit 2026-03-03T12:59:47-07:00 | docs: clarify Quickstart POST example (#6960)
+b2a1d33f | author 2026-03-02T17:49:19-05:00 | commit 2026-03-03T11:46:41-07:00 | Increase chardet upper limit to 8
+392b01f2 | author 2026-03-02T20:34:25+00:00 | commit 2026-03-02T13:45:19-07:00 | Bump actions/download-artifact from 7.0.0 to 8.0.0
+27f8b40d | author 2026-03-02T18:43:39+00:00 | commit 2026-03-02T13:33:25-07:00 | Bump actions/upload-artifact from 6.0.0 to 7.0.0
+4bd79e39 | author 2026-02-22T19:37:16+03:30 | commit 2026-02-22T16:02:37-06:00 | Increase chardet upper limit to 7
+da9113c0 | author 2026-02-13T17:06:57-07:00 | commit 2026-02-13T18:06:57-06:00 | Add CODEOWNERS file to repo (#7208)
+a2ce3d8a | author 2026-02-13T15:48:20-07:00 | commit 2026-02-13T16:48:20-06:00 | Remove harden runner from publish workflow (#7207)
+5e7cb71c | author 2026-02-13T12:30:59-07:00 | commit 2026-02-13T13:23:44-07:00 | Bump version to dev for test publish
+00600b38 | author 2026-02-13T12:28:59-07:00 | commit 2026-02-13T13:23:44-07:00 | Update publish workflow and add test pypi option
+5f338446 | author 2026-02-13T06:22:04+03:30 | commit 2026-02-12T19:52:04-07:00 | Update docstring for Session.verify to include string support (#6859) (#6865)
+47914226 | author 2026-02-12T19:07:05-07:00 | commit 2026-02-12T19:07:05-07:00 | Fix empty netrc entry usage (#7205)
+1b40fdd0 | author 2026-02-10T17:29:35-07:00 | commit 2026-02-10T17:29:35-07:00 | Merge pull request #7200 from psf/dependabot/github_actions/step-security/harden-runner-2.14.2
+514b3f23 | author 2026-02-11T00:23:00+00:00 | commit 2026-02-11T00:23:00+00:00 | Bump step-security/harden-runner from 2.13.0 to 2.14.2
+dedee0f4 | author 2026-02-10T17:22:16-07:00 | commit 2026-02-10T17:22:16-07:00 | Merge pull request #7199 from psf/dependabot/github_actions/dessant/lock-threads-6.0.0
+71127755 | author 2026-02-10T23:59:55+00:00 | commit 2026-02-10T23:59:55+00:00 | Bump dessant/lock-threads from 5.0.0 to 6.0.0
+733b2018 | author 2026-02-10T16:36:31-07:00 | commit 2026-02-10T16:36:31-07:00 | Update floors for certifi and urllib3 (#7189)
+0c2bbe73 | author 2026-02-06T08:02:46-07:00 | commit 2026-02-06T08:02:46-07:00 | Drop support for Python 3.9 (#7196)
+32e26af3 | author 2026-02-04T18:01:16-07:00 | commit 2026-02-04T19:01:16-06:00 | Start testing Python 3.15 Alpha (#7195)
+421b8733 | author 2026-01-30T20:01:53-07:00 | commit 2026-01-30T20:01:53-07:00 | Merge pull request #7101 from psf/dependabot/github_actions/github/codeql-action-4.31.6
+96886367 | author 2026-01-31T02:32:11+00:00 | commit 2026-01-30T20:00:02-07:00 | Bump github/codeql-action from 4.30.8 to 4.31.6
+0b950d8e | author 2026-01-30T19:59:20-07:00 | commit 2026-01-30T19:59:20-07:00 | Merge pull request #7100 from psf/dependabot/github_actions/actions/setup-python-6.1.0
+42eaeb4d | author 2026-01-31T02:31:55+00:00 | commit 2026-01-30T19:53:54-07:00 | Bump actions/setup-python from 6.0.0 to 6.1.0
+49f89688 | author 2026-01-30T19:47:47-07:00 | commit 2026-01-30T19:47:47-07:00 | Merge pull request #7092 from psf/dependabot/github_actions/actions/checkout-6.0.0
+8e398336 | author 2026-01-31T02:31:46+00:00 | commit 2026-01-30T19:46:03-07:00 | Bump actions/checkout from 5.0.0 to 6.0.0
+5f33bdda | author 2026-01-30T19:45:13-07:00 | commit 2026-01-30T19:45:13-07:00 | Merge pull request #7073 from psf/dependabot/github_actions/actions/download-artifact-6.0.0
+ca78ca96 | author 2026-01-31T02:31:33+00:00 | commit 2026-01-30T19:38:25-07:00 | Bump actions/download-artifact from 5.0.0 to 6.0.0
+8e5ac8e0 | author 2026-01-30T19:36:42-07:00 | commit 2026-01-30T19:36:42-07:00 | Merge pull request #7071 from psf/dependabot/github_actions/actions/upload-artifact-5.0.0
+6c88b6b0 | author 2026-01-31T02:31:13+00:00 | commit 2026-01-31T02:31:13+00:00 | Bump actions/upload-artifact from 4.6.2 to 5.0.0
+cb2c8005 | author 2026-01-30T19:25:55-07:00 | commit 2026-01-30T19:25:55-07:00 | Migrate build system to PEP 517 (#7012)
+a389aaad | author 2026-01-30T19:12:40-07:00 | commit 2026-01-30T19:12:40-07:00 | Update maintainers in the AUTHORS.rst (#7191)
+f8bec2f7 | author 2026-01-30T14:10:27-07:00 | commit 2026-01-30T15:10:27-06:00 | Fix CI and build failures (#7190)
+70298332 | author 2025-10-15T20:45:42+09:00 | commit 2025-10-15T20:45:42+09:00 | Merge pull request #7042 from psf/dependabot/github_actions/github/codeql-action-4.30.8
+6e4134b2 | author 2025-10-13T16:16:05+00:00 | commit 2025-10-13T16:16:05+00:00 | Bump github/codeql-action from 3.30.0 to 4.30.8
+420d16bc | author 2025-09-09T18:00:19+09:00 | commit 2025-09-09T18:00:19+09:00 | Merge pull request #7026 from psf/dependabot/github_actions/actions/setup-python-6.0.0
+3c8decb9 | author 2025-09-09T00:09:47+00:00 | commit 2025-09-09T00:09:47+00:00 | Bump actions/setup-python from 5.6.0 to 6.0.0
+5a270e2a | author 2025-09-09T09:08:49+09:00 | commit 2025-09-09T09:08:49+09:00 | Merge pull request #7025 from psf/dependabot/github_actions/pypa/gh-action-pypi-publish-1.13.0
+7d8df1df | author 2025-09-08T16:18:37+00:00 | commit 2025-09-08T16:18:37+00:00 | Bump pypa/gh-action-pypi-publish from 1.12.4 to 1.13.0
+1c49660b | author 2025-09-02T02:56:17+00:00 | commit 2025-09-02T03:15:01-05:00 | Bump github/codeql-action from 3.29.0 to 3.30.0
+b25c87d7 | author 2025-08-18T13:23:20-07:00 | commit 2025-08-18T13:23:20-07:00 | v2.32.5
+131e5060 | author 2025-08-11T15:32:16-07:00 | commit 2025-08-11T15:32:16-07:00 | Merge pull request #7010 from psf/dependabot/github_actions/actions/checkout-5.0.0
+b336cb2b | author 2025-08-11T22:15:22+00:00 | commit 2025-08-11T22:15:22+00:00 | Bump actions/checkout from 4.2.0 to 5.0.0
+46e939b5 | author 2025-08-05T22:44:36-07:00 | commit 2025-08-06T07:36:19-05:00 | Update publish workflow to use `artifact-id` instead of `name`
+4b9c546a | author 2025-07-28T12:09:42-07:00 | commit 2025-07-28T12:09:42-07:00 | Merge pull request #6999 from psf/dependabot/github_actions/step-security/harden-runner-2.13.0
+7618dbef | author 2025-07-28T19:01:25+00:00 | commit 2025-07-28T19:01:25+00:00 | Bump step-security/harden-runner from 2.12.0 to 2.13.0
+2edca111 | author 2025-07-25T13:42:15-07:00 | commit 2025-07-25T14:42:15-06:00 | Add support for Python 3.14 and drop support for Python 3.8 (#6993)
+fec96cd5 | author 2025-07-18T21:54:31+05:30 | commit 2025-07-18T10:24:31-06:00 | Update Makefile rules (#6996)
+d58d8aa2 | author 2025-07-17T19:09:19-07:00 | commit 2025-07-18T02:09:19+00:00 | docs: clarify timeout parameter uses seconds in Session.request (#6994)
+91a3eabd | author 2025-06-16T17:38:11+00:00 | commit 2025-06-16T14:10:36-05:00 | Bump github/codeql-action from 3.28.5 to 3.29.0
+90fee087 | author 2025-06-13T09:42:08-07:00 | commit 2025-06-13T10:42:08-06:00 | Revert caching a default SSLContext (#6767)
+8ff173b1 | author 2024-07-28T18:14:06+05:30 | commit 2025-06-10T07:40:33-05:00 | Clarify error description in cloning instructions
+3f07f990 | author 2024-10-04T09:18:45-04:00 | commit 2025-06-09T21:54:25-05:00 | Fix typo in documentation for verify
+e57b5bf0 | author 2025-06-09T21:15:28-05:00 | commit 2025-06-09T21:32:45-05:00 | Add Trusted Publishing Release Workflow
+021dc729 | author 2025-06-09T11:26:42-05:00 | commit 2025-06-09T11:39:48-05:00 | Polish up release tooling for last manual release
+821770e8 | author 2025-06-09T10:21:47-05:00 | commit 2025-06-09T11:39:48-05:00 | Bump version and add release notes for v2.32.4
+59f8aa2a | author 2025-06-08T19:47:55+02:00 | commit 2025-06-08T12:47:55-05:00 | Add netrc file search information to authentication documentation (#6876)
+5b4b64c3 | author 2025-06-05T16:55:33+02:00 | commit 2025-06-05T09:55:33-05:00 | Add more tests to prevent regression of CVE 2024 47081
+7bc45877 | author 2025-06-05T13:21:46+02:00 | commit 2025-06-05T06:21:46-05:00 | Add new test to check netrc auth leak (#6962)
+96ba401c | author 2024-09-25T08:03:20-07:00 | commit 2025-06-04T10:39:25-05:00 | Only use hostname to do netrc lookup instead of netloc
+7341690e | author 2025-06-01T11:07:17-07:00 | commit 2025-06-01T11:07:17-07:00 | Merge pull request #6951 from tswast/patch-1
+6716d7c9 | author 2025-06-01T09:03:51-05:00 | commit 2025-06-01T09:03:51-05:00 | remove links
+a7e1c745 | author 2025-05-31T11:59:51-05:00 | commit 2025-05-31T11:59:51-05:00 | Update docs/conf.py
+c799b816 | author 2025-05-21T11:08:05-05:00 | commit 2025-05-21T11:08:05-05:00 | docs: fix dead links to kenreitz.org
+c65c7808 | author 2025-05-03T12:39:14-04:00 | commit 2025-05-03T11:39:14-05:00 | Add two more tests exercising the adapter (#6936)
+579cd9f2 | author 2025-03-31T10:43:23-07:00 | commit 2025-05-01T21:54:57-05:00 | Drop pypy 3.9 and add pypy 3.11 support
+c54d0347 | author 2025-04-28T10:36:20-07:00 | commit 2025-04-28T10:36:20-07:00 | Merge pull request #6939 from psf/dependabot/github_actions/actions/setup-python-5.6.0
+991f05dc | author 2025-04-28T17:28:05+00:00 | commit 2025-04-28T17:28:05+00:00 | Bump actions/setup-python from 5.5.0 to 5.6.0
+4ce9520a | author 2025-04-23T08:44:05-04:00 | commit 2025-04-23T07:44:05-05:00 | Update lint workflow to ubuntu-24.04
+42a1dd64 | author 2025-04-15T21:46:50-05:00 | commit 2025-04-15T21:46:50-05:00 | Merge pull request #6924 from RichieB2B/rfc5280
+c4c8e202 | author 2025-03-31T09:43:07-07:00 | commit 2025-03-31T09:43:07-07:00 | Merge pull request #6925 from psf/dependabot/github_actions/actions/setup-python-5.5.0
+a5cb4284 | author 2025-03-31T16:31:10+00:00 | commit 2025-03-31T16:31:10+00:00 | Bump actions/setup-python from 5.4.0 to 5.5.0
+2019450b | author 2025-03-29T14:53:45+01:00 | commit 2025-03-29T14:53:45+01:00 | Add key usage extension to test ca.crt
+1764cc93 | author 2025-02-20T10:43:13-08:00 | commit 2025-02-20T10:43:13-08:00 | Merge pull request #6899 from duzhuoshanwai/main
+e946665c | author 2025-02-19T10:05:28+08:00 | commit 2025-02-19T10:05:28+08:00 | Update advanced.rst
+8ba805fa | author 2025-02-17T06:40:19-06:00 | commit 2025-02-17T06:40:19-06:00 | Merge pull request #6897 from cjwatson/fix-test-certificates
+9ebebdef | author 2025-02-17T00:41:30+00:00 | commit 2025-02-17T00:41:30+00:00 | Regenerate test certificates
+50740966 | author 2025-02-17T00:39:07+00:00 | commit 2025-02-17T00:39:07+00:00 | Add CA constraint to test CA
+1b7c37ef | author 2025-02-13T08:49:49-08:00 | commit 2025-02-13T08:49:49-08:00 | Merge pull request #6529 from anupam-arista/patch-1
+5d31ddbf | author 2025-02-12T17:58:07+05:30 | commit 2025-02-12T17:58:07+05:30 | Update src/requests/models.py
+a2fd25ff | author 2025-02-11T21:28:59+05:30 | commit 2025-02-11T21:28:59+05:30 | Update models.py
+d96f9982 | author 2025-02-11T21:25:29+05:30 | commit 2025-02-11T21:25:29+05:30 | Update src/requests/models.py
+b25f2b5e | author 2025-02-11T07:49:26+05:30 | commit 2025-02-11T07:49:26+05:30 | Merge branch 'psf:main' into patch-1
+f761e74a | author 2025-02-10T13:13:26-08:00 | commit 2025-02-10T13:13:26-08:00 | Merge pull request #6880 from jakobheine/td/remove-urlrequired-from-docs
+f2a6ae5e | author 2025-02-03T08:58:57-08:00 | commit 2025-02-03T08:58:57-08:00 | Merge pull request #6883 from psf/dependabot/github_actions/actions/setup-python-5.4.0
+11f63a33 | author 2025-02-03T16:27:40+00:00 | commit 2025-02-03T16:27:40+00:00 | Bump actions/setup-python from 5.3.0 to 5.4.0
+e361622f | author 2025-02-01T19:42:06+00:00 | commit 2025-02-01T19:42:06+00:00 | docs(exceptions): Remove unused exception URLRequired from documentation
+fe0583ba | author 2025-01-27T09:39:35-08:00 | commit 2025-01-27T09:39:35-08:00 | Merge pull request #6875 from psf/dependabot/github_actions/github/codeql-action-3.28.5
+8c36da65 | author 2025-01-27T16:56:12+00:00 | commit 2025-01-27T16:56:12+00:00 | Bump github/codeql-action from 3.27.0 to 3.28.5
+b653d80d | author 2024-12-13T05:08:45+05:30 | commit 2024-12-13T05:08:45+05:30 | Merge branch 'psf:main' into patch-1
+23540c93 | author 2024-11-10T10:18:36-06:00 | commit 2024-11-10T10:18:36-06:00 | Merge pull request #6824 from psf/nateprewitt-patch-1
+ad959acf | author 2024-11-09T22:50:30-07:00 | commit 2024-11-09T22:50:30-07:00 | Remove old macOS runners
+a6cf27a7 | author 2024-11-02T13:13:02-07:00 | commit 2024-11-02T13:13:02-07:00 | Update vulnerability disclosure process (#6820)
+ed0b1b58 | author 2024-10-28T10:24:23-06:00 | commit 2024-10-28T10:24:23-06:00 | Merge pull request #6817 from psf/dependabot/github_actions/actions/setup-python-5.3.0
+1f16cffa | author 2024-10-28T10:24:12-06:00 | commit 2024-10-28T10:24:12-06:00 | Merge pull request #6818 from psf/dependabot/github_actions/github/codeql-action-3.27.0
+9787d0c0 | author 2024-10-28T16:05:20+00:00 | commit 2024-10-28T16:05:20+00:00 | Bump github/codeql-action from 3.26.0 to 3.27.0
+26664fa5 | author 2024-10-28T16:05:11+00:00 | commit 2024-10-28T16:05:11+00:00 | Bump actions/setup-python from 5.2.0 to 5.3.0
+7335bbf4 | author 2024-09-30T10:32:21-07:00 | commit 2024-09-30T10:32:21-07:00 | Merge pull request #6803 from psf/dependabot/github_actions/actions/checkout-4.2.0
+0bff2d94 | author 2024-09-30T16:34:20+00:00 | commit 2024-09-30T16:34:20+00:00 | Bump actions/checkout from 4.1.0 to 4.2.0
+1ae6fc31 | author 2024-09-19T06:19:03-05:00 | commit 2024-09-19T06:19:03-05:00 | Merge pull request #6802 from graingert/3.13
+5984296b | author 2024-09-18T19:40:02+01:00 | commit 2024-09-18T19:40:02+01:00 | Update tox.ini
+f519bbae | author 2024-09-18T19:14:19+01:00 | commit 2024-09-18T19:14:19+01:00 | add trove classifier for 3.13
+314e7c9c | author 2024-09-18T16:36:43+01:00 | commit 2024-09-18T16:36:43+01:00 | upgrade to pytest-httpbin 2.1.0 final
+92f10cec | author 2024-09-18T15:04:53+01:00 | commit 2024-09-18T15:04:53+01:00 | upgrade to pytest-httpbin 2.1.0rc1
+83e67c44 | author 2024-09-18T15:04:08+01:00 | commit 2024-09-18T15:04:08+01:00 | use allow-prereleases: true instead of 3.13-dev
+0f5ef1be | author 2024-09-18T15:03:08+01:00 | commit 2024-09-18T15:03:08+01:00 | Merge branch 'main' of github.com:psf/requests into 3.13
+f12ccbef | author 2024-09-02T10:37:44-07:00 | commit 2024-09-02T10:37:44-07:00 | Merge pull request #6797 from psf/dependabot/github_actions/actions/setup-python-5.2.0
+173890a4 | author 2024-09-02T16:56:26+00:00 | commit 2024-09-02T16:56:26+00:00 | Bump actions/setup-python from 5.1.0 to 5.2.0
+a3ce6f00 | author 2024-08-12T09:54:11-07:00 | commit 2024-08-12T09:54:11-07:00 | Merge pull request #6787 from psf/dependabot/github_actions/github/codeql-action-3.26.0
+877892e6 | author 2024-08-12T16:23:16+00:00 | commit 2024-08-12T16:23:16+00:00 | Bump github/codeql-action from 3.25.0 to 3.26.0
+79b74ef7 | author 2024-07-29T18:44:13-07:00 | commit 2024-07-29T18:44:13-07:00 | Merge pull request #6757 from nateprewitt/urllib-1.x-tests
+15e1f17b | author 2024-07-28T20:49:48-07:00 | commit 2024-07-29T08:49:17-05:00 | remove setuptools test command
+01353d3b | author 2024-07-23T04:28:03-07:00 | commit 2024-07-23T04:28:03-07:00 | Invert major version check
+4e383642 | author 2024-07-18T09:43:49-07:00 | commit 2024-07-18T10:20:38-07:00 | Add conditional string encoding based on urllib3 major version
+f8aa36b9 | author 2024-07-01T18:08:04-07:00 | commit 2024-07-01T18:08:04-07:00 | Test on urllib3 1.26.x
+06d2a384 | author 2024-07-01T10:46:41+05:30 | commit 2024-07-01T10:46:41+05:30 | Merge branch 'psf:main' into patch-1
+0e322af8 | author 2024-05-29T08:36:10-07:00 | commit 2024-05-29T08:36:10-07:00 | v2.32.3
+e1887993 | author 2024-05-29T08:23:39-07:00 | commit 2024-05-29T08:23:39-07:00 | Don't create default SSLContext if ssl module isn't present (#6724)
+145b5399 | author 2024-05-24T14:37:06-07:00 | commit 2024-05-24T14:37:06-07:00 | Merge pull request #6716 from sigmavirus24/bug/6715
+b1d73ddb | author 2024-05-24T09:00:52-07:00 | commit 2024-05-24T11:38:10-07:00 | Don't use default SSLContext with custom poolmanager kwargs
+6badbac6 | author 2024-05-22T14:43:57-06:00 | commit 2024-05-24T11:38:06-07:00 | Update HISTORY.md
+2e145223 | author 2024-05-23T11:51:07-07:00 | commit 2024-05-23T11:51:07-07:00 | Start testing on 3.13 beta
+a62a2d35 | author 2024-05-22T06:51:48-05:00 | commit 2024-05-22T06:53:24-05:00 | Allow for overriding of specific pool key params
+88dce9d8 | author 2024-05-21T11:49:22-07:00 | commit 2024-05-21T11:49:22-07:00 | v2.32.2
+c98e4d13 | author 2024-05-21T09:41:18-07:00 | commit 2024-05-21T09:41:18-07:00 | Merge pull request #6710 from nateprewitt/api_rename
+92075b33 | author 2024-05-21T09:28:30-07:00 | commit 2024-05-21T09:28:30-07:00 | Add deprecation warning
+aa1461b6 | author 2024-05-21T05:40:52-07:00 | commit 2024-05-21T05:42:49-07:00 | Move _get_connection to get_connection_with_tls_context
+970e8cec | author 2024-05-20T15:02:29-07:00 | commit 2024-05-20T15:02:29-07:00 | v2.32.1
+d6ebc4a2 | author 2024-05-20T08:46:49-07:00 | commit 2024-05-20T08:46:49-07:00 | v2.32.0
+9a40d127 | author 2024-05-15T22:07:26+02:00 | commit 2024-05-15T14:07:26-06:00 | Avoid reloading root certificates to improve concurrent performance (#6667)
+0c030f78 | author 2024-05-14T19:15:19-05:00 | commit 2024-05-14T19:15:19-05:00 | Merge pull request #6702 from nateprewitt/no_char_detection
+555b870e | author 2024-05-14T14:59:26-07:00 | commit 2024-05-14T15:26:04-07:00 | Allow character detection dependencies to be optional in post-packaging steps
+d6dded3f | author 2024-05-12T16:33:47-05:00 | commit 2024-05-12T16:33:47-05:00 | Merge pull request #6700 from franekmagiera/update-redirect-to-invalid-uri-test
+bf24b7d8 | author 2024-05-12T22:08:24+02:00 | commit 2024-05-12T22:08:24+02:00 | Use an invalid URI that will not cause httpbin to throw 500
+2d5f5477 | author 2024-04-23T11:50:19-06:00 | commit 2024-04-23T10:50:19-07:00 | Pin 3.8 and 3.9 runners back to macos-13 (#6688)
+f1bb07d3 | author 2024-04-15T11:01:39-06:00 | commit 2024-04-15T11:01:39-06:00 | Merge pull request #6687 from psf/dependabot/github_actions/github/codeql-action-3.25.0
+60047ade | author 2024-04-15T16:40:35+00:00 | commit 2024-04-15T16:40:35+00:00 | Bump github/codeql-action from 3.24.0 to 3.25.0
+31ebb810 | author 2024-04-11T14:49:35-05:00 | commit 2024-04-11T14:49:35-05:00 | Merge pull request #6682 from frenzymadness/pytest8
+cc23d1c6 | author 2024-04-11T21:10:36+02:00 | commit 2024-04-11T21:10:36+02:00 | Fix compatibility with pytest 8
+0790ea42 | author 2024-04-11T07:10:57-07:00 | commit 2024-04-11T07:10:57-07:00 | Merge pull request #6680 from mbeijen/rfc9110
+e45b4289 | author 2024-04-08T21:47:12+02:00 | commit 2024-04-08T21:48:24+02:00 | Add rfc9110 HTTP status code names
+2a438c27 | author 2024-04-01T10:36:47-07:00 | commit 2024-04-01T10:36:47-07:00 | Merge pull request #6677 from psf/dependabot/github_actions/actions/setup-python-5.1.0
+2daa7b52 | author 2024-04-01T17:00:20+00:00 | commit 2024-04-01T17:00:20+00:00 | Bump actions/setup-python from 5.0.0 to 5.1.0
+8dd3b26b | author 2024-03-18T16:38:16-05:00 | commit 2024-03-18T16:38:16-05:00 | Merge pull request #6302 from flysee/main
+13d892bd | author 2024-03-18T22:33:17+08:00 | commit 2024-03-18T22:33:17+08:00 | Additional should_bypass_proxies function test cases
+1604e20f | author 2022-12-07T11:24:22+00:00 | commit 2024-03-18T15:36:36+08:00 | Fix the proxy_bypass_registry function all returning true in some cases.
+eeafb6ab | author 2024-03-14T06:25:24-05:00 | commit 2024-03-14T06:25:24-05:00 | Merge pull request #6662 from sigmavirus24/fix-tls-floppy
+a94e9b53 | author 2024-03-13T15:58:45-05:00 | commit 2024-03-14T06:06:22-05:00 | Add local TLS server
+a58d7f2f | author 2024-03-11T06:21:59-05:00 | commit 2024-03-11T06:21:59-05:00 | Merge pull request #6655 from sigmavirus24/fix-tls-floppy
+c0813a2d | author 2024-03-03T07:00:49-06:00 | commit 2024-03-06T11:28:13-06:00 | Use TLS settings in selecting connection pool
+eea3bbf9 | author 2024-02-23T06:26:38-06:00 | commit 2024-02-23T06:26:38-06:00 | Merge pull request #6562 from amkarn258/issue-6223
+f3f2611d | author 2024-02-23T05:30:46-06:00 | commit 2024-02-23T05:30:46-06:00 | Merge pull request #6583 from EFord36/fix-broken-links
+a0e79bad | author 2023-11-24T11:05:45+00:00 | commit 2024-02-23T10:26:21+00:00 | update broken rfc link
+0a7f662a | author 2023-11-24T11:04:54+00:00 | commit 2024-02-23T10:26:21+00:00 | Make example URL format a literal rather than an actual link
+5f1c3c22 | author 2023-11-24T11:04:32+00:00 | commit 2024-02-23T10:26:21+00:00 | remove section with broken link to survey
+541aa80c | author 2023-11-24T11:04:16+00:00 | commit 2024-02-23T10:26:21+00:00 | update urllib3 docs link
+d3b3399e | author 2023-11-24T10:44:09+00:00 | commit 2024-02-23T10:25:50+00:00 | update authors github link
+0ec2780c | author 2023-11-24T10:37:33+00:00 | commit 2024-02-23T10:25:50+00:00 | update broken github pagination link
+b8be93a7 | author 2024-02-22T18:53:25-06:00 | commit 2024-02-22T18:53:25-06:00 | Merge pull request #6589 from bruceadams/super_len_str_utf-8
+3587a5f8 | author 2024-02-22T18:49:42-06:00 | commit 2024-02-22T18:49:42-06:00 | Merge pull request #6644 from sigmavirus24/bug/6643
+60389df6 | author 2024-02-21T19:09:48-06:00 | commit 2024-02-22T18:36:44-06:00 | Trim excess leading path separators
+382fc2c0 | author 2024-02-22T12:27:37-08:00 | commit 2024-02-22T12:27:37-08:00 | Merge pull request #6629 from Tarty/fix-6628-jsondecode-error-not-deserializable
+7a13c041 | author 2024-02-20T15:44:43-08:00 | commit 2024-02-20T15:44:43-08:00 | Merge pull request #6642 from nateprewitt/drop_python_37
+58cea7a7 | author 2024-02-20T15:22:20-08:00 | commit 2024-02-20T15:37:46-08:00 | Drop support for CPython 3.7
+9439fad0 | author 2024-02-20T17:32:57-06:00 | commit 2024-02-20T17:32:57-06:00 | Merge pull request #6641 from nateprewitt/fix_ci
+8fa43023 | author 2024-02-20T15:04:04-08:00 | commit 2024-02-20T15:04:38-08:00 | Update Sphinx to work with latest readthedocs requirements
+28855fd4 | author 2024-02-20T13:58:26-08:00 | commit 2024-02-20T13:58:26-08:00 | Update supported copies of PyPy
+5fc10bf1 | author 2024-02-20T13:37:25-08:00 | commit 2024-02-20T13:37:25-08:00 | Fix httpbin pin for test suite
+46c1a3d8 | author 2024-02-20T14:04:33-06:00 | commit 2024-02-20T14:04:33-06:00 | Merge pull request #6640 from nateprewitt/community_docs_cleanup
+6106a63e | author 2024-02-20T11:58:35-08:00 | commit 2024-02-20T11:58:35-08:00 | Cleanup defunct links from community docs page
+4f3f189d | author 2024-02-05T20:54:26-06:00 | commit 2024-02-05T20:54:26-06:00 | Merge pull request #6632 from psf/dependabot/github_actions/github/codeql-action-3.24.0
+a5a0e4b5 | author 2024-02-05T16:38:01+00:00 | commit 2024-02-05T16:38:01+00:00 | Bump github/codeql-action from 3.23.0 to 3.24.0
+3ff3ff21 | author 2024-01-31T17:07:35+01:00 | commit 2024-01-31T17:13:53+01:00 | Fix #6628 - JSONDecodeError are not deserializable
+96b22fa1 | author 2024-01-08T11:56:01-06:00 | commit 2024-01-08T11:56:01-06:00 | Merge pull request #6619 from psf/dependabot/github_actions/github/codeql-action-3.23.0
+b0e6c9bf | author 2024-01-08T17:01:37+00:00 | commit 2024-01-08T17:01:37+00:00 | Bump github/codeql-action from 3.22.11 to 3.23.0
+72eccc8d | author 2023-12-23T12:33:48-06:00 | commit 2023-12-23T12:33:48-06:00 | Merge pull request #6612 from miketheman/fix-docs-urls
+25939d87 | author 2023-12-23T18:15:33+00:00 | commit 2023-12-23T18:15:33+00:00 | add myself
+bfba9dc6 | author 2023-12-23T18:09:08+00:00 | commit 2023-12-23T18:09:55+00:00 | docs: replace concrete URLs with references
+f23346a9 | author 2023-12-23T17:36:34+00:00 | commit 2023-12-23T17:36:34+00:00 | Revert "Merge pull request #6605 from jaikishpai/fix-#6604"
+f3f97844 | author 2023-12-23T11:24:56-06:00 | commit 2023-12-23T11:24:56-06:00 | Merge pull request #6613 from miketheman/add-socks-label
+b5bd0f14 | author 2023-12-23T17:17:34+00:00 | commit 2023-12-23T17:17:34+00:00 | docs: add label to socks heading
+242d3113 | author 2023-12-23T16:16:50+00:00 | commit 2023-12-23T16:16:50+00:00 | docs: specify sphinx dirhtml builder
+1396eb6f | author 2023-12-19T22:17:55-08:00 | commit 2023-12-19T22:17:55-08:00 | Merge pull request #6605 from jaikishpai/fix-#6604
+e4c821a2 | author 2023-12-18T09:30:42-08:00 | commit 2023-12-18T09:30:42-08:00 | Merge pull request #6607 from psf/dependabot/github_actions/github/codeql-action-3.22.11
+421b1f17 | author 2023-12-18T16:39:47+00:00 | commit 2023-12-18T16:39:47+00:00 | Bump github/codeql-action from 2.22.1 to 3.22.11
+1447bccc | author 2023-12-17T22:34:30+01:00 | commit 2023-12-17T22:34:30+01:00 | fix for ##6604
+3b5978fc | author 2023-12-16T14:24:02-06:00 | commit 2023-12-16T14:24:02-06:00 | Merge pull request #6592 from atatuzuner61/bug/6584
+1ddf014f | author 2023-12-16T07:30:18-06:00 | commit 2023-12-16T07:30:18-06:00 | Merge pull request #6600 from MestreLion/MestreLion-connection-timeout-note
+92f9e431 | author 2023-12-16T07:29:50-06:00 | commit 2023-12-16T07:29:50-06:00 | Update docs/user/advanced.rst
+951dd15f | author 2023-12-16T07:26:23-06:00 | commit 2023-12-16T07:26:23-06:00 | Update docs/user/advanced.rst
+51d0d83e | author 2023-12-16T07:24:37-06:00 | commit 2023-12-16T07:24:37-06:00 | Merge pull request #6603 from nsoranzo/rtd_config
+c7c2ebf1 | author 2023-12-15T20:59:51+00:00 | commit 2023-12-15T20:59:56+00:00 | Add now mandatory readthedocs config file
+a64f32ba | author 2023-12-13T10:05:12-03:00 | commit 2023-12-13T10:05:12-03:00 | Add note on connection timeout being larger than specified. Fix #5773
+a25fde69 | author 2023-12-11T08:11:07-08:00 | commit 2023-12-11T08:11:07-08:00 | Merge pull request #6599 from psf/dependabot/github_actions/actions/setup-python-5.0.0
+ba67dc8d | author 2023-12-11T16:07:15+00:00 | commit 2023-12-11T16:07:15+00:00 | Bump actions/setup-python from 4.7.0 to 5.0.0
+769bc3ae | author 2023-12-01T09:18:02-08:00 | commit 2023-12-01T09:18:02-08:00 | Merge pull request #6596 from psf/fix-autoclose-automtaion
+d6ffd868 | author 2023-12-01T08:05:59-06:00 | commit 2023-12-01T08:05:59-06:00 | Update close-issues.yml
+3fd309a5 | author 2023-11-28T13:17:49-05:00 | commit 2023-11-29T15:42:57-05:00 | Enhance `super_len` to count encoded bytes for str
+ec84f2c5 | author 2023-11-29T12:27:18-05:00 | commit 2023-11-29T12:27:18-05:00 | Fixes to test
+889910c7 | author 2023-11-29T12:24:15-05:00 | commit 2023-11-29T12:24:15-05:00 | Added tests for status code 425 definitions.
+b37878d3 | author 2023-11-28T18:12:22-05:00 | commit 2023-11-28T18:12:22-05:00 | Too early definition added to 425 status code type
+f6707042 | author 2023-11-27T17:27:43-05:00 | commit 2023-11-27T17:27:43-05:00 | Unit test for string containing multi-byte UTF-8
+0b4d4941 | author 2023-11-22T09:10:47-06:00 | commit 2023-11-22T09:10:47-06:00 | Merge pull request #6581 from EFord36/typo-fix
+15849947 | author 2023-11-22T11:31:53+00:00 | commit 2023-11-22T11:34:04+00:00 | fix docstring typo: a -> as
+c6de5a14 | author 2023-11-20T10:37:07-06:00 | commit 2023-11-20T10:37:07-06:00 | Merge pull request #6580 from psf/dependabot/github_actions/dessant/lock-threads-5.0.0
+e66a07b2 | author 2023-11-20T16:28:17+00:00 | commit 2023-11-20T16:28:17+00:00 | Bump dessant/lock-threads from 4.0.1 to 5.0.0
+9e98a874 | author 2023-11-15T23:44:49-08:00 | commit 2023-11-15T23:44:49-08:00 | Merge pull request #6574 from msea1/matthew/fix_space
+c32b0462 | author 2023-11-15T17:00:28-08:00 | commit 2023-11-15T17:00:28-08:00 | Fix missing space in error message
+89cde235 | author 2023-11-04T23:20:21+05:30 | commit 2023-11-04T23:20:21+05:30 | checkstyle
+d7490c9d | author 2023-10-31T22:36:39+05:30 | commit 2023-10-31T22:36:39+05:30 | Update src/requests/packages.py
+e9b1217c | author 2023-10-31T20:37:59+05:30 | commit 2023-10-31T20:37:59+05:30 | added handling for chardet and charset_normalizer imports
+ad761abc | author 2023-10-31T00:50:10+05:30 | commit 2023-10-31T00:50:10+05:30 | every chardet package maps to requests.packages.chardet.* package respectively
+839a8ede | author 2023-10-17T23:08:52-07:00 | commit 2023-10-17T23:08:52-07:00 | Merge pull request #6552 from swims-hjkl/issue/test_header_validation
+a8e9c1b4 | author 2023-10-18T07:40:50+05:30 | commit 2023-10-18T07:40:50+05:30 | added assert statements into tests/test_requests/test_header_validation in regards to the issue #6551
+b55bb15c | author 2023-10-11T09:29:20-07:00 | commit 2023-10-11T09:29:20-07:00 | Merge pull request #6527 from sigmavirus24/update-templates

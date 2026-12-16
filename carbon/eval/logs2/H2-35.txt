@@ -1,0 +1,300 @@
+e930732 | author 2026-12-06T22:13:47-05:00 | commit 2026-12-06T22:13:53-05:00 | AgentKey: the black sheep of the PKey family :(
+2ef5c32 | author 2026-12-06T21:53:43-05:00 | commit 2026-12-06T21:54:19-05:00 | Apply lint roller
+13d9e6a | author 2026-12-06T21:52:30-05:00 | commit 2026-12-06T21:52:43-05:00 | Bad dayjob habits! Bad!!
+b0c8515 | author 2026-12-06T21:43:53-05:00 | commit 2026-12-06T21:44:56-05:00 | Changelog entry for previous two fixes, as a unit
+b82da74 | author 2026-12-06T21:43:53-05:00 | commit 2026-12-06T21:44:29-05:00 | Fold list-of-key-types into PKey classmethod
+217eb32 | author 2026-12-06T21:21:40-05:00 | commit 2026-12-06T21:44:20-05:00 | Add identity_suffix/identity_filename to PKey tree
+0e9ccb9 | author 2026-10-17T22:36:42-04:00 | commit 2026-10-17T22:36:52-04:00 | Cut 5.1.0
+bd94040 | author 2026-10-17T22:32:54-04:00 | commit 2026-10-17T22:32:54-04:00 | Merge branch '5.0'
+29acbf3 | author 2026-10-17T22:31:30-04:00 | commit 2026-10-17T22:31:59-04:00 | Remove old refs to gssapi doc page
+4539091 | author 2026-10-17T22:28:02-04:00 | commit 2026-10-17T22:29:35-04:00 | Changelog sphinx fixes
+4ffcaf9 | author 2026-10-17T21:48:23-04:00 | commit 2026-10-17T21:49:26-04:00 | Cut 5.0.1
+7191f9b | author 2026-10-17T20:25:24-04:00 | commit 2026-10-17T20:35:32-04:00 | Metadata/CI updates
+2111304 | author 2026-10-17T16:14:41-04:00 | commit 2026-10-17T20:26:28-04:00 | Fix some issues preventing use of unusual/buggy keys via agent
+d87f9c0 | author 2026-10-10T17:28:09-04:00 | commit 2026-10-10T17:28:09-04:00 | Merge branch '5.0'
+11f9840 | author 2026-10-10T17:16:27-04:00 | commit 2026-10-10T17:27:24-04:00 | Fix #2628: update default of RSAKey.sign_ssh_data
+ad6464a | author 2026-10-10T17:26:44-04:00 | commit 2026-10-10T17:26:44-04:00 | Merge branch '5.0'
+c2f20ee | author 2026-10-10T17:16:27-04:00 | commit 2026-10-10T17:23:13-04:00 | Fix #2961: update default of RSAKey.sign_ssh_data
+142f593 | author 2026-08-29T16:44:45-04:00 | commit 2026-08-29T16:45:20-04:00 | Add annotations future for type hint
+7b744a5 | author 2026-08-29T16:39:37-04:00 | commit 2026-08-29T16:39:51-04:00 | Merge branch 'kex-mlkem-int' into main
+2570bb1 | author 2026-08-29T14:13:26-04:00 | commit 2026-08-29T14:22:36-04:00 | Unify _FakeTransport with real FakeTransport
+ca1659b | author 2026-08-29T14:09:36-04:00 | commit 2026-08-29T14:09:56-04:00 | I really need to dig up some typing related PRs
+8a1b737 | author 2026-08-29T13:10:29-04:00 | commit 2026-08-29T13:10:49-04:00 | Unify Alex's branch with latest main re: pkey test string literal format
+e854862 | author 2026-08-09T18:09:58-04:00 | commit 2026-08-09T18:09:58-04:00 | Add ML-KEM hybrid post-quantum key exchange support
+b3f7119 | author 2026-05-09T15:39:05-04:00 | commit 2026-05-09T15:39:05-04:00 | Weird how this wasn't an issue earlier?
+d60d5c1 | author 2026-05-09T14:42:14-04:00 | commit 2026-05-09T14:42:14-04:00 | Unclear why my .readthedocs.yaml files were out of sync?
+710cc5c | author 2026-05-09T14:17:52-04:00 | commit 2026-05-09T14:17:52-04:00 | What's a few weeks between friends?
+ea93c59 | author 2026-04-04T12:46:07-04:00 | commit 2026-04-04T12:46:07-04:00 | Fix up Ed25519Key so it has non-erroring repr() during fatal errors
+5b90ef9 | author 2026-04-04T12:45:50-04:00 | commit 2026-04-04T12:45:50-04:00 | ruff/isort
+f3864b6 | author 2026-03-29T19:19:29-04:00 | commit 2026-03-29T19:31:56-04:00 | Changelog fixes
+acd4bc1 | author 2026-03-29T16:04:34-04:00 | commit 2026-03-29T19:31:56-04:00 | Replace hardcoded PEM format in PKey.write* with new parameter
+6fa1556 | author 2026-03-01T14:22:03-05:00 | commit 2026-03-01T15:43:48-05:00 | Bump group-exchange kex min_bits to 2048
+eb87ad3 | author 2026-02-28T21:10:29-05:00 | commit 2026-03-01T15:43:48-05:00 | Fix some tests that were incorrectly passing
+1ecc933 | author 2026-02-28T20:14:25-05:00 | commit 2026-03-01T15:43:48-05:00 | Remove GSSAPI support :(
+9bf5fca | author 2026-02-28T17:59:27-05:00 | commit 2026-03-01T15:43:48-05:00 | Remove SHA1-based (non-GSS) kex methods
+b8f75c7 | author 2026-02-21T22:10:42-05:00 | commit 2026-03-01T15:43:48-05:00 | Lintin' ain't easy
+6ba6392 | author 2026-02-21T21:33:49-05:00 | commit 2026-03-01T15:43:48-05:00 | Fix or remove last few ssh-rsa related tests
+6f02c1e | author 2026-02-21T21:23:23-05:00 | commit 2026-03-01T15:43:48-05:00 | Streamline RSA pubkey algorithm handling now that SHA1 is gone
+d99939c | author 2026-02-21T21:13:03-05:00 | commit 2026-03-01T15:43:48-05:00 | Fold smarter _choose_fallback_pubkey_algorithm into base AuthHandler
+a448945 | author 2026-02-15T16:11:44-05:00 | commit 2026-03-01T15:43:48-05:00 | Remove SHA1 support from RSA key handling
+3d63eb6 | author 2026-02-21T21:58:54-05:00 | commit 2026-03-01T15:43:35-05:00 | Preemptive version bump: 5.0.0
+871775c | author 2026-02-21T22:10:51-05:00 | commit 2026-03-01T15:43:35-05:00 | TODOs for CI
+df12055 | author 2026-02-21T17:40:17-05:00 | commit 2026-03-01T15:43:35-05:00 | Bit o' typin
+940b3f3 | author 2026-02-15T21:09:53-05:00 | commit 2026-03-01T15:43:35-05:00 | Test comment
+d9abe86 | author 2026-02-21T17:22:10-05:00 | commit 2026-03-01T15:43:35-05:00 | Make agent signing test cert/no-cert into real test param
+526d4e9 | author 2026-02-15T16:30:26-05:00 | commit 2026-03-01T15:43:35-05:00 | Fix case in comment ref to OpenSSH config key
+484dbb2 | author 2026-02-15T17:45:32-05:00 | commit 2026-03-01T15:43:35-05:00 | Make a skipping test properly pytest.skip
+fd0cb8b | author 2026-02-15T17:28:28-05:00 | commit 2026-03-01T15:43:35-05:00 | Add random type hint
+9b0a173 | author 2026-02-15T14:15:33-05:00 | commit 2026-03-01T15:43:35-05:00 | Ruff (including its isort-like behavior) cleanup - partial
+4cd2688 | author 2026-02-15T14:12:19-05:00 | commit 2026-02-15T14:26:03-05:00 | Add some tests proving password/exception support in newer PKey constructors
+a3c96df | author 2026-02-15T14:11:49-05:00 | commit 2026-02-15T14:26:03-05:00 | Add password= to PKey.from_type_string
+31ea530 | author 2026-02-15T14:08:31-05:00 | commit 2026-02-15T14:26:03-05:00 | Make PKey.from_path pass(word/phrase) kwarg consistent with friends
+b89a185 | author 2026-02-01T16:42:48-05:00 | commit 2026-02-15T13:56:28-05:00 | Don't mention specific versions when noting backwards incompatible TODOs
+7484912 | author 2026-02-15T13:55:57-05:00 | commit 2026-02-15T13:55:57-05:00 | RIP, demos.
+8697158 | author 2025-10-19T22:49:59-04:00 | commit 2025-10-19T22:49:59-04:00 | Latest orb
+05fd319 | author 2025-10-19T11:55:57-04:00 | commit 2025-10-19T11:55:57-04:00 | Let's not VCS uv.lock in libraries
+f5202c6 | author 2025-10-18T15:41:46-04:00 | commit 2025-10-18T15:41:46-04:00 | Python 3.14-capable Invoke dev req
+eecc96a | author 2025-10-18T15:41:30-04:00 | commit 2025-10-18T15:41:30-04:00 | Toml autoformat
+64bd390 | author 2025-10-18T15:29:14-04:00 | commit 2025-10-18T15:29:14-04:00 | CircleCI got Python 3.14
+0dfc2d5 | author 2025-10-18T15:28:31-04:00 | commit 2025-10-18T15:28:31-04:00 | Minor RTD config update
+d9ab89a | author 2025-08-04T11:55:11-04:00 | commit 2025-08-04T11:55:11-04:00 | Bump to newer invocations, mostly for cryptography's CI's sake
+6ab6803 | author 2025-08-04T10:46:39-04:00 | commit 2025-08-04T10:46:39-04:00 | Remove old setuptools extras from the install docs
+0e6a651 | author 2025-08-03T21:07:33-04:00 | commit 2025-08-03T21:19:09-04:00 | Update RTD configs re: new world order
+aad0370 | author 2025-08-03T20:59:12-04:00 | commit 2025-08-03T21:01:02-04:00 | Cut 4.0.0 in changelog
+76f2406 | author 2025-08-03T20:53:32-04:00 | commit 2025-08-03T21:01:02-04:00 | Speling
+8c4277c | author 2025-08-03T20:25:47-04:00 | commit 2025-08-03T21:01:02-04:00 | Fix syntax-warning-throwing unittest method call
+d3a9617 | author 2025-08-03T20:24:14-04:00 | commit 2025-08-03T21:01:02-04:00 | Test existence of root module dunder version
+9579700 | author 2025-08-03T20:24:04-04:00 | commit 2025-08-03T21:01:02-04:00 | Nuke mentions of specific Python 3.x versions from docs etc
+dbfd52c | author 2025-08-03T20:23:36-04:00 | commit 2025-08-03T21:01:02-04:00 | Administrivia update: Python>=3.9, pyproject.toml, etc
+c2ba378 | author 2025-08-03T20:22:14-04:00 | commit 2025-08-03T20:22:14-04:00 | Remove outdated version check in GSS module
+2af0dd7 | author 2025-07-20T15:18:33-04:00 | commit 2025-07-20T15:18:33-04:00 | I'm good at my job, honest
+e534b1a | author 2025-07-20T12:40:39-04:00 | commit 2025-07-20T13:45:01-04:00 | Fixes #973: remove DSA/DSS support
+3523feb | author 2025-07-20T13:44:31-04:00 | commit 2025-07-20T13:45:01-04:00 | Tweak .gitignore to more safely ignore top level docs/
+ed8b097 | author 2025-02-03T21:34:27-05:00 | commit 2025-02-03T21:34:27-05:00 | Cut 3.5.1
+1d9e496 | author 2025-02-03T21:33:51-05:00 | commit 2025-02-03T21:33:51-05:00 | Changelog re #2490, closes #2490
+3acc790 | author 2025-01-16T14:46:19-05:00 | commit 2025-02-03T21:26:37-05:00 | When decrypting a private key, unpad it before deserialization
+23f9200 | author 2024-09-15T19:57:50-04:00 | commit 2024-09-15T19:57:50-04:00 | Cut 3.5.0
+eb7dbbc | author 2024-09-15T19:09:54-04:00 | commit 2024-09-15T19:39:43-04:00 | Changelog closes #982, re #2444, re #2157
+977913f | author 2024-09-15T19:03:45-04:00 | commit 2024-09-15T19:39:43-04:00 | Refactor the AES-GCM support a bunch
+f2ebac5 | author 2024-09-15T19:02:40-04:00 | commit 2024-09-15T19:02:40-04:00 | Remove debug logging from PR
+f5d4ff3 | author 2024-09-15T19:02:07-04:00 | commit 2024-09-15T19:02:07-04:00 | Comment edits
+e53c46b | author 2024-09-15T19:01:23-04:00 | commit 2024-09-15T19:01:23-04:00 | Version bump to 3.5 for feature update
+86ecbf4 | author 2024-09-11T11:55:16+01:00 | commit 2024-09-14T18:51:33-04:00 | fix syntax formatting
+39871d2 | author 2024-09-11T09:04:42+01:00 | commit 2024-09-14T18:51:33-04:00 | add support for aes256-gcm and aes128-gcm
+d2e7c0c | author 2024-09-14T18:51:06-04:00 | commit 2024-09-14T18:51:06-04:00 | Merge branch '3.4'
+dd4bc9f | author 2024-09-14T18:51:01-04:00 | commit 2024-09-14T18:51:01-04:00 | Merge branch '3.3' into 3.4
+82e035c | author 2024-09-14T18:50:39-04:00 | commit 2024-09-14T18:50:39-04:00 | Fix silly little bug in Channel tests
+10115b7 | author 2024-08-11T14:56:33-04:00 | commit 2024-08-11T14:56:33-04:00 | Merge branch '3.4'
+a498e03 | author 2024-08-11T14:56:05-04:00 | commit 2024-08-11T14:56:05-04:00 | Cut 3.4.1
+fed3813 | author 2024-08-11T14:55:42-04:00 | commit 2024-08-11T14:55:42-04:00 | Merge branch '3.3' into 3.4
+01fb98f | author 2024-08-11T14:54:38-04:00 | commit 2024-08-11T14:54:38-04:00 | Cut 3.3.2
+b8151e2 | author 2024-08-11T14:50:45-04:00 | commit 2024-08-11T14:50:45-04:00 | Merge branch '3.4'
+02242c5 | author 2024-08-11T14:50:45-04:00 | commit 2024-08-11T14:50:45-04:00 | Merge branch '3.3' into 3.4
+8e6aa00 | author 2024-08-11T14:50:43-04:00 | commit 2024-08-11T14:50:43-04:00 | Changelog re #2419, fixes #2419, closes #2421
+5ca3df2 | author 2024-07-22T17:04:15+02:00 | commit 2024-08-11T14:47:38-04:00 | fix: Update the import path for TripleDES Cipher
+26f8d11 | author 2024-08-11T14:42:30-04:00 | commit 2024-08-11T14:42:30-04:00 | Merge branch '3.4'
+8253561 | author 2024-08-11T14:41:22-04:00 | commit 2024-08-11T14:41:22-04:00 | Merge branch '3.3' into 3.4
+df62762 | author 2024-08-11T14:39:46-04:00 | commit 2024-08-11T14:39:46-04:00 | Changelog re #2420, closes #2420
+4c5e1a9 | author 2024-07-22T15:53:09+01:00 | commit 2024-08-11T14:38:03-04:00 | Fix detection of SHA1 signing support
+51eb55d | author 2024-02-10T22:17:05-05:00 | commit 2024-02-10T22:17:05-05:00 | Merge branch '3.4'
+23589f0 | author 2024-02-10T22:17:04-05:00 | commit 2024-02-10T22:17:04-05:00 | I really gotta add some local pre-push hooks back...
+834b8e7 | author 2024-02-10T21:30:01-05:00 | commit 2024-02-10T21:30:01-05:00 | Merge branch '3.4'
+9f6fe4c | author 2024-02-10T21:29:48-05:00 | commit 2024-02-10T21:29:50-05:00 | Fix 32-bit-ism in protocol seqno rollover test from Terrapin fix
+92b6dac | author 2024-02-10T20:58:37-05:00 | commit 2024-02-10T21:27:01-05:00 | Update 32bit dockerfile for testing user feedback.
+eb470b1 | author 2024-01-27T17:21:20-05:00 | commit 2024-01-27T17:21:20-05:00 | Merge branch '3.4'
+de6c79d | author 2024-01-27T17:21:20-05:00 | commit 2024-01-27T17:21:20-05:00 | Merge branch '3.3' into 3.4
+7a8c0dc | author 2024-01-27T17:21:20-05:00 | commit 2024-01-27T17:21:20-05:00 | Merge branch '3.2' into 3.3
+6339305 | author 2024-01-27T17:21:20-05:00 | commit 2024-01-27T17:21:20-05:00 | Merge branch '3.0' into 3.2
+1dc172d | author 2024-01-27T17:04:18-05:00 | commit 2024-01-27T17:21:18-05:00 | Use pytest's setup_method -- in pytest 8 the nose method setup is deprecated
+cf89de0 | author 2024-01-27T17:20:57-05:00 | commit 2024-01-27T17:20:57-05:00 | Merge pull request #2349 from paramiko/alex-patch-1
+d710461 | author 2024-01-27T17:04:18-05:00 | commit 2024-01-27T17:04:18-05:00 | Use pytest's setup_method -- in pytest 8 the nose method setup is deprecated
+43980e7 | author 2023-12-18T14:43:49-05:00 | commit 2023-12-18T14:43:49-05:00 | Mark recent bugs as major
+2071906 | author 2023-12-18T14:35:03-05:00 | commit 2023-12-18T14:35:03-05:00 | Syntax typo fix in changelog
+f0881ba | author 2023-12-18T14:34:19-05:00 | commit 2023-12-18T14:34:19-05:00 | Cut 3.4.0
+3e4bdf9 | author 2023-12-18T11:24:57-05:00 | commit 2023-12-18T11:24:57-05:00 | Changelog/comment updates
+30b447b | author 2023-12-17T18:47:49-05:00 | commit 2023-12-17T18:49:39-05:00 | Linting
+33508c9 | author 2023-12-17T18:47:33-05:00 | commit 2023-12-17T18:47:33-05:00 | Expand MessageOrderError use to handle more packet types
+96db1e2 | author 2023-12-17T17:13:53-05:00 | commit 2023-12-17T17:42:11-05:00 | Raise exception when sequence numbers rollover during initial kex
+58785d2 | author 2023-12-16T20:11:07-05:00 | commit 2023-12-16T20:11:23-05:00 | Changelog tweak re: other new Transport kwarg
+8dcb237 | author 2023-12-16T19:41:03-05:00 | commit 2023-12-16T19:41:03-05:00 | Test-suite-only bugfix: defer did not actually imply skip_verify
+fa46de7 | author 2023-12-16T17:12:42-05:00 | commit 2023-12-16T19:40:43-05:00 | Reset sequence numbers on rekey
+75e311d | author 2023-12-16T16:17:58-05:00 | commit 2023-12-16T16:17:58-05:00 | Enforce zero seqno on kexinit
+73f079f | author 2023-12-16T13:07:50-05:00 | commit 2023-12-16T16:16:32-05:00 | Fill in CVE number for Terrapin attack
+f4dedac | author 2023-12-16T13:02:05-05:00 | commit 2023-12-16T16:16:32-05:00 | Raise new exception type when unexpected messages appear
+c32be44 | author 2023-12-16T12:28:27-05:00 | commit 2023-12-16T12:54:50-05:00 | Sort some imports
+773a174 | author 2023-12-15T23:59:12-05:00 | commit 2023-12-15T23:59:12-05:00 | Basic strict-kex-mode agreement mechanics work
+4c7f041 | author 2023-12-15T22:19:39-05:00 | commit 2023-12-15T22:20:09-05:00 | Early changelog re: Terrapin
+2566d2d | author 2023-12-15T20:47:53-05:00 | commit 2023-12-15T22:20:09-05:00 | Version bump for next release
+6840c37 | author 2023-12-15T22:19:07-05:00 | commit 2023-12-15T22:19:07-05:00 | Merge branch '3.3'
+8f1b3d2 | author 2023-12-15T22:19:04-05:00 | commit 2023-12-15T22:19:04-05:00 | Merge branch '3.2' into 3.3
+be3ffc1 | author 2023-12-15T22:14:48-05:00 | commit 2023-12-15T22:14:48-05:00 | Make ext-info faux-KexAlgorithm detection more robust
+352531f | author 2023-12-15T21:59:18-05:00 | commit 2023-12-15T22:00:12-05:00 | Document a test util func a bit
+94d553f | author 2023-12-01T14:07:45-05:00 | commit 2023-12-01T14:07:45-05:00 | Merge branch '3.3'
+01e77a5 | author 2023-12-01T14:07:45-05:00 | commit 2023-12-01T14:07:45-05:00 | Merge branch '3.2' into 3.3
+0417793 | author 2023-12-01T14:07:44-05:00 | commit 2023-12-01T14:07:44-05:00 | Add a security policy pointing to Tidelift
+6611773 | author 2023-09-23T20:00:44-04:00 | commit 2023-09-23T20:00:44-04:00 | Merge branch '3.3'
+34c102f | author 2023-09-23T20:00:44-04:00 | commit 2023-09-23T20:00:44-04:00 | Merge branch '3.2' into 3.3
+ac465f6 | author 2023-09-23T19:43:10-04:00 | commit 2023-09-23T19:43:10-04:00 | RTD YAML update
+e861c76 | author 2023-08-30T22:12:11-04:00 | commit 2023-08-30T22:12:11-04:00 | Merge branch '3.3'
+f763ea4 | author 2023-08-30T22:12:11-04:00 | commit 2023-08-30T22:12:11-04:00 | Merge branch '3.2' into 3.3
+377bc8e | author 2023-08-30T22:12:11-04:00 | commit 2023-08-30T22:12:11-04:00 | Merge branch '3.1' into 3.2
+2a2e582 | author 2023-08-30T22:12:11-04:00 | commit 2023-08-30T22:12:11-04:00 | Merge branch '3.0' into 3.1
+ed30996 | author 2023-08-30T22:12:07-04:00 | commit 2023-08-30T22:12:07-04:00 | no more system_packages option on RTD, yey
+d5117fc | author 2023-07-28T16:17:16-04:00 | commit 2023-07-28T16:17:16-04:00 | Merge branch '3.3'
+8e389c7 | author 2023-07-28T16:15:33-04:00 | commit 2023-07-28T16:15:33-04:00 | Cut 3.3.1
+20f5aa0 | author 2023-07-28T16:15:14-04:00 | commit 2023-07-28T16:15:14-04:00 | Merge branch '3.3'
+b2131bc | author 2023-07-28T15:57:15-04:00 | commit 2023-07-28T16:15:12-04:00 | Nuke some ancient, unnecessary top level files
+2e5be88 | author 2023-07-28T15:57:15-04:00 | commit 2023-07-28T15:57:35-04:00 | Nuke some ancient, unnecessary top level files
+2f33ea8 | author 2023-07-28T15:23:26-04:00 | commit 2023-07-28T15:23:26-04:00 | Cut 3.3.0
+7810787 | author 2023-07-28T14:40:52-04:00 | commit 2023-07-28T14:50:24-04:00 | Minor typo fixes and doc enhancements re #1907
+34f06ea | author 2023-07-28T14:40:47-04:00 | commit 2023-07-28T14:47:01-04:00 | Docs cleanup and an apparently non loadbearing test typo, re #1907
+71de0cc | author 2023-07-28T14:33:48-04:00 | commit 2023-07-28T14:33:48-04:00 | Merge branch 'main' into 1907-int
+31e60cc | author 2023-07-21T08:06:09+02:00 | commit 2023-07-21T08:13:42+02:00 | tests - additional test for match-final
+56f3c16 | author 2023-07-07T14:16:33-04:00 | commit 2023-07-07T14:16:33-04:00 | Merge pull request #2265 from bskinn/add-issue-templates
+7c59a11 | author 2023-06-27T00:21:04-04:00 | commit 2023-07-07T12:04:41-04:00 | Add missing required flag in support request
+068dc01 | author 2023-06-27T00:18:14-04:00 | commit 2023-07-07T12:04:41-04:00 | Add feat/support templates and rename for ordering
+3369b94 | author 2023-06-06T11:25:09-04:00 | commit 2023-07-07T12:04:41-04:00 | Title-case blank issue type name
+386df31 | author 2023-06-06T11:24:40-04:00 | commit 2023-07-07T12:04:41-04:00 | Fix blank issue description
+a5db86f | author 2023-06-06T11:23:12-04:00 | commit 2023-07-07T12:04:41-04:00 | Remove attempt at newlines in template info line
+5be6102 | author 2023-06-06T11:19:46-04:00 | commit 2023-07-07T12:04:41-04:00 | Revisions per bitprophet input
+4c77d40 | author 2023-06-05T08:28:57-07:00 | commit 2023-07-07T12:04:41-04:00 | Re-word bug_report.yml description
+867c2b7 | author 2023-06-05T10:58:27-04:00 | commit 2023-07-07T12:04:41-04:00 | Update bug_report.yml text
+05582f5 | author 2023-06-05T10:51:01-04:00 | commit 2023-07-07T12:04:41-04:00 | Complete first bug_report.yml draft
+41022dc | author 2023-06-05T10:29:44-04:00 | commit 2023-07-07T12:04:41-04:00 | Add general issue and start of bug_report.yml
+232fcb3 | author 2021-09-16T19:53:24+02:00 | commit 2023-06-29T17:14:17+02:00 | config - implement Match final
+3e24032 | author 2023-06-09T13:41:05-04:00 | commit 2023-06-09T13:41:13-04:00 | Add versionchanged directives re #2058
+96f4d5a | author 2023-06-09T13:39:36-04:00 | commit 2023-06-09T13:41:08-04:00 | Condense new docstring param entries for concurrent SFTP get reqs
+6006598 | author 2023-04-20T14:54:36+02:00 | commit 2023-06-02T12:30:10+02:00 | Make test for prefetch requests limit stable
+0f10827 | author 2023-04-19T14:09:43-04:00 | commit 2023-06-02T12:30:10+02:00 | Add test for prefetch request limit
+0a0efc1 | author 2023-05-30T12:22:23-04:00 | commit 2023-06-02T12:30:10+02:00 | Add note about OpenSSH sftp's concurrent limit
+9fddb6e | author 2022-05-17T18:06:48+02:00 | commit 2023-06-02T12:02:15+02:00 | Allow limiting the number of concurrent prefetch requests
+63fd01a | author 2023-05-26T10:15:49-04:00 | commit 2023-05-26T10:15:52-04:00 | Update GSS tests to leverage util._support for finding fixture keys
+2fd0f5f | author 2023-05-25T16:56:28-04:00 | commit 2023-05-25T16:56:28-04:00 | Forgot to mark a 3.2 bug major
+d389c18 | author 2023-05-25T14:10:41-04:00 | commit 2023-05-25T14:12:12-04:00 | No more GPG on PyPI
+bfff922 | author 2023-05-25T14:09:20-04:00 | commit 2023-05-25T14:09:20-04:00 | Cut 3.2.0
+92229f8 | author 2023-05-25T13:59:50-04:00 | commit 2023-05-25T13:59:50-04:00 | blacken
+c47ed0b | author 2023-05-25T13:11:32-04:00 | commit 2023-05-25T13:11:32-04:00 | Re-run regular Transport test suite with new experimental subclass too
+6137821 | author 2023-05-25T12:15:10-04:00 | commit 2023-05-25T12:15:12-04:00 | Test rest of new/modified PKey members
+e366e07 | author 2023-05-24T22:11:29-04:00 | commit 2023-05-24T22:11:29-04:00 | TODOs for later
+0923d57 | author 2023-05-24T22:11:06-04:00 | commit 2023-05-24T22:11:06-04:00 | Changelog enhancements for recent work
+d9f8a35 | author 2023-05-24T21:53:27-04:00 | commit 2023-05-24T21:54:02-04:00 | Test PKey.from_path's use of expanduser
+8127be0 | author 2023-05-24T20:56:31-04:00 | commit 2023-05-24T20:56:31-04:00 | Docstring tweak
+55944c8 | author 2023-05-24T20:54:41-04:00 | commit 2023-05-24T20:54:41-04:00 | test-related TODO
+fd06863 | author 2023-05-24T20:54:17-04:00 | commit 2023-05-24T20:54:26-04:00 | TODO/tweak to PKey.__repr__
+72898db | author 2023-05-24T16:12:14-04:00 | commit 2023-05-24T16:12:14-04:00 | More speling
+098eea5 | author 2023-05-24T15:52:33-04:00 | commit 2023-05-24T15:52:43-04:00 | AuthStrategy get_sources doesn't need transport arg anymore
+fdb08b7 | author 2023-05-24T15:52:08-04:00 | commit 2023-05-24T15:52:08-04:00 | Fix a couple minor-but-critical Agent issues wrt SHA2 + certs
+8f0e966 | author 2023-05-22T12:28:51-04:00 | commit 2023-05-22T15:25:41-04:00 | py37 todo
+64e896e | author 2023-05-22T12:22:20-04:00 | commit 2023-05-22T15:25:36-04:00 | Test AuthStrategy itself
+6937139 | author 2023-05-22T12:06:49-04:00 | commit 2023-05-22T12:22:05-04:00 | Test AuthFailure
+58652fc | author 2023-05-22T11:56:00-04:00 | commit 2023-05-22T12:22:05-04:00 | Test AuthResult
+d5e3d1b | author 2023-05-22T11:08:12-04:00 | commit 2023-05-22T12:22:05-04:00 | Speling
+90985d6 | author 2023-05-18T19:23:19-04:00 | commit 2023-05-22T12:22:05-04:00 | Test existing AuthSource class tree
+ce45458 | author 2023-05-18T16:50:42-04:00 | commit 2023-05-22T12:22:05-04:00 | Start testing AuthStrategy
+31a5a30 | author 2023-05-18T15:48:04-04:00 | commit 2023-05-22T12:22:05-04:00 | Docstring tweak, import sort
+b0caad4 | author 2023-05-18T15:19:00-04:00 | commit 2023-05-22T12:22:05-04:00 | Fix up dangling refs to aborted new doc
+af67bb8 | author 2023-05-18T15:18:36-04:00 | commit 2023-05-22T12:22:05-04:00 | AuthStrategy TODOs for next feature update
+3f07e58 | author 2023-05-18T15:08:55-04:00 | commit 2023-05-18T15:08:55-04:00 | Overhaul README rfc links footnote to refer to openssh
+3ee4fb7 | author 2023-05-18T14:08:42-04:00 | commit 2023-05-18T14:09:20-04:00 | Changelog entry for signature algorithm fallback change re #2012, re #1961
+6e5aea5 | author 2023-05-17T20:51:47-04:00 | commit 2023-05-18T13:57:19-04:00 | Test AgentKey.asbytes
+042cf8c | author 2023-05-16T22:33:37-04:00 | commit 2023-05-18T13:57:19-04:00 | Test more of recent AgentKey additions
+41ce1ac | author 2023-05-16T21:04:55-04:00 | commit 2023-05-18T13:57:19-04:00 | Implement _fields on AgentKey so __eq__ works correctly
+feb48c3 | author 2023-05-16T20:59:12-04:00 | commit 2023-05-18T13:57:19-04:00 | Sick of the warnings about this and don't use it myself
+1157b43 | author 2023-05-16T16:09:03-04:00 | commit 2023-05-18T13:57:19-04:00 | Use new Invocations combo check task
+629e780 | author 2023-05-09T13:51:07-04:00 | commit 2023-05-18T13:57:19-04:00 | Partial implementation of new AuthStrategy mechanism re #387
+992c996 | author 2023-05-08T17:52:15-04:00 | commit 2023-05-18T13:57:19-04:00 | Made PKey.from_path cert-aware & tilde-friendly
+ebc9670 | author 2023-05-08T16:31:23-04:00 | commit 2023-05-18T13:57:19-04:00 | Migrate cert related tests to newer pkey module
+a644dea | author 2023-05-04T19:59:57-04:00 | commit 2023-05-18T13:57:18-04:00 | Twiddle RSA signature algorithm fallback behavior in AuthOnlyHandler
+a39ddd1 | author 2023-05-04T14:46:23-04:00 | commit 2023-05-18T13:57:13-04:00 | Modernize auth tests to use shared server manager
+e22c5ea | author 2023-05-04T13:52:40-04:00 | commit 2023-05-05T12:27:20-04:00 | Start consolidating test server nonsense
+4803d68 | author 2023-05-04T11:52:09-04:00 | commit 2023-05-05T12:27:20-04:00 | Start using git-blame-ignore-revs
+930fba9 | author 2023-05-02T21:06:24-04:00 | commit 2023-05-05T12:27:20-04:00 | Allow transport tests' server to specify which class to use
+23475d5 | author 2023-05-02T21:03:01-04:00 | commit 2023-05-05T12:27:20-04:00 | Refactor pubkey algo fallback
+9587b29 | author 2023-05-02T20:46:43-04:00 | commit 2023-05-05T12:27:20-04:00 | Test proving the issue driving most use of disabled_algorithms
+b5db258 | author 2023-05-02T18:48:38-04:00 | commit 2023-05-05T12:27:20-04:00 | Comment updates
+9b0bc77 | author 2023-04-27T21:14:54-04:00 | commit 2023-05-05T12:27:20-04:00 | Think we need pytest.ini in the sdist now if its tests are to work when distributed
+45621fe | author 2023-04-27T21:08:30-04:00 | commit 2023-05-05T12:27:20-04:00 | Enhance PKey.from_path and test it better
+162213f | author 2023-04-27T18:00:16-04:00 | commit 2023-05-05T12:27:20-04:00 | Migrate rest of main keys and update suite to be more pytest-relaxed compat
+9ece9fc | author 2023-04-26T16:07:59-04:00 | commit 2023-05-05T12:27:20-04:00 | Start moving key fixtures into support folder
+7700c7e | author 2023-04-20T17:45:08-04:00 | commit 2023-05-05T12:27:18-04:00 | Opt-in overhaul to how MSG_SERVICE_REQUEST is done
+f012ebc | author 2023-04-16T22:14:21-04:00 | commit 2023-05-05T12:27:14-04:00 | Enhance AgentKey with comment, inner_key attributes
+0146cf7 | author 2023-04-16T17:31:56-04:00 | commit 2023-05-05T12:27:09-04:00 | Enhance PKey a bunch
+18dc9c3 | author 2023-04-16T17:07:18-04:00 | commit 2023-05-05T12:27:03-04:00 | Remove outdated/bad test fixture
+50a6004 | author 2023-04-16T16:17:23-04:00 | commit 2023-05-05T12:27:03-04:00 | Fix inaccurate PKey.__init__ docstring: data is bytes, not str
+3ae1a96 | author 2023-04-16T15:05:24-04:00 | commit 2023-05-05T12:27:03-04:00 | Add ed25519 and ecdsa key types to hostkeys test fixtures
+5d3aad0 | author 2023-04-14T16:45:06-04:00 | commit 2023-05-05T12:27:03-04:00 | Add algorithm_name property to PKey
+57c3348 | author 2023-04-14T14:48:01-04:00 | commit 2023-05-05T12:26:56-04:00 | Add new PKey.fingerprint property at long last
+80556bd | author 2023-04-14T12:19:40-04:00 | commit 2023-05-05T12:26:52-04:00 | Fix now-broken-on-py3 AgentKey.__str__, by deleting it
+9a7ba15 | author 2023-03-29T16:55:04-04:00 | commit 2023-05-05T12:26:50-04:00 | Random comment adds
+d76c79c | author 2023-03-23T17:24:46-04:00 | commit 2023-04-16T20:15:09-04:00 | Tinker a bit with tasks re: doc watching, doc browsing
+3929bf6 | author 2023-03-18T19:09:20-04:00 | commit 2023-04-12T20:54:32-04:00 | Version bump for dev
+b77ef44 | author 2023-04-12T19:07:28-04:00 | commit 2023-04-12T19:07:28-04:00 | Merge branch '3.0' into 3.1
+3a62cd7 | author 2023-04-12T18:57:20-04:00 | commit 2023-04-12T18:57:20-04:00 | Use newer circleci orb to stop using codecov's old pypi package
+ee28299 | author 2023-03-10T16:22:13-05:00 | commit 2023-03-10T16:22:13-05:00 | Cut 3.1.0
+d862d88 | author 2023-03-10T14:37:05-05:00 | commit 2023-03-10T14:37:05-05:00 | codespell
+9b490b7 | author 2023-03-10T14:07:14-05:00 | commit 2023-03-10T14:07:14-05:00 | Changelog re #2013, closes #2009
+cbfdc10 | author 2023-03-10T13:55:53-05:00 | commit 2023-03-10T13:55:53-05:00 | Merge branch 'main' into 2013-int
+e465da5 | author 2023-03-03T12:32:19-05:00 | commit 2023-03-03T12:32:19-05:00 | flake8 re #2193
+888f18b | author 2023-03-03T12:31:32-05:00 | commit 2023-03-03T12:31:32-05:00 | Merge pull request #2193 from AstraLuma/server-agent-docs
+08eb98d | author 2022-08-31T14:21:16-04:00 | commit 2023-03-02T13:30:24-05:00 | Add missing comma to pass style checks
+92515a6 | author 2022-08-31T13:50:29-04:00 | commit 2023-03-02T13:30:24-05:00 | Use a lambda for _mock_set_remote_channel()
+41a5ee8 | author 2022-08-31T13:49:25-04:00 | commit 2023-03-02T13:30:24-05:00 | Wrap test_channel_timeout() to 79 characters
+cac7133 | author 2022-08-31T17:59:54+02:00 | commit 2023-03-02T13:30:04-05:00 | Test configurable channel timeout
+32a3d33 | author 2022-03-22T12:10:38+02:00 | commit 2023-03-02T13:29:45-05:00 | Add timeout for opening an SSH channel
+e87d0c9 | author 2023-02-24T18:48:51-05:00 | commit 2023-02-24T18:48:51-05:00 | Expand documentation on server agent handling.
+29bbc9c | author 2023-02-24T17:23:32-05:00 | commit 2023-02-24T17:23:32-05:00 | Use releases 2.1 to hide 1.x, 2.x unreleased bits in changelog
+a78dd39 | author 2023-02-24T17:23:15-05:00 | commit 2023-02-24T17:23:15-05:00 | s/os.path/pathlib/ in www sphinx conf
+4ced422 | author 2023-02-16T16:57:35-05:00 | commit 2023-02-16T16:59:36-05:00 | Add credit in changelog re #2173
+534fc2d | author 2023-02-12T12:48:14-05:00 | commit 2023-02-16T16:59:36-05:00 | spacing to pass style check
+4eb5756 | author 2023-02-12T12:37:13-05:00 | commit 2023-02-16T16:59:36-05:00 | Update tests for #2173
+dbde087 | author 2023-02-12T12:11:01-05:00 | commit 2023-02-16T16:59:36-05:00 | hostkeys: update docstring for autdodoc per #2173
+f7f8a89 | author 2023-02-12T12:08:06-05:00 | commit 2023-02-16T16:59:36-05:00 | Changelog for PR #2173
+280e442 | author 2023-01-24T11:19:57-05:00 | commit 2023-02-16T16:59:14-05:00 | Double quotes to pass style check
+2361fd6 | author 2023-01-24T11:12:42-05:00 | commit 2023-02-16T16:59:14-05:00 | Split known_hosts fields on either a single space or tab
+74c9f53 | author 2023-01-23T16:41:43-05:00 | commit 2023-02-16T16:59:14-05:00 | Split known host file entries on any whitespace
+f45df82 | author 2023-01-27T18:04:51-05:00 | commit 2023-01-27T18:17:07-05:00 | Add codespell to dev-reqs, circleci
+7d6d98b | author 2023-01-27T18:00:51-05:00 | commit 2023-01-27T18:17:07-05:00 | Comment codespellrc again, add Messr Flage back to ignored words list
+54c6eac | author 2023-01-27T18:00:34-05:00 | commit 2023-01-27T18:17:07-05:00 | Just change a faux-misspelt surname in an example text snippet
+65e3922 | author 2023-01-27T18:00:20-05:00 | commit 2023-01-27T18:00:20-05:00 | Twiddle File test to lack faux-misspellings in its cut-up strings
+d766ba9 | author 2023-01-27T17:59:55-05:00 | commit 2023-01-27T17:59:55-05:00 | Twiddle ProxyCommand read test to not have faux misspellings, and to be way more understandable
+03ab8c3 | author 2023-01-27T17:24:00-05:00 | commit 2023-01-27T17:24:00-05:00 | Changelog re #2178
+5963fdd | author 2023-01-27T17:21:05-05:00 | commit 2023-01-27T17:21:05-05:00 | Tweak silly test constant to be a real word
+19e5db8 | author 2023-01-27T17:18:06-05:00 | commit 2023-01-27T17:18:06-05:00 | Tidy up codespellrc, revert s/keypair/key pair/
+04b1299 | author 2023-01-27T16:51:54-05:00 | commit 2023-01-27T16:51:54-05:00 | Revert "RF test to use "12345" and "to" instead of misspelling components"
+78010e6 | author 2023-01-25T10:19:28-05:00 | commit 2023-01-25T10:19:28-05:00 | From the code review - fix wording in .codespellrc comment
+908e7c7 | author 2023-01-24T16:56:08-05:00 | commit 2023-01-24T16:56:08-05:00 | [DATALAD RUNCMD] Run codespell -w
+5efa354 | author 2023-01-24T16:45:07-05:00 | commit 2023-01-24T16:55:53-05:00 | RF test to use "12345" and "to" instead of misspelling components
+d8c724c | author 2023-01-24T16:29:36-05:00 | commit 2023-01-24T16:55:48-05:00 | Basic codespell config file to skip common culprits
+611d52b | author 2023-01-24T16:26:16-05:00 | commit 2023-01-24T16:27:39-05:00 | Harmonize into *args from *larg, *largs
+45de334 | author 2023-01-20T21:29:12-05:00 | commit 2023-01-20T21:29:13-05:00 | Massage SSHClient.connect exception-raising docstring
+a28699f | author 2023-01-20T18:07:12-05:00 | commit 2023-01-20T18:07:12-05:00 | newer Releases doesn't work well under latex yet :(
+6379b01 | author 2023-01-20T17:30:55-05:00 | commit 2023-01-20T17:30:55-05:00 | Cut 3.0.0
+4a31d8b | author 2023-01-20T17:30:02-05:00 | commit 2023-01-20T17:30:02-05:00 | 3.0-related changelog cleanup
+cfd4af0 | author 2023-01-20T16:11:47-05:00 | commit 2023-01-20T16:11:47-05:00 | Docstring and changelog tweaks, thanks @bskinn!
+d29bb48 | author 2023-01-18T21:32:40-05:00 | commit 2023-01-18T21:32:40-05:00 | blacken
+5d6244d | author 2023-01-18T20:36:45-05:00 | commit 2023-01-18T20:36:45-05:00 | Add 3-only classifier, thanks @hugovk!
+c20ec5f | author 2023-01-18T20:20:59-05:00 | commit 2023-01-18T20:20:59-05:00 | Update Python version mention in README
+2fa5db2 | author 2023-01-18T20:20:23-05:00 | commit 2023-01-18T20:20:23-05:00 | Streamline copyright string
+8603aea | author 2023-01-18T20:19:45-05:00 | commit 2023-01-18T20:19:45-05:00 | Intersphinx to py36 not py27
+25eb7ca | author 2023-01-16T22:00:33-05:00 | commit 2023-01-18T20:19:24-05:00 | Handpick remaining-ly relevant changes from #2110
+a4157b4 | author 2023-01-16T21:59:10-05:00 | commit 2023-01-16T21:59:10-05:00 | Changelog re #2165
+adbe1fb | author 2023-01-16T21:53:21-05:00 | commit 2023-01-16T21:53:21-05:00 | Merge branch '2165-int' into 3.0
+fb7c951 | author 2023-01-16T21:47:15-05:00 | commit 2023-01-16T21:47:17-05:00 | Stop ignoring warnings in the test suite for now
+1e13eac | author 2023-01-16T21:43:47-05:00 | commit 2023-01-16T21:43:51-05:00 | Break up a big int literal
+8367147 | author 2023-01-16T21:25:52-05:00 | commit 2023-01-16T21:33:25-05:00 | Nuke retry_on_signal, pointless on modern Py3
+5346072 | author 2023-01-16T20:48:13-05:00 | commit 2023-01-16T20:49:29-05:00 | Stop stripping ProxyCommand none, make it None
+dfaee46 | author 2023-01-16T19:54:55-05:00 | commit 2023-01-16T19:56:24-05:00 | flake8
+b0cfd31 | author 2023-01-16T19:54:16-05:00 | commit 2023-01-16T19:56:24-05:00 | Nuke unused private method
+2292f94 | author 2023-01-16T19:54:07-05:00 | commit 2023-01-16T19:56:24-05:00 | Punt a bunch of backwards incompatible TODOs to 4.0
+09ff0aa | author 2023-01-16T19:52:31-05:00 | commit 2023-01-16T19:56:22-05:00 | Nuke now extraneous chmod
+b5f0758 | author 2023-01-16T19:49:17-05:00 | commit 2023-01-16T19:49:19-05:00 | Switch an os.open call to use kwargs now that we're py3 only
+764ffbf | author 2023-01-16T19:47:46-05:00 | commit 2023-01-16T19:47:46-05:00 | blacken
+e0c6a2c | author 2023-01-16T19:43:11-05:00 | commit 2023-01-16T19:43:11-05:00 | well that's just super()!
+8d52c33 | author 2023-01-16T19:40:31-05:00 | commit 2023-01-16T19:40:31-05:00 | No more (object)ions
+e993a98 | author 2023-01-16T19:03:36-05:00 | commit 2023-01-16T19:38:17-05:00 | s/%/fstrings/g
+078c4b0 | author 2023-01-16T18:53:26-05:00 | commit 2023-01-16T18:53:26-05:00 | Twiddle a test to not shadow hex builtin (and nuke %)
+c71ec2f | author 2023-01-16T17:33:47-05:00 | commit 2023-01-16T17:33:47-05:00 | Invoke 2 is now out
+8ca9063 | author 2023-01-13T01:51:49-05:00 | commit 2023-01-13T01:51:49-05:00 | flake8/black
+b7052c5 | author 2023-01-12T21:48:37-05:00 | commit 2023-01-12T21:48:37-05:00 | No more PKey.__cmp__
+a198ebd | author 2023-01-12T21:46:09-05:00 | commit 2023-01-12T21:46:09-05:00 | Can't actually use a set here as it will destroy ordering
+d04966d | author 2023-01-12T21:17:00-05:00 | commit 2023-01-12T21:44:59-05:00 | Swap around __bytes__/__str__ for some classes

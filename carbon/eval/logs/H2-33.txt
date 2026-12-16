@@ -1,0 +1,300 @@
+d7e23b67 | author 2026-12-09T09:42:10-05:00 | commit 2026-12-09T14:09:18-05:00 | evdns: Count times that nameserver TCP conn has closed.
+af32137c | author 2026-12-09T09:11:22-05:00 | commit 2026-12-09T14:09:18-05:00 | evdns: load server->connection only after locking the base.
+0b4cbfa2 | author 2026-12-06T21:39:00+05:30 | commit 2026-12-09T08:52:16-05:00 | evdns: Fix use-after-free in client_tcp_read_packet_cb
+0572749a | author 2026-12-08T11:07:18-05:00 | commit 2026-12-09T08:39:12-05:00 | http: use mm_free on realloc() failure in evhttp_uri_set_host()
+0b45a8fd | author 2026-12-08T10:52:27-05:00 | commit 2026-12-09T08:20:00-05:00 | Document that you must not free an evdns_base from inside a callback
+ed244897 | author 2026-12-08T10:52:20-05:00 | commit 2026-12-09T08:20:00-05:00 | Document that you must not free an event_base from inside a callback
+097d9f85 | author 2026-12-02T12:35:14-05:00 | commit 2026-12-08T11:06:21-05:00 | Fix clang 21 warnings in sample/becat.c
+104d7159 | author 2026-12-02T12:35:14-05:00 | commit 2026-12-08T11:04:20-05:00 | Fix clang 21 warnings in tests and samples.
+0d913df7 | author 2026-12-08T10:39:07-05:00 | commit 2026-12-08T11:03:17-05:00 | Fix clang 23 warnings in tests and samples.
+d82464a2 | author 2026-08-29T12:13:32-07:00 | commit 2026-08-29T15:34:26-07:00 | test: make bufferevent timeout tests retriable
+868bfb85 | author 2026-06-11T13:48:06+03:00 | commit 2026-08-29T17:33:24+02:00 | ws: free the connection on BEV_EVENT_ERROR, not only BEV_EVENT_EOF
+509b37cc | author 2026-08-28T17:58:04-07:00 | commit 2026-08-29T05:34:53-07:00 | test: avoid timing dependency in http/bad_request
+335349b9 | author 2026-08-27T23:14:14-07:00 | commit 2026-08-28T03:26:05-07:00 | ci: provide unversioned Python for test scripts
+b41667ba | author 2026-08-26T06:17:55+00:00 | commit 2026-08-28T03:22:49-07:00 | build(deps): bump the github-actions group across 1 directory with 5 updates
+19037014 | author 2026-08-28T16:20:33+08:00 | commit 2026-08-28T03:21:31-07:00 | test: loosen callback_ordering's timing bound, mark it retriable
+444c49c1 | author 2026-08-28T12:42:35+08:00 | commit 2026-08-28T03:21:31-07:00 | test: mark the bufferevent_connect_hostname tests retriable
+14f4369e | author 2026-08-28T15:00:15+08:00 | commit 2026-08-28T01:51:28-07:00 | test: don't scramble PATH in test-export.py
+1cf329f5 | author 2026-08-26T14:13:34+08:00 | commit 2026-08-25T23:13:34-07:00 | ci: refresh the BSD jobs (#1901)
+c96ddc27 | author 2026-07-29T13:44:30-04:00 | commit 2026-07-29T13:44:30-04:00 | Changelog: record CVE identifiers.
+e1f0335d | author 2026-07-01T09:02:05-04:00 | commit 2026-07-01T09:02:05-04:00 | Copy 2.1.13 changelog forward.
+df3ecad3 | author 2026-07-01T04:29:11-07:00 | commit 2026-07-01T04:49:19-07:00 | test: fix -Wbad-function-cast in http_check_transfer_encoding_test
+e3c3fcc5 | author 2026-07-01T04:07:01-07:00 | commit 2026-07-01T04:49:19-07:00 | 2.2.2 release prep
+673a09bb | author 2026-06-30T15:36:13-04:00 | commit 2026-06-30T15:36:13-04:00 | Fix: Export additional symbols.
+df03406d | author 2026-06-30T13:47:17-04:00 | commit 2026-06-30T13:47:17-04:00 | Changelog for 2.2.2-alpha.
+7b480227 | author 2026-06-30T13:47:11-04:00 | commit 2026-06-30T13:47:11-04:00 | Bump version to 2.2.2-alpha.
+825c18bd | author 2026-06-09T15:47:05+02:00 | commit 2026-06-29T13:22:24-04:00 | ws: fix NULL-deref in evws_new_session error path (GHSA-3rpf-frgx-xq34)
+967fd814 | author 2026-06-24T10:20:23-04:00 | commit 2026-06-29T13:21:02-04:00 | sha1: Use evutil_memclear_ instead of memset.
+291c4d1c | author 2026-06-24T11:47:03-04:00 | commit 2026-06-29T13:20:56-04:00 | evws: Limit the memory that can be accumulated in a WS message.
+91ed8745 | author 2026-06-24T09:53:23-04:00 | commit 2026-06-29T13:20:42-04:00 | evrpc: Fix out-of-bounds read in decode_tag_internal
+b8470711 | author 2026-06-26T11:04:48-04:00 | commit 2026-06-29T13:20:41-04:00 | http: Discard trailers.
+83ba6737 | author 2026-06-26T10:37:46-04:00 | commit 2026-06-29T13:19:47-04:00 | http: Tighten acceptable headers to prevent request smuggling.
+5119ceb0 | author 2026-06-26T08:32:25-04:00 | commit 2026-06-29T13:19:47-04:00 | http: Treat CRLF strictly in HTTP chunks.
+758be0c0 | author 2026-06-26T09:08:47-04:00 | commit 2026-06-29T13:19:45-04:00 | http: Reject headers containing CRLF.
+9db091b0 | author 2026-06-09T15:09:05+02:00 | commit 2026-06-29T13:19:01-04:00 | Fix a dangling pointer in evbuffer_add_buffer_reference.
+109c1649 | author 2026-06-24T10:08:22-04:00 | commit 2026-06-29T13:19:01-04:00 | evrpc: Fix integer overflow in evtag_unmarshal_header.
+52057cb3 | author 2026-06-24T09:33:02-04:00 | commit 2026-06-29T13:19:01-04:00 | bufferevent: Fix heap out-of-bounds write via AF_UNIX+http+NDEBUG
+9877a720 | author 2026-06-24T09:08:43-04:00 | commit 2026-06-29T13:19:01-04:00 | evdns: Fix out-of-bounds write in dnsname_to_labels
+4df63044 | author 2026-06-24T19:28:12-04:00 | commit 2026-06-24T20:37:47-04:00 | Enable signalfd test.
+ec52f3f5 | author 2026-06-21T15:20:34-04:00 | commit 2026-06-21T19:49:56-04:00 | sample: Replace strcpy in http-server.c
+78bed1de | author 2026-06-21T12:59:46-04:00 | commit 2026-06-21T15:13:43-04:00 | windows: Correct warnings related to type of EVUTIL_INVALID_SOCKET.
+b9e1cabe | author 2026-06-21T12:54:38-04:00 | commit 2026-06-21T15:13:43-04:00 | mingw: Fix build of https-client.c
+07893512 | author 2026-06-16T12:25:51-04:00 | commit 2026-06-17T07:57:12-04:00 | test: use corrct macro for ptr comparison.
+2b7b44b5 | author 2026-06-16T12:21:50-04:00 | commit 2026-06-17T07:57:12-04:00 | tests: Fix various warnings from clang.
+3c0fca38 | author 2026-06-16T12:19:19-04:00 | commit 2026-06-17T07:57:12-04:00 | sample/le-proxy: Opt-in to deprecated openssl apis.
+bbcd0af4 | author 2026-06-16T12:15:34-04:00 | commit 2026-06-17T07:57:12-04:00 | http: Remove an impossible-to-fail pointer check.
+8890e841 | author 2026-06-16T18:25:10-04:00 | commit 2026-06-16T18:25:10-04:00 | CI: Attempt to fix Windows VS jobs (#1880)
+0c3e47ad | author 2026-06-02T22:16:40+02:00 | commit 2026-06-02T22:16:40+02:00 | build(deps): bump the github-actions group with 2 updates (#1870)
+1b7cc9b5 | author 2026-05-26T22:58:31+02:00 | commit 2026-05-26T22:58:31+02:00 | Fix https-client build under mingw (strndup is presented there) (#1863)
+780acfe8 | author 2026-05-25T21:27:56+02:00 | commit 2026-05-25T21:27:56+02:00 | build(deps): bump the github-actions group with 7 updates (#1855)
+3912dae1 | author 2026-05-25T09:27:43-04:00 | commit 2026-05-25T09:27:43-04:00 | Copy newer entries from the 2.1 changelog.
+38085272 | author 2026-05-12T09:02:14+02:00 | commit 2026-05-12T09:02:14+02:00 | Merge pull request #1854 from azat/more-ci-fixes
+bf25e15a | author 2026-03-29T17:16:06+02:00 | commit 2026-03-29T18:23:01+02:00 | tests: fix DNS tcp_* bind failures on Windows
+5891240c | author 2026-03-29T14:02:17+02:00 | commit 2026-03-29T15:16:11+02:00 | tests: attempt to reduce dns/**retry** tests flakiness
+e3009f20 | author 2026-03-29T13:55:02+02:00 | commit 2026-03-29T13:55:02+02:00 | tests: fix dns/*probe_settings* flakiness
+eae95c88 | author 2026-03-27T09:26:10+01:00 | commit 2026-03-27T09:26:10+01:00 | tests: mark util/monotonic_res as retriable
+30e2ec63 | author 2026-03-27T08:51:45+01:00 | commit 2026-03-27T08:51:45+01:00 | tests: print exit code in case Lost connection
+22d50dce | author 2026-03-27T08:46:04+01:00 | commit 2026-03-27T08:46:15+01:00 | tests: do not try to retry skipped tests
+7568396f | author 2026-03-27T08:28:38+01:00 | commit 2026-03-27T08:29:23+01:00 | tests: mark data_length_constraints as retriable
+982f4768 | author 2026-03-25T21:37:04+01:00 | commit 2026-03-27T08:29:19+01:00 | tests: Fix bind failure on Windows in DNS tests
+3894381a | author 2026-03-26T21:44:34+01:00 | commit 2026-03-27T08:29:15+01:00 | tests: better handling of errors in http_request_done
+1c5f4bc3 | author 2026-03-25T21:37:10+01:00 | commit 2026-03-27T08:29:13+01:00 | tests: Mark http/close_detection_delay as TT_RETRIABLE
+52b20a98 | author 2026-03-25T21:36:57+01:00 | commit 2026-03-27T08:29:08+01:00 | tests: Do not abort on thread_policy_set failure on macOS
+ce0a31ee | author 2026-03-25T21:24:44+01:00 | commit 2026-03-27T08:29:05+01:00 | tests: Increase test-ratelim group_lim stddev tolerance to 150
+48296514 | author 2026-03-25T08:42:21+01:00 | commit 2026-03-25T08:42:21+01:00 | Merge pull request #1852 from azat/parallel-tests-execution
+bcd81b9c | author 2026-03-24T21:35:02+01:00 | commit 2026-03-25T00:00:53+01:00 | Disable automatic tests parallelism
+14b4bdf2 | author 2026-03-24T08:51:22+01:00 | commit 2026-03-25T00:00:53+01:00 | Avoid inheriting pipe handlers in windows
+3208abb3 | author 2026-03-24T08:28:08+01:00 | commit 2026-03-25T00:00:53+01:00 | Fix passing -DTINYTEST_LOCAL for regress binary
+caf0da7b | author 2026-03-24T00:21:07+01:00 | commit 2026-03-25T00:00:53+01:00 | Add test timings
+8ff3b2b9 | author 2026-03-24T00:17:11+01:00 | commit 2026-03-25T00:00:53+01:00 | Common output for parallel and sequential runs
+7d6257b2 | author 2026-03-24T00:16:47+01:00 | commit 2026-03-25T00:00:53+01:00 | Add --quiet for child processes
+f6acc314 | author 2026-03-24T00:06:21+01:00 | commit 2026-03-25T00:00:53+01:00 | Use min(4*nproc, 64) by default for number of jobs
+238ba9e0 | author 2026-03-24T00:02:18+01:00 | commit 2026-03-25T00:00:53+01:00 | Implement polling for parallel tests execution
+8e261c5b | author 2026-03-23T23:47:31+01:00 | commit 2026-03-25T00:00:53+01:00 | Implement parallel test execution
+1879378a | author 2026-03-25T00:00:12+01:00 | commit 2026-03-25T00:00:12+01:00 | Merge pull request #1853 from azat/ci-fixes
+4d9b432e | author 2026-03-24T21:29:50+01:00 | commit 2026-03-24T21:29:50+01:00 | ci: fix http/max_connections flakiness on macos
+a2b43a60 | author 2026-03-24T21:29:50+01:00 | commit 2026-03-24T21:29:50+01:00 | ci: fix dns/getaddrinfo_cancel_stress under freebsd
+19617020 | author 2026-03-24T21:29:50+01:00 | commit 2026-03-24T21:29:50+01:00 | ci: update doxygen to latest (more modern look)
+502ac0bd | author 2026-03-24T08:56:16+01:00 | commit 2026-03-24T08:56:16+01:00 | ci: update actions/cache for coverage-job
+f88ce013 | author 2026-03-24T10:48:01+03:00 | commit 2026-03-24T10:48:01+03:00 | Merge pull request #1851 from azat/fix-mingw-cmake-job
+ab10a093 | author 2026-03-24T08:30:08+01:00 | commit 2026-03-24T08:31:17+01:00 | ci: bump ubuntu image version in other CI jobs
+369171a5 | author 2026-03-24T08:12:22+01:00 | commit 2026-03-24T08:12:47+01:00 | Add missing include into regress_thread.h
+2eb7ea30 | author 2026-03-24T00:39:37+01:00 | commit 2026-03-24T00:39:37+01:00 | Improve cmake error messages
+7041de55 | author 2026-03-24T00:38:46+01:00 | commit 2026-03-24T00:38:46+01:00 | ci: fix mingw-cmake-job in case of multiple args for cmake
+d2afd3d1 | author 2026-03-24T00:15:52+01:00 | commit 2026-03-24T00:15:52+01:00 | ci: fix checking matrix for mingw-cmake-job
+7486becf | author 2026-03-23T23:45:15+01:00 | commit 2026-03-23T23:45:15+01:00 | ci: update mingw-cmake-job to recent changes (got outdated while was disabled)
+97fea256 | author 2026-03-23T23:07:38+01:00 | commit 2026-03-23T23:45:09+01:00 | ci: fix mingw-cmake-job DLL-not-found failures and re-enable
+beed3b82 | author 2026-03-22T19:54:59+01:00 | commit 2026-03-23T23:13:37+03:00 | ci: fix openbsd autotools jobs (pin proper automake version)
+70713546 | author 2026-03-23T20:37:38+01:00 | commit 2026-03-23T20:37:38+01:00 | ci: remove all retry usage
+0108159b | author 2026-03-23T10:15:37+01:00 | commit 2026-03-23T10:15:37+01:00 | ci: disable retries (eats too much of CI time)
+da078caf | author 2026-03-23T10:11:56+01:00 | commit 2026-03-23T10:11:56+01:00 | ci: switch linux autotools to ubuntu 22.04 (20.04 is not avail)
+495f09ea | author 2026-03-22T20:01:14+01:00 | commit 2026-03-22T23:29:28+03:00 | ci: proper usage of run-vcpkg@v11
+0bdcc254 | author 2026-03-22T22:07:10+03:00 | commit 2026-03-22T20:07:10+01:00 | ci: fix job for android x86_64 (#1847)
+f40b4f2f | author 2026-03-22T14:26:10+01:00 | commit 2026-03-22T14:26:10+01:00 | Android: revert "Add postfix for Debug configuration" (#1817)
+5615d5eb | author 2026-03-22T14:25:30+01:00 | commit 2026-03-22T14:25:30+01:00 | Win32: fall back to CryptGenRandom when BCryptGenRandom is unavailable (#1813)
+ecfa1a68 | author 2026-03-22T07:33:23+01:00 | commit 2026-03-22T07:33:23+01:00 | Add missing <stdlib.h> into test-export (fixes build on MacOS)
+7cfffeaa | author 2025-11-28T14:24:43+05:30 | commit 2026-03-22T07:13:20+01:00 | Add compatibility with MbedTLS 4
+43c35152 | author 2026-03-21T17:41:51+03:00 | commit 2026-03-21T17:41:51+03:00 | Merge pull request #1845 from azat/ci-fixes
+b81f39f8 | author 2026-03-21T13:48:38+01:00 | commit 2026-03-21T14:26:52+01:00 | ci: fix iphoneos/appletvos/xros/watchos by setting CMAKE_OSX_DEPLOYMENT_TARGET
+41f8538a | author 2026-03-21T13:50:29+01:00 | commit 2026-03-21T14:23:20+01:00 | ci: update ubuntu version
+a738f69f | author 2026-03-21T13:52:18+03:00 | commit 2026-03-21T13:52:18+03:00 | Merge pull request #1839 from sokurenko/fix-event_debug_mode_too-concurrent-write
+9ab489c4 | author 2026-03-20T20:59:50+08:00 | commit 2026-03-20T13:59:50+01:00 | FIX: header warning in clangd checks (#1827)
+84145435 | author 2026-03-20T13:28:58+01:00 | commit 2026-03-20T13:41:16+01:00 | test: cover debug_mode_too_late_race (repro with TSan)
+d9e8653e | author 2026-03-12T18:18:37+02:00 | commit 2026-03-20T13:39:24+01:00 | Fix data race due concurrent write to event_debug_mode_too_late
+b4f0364d | author 2025-11-28T14:39:32+05:30 | commit 2026-03-19T16:49:29+01:00 | Fix propagating MSVC static runtime
+6c0d7ec6 | author 2026-03-19T16:25:00+01:00 | commit 2026-03-19T16:26:30+01:00 | test: add missing <limits.h> for PATH_MAX in regress tests
+bc6dd014 | author 2026-03-19T16:24:03+01:00 | commit 2026-03-19T16:26:14+01:00 | Remove second strchr() in evutil_inet_pton_scope()
+4100ef8f | author 2026-02-08T02:09:42+00:00 | commit 2026-02-08T02:13:00+00:00 | Fix retaining const qualifier from pointer -Wdiscarded-qualifiers
+a994a52d | author 2025-11-22T19:15:57+01:00 | commit 2025-11-22T19:15:57+01:00 | grammar and spelling (#1826)
+5a773090 | author 2025-11-22T12:45:23+01:00 | commit 2025-11-22T12:45:23+01:00 | Fix typos (#1825)
+f6c9f9ae | author 2025-11-20T08:26:43+00:00 | commit 2025-11-20T09:26:43+01:00 | CI: build and test on android virtual device (#1824)
+a53be957 | author 2025-11-19T16:09:20+08:00 | commit 2025-11-19T09:09:20+01:00 | Always add null byte in evutil_vsnprintf() even if the buffer was truncated
+7ef754aa | author 2025-11-18T04:41:17+08:00 | commit 2025-11-17T21:41:17+01:00 | Fix memory leak in error path of sigfd_add()
+1e578ff2 | author 2025-05-10T23:34:58+02:00 | commit 2025-11-17T21:39:25+01:00 | evutil: use getauxval(AT_SECURE) for SUID check
+fc5e541f | author 2025-09-28T17:37:32+08:00 | commit 2025-11-17T09:19:10+01:00 | Stop reading after errors occurring in evdns
+72c1e5e1 | author 2025-11-17T09:01:22+01:00 | commit 2025-11-17T09:01:22+01:00 | Merge pull request #1821 from libevent/fix-build-2025
+d852d985 | author 2025-11-17T08:58:01+01:00 | commit 2025-11-17T08:58:01+01:00 | Merge pull request #1819 from libevent/ci-reincarnate-2025
+57621092 | author 2025-07-24T21:46:11+08:00 | commit 2025-11-16T23:34:02+01:00 | fix null pointer dereference in test_base_features()
+bc6df8ca | author 2025-11-16T23:12:36+01:00 | commit 2025-11-16T23:12:36+01:00 | build: Use check_linker_flag conditionally on cmake version
+fb121dfb | author 2025-11-16T23:07:15+01:00 | commit 2025-11-16T23:07:15+01:00 | Fix -Wuninitialized-const-pointer for evwatch_check_cb_info
+92e64546 | author 2025-11-16T22:58:17+01:00 | commit 2025-11-16T23:00:00+01:00 | Fix -Wunterminated-string-initialization in evutil_sockaddr_is_loopback_()
+38cb108d | author 2025-11-12T15:13:03-06:00 | commit 2025-11-16T22:53:18+01:00 | Fix tautological pointer comparison warning in evhttp_uriencode
+11dd343d | author 2025-11-16T22:37:20+01:00 | commit 2025-11-16T22:38:39+01:00 | ci: bump vcpkg in attemp to fix windows job
+5afaa456 | author 2025-11-16T22:33:13+01:00 | commit 2025-11-16T22:38:39+01:00 | ci: try to fix OpenBSD build
+4224c4ed | author 2025-11-16T22:24:34+01:00 | commit 2025-11-16T22:38:39+01:00 | ci: fix FreeBSD builds
+4ab9ca0e | author 2025-11-08T13:44:22+08:00 | commit 2025-11-16T22:25:17+01:00 | cmake: set CMP0090 to new
+f4c4d96f | author 2025-03-01T14:31:25+00:00 | commit 2025-11-16T22:08:06+01:00 | build(deps): bump the github-actions group with 2 updates
+112421c8 | author 2024-12-29T18:49:06+05:00 | commit 2025-02-03T08:21:29+01:00 | Fix potential NULL dereference in evdns_cache_lookup()
+1759485e | author 2024-12-20T15:56:10+00:00 | commit 2025-02-02T20:41:01+01:00 | Improve portability on NetBSD
+c4ea8028 | author 2025-02-01T14:09:10+00:00 | commit 2025-02-02T20:39:43+01:00 | build(deps): bump the github-actions group across 1 directory with 2 updates
+9a6a799e | author 2024-12-02T17:28:02+00:00 | commit 2024-12-03T09:51:15+03:00 | ci: Test Autotools build on FreeBSD 14.1
+5bfb2ae8 | author 2024-12-01T14:47:11+00:00 | commit 2024-12-01T19:01:18+03:00 | build(deps): bump github/codeql-action in the github-actions group
+a2ed23b1 | author 2024-11-24T23:32:04+01:00 | commit 2024-11-25T10:28:59+03:00 | Replace deprecated find_package(PythonInterp) with Python2/Python3
+cf557113 | author 2024-11-25T01:22:24+03:00 | commit 2024-11-25T01:22:24+03:00 | Merge pull request #1752 from hebasto/241116-cmake-version
+e36398f1 | author 2024-11-16T21:35:53+00:00 | commit 2024-11-16T21:35:53+00:00 | cmake: Remove redundant policy settings
+2d7a3b9b | author 2024-11-16T21:26:55+00:00 | commit 2024-11-16T21:26:55+00:00 | cmake: Update minimum required version
+78eb3059 | author 2024-11-02T21:41:32+01:00 | commit 2024-11-03T00:40:17+03:00 | Fix unlikely (for libevent) UB in HT_GROW()
+98b7ca30 | author 2024-11-02T21:39:57+00:00 | commit 2024-11-02T22:39:57+01:00 | http: allow passing in pre-existing connection bev (#1722)
+6b7fb78c | author 2024-11-02T18:22:02+01:00 | commit 2024-11-02T22:34:24+03:00 | Make scope of the timeval structure cleaner in event_base_loop()
+d6dbd7f8 | author 2024-11-03T01:26:59+08:00 | commit 2024-11-02T18:26:59+01:00 | Windows platform supports reading IPv6 addresses for DNS server. (#1701)
+ffe913b9 | author 2024-11-02T20:04:49+03:00 | commit 2024-11-02T20:04:49+03:00 | Merge pull request #1735 from theoden8/minor-improvements
+269946b1 | author 2024-11-01T14:05:06+00:00 | commit 2024-11-02T19:54:15+03:00 | build(deps): bump the github-actions group with 2 updates
+cdef74fd | author 2024-11-01T00:10:57+00:00 | commit 2024-11-01T00:10:57+00:00 | remove old issue reference
+23839cb0 | author 2024-11-01T00:25:02+00:00 | commit 2024-11-01T00:25:02+00:00 | mm_strdup instead of strdup
+6f35d4df | author 2024-10-31T14:52:44+00:00 | commit 2024-10-31T14:52:44+00:00 | probably platform caching at work too, let's make different nodenames
+d2facdae | author 2024-10-31T10:18:22+00:00 | commit 2024-10-31T10:18:22+00:00 | hitting cache makes cancel stress test unreliable
+e219dd4a | author 2024-11-02T00:53:31+00:00 | commit 2024-11-02T00:53:31+00:00 | return EAI_ADDRFAMILY instead of NULL (propagate to caller)
+7d0836c2 | author 2022-08-14T14:02:48-07:00 | commit 2022-08-14T14:02:48-07:00 | handle empty answers as EAI_ADDRFAMILY
+822502d7 | author 2022-03-31T15:29:32-07:00 | commit 2022-03-31T15:29:32-07:00 | evdns fix NULL res clearing the cache entry
+8572c273 | author 2018-06-24T13:33:44-07:00 | commit 2018-06-24T13:33:44-07:00 | use mm_ allocators
+b6a3dc5c | author 2017-05-19T20:11:52-07:00 | commit 2017-05-19T20:11:52-07:00 | handle errors on incoming requests
+9652fe0f | author 2017-05-15T00:36:47-07:00 | commit 2017-05-15T00:36:47-07:00 | add const qualifier to evhttp_uri_join declaration
+6313a61d | author 2024-11-01T01:37:19+03:00 | commit 2024-11-01T01:37:19+03:00 | Ignore Proxy-Connection in request header (#1736)
+3c8d89b9 | author 2024-11-01T01:30:58+03:00 | commit 2024-11-01T01:30:58+03:00 | Merge pull request #1737 from libevent/signal-tests
+e9559cd1 | author 2024-10-29T15:20:08+00:00 | commit 2024-10-29T15:20:08+00:00 | fix unused variable
+c35d406d | author 2024-10-29T11:43:02+00:00 | commit 2024-10-29T11:43:02+00:00 | fix flags definition placements in http.c
+a92ce7e1 | author 2024-10-29T11:26:35+00:00 | commit 2024-10-29T11:26:35+00:00 | moved EVHTTP_ flags to http.c
+a8cd11f9 | author 2024-10-29T11:18:48+00:00 | commit 2024-10-29T11:18:48+00:00 | remove proxy-connection from http-connect
+25fa9c77 | author 2024-10-28T22:20:10+01:00 | commit 2024-10-29T09:28:53+01:00 | test: retry signal tests with SIGALRM no OSX
+29a3eee5 | author 2024-10-28T22:06:29+01:00 | commit 2024-10-29T09:28:53+01:00 | test: add --repeat option into tinytest
+7b14bc16 | author 2024-10-28T10:06:45+01:00 | commit 2024-10-29T09:28:53+01:00 | test: add fallback for SIGALRM
+c94b3825 | author 2024-10-28T10:03:17+01:00 | commit 2024-10-29T09:28:53+01:00 | test: do not ignore setitimer() failures
+ca163ff1 | author 2024-10-28T08:34:12+01:00 | commit 2024-10-29T09:28:53+01:00 | test: fix retries of signal tests on apple
+5e427ad9 | author 2024-10-28T08:23:48+01:00 | commit 2024-10-29T09:28:53+01:00 | test: rename signal tests (simple_signal and simple_signal_re_order)
+939171dc | author 2018-03-28T19:30:38-07:00 | commit 2018-03-28T19:30:38-07:00 | remove Proxy-Connection
+76df36d5 | author 2017-05-19T00:25:04-07:00 | commit 2017-05-19T00:25:04-07:00 | don't strip Proxy-Connection
+f01879d5 | author 2024-10-21T09:58:26+02:00 | commit 2024-10-29T11:41:26+03:00 | Align ELF sections to 16K boundaries (-Wl,-z,max-page-size=16384)
+f84896d3 | author 2024-10-28T20:50:29+00:00 | commit 2024-10-28T21:50:29+01:00 | dns: Return DNS query type on error (#1220)
+342a0faa | author 2024-10-27T16:41:12+01:00 | commit 2024-10-28T23:46:18+03:00 | Avoid loosing previously active events in case of EV_TIMEOUT
+528fbed1 | author 2024-05-19T17:42:19+08:00 | commit 2024-10-28T09:15:57+03:00 | kqueue: make changelist and eventlist of kevent share the same array
+afb7f483 | author 2024-10-27T20:30:44+04:00 | commit 2024-10-27T17:30:44+01:00 | arc4: drop 4096 bytes of the early keystream (#1586)
+ba0442ba | author 2024-05-05T02:03:35+08:00 | commit 2024-10-27T15:55:12+01:00 | Improve hashsocket() (for win32) to avoid collisions
+b456e4bd | author 2024-10-26T20:46:41+02:00 | commit 2024-10-26T20:46:41+02:00 | Use arc4random_stir over deprecated arc4random_addrandom (#1631)
+e30b215f | author 2024-10-24T06:28:53+00:00 | commit 2024-10-24T08:28:53+02:00 | Add caching for evdns (#1717)
+267e808e | author 2024-10-23T21:54:31+01:00 | commit 2024-10-23T22:54:31+02:00 | Updated documentation for bufferevent_setcb() (#1733)
+2a1ec766 | author 2024-10-21T21:53:44+02:00 | commit 2024-10-21T21:54:19+02:00 | ci/openbsd: bump autoconf version to 2.72
+b2192269 | author 2024-10-20T23:52:33+02:00 | commit 2024-10-21T09:02:56+02:00 | Fix notifying the base in a different thread after removing active timer event
+970a258b | author 2024-10-21T10:02:33+03:00 | commit 2024-10-21T10:02:33+03:00 | CI and tests fixes (#1719)
+468be957 | author 2024-10-21T09:58:38+03:00 | commit 2024-10-21T09:58:38+03:00 | tests: add a test for event_free() from signal callback handler (#1729)
+ae635d4b | author 2024-10-20T21:47:17+01:00 | commit 2024-10-20T21:47:17+01:00 | add explicit check for linux
+c923a184 | author 2024-10-15T21:02:53+01:00 | commit 2024-10-20T21:43:09+01:00 | getaddrinfo with localhost does not necessarily read files
+096c5fe5 | author 2024-10-15T15:38:53+01:00 | commit 2024-10-20T21:43:09+01:00 | update openbsd pkg names to 7.6
+5755befd | author 2024-10-15T12:44:09+01:00 | commit 2024-10-20T21:43:05+01:00 | fix a Werror error
+370d9924 | author 2024-10-15T12:33:52+01:00 | commit 2024-10-20T21:41:36+01:00 | mbedtls3 does not support tls<1.3, and tls<1.3 does not support renegotiations. therefore, disable
+87c921f9 | author 2024-10-11T12:29:50+01:00 | commit 2024-10-20T21:41:26+01:00 | make sure cmake cache misses when configuration files change
+dc37edc4 | author 2024-10-20T21:59:13+02:00 | commit 2024-10-20T21:59:13+02:00 | Add a comment about handling event_free() for signals in event_signal_closure()
+77fed760 | author 2024-10-20T21:57:02+02:00 | commit 2024-10-20T21:57:02+02:00 | tests: add a test for event_free() from callback handler for signals
+2321506d | author 2024-10-03T12:45:06+01:00 | commit 2024-10-04T07:42:45+00:00 | replace mbedtls@2 with mbedtls
+f6e426c2 | author 2024-10-04T06:45:52+03:00 | commit 2024-10-04T06:45:52+03:00 | Move find_dependency() directly to LibeventConfig.cmake (#1726)
+e23924c2 | author 2024-10-03T21:31:12+02:00 | commit 2024-10-03T21:31:59+02:00 | Fix LibeventConfig.cmake in case of no OpenSSL
+68e18761 | author 2024-10-03T09:20:52+02:00 | commit 2024-10-03T21:27:17+02:00 | Move find_dependency() directly to LibeventConfig.cmake
+8f1e4bd9 | author 2024-09-29T03:49:15+08:00 | commit 2024-10-03T10:15:06+03:00 | fix typo: bufferevent_set_callbacks should be bufferevent_setcb
+d681a0d4 | author 2024-10-03T07:09:21+00:00 | commit 2024-10-03T09:09:21+02:00 | CI fixes for openbsd/android/freebsd (#1721)
+cd68743e | author 2024-09-23T08:12:10+00:00 | commit 2024-09-23T10:12:10+02:00 | add android CI cmake builds (#1716)
+ccb18f5b | author 2024-09-20T20:56:14+03:00 | commit 2024-09-21T23:39:58+03:00 | fix cmake build error for android: threads not found
+aa04ba93 | author 2024-09-01T14:27:50+00:00 | commit 2024-09-15T00:09:58+03:00 | build(deps): bump github/codeql-action in the github-actions group
+bb0d473b | author 2024-09-10T21:53:27+03:00 | commit 2024-09-15T00:08:41+03:00 | Add small note to event_active() documentation
+628f39bb | author 2024-08-12T10:00:44+02:00 | commit 2024-08-12T10:02:49+02:00 | ws: fix potential NULL pointer dereference
+d1a90d09 | author 2024-08-07T17:20:46+08:00 | commit 2024-08-12T10:02:04+02:00 | tests: Fix potential NULL pointer dereference
+d3f6c78e | author 2024-08-01T14:13:30+00:00 | commit 2024-08-05T00:27:05+03:00 | build(deps): bump the github-actions group with 2 updates
+0499c517 | author 2024-08-05T05:23:43+08:00 | commit 2024-08-04T23:23:43+02:00 | Document non-NULL parameters in public API (#1705)
+00c94bea | author 2024-07-22T21:47:53+03:00 | commit 2024-07-27T09:18:10+03:00 | ws: allow Upgrade in Connection header anywhere
+9848df54 | author 2024-07-26T22:53:30+02:00 | commit 2024-07-26T22:53:30+02:00 | http: disallow empty header names (#1690)
+7f23b5b5 | author 2024-07-10T06:14:50+02:00 | commit 2024-07-10T06:24:06+02:00 | Add instruction for release tarballs validation with GPG keys
+9d735b4b | author 2024-07-09T23:34:00+03:00 | commit 2024-07-09T23:34:00+03:00 | Better error handling in event-read-fifo.c (#1673)
+25f4439d | author 2024-04-22T15:11:15+08:00 | commit 2024-07-09T07:12:47+02:00 | sample/event-read-fifo: add proper exit path
+09738283 | author 2024-04-10T18:21:47+08:00 | commit 2024-07-09T07:12:20+02:00 | Fix potential Null pointer dereference in event-read-fifo.c
+30d169b1 | author 2024-07-08T23:20:26+03:00 | commit 2024-07-08T23:20:26+03:00 | Better error path in test-changelist.c and EVUTIL_INVALID_SOCKET (#1679)
+5485887c | author 2024-06-24T14:19:12+08:00 | commit 2024-07-08T10:20:47+02:00 | Check against EVUTIL_INVALID_SOCKET
+3f799ab6 | author 2024-04-22T15:31:10+08:00 | commit 2024-07-08T10:20:47+02:00 | test/test-changelist: add proper exit path
+6f9f2f3a | author 2024-04-10T17:25:54+08:00 | commit 2024-07-08T10:19:35+02:00 | test/test-changelist.c: fix potential NULL pointer dereference
+66428fb9 | author 2024-07-08T10:15:29+02:00 | commit 2024-07-08T10:15:29+02:00 | test-closed: fix -Werror=maybe-uninitialized
+272bd7dd | author 2024-07-08T10:13:08+02:00 | commit 2024-07-08T10:13:08+02:00 | Fix potential Null pointer dereference in test-closed.c (#1680)
+49d6b4b0 | author 2024-07-08T10:10:42+02:00 | commit 2024-07-08T10:10:42+02:00 | samples: use evutil_socket_t instead  and handle 64 bit Windows (#1682)
+2bc831c8 | author 2024-07-08T10:08:58+02:00 | commit 2024-07-08T10:08:58+02:00 | Fix potential Null pointer dereference in test-time.c (#1681)
+0bbaee61 | author 2024-07-06T09:13:41+02:00 | commit 2024-07-06T09:13:41+02:00 | Disable persist-credentials for actions/checkout to improve security
+7331c66b | author 2024-07-06T08:59:19+02:00 | commit 2024-07-06T09:00:38+02:00 | ci: limit artifacts
+7c20c219 | author 2024-07-01T14:07:35+00:00 | commit 2024-07-01T22:51:54+03:00 | Bump github/codeql-action in the github-actions group
+96c259f1 | author 2024-06-26T12:10:00+08:00 | commit 2024-06-26T06:10:00+02:00 | tcpkeepalive: distinguish OS versions and use proper time units (#1669)
+90b9520f | author 2024-06-23T19:20:02+00:00 | commit 2024-06-24T10:59:28+03:00 | Bump the github-actions group across 1 directory with 3 updates
+78d29804 | author 2024-06-24T15:58:46+08:00 | commit 2024-06-24T09:58:46+02:00 | gitignore cleanup (#1672)
+e0d53cbc | author 2024-06-23T21:21:22+02:00 | commit 2024-06-24T09:47:22+03:00 | ci: ignore lukka/run-vcpkg for updates by dependabot
+e5181b15 | author 2024-06-24T03:37:49+08:00 | commit 2024-06-23T21:37:49+02:00 | Cleanup EVENT_HAVE_ macros (#1645)
+8dd92069 | author 2024-06-24T03:15:23+08:00 | commit 2024-06-23T21:15:23+02:00 | Fix potential Null pointer dereference in bench_httpclient.c (#1676)
+5d830362 | author 2024-06-24T03:12:39+08:00 | commit 2024-06-23T21:12:39+02:00 | Fix potential Null pointer dereference in regress_dns.c (#1675)
+dabf4e13 | author 2024-06-24T03:10:56+08:00 | commit 2024-06-23T21:10:56+02:00 | Fix potential Null pointer dereference in ws-chat-server.c (#1674)
+6d8c38af | author 2024-06-02T10:31:11+08:00 | commit 2024-06-02T18:21:49+03:00 | Reducing the number of mingw warnings
+a0fc31bf | author 2024-06-01T18:52:39+02:00 | commit 2024-06-02T10:25:55+03:00 | Sort symbols to check in cmake/autotools lexicographically
+13678f37 | author 2024-06-02T00:53:58+03:00 | commit 2024-06-02T00:53:58+03:00 | gcc: fix some compiler errors from the new GCC (#1658)
+3d853625 | author 2024-06-01T18:13:52+02:00 | commit 2024-06-01T19:57:01+03:00 | ci: secure github.event.repository.owner.name
+f5b61043 | author 2024-05-20T11:53:24+01:00 | commit 2024-06-01T19:33:53+03:00 | test: use evutil_timerclear over timerclear
+b202a72b | author 2024-05-24T05:31:27+02:00 | commit 2024-06-01T19:29:34+03:00 | temp size assert for #1632
+5fbc00a3 | author 2024-05-23T14:53:13+02:00 | commit 2024-06-01T19:29:34+03:00 | event_warn mmap format
+fef2a867 | author 2024-05-21T11:05:23+08:00 | commit 2024-06-01T18:24:43+02:00 | Fix -Wcast-function-type errors
+e58f1fa6 | author 2024-05-20T09:27:52+08:00 | commit 2024-06-01T18:24:43+02:00 | Fix the -Wint-conversion
+ee4fa05d | author 2024-05-19T16:10:02+08:00 | commit 2024-06-01T18:24:43+02:00 | Fix the compiler errors in sample/http-server.c
+ceb6551f | author 2024-05-19T00:18:48+08:00 | commit 2024-06-01T18:24:43+02:00 | gcc: fix the -Wincompatible-pointer-types errors
+9e89a407 | author 2024-05-24T05:33:13+02:00 | commit 2024-06-01T19:20:10+03:00 | Fix Windows format warning in newer Visual Studio
+525f5d0a | author 2024-05-10T20:00:37+01:00 | commit 2024-05-20T17:17:27+03:00 | ci: Switch `lukka/run-vcpkg` back to v7
+ab338ab1 | author 2024-05-20T09:19:28+02:00 | commit 2024-05-20T11:19:28+02:00 | ci: fix typo in matrix
+7a9458c0 | author 2024-05-20T17:17:45+08:00 | commit 2024-05-20T11:17:45+02:00 | Don't try to set SO_REUSEADDR and SO_REUSEPORT on Unix sockets (#1625)
+66ee086b | author 2024-05-06T23:32:00+08:00 | commit 2024-05-18T16:18:54+02:00 | Fix conversion loses precision ssize_t to int in evthread_notify_base_default()
+7afbdcf2 | author 2024-05-06T23:31:27+08:00 | commit 2024-05-18T16:17:55+02:00 | Ensure that event had been removed in event_process_active_single_queue()
+8976100a | author 2024-05-17T17:06:49+08:00 | commit 2024-05-18T16:58:50+03:00 | unix: fail the operation when SO_REUSEPORT has no load balancing
+832f5269 | author 2024-05-17T16:54:22+08:00 | commit 2024-05-18T16:57:54+03:00 | aix: enable SO_REUSEPORT on AIX
+a41453ab | author 2024-05-09T17:34:15+08:00 | commit 2024-05-18T16:53:37+03:00 | Eliminate the redundant ev_uint64_t for eventfd
+fc9bfd21 | author 2024-05-07T22:15:40+03:00 | commit 2024-05-07T22:15:40+03:00 | Merge pull request #1649 from azat/be/BSD-connect-failures
+6d125f54 | author 2024-05-06T15:28:48+08:00 | commit 2024-05-06T09:28:48+02:00 | Fix evbuffer_file_segment_new 64-bit support on Win32 (#1637)
+af31823f | author 2024-05-05T16:43:23+08:00 | commit 2024-05-06T10:23:45+03:00 | Fix potential Null pointer dereference in bufferevent_openssl.c
+85a0ec9b | author 2024-05-06T08:50:36+02:00 | commit 2024-05-06T09:13:45+02:00 | be: make the code in bufferevent_socket_connect() more reliable
+3201009b | author 2024-05-06T08:38:53+02:00 | commit 2024-05-06T09:13:45+02:00 | Revert "Remove dead code from bufferevent_socket_connect"
+3f7c1cba | author 2024-05-05T21:03:21+02:00 | commit 2024-05-06T09:13:45+02:00 | be: add a comment for handling ECONNREFUSED in bufferevent_readcb()
+c6a74ee0 | author 2024-05-06T09:13:15+02:00 | commit 2024-05-06T09:13:21+02:00 | Merge branch 'test/fixes' -- more small fixes
+0f51ba66 | author 2024-05-06T09:10:15+02:00 | commit 2024-05-06T09:13:00+02:00 | test: mark http/timeout_read_server as retriable
+ba97d947 | author 2024-05-05T21:35:46+02:00 | commit 2024-05-06T09:13:00+02:00 | test: reset some static vars to avoid affecting other tests
+479b5ed6 | author 2024-05-05T21:30:01+02:00 | commit 2024-05-06T09:13:00+02:00 | test: fix printing number of retries for FAILED message
+d538f41f | author 2024-05-05T21:12:14+02:00 | commit 2024-05-06T09:13:00+02:00 | test: add debugging for bufferevent/bufferevent_connect_fail_eventcb*
+2d4d1747 | author 2024-05-05T22:15:56+02:00 | commit 2024-05-06T09:13:00+02:00 | test: suppress logging for buffer/add_file_leak1
+6bb41ed0 | author 2024-05-05T20:22:43+02:00 | commit 2024-05-05T20:22:43+02:00 | Merge branch 'test/fix-reports'
+93a76aa2 | author 2024-05-05T20:20:27+02:00 | commit 2024-05-05T20:22:23+02:00 | test: add proper message in case of test failure
+d5745413 | author 2024-05-05T20:15:22+02:00 | commit 2024-05-05T20:21:58+02:00 | test: fix RETRYING message (add missing group prefix)
+5d45f4d9 | author 2024-05-04T18:25:17+08:00 | commit 2024-05-05T09:34:14+03:00 | Simplifying apple-cmake-job
+ccf4c74d | author 2024-05-04T12:40:36+02:00 | commit 2024-05-05T09:33:17+03:00 | Add ChangeLog-2.1/ChangeLog (aka 2.2) into dist package
+d241fcab | author 2024-05-04T20:33:18+08:00 | commit 2024-05-05T09:32:37+03:00 | Add Privacy Manifest for App Store submissions Doc: https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api From the API list, the libevent library only uses: - mach_absolute_time, but that one is avoided with HAVE_POSIX_MONOTONIC (default) instead of HAVE_MACH_MONOTONIC - fstat and stat in evbuffer_file_segment_new, which is covered by third-party SDK usage (0A2A.1) - fstat and stat in evutil_read_file_, which is used to read the "/etc/resolv.conf" and "/etc/hosts" files, for which there are no available supporting reasons
+7ede5af6 | author 2024-05-04T18:04:14+08:00 | commit 2024-05-04T12:04:14+02:00 | Updating deprecated GitHub actions (#1629)
+ac96656c | author 2024-05-01T14:33:53+00:00 | commit 2024-05-04T12:52:27+03:00 | Bump github/codeql-action in the github-actions group
+534da76d | author 2024-05-04T12:48:57+03:00 | commit 2024-05-04T12:48:57+03:00 | Merge pull request #1641 from Coeur/coeur/apple-cmake-job
+f516e399 | author 2024-05-04T17:42:26+08:00 | commit 2024-05-04T11:42:26+02:00 | Fix brew path on Apple Silicon (#1633)
+3c744cee | author 2024-05-01T14:55:29+08:00 | commit 2024-05-04T12:41:00+03:00 | fix linux retrying cmake
+0428771a | author 2024-05-01T23:17:54+08:00 | commit 2024-05-04T12:39:38+03:00 | Remove redundant condition in function:event_base_once
+71108830 | author 2024-05-02T13:16:04+08:00 | commit 2024-05-02T13:16:04+08:00 | using xcode-version: latest-stable for xros support
+b7fb04e8 | author 2024-05-02T12:57:55+08:00 | commit 2024-05-02T12:57:55+08:00 | Adding apple-cmake-job for an iOS/tvOS/watchOS build
+eec47a67 | author 2024-04-30T15:59:58+08:00 | commit 2024-04-30T09:59:58+02:00 | Fix typos (#1634)
+64decd48 | author 2024-04-29T13:51:22+08:00 | commit 2024-04-29T07:51:22+02:00 | Fix potential Null pointer dereference in dns-example.c (#1601)
+a584efaa | author 2024-04-22T14:47:34+08:00 | commit 2024-04-29T08:47:25+03:00 | Fix potential Null pointer dereference in time-test.c
+aef201a9 | author 2024-04-29T13:35:33+08:00 | commit 2024-04-29T07:35:33+02:00 | Change ident for EVFILT_USER to 0 and add a test (#1582)
+cbbf209c | author 2024-04-29T13:31:34+08:00 | commit 2024-04-29T07:31:34+02:00 | Support SO_REUSEPORT on FreeBSD, DragonFly and Solaris (#1624)
+a9426941 | author 2024-04-28T13:16:54+08:00 | commit 2024-04-29T08:17:43+03:00 | Fix CMake Deprecation Warning
+73c0349e | author 2024-04-29T13:16:58+08:00 | commit 2024-04-29T07:16:58+02:00 | Fix evutil_parse_sockaddr_port documentation (#1628)
+71d41cdf | author 2024-04-22T06:39:35+01:00 | commit 2024-04-25T09:44:01+02:00 | build: Add `Iphlpapi` to `Libs.private` in `*.pc` files on Windows
+1e6c0e72 | author 2024-04-12T21:36:38+02:00 | commit 2024-04-24T09:28:32+02:00 | Do not set TCP keepalive on Unix sockets
+147298a2 | author 2024-04-24T11:14:47+08:00 | commit 2024-04-24T08:27:12+02:00 | Fix some comments
+6074d558 | author 2024-04-17T10:36:47+00:00 | commit 2024-04-20T13:16:17+03:00 | Avoid calling read(2) on eventfd on each event-loop wakeup
+e0a4574b | author 2024-04-15T07:41:48+00:00 | commit 2024-04-17T09:39:14+03:00 | Bump the github-actions group with 5 updates
+80e25c02 | author 2024-04-09T11:57:42-03:00 | commit 2024-04-15T10:40:35+03:00 | Enable dependabot for github actions
+a4ec4cbe | author 2024-04-09T11:55:37-03:00 | commit 2024-04-15T10:40:35+03:00 | Hashpin workflows that use sensitive permisisons
+9de85b58 | author 2024-04-05T20:42:37+08:00 | commit 2024-04-15T10:31:04+03:00 | fix WSOptions enum value and extended payload length bug
+6e390911 | author 2024-04-10T17:42:01+08:00 | commit 2024-04-15T10:26:46+03:00 | Fix potential Null pointer dereference in regress_buffer.c
+74217832 | author 2024-04-10T15:47:57+08:00 | commit 2024-04-15T10:26:11+03:00 | Fix potential Null pointer dereference in regress.c
+d6e88352 | author 2024-04-10T17:45:03+08:00 | commit 2024-04-15T10:17:08+03:00 | Fix potential Null pointer dereference in regress_et.c
+d45dca43 | author 2024-04-10T17:39:36+08:00 | commit 2024-04-15T10:16:26+03:00 | Fix potential Null pointer dereference in regress_thread.c
+2bdf1737 | author 2024-04-10T16:18:27+08:00 | commit 2024-04-15T10:08:00+03:00 | Fix potential Null pointer dereference in regress_finalize.c
+17796a2d | author 2024-04-10T15:32:54+08:00 | commit 2024-04-15T10:06:42+03:00 | Fix potential Null pointer dereference in regress_http.c
+f9526e13 | author 2024-04-10T15:16:21+08:00 | commit 2024-04-15T10:05:32+03:00 | Fix potential NULL pointer dereference in regress_bufferevent.c
+fc48803d | author 2024-04-15T15:02:27+08:00 | commit 2024-04-15T10:02:27+03:00 | Fix potential Null pointer dereference in regress_zlib.c (#1597)
+c6e8f175 | author 2024-04-07T19:37:55-04:00 | commit 2024-04-08T07:08:49+02:00 | Edit logo path to match new website directory
+39073df8 | author 2024-03-30T21:44:50+08:00 | commit 2024-03-31T18:32:36+02:00 | evutil: don't call memset before memcpy
+4fd07f0e | author 2024-03-12T21:56:35+01:00 | commit 2024-03-12T21:56:35+01:00 | Upgrade vmactions to use linux runners (#1570)
+539f73e3 | author 2024-02-20T09:30:22+01:00 | commit 2024-03-12T09:29:47+01:00 | Fix leak in evbuffer_add_file() on empty files
+b9e1fe74 | author 2024-03-11T21:00:18+01:00 | commit 2024-03-11T21:00:18+01:00 | ci: disable netbsd and freebsd due to lack of runners
+0054b9aa | author 2024-03-11T17:12:14+08:00 | commit 2024-03-11T10:12:14+01:00 | Enable the full TCP KeepAlive mechanism on Windows (#1568)

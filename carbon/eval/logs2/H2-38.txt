@@ -1,0 +1,300 @@
+e3d827e | author 2026-12-15T06:11:09-08:00 | commit 2026-12-15T09:53:12-08:00 | go.mod: update golang.org/x dependencies
+e051483 | author 2026-12-06T15:49:53+01:00 | commit 2026-12-15T04:40:29-08:00 | ssh: deprioritize the X25519 and P-256 key exchanges
+6ecee10 | author 2026-12-11T08:23:03-08:00 | commit 2026-12-11T09:56:46-08:00 | ssh/agent: document threat model
+f33c338 | author 2026-12-09T08:36:31-08:00 | commit 2026-12-09T08:39:07-08:00 | go.mod: update golang.org/x dependencies
+988db5b | author 2026-12-04T13:55:40-08:00 | commit 2026-12-04T14:11:39-08:00 | go.mod: update golang.org/x dependencies
+d9f41be | author 2026-11-09T11:24:36+01:00 | commit 2026-12-04T09:24:00-08:00 | ssh: do not check an accepted host key again on re-key
+69497d3 | author 2026-10-20T10:30:44+02:00 | commit 2026-12-04T09:23:14-08:00 | ssh/agent: add ssh-mldsa44-ed25519 keys
+61d33f3 | author 2026-10-20T10:15:17+02:00 | commit 2026-12-04T09:23:04-08:00 | ssh: add the ssh-mldsa44-ed25519 composite algorithm
+168022f | author 2026-11-30T16:01:11+00:00 | commit 2026-12-01T19:27:33-08:00 | x509roots/fallback: update bundle
+4dc4fb5 | author 2026-11-09T16:01:05+00:00 | commit 2026-11-23T11:26:53-08:00 | x509roots/fallback: update bundle
+6c21c58 | author 2026-11-16T00:53:39+00:00 | commit 2026-11-23T08:52:10-08:00 | ssh: add example for KeyboardInteractive
+7390709 | author 2026-11-09T11:39:52+01:00 | commit 2026-11-15T11:32:55-08:00 | ssh: document that a ServerConfig must not be modified once in use
+9ccaac6 | author 2026-11-12T19:11:35+01:00 | commit 2026-11-13T09:46:52-08:00 | nacl/box: reject low-order public keys
+6bec421 | author 2026-11-11T10:04:16-05:00 | commit 2026-11-11T12:36:24-08:00 | acme: bump pebble v2.10.1 -> v2.10.3
+6c966a7 | author 2026-11-09T19:00:55+00:00 | commit 2026-11-10T23:23:42-08:00 | ssh: quote remaining peer-controlled strings in error messages
+bc46121 | author 2026-11-09T17:24:25+01:00 | commit 2026-11-10T23:23:28-08:00 | ssh: fail OpenChannel when the connection is lost
+7e0915c | author 2026-11-09T21:01:45+01:00 | commit 2026-11-10T23:20:42-08:00 | ssh/test: connect to sshd over a loopback TCP connection
+bfa619e | author 2026-11-09T19:42:46+01:00 | commit 2026-11-10T23:20:33-08:00 | ssh/agent: use a short socket path for ssh-agent in tests
+4e10f38 | author 2026-11-09T08:47:25-08:00 | commit 2026-11-09T08:57:51-08:00 | go.mod: update golang.org/x dependencies
+a1058eb | author 2026-10-11T22:16:48+02:00 | commit 2026-11-05T01:57:18-08:00 | ssh: remove DSA support
+d580ab7 | author 2026-10-26T19:53:02+01:00 | commit 2026-11-04T23:37:27-08:00 | ssh: report algorithms of the last completed key exchange
+d1f31f6 | author 2026-10-18T20:26:20+02:00 | commit 2026-11-04T23:36:21-08:00 | ssh/knownhosts: skip lines that cannot be parsed
+04c6b4f | author 2026-10-18T20:23:58+02:00 | commit 2026-11-04T23:35:53-08:00 | ssh: return rest from ParseKnownHosts on parse errors
+3d426ad | author 2026-10-26T20:46:42+01:00 | commit 2026-11-02T23:08:34-08:00 | ssh: separately count rejected public key queries towards MaxAuthTries
+0a2fb30 | author 2026-09-05T00:00:17-07:00 | commit 2026-11-02T23:08:04-08:00 | ssh: report write error immediately
+30a3351 | author 2026-10-11T20:55:16+00:00 | commit 2026-10-30T08:31:54-07:00 | ssh: allocate name lists in one piece when unmarshaling
+1680459 | author 2026-10-26T20:03:01+01:00 | commit 2026-10-29T09:11:32-07:00 | ssh/test: fix TestClientAuthDisconnect with OpenSSH 10.6
+7993d22 | author 2026-10-04T18:48:09+02:00 | commit 2026-10-29T09:11:14-07:00 | ssh: escape non-printable characters in BannerDisplayStderr
+8483352 | author 2026-10-04T18:12:48+02:00 | commit 2026-10-29T09:10:55-07:00 | ssh: reject certificates with an empty principal list
+96c6cf4 | author 2026-10-04T17:51:59+02:00 | commit 2026-10-29T09:10:50-07:00 | ssh: reject empty certificate principals
+1da6254 | author 2026-10-08T20:14:24+08:00 | commit 2026-10-26T17:53:12-07:00 | Reland "blake2s: add loong64 SIMD implementation"
+19e424e | author 2026-10-23T14:03:58-04:00 | commit 2026-10-26T08:09:06-07:00 | ssh/test: isolate TestSSHCLIControlClientConn from user SSH config
+9f2b28d | author 2026-10-20T08:17:21-07:00 | commit 2026-10-20T08:33:06-07:00 | x509roots/fallback: update bundle
+664e25b | author 2026-10-20T08:15:29-07:00 | commit 2026-10-20T08:33:02-07:00 | x509roots: update certdata source URL
+0ae6809 | author 2026-09-04T17:32:37-07:00 | commit 2026-10-16T08:13:42-07:00 | ssh: remove channel.maxIncomingPayload
+cf169cd | author 2026-10-12T23:28:07+09:00 | commit 2026-10-14T13:12:58-07:00 | ssh/terminal: add //go:fix inline directives
+3b414e3 | author 2026-10-04T18:32:40+02:00 | commit 2026-10-11T12:51:43-07:00 | ssh: accept trailing data in USERAUTH_BANNER messages
+99e4382 | author 2026-10-08T22:12:02+01:00 | commit 2026-10-09T13:08:56-07:00 | openpgp: delete module
+270e669 | author 2026-10-09T19:30:00+01:00 | commit 2026-10-09T12:33:23-07:00 | openpgp: tidy module
+c623b6c | author 2026-10-09T18:25:19+01:00 | commit 2026-10-09T11:22:49-07:00 | openpgp: make carved out openpgp module fetchable
+2f1f834 | author 2026-10-08T22:10:23+01:00 | commit 2026-10-09T11:17:18-07:00 | openpgp: carve out openpgp as a module
+8fdf07b | author 2026-10-09T09:11:51-07:00 | commit 2026-10-09T09:24:17-07:00 | go.mod: update golang.org/x dependencies
+2437861 | author 2026-10-08T10:13:18+08:00 | commit 2026-10-08T17:58:02-07:00 | salsa20: fix keystream reuse in LoongArch LSX tail
+c3db4df | author 2026-10-02T16:04:26-04:00 | commit 2026-10-05T11:52:13-07:00 | acme: prefer test log helpers in test contexts
+4e01a84 | author 2025-03-30T21:02:23-05:00 | commit 2026-10-05T09:30:50-07:00 | acme: adds support for profiles draft
+8f0f111 | author 2026-08-30T21:33:44+02:00 | commit 2026-10-04T05:11:23-07:00 | ssh: check that no Unicode-aware string function is used
+b39ff6d | author 2026-09-14T09:52:32+02:00 | commit 2026-09-29T10:25:09-07:00 | ssh: add certificate algorithms for ML-DSA keys
+4465db3 | author 2026-08-23T20:25:11+02:00 | commit 2026-09-29T10:25:02-07:00 | ssh: add the ML-DSA public key algorithms
+83e695b | author 2026-08-18T10:45:14+02:00 | commit 2026-09-29T09:51:04-07:00 | ssh: implement ETM mode for CBC ciphers
+946083a | author 2026-08-30T21:28:42+02:00 | commit 2026-09-29T09:16:56-07:00 | ssh: only drop a trailing carriage return
+543dde9 | author 2026-08-30T20:40:02+02:00 | commit 2026-09-29T09:16:43-07:00 | ssh: accept known_hosts entries with a multi-word comment
+1567126 | author 2026-08-25T11:38:32+02:00 | commit 2026-09-29T09:16:34-07:00 | ssh: treat only ASCII space and tab as whitespace
+7a4a4d6 | author 2025-06-23T11:16:45+08:00 | commit 2026-09-21T00:02:45-07:00 | salsa20: add loong64 SIMD implementation
+1f7c531 | author 2025-03-21T10:54:57+08:00 | commit 2026-09-19T18:40:00-07:00 | blake2b: add loong64 SIMD implementation
+234d0b5 | author 2025-06-23T11:28:29+08:00 | commit 2026-09-19T18:39:20-07:00 | chacha20: add loong64 SIMD implementation
+a083cb7 | author 2026-09-02T15:34:30+08:00 | commit 2026-09-19T18:38:21-07:00 | argon2: add loong64 LSX implementation of blamka
+b4dcfb5 | author 2026-08-18T11:08:46-04:00 | commit 2026-09-18T12:05:15-07:00 | acme: support standards-compliant order finalization
+b853e4b | author 2026-09-16T15:31:03+00:00 | commit 2026-09-16T08:43:51-07:00 | x509roots/fallback: update bundle
+3f62bf1 | author 2026-09-08T10:00:27-07:00 | commit 2026-09-08T11:05:01-07:00 | go.mod: update golang.org/x dependencies
+86efde5 | author 2026-06-13T11:48:20+02:00 | commit 2026-09-02T11:02:47-07:00 | ssh: reject unexpected message types on established channels
+a6cdac6 | author 2026-06-13T11:54:07+02:00 | commit 2026-09-02T10:48:31-07:00 | ssh: drop traffic on undecided channels
+39dc44e | author 2026-08-18T10:22:35+02:00 | commit 2026-08-30T20:04:51-07:00 | ssh: don't skip the source-address critical option in CheckCert
+afebf4c | author 2026-05-08T11:37:29-04:00 | commit 2026-08-26T07:40:58-07:00 | x509roots/fallback/bundle: make subjectsEqual stricter on Go 1.27+
+89f4e9b | author 2026-08-24T16:01:08+00:00 | commit 2026-08-24T13:54:08-07:00 | x509roots/fallback: update bundle
+71488c4 | author 2026-08-18T10:23:25+02:00 | commit 2026-08-23T06:53:19-07:00 | ssh/knownhosts: compare only public key portions for revocation
+82adefa | author 2026-08-18T13:38:51-04:00 | commit 2026-08-19T13:42:46-07:00 | ssh: synchronize unexpected response test
+c757c98 | author 2026-08-19T16:59:35+00:00 | commit 2026-08-19T10:16:24-07:00 | all: upgrade go directive to at least 1.26.0 [generated]
+593c81a | author 2026-08-06T18:06:24+10:00 | commit 2026-08-17T08:34:06-07:00 | ssh: correctly ignore pre-banner lines
+46efc8b | author 2026-08-14T09:42:34-04:00 | commit 2026-08-17T08:22:44-07:00 | acme: add crypto.SignMessage test coverage
+e0a54fd | author 2026-08-14T13:30:58+10:00 | commit 2026-08-17T08:21:42-07:00 | acme: use crypto.SignMessage instead of calling (crypto.Signer).Sign
+f44d03d | author 2026-08-11T10:19:44-07:00 | commit 2026-08-11T10:56:31-07:00 | go.mod: update golang.org/x dependencies
+5ed4944 | author 2026-01-24T00:11:28+08:00 | commit 2026-08-03T22:01:12-07:00 | crypto/internal/poly1305: provide optimised assembly for riscv64
+b07833c | author 2026-07-19T20:28:02+02:00 | commit 2026-08-03T14:00:09-07:00 | ssh: return window credit for discarded extended data
+d701c51 | author 2026-07-20T18:10:27+00:00 | commit 2026-07-23T08:25:44-07:00 | acme: fix nil pointer dereference in pebble test error reporting
+999d053 | author 2026-07-20T18:10:20+00:00 | commit 2026-07-23T08:19:57-07:00 | ssh: fix parsing of GSSAPI payloads offering multiple mechanisms
+90f76b8 | author 2026-07-19T21:07:53+02:00 | commit 2026-07-22T10:37:06-07:00 | ssh: reject certificate signature keys before recursing
+b53964a | author 2026-07-13T20:04:08+08:00 | commit 2026-07-22T10:37:01-07:00 | ssh: permit empty but non-nil HostKeyAlgorithms, KeyExchanges, Ciphers, MACs
+626e40f | author 2026-07-19T20:08:16+02:00 | commit 2026-07-22T10:34:36-07:00 | ssh: drain stderr on forwarded TCP and Unix channels
+31914c6 | author 2026-07-20T16:01:05+00:00 | commit 2026-07-21T14:38:23-07:00 | x509roots/fallback: update bundle
+f2135b8 | author 2026-07-20T18:10:38+00:00 | commit 2026-07-21T14:30:59-07:00 | all: clean up minor issues found by staticcheck
+ff03daf | author 2026-07-15T00:46:40+00:00 | commit 2026-07-17T15:41:46-07:00 | ssh: report verified signature format to callback
+10b54ff | author 2026-06-29T19:13:41+02:00 | commit 2026-07-13T20:33:21-07:00 | ssh: raise the RSA modulus limit to 16384 bits
+0f039f3 | author 2026-07-08T12:15:26-04:00 | commit 2026-07-13T12:23:17-07:00 | ssh: sanitize various error messages
+b27e150 | author 2026-06-29T18:53:37+02:00 | commit 2026-07-13T12:20:29-07:00 | ssh: don't close the connection on an unparseable public key
+c1a3b97 | author 2026-07-05T19:37:35+02:00 | commit 2026-07-12T08:19:47-07:00 | ssh: document and test source-address behavior for non-IP transports
+b9229ec | author 2026-07-05T19:00:35+02:00 | commit 2026-07-12T08:19:43-07:00 | ssh: reject a present but empty source-address critical option
+e557b08 | author 2026-07-05T18:50:56+02:00 | commit 2026-07-12T08:19:37-07:00 | ssh: enforce the source-address critical option for all auth callbacks
+4044611 | author 2026-07-05T20:14:11+02:00 | commit 2026-07-12T08:19:29-07:00 | ssh: fix data race in the doClientServerAuth test helper
+e8ad5cb | author 2026-07-05T20:41:50+02:00 | commit 2026-07-12T08:19:12-07:00 | ssh: initialize new channels fully before adding them to chanList
+fe1af3a | author 2026-07-05T20:20:39+02:00 | commit 2026-07-12T08:19:06-07:00 | ssh: make channel.close idempotent
+243e02a | author 2026-07-08T10:12:08-04:00 | commit 2026-07-09T11:40:58-07:00 | ocsp: update ParseRequest docs & error conditions
+cdce021 | author 2026-07-08T09:21:34-07:00 | commit 2026-07-08T11:22:26-07:00 | go.mod: update golang.org/x dependencies
+d9474cc | author 2026-06-24T17:41:52-07:00 | commit 2026-07-07T10:06:58-07:00 | openpgp: make the deprecation message more explicit
+7626c50 | author 2026-06-04T15:59:34+02:00 | commit 2026-06-30T10:24:32-07:00 | ssh: verify declared key type matches decoded key in authorized_keys
+0471e79 | author 2026-06-29T19:45:55+02:00 | commit 2026-06-30T10:06:28-07:00 | ssh/agent: enforce strict limits on DSA key parameters
+6435c37 | author 2026-05-19T20:30:03-04:00 | commit 2026-06-29T10:23:17-07:00 | ssh: sanitize client disconnect messages
+7d695da | author 2026-05-27T11:59:43+02:00 | commit 2026-06-29T06:36:26-07:00 | ssh/agent: drain channel stderr in agent forwarders
+5b7f841 | author 2026-06-24T11:30:04-04:00 | commit 2026-06-26T08:59:20-07:00 | acme/autocert: fix data race in Manager.createCert
+0b316e7 | author 2026-06-10T15:48:43+00:00 | commit 2026-06-18T09:22:19-07:00 | argon2: update RFC 9106 parameter recommendations
+55aec0a | author 2026-06-15T21:14:50+00:00 | commit 2026-06-15T14:38:55-07:00 | x509roots/fallback: update bundle
+5f2de1a | author 2026-03-23T16:24:22-04:00 | commit 2026-06-09T11:23:32-07:00 | internal: remove wycheproof tests
+45460e0 | author 2026-06-08T08:43:49-07:00 | commit 2026-06-08T08:52:49-07:00 | go.mod: update golang.org/x dependencies
+d37c95e | author 2026-04-06T20:10:40+00:00 | commit 2026-06-04T06:58:05-07:00 | pkcs12: limit PBKDF iteration count to prevent CPU exhaustion
+e2ffffe | author 2026-05-04T03:14:35+00:00 | commit 2026-06-02T00:25:39-07:00 | ssh: reject incomplete gssapi-with-mic configurations
+60e158a | author 2026-05-14T09:51:25-04:00 | commit 2026-06-02T00:25:33-07:00 | ssh/test: isolate CLI tests from user SSH config and agent
+1b77d23 | author 2026-05-24T17:56:18+02:00 | commit 2026-06-02T00:24:36-07:00 | ssh/knownhosts: reject lines with multiple or unknown markers
+3872a2b | author 2026-05-24T17:51:30+02:00 | commit 2026-06-02T00:24:24-07:00 | ssh/knownhosts: verify declared key type matches decoded key
+9f72ecc | author 2026-05-24T17:47:48+02:00 | commit 2026-06-02T00:24:19-07:00 | ssh/knownhosts: treat only ASCII space and tab as whitespace
+8f405a4 | author 2026-05-24T17:35:21+02:00 | commit 2026-06-02T00:24:14-07:00 | ssh: validate ECDSA curve matches expected algorithm
+bb41b3d | author 2026-05-24T17:26:02+02:00 | commit 2026-06-02T00:23:03-07:00 | ssh: improve DH GEX group selection using PreferredBits
+e04e721 | author 2026-05-24T17:05:34+02:00 | commit 2026-06-02T00:22:54-07:00 | ssh/agent: validate ed25519 private key length in Add
+b315afd | author 2026-05-24T16:48:48+02:00 | commit 2026-06-02T00:22:48-07:00 | ssh: limit bcrypt KDF rounds in OpenSSH private key decryption
+d4a85f4 | author 2026-05-24T16:42:08+02:00 | commit 2026-06-02T00:22:42-07:00 | ssh/agent: limit RSA key size on Add requests
+6f39c52 | author 2026-05-24T16:25:01+02:00 | commit 2026-06-02T00:22:37-07:00 | ssh: limit RSA key size in OpenSSH private key parsing
+4c4d20b | author 2026-05-27T11:17:19+02:00 | commit 2026-05-28T10:16:30-07:00 | ssh: fix spinloop in mux SendRequest drain on closed channel
+e3e62d9 | author 2026-05-27T11:13:48+02:00 | commit 2026-05-28T10:16:26-07:00 | ssh: fix spinloop in channel SendRequest drain on closed channel
+5adb68b | author 2026-05-24T19:06:18+02:00 | commit 2026-05-27T09:40:09-07:00 | ssh: cap total userauth attempts per server connection
+9beb694 | author 2026-05-19T20:31:25-04:00 | commit 2026-05-25T19:49:21-07:00 | ssh: prevent malformed exit-status panic
+e5306b2 | author 2026-04-19T20:32:53+02:00 | commit 2026-05-21T19:39:50-07:00 | ssh/agent: support parallel signing using request pipelining
+d2fe592 | author 2025-12-29T14:13:05+00:00 | commit 2026-05-21T19:39:36-07:00 | ssh: add openssh controlmaster socket support
+d59570d | author 2026-03-25T12:02:00+01:00 | commit 2026-05-21T19:36:57-07:00 | ssh: add AuthCallback to ClientConfig
+4aab0d9 | author 2026-03-25T11:56:58+01:00 | commit 2026-05-21T19:36:47-07:00 | ssh: return partial success immediately from publickey auth
+a1c0d99 | author 2026-05-21T17:13:39-07:00 | commit 2026-05-21T17:26:06-07:00 | go.mod: update golang.org/x dependencies
+3c7c869 | author 2026-04-21T21:43:00+02:00 | commit 2026-05-21T17:09:12-07:00 | ssh: fix deadlock on unexpected channel responses
+533fb3f | author 2026-05-15T19:57:52+00:00 | commit 2026-05-21T17:03:26-07:00 | ssh: fix source-address critical option bypass
+abbc44d | author 2026-05-15T20:04:07+00:00 | commit 2026-05-21T17:03:25-07:00 | ssh: fix incorrect operator order
+e052873 | author 2025-12-14T15:32:31+01:00 | commit 2026-05-21T17:03:23-07:00 | ssh: fix infinite loop on large channel writes due to integer overflow
+b61cf85 | author 2026-02-15T15:24:27+01:00 | commit 2026-05-21T17:03:20-07:00 | ssh: enforce user presence verification for security keys
+9c2cd33 | author 2026-01-25T15:19:52+01:00 | commit 2026-05-21T17:03:16-07:00 | ssh: enforce strict limits on DSA key parameters
+8907318 | author 2026-02-01T13:10:56+01:00 | commit 2026-05-21T17:03:13-07:00 | ssh: reject RSA keys with excessively large moduli
+ffd87b4 | author 2026-01-25T15:55:17+01:00 | commit 2026-05-21T17:03:09-07:00 | ssh: fix panic when authority callbacks are nil
+4e7a738 | author 2026-01-25T19:08:01+01:00 | commit 2026-05-21T17:02:53-07:00 | ssh: fix deadlock on unexpected global responses
+b25012b | author 2026-02-01T17:55:09+01:00 | commit 2026-05-21T17:00:58-07:00 | ssh: enforce nil Permissions when returning PartialSuccessError
+6c195c8 | author 2026-03-01T11:49:28+01:00 | commit 2026-05-21T11:00:25-07:00 | ssh: prevent memory leak when rejecting channels
+f717e29 | author 2026-05-21T10:07:47-04:00 | commit 2026-05-21T10:58:49-07:00 | ssh/knownhosts: respect @revoked CA keys
+e7c36cc | author 2026-05-21T10:29:46-04:00 | commit 2026-05-21T10:55:07-07:00 | ssh/agent: prevent panic on pathological ed25519 inputs
+0fb843a | author 2026-02-08T15:28:56+01:00 | commit 2026-05-21T10:54:57-07:00 | ssh/agent: reject keys with unsupported confirm constraint
+e3d1254 | author 2026-02-01T14:55:12+01:00 | commit 2026-05-21T10:47:08-07:00 | ssh/agent: don't accept keys with unsupported constraints
+a1ce0fe | author 2026-01-27T12:15:18+01:00 | commit 2026-05-21T10:43:27-07:00 | ssh/agent: preserve constraint extensions when adding keys
+a749d17 | author 2025-05-14T16:45:48-07:00 | commit 2026-05-18T11:44:40-07:00 | chacha20poly1305: remove usages of BYTE instr
+7ee5970 | author 2025-05-14T13:20:15-07:00 | commit 2026-05-18T11:44:36-07:00 | chacha20poly1305: drop pre-AVX assembly impl
+44decbf | author 2026-05-08T11:42:28-04:00 | commit 2026-05-11T07:38:31-07:00 | blake2b: merge go125.go into blake2b_test.go
+b8a14a8 | author 2026-05-08T08:12:50-07:00 | commit 2026-05-08T11:32:18-07:00 | go.mod: update golang.org/x dependencies
+9d9d507 | author 2026-05-08T09:38:51-04:00 | commit 2026-05-08T08:10:15-07:00 | x509roots/fallback/bundle: fix bundle test with Go 1.27+
+fd0b90d | author 2026-04-22T12:12:18+02:00 | commit 2026-05-01T10:44:32-07:00 | acme: include Problem in OrderError.Error
+b9e5359 | author 2026-04-22T12:12:18+02:00 | commit 2026-04-23T08:20:11-07:00 | pbkdf2: turn into a wrapper for crypto/pbkdf2
+cc0e4fc | author 2026-04-22T12:04:56+02:00 | commit 2026-04-23T08:20:08-07:00 | hkdf: forward Extract to the standard library
+a8e9237 | author 2026-04-13T16:01:00+00:00 | commit 2026-04-13T10:03:23-07:00 | x509roots/fallback: update bundle
+03ca0dc | author 2026-04-09T05:03:48-07:00 | commit 2026-04-09T08:33:22-07:00 | go.mod: update golang.org/x dependencies
+8400f4a | author 2026-02-16T10:38:19+01:00 | commit 2026-03-23T08:34:51-07:00 | ssh: respect signer's algorithm preference in pickSignatureAlgorithm
+81c6cb3 | author 2026-03-12T11:17:52-06:00 | commit 2026-03-20T08:28:06-07:00 | ssh: swap cbcMinPaddingSize to cbcMinPacketSize to get encLength
+982eaa6 | author 2026-03-11T05:56:32-07:00 | commit 2026-03-11T07:17:49-07:00 | go.mod: update golang.org/x dependencies
+159944f | author 2026-01-27T21:32:36+00:00 | commit 2026-03-10T10:37:09-07:00 | ssh,acme: clean up tautological/impossible nil conditions
+a408498 | author 2025-11-09T12:55:47+00:00 | commit 2026-02-13T09:12:11-08:00 | acme: only require prompt if server has terms of service
+cab0f71 | author 2026-02-11T18:54:17+00:00 | commit 2026-02-11T11:12:56-08:00 | all: upgrade go directive to at least 1.25.0 [generated]
+2f26647 | author 2026-02-09T21:14:04+00:00 | commit 2026-02-09T13:49:22-08:00 | x509roots/fallback: update bundle
+e08b067 | author 2026-02-09T08:29:51-08:00 | commit 2026-02-09T08:37:10-08:00 | go.mod: update golang.org/x dependencies
+7d0074c | author 2025-12-22T01:27:49+00:00 | commit 2026-01-13T07:44:11-08:00 | scrypt: fix panic on parameters <= 0
+506e022 | author 2026-01-09T13:11:59-08:00 | commit 2026-01-12T07:56:02-08:00 | go.mod: update golang.org/x dependencies
+7dacc38 | author 2025-12-08T23:54:43+01:00 | commit 2025-12-10T06:07:36-08:00 | chacha20poly1305: error out in fips140=only mode
+19acf81 | author 2025-12-08T09:39:42-08:00 | commit 2025-12-08T10:34:26-08:00 | go.mod: update golang.org/x dependencies
+3a1c6b4 | author 2025-11-24T17:28:54+00:00 | commit 2025-12-03T12:57:53-08:00 | x509roots/fallback: update bundle
+f4602e4 | author 2025-12-02T14:40:57+01:00 | commit 2025-12-02T08:08:01-08:00 | ssh/agent: fix flaky test by ensuring a writeable home directory
+4e0068c | author 2025-11-19T11:44:35-08:00 | commit 2025-11-19T11:55:48-08:00 | go.mod: update golang.org/x dependencies
+e79546e | author 2025-11-19T13:35:12-05:00 | commit 2025-11-19T11:28:37-08:00 | ssh: curb GSSAPI DoS risk by limiting number of specified OIDs
+f91f7a7 | author 2025-09-10T14:27:42-04:00 | commit 2025-11-19T11:28:34-08:00 | ssh/agent: prevent panic on malformed constraint
+2df4153 | author 2025-11-09T12:22:03+00:00 | commit 2025-11-17T10:17:16-08:00 | acme/autocert: let automatic renewal work with short lifetime certs
+bcf6a84 | author 2025-11-09T16:53:06+00:00 | commit 2025-11-12T10:48:32-08:00 | acme: pass context to request
+b4f2b62 | author 2025-11-09T18:35:21+00:00 | commit 2025-11-12T10:42:48-08:00 | ssh: fix error message on unsupported cipher
+79ec3a5 | author 2024-07-21T17:17:48+02:00 | commit 2025-11-12T10:42:45-08:00 | ssh: allow to bind to a hostname in remote forwarding
+122a78f | author 2025-11-11T08:06:34-08:00 | commit 2025-11-11T10:21:23-08:00 | go.mod: update golang.org/x dependencies
+c0531f9 | author 2025-10-26T13:45:57+00:00 | commit 2025-10-28T06:00:51-07:00 | all: eliminate vet diagnostics
+0997000 | author 2025-10-20T17:55:48+08:00 | commit 2025-10-27T09:33:07-07:00 | all: fix some comments
+017a1aa | author 2025-10-19T00:57:52+01:00 | commit 2025-10-22T18:37:21-07:00 | chacha20poly1305: panic on dst and additionalData overlap
+cf29fa9 | author 2025-10-08T14:56:11+02:00 | commit 2025-10-22T18:01:01-07:00 | sha3: make it mostly a wrapper around crypto/sha3
+0b7aa0c | author 2025-10-05T15:42:14+08:00 | commit 2025-10-09T11:10:29-07:00 | ssh: use reflect.TypeFor instead of reflect.TypeOf
+1faea29 | author 2025-09-29T11:51:24+08:00 | commit 2025-10-08T13:58:26-07:00 | all: fix some typos in comment
+627cb89 | author 2025-10-08T08:52:20-07:00 | commit 2025-10-08T10:40:45-07:00 | go.mod: update golang.org/x dependencies
+dca4914 | author 2025-10-08T10:15:41-04:00 | commit 2025-10-08T09:52:31-07:00 | acme: fix autocert TestHTTPHandlerDefaultFallback
+1336e21 | author 2025-10-06T16:00:59+00:00 | commit 2025-10-08T08:14:13-07:00 | x509roots/fallback: update bundle
+2beaa59 | author 2024-12-15T20:02:38+01:00 | commit 2025-09-27T12:43:41-07:00 | ssh: add VerifiedPublicKeyCallback
+66c3d8c | author 2025-08-24T15:55:24+02:00 | commit 2025-09-27T12:36:52-07:00 | ssh: add support for FIPS mode
+ddb4e80 | author 2025-09-14T15:28:12+02:00 | commit 2025-09-15T23:33:16-07:00 | ssh: remove custom contains, use slices.Contains
+f4d47b0 | author 2025-08-12T07:59:34+02:00 | commit 2025-09-15T23:32:56-07:00 | ssh: return clearer error when signature algorithm is used as key format
+96dc232 | author 2025-07-10T10:58:35+02:00 | commit 2025-09-11T08:14:50-07:00 | x509roots/fallback/bundle: add bundle package to export root certs
+8c9ba31 | author 2025-09-07T15:18:22+02:00 | commit 2025-09-09T12:19:31-07:00 | all: freeze and deprecate more packages
+559e062 | author 2025-08-31T20:07:32+02:00 | commit 2025-09-09T02:56:19-07:00 | ssh/agent: return an error for unexpected message types
+5307a0c | author 2025-09-07T20:55:38-07:00 | commit 2025-09-08T08:14:28-07:00 | go.mod: update golang.org/x dependencies
+9d77937 | author 2025-06-11T17:43:01-04:00 | commit 2025-09-04T07:39:59-07:00 | acme: include order problem in OrderError
+8f580de | author 2025-08-24T10:53:36+02:00 | commit 2025-08-26T00:42:33-07:00 | ssh: remove Go 1.24 build tag for ML-KEM kex
+a4d1237 | author 2025-08-09T19:56:31+02:00 | commit 2025-08-19T13:12:03-07:00 | ssh/knownhosts: improve IPv6 support in Normalize
+b8d8dae | author 2025-08-18T19:06:50+02:00 | commit 2025-08-19T10:40:36-07:00 | curve25519: include potential fips140=only error in panic message
+f5a2eab | author 2025-08-18T18:57:42+02:00 | commit 2025-08-19T10:38:43-07:00 | ssh: use curve25519.X25519 instead of curve25519.ScalarMult
+44ecf3a | author 2025-08-13T14:21:40+00:00 | commit 2025-08-13T08:00:22-07:00 | all: upgrade go directive to at least 1.24.0 [generated]
+ef5341b | author 2025-08-07T09:08:13-07:00 | commit 2025-08-07T10:21:04-07:00 | go.mod: update golang.org/x dependencies
+b999374 | author 2025-08-06T12:43:58-04:00 | commit 2025-08-06T13:33:03-07:00 | acme: fix pebble subprocess output data race
+c247dea | author 2025-05-25T16:41:48+02:00 | commit 2025-08-03T12:47:17-07:00 | x509roots/fallback: store bundle certs directly in DER
+1fda731 | author 2025-07-31T13:53:34-04:00 | commit 2025-08-01T08:44:22-07:00 | acme: increase pebble test waitForServer attempts
+1b4c3d2 | author 2025-07-14T16:00:58+00:00 | commit 2025-07-30T16:29:44-07:00 | x509roots/fallback: update bundle
+b903b53 | author 2025-07-09T14:08:52-04:00 | commit 2025-07-11T12:27:10-07:00 | acme: capture pebble test subprocess stdout/stderr
+459a9db | author 2025-07-09T14:06:42-07:00 | commit 2025-07-10T10:21:43-07:00 | go.mod: update golang.org/x dependencies
+74e709a | author 2024-01-27T19:29:59+01:00 | commit 2025-07-09T08:43:26-07:00 | ssh: add AlgorithmNegotiationError
+b3790b8 | author 2025-05-30T12:42:24-04:00 | commit 2025-06-30T12:50:50-07:00 | acme: fix TLSALPN01ChallengeCert for IP address identifiers
+1dc4269 | author 2025-05-29T14:34:34-04:00 | commit 2025-06-30T09:51:57-07:00 | acme: add Pebble integration testing
+97bf787 | author 2025-01-25T17:26:55+08:00 | commit 2025-06-30T09:39:26-07:00 | blake2b: implement hash.XOF
+952517d | author 2025-06-16T16:01:14+00:00 | commit 2025-06-30T09:08:05-07:00 | x509roots/fallback: update bundle
+c6fce02 | author 2025-06-04T12:39:12+02:00 | commit 2025-06-30T09:02:50-07:00 | ssh: refuse to parse certificates that use a certificate as signing key
+0ae49b8 | author 2025-06-04T11:54:11+02:00 | commit 2025-06-30T09:02:45-07:00 | ssh: reject certificate keys used as signature keys for SSH certs
+3bf9d2a | author 2025-06-05T18:49:31+02:00 | commit 2025-06-05T10:42:09-07:00 | ssh/test: skip KEX test if unsupported by system SSH client
+9bab967 | author 2025-06-05T08:18:22-07:00 | commit 2025-06-05T08:51:54-07:00 | go.mod: update golang.org/x dependencies
+4f9f0ca | author 2025-05-25T16:55:00+02:00 | commit 2025-05-31T02:59:11-07:00 | x509roots/fallback: add init time benchmark
+eac7cf0 | author 2025-05-25T16:49:41+02:00 | commit 2025-05-31T02:59:06-07:00 | x509roots/fallback: move parsing code to a non-generated file
+18228cd | author 2025-05-28T11:16:51-04:00 | commit 2025-05-29T10:16:04-07:00 | acme: return err from deprecated TLS-SNI-[01|02] functions
+73f6362 | author 2025-05-28T11:38:41-04:00 | commit 2025-05-28T10:23:52-07:00 | acme: remove dead code
+ebc8e46 | author 2023-12-09T14:25:29+01:00 | commit 2025-05-15T10:47:05-07:00 | ssh: add server side support for Diffie Hellman Group Exchange
+e944286 | author 2023-12-09T14:02:04+01:00 | commit 2025-05-15T10:44:04-07:00 | ssh: expose negotiated algorithms
+78a1fd7 | author 2025-05-04T14:46:26+02:00 | commit 2025-05-15T10:43:39-07:00 | ssh: automatically add curve25519-sha256@libssh.org KEX alias
+ac58737 | author 2025-05-04T14:40:10+02:00 | commit 2025-05-15T10:43:30-07:00 | ssh: export supported algorithms
+9dbbcf0 | author 2025-05-12T17:20:25+00:00 | commit 2025-05-12T11:46:18-07:00 | bcrypt: update InvalidCostError message to describe cost range inclusive
+9f6bf84 | author 2025-04-28T16:01:06+00:00 | commit 2025-05-12T08:41:11-07:00 | x509roots/fallback: update bundle
+aae6e61 | author 2025-05-05T11:36:01-07:00 | commit 2025-05-05T11:47:08-07:00 | go.mod: update golang.org/x dependencies
+9c1aa6a | author 2025-04-12T17:38:29+02:00 | commit 2025-04-18T04:19:36-07:00 | ssh/test: reset the random source before capturing a recording
+8819902 | author 2025-04-12T15:37:33+02:00 | commit 2025-04-18T04:18:34-07:00 | ssh/test: enable Diffie-Hellman key exchange algorithms
+3f311e4 | author 2025-03-29T20:55:24-05:00 | commit 2025-04-17T11:16:57-07:00 | acme: return error from pre-authorization when unsupported
+1f7c62c | author 2025-04-16T11:16:15+02:00 | commit 2025-04-16T08:28:17-07:00 | ssh/test: skip unsupported tests on js/wasm
+a5f8048 | author 2022-10-07T13:39:19+01:00 | commit 2025-04-16T08:16:13-07:00 | acme/autocert: use standard functions to pick the cache directory
+958cde8 | author 2025-04-15T02:22:47-07:00 | commit 2025-04-16T06:50:31-07:00 | Revert "chacha20: add loong64 SIMD implementation"
+51f005c | author 2025-04-15T02:22:27-07:00 | commit 2025-04-16T06:50:29-07:00 | Revert "salsa20: add loong64 SIMD implementation"
+7c35866 | author 2025-04-15T02:22:59-07:00 | commit 2025-04-16T06:49:50-07:00 | Revert "argon2: add loong64 SIMD implementation"
+0091fc8 | author 2025-04-13T22:05:13-07:00 | commit 2025-04-14T04:06:44-07:00 | Revert "blake2s: add loong64 SIMD implementation"
+388684e | author 2025-03-14T15:28:49+08:00 | commit 2025-04-13T20:23:35-07:00 | argon2: add loong64 SIMD implementation
+953e809 | author 2024-12-16T11:24:59+08:00 | commit 2025-04-13T20:23:16-07:00 | chacha20: add loong64 SIMD implementation
+18f7707 | author 2025-04-07T15:25:31+08:00 | commit 2025-04-11T13:55:20-07:00 | salsa20: add loong64 SIMD implementation
+2ebaafc | author 2025-03-27T10:57:40+08:00 | commit 2025-04-11T13:55:16-07:00 | blake2s: add loong64 SIMD implementation
+4bc0711 | author 2025-04-11T18:15:39+08:00 | commit 2025-04-11T09:06:14-07:00 | acme: use built-in max/min to simplify the code
+c96bba2 | author 2025-02-02T19:23:48+01:00 | commit 2025-04-11T07:39:49-07:00 | ssh: add mlkem768x25519-sha256 Key Exchange algorithm
+6b13eef | author 2025-01-26T17:41:36+01:00 | commit 2025-04-11T07:29:06-07:00 | ssh: add integration tests against a reference implementation
+959f8f3 | author 2025-04-05T17:52:06-07:00 | commit 2025-04-06T09:04:20-07:00 | go.mod: update golang.org/x dependencies
+769bcd6 | author 2025-01-26T10:45:16+01:00 | commit 2025-04-03T13:05:29-07:00 | ssh: use the configured rand in kex init
+d0a798f | author 2025-03-16T21:00:28+00:00 | commit 2025-03-17T08:22:34-07:00 | cryptobyte: fix typo 'octects' into 'octets' for asn1.go
+acbcbef | author 2022-12-11T12:29:08+00:00 | commit 2025-03-17T08:22:03-07:00 | acme: remove unnecessary []byte conversion
+376eb14 | author 2025-02-26T12:18:35-08:00 | commit 2025-03-13T16:44:06-07:00 | x509roots: support constrained roots
+b369b72 | author 2024-12-23T10:24:07+08:00 | commit 2025-03-11T17:59:26-07:00 | crypto/internal/poly1305: implement function update in assembly on loong64
+6b853fb | author 2025-03-04T14:03:42+00:00 | commit 2025-03-06T10:51:46-08:00 | ssh/knownhosts: check more than one key
+49bf5b8 | author 2025-03-05T08:14:04-08:00 | commit 2025-03-05T09:04:21-08:00 | go.mod: update golang.org/x dependencies
+24852b6 | author 2025-02-19T10:18:24-05:00 | commit 2025-03-03T11:16:37-08:00 | ssh: add decode support for banners
+bbc689c | author 2025-02-27T12:58:15+08:00 | commit 2025-02-28T12:03:19-08:00 | ssh: use a more straightforward return value
+7292932 | author 2024-12-15T18:08:57+01:00 | commit 2025-02-24T09:39:25-08:00 | ssh: limit the size of the internal packet queue while waiting for KEX
+f66f74b | author 2025-02-21T09:59:08-08:00 | commit 2025-02-21T16:31:38-08:00 | acme/autocert: check host policy before probing the cache
+b0784b7 | author 2025-02-14T14:31:37-05:00 | commit 2025-02-21T09:26:01-08:00 | x509roots/fallback: drop obsolete build constraint
+911360c | author 2025-02-14T15:10:34-08:00 | commit 2025-02-14T15:32:41-08:00 | all: bump golang.org/x/crypto dependencies of asm generators
+89ff08d | author 2025-02-14T19:21:44+00:00 | commit 2025-02-14T12:15:19-08:00 | all: upgrade go directive to at least 1.23.0 [generated]
+e47973b | author 2025-02-09T13:04:25+00:00 | commit 2025-02-10T08:33:42-08:00 | all: update certs for go1.24
+9290511 | author 2025-02-04T08:10:14-08:00 | commit 2025-02-04T11:03:03-08:00 | go.mod: update golang.org/x dependencies
+fa5273e | author 2025-02-03T08:01:22-08:00 | commit 2025-02-03T08:51:27-08:00 | x509roots/fallback: update bundle
+a8ea4be | author 2024-09-17T11:31:20-07:00 | commit 2025-01-18T11:27:23-08:00 | ssh: add ServerConfig.PreAuthConnCallback, ServerPreAuthConn (banner) interface
+71d3a4c | author 2024-08-28T15:03:34+10:00 | commit 2025-01-16T08:17:40-08:00 | acme: support challenges that require the ACME client to send a non-empty JSON body in a response to the challenge.
+8929309 | author 2025-01-04T17:34:02-08:00 | commit 2025-01-06T06:44:30-08:00 | go.mod: update golang.org/x dependencies
+4a75ba5 | author 2025-01-01T09:57:54+08:00 | commit 2025-01-02T08:15:46-08:00 | all: make function and struct comments match the names
+b4f1988 | author 2024-12-03T09:03:03-08:00 | commit 2024-12-11T09:50:49-08:00 | ssh: make the public key cache a 1-entry FIFO cache
+7042ebc | author 2024-12-04T10:46:07-08:00 | commit 2024-12-04T19:36:17+00:00 | openpgp/clearsign: just use rand.Reader in tests
+3e90321 | author 2024-12-04T16:27:45+00:00 | commit 2024-12-04T16:35:48+00:00 | go.mod: update golang.org/x dependencies
+8c4e668 | author 2024-11-25T16:01:21+00:00 | commit 2024-11-27T18:44:53+00:00 | x509roots/fallback: update bundle
+6018723 | author 2024-11-07T22:09:40+00:00 | commit 2024-11-07T22:54:53+00:00 | go.mod: update golang.org/x dependencies
+71ed71b | author 2024-10-31T15:31:36-07:00 | commit 2024-11-04T00:10:25+00:00 | README: don't recommend go get
+750a45f | author 2024-09-30T13:39:09+02:00 | commit 2024-10-22T19:51:02+00:00 | sha3: add MarshalBinary, AppendBinary, and UnmarshalBinary
+36b1725 | author 2024-10-02T12:44:13+02:00 | commit 2024-10-22T19:50:23+00:00 | sha3: avoid trailing permutation
+80ea76e | author 2024-09-30T00:57:48+02:00 | commit 2024-10-22T19:50:19+00:00 | sha3: fix padding for long cSHAKE parameters
+c17aa50 | author 2024-09-29T23:27:16+02:00 | commit 2024-10-21T19:02:20+00:00 | sha3: avoid buffer copy
+7cfb916 | author 2024-10-16T01:53:41+00:00 | commit 2024-10-16T07:16:19+00:00 | ssh: return unexpected msg error when server fails keyboard-interactive auth early
+b61b08d | author 2024-09-13T19:58:45+00:00 | commit 2024-10-11T17:09:09+00:00 | chacha20: extend ppc64le support to ppc64
+6c21748 | author 2024-09-18T20:36:04+00:00 | commit 2024-10-04T20:59:56+00:00 | internal/poly1305: extend ppc64le support to ppc64
+adef4cc | author 2024-10-04T15:23:27+00:00 | commit 2024-10-04T15:35:24+00:00 | go.mod: update golang.org/x dependencies
+a0819fb | author 2024-03-11T23:44:23+00:00 | commit 2024-09-30T15:41:13+00:00 | sha3: fix cSHAKE initialization for extremely large N and or S
+42ee18b | author 2024-02-25T16:26:56+01:00 | commit 2024-09-16T20:42:53+00:00 | ssh: return ServerAuthError after too many auth failures
+9e92970 | author 2024-09-09T14:22:39+08:00 | commit 2024-09-10T20:43:33+00:00 | bn256: add missing symbols in comment
+c9da6b9 | author 2024-09-04T17:15:43-04:00 | commit 2024-09-04T21:26:08+00:00 | all: fix printf(var) mistakes detected by latest printf checker
+b35ab4f | author 2024-09-04T15:05:55+00:00 | commit 2024-09-04T20:46:08+00:00 | go.mod: update golang.org/x dependencies
+bcb0f91 | author 2024-07-21T14:23:57-04:00 | commit 2024-09-04T20:35:25+00:00 | internal/poly1305: Port sum_amd64.s to Avo
+7eace71 | author 2024-07-29T17:49:34-04:00 | commit 2024-09-04T20:35:14+00:00 | chacha20poly1305: Avo port of chacha20poly1305_amd64.s
+620dfbc | author 2024-07-26T02:08:45-04:00 | commit 2024-09-04T20:34:59+00:00 | salsa20/salsa: Port salsa20_amd64.s to Avo
+82942cf | author 2024-07-23T16:15:38-04:00 | commit 2024-09-04T20:34:46+00:00 | blake2b: port blake2b_amd64.s to Avo
+0484c26 | author 2024-07-24T23:04:06-04:00 | commit 2024-09-04T20:34:34+00:00 | blake2b: port blake2bAVX2_amd64.s to Avo
+38ed1bc | author 2024-07-25T22:25:00-04:00 | commit 2024-09-04T20:34:20+00:00 | blake2s: port blake2s_amd64.s to Avo
+38a0b5d | author 2024-07-22T16:52:53-04:00 | commit 2024-09-04T20:33:49+00:00 | argon2: Avo port of blamka_amd64.s
+bf5f14f | author 2024-09-02T16:01:11+00:00 | commit 2024-09-03T18:00:24+00:00 | x509roots/fallback: update bundle
+b2d3a6a | author 2024-08-04T16:01:34+02:00 | commit 2024-08-06T16:07:48+00:00 | ssh/agent: ensure to not add duplicated keys
+5bcd010 | author 2024-08-06T15:29:05+00:00 | commit 2024-08-06T15:38:17+00:00 | go.mod: update golang.org/x dependencies
+3375612 | author 2024-07-16T15:48:14-04:00 | commit 2024-07-26T16:39:19+00:00 | ssh: add support for unpadded RSA signatures
+bb80217 | author 2024-07-21T11:43:44+02:00 | commit 2024-07-22T17:35:33+00:00 | ssh: don't use dsa keys in integration tests
+6879722 | author 2024-07-16T14:05:34-04:00 | commit 2024-07-17T17:59:23+00:00 | ssh: remove go 1.21+ dependency on slices
+e983fa2 | author 2024-06-24T18:56:28-04:00 | commit 2024-07-16T18:24:57+00:00 | sha3: Avo port of keccakf_amd64.s
+80fd972 | author 2024-07-16T11:35:18-04:00 | commit 2024-07-16T16:09:32+00:00 | LICENSE: update per Google Legal
+f2bc3a6 | author 2024-07-16T10:13:29-04:00 | commit 2024-07-16T15:06:23+00:00 | x509roots/fallback/internal/goissue52287: delete
+d66d9c3 | author 2024-07-08T16:01:01+00:00 | commit 2024-07-09T15:54:00+00:00 | x509roots/fallback: update bundle
+9fadb0b | author 2024-07-04T19:17:23+00:00 | commit 2024-07-05T10:46:52+00:00 | go.mod: update golang.org/x dependencies
+a6a393f | author 2024-06-24T13:31:21+02:00 | commit 2024-06-26T15:12:35+00:00 | all: bump go.mod version and drop compatibility shims
+1c74500 | author 2024-06-25T00:01:42+08:00 | commit 2024-06-24T16:35:32+00:00 | ssh/test: make struct comment match struct name
+d4e7c9c | author 2024-05-17T12:09:53+00:00 | commit 2024-06-04T17:03:48+00:00 | ssh: fail client auth immediately on receiving disconnect message
+332fd65 | author 2024-06-04T16:16:04+00:00 | commit 2024-06-04T16:30:12+00:00 | go.mod: update golang.org/x dependencies

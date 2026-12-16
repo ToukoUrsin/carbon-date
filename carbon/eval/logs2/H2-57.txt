@@ -1,0 +1,300 @@
+baf2e06 | author 2026-12-15T08:51:00+01:00 | commit 2026-12-15T08:51:00+01:00 | doc: fix versionchanged tag
+93c0e70 | author 2026-12-14T14:31:17+01:00 | commit 2026-12-14T14:31:17+01:00 | Add llms.txt
+d58e3a2 | author 2026-12-11T07:50:26+01:00 | commit 2026-12-11T07:50:26+01:00 | Clarify even more
+024bf01 | author 2026-12-04T11:01:21+01:00 | commit 2026-12-04T11:01:21+01:00 | Minor dev cleanups (#1676)
+cfc9a33 | author 2026-12-02T10:21:17+01:00 | commit 2026-12-02T10:21:17+01:00 | Clarify further
+e3ccc75 | author 2026-12-02T10:12:40+01:00 | commit 2026-12-02T10:12:40+01:00 | update
+d4bd70b | author 2026-12-01T15:46:54+01:00 | commit 2026-12-01T15:51:01+01:00 | update
+5079a77 | author 2026-12-01T09:25:48+00:00 | commit 2026-12-01T09:25:48+00:00 | typing: Add `__call__` to the `attrs.Converter` stubs (#1675)
+5e1ad15 | author 2026-12-01T07:38:12+01:00 | commit 2026-12-01T07:38:12+01:00 | Remove more Tidelift remnants
+c84bddc | author 2026-12-01T06:15:51+01:00 | commit 2026-12-01T06:15:51+01:00 | Fix docs build
+eb1acfc | author 2026-12-01T06:09:38+01:00 | commit 2026-12-01T06:09:38+01:00 | RIP Tidelift
+af29c2a | author 2026-11-27T10:40:35+01:00 | commit 2026-11-27T10:40:35+01:00 | Lock down contributions (#1674)
+505dbea | author 2026-11-27T07:23:25+01:00 | commit 2026-11-27T07:23:25+01:00 | typing: update ty, move __attrs_attrs__ to baseline
+1f2146f | author 2026-11-26T16:16:17+01:00 | commit 2026-11-26T16:16:17+01:00 | Run pyrefly against 3.15, too
+a5c6c87 | author 2026-11-26T16:14:51+01:00 | commit 2026-11-26T16:14:51+01:00 | Use better way to force Ty's attrs mode
+4c14292 | author 2026-11-26T15:16:17+01:00 | commit 2026-11-26T15:16:17+01:00 | Update sponsors
+044a4ac | author 2026-11-26T15:02:28+01:00 | commit 2026-11-26T15:02:28+01:00 | dev: no need to abbreviate benchmarks
+2c5e657 | author 2026-11-26T14:53:15+01:00 | commit 2026-11-26T14:53:15+01:00 | Switch dev to 3.15 (#1672)
+c9efbf1 | author 2026-11-26T13:48:26+01:00 | commit 2026-11-26T13:48:26+01:00 | Remove nonexistent symbols from __all__ (#1671)
+f5e1e68 | author 2026-11-26T12:38:52+00:00 | commit 2026-11-26T12:38:52+00:00 | Refactor typing tests (#1670)
+4a80983 | author 2026-11-26T11:20:01+01:00 | commit 2026-11-26T11:20:01+01:00 | typing: add a no init test case
+e323161 | author 2026-11-26T11:16:34+01:00 | commit 2026-11-26T11:16:34+01:00 | Update & fix typing tests (#1669)
+36484c6 | author 2026-11-25T12:14:18+01:00 | commit 2026-11-25T12:14:18+01:00 | docs: stop looking like Claude threw us up
+319c53c | author 2026-11-23T12:19:58+00:00 | commit 2026-11-23T12:19:58+00:00 | Improve astuple performance for atomic dictionary keys and values (#1646)
+f830e60 | author 2026-11-22T12:56:57+01:00 | commit 2026-11-22T12:56:57+01:00 | Add atomic astuple benchmark in preparation for #1646
+2a1fb86 | author 2026-11-14T17:02:54+01:00 | commit 2026-11-14T17:02:54+01:00 | Update dev & lock GitHub Actions (#1658)
+7d63134 | author 2026-11-13T19:13:39+01:00 | commit 2026-11-13T19:13:39+01:00 | update dev
+9d9f94a | author 2026-11-02T13:01:53+00:00 | commit 2026-11-02T13:01:53+00:00 | build(deps): bump the github-actions group with 10 updates (#1653)
+c8bb9bf | author 2026-10-24T21:26:20+00:00 | commit 2026-10-24T21:26:20+00:00 | Set ``slots_default`` for better ty support (#1649)
+ee66e72 | author 2026-10-13T15:57:34+02:00 | commit 2026-10-13T15:57:34+02:00 | Run codspeed also on main pushes
+8f76a52 | author 2026-10-13T13:53:24+00:00 | commit 2026-10-13T13:53:24+00:00 | Improve astuple performance for nested atomic sequences (#1636)
+0a08cee | author 2026-10-13T15:26:35+02:00 | commit 2026-10-13T15:27:50+02:00 | Add benchmark for nested atomic fields
+644b4e1 | author 2026-10-06T04:06:04+00:00 | commit 2026-10-06T04:06:04+00:00 | docs: correct two typos in the contribution guide (#1640)
+a602f78 | author 2026-10-01T12:44:46+00:00 | commit 2026-10-01T12:44:46+00:00 | docs/fix: remove duplicated words in docs and source comment (#1625)
+bf47028 | author 2026-10-01T14:42:12+02:00 | commit 2026-10-01T14:42:12+02:00 | update dev (#1635)
+b0c79ab | author 2026-10-01T10:37:40+02:00 | commit 2026-10-01T10:37:40+02:00 | build(deps): bump the github-actions group with 4 updates (#1632)
+8f76777 | author 2026-09-01T07:01:54+00:00 | commit 2026-09-01T07:01:54+00:00 | build(deps): bump the github-actions group with 5 updates (#1617)
+764bf92 | author 2026-08-27T07:08:06+00:00 | commit 2026-08-27T07:08:06+00:00 | Fix comparison operators in API docs error messages (#1615)
+dc1ca38 | author 2026-08-25T07:35:38+02:00 | commit 2026-08-25T07:35:38+02:00 | docs: fix docstring example indent
+30fd617 | author 2026-08-18T10:38:58+02:00 | commit 2026-08-18T10:38:58+02:00 | Add warning
+c1dc5dc | author 2026-08-07T07:35:45+02:00 | commit 2026-08-07T07:35:45+02:00 | oops
+3bb6382 | author 2026-08-07T07:25:37+02:00 | commit 2026-08-07T07:25:37+02:00 | Document/test copy.replace
+1ea13ff | author 2026-08-06T15:01:47+02:00 | commit 2026-08-06T15:01:58+02:00 | update sponsors
+51e8a60 | author 2026-08-04T09:44:24+02:00 | commit 2026-08-04T09:44:24+02:00 | Amend AI policy
+42f56c9 | author 2026-08-04T09:41:31+02:00 | commit 2026-08-04T09:41:31+02:00 | Only run codspeed against PRs
+b6f6f76 | author 2026-08-04T08:35:26+02:00 | commit 2026-08-04T08:35:26+02:00 | ci: build docs with default Python, too (#1609)
+24cbcf1 | author 2026-08-04T07:28:15+02:00 | commit 2026-08-04T07:28:23+02:00 | ci: don't rely on uv's Python downloads for lint
+65c80d7 | author 2026-08-03T15:18:02+02:00 | commit 2026-08-03T15:18:02+02:00 | Add tox to lockfile (#1608)
+e43b1f9 | author 2026-08-03T11:09:11+02:00 | commit 2026-08-03T11:09:11+02:00 | Dedup Python version in RTD
+58c8e9a | author 2026-08-03T11:01:34+02:00 | commit 2026-08-03T11:01:48+02:00 | Make typing tests importable to have a namespace
+1dcdab4 | author 2026-08-03T08:54:05+02:00 | commit 2026-08-03T08:54:05+02:00 | dev: use modern package=skip
+5c2d9be | author 2026-08-03T08:26:15+02:00 | commit 2026-08-03T08:26:15+02:00 | Add ty and Pyrefly to dev
+8ea85ef | author 2026-08-03T08:19:18+02:00 | commit 2026-08-03T08:19:18+02:00 | dev: move linting into dev group
+f53fc54 | author 2026-08-02T13:46:58+02:00 | commit 2026-08-02T13:46:58+02:00 | Stop evolve dunders from being modified (#1606)
+f38b8a3 | author 2026-08-02T12:21:33+02:00 | commit 2026-08-02T12:21:33+02:00 | docs: format notice
+3e01de4 | author 2026-08-02T11:43:44+02:00 | commit 2026-08-02T11:43:44+02:00 | docs: fix markup
+29b6081 | author 2026-08-02T11:30:28+02:00 | commit 2026-08-02T11:30:28+02:00 | docs: remove stale 3.9 references
+21b5746 | author 2026-08-02T11:20:59+02:00 | commit 2026-08-02T11:20:59+02:00 | Modernize tox (#1604)
+9b98a73 | author 2026-08-02T11:06:06+02:00 | commit 2026-08-02T11:06:06+02:00 | Drop Python 3.9 (#1603)
+c1c1e0e | author 2026-08-02T09:11:58+02:00 | commit 2026-08-02T09:11:58+02:00 | dev: fix linting
+116681b | author 2026-08-02T09:03:01+02:00 | commit 2026-08-02T09:03:01+02:00 | update
+5aa76a4 | author 2026-08-01T22:40:48+10:00 | commit 2026-08-01T12:40:48+00:00 | Add `ne` validator (#1571)
+f616f73 | author 2026-08-01T14:12:11+02:00 | commit 2026-08-01T14:12:11+02:00 | docs: be more general
+4b5b295 | author 2026-08-01T14:07:54+02:00 | commit 2026-08-01T12:07:54+00:00 | Make on_setattr hooks accept generators (#1592)
+d3a98cf | author 2026-08-01T14:06:29+02:00 | commit 2026-08-01T14:06:34+02:00 | Fix docstring
+79fb164 | author 2026-08-01T12:01:30+02:00 | commit 2026-08-01T12:01:30+02:00 | dev: add LSP-friendly config for ty
+446b8bf | author 2026-08-01T11:29:03+02:00 | commit 2026-08-01T11:29:03+02:00 | docs: CTA
+676b43a | author 2026-08-01T11:23:13+02:00 | commit 2026-08-01T11:23:26+02:00 | docs: don't even tell people about legacy types
+557d997 | author 2026-08-01T11:20:52+02:00 | commit 2026-08-01T11:23:26+02:00 | docs: order by integration quality
+82b3073 | author 2026-08-01T11:19:17+02:00 | commit 2026-08-01T11:23:19+02:00 | docs: better section title
+27e7413 | author 2026-08-01T02:09:58-07:00 | commit 2026-08-01T09:09:58+00:00 | Revise Pyrefly overview in types.md (#1594)
+c5baf90 | author 2026-08-01T11:07:03+02:00 | commit 2026-08-01T11:07:03+02:00 | Add typing examples for Pyrefly's new attrs support (#1588)
+97f8d17 | author 2026-07-31T21:28:06+08:00 | commit 2026-07-31T13:28:06+00:00 | Fix ClassVar forward reference detection (#1593)
+6851ab5 | author 2026-07-31T04:41:48-05:00 | commit 2026-07-31T09:41:48+00:00 | Defer imports on the cold import path (#1600)
+ca0f045 | author 2026-07-31T10:52:25+02:00 | commit 2026-07-31T10:52:25+02:00 | Codespeed macro integration (#1601)
+c27ba27 | author 2026-07-31T10:31:20+02:00 | commit 2026-07-31T10:31:20+02:00 | Reading comprehension would help
+3f0e0fd | author 2026-07-31T10:29:39+02:00 | commit 2026-07-31T10:29:39+02:00 | Remove zenodo badge
+c54fa8b | author 2026-07-31T10:27:41+02:00 | commit 2026-07-31T10:27:41+02:00 | Use codspeed macro
+0b9de06 | author 2026-07-31T10:05:10+02:00 | commit 2026-07-31T10:05:10+02:00 | Switch import benchmarks to walltime
+b56f28c | author 2026-07-31T07:26:56+02:00 | commit 2026-07-31T07:26:56+02:00 | Add codspeed import time benchmarks (#1599)
+92e12ea | author 2026-07-30T13:22:34+02:00 | commit 2026-07-30T13:22:34+02:00 | Update dev & drop pre-commit.ci (#1597)
+4c438e0 | author 2026-07-30T11:05:52+02:00 | commit 2026-07-30T11:05:52+02:00 | update sponsors
+f06ceaa | author 2026-07-21T13:00:44+02:00 | commit 2026-07-21T13:00:44+02:00 | docs: update why
+358dec2 | author 2026-07-18T14:10:54+02:00 | commit 2026-07-18T12:10:54+00:00 | Minor changes to the "Why not…" doc. (#1591)
+0537788 | author 2026-07-18T14:04:50+02:00 | commit 2026-07-18T14:04:50+02:00 | Fix type and add rationale
+d544dd2 | author 2026-07-11T16:51:44+02:00 | commit 2026-07-11T16:51:44+02:00 | update dev (#1589)
+45de9be | author 2026-07-05T10:07:31+02:00 | commit 2026-07-05T10:07:31+02:00 | docs: move collect_by_mro to attr.s docstring
+ae37edd | author 2026-07-02T14:06:26+02:00 | commit 2026-07-02T14:06:29+02:00 | Fix AI link
+b2fedf9 | author 2026-07-01T12:02:09+02:00 | commit 2026-07-01T10:02:09+00:00 | Bump the github-actions group with 3 updates (#1578)
+005e2fb | author 2026-06-19T13:21:08+02:00 | commit 2026-06-19T13:21:08+02:00 | update dev
+0b20bd1 | author 2026-06-19T13:20:21+02:00 | commit 2026-06-19T13:20:21+02:00 | docs: in this house we use endashes
+89fae83 | author 2026-06-06T09:07:27+02:00 | commit 2026-06-06T09:07:31+02:00 | Apply 1 week of cooldown for dev deps
+d2fbfcc | author 2026-06-02T08:54:56+02:00 | commit 2026-06-02T06:54:56+00:00 | [pre-commit.ci] pre-commit autoupdate (#1570)
+48ea7a1 | author 2026-05-28T18:42:26+02:00 | commit 2026-05-28T18:42:26+02:00 | dev: run Mypy on 3.15, too (#1568)
+24ce123 | author 2026-05-28T10:35:58+02:00 | commit 2026-05-28T10:35:58+02:00 | Add 3.15 (#1564)
+512bd6d | author 2026-05-28T10:19:14+02:00 | commit 2026-05-28T10:19:14+02:00 | update dev
+3823062 | author 2026-05-07T11:59:07+02:00 | commit 2026-05-07T11:59:07+02:00 | update dev -- notably mypy 2.0 (#1553)
+69a9729 | author 2026-05-02T11:04:12+02:00 | commit 2026-05-02T11:04:12+02:00 | update dev (#1552)
+87b7b4a | author 2026-04-29T08:08:12+02:00 | commit 2026-04-29T08:08:12+02:00 | docs: build on 3.14 (#1550)
+0f758fe | author 2026-04-16T22:20:58+02:00 | commit 2026-04-16T20:20:58+00:00 | Expose converter as a decorator (#1541)
+57b314c | author 2026-04-14T07:37:23+02:00 | commit 2026-04-14T07:37:23+02:00 | Work around flaking mypy test (#1546)
+eca2ff5 | author 2026-04-14T07:28:06+02:00 | commit 2026-04-14T07:28:06+02:00 | update dev (#1545)
+834136e | author 2026-04-13T18:51:16+02:00 | commit 2026-04-13T16:51:16+00:00 | Update mypy to 1.20.1 (#1542)
+f0e420b | author 2026-04-07T07:30:48+02:00 | commit 2026-04-07T05:30:48+00:00 | [pre-commit.ci] pre-commit autoupdate (#1538)
+20734d9 | author 2026-03-30T14:18:34-04:00 | commit 2026-03-30T20:18:34+02:00 | Update dev (#1537)
+9c2b7ed | author 2026-03-30T19:09:52+02:00 | commit 2026-03-30T19:09:52+02:00 | Add Klaviyo
+0cb5cd6 | author 2026-03-29T08:31:00+02:00 | commit 2026-03-29T08:31:00+02:00 | Consistent endashes
+4885c5b | author 2026-03-27T10:14:01+00:00 | commit 2026-03-27T10:14:01+00:00 | docs: use modern field API in 'boilerplate' section. (#1535)
+25b74d6 | author 2024-08-03T16:44:20+02:00 | commit 2026-03-19T11:07:30-04:00 | Actually start new development cycle
+caae397 | author 2026-03-19T10:15:18-04:00 | commit 2026-03-19T10:15:18-04:00 | Start new development cycle
+7bfc49e | author 2026-03-19T10:06:02-04:00 | commit 2026-03-19T10:06:02-04:00 | Prepare 26.1.0
+31e0286 | author 2026-03-18T14:58:41+01:00 | commit 2026-03-18T13:58:41+00:00 | Update test_validators.py for Python 3.15a7 (#1530)
+48b8611 | author 2026-03-14T18:51:51+01:00 | commit 2026-03-14T17:51:51+00:00 | Add instance support to attrs.fields() (#1529)
+3a68d49 | author 2026-03-14T15:51:25+01:00 | commit 2026-03-14T15:51:58+01:00 | dev: document missing git tags failure mode
+a572c3a | author 2026-03-14T15:33:41+01:00 | commit 2026-03-14T15:33:41+01:00 | Allow field(on_setattr=NO_OP) on frozen classes
+af9c510 | author 2026-03-14T17:23:53+03:00 | commit 2026-03-14T14:23:53+00:00 | Fix validators.disabled() to save/restore state on nesting (#1513)
+ab7f8b2 | author 2026-03-14T14:18:05+01:00 | commit 2026-03-14T14:18:05+01:00 | update dev
+ce89f5d | author 2026-03-14T14:14:10+01:00 | commit 2026-03-14T14:14:10+01:00 | Fix message passing in frozen errors
+eccd966 | author 2026-03-14T09:04:04-04:00 | commit 2026-03-14T13:04:04+00:00 | Fix `optional` validator to accept tuples of len > 1 (#1496)
+e92fe52 | author 2026-03-14T12:58:50+01:00 | commit 2026-03-14T12:58:50+01:00 | policies: tighten screws (#1528)
+928465a | author 2026-03-08T19:42:57+01:00 | commit 2026-03-08T19:42:57+01:00 | docs: further refinement
+058d732 | author 2026-03-08T19:34:41+01:00 | commit 2026-03-08T19:34:41+01:00 | docs: refine
+65964fc | author 2026-03-08T14:27:32+01:00 | commit 2026-03-08T13:27:32+00:00 | docs: overhaul types (#1526)
+21a1028 | author 2026-03-08T10:54:58+01:00 | commit 2026-03-08T10:54:58+01:00 | Fix codspeed warning (#1527)
+862696a | author 2026-03-07T01:20:01-08:00 | commit 2026-03-07T09:20:01+00:00 | Resolve field aliases before calling field_transformer (#1509)
+f3bcc37 | author 2026-03-04T06:39:43+01:00 | commit 2026-03-04T06:39:43+01:00 | docs: use public link in AI policy
+2173fc7 | author 2026-03-02T21:49:57+01:00 | commit 2026-03-02T20:49:57+00:00 | update dev (#1522)
+390efdc | author 2026-03-02T21:37:27+01:00 | commit 2026-03-02T20:37:27+00:00 | [pre-commit.ci] pre-commit autoupdate (#1523)
+853d78e | author 2026-03-02T16:08:56+01:00 | commit 2026-03-02T16:08:56+01:00 | Build docs locally to prevent unnecessary CI breakage
+4635491 | author 2026-02-23T10:06:21+01:00 | commit 2026-02-23T10:06:21+01:00 | Link prominently
+384267d | author 2026-02-22T12:51:53+01:00 | commit 2026-02-22T12:51:53+01:00 | docs: typo
+6468b66 | author 2026-02-22T08:10:14+01:00 | commit 2026-02-22T08:10:14+01:00 | Update pull request template
+97432db | author 2026-02-21T20:03:56+01:00 | commit 2026-02-21T19:03:56+00:00 | Add explicit AI policy (#1518)
+fb9ea67 | author 2026-02-10T18:59:26+01:00 | commit 2026-02-10T18:59:36+01:00 | Actually update
+53e7a9c | author 2026-02-10T17:41:27+01:00 | commit 2026-02-10T17:41:27+01:00 | sponsors: update URL
+c44b8b0 | author 2026-02-04T09:08:14+01:00 | commit 2026-02-04T09:08:14+01:00 | update dev (#1507)
+e140354 | author 2026-01-22T11:36:11+01:00 | commit 2026-01-22T11:36:11+01:00 | sponsors: pure-SVG logo
+587d15a | author 2026-01-22T07:10:51+01:00 | commit 2026-01-22T07:10:51+01:00 | update dev (#1502)
+2d6da44 | author 2026-01-22T06:41:58+01:00 | commit 2026-01-22T06:41:58+01:00 | Case-insensitive FS strike again
+175edec | author 2026-01-22T06:39:18+01:00 | commit 2026-01-22T06:39:18+01:00 | sponsors: LambdaTest is now TestMu AI
+28526a8 | author 2026-01-05T16:53:36+01:00 | commit 2026-01-05T16:53:36+01:00 | Update dev (#1497)
+c73e7c0 | author 2026-01-05T16:42:24+01:00 | commit 2026-01-05T16:42:24+01:00 | Bump the github-actions group with 4 updates (#1494)
+674c312 | author 2025-12-18T07:31:29+01:00 | commit 2025-12-18T07:31:29+01:00 | Use 3.14 in dev (#1492)
+460f019 | author 2025-12-17T14:12:13+01:00 | commit 2025-12-17T14:12:13+01:00 | update dev (#1491)
+5127e7e | author 2025-12-16T11:06:36+01:00 | commit 2025-12-16T11:06:36+01:00 | Fix DOI badge
+3615c75 | author 2025-12-16T09:38:11+01:00 | commit 2025-12-16T09:38:11+01:00 | Optimize sponsor svgs
+573eeb0 | author 2025-12-16T09:34:22+01:00 | commit 2025-12-16T09:34:22+01:00 | Add @kraken-tech to sponsors
+87f0587 | author 2025-12-08T16:21:20+00:00 | commit 2025-12-14T12:43:07+01:00 | Add a benchmark for constructing classes with cached properties
+850084d | author 2025-12-08T12:59:02+01:00 | commit 2025-12-08T11:59:02+00:00 | Add benchmarks for cached properties on slotted classes (#1489)
+c0111e6 | author 2025-12-02T10:18:48-10:00 | commit 2025-12-02T10:18:48-10:00 | dependabot: longer cooldown
+5eb8701 | author 2025-12-02T20:58:33+01:00 | commit 2025-12-02T19:58:33+00:00 | [pre-commit.ci] pre-commit autoupdate (#1486)
+f1469ce | author 2025-12-02T20:58:05+01:00 | commit 2025-12-02T19:58:05+00:00 | Bump the github-actions group with 4 updates (#1485)
+43a868d | author 2025-11-12T12:06:00+01:00 | commit 2025-11-12T12:06:00+01:00 | fix path
+985981b | author 2025-11-12T12:05:11+01:00 | commit 2025-11-12T12:05:11+01:00 | Align CoC with PSF
+68b8d1e | author 2025-11-08T14:17:05+01:00 | commit 2025-11-08T14:17:35+01:00 | docs: explicitly mention decorated methods
+fe68c06 | author 2025-11-04T09:34:09+01:00 | commit 2025-11-04T09:34:09+01:00 | dependabot: add cooldown
+6396de6 | author 2025-11-04T09:33:42+01:00 | commit 2025-11-04T09:33:42+01:00 | Update template
+79109ab | author 2025-11-02T10:46:40+01:00 | commit 2025-11-02T10:46:40+01:00 | update dev
+ed01832 | author 2025-11-01T12:28:58+01:00 | commit 2025-11-01T11:28:58+00:00 | Bump github/codeql-action from 4.31.0 to 4.31.2 in the github-actions group (#1481)
+632d961 | author 2025-10-28T09:59:38+01:00 | commit 2025-10-28T09:59:38+01:00 | sponsors: make Polar logo fit better
+f588f1a | author 2025-10-28T09:31:48+01:00 | commit 2025-10-28T09:31:48+01:00 | sponsors: add LambdaTest
+fc7f897 | author 2025-10-28T08:57:23+01:00 | commit 2025-10-28T08:57:23+01:00 | Cleanup unused logos
+c95b177 | author 2025-10-27T10:52:10+01:00 | commit 2025-10-27T10:52:10+01:00 | update dev
+8c381c3 | author 2025-10-15T09:51:14+02:00 | commit 2025-10-15T09:51:31+02:00 | update funding
+5084de3 | author 2025-10-10T10:00:50+02:00 | commit 2025-10-10T10:00:50+02:00 | Shorter tox
+9a98e00 | author 2025-10-06T11:22:26+02:00 | commit 2025-10-06T11:22:26+02:00 | Prepare 25.4.0
+abe8284 | author 2025-10-06T11:21:09+02:00 | commit 2025-10-06T11:21:09+02:00 | Fix Mars link
+9e90669 | author 2025-10-06T09:26:12+02:00 | commit 2025-10-06T09:26:12+02:00 | Nicer interpunction
+6c54145 | author 2025-10-06T09:21:07+02:00 | commit 2025-10-06T09:21:24+02:00 | LLM statement
+83a53b5 | author 2025-10-06T06:28:21+02:00 | commit 2025-10-06T06:28:21+02:00 | update dev (#1476)
+91ce28d | author 2025-10-01T12:21:58+02:00 | commit 2025-10-01T12:21:58+02:00 | ci: use the same command line as in docs
+5058e41 | author 2025-10-01T12:20:31+02:00 | commit 2025-10-01T12:20:31+02:00 | ci: use uv sync for dev env
+824567a | author 2025-10-01T12:14:24+02:00 | commit 2025-10-01T12:14:24+02:00 | Actually test dev env in CI
+c02e3fb | author 2025-10-01T12:01:15+02:00 | commit 2025-10-01T12:01:15+02:00 | Group dependabot updates
+8a78116 | author 2025-10-01T05:35:28+02:00 | commit 2025-10-01T05:35:28+02:00 | De-dup typing examples names; fix PR template
+27b3c37 | author 2025-10-01T05:23:00+02:00 | commit 2025-10-01T05:23:00+02:00 | Update dev
+112dd1d | author 2025-09-30T10:56:23+02:00 | commit 2025-09-30T08:56:23+00:00 | Expose effective class construction properties (#1454)
+4737f0e | author 2025-09-28T18:37:43+02:00 | commit 2025-09-28T18:38:05+02:00 | Run Pyright in strict mode
+f8f7a2e | author 2025-09-28T12:07:48-04:00 | commit 2025-09-28T16:07:48+00:00 | Improve type hinting of or_ (#1471)
+b1dc8f6 | author 2025-09-28T17:35:47+02:00 | commit 2025-09-28T17:35:47+02:00 | Split out Mypy-dependent typing examples, add more type checkers (#1474)
+c53a611 | author 2025-09-28T13:11:51+02:00 | commit 2025-09-28T13:11:51+02:00 | docs: add true story
+1fc2c69 | author 2025-09-28T13:07:02+02:00 | commit 2025-09-28T13:07:02+02:00 | docs: update artisanal example
+50334f3 | author 2025-09-26T10:30:39+02:00 | commit 2025-09-26T10:30:39+02:00 | Update sponsors
+4e2c89c | author 2025-09-21T12:16:40+01:00 | commit 2025-09-21T12:16:40+01:00 | Update dev (#1473)
+1315e42 | author 2025-09-08T17:47:27+02:00 | commit 2025-09-08T15:47:27+00:00 | Improve performance of attr.astuple (#1469)
+6ef8d73 | author 2025-09-08T16:11:07+02:00 | commit 2025-09-08T16:11:07+02:00 | Update actions (#1468)
+7369ad9 | author 2025-09-08T15:42:31+02:00 | commit 2025-09-08T13:42:31+00:00 | Improve performance of asdict in the common case (#1463)
+57f0d54 | author 2025-09-05T11:13:50+02:00 | commit 2025-09-05T11:13:50+02:00 | tests: use --import-mode=importlib (#1467)
+666edb6 | author 2025-09-02T07:06:57+02:00 | commit 2025-09-02T07:06:57+02:00 | Update dev dependencies (#1466)
+5d216e6 | author 2025-08-30T12:46:36+02:00 | commit 2025-08-30T12:46:36+02:00 | Add benchmarks for asdict and astuple (#1464)
+ce358ed | author 2025-08-29T10:53:19-04:00 | commit 2025-08-29T14:53:19+00:00 | Fix `attrs.field(converter=...)` type annotations (#1461)
+19175d9 | author 2025-08-15T01:14:22-07:00 | commit 2025-08-15T08:14:22+00:00 | Use sys._clear_type_descriptors() on 3.14 to break slot reference cycle (#1459)
+616adf5 | author 2025-08-08T07:11:58+02:00 | commit 2025-08-08T05:11:58+00:00 | Update API usage in .has() example. (#1458)
+a296a12 | author 2025-08-05T10:57:51+02:00 | commit 2025-08-05T10:57:51+02:00 | Need to explicitly ask for combine
+b8c63c3 | author 2025-08-05T09:36:43+02:00 | commit 2025-08-05T09:36:43+02:00 | Splite coverage combine & report in local tox
+d47e199 | author 2025-08-05T09:33:04+02:00 | commit 2025-08-05T09:33:04+02:00 | Show coverage output when running in parallel
+a06fef9 | author 2025-08-04T10:09:13+02:00 | commit 2025-08-04T10:09:13+02:00 | Fix coverage-report dependencies
+8db826a | author 2025-08-04T09:44:07+02:00 | commit 2025-08-04T09:44:07+02:00 | Stress PEP 749
+563553b | author 2025-08-04T09:08:40+02:00 | commit 2025-08-04T09:08:40+02:00 | Semantic linebreaks
+6e3786c | author 2025-08-03T23:46:47-07:00 | commit 2025-08-04T06:46:47+00:00 | Make `kw_only=True` behavior consistent with dataclasses (#1457)
+af34987 | author 2025-08-01T07:42:44+02:00 | commit 2025-08-01T05:42:44+00:00 | Bump github/codeql-action from 3.29.2 to 3.29.5 (#1455)
+e3371bf | author 2025-08-01T07:42:13+02:00 | commit 2025-08-01T05:42:13+00:00 | Bump CodSpeedHQ/action from 3.5.0 to 3.8.0 (#1456)
+63187cc | author 2025-08-01T06:56:08+02:00 | commit 2025-08-01T06:56:08+02:00 | update dev deps
+3d52548 | author 2025-07-31T12:26:36+02:00 | commit 2025-07-31T10:26:36+00:00 | Clarify xfail on 3.14 (#1453)
+61e8179 | author 2025-07-30T18:09:49+02:00 | commit 2025-07-30T16:09:49+00:00 | Allow forward-references on 3.14 (#1451)
+199cd54 | author 2025-07-29T17:02:16+02:00 | commit 2025-07-29T17:02:16+02:00 | Update sponsors
+874aaf8 | author 2025-07-29T10:59:19+02:00 | commit 2025-07-29T10:59:19+02:00 | Add news fragment
+5bab46d | author 2025-07-29T10:34:14+02:00 | commit 2025-07-29T10:34:14+02:00 | Allow deep_iterable and deep_mapping take lists/tuples (#1449)
+000c563 | author 2025-07-28T17:30:10+02:00 | commit 2025-07-28T15:30:10+00:00 | Fix slotted reference cycles on 3.14 (#1446)
+cbaef3f | author 2025-07-28T09:55:22+02:00 | commit 2025-07-28T09:55:22+02:00 | Make validators optional in deep_mapping (#1448)
+6879ffd | author 2025-07-27T12:39:15+02:00 | commit 2025-07-27T12:39:15+02:00 | Move pytest-mypy-plugins tests into mypy jobs (#1447)
+937b1e2 | author 2025-07-27T02:06:52-04:00 | commit 2025-07-27T06:06:52+00:00 | Fixes issue #1427 (#1428)
+94caa57 | author 2025-07-25T10:05:05+02:00 | commit 2025-07-25T10:05:05+02:00 | Don't need cov.pth hack anymore either way
+0abb20d | author 2025-07-22T09:29:34+02:00 | commit 2025-07-25T09:44:11+02:00 | Run 3.14 under Coverage
+69541ab | author 2025-07-23T16:56:54+02:00 | commit 2025-07-23T17:00:11+02:00 | Fix contribution guide
+0dad78b | author 2025-07-22T07:47:18+02:00 | commit 2025-07-22T07:47:18+02:00 | docs: clarify how to use tox (#1445)
+6a02efd | author 2025-07-20T13:13:26+02:00 | commit 2025-07-20T11:13:26+00:00 | Fix mypy tests (#1444)
+913f818 | author 2025-07-09T08:38:36+02:00 | commit 2025-07-09T08:38:36+02:00 | dev: update dependencies (#1442)
+7b197b1 | author 2025-07-01T11:36:24+02:00 | commit 2025-07-01T09:36:24+00:00 | Bump github/codeql-action from 3.28.18 to 3.29.2 (#1440)
+982c922 | author 2025-07-01T10:59:42+02:00 | commit 2025-07-01T08:59:42+00:00 | Bump hynek/build-and-inspect-python-package from 2.12.0 to 2.13.0 (#1439)
+ca3fb0e | author 2025-06-18T07:07:41+02:00 | commit 2025-06-18T07:07:41+02:00 | update dev dependencies
+577c782 | author 2025-06-18T07:06:26+02:00 | commit 2025-06-18T07:06:26+02:00 | update ruff
+a6ae894 | author 2025-06-02T09:09:48+02:00 | commit 2025-06-02T09:09:48+02:00 | ci: fix gha
+8b00fdb | author 2025-06-01T08:04:27+02:00 | commit 2025-06-01T08:04:27+02:00 | Bump suzuki-shunsuke/pinact-action from 0.1.2 to 1.0.0 (#1434)
+0d5e65d | author 2025-05-30T07:08:13+02:00 | commit 2025-05-30T07:09:42+02:00 | update dev deps
+889ea73 | author 2025-05-29T14:55:50+02:00 | commit 2025-05-29T12:55:50+00:00 | ci: pin workflows (#1433)
+2189691 | author 2025-05-28T15:18:20+02:00 | commit 2025-05-28T15:18:20+02:00 | Fix ruff name
+adf3f05 | author 2025-05-28T11:31:56+02:00 | commit 2025-05-28T11:31:56+02:00 | Mypy works on 3.14 now
+269b9f5 | author 2025-05-21T01:20:42-04:00 | commit 2025-05-21T05:20:42+00:00 | Use proper formatting for docstring (#1432)
+9f222f9 | author 2025-05-19T15:24:57-04:00 | commit 2025-05-19T15:24:57-04:00 | ci: remove 3.8 handling
+00f6ac4 | author 2025-05-19T14:49:50-04:00 | commit 2025-05-19T18:49:50+00:00 | Use a fully locked test environment (#1349)
+901bfaa | author 2025-05-19T18:28:02+02:00 | commit 2025-05-19T16:28:02+00:00 | Add 3.14 to Trove classifiers (#1415)
+755b177 | author 2025-05-05T21:24:12+02:00 | commit 2025-05-05T19:24:12+00:00 | [pre-commit.ci] pre-commit autoupdate (#1430)
+3d42a69 | author 2025-04-08T10:43:56+03:00 | commit 2025-04-08T07:43:56+00:00 | doc: fix typo in attrs.validators.gt's docstring: ge -> gt (#1423)
+55c688a | author 2025-04-08T09:39:47+02:00 | commit 2025-04-08T09:39:54+02:00 | docs: stop checking anchors on GitHub.com
+e906fd0 | author 2025-04-08T07:50:09+02:00 | commit 2025-04-08T05:50:09+00:00 | [pre-commit.ci] pre-commit autoupdate (#1425)
+3dca08c | author 2025-03-13T12:00:23+01:00 | commit 2025-03-13T12:00:23+01:00 | Prepare 25.3.0
+5fbcc3d | author 2025-03-13T11:59:47+01:00 | commit 2025-03-13T11:59:47+01:00 | *sigh*
+ba3bbfe | author 2025-03-13T07:08:16+01:00 | commit 2025-03-13T07:08:16+01:00 | Add news fragment for #1417
+3b0378d | author 2025-03-13T06:01:18+00:00 | commit 2025-03-13T06:01:18+00:00 | Cope with `field_transformer` being a generator (#1417)
+19943b7 | author 2025-03-12T10:55:16+01:00 | commit 2025-03-12T10:55:16+01:00 | Prepare 25.2.0
+0176191 | author 2025-03-12T10:50:12+01:00 | commit 2025-03-12T10:50:12+01:00 | update Ruff
+763d14b | author 2025-03-09T22:30:41+01:00 | commit 2025-03-09T21:30:41+00:00 | Fix a typo in SPDX comment @ `pyproject.toml` (#1414)
+1c962d1 | author 2025-03-08T12:53:37+01:00 | commit 2025-03-08T11:53:37+00:00 | Mention what argument has both annotation and type argument (#1410)
+6bde361 | author 2025-03-06T20:29:22+01:00 | commit 2025-03-06T20:29:22+01:00 | Unpin towncrier
+7d68667 | author 2025-03-06T10:00:40+01:00 | commit 2025-03-06T10:00:40+01:00 | run cog
+1faa27f | author 2025-03-06T09:58:43+01:00 | commit 2025-03-06T09:58:43+01:00 | sponsors: update tiers
+adc0b92 | author 2025-03-03T20:58:29+01:00 | commit 2025-03-03T19:58:29+00:00 | [pre-commit.ci] pre-commit autoupdate (#1413)
+088b5c2 | author 2025-02-22T11:26:01+01:00 | commit 2025-02-22T11:26:01+01:00 | doc: remove redundancy
+41eff8e | author 2025-02-22T11:20:09+01:00 | commit 2025-02-22T10:20:09+00:00 | ci: remove setup-python (#1409)
+74007f6 | author 2025-02-15T12:58:33+01:00 | commit 2025-02-15T11:58:33+00:00 | ClassBuilder: eval only once (#1407)
+e048efc | author 2025-02-09T01:28:11-06:00 | commit 2025-02-09T07:28:11+00:00 | Perform attr order checks after field transformer. (#1401)
+75723b7 | author 2025-02-09T07:09:28+00:00 | commit 2025-02-09T07:09:28+00:00 | Accept valid unicode identifiers as class parameter to make_class (#1406)
+5820ce7 | author 2025-02-06T08:11:28+01:00 | commit 2025-02-06T08:11:28+01:00 | docs: stress that make_class doesn't validate names
+06daa1d | author 2025-02-04T10:15:23+01:00 | commit 2025-02-04T09:15:23+00:00 | [pre-commit.ci] pre-commit autoupdate (#1402)
+eb49c53 | author 2025-01-27T13:42:53+01:00 | commit 2025-01-27T12:42:53+00:00 | Don't expect TestCloudpickleCompat to fail with Python 3.14 (#1398)
+fbff14e | author 2025-01-25T12:23:36+01:00 | commit 2025-01-25T12:23:36+01:00 | Prepare 25.1.0
+473c001 | author 2025-01-25T12:19:18+01:00 | commit 2025-01-25T12:19:18+01:00 | give up
+c17b1f3 | author 2025-01-24T08:02:11+01:00 | commit 2025-01-24T08:02:11+01:00 | Update Ruff
+7cbc77f | author 2025-01-22T10:45:13+01:00 | commit 2025-01-22T10:45:13+01:00 | Fix RTD build (#1396)
+d85bc09 | author 2025-01-22T10:20:30+01:00 | commit 2025-01-22T10:20:30+01:00 | sponsors: add Privacy Solutions
+61e7cae | author 2025-01-20T08:30:38+01:00 | commit 2025-01-20T08:30:38+01:00 | docset: use --icon-2x instead of manual copy
+560b213 | author 2025-01-10T06:34:39+01:00 | commit 2025-01-10T06:35:35+01:00 | Simplify pypy tests
+19518e7 | author 2025-01-07T06:44:55+01:00 | commit 2025-01-07T05:44:55+00:00 | [pre-commit.ci] pre-commit autoupdate (#1393)
+076cf76 | author 2024-12-28T17:42:52+11:00 | commit 2024-12-28T06:42:52+00:00 | fix typos (#1391)
+598494a | author 2024-12-16T07:26:35+01:00 | commit 2024-12-16T07:26:35+01:00 | Prepare 24.3.0
+805ff5e | author 2024-12-16T06:57:30+01:00 | commit 2024-12-16T06:57:30+01:00 | Ignore pypi in linkcheck
+2b6f2ce | author 2024-12-15T15:16:09+01:00 | commit 2024-12-15T15:16:09+01:00 | docs: fix term
+119e043 | author 2024-12-15T15:15:45+01:00 | commit 2024-12-15T15:16:03+01:00 | docs: fix markup
+e82cde4 | author 2024-12-15T15:08:52+01:00 | commit 2024-12-15T15:08:52+01:00 | docs: add note to make_class about non-NG-ness
+d3f320e | author 2024-12-15T06:45:26+01:00 | commit 2024-12-15T06:45:26+01:00 | typing: allow union types for instance_of (#1385)
+62bdbf2 | author 2024-12-14T15:55:06+01:00 | commit 2024-12-14T14:55:06+00:00 | Implement __replace__ on 3.13 (#1383)
+103d51f | author 2024-12-14T13:47:26+01:00 | commit 2024-12-14T13:47:26+01:00 | Run Zizmor with token (#1384)
+d18763c | author 2024-12-10T11:24:46+01:00 | commit 2024-12-10T10:24:46+00:00 | Introduce NothingType (#1358)
+1e07f46 | author 2024-12-09T22:05:32-08:00 | commit 2024-12-10T06:05:32+00:00 | Make attrs.converters.pipe only return a Converter instance if one is passed (#1380)
+2a76643 | author 2024-12-09T10:55:39-08:00 | commit 2024-12-09T18:55:39+00:00 | Fix pyright tests to match expected pyright output after pyright 1.1.380 (#1381)
+160f5d8 | author 2024-12-09T10:40:32+01:00 | commit 2024-12-09T10:40:32+01:00 | Sponsors: add emsys
+0bdeb34 | author 2024-12-09T07:11:05+01:00 | commit 2024-12-09T07:11:05+01:00 | Update Ruff
+6d36983 | author 2024-12-09T06:49:26+01:00 | commit 2024-12-09T06:49:26+01:00 | Use uvx to run Zizmor (#1379)
+3a5a49e | author 2024-11-30T09:03:25+01:00 | commit 2024-11-30T09:03:25+01:00 | Apply PEP 639 (#1377)
+45b6b6b | author 2024-11-30T08:31:20+01:00 | commit 2024-11-30T08:46:16+01:00 | Update Ruff
+6c89173 | author 2024-11-26T21:18:13-08:00 | commit 2024-11-27T05:18:13+00:00 | Fix type annotations for converter types, considering the Converter class (#1373)
+13105a6 | author 2024-11-24T23:54:00-08:00 | commit 2024-11-25T07:54:00+00:00 | Use an explicit comparison to None for the converter of a field (#1374)
+e21793e | author 2024-11-17T03:15:26-08:00 | commit 2024-11-17T11:15:26+00:00 | Allow converter.optional to take a Converter such as converter.pipe as its argument (#1372)
+ee0f19b | author 2024-11-16T10:59:51+01:00 | commit 2024-11-16T10:59:51+01:00 | Update Ruff
+cf6af79 | author 2024-11-16T10:59:32+01:00 | commit 2024-11-16T10:59:32+01:00 | Remove stale comment
+13e9a6a | author 2024-11-05T07:12:56+01:00 | commit 2024-11-05T06:12:56+00:00 | [pre-commit.ci] pre-commit autoupdate (#1370)
+9c3b379 | author 2024-11-02T09:24:37+01:00 | commit 2024-11-02T08:24:37+00:00 | Harden CI (#1368)
+4580a74 | author 2024-10-29T10:34:22-04:00 | commit 2024-10-29T14:34:22+00:00 | update frozen post-init example to use frozen (#1367)
+1921da6 | author 2024-10-26T12:20:44+01:00 | commit 2024-10-26T11:20:44+00:00 | allow __suppress_context__ and __notes__ to be mutated on frozen exceptions (#1365)
+58cd3ae | author 2024-10-25T08:17:00+02:00 | commit 2024-10-25T06:17:00+00:00 | Fix tiny typo in glossary.md (#1363)
+5eea939 | author 2024-10-14T15:33:12+02:00 | commit 2024-10-14T15:33:12+02:00 | Install pytest-mypy-plugins on 3.13
+88c39b3 | author 2024-10-14T08:46:51+02:00 | commit 2024-10-14T08:46:51+02:00 | Make local pre-commit faster
+348cc25 | author 2024-10-14T08:45:51+02:00 | commit 2024-10-14T08:45:51+02:00 | The Python used for coverage is new enough for toml
+d68f0cd | author 2024-10-10T07:54:43+02:00 | commit 2024-10-10T07:54:43+02:00 | PyPy 3.9 is not supported anymore
+6c20fc0 | author 2024-10-09T14:18:47+02:00 | commit 2024-10-09T14:18:47+02:00 | Use 3.13 in dev
+8535b1e | author 2024-10-08T01:05:00+02:00 | commit 2024-10-07T23:05:00+00:00 | [pre-commit.ci] pre-commit autoupdate (#1356)
+0e8e82a | author 2024-10-04T01:12:03-04:00 | commit 2024-10-04T05:12:03+00:00 | Remove mention of cmp= from next gen docs (#1355)
+a59c5d7 | author 2024-09-27T05:56:45+02:00 | commit 2024-09-27T05:56:55+02:00 | docs: fix intersphinx links
+2afd663 | author 2024-09-23T00:24:03-04:00 | commit 2024-09-23T04:24:03+00:00 | Document how to handle class variables/constants in typed syntax (#1352)

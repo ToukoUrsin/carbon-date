@@ -1,0 +1,11 @@
+71a4d68 | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Fix build
+a00670c | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Bump version
+4035bb6 | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Add more tests
+e8ca732 | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Performance tweak
+c3985ea | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Handle empty input
+f875f2e | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Add docs
+07f9527 | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Clean up
+411926f | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Fix typo
+fcc3ec0 | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Add CI config
+81a588e | author 2026-12-16T06:54:06+00:00 | commit 2026-12-16T06:54:06+00:00 | Improve error handling
+65dd7ff | author 2023-12-17T07:53:21+01:00 | commit 2023-12-17T07:53:21+01:00 | Initial import

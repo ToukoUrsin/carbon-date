@@ -1,0 +1,300 @@
+11a10ea6 | author 2026-12-13T09:55:13+01:00 | commit 2026-12-13T21:55:13+13:00 | Make Rack::Builder#freeze_app also freeze apps inside map (#2597)
+1effca0e | author 2026-12-11T22:16:31-06:00 | commit 2026-12-12T11:58:15-08:00 | Fix typos in documentation
+2e175f4a | author 2026-11-29T23:30:41-08:00 | commit 2026-11-30T09:07:10-08:00 | Have gemspec documentation_uri use Rack's documentation site
+e2fd6b09 | author 2026-11-30T12:00:03+02:00 | commit 2026-11-30T08:46:29-08:00 | Fix Rack::ShowExceptions name in README middleware list
+b432304e | author 2026-11-20T18:58:00-05:00 | commit 2026-11-20T18:58:00-05:00 | Update security-triage and release skills from the November 2026 release.
+fa949f88 | author 2026-11-14T10:32:15-08:00 | commit 2026-11-20T18:47:07-05:00 | Drop Ruby 2.7.3 CI
+addd20bc | author 2026-11-20T17:41:32-05:00 | commit 2026-11-20T17:43:17-05:00 | Update changelog.
+e72e0238 | author 2026-11-20T16:42:17-05:00 | commit 2026-11-20T17:32:17-05:00 | Avoid regexp backtracking when stripping spaces after query separators. (GHSA-f7cc-57h7-qrcg)
+fc225876 | author 2026-11-20T16:36:04-05:00 | commit 2026-11-20T17:32:17-05:00 | Unfold the Content-ID header before using it as a multipart part name. (GHSA-frgv-948x-h96g)
+21f0571d | author 2026-11-20T16:36:49-05:00 | commit 2026-11-20T17:32:16-05:00 | Normalize the path before accessing the filesystem in Rack::Directory. (GHSA-mhj6-xc86-54m8)
+08e712e2 | author 2026-11-20T16:36:46-05:00 | commit 2026-11-20T17:05:55-05:00 | Only call Encoding.find for known multipart charset names. (GHSA-58mf-c3jj-277p)
+07de23cd | author 2026-11-20T15:42:10-05:00 | commit 2026-11-20T15:47:44-05:00 | Use a RFC 9110-based parser for the multipart boundary. (GHSA-r243-pfwh-7rpx)
+da90464e | author 2026-11-01T10:26:25+13:00 | commit 2026-11-01T10:26:25+13:00 | Only use a parameter named boundary as the multipart boundary. (#2542)
+0bf4c1ec | author 2026-10-30T15:18:09+13:00 | commit 2026-10-30T15:18:09+13:00 | Take CVE assignment off the security release critical path. (#2538)
+fe34c935 | author 2026-10-30T13:54:16+13:00 | commit 2026-10-30T14:00:59+13:00 | Update changelog.
+9ba957bd | author 2026-10-30T13:48:12+13:00 | commit 2026-10-30T13:48:12+13:00 | Merge commit from fork
+a54a42a2 | author 2026-10-30T13:13:58+13:00 | commit 2026-10-30T13:13:58+13:00 | Merge commit from fork
+6e7dcade | author 2026-10-30T12:50:16+13:00 | commit 2026-10-30T12:50:16+13:00 | Merge commit from fork
+c608b267 | author 2026-10-30T12:42:40+13:00 | commit 2026-10-30T12:42:40+13:00 | Merge commit from fork
+58e5d222 | author 2026-10-29T16:41:02+13:00 | commit 2026-10-29T16:41:02+13:00 | Require the CVE before merging a security fix to main. (#2537)
+e024099a | author 2026-10-29T15:03:56+13:00 | commit 2026-10-29T15:03:56+13:00 | Describe how temporary private fork pull requests behave. (#2533)
+364814de | author 2026-10-29T15:03:34+13:00 | commit 2026-10-29T15:03:34+13:00 | Add release skill documenting the patch release process. (#2536)
+ea2f5ad5 | author 2026-10-28T18:45:08-07:00 | commit 2026-10-28T18:56:48-07:00 | Update CHANGELOG for request multipart_parser changes
+74143622 | author 2026-10-28T18:15:06-07:00 | commit 2026-10-28T18:38:14-07:00 | Allow disabling multipart parsing by setting rack.request.config :multipart_parser to nil
+8224fac9 | author 2026-10-28T18:07:35-07:00 | commit 2026-10-28T18:38:14-07:00 | Do not call into the multipart parser for non-multipart requests
+323f367d | author 2026-10-29T14:19:28+13:00 | commit 2026-10-29T14:19:28+13:00 | Describe how to handle duplicate security reports. (#2532)
+63f8f1b4 | author 2026-10-29T14:05:04+13:00 | commit 2026-10-29T14:05:04+13:00 | Add security-triage skill documenting the advisory handling process. (#2531)
+13abc061 | author 2026-10-28T17:37:39-07:00 | commit 2026-10-28T17:44:43-07:00 | Add tests to get back to 100% line/branch coverage
+f0faf853 | author 2026-10-28T17:30:01-07:00 | commit 2026-10-28T17:44:43-07:00 | Skip coverage for load-time only branches
+739c2f39 | author 2026-10-28T17:20:54-07:00 | commit 2026-10-28T17:44:43-07:00 | Drop the Covered group from coverage
+5241462e | author 2026-10-28T17:20:16-07:00 | commit 2026-10-28T17:44:43-07:00 | Update coverage code to support simplecov 1.x
+9475eb0b | author 2026-08-12T21:07:54-07:00 | commit 2026-10-28T17:14:45-07:00 | Support rack.request.config :authority key
+8de49de0 | author 2026-08-12T22:18:05-07:00 | commit 2026-10-28T17:09:36-07:00 | Support rack.request.config :multipart_parser
+412b7e52 | author 2026-10-19T18:12:33+01:00 | commit 2026-10-19T17:08:30-07:00 | Document rake test command consistently
+a9833c8f | author 2026-09-07T18:16:22-06:00 | commit 2026-09-08T12:16:22+12:00 | Copy missing 3.2.7, 3.1.22 and 2.2.24 entries to changelog. (#2506)
+2c98a038 | author 2026-09-07T00:20:50+02:00 | commit 2026-09-07T10:20:50+12:00 | Rescue `Rack::BadRequest` in `Rack::MethodOverride`. (#2505)
+8bf4eb07 | author 2026-08-14T11:48:06+09:00 | commit 2026-08-13T19:48:06-07:00 | Allow disabling the query bytesize limit via nil
+e76e40c1 | author 2026-08-14T12:58:16+12:00 | commit 2026-08-14T13:10:36+12:00 | Fix UploadedFile changelog references
+ad27aed5 | author 2026-08-14T12:25:31+12:00 | commit 2026-08-14T12:25:31+12:00 | Require Ruby 2.7.3 and remove `ruby2_keywords`. (#2499)
+c9145c9a | author 2026-08-12T21:33:58-07:00 | commit 2026-08-13T09:59:59-07:00 | Enable warnings for test:regular
+2b0f5aae | author 2026-08-12T21:31:48-07:00 | commit 2026-08-13T09:59:43-07:00 | Remove unused local variable in spec
+4693b47c | author 2026-08-12T22:54:14-07:00 | commit 2026-08-13T07:10:02-07:00 | Update version support section of README
+8dda0fa7 | author 2026-05-11T11:36:33+00:00 | commit 2026-08-13T17:45:56+12:00 | Bump actions/dependency-review-action from 4 to 5
+f5e60040 | author 2026-04-20T09:18:09+00:00 | commit 2026-08-13T17:45:37+12:00 | Bump actions/upload-pages-artifact from 4 to 5
+41b9007c | author 2026-08-12T22:45:06-07:00 | commit 2026-08-13T17:45:06+12:00 | Switch some multipart specs to test the entire params hash (#2457)
+2c1eb195 | author 2026-08-12T22:41:40-07:00 | commit 2026-08-13T17:41:40+12:00 | Make `Rack::Request` shape friendly (#2461)
+c58853d5 | author 2026-08-12T22:40:51-07:00 | commit 2026-08-13T17:40:51+12:00 | Mention query parser limits can affect request bodies in README (#2460)
+dc83fc00 | author 2026-08-13T06:37:30+01:00 | commit 2026-08-13T17:37:30+12:00 | Add getting started with Rack guide. (#2438)
+7ff327f4 | author 2026-04-30T22:35:05-07:00 | commit 2026-08-12T17:12:49-07:00 | Allow configuring forwarded_priority/x_forwarded_proto_priority via rack.request.config
+9e69dde8 | author 2026-04-30T22:22:53-07:00 | commit 2026-08-12T17:12:49-07:00 | Allow Rack::Request query parser to be set via rack.request.config
+f76f416f | author 2026-04-30T22:19:51-07:00 | commit 2026-08-12T17:12:49-07:00 | Add Rack::Request#config_value private method
+3f003e04 | author 2026-04-30T22:17:22-07:00 | commit 2026-08-12T17:12:49-07:00 | Switch rack.request.trusted_proxy to rack.request.config
+b48e0303 | author 2026-07-31T14:04:55-04:00 | commit 2026-07-31T11:04:55-07:00 | Make TempfileReaper compatible with Ractors (#2489)
+dcb69623 | author 2026-07-30T14:39:21-04:00 | commit 2026-07-30T11:39:21-07:00 | Make rack/ractorize idempotent (#2488)
+0a07b6e7 | author 2026-07-12T19:43:14-04:00 | commit 2026-07-13T11:43:14+12:00 | Add support for HTTP `QUERY` method. (#2474)
+0e454ec4 | author 2026-07-12T19:41:27-04:00 | commit 2026-07-13T11:41:27+12:00 | Cleanup unused requires (#2479)
+f52cf2d2 | author 2026-07-10T13:09:24-04:00 | commit 2026-07-10T10:09:24-07:00 | Add opt-in Ractor compat via rack/ractorize (#2480)
+af7f4d00 | author 2026-07-07T11:11:54-04:00 | commit 2026-07-08T14:08:51-07:00 | Fix CHANGELOG for TEMPFILE_FACTORY Ractor compat
+f1a240d0 | author 2026-07-08T14:15:25-04:00 | commit 2026-07-08T11:15:25-07:00 | Enable configuring MethodOverride Ractor safely (#2475)
+bd9db1ac | author 2026-07-08T14:14:59-04:00 | commit 2026-07-08T11:14:59-07:00 | Remove guard for requiring Multipart in Request (#2478)
+046a7051 | author 2026-07-08T11:05:03-07:00 | commit 2026-07-08T11:05:03-07:00 | Limit rdoc version to < 8 to attempt to fix CI issue on jruby-head (#2476)
+1e622323 | author 2026-06-11T12:33:55-07:00 | commit 2026-06-11T12:33:55-07:00 | Freeze more internal constants and improve Ractor compatibility (#2428)
+63fe9e56 | author 2026-06-05T16:11:02-04:00 | commit 2026-06-05T13:11:02-07:00 | Make Rack::Files ractor safe. (#2469)
+1551230b | author 2026-04-28T22:06:25-07:00 | commit 2026-05-02T15:07:27+09:00 | Remove unused local variables in specs
+85a7ae09 | author 2026-03-13T09:31:38-07:00 | commit 2026-04-30T22:48:56-07:00 | Consider forwarded_priority and x_forwarded_proto_priority for x-forwarded-ssl
+3628cea3 | author 2026-03-13T11:34:16-07:00 | commit 2026-04-28T20:47:05-07:00 | Fix the mime type for .pem
+68fbb71d | author 2022-04-27T10:32:29-07:00 | commit 2026-04-28T19:38:26-07:00 | Add Rack::Request#headers for getting access to HTTP headers
+343fe66e | author 2026-04-25T10:42:44+09:00 | commit 2026-04-28T12:54:57+09:00 | Do not ignore Ruby 2.4/2.5 errors in CI
+96beb219 | author 2026-04-23T11:22:35+09:00 | commit 2026-04-24T03:00:47+09:00 | fix: Use Minitest must_raise correctly and handle error message
+ca8a4047 | author 2026-04-03T14:05:16+13:00 | commit 2026-04-03T14:05:16+13:00 | Fix `FORWARDED` typo.
+70f592e4 | author 2026-04-01T08:58:13-07:00 | commit 2026-04-02T14:14:36+13:00 | Restore Ruby 2.4/2.5 compatibility
+b5dd897d | author 2026-04-01T12:37:05-07:00 | commit 2026-04-02T12:07:51+13:00 | Clarify timing of patch releases and advisories
+8d618f83 | author 2026-04-02T11:01:53+13:00 | commit 2026-04-02T11:01:53+13:00 | Update changelog.
+85483303 | author 2026-02-28T00:04:31+01:00 | commit 2026-04-01T19:26:54+13:00 | Undeprecate Rack::Auth::AbstractRequest#request
+8bf10498 | author 2026-04-01T19:03:50+13:00 | commit 2026-04-01T19:03:50+13:00 | Fix typo in test.
+ebc7a810 | author 2026-04-01T18:23:20+13:00 | commit 2026-04-01T18:23:20+13:00 | Fix test expectation.
+6cb140f6 | author 2026-04-01T17:57:56+13:00 | commit 2026-04-01T18:09:23+13:00 | Add Ruby v4.0 to external tests.
+bc74e653 | author 2026-02-07T12:58:00-08:00 | commit 2026-04-01T17:45:30+13:00 | Implement OBS unfolding for multipart requests per RFC 5322 2.2.3
+b26a3148 | author 2026-03-05T19:18:36-08:00 | commit 2026-04-01T17:01:27+13:00 | Limit the number of quoted escapes during multipart parsing
+263c8676 | author 2026-03-08T16:02:23+07:00 | commit 2026-04-01T15:58:45+13:00 | Add Content-Length size check in Rack::Multipart::Parser
+6d434bbc | author 2026-03-05T20:31:51-08:00 | commit 2026-04-01T15:11:40+13:00 | Fix root prefix bug in Rack::Static
+cee26c21 | author 2026-03-10T07:31:03-07:00 | commit 2026-04-01T13:39:34+13:00 | Only do a simple substitution on the x-accel-mapping paths
+32d583c6 | author 2026-03-12T07:52:21-07:00 | commit 2026-04-01T13:28:23+13:00 | Change Rack::Request::AUTHORITY to only match RFC allowed characters
+7bb45b08 | author 2026-03-12T08:16:48-07:00 | commit 2026-04-01T13:04:57+13:00 | Use a default limit of 100 byte ranges
+8979a168 | author 2026-04-01T12:50:41+13:00 | commit 2026-04-01T12:52:24+13:00 | Use `String#bytesize` for `Content-Length` in error responses.
+d3fd3996 | author 2026-03-22T17:25:59+09:00 | commit 2026-04-01T12:15:37+13:00 | Fix `header_rules` bypass via URL-encoded paths.
+d2d6c7c8 | author 2026-03-30T08:48:17+00:00 | commit 2026-04-01T11:51:44+13:00 | Bump actions/deploy-pages from 4 to 5
+84af7bab | author 2026-02-05T18:19:45-08:00 | commit 2026-03-31T17:54:24+13:00 | Raise error for multipart requests with multiple boundary parameters
+979fecda | author 2026-03-31T16:45:31+13:00 | commit 2026-03-31T16:45:31+13:00 | Parse Forwarded header instead of using regexp scan
+ca0c4d9f | author 2026-03-25T08:46:15-07:00 | commit 2026-03-31T16:44:44+13:00 | Avoid O(n^2) algorithm in Rack::Utils.select_best_encoding
+83fff582 | author 2026-03-22T18:44:22+09:00 | commit 2026-03-31T15:27:19+13:00 | Add nil guards in multipart parser for missing semicolon and equals
+939f2f81 | author 2026-03-22T18:25:45+09:00 | commit 2026-03-31T15:12:49+13:00 | Escape non-printable characters in dump_exception output
+b65da3a2 | author 2026-03-31T11:44:40+13:00 | commit 2026-03-31T11:56:59+13:00 | Add missing releases to changelog.
+c9f55659 | author 2026-03-30T23:56:08+02:00 | commit 2026-03-31T11:02:23+13:00 | Root directory disclosure via unescaped regex interpolation in `Rack::Directory`.
+e20172c6 | author 2026-03-25T19:38:29-07:00 | commit 2026-03-27T16:26:27+13:00 | Remove incorrect documentation for Rack::Request
+2920b838 | author 2026-03-10T17:23:25-07:00 | commit 2026-03-11T13:53:18+13:00 | Avoid unnecessary gsub in Rack::ShowExceptions
+a3a836aa | author 2026-03-10T17:20:57-07:00 | commit 2026-03-11T13:53:18+13:00 | Use \A instead of ^ when matching beginning of string
+75c5745c | author 2026-02-16T10:21:43+07:00 | commit 2026-02-16T16:23:55+13:00 | Prevent directory traversal via root prefix bypass.
+f2f225f2 | author 2026-02-16T11:58:06+09:00 | commit 2026-02-16T16:00:02+13:00 | XSS injection via malicious filename in `Rack::Directory`.
+ce6885a4 | author 2026-02-12T21:14:27+13:00 | commit 2026-02-12T21:15:19+13:00 | Update changelog for #2420 and #2423.
+52c12d58 | author 2026-02-12T02:23:51-05:00 | commit 2026-02-12T20:23:51+13:00 | Introduce `rack.request.trusted_proxy`. (#2424)
+64efca8e | author 2026-02-12T03:55:44-03:00 | commit 2026-02-12T19:55:44+13:00 | Fix security and upgrade guide links. (#2425)
+550de048 | author 2026-02-04T19:25:35-05:00 | commit 2026-02-05T13:25:35+13:00 | Ensure streaming response body is closed by `Rack::MockResponse`. (#2423)
+4f6eeed2 | author 2026-02-03T14:44:49+09:00 | commit 2026-02-03T18:44:49+13:00 | Use psych 3.0.2 (default version) on Ruby 2.5 (#2421)
+6e483c4e | author 2026-01-24T03:16:57-05:00 | commit 2026-01-24T21:16:57+13:00 | Fix MockResponse#body when the body is a Proc (#2420)
+603b799d | author 2026-01-11T00:45:13+01:00 | commit 2026-01-11T12:45:13+13:00 | Raise `IncompatibleEncodingError` on invalid multipart (#2416)
+f2795ed3 | author 2026-01-09T11:22:19-08:00 | commit 2026-01-10T16:48:05+13:00 | Limit psych version on Ruby 2.5 to allow bundle install in CI
+4bb560a2 | author 2026-01-09T11:18:26-08:00 | commit 2026-01-10T16:47:06+13:00 | Allow minitest 6+ as a development dependency
+5bc0260d | author 2026-01-09T17:02:45+01:00 | commit 2026-01-10T02:27:37+09:00 | Drop Ruby v3.2 from external tests as Rails head no longer supports it
+da573f3f | author 2025-12-05T15:04:32+13:00 | commit 2025-12-05T15:04:32+13:00 | Bump actions/checkout from 5 to 6 (#2411)
+37ec310b | author 2025-11-04T05:19:01+09:00 | commit 2025-11-04T09:19:01+13:00 | Restore Ruby 2.4 compatibility in multipart specs (#2409)
+ed2e5093 | author 2025-11-03T01:45:14+13:00 | commit 2025-11-03T01:45:14+13:00 | Synchronize changelog.
+36877ed3 | author 2025-11-02T21:06:17+09:00 | commit 2025-11-03T01:06:17+13:00 | Allow Multipart head to span read boundary. (#2392)
+a36655e7 | author 2025-11-01T20:36:09-05:00 | commit 2025-11-02T14:36:09+13:00 | Drop support for `filename*` in th multipart parser. (#2398)
+0b172233 | author 2025-11-01T21:35:26-03:00 | commit 2025-11-02T13:35:26+13:00 | Add `Rack::Request#prefetch?` helper. (#2405)
+de863190 | author 2025-11-02T01:19:56+01:00 | commit 2025-11-02T13:19:56+13:00 | Ensure internal multi-part buffer is binary. (#2408)
+cacb5ae5 | author 2025-10-31T09:47:44+01:00 | commit 2025-10-31T21:48:11+13:00 | Introduce `deflaters` option to enable custom algorithms like `zstd`. (#2399)
+d8d50702 | author 2025-10-11T11:07:34+13:00 | commit 2025-10-11T11:07:34+13:00 | More realistic and generic security policy.
+6ed79d9a | author 2025-10-09T20:38:58+13:00 | commit 2025-10-10T12:05:35+13:00 | Unbounded read in `Rack::Request` form parsing can lead to memory exhaustion.
+917c1616 | author 2025-10-07T16:58:05+13:00 | commit 2025-10-10T12:05:30+13:00 | Improper handling of proxy headers in `Rack::Sendfile` may allow proxy bypass.
+2ce46be9 | author 2025-10-09T19:49:41+13:00 | commit 2025-10-09T19:50:13+13:00 | Normalize adivsories links.
+45ad3195 | author 2025-10-07T15:02:04+13:00 | commit 2025-10-07T15:02:04+13:00 | Fix handling of `Errno::EPIPE` in multipart tests.
+8583ef65 | author 2025-10-07T14:46:40+13:00 | commit 2025-10-07T14:46:40+13:00 | Synchronize changelog.
+59116073 | author 2025-09-15T19:10:49-07:00 | commit 2025-10-07T13:59:58+13:00 | Limit amount of retained data when parsing multipart requests
+9cf76f69 | author 2025-09-15T17:17:03-07:00 | commit 2025-10-07T13:59:56+13:00 | Fix denial of service vulnerbilties in multipart parsing
+ce658b28 | author 2025-09-29T16:14:16-07:00 | commit 2025-09-30T10:21:53+09:00 | Document that Rack::Files and Rack::Directory follow symlinks
+2fface9a | author 2025-09-15T13:04:27+02:00 | commit 2025-09-15T23:04:27+12:00 | Allow dynamic headers for `Rack::Files`. (#2377)
+8116397b | author 2025-08-26T12:20:15-07:00 | commit 2025-09-03T14:14:27+09:00 | Use a fixed `mtime` value in deflater gzip payload
+b7e068e4 | author 2025-09-02T01:42:42+02:00 | commit 2025-09-02T11:42:42+12:00 | Support streaming bodies when using `Rack::Events`. (#2375)
+8edebb72 | author 2025-08-31T16:41:18+09:00 | commit 2025-09-01T10:05:00+12:00 | Make Regexp.new and Regexp.union frozen.
+8d3d7857 | author 2025-08-25T15:38:21+00:00 | commit 2025-08-26T10:32:04+12:00 | Bump actions/checkout from 4 to 5
+ffd8ffc6 | author 2025-08-25T16:13:09+00:00 | commit 2025-08-26T10:31:39+12:00 | Bump actions/upload-pages-artifact from 3 to 4
+a8734367 | author 2025-08-22T14:48:43-07:00 | commit 2025-08-23T09:25:31+09:00 | Use SimpleCov.add_filter block instead of string
+3a95e2f5 | author 2025-08-21T17:50:53-04:00 | commit 2025-08-22T09:50:53+12:00 | Add `response_finished` support to `TempfileReaper`. (#2363)
+ee7ac5a1 | author 2025-08-10T19:45:28+08:00 | commit 2025-08-10T19:45:28+08:00 | Fix minor formatting issues in `lint.rb`.
+79d6820b | author 2025-08-08T11:41:02-04:00 | commit 2025-08-08T23:41:02+08:00 | Validate `response_finished` callbacks. (#2365)
+fac9a7a6 | author 2025-07-31T11:04:16+10:00 | commit 2025-07-31T13:07:19+12:00 | Raise before exceeding a part limit, not after. (#2362)
+c6c236ff | author 2025-07-31T10:42:02+12:00 | commit 2025-07-31T10:52:19+12:00 | Fix copy contrib in documentation workflow.
+9c359e07 | author 2025-07-31T10:34:09+12:00 | commit 2025-07-31T10:34:09+12:00 | Generate Ruby 3.2 documentation.
+b68251c0 | author 2025-07-30T14:34:07+12:00 | commit 2025-07-31T10:26:44+12:00 | Bump minor version.
+a6ba7172 | author 2025-07-30T14:33:35+12:00 | commit 2025-07-31T10:26:44+12:00 | Minor updates to README and CHANGELOG.
+9e103900 | author 2025-07-30T18:19:23-04:00 | commit 2025-07-31T10:19:23+12:00 | Directly close the body in `Rack::Head`. (#2360)
+36156aa0 | author 2025-07-30T18:03:58+12:00 | commit 2025-07-31T09:53:38+12:00 | Ensure `truthy` is used consistently in the context of hijacking support in Rack.
+7d09de44 | author 2025-07-30T17:33:43+12:00 | commit 2025-07-30T17:33:43+12:00 | Tidy up checks for `script_name`, `path_info`. (#2357)
+5ce04c1b | author 2025-07-30T16:55:48+12:00 | commit 2025-07-30T16:55:48+12:00 | `lint.rb` consistency improvements. (#2352)
+5f06728c | author 2025-07-30T13:32:40+12:00 | commit 2025-07-30T13:32:46+12:00 | Regenerate `SPEC.rdoc`.
+9453930c | author 2025-07-30T10:28:11+09:00 | commit 2025-07-30T13:28:11+12:00 | Make Rack::Lint disallow PATH_INFO="" SCRIPT_NAME="" (#2316)
+6828a176 | author 2025-07-30T12:27:53+12:00 | commit 2025-07-30T12:27:53+12:00 | Directly close the body. (#2353)
+f01e2b56 | author 2025-07-30T12:26:41+12:00 | commit 2025-07-30T12:26:41+12:00 | Relax `check_header_value`. (#2354)
+c0255283 | author 2025-07-30T12:21:16+12:00 | commit 2025-07-30T12:21:16+12:00 | `Rack::Builder` `#use`, `#run` and `#map` all return `nil`. (#2355)
+3a8960d8 | author 2025-07-30T00:22:10+02:00 | commit 2025-07-30T10:22:10+12:00 | Add warning about breaking change.
+51b8d53c | author 2025-07-03T11:27:12+02:00 | commit 2025-07-29T19:29:36+12:00 | Add documentation for Multipart::Parser file parameter contents
+9a79ed3d | author 2025-07-28T18:46:39+12:00 | commit 2025-07-28T18:46:39+12:00 | Remove unnecessary `:startdoc:`. Fixes #2306.
+f904fff0 | author 2025-07-28T13:23:20+09:30 | commit 2025-07-28T13:23:20+09:30 | Add `Rack::Request#form_pairs` (#2351)
+40d68f84 | author 2025-07-15T17:20:50-07:00 | commit 2025-07-18T09:49:20+09:00 | Add Rack::Request#query_parser=
+4506ea67 | author 2025-07-11T21:48:43-04:00 | commit 2025-07-12T23:04:23+12:00 | Add changelog for version 2.2.17
+45d2f874 | author 2025-06-17T15:18:16+08:00 | commit 2025-06-18T23:51:39+09:00 | Remove Rake::Files from middleware in README
+0b90e762 | author 2025-06-05T18:21:43+09:00 | commit 2025-06-06T11:06:33+09:00 | Add changelog for v3.1.16
+4795831a | author 2024-08-13T16:23:49-07:00 | commit 2025-06-04T15:29:11-07:00 | Fix ReDoS and consistency in multipart regexes
+d1d30227 | author 2025-05-23T09:57:08+02:00 | commit 2025-06-02T22:01:08-04:00 | Test against ruby-head
+e6376927 | author 2025-05-22T15:14:21+09:00 | commit 2025-05-22T15:14:21+09:00 | Synchronize changelog.
+cc2e7519 | author 2025-05-18T11:45:49+09:00 | commit 2025-05-18T11:45:49+09:00 | Add link to user `@nappa`.
+01dee5fe | author 2025-05-18T11:44:39+09:00 | commit 2025-05-18T11:44:39+09:00 | Add note about removal of `CGI::Cookie`.
+015e100f | author 2025-05-18T11:42:42+09:00 | commit 2025-05-18T11:42:42+09:00 | Update CHANGELOG.
+f280d136 | author 2025-05-18T11:27:15+09:00 | commit 2025-05-18T11:27:15+09:00 | Drop dependency on `CGI::Cookie`. (#2332)
+8a4475a9 | author 2025-05-09T22:01:39+02:00 | commit 2025-05-13T03:12:32+09:00 | Replace usage of `CGI::Cookie`
+79ab0b97 | author 2025-05-06T19:08:08+09:00 | commit 2025-05-06T19:08:08+09:00 | Merge commit from fork
+d73095f6 | author 2025-04-13T21:13:43+09:00 | commit 2025-04-13T21:13:43+09:00 | Ensure `Rack::ETag` correctly updates response body. (#2324)
+4f15e7b8 | author 2025-03-25T14:10:48-05:00 | commit 2025-03-26T08:10:48+13:00 | Add `nil` as a valid return from a response `body.to_path` (#2318)
+1b685135 | author 2025-03-24T22:53:56-07:00 | commit 2025-03-25T19:02:18+13:00 | Fix gem install command in documentation workflow
+28b3f4f0 | author 2025-03-24T18:04:26-07:00 | commit 2025-03-25T18:46:53+13:00 | Generate documentation for most recent 3.1/3.0/2.2 gems
+04c48458 | author 2025-03-25T13:52:27+13:00 | commit 2025-03-25T13:52:27+13:00 | Remove `--all` from rdoc generation.
+a1cb4ccb | author 2025-03-24T17:35:20-07:00 | commit 2025-03-25T13:35:20+13:00 | Change SPEC to require request environment keys to be strings (#2314)
+5a37b32d | author 2025-03-25T12:58:47+13:00 | commit 2025-03-25T13:04:19+13:00 | Build documentation into `docs/main`.
+e750197e | author 2025-03-20T19:50:18+13:00 | commit 2025-03-25T13:04:19+13:00 | Add documentation workflow.
+0906b785 | author 2025-03-21T16:44:52-07:00 | commit 2025-03-22T16:25:16+13:00 | Allow rake spec task to work when environment does not default to UTF-8
+962d7db8 | author 2025-03-20T15:18:56+13:00 | commit 2025-03-20T15:18:56+13:00 | Improve `lint.rb` documentation. (#2256)
+f914cbb9 | author 2025-03-08T15:06:34+13:00 | commit 2025-03-11T10:14:30+13:00 | Update changelog.
+50caab74 | author 2025-03-08T11:13:39+13:00 | commit 2025-03-11T10:08:35+13:00 | Use a fully resolved file path when confirming if a file can be served by `Rack::Static`.
+2db5cfb3 | author 2025-03-06T20:13:50-08:00 | commit 2025-03-07T17:33:37+13:00 | Override Rack::Multipart::UploadedFile#respond_to_missing?
+6684f724 | author 2025-03-06T18:12:40-08:00 | commit 2025-03-07T17:33:37+13:00 | Add documentation for Rack::Multipart::UploadedFile
+4e3f3fce | author 2025-02-22T16:37:33+13:00 | commit 2025-03-04T18:29:02+13:00 | Use `#inspect` to prevent log injection.
+b0c39b7b | author 2025-03-04T17:00:59+13:00 | commit 2025-03-04T18:28:31+13:00 | Backticks around constant in CHANGELOG.
+7baa3514 | author 2025-03-04T10:27:15+13:00 | commit 2025-03-04T11:10:49+13:00 | Covert `lint.rb` to use soft wrapping with no other changes.
+431042a2 | author 2025-02-26T15:22:23+13:00 | commit 2025-02-26T15:22:23+13:00 | Avoid re-running logic to determine Request#ip once it's been calculated the first time (#2292)
+90b440bd | author 2025-02-25T22:04:01+13:00 | commit 2025-02-25T22:04:01+13:00 | Better validation of `HTTP_HOST` and `SERVER_NAME` according to RFCs. (#2298)
+9b21ee83 | author 2025-02-23T21:52:04-08:00 | commit 2025-02-24T19:01:13+13:00 | Remove incorrect text in SPEC
+e3b805ab | author 2025-02-24T17:27:13+13:00 | commit 2025-02-24T17:27:13+13:00 | Fix specification of `SERVER_PORT`. (#2296)
+3988d14e | author 2025-02-23T11:54:55+13:00 | commit 2025-02-24T15:55:33+13:00 | Improve consistency of Lint implementation.
+d308f6c8 | author 2025-02-22T19:53:47+13:00 | commit 2025-02-24T15:55:33+13:00 | Add `assert_required` to clarify required fields.
+4564a408 | author 2025-02-22T17:47:53+13:00 | commit 2025-02-22T18:41:12+13:00 | Move key/value check earlier.
+3e382abe | author 2025-02-22T07:25:03+09:00 | commit 2025-02-22T11:25:03+13:00 | Fix `NoMethodError` in `Request#wrap_ipv6` when `x-forwarded-host` is empty (#2270)
+cf24be20 | author 2025-02-22T11:03:30+13:00 | commit 2025-02-22T11:03:30+13:00 | Reduce unnecessary calls to `Rack::Request.ip_filter` (#2287)
+3afc6ed9 | author 2025-02-12T16:57:28+13:00 | commit 2025-02-12T16:57:28+13:00 | Update changelog.
+074ae244 | author 2025-02-11T19:10:05-08:00 | commit 2025-02-12T16:11:46+13:00 | Escape non-printable characters when logging.
+7b273ad9 | author 2025-01-31T21:11:32+13:00 | commit 2025-01-31T21:11:32+13:00 | Update CHANGELOG.md
+e681e748 | author 2025-01-31T11:37:25+13:00 | commit 2025-01-31T11:37:25+13:00 | Update changelog.
+49d4ed03 | author 2025-01-04T12:29:09+13:00 | commit 2025-01-04T12:42:01+13:00 | Test on Ruby v3.4.
+e9f2f246 | author 2024-12-11T19:18:49+13:00 | commit 2024-12-11T19:34:39+13:00 | `Rack::Lint.new(nil)` is invalid.
+f682e0e4 | author 2024-12-11T18:59:24+13:00 | commit 2024-12-11T19:16:21+13:00 | Mime type should use semi-colon rather than comma.
+c52c1b64 | author 2024-12-10T15:37:02+13:00 | commit 2024-12-10T15:37:02+13:00 | Clarify the value of `rack.url_scheme`. (#2266)
+05e3997a | author 2024-11-25T08:01:44+11:00 | commit 2024-11-25T10:01:44+13:00 | fix: malformed charset param (#2263)
+ecdce746 | author 2024-11-19T08:56:41+09:00 | commit 2024-11-19T12:56:41+13:00 | Add support for ISO-2022-JP encoding in multipart form data handling (#2247)
+175e9ca0 | author 2024-11-15T12:55:13-08:00 | commit 2024-11-16T09:55:13+13:00 | Remove autoload for `rack/logger` which has been removed.
+770d6e51 | author 2024-11-13T21:14:36+01:00 | commit 2024-11-14T09:14:36+13:00 | Add note about nested parameters parsing change in rack 3 (#2260)
+3ea31c6e | author 2024-11-08T09:29:18+01:00 | commit 2024-11-09T21:16:49+13:00 | Avoid wrapping nil input
+94b17821 | author 2024-11-08T09:28:37+01:00 | commit 2024-11-09T21:16:49+13:00 | Verify that a nil input remains nil
+fc541f3f | author 2024-10-29T19:54:27+13:00 | commit 2024-10-29T20:06:49+13:00 | Fix broken paragraph.
+ac19cae6 | author 2024-10-29T12:34:19+13:00 | commit 2024-10-29T12:34:19+13:00 | Add `sinatra` to external tests. (#2238)
+9978b939 | author 2024-10-29T11:26:09+13:00 | commit 2024-10-29T11:26:09+13:00 | Drop Ruby v3.1 from external tests as Rails head no longer supports it. (#2254)
+180b0a61 | author 2024-10-23T21:15:10+02:00 | commit 2024-10-24T08:15:10+13:00 | Opt-in for MFA requirement explicitly (#2252)
+8f1fe7d6 | author 2024-10-14T15:04:57+13:00 | commit 2024-10-14T15:04:57+13:00 | Fix title level.
+2d682b75 | author 2024-10-14T15:03:15+13:00 | commit 2024-10-14T15:03:15+13:00 | Update changelog from 2-2-stable and 3-1-stable.
+744f92d0 | author 2024-09-18T08:58:42+12:00 | commit 2024-09-18T08:58:42+12:00 | Add `rackup` to "See Also" section.
+3d0b9f37 | author 2024-08-29T04:08:29+02:00 | commit 2024-08-29T14:08:29+12:00 | Resolve deprecation warnings about uri `DEFAULT_PARSER` (#2242)
+a94a0add | author 2024-08-29T04:00:18+02:00 | commit 2024-08-29T14:00:18+12:00 | Add `logger` to the gemfile (#2243)
+e7309eaf | author 2024-08-29T13:49:11+12:00 | commit 2024-08-29T13:49:11+12:00 | Fix permissions for external tests. (#2244)
+0ed580bb | author 2024-08-22T14:39:04+01:00 | commit 2024-08-23T08:40:03+12:00 | Remove rack/handler reference
+df241355 | author 2024-07-26T19:04:59+05:30 | commit 2024-07-27T01:34:59+12:00 | Refactored spec_files.rb to improve readability and consistency (#2240)
+99c45986 | author 2024-07-11T21:36:32+12:00 | commit 2024-07-11T21:36:32+12:00 | Whitespace in readme.
+e25d89d6 | author 2024-07-11T21:32:20+12:00 | commit 2024-07-11T21:32:20+12:00 | Update readme.
+75e28231 | author 2024-07-11T13:37:36+12:00 | commit 2024-07-11T13:37:36+12:00 | Prepare for 3.1.7 release.
+f78456dd | author 2024-07-10T17:49:23-07:00 | commit 2024-07-11T12:49:23+12:00 | Update CHANGELOG to include recent deprecations and removals (#2236)
+3ef618b5 | author 2024-07-11T02:47:07+02:00 | commit 2024-07-11T12:47:07+12:00 | Note "Allow empty PATH_INFO" in CHANGELOG (#2235)
+658081fe | author 2024-07-11T12:40:34+12:00 | commit 2024-07-11T12:40:34+12:00 | Improve `Rack::Response` content-length header generation. (#2219)
+f92e0563 | author 2024-07-06T10:20:07-07:00 | commit 2024-07-06T10:20:07-07:00 | Only treat space and \t as allowed whitespace in headers
+4af2d215 | author 2024-07-05T14:01:36-07:00 | commit 2024-07-05T16:25:37-07:00 | Add specs to get coverage back to 100%
+0885b4f5 | author 2024-07-05T14:01:05-07:00 | commit 2024-07-05T16:25:37-07:00 | Add nocov markings around code only executed in Ruby < 3.2
+c2eada05 | author 2024-07-05T13:52:51-07:00 | commit 2024-07-05T16:25:37-07:00 | Make Rack::MediaType#params handle empty string
+2d40ccdc | author 2024-07-05T13:42:46-07:00 | commit 2024-07-05T16:25:37-07:00 | Do not remove escaped opening/closing quotes for content-disposition filenames
+b3c2a3fb | author 2024-07-05T12:50:55-07:00 | commit 2024-07-05T16:25:37-07:00 | Remove Multipart::Parser#dequote private method
+1ba8ce1f | author 2024-07-05T12:39:30-07:00 | commit 2024-07-05T16:25:37-07:00 | Deprecate Rack::Request#parse_multipart
+1f5d109e | author 2024-07-05T12:25:16-07:00 | commit 2024-07-05T16:25:37-07:00 | Deprecate Rack::Auth::AbstractRequest#request
+11a9791f | author 2024-07-05T14:08:06-07:00 | commit 2024-07-05T16:13:48-07:00 | Remove deprecated cache invalidation checking for Request#{GET,POST}
+4d11c61b | author 2024-07-05T16:08:00-07:00 | commit 2024-07-06T08:08:00+09:00 | Remove Sinatra as an external test until the issues are fixed (#2231)
+8fe259cb | author 2024-07-05T14:28:25-07:00 | commit 2024-07-05T14:36:59-07:00 | Fix mock request spec to run on Ruby 2.4
+ed25abcd | author 2024-07-03T15:26:15-07:00 | commit 2024-07-03T17:49:51-07:00 | Fix encoding setting for non-binary IO-like objects in MockRequest#env_for
+7222c0a7 | author 2024-07-03T00:28:06+09:00 | commit 2024-07-03T00:28:06+09:00 | Improved handling of invalid `accept` headers. (#2226)
+39a53608 | author 2024-07-02T15:25:04+09:00 | commit 2024-07-02T15:51:17+09:00 | Whitespace.
+816a7713 | author 2024-07-02T15:12:48+09:00 | commit 2024-07-02T15:13:30+09:00 | Add changelog for GHSA-cj83-2ww7-mvq7.
+97952ac5 | author 2024-07-02T11:29:28+07:00 | commit 2024-07-02T13:29:28+09:00 | Merge pull request from GHSA-cj83-2ww7-mvq7
+0b6f7600 | author 2024-06-25T10:50:26+09:00 | commit 2024-06-26T19:05:13+09:00 | New logo.
+e5801a49 | author 2024-06-22T22:10:28+09:00 | commit 2024-06-22T22:10:28+09:00 | Install pandoc for sinatra external tests. (#2222)
+db844cb9 | author 2024-06-22T18:37:54+09:00 | commit 2024-06-22T18:37:54+09:00 | Don't allow authority to match path. (#2220)
+800e53fb | author 2024-06-19T15:44:22+02:00 | commit 2024-06-19T22:44:22+09:00 | Add 3.1.3 to CHANGELOG (#2217)
+d5e7b56d | author 2024-06-19T14:23:09+02:00 | commit 2024-06-19T21:23:09+09:00 | Add Sinatra to external test. (#2210)
+a1781d48 | author 2024-06-19T05:22:30-07:00 | commit 2024-06-19T21:22:30+09:00 | Document methods that were deprecated and removed in 3.1.0 (#2216)
+c90ffc63 | author 2024-06-17T23:19:04+09:00 | commit 2024-06-17T23:19:04+09:00 | Allow empty PATH_INFO. (#2214)
+7b3ef0cb | author 2024-06-16T17:45:43-07:00 | commit 2024-06-17T09:45:43+09:00 | Add grape as an external test (#2213)
+b4c92944 | author 2024-06-12T18:37:48-07:00 | commit 2024-06-13T08:58:10-07:00 | Add roda as an external test
+8270e430 | author 2024-06-13T10:05:15+09:00 | commit 2024-06-13T10:05:15+09:00 | Add rails smoke tests to external tests. (#2208)
+7d0fe1f0 | author 2024-06-12T07:58:25+02:00 | commit 2024-06-12T14:58:25+09:00 | Fix handling of empty cookies in `Rack::MockResponse` (#2203)
+d40896dc | author 2024-06-12T06:24:34+02:00 | commit 2024-06-11T21:24:34-07:00 | Handle `nil` in `Rack::Utils.escape_html`
+9ca3d903 | author 2024-06-12T01:55:55+02:00 | commit 2024-06-12T08:55:55+09:00 | Improve deprecation for `status_code` `uplevel` (#2206)
+51e67dde | author 2024-06-11T23:06:29+02:00 | commit 2024-06-11T14:06:29-07:00 | Fix PR reference in CHANGELOG (#2207)
+bdb1006c | author 2024-06-11T13:40:43-07:00 | commit 2024-06-11T13:40:43-07:00 | Fix changelog
+899a4154 | author 2024-06-11T13:02:34-07:00 | commit 2024-06-11T13:02:34-07:00 | bump version
+34402838 | author 2024-06-11T12:59:42-07:00 | commit 2024-06-11T12:59:42-07:00 | Failing test with Rack::MockResponse (#2204)
+0700a9ca | author 2024-06-12T01:58:54+09:00 | commit 2024-06-12T01:58:54+09:00 | Remove `Rack::Logger`. (#2196)
+4cfad114 | author 2024-06-12T01:35:59+09:00 | commit 2024-06-12T01:35:59+09:00 | Introduce `Rack::VERSION`. (#2199)
+f191c237 | author 2024-06-12T00:44:14+09:00 | commit 2024-06-12T00:44:14+09:00 | Invalid cookie keys will now raise an error. (#2193)
+10b0459c | author 2024-06-11T23:58:22+09:00 | commit 2024-06-11T23:58:22+09:00 | Remove `Rack::Request#values_at`. (#2200)
+38b178e9 | author 2024-06-11T16:02:53+09:00 | commit 2024-06-11T16:03:18+09:00 | Improve changelog.
+606365ba | author 2024-06-11T14:35:30+09:00 | commit 2024-06-11T14:48:42+09:00 | Bump minor version.
+4c9d3ac9 | author 2024-06-11T14:25:39+09:00 | commit 2024-06-11T14:25:39+09:00 | Add deprecation warning for `lib/rack/logger.rb`. (#2197)
+e1f56835 | author 2024-06-08T14:10:58+09:00 | commit 2024-06-08T14:10:58+09:00 | Remove any dependeny on `transfer-encoding` / `chunked`. (#2195)
+a057e9b1 | author 2024-06-08T10:25:35+09:00 | commit 2024-06-08T10:25:35+09:00 | Only update `Rack::Response` `content-length` header when finishing. (#2149)
+cfbc0113 | author 2024-06-07T08:26:52-07:00 | commit 2024-06-07T08:26:52-07:00 | Deprecate automatic cache invalidation in Request#{GET,POST}
+8e4be0ee | author 2024-06-08T00:12:38+09:00 | commit 2024-06-08T00:12:38+09:00 | Simplify warning capture in tests. (#2194)
+a71dfd79 | author 2024-06-07T12:11:36+09:00 | commit 2024-06-07T12:11:36+09:00 | Warn on invalid cookie keys. (#2191)
+8d7c029e | author 2024-06-05T14:18:33+09:00 | commit 2024-06-05T14:18:33+09:00 | Revert "adding middleware to use CloudFront-Forwarded-Proto in CSRF" (#2187)
+85052047 | author 2024-06-05T11:53:03+09:00 | commit 2024-06-05T11:53:03+09:00 | Introduce `rack.protocol` header for handling version-agnostic protocol upgrades. (#1954)
+bb88af49 | author 2024-06-04T19:50:45-05:00 | commit 2024-06-05T09:50:45+09:00 | Revert "Skip Rack::Deflater tests on JRuby" (#2186)
+47b40d34 | author 2024-05-31T12:27:35-04:00 | commit 2024-06-01T01:27:35+09:00 | Document supported versions, matrix, and Rack 2/3 specific callouts (#2185)
+94912921 | author 2024-06-01T01:25:30+09:00 | commit 2024-06-01T01:25:30+09:00 | Remove deprecated methods and mark `values_at` as deprecated. (#2183)
+b4985ada | author 2024-05-31T12:27:05+02:00 | commit 2024-05-31T19:27:05+09:00 | Don't use deprecated `URI.regexp` (#2184)
+c8966d08 | author 2024-05-31T09:21:39+09:00 | commit 2024-05-31T09:21:39+09:00 | Fine tune `PATH_INFO` validation in `Rack::Lint`. (#2181)
+5aba019a | author 2024-05-30T16:51:39-07:00 | commit 2024-05-31T08:51:39+09:00 | Skip Rack::Deflater tests on JRuby (#2182)
+62cf5456 | author 2023-06-10T20:52:17+00:00 | commit 2024-05-30T13:56:20-07:00 | adding middleware to use CloudFront-Forwarded-Proto in CSRF
+1fbcf542 | author 2020-07-20T12:58:04+02:00 | commit 2024-05-30T12:22:49-07:00 | Add rack.early_hints to SPEC
+99af7cf4 | author 2024-05-30T15:25:59+09:00 | commit 2024-05-30T15:25:59+09:00 | Move non-spec change to appropriate section.
+51e229f6 | author 2024-05-11T00:04:31+02:00 | commit 2024-05-11T07:04:31+09:00 | Fix a typo in the spec (#2178)
+e4299912 | author 2024-05-11T00:03:08+02:00 | commit 2024-05-11T07:03:08+09:00 | Remove Ruby 1.9 references from the spec (#2179)
+9a5f6c2e | author 2024-05-10T00:41:02+02:00 | commit 2024-05-10T07:41:02+09:00 | Remove Ruby 3.0 from test-external (#2177)
+0507300c | author 2024-05-10T07:38:47+09:00 | commit 2024-05-10T07:38:47+09:00 | Update CHANGELOG
+a211246a | author 2024-04-25T07:22:23+02:00 | commit 2024-04-25T17:22:23+12:00 | Add 3.0.9.1 to CHANGELOG (#2175)
+40df0e26 | author 2024-04-02T14:22:55+02:00 | commit 2024-04-02T07:31:51-07:00 | Remove `ostruct` require
+8c73aefc | author 2024-03-21T14:39:51+13:00 | commit 2024-03-21T14:39:51+13:00 | Tidy up external links in readme.
+487178f7 | author 2024-03-21T11:01:51+13:00 | commit 2024-03-21T11:01:51+13:00 | Update changelog.
+ac1fdba3 | author 2024-03-21T01:51:08+05:30 | commit 2024-03-21T09:21:08+13:00 | Refactored multipart_spec.rb to improve readability and consistency. (#2161)
+dff6cfd2 | author 2024-02-25T23:51:48-07:00 | commit 2024-02-26T19:51:48+13:00 | Ignore Range header if served file is 0 bytes (#2159) (#2159)
+1848851b | author 2023-12-06T18:32:19+01:00 | commit 2024-02-21T11:15:34-08:00 | Avoid 2nd degree polynomial regexp in MediaType
+fb4c1cde | author 2024-02-13T13:34:34-08:00 | commit 2024-02-21T11:11:01-08:00 | Return an empty array when ranges are too large
+934ed4fb | author 2024-02-21T11:05:06-08:00 | commit 2024-02-21T11:05:06-08:00 | Fixing ReDoS in header parsing
+ae7d6a17 | author 2024-02-07T10:39:27+01:00 | commit 2024-02-07T22:39:27+13:00 | CHANGELOG.md: Add 3.0.9 section (#2156)
+449ed4dd | author 2024-02-01T12:23:07+13:00 | commit 2024-02-01T12:23:07+13:00 | Remove HTTP_VERSION validation from `Rack::Lint`. (#2154)
+25e0e019 | author 2024-01-31T11:47:55-05:00 | commit 2024-01-31T14:06:57-08:00 | Document rewind behavior change of rack input.
+e50b72a9 | author 2024-01-30T21:56:31-08:00 | commit 2024-01-31T18:56:31+13:00 | Fix content-length calcuation in Rack:Response#write (#2150)
+ee276413 | author 2024-01-30T18:02:24+13:00 | commit 2024-01-30T18:02:24+13:00 | Bump actions/dependency-review-action from 3 to 4 (#2147)
+0cd4d40a | author 2024-01-26T14:01:57+13:00 | commit 2024-01-26T14:01:57+13:00 | Bump actions/checkout from 3 to 4 (#2120)

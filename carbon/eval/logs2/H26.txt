@@ -1,0 +1,300 @@
+d90d5752 | author 2026-11-04T17:53:44+11:00 | commit 2026-11-04T17:53:44+11:00 | Add `RcDataRecover` tag option
+659b7d27 | author 2026-11-04T17:11:29+11:00 | commit 2026-11-04T17:11:29+11:00 | Exclude cached children from attribute clone
+b85c4ab2 | author 2026-11-03T16:05:55+11:00 | commit 2026-11-03T16:05:55+11:00 | 1.24.1 release date
+5b0dede7 | author 2026-11-03T14:22:03+11:00 | commit 2026-11-03T14:22:03+11:00 | [maven-release-plugin] prepare for next development iteration
+5e3c2843 | author 2026-11-03T14:21:59+11:00 | commit 2026-11-03T14:21:59+11:00 | [maven-release-plugin] prepare release jsoup-1.24.1
+5d638209 | author 2026-11-03T14:18:04+11:00 | commit 2026-11-03T14:18:04+11:00 | Link fix
+55aa51ec | author 2026-11-03T14:10:32+11:00 | commit 2026-11-03T14:10:32+11:00 | Bump org.sonatype.central:central-publishing-maven-plugin from 0.11.0 to 0.12.0 (#2647)
+32034850 | author 2026-11-03T14:10:05+11:00 | commit 2026-11-03T14:10:05+11:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.26.3 to 0.26.5 (#2648)
+fdbfd449 | author 2026-11-03T14:09:44+11:00 | commit 2026-11-03T14:09:44+11:00 | Bump github/codeql-action from 4.38.3 to 4.39.0 (#2649)
+6fedf390 | author 2026-11-03T14:09:21+11:00 | commit 2026-11-03T14:09:21+11:00 | Bump actions/setup-java from 6.0.1 to 6.1.0 (#2650)
+0c508f17 | author 2026-10-23T15:14:19+11:00 | commit 2026-10-23T15:14:19+11:00 | Improve Selector javadoc
+6feca03b | author 2026-10-22T18:03:08+11:00 | commit 2026-10-22T18:03:08+11:00 | Detach nested form controls on .empty()
+e1d48ba9 | author 2026-10-22T15:11:42+11:00 | commit 2026-10-22T15:11:42+11:00 | Improve query complexity accounting
+76c125d1 | author 2026-10-22T14:58:25+11:00 | commit 2026-10-22T14:58:25+11:00 | Improve exception handling when parsing selectors across buffer boundaries.
+08d2572a | author 2026-10-22T14:23:20+11:00 | commit 2026-10-22T14:23:20+11:00 | Consolidate matchesAttr / matches* query parser
+b3c8524c | author 2026-10-22T14:04:13+11:00 | commit 2026-10-22T14:04:13+11:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.26.2 to 0.26.3 (#2643)
+27e3ecba | author 2026-10-22T14:04:02+11:00 | commit 2026-10-22T14:04:02+11:00 | Bump io.netty:netty-bom from 4.2.18.Final to 4.2.19.Final (#2644)
+220b334f | author 2026-10-22T14:02:56+11:00 | commit 2026-10-22T14:02:56+11:00 | Bump github/codeql-action from 4.38.2 to 4.38.3 (#2645)
+82aa7917 | author 2026-10-22T13:56:01+11:00 | commit 2026-10-22T13:56:01+11:00 | HTML TreeBuilder optimizations (#2646)
+bcf97984 | author 2026-10-21T16:40:01+11:00 | commit 2026-10-21T16:40:01+11:00 | Apply a max depth of 128 to nested selector queries.
+4f7d3838 | author 2026-10-21T16:21:32+11:00 | commit 2026-10-21T16:21:32+11:00 | Add a Web query mode and migration (#2642)
+4cf664cd | author 2026-10-15T08:59:36+11:00 | commit 2026-10-15T08:59:36+11:00 | Bump github/codeql-action from 4.38.1 to 4.38.2 (#2639)
+088614f4 | author 2026-10-01T13:22:16+10:00 | commit 2026-10-01T13:22:16+10:00 | Bump github/codeql-action from 4.38.0 to 4.38.1 (#2637)
+0dc96b3b | author 2026-09-29T12:35:08+10:00 | commit 2026-09-29T12:35:08+10:00 | Clean up comment and incomplete tag tokenisation (#2636)
+1aa1234e | author 2026-09-29T10:25:44+10:00 | commit 2026-09-29T10:25:44+10:00 | Cleanup malformed doctype tokenisation (#2635)
+f062a8ab | author 2026-09-28T22:03:54+10:00 | commit 2026-09-28T22:03:54+10:00 | Correct fragment ignores
+118acb61 | author 2026-09-28T17:05:34+10:00 | commit 2026-09-28T17:05:52+10:00 | Fix attribute equals and hashcode to exclude internal (transient) data attributes
+ea6d5bae | author 2026-09-28T14:32:31+10:00 | commit 2026-09-28T14:32:31+10:00 | Issue URL
+0719f9cf | author 2026-09-28T14:24:06+10:00 | commit 2026-09-28T14:24:06+10:00 | Preserve whitespace at document boundaries
+81718491 | author 2026-09-27T14:44:59+10:00 | commit 2026-09-27T14:44:59+10:00 | Consume the `/` from a malformed end tag
+37aea499 | author 2026-09-25T12:09:04+10:00 | commit 2026-09-25T12:09:04+10:00 | Add the foreign name casing rules (#2630)
+093e2f58 | author 2026-09-24T12:49:37+10:00 | commit 2026-09-24T12:49:37+10:00 | Add `<dialog>`, `<main>`, and `<search>` to P closer lists
+12390349 | author 2026-09-24T12:33:04+10:00 | commit 2026-09-24T12:33:26+10:00 | Make self.before|after(self) a no-op.
+5fe93bff | author 2026-09-24T12:24:10+10:00 | commit 2026-09-24T12:24:10+10:00 | Bump org.codehaus.mojo:build-helper-maven-plugin from 3.6.1 to 3.6.2 (#2624)
+b2e72525 | author 2026-09-24T12:23:46+10:00 | commit 2026-09-24T12:23:46+10:00 | Bump org.codehaus.mojo:animal-sniffer-maven-plugin from 1.27 to 1.28 (#2622)
+6c313122 | author 2026-09-24T12:23:36+10:00 | commit 2026-09-24T12:23:36+10:00 | Bump io.netty:netty-bom from 4.2.17.Final to 4.2.18.Final (#2623)
+3e75eca7 | author 2026-09-24T12:19:18+10:00 | commit 2026-09-24T12:19:18+10:00 | Bump github/codeql-action from 4.37.9 to 4.38.0 (#2625)
+0729eafd | author 2026-09-24T12:18:47+10:00 | commit 2026-09-24T12:18:47+10:00 | Bump actions/setup-java from 6.0.0 to 6.0.1 (#2626)
+79effb32 | author 2026-09-24T12:03:40+10:00 | commit 2026-09-24T12:03:40+10:00 | Tidy up tests
+a939fca5 | author 2026-09-24T04:00:43+02:00 | commit 2026-09-24T12:00:43+10:00 | Prevent calling clear() on shared EmptyNodeList object. (#2620)
+f79f21d2 | author 2026-09-24T11:37:34+10:00 | commit 2026-09-24T11:37:34+10:00 | Double-escaped script tags in body were being closed too early
+49a15317 | author 2026-09-23T18:28:48+10:00 | commit 2026-09-23T18:28:48+10:00 | Removed old obsolete tags from void
+b523b7aa | author 2026-09-23T16:53:05+10:00 | commit 2026-09-23T16:53:05+10:00 | Skip children of void elements
+387c6e12 | author 2026-09-23T11:28:56+10:00 | commit 2026-09-23T11:28:56+10:00 | Fixed HTML parser edge cases and streamlined node insertion (#2618)
+fcdb20f8 | author 2026-09-22T16:37:21+10:00 | commit 2026-09-22T16:37:21+10:00 | Align HTML null and initial newline handling with the spec (#2616)
+1eb02ea3 | author 2026-09-21T17:25:50+10:00 | commit 2026-09-21T17:25:50+10:00 | Fix template parse for EOF and forms (#2615)
+6d8d487e | author 2026-09-21T16:13:35+10:00 | commit 2026-09-21T16:13:35+10:00 | Added support for Processing Instructions (#2613)
+d759310b | author 2026-09-18T13:18:13+10:00 | commit 2026-09-18T13:18:13+10:00 | Bump org.apache.maven.plugins:maven-failsafe-plugin from 3.5.6 to 3.6.0 (#2609)
+e3991d5e | author 2026-09-18T13:17:48+10:00 | commit 2026-09-18T13:17:48+10:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.26.1 to 0.26.2 (#2608)
+b641264e | author 2026-09-18T13:17:39+10:00 | commit 2026-09-18T13:17:39+10:00 | Bump org.apache.maven.plugins:maven-surefire-plugin from 3.5.6 to 3.6.0 (#2607)
+5ee14916 | author 2026-09-18T13:17:28+10:00 | commit 2026-09-18T13:17:28+10:00 | Bump org.apache.maven.plugins:maven-compiler-plugin from 3.15.0 to 3.16.0 (#2606)
+ed8458a7 | author 2026-09-18T12:37:17+10:00 | commit 2026-09-18T12:37:37+10:00 | Build combined selector evaluators once
+30a5ad2a | author 2026-09-18T12:13:09+10:00 | commit 2026-09-18T12:13:09+10:00 | Updated `<select>` parsing to the current HTML spec (#2612)
+da752cdc | author 2026-09-18T11:44:52+10:00 | commit 2026-09-18T11:44:52+10:00 | Improve :has() performance and correctness (#2610)
+922ee011 | author 2026-09-14T14:27:09+10:00 | commit 2026-09-14T14:27:09+10:00 | Clone the treebuilder so that a Parser can be reused without stomping the streaming parse.
+99ece53b | author 2026-09-14T13:29:44+10:00 | commit 2026-09-14T13:29:44+10:00 | Reimplement adoption agency to align to updated spec (#2604)
+97a39215 | author 2026-09-11T17:14:41+10:00 | commit 2026-09-11T17:14:41+10:00 | Update fostering and adoption agency to better align to spec (#2602)
+cf6cc6f8 | author 2026-09-10T16:02:38+10:00 | commit 2026-09-10T16:02:38+10:00 | Bump github/codeql-action from 4.37.8 to 4.37.9 (#2599)
+7666523d | author 2026-09-10T16:02:29+10:00 | commit 2026-09-10T16:02:29+10:00 | Bump actions/setup-java from 5.7.0 to 6.0.0 (#2600)
+96e05f71 | author 2026-09-10T15:44:45+10:00 | commit 2026-09-10T15:44:45+10:00 | JDK links to current LTS
+9851ac5d | author 2026-09-08T21:30:08+10:00 | commit 2026-09-08T21:30:08+10:00 | Still pass regex test if running with normal stack size
+3fc1c658 | author 2026-09-08T19:38:24+10:00 | commit 2026-09-08T19:38:24+10:00 | Clean up how we test the multi-release jar
+7c6d841f | author 2026-09-08T18:23:52+10:00 | commit 2026-09-08T18:23:52+10:00 | Cleanup unused
+8ca4902f | author 2026-09-08T13:50:53+10:00 | commit 2026-09-08T13:50:53+10:00 | Make bodyStream support configured caps, and responses over 2 GB (#2598)
+6c9af184 | author 2026-09-07T19:41:43+10:00 | commit 2026-09-07T19:41:43+10:00 | Remove previously deprecated methods / fields / classes (#2597)
+cd22c55b | author 2026-09-07T17:42:57+10:00 | commit 2026-09-07T17:42:57+10:00 | Decode named entities before - and _ in attributes (#2596)
+444c5a5d | author 2026-09-07T15:16:02+10:00 | commit 2026-09-07T15:16:02+10:00 | Refactor / align case folding and trimming (#2595)
+e333f6b6 | author 2026-09-07T09:51:37+10:00 | commit 2026-09-07T09:51:37+10:00 | Bump github/codeql-action from 4.37.6 to 4.37.8 (#2592)
+7860d088 | author 2026-08-26T10:11:22+10:00 | commit 2026-08-26T10:11:22+10:00 | [maven-release-plugin] prepare for next development iteration
+fbc7775c | author 2026-08-26T10:11:17+10:00 | commit 2026-08-26T10:11:17+10:00 | [maven-release-plugin] prepare release jsoup-1.23.2
+133ebde6 | author 2026-08-26T10:08:07+10:00 | commit 2026-08-26T10:08:07+10:00 | Release 1.23.2 notes
+be2a74a1 | author 2026-08-25T14:41:18+10:00 | commit 2026-08-25T14:41:18+10:00 | Encode control chars during request URL normalization (#2585)
+868f2eb1 | author 2026-08-24T15:15:20+10:00 | commit 2026-08-24T15:15:20+10:00 | Java 11 HTTP client reuse covers ordinary connections (#2584)
+19c758e2 | author 2026-08-23T12:38:53+10:00 | commit 2026-08-23T12:38:53+10:00 | Get Animal Sniffer to run over test code as well.
+17bb839a | author 2026-08-23T12:26:42+10:00 | commit 2026-08-23T12:26:42+10:00 | Fix source tracking through HTML repair and malformed EOF (#2582)
+cad054a6 | author 2026-08-23T09:04:29+10:00 | commit 2026-08-23T09:04:29+10:00 | Template stack checks need to exclude the fragment context (#2581)
+46b62086 | author 2026-08-22T18:24:30+10:00 | commit 2026-08-22T18:24:30+10:00 | Paranoimia
+66be2da4 | author 2026-08-22T17:44:18+10:00 | commit 2026-08-22T17:44:18+10:00 | HTTP redirects use standard URL resolution for single-slash locations (#2580)
+b035b623 | author 2026-08-22T09:34:15+10:00 | commit 2026-08-22T09:34:15+10:00 | Make hostless HTTP(S) URLs fail resolution and cleaning (#2579)
+ae8c6d21 | author 2026-08-22T07:15:51+10:00 | commit 2026-08-22T07:15:51+10:00 | Changelog URL
+f10c02e1 | author 2026-08-22T07:11:43+10:00 | commit 2026-08-22T07:11:43+10:00 | Escape supplementary characters for non-UTF charsets
+ccd90e9c | author 2026-08-21T13:07:08+10:00 | commit 2026-08-21T13:07:08+10:00 | Align text-state tokenization with the HTML spec (#2577)
+b286a31b | author 2026-08-20T22:15:51+10:00 | commit 2026-08-20T22:15:51+10:00 | Stream large uploads with Java 11+ HttpClient (#2576)
+71068245 | author 2026-08-20T13:13:24+10:00 | commit 2026-08-20T13:13:24+10:00 | Bump github/codeql-action from 4.37.4 to 4.37.6 (#2575)
+d8cd9552 | author 2026-08-20T13:13:08+10:00 | commit 2026-08-20T13:13:08+10:00 | Bump io.netty:netty-bom from 4.2.16.Final to 4.2.17.Final (#2574)
+25abf406 | author 2026-08-20T06:08:50+03:00 | commit 2026-08-20T13:08:50+10:00 | Add Elements.before(Node) and after/prepend/append(Node) #953 (#2567)
+3c6e73f0 | author 2026-08-16T14:28:09+10:00 | commit 2026-08-16T14:28:09+10:00 | Clean up #head dispatch
+cc30aa9a | author 2026-08-16T14:09:31+10:00 | commit 2026-08-16T14:09:31+10:00 | Clean up StringBuilder use
+aff65074 | author 2026-08-16T13:15:41+10:00 | commit 2026-08-16T13:16:03+10:00 | Simplify HTML and XML name normalization
+f0fdbde7 | author 2026-08-16T09:53:17+10:00 | commit 2026-08-16T09:53:17+10:00 | PR URL for #2570
+84ca201d | author 2026-08-15T19:19:44+10:00 | commit 2026-08-15T19:19:44+10:00 | Preserve XML nodes in W3CDom conversion
+598a895a | author 2026-08-15T18:23:00+10:00 | commit 2026-08-15T18:23:00+10:00 | Fix XML doctype system ID quote serialization
+9650fdc7 | author 2026-08-15T13:45:43+10:00 | commit 2026-08-15T13:45:43+10:00 | Bump org.jspecify:jspecify from 1.0.0 to 1.0.1 (#2564)
+46b72a93 | author 2026-08-15T13:45:20+10:00 | commit 2026-08-15T13:45:20+10:00 | Bump github/codeql-action from 4.37.3 to 4.37.4 (#2565)
+f90f8f76 | author 2026-08-15T13:45:08+10:00 | commit 2026-08-15T13:45:08+10:00 | Bump actions/setup-java from 5.6.0 to 5.7.0 (#2566)
+c5b491ca | author 2026-08-15T13:38:25+10:00 | commit 2026-08-15T13:38:25+10:00 | Update readme
+bd345ac5 | author 2026-08-15T12:36:59+10:00 | commit 2026-08-15T12:36:59+10:00 | Apply the default 512 max stack depth to the XML parser (#2570)
+f2ea9dfe | author 2026-08-15T12:07:21+10:00 | commit 2026-08-15T12:07:21+10:00 | Remove obsolete HTML stack lookup limits (#2569)
+cccd62b0 | author 2026-08-11T14:21:50+10:00 | commit 2026-08-11T14:21:50+10:00 | Update pom.xml for v1.23.1
+ff098404 | author 2026-08-11T12:37:49+10:00 | commit 2026-08-11T12:37:49+10:00 | Fix foreign content breakout parsing
+17977648 | author 2026-08-11T12:10:34+10:00 | commit 2026-08-11T12:10:34+10:00 | Clarify reporting guidelines
+b87fd364 | author 2026-08-10T16:18:47+10:00 | commit 2026-08-10T16:18:47+10:00 | Clean up invalid XML handling
+5ee2e11a | author 2026-08-10T15:52:27+10:00 | commit 2026-08-10T15:52:27+10:00 | Normalize invalid XML element names in W3CDom
+209151fd | author 2026-08-10T13:15:59+10:00 | commit 2026-08-10T13:15:59+10:00 | Share namespace scope tracking with W3CDom (#2559)
+e87be9db | author 2026-08-10T10:02:29+10:00 | commit 2026-08-10T10:02:29+10:00 | Detect and prevent cyclic node mutations (#2558)
+90673664 | author 2026-08-09T16:00:57+10:00 | commit 2026-08-09T16:00:57+10:00 | PR URL
+d7ee3f8b | author 2026-08-09T15:59:08+10:00 | commit 2026-08-09T15:59:08+10:00 | Place trailing comments per spec and clarify open elements (#2557)
+38ea7f89 | author 2026-08-09T14:55:46+10:00 | commit 2026-08-09T14:55:46+10:00 | Normalize allocation errors to PatternComplexityError
+862ba2f1 | author 2026-08-09T14:43:12+10:00 | commit 2026-08-09T14:43:12+10:00 | Optimize XML namespace scope tracking (#2556)
+89d31b4c | author 2026-08-09T14:16:58+10:00 | commit 2026-08-09T14:16:58+10:00 | Form encode CR and LF in multipart field names (#2555)
+8b6d5bbd | author 2026-08-09T12:13:18+10:00 | commit 2026-08-09T12:13:18+10:00 | Add an explicit test for an older fix
+5d9d785f | author 2026-08-06T15:53:57+10:00 | commit 2026-08-06T15:53:57+10:00 | Bump org.apache.maven.plugins:maven-jar-plugin from 3.5.0 to 3.5.1 (#2553)
+34b72bc8 | author 2026-08-06T15:53:24+10:00 | commit 2026-08-06T15:53:24+10:00 | Bump github/codeql-action from 4.37.1 to 4.37.3 (#2554)
+b6aed3bf | author 2026-08-02T12:53:17+10:00 | commit 2026-08-02T12:53:17+10:00 | Make progressive StreamParser selections emission-aware (#2551)
+9d2241ff | author 2026-08-01T14:49:35+10:00 | commit 2026-08-01T14:49:35+10:00 | Improve content-type matching to handle case-insensitivity and correctly support structured `+xml` suffixes (#2550)
+dd355676 | author 2026-08-01T13:28:03+10:00 | commit 2026-08-01T13:28:03+10:00 | Fix `HttpClient` to handle responses without `Content-Type` (#2549)
+568b605d | author 2026-07-30T15:11:46+10:00 | commit 2026-07-30T15:11:46+10:00 | 1.23.1 release date
+0af9c71b | author 2026-07-30T13:57:04+10:00 | commit 2026-07-30T13:57:04+10:00 | Changelog typo fix
+b25b89a1 | author 2026-07-30T13:33:18+10:00 | commit 2026-07-30T13:33:18+10:00 | [maven-release-plugin] prepare for next development iteration
+bb077a8b | author 2026-07-30T13:33:11+10:00 | commit 2026-07-30T13:33:11+10:00 | [maven-release-plugin] prepare release jsoup-1.23.1
+cdb5579d | author 2026-07-30T12:33:34+10:00 | commit 2026-07-30T12:33:34+10:00 | Harden the test some
+b86b282e | author 2026-07-30T11:45:50+10:00 | commit 2026-07-30T11:45:50+10:00 | Normalize re2j complexity exceptions
+0fcc3691 | author 2026-07-29T23:23:50+00:00 | commit 2026-07-30T09:55:37+10:00 | Bump github/codeql-action from 4.37.0 to 4.37.1
+aea4a1b9 | author 2026-07-29T23:22:43+00:00 | commit 2026-07-30T09:55:27+10:00 | Bump actions/setup-java from 5.5.0 to 5.6.0
+ec9c8798 | author 2026-07-29T23:22:32+00:00 | commit 2026-07-30T09:54:54+10:00 | Bump actions/checkout from 7.0.0 to 7.0.1
+1fb2c97f | author 2026-07-29T10:07:52+10:00 | commit 2026-07-29T10:07:52+10:00 | Fix `KeyVal.inputStream` validation
+3475afc4 | author 2026-07-29T09:52:14+10:00 | commit 2026-07-29T09:52:14+10:00 | Handle non-string internal attribute values; test for internal attribute data
+be8c3756 | author 2026-07-28T12:35:50+10:00 | commit 2026-07-28T12:35:50+10:00 | Parse CDATA according to the context namespace
+8996fce0 | author 2026-07-27T16:46:15+10:00 | commit 2026-07-27T16:46:15+10:00 | Add appendable outer HTML output
+fa492001 | author 2026-07-27T15:02:36+10:00 | commit 2026-07-27T15:02:36+10:00 | Cleaner: compare source and link URLs by host not prefix
+d24b16d9 | author 2026-07-26T16:13:11+10:00 | commit 2026-07-26T16:18:12+10:00 | Link PR in changelog
+3c8350e2 | author 2026-07-26T16:09:03+10:00 | commit 2026-07-26T16:18:12+10:00 | Avoid forwarding credentials across redirect origins
+4e381147 | author 2026-07-26T15:44:51+10:00 | commit 2026-07-26T16:18:12+10:00 | Fix HTTP redirect method handling to match RFC 9110
+a71fc858 | author 2026-07-26T14:19:22+10:00 | commit 2026-07-26T14:19:22+10:00 | Bump org.sonatype.central:central-publishing-maven-plugin from 0.10.0 to 0.11.0 (#2526)
+46b2dce9 | author 2026-07-26T14:19:05+10:00 | commit 2026-07-26T14:19:05+10:00 | Bump actions/checkout from 6.0.3 to 7.0.0 (#2528)
+805e427e | author 2026-07-26T14:18:47+10:00 | commit 2026-07-26T14:18:47+10:00 | Bump actions/setup-java from 5.2.0 to 5.5.0 (#2535)
+db040e7f | author 2026-07-26T14:18:23+10:00 | commit 2026-07-26T14:18:23+10:00 | Bump github/codeql-action from 4.36.2 to 4.37.0 (#2536)
+4a06e755 | author 2026-07-26T14:18:00+10:00 | commit 2026-07-26T14:18:00+10:00 | Bump io.netty:netty-bom from 4.2.15.Final to 4.2.16.Final (#2534)
+92f1aca5 | author 2026-07-26T14:03:02+10:00 | commit 2026-07-26T14:03:02+10:00 | Preserve control characters in parsed tag names
+a682fd5b | author 2026-07-26T13:13:49+10:00 | commit 2026-07-26T13:13:49+10:00 | `noscript` is an island (#2537)
+d8c49e5e | author 2026-06-25T19:03:39+10:00 | commit 2026-06-25T19:03:39+10:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.26.0 to 0.26.1 (#2517)
+f7e2cd2f | author 2026-06-25T19:03:25+10:00 | commit 2026-06-25T19:03:25+10:00 | Bump org.apache.maven.plugins:maven-surefire-plugin from 3.5.5 to 3.5.6 (#2518)
+8277081e | author 2026-06-25T19:03:04+10:00 | commit 2026-06-25T19:03:04+10:00 | Bump org.apache.maven.plugins:maven-failsafe-plugin from 3.5.5 to 3.5.6 (#2519)
+f0b43718 | author 2026-06-25T19:02:52+10:00 | commit 2026-06-25T19:02:52+10:00 | Bump io.netty:netty-bom from 4.2.14.Final to 4.2.15.Final (#2520)
+ee295242 | author 2026-06-25T19:02:43+10:00 | commit 2026-06-25T19:02:43+10:00 | Bump github/codeql-action from 4.36.0 to 4.36.2 (#2521)
+0b6df77a | author 2026-06-25T19:02:34+10:00 | commit 2026-06-25T19:02:34+10:00 | Bump actions/setup-java from 5 to 5.2.0 (#2522)
+32906267 | author 2026-06-25T19:02:25+10:00 | commit 2026-06-25T19:02:25+10:00 | Bump actions/checkout from 6.0.2 to 6.0.3 (#2523)
+a57f14fe | author 2026-06-04T19:30:49+10:00 | commit 2026-06-04T19:30:49+10:00 | Bump actions/checkout from 6 to 6.0.2 (#2514)
+22697750 | author 2026-06-04T19:26:19+10:00 | commit 2026-06-04T19:26:19+10:00 | Bump github/codeql-action from 4.35.4 to 4.36.0 (#2513)
+8803bf14 | author 2026-06-04T19:25:41+10:00 | commit 2026-06-04T19:25:41+10:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.25.7 to 0.26.0 (#2512)
+bf729efe | author 2026-06-04T19:25:21+10:00 | commit 2026-06-04T19:25:21+10:00 | Bump io.netty:netty-bom from 4.2.13.Final to 4.2.14.Final (#2511)
+8fb8eb56 | author 2026-05-21T12:46:02+10:00 | commit 2026-05-21T12:46:02+10:00 | Bump github/codeql-action from 4.35.3 to 4.35.4 (#2509)
+cd65c1f5 | author 2026-05-21T12:45:53+10:00 | commit 2026-05-21T12:45:53+10:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.25.6 to 0.25.7 (#2508)
+a7ec1436 | author 2026-05-14T11:49:18+10:00 | commit 2026-05-14T11:49:18+10:00 | Bump org.junit.jupiter:junit-jupiter from 5.14.3 to 5.14.4 (#2505)
+501b8397 | author 2026-05-14T11:49:06+10:00 | commit 2026-05-14T11:49:06+10:00 | Bump github/codeql-action from 4.35.2 to 4.35.3 (#2506)
+6145bd5c | author 2026-05-14T11:48:19+10:00 | commit 2026-05-14T11:48:19+10:00 | Move hot-path consumers back to direct scans. (#2507)
+c572c67b | author 2026-05-14T11:18:22+10:00 | commit 2026-05-14T11:18:22+10:00 | Preserve proxy CONNECT tunnel bytes
+6d8f80d6 | author 2026-05-13T14:00:38+10:00 | commit 2026-05-13T14:00:38+10:00 | Update GitHub funding configuration
+0a8874b9 | author 2026-05-13T11:55:47+10:00 | commit 2026-05-13T11:55:47+10:00 | Changelog for build time improvement
+9b455ae3 | author 2026-05-13T11:53:07+10:00 | commit 2026-05-13T11:53:07+10:00 | Clean up the SlowRider tests and improve timing
+06198069 | author 2026-05-13T11:25:48+10:00 | commit 2026-05-13T11:25:48+10:00 | Run the ConnectIT slow tests concurrently
+066b01d7 | author 2026-05-12T16:23:22+10:00 | commit 2026-05-12T16:23:22+10:00 | Don't emit XML namespace on plain XML elements
+fbdd177b | author 2026-05-12T12:24:51+10:00 | commit 2026-05-12T12:24:51+10:00 | containsIgnoreCase should support mixed case
+fa9037d6 | author 2026-05-12T11:08:07+10:00 | commit 2026-05-12T11:08:07+10:00 | Changelog for #2502
+0d2b7846 | author 2026-05-12T10:58:20+10:00 | commit 2026-05-12T10:58:20+10:00 | Refactor tag searches to use cached parser options
+c4b27405 | author 2026-05-11T15:25:02+10:00 | commit 2026-05-11T15:25:02+10:00 | Align parser scope to HTML5 spec
+44ac2317 | author 2026-05-07T13:57:12+10:00 | commit 2026-05-07T13:57:12+10:00 | Bump netty to 4.2.13
+3a767deb | author 2026-05-07T13:47:28+10:00 | commit 2026-05-07T13:47:28+10:00 | Refactor `classNames` scanner and add `classList` (#2500)
+7fd813cd | author 2026-05-07T09:46:47+10:00 | commit 2026-05-07T09:46:47+10:00 | Bump com.google.code.gson:gson from 2.13.2 to 2.14.0 (#2499)
+477740fc | author 2026-05-04T18:29:21+10:00 | commit 2026-05-04T18:29:21+10:00 | Refactor source range storage (#2498)
+9c5fbf70 | author 2026-04-30T10:42:00+10:00 | commit 2026-04-30T10:42:00+10:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.25.4 to 0.25.6 (#2496)
+f190e2a1 | author 2026-04-30T10:41:35+10:00 | commit 2026-04-30T10:41:35+10:00 | Bump github/codeql-action from 4.35.1 to 4.35.2 (#2497)
+ab88c1b8 | author 2026-04-25T16:40:38+10:00 | commit 2026-04-25T16:40:38+10:00 | Changes update for cleanup
+d4638c83 | author 2026-04-25T16:32:51+10:00 | commit 2026-04-25T16:32:51+10:00 | Add a struct for the progress callback state
+7c58902d | author 2026-04-25T16:23:49+10:00 | commit 2026-04-25T16:23:49+10:00 | Clean up unchecked warnings
+d87cddba | author 2026-04-25T16:05:23+10:00 | commit 2026-04-25T16:05:23+10:00 | Suppress expected deprecation warnings
+92937660 | author 2026-04-25T15:50:27+10:00 | commit 2026-04-25T15:50:27+10:00 | Fix bufferUp -> readFully
+2ce27ac0 | author 2026-04-25T15:42:21+10:00 | commit 2026-04-25T15:42:21+10:00 | Fix argument provider deprecation
+a562e538 | author 2026-04-25T15:34:17+10:00 | commit 2026-04-25T15:34:17+10:00 | Get the Java 11+ code into `mvn compile` phase
+48484328 | author 2026-04-25T15:14:54+10:00 | commit 2026-04-25T15:14:54+10:00 | Set up a long-running IT test profile
+c1d1945a | author 2026-04-25T10:44:47+10:00 | commit 2026-04-25T10:44:47+10:00 | Clean up old test case
+653e2eb4 | author 2026-04-25T09:51:28+10:00 | commit 2026-04-25T09:51:28+10:00 | Next version will be 1.23.1
+d7dc8dea | author 2026-04-25T09:50:02+10:00 | commit 2026-04-25T09:50:02+10:00 | Break up compilation order
+bea8b6ca | author 2026-04-20T16:31:19+10:00 | commit 2026-04-20T16:31:19+10:00 | Set release date
+b965b1e7 | author 2026-04-20T16:24:51+10:00 | commit 2026-04-20T16:24:51+10:00 | [maven-release-plugin] prepare for next development iteration
+ac28afe6 | author 2026-04-20T16:24:46+10:00 | commit 2026-04-20T16:24:46+10:00 | [maven-release-plugin] prepare release jsoup-1.22.2
+52f2cd3e | author 2026-04-20T16:00:49+10:00 | commit 2026-04-20T16:00:49+10:00 | Improve entity example in changelog
+cf6ffe08 | author 2026-04-20T15:49:16+10:00 | commit 2026-04-20T15:49:16+10:00 | Add Tag#TextBoundary option; bring TagSet to spec (#2493)
+2be739c1 | author 2026-04-19T14:47:13+10:00 | commit 2026-04-19T14:47:13+10:00 | Bump github/codeql-action from 4 to 4.35.1 (#2492)
+45de7cbc | author 2026-04-19T14:35:27+10:00 | commit 2026-04-19T14:35:27+10:00 | Migrate integration test server from Jetty to Netty (#2491)
+1df14edb | author 2026-04-18T12:41:34+10:00 | commit 2026-04-18T12:56:39+10:00 | Preserve XML doctype internal subset
+06fa52d1 | author 2026-04-17T15:09:12+10:00 | commit 2026-04-17T15:09:12+10:00 | Adding Contribution Guide
+d4a89418 | author 2026-04-05T14:17:34+10:00 | commit 2026-04-05T14:17:34+10:00 | Simplify the test; doesn't need the buffer
+823709f5 | author 2026-04-05T12:55:49+10:00 | commit 2026-04-05T12:55:49+10:00 | Don't reuse a fully read sniffed doc for StreamParser
+e1b0df5f | author 2026-03-24T12:01:58+11:00 | commit 2026-03-24T12:01:58+11:00 | NodeFilter javadoc tweak
+8859573d | author 2026-03-16T23:22:24+00:00 | commit 2026-03-24T10:48:28+11:00 | Bump org.apache.maven.plugins:maven-resources-plugin from 3.4.0 to 3.5.0
+8951f55c | author 2026-03-10T11:39:41+11:00 | commit 2026-03-10T11:39:41+11:00 | Bump actions/upload-artifact from 6 to 7 (#2477)
+bb067f1d | author 2026-03-09T10:40:02+11:00 | commit 2026-03-09T10:40:02+11:00 | Add changelog note for Cleaner thread-safety docs
+38bb6f09 | author 2026-03-08T14:52:33+11:00 | commit 2026-03-08T15:23:32+11:00 | Fallback SOCKS proxies to HttpURLConnection
+c1d08123 | author 2026-03-08T13:07:46+11:00 | commit 2026-03-08T13:07:46+11:00 | Update CHANGES.md for NodeTraversor fixes
+7c32b7e1 | author 2026-03-08T12:54:21+11:00 | commit 2026-03-08T12:54:21+11:00 | Canonicalize enforced attrs in Cleaner
+e640ca8a | author 2026-03-08T12:30:10+11:00 | commit 2026-03-08T12:30:10+11:00 | Changelog format tweak
+03f9ed13 | author 2026-03-08T12:16:44+11:00 | commit 2026-03-08T12:16:44+11:00 | Make isSafeAttribute side effect free
+be7ca538 | author 2026-03-06T19:37:09+11:00 | commit 2026-03-06T19:37:09+11:00 | Document Cleaner and Safelist thread safety
+99bbdee2 | author 2026-03-06T19:07:34+11:00 | commit 2026-03-06T19:07:34+11:00 | Bump org.apache.maven.plugins:maven-failsafe-plugin from 3.5.4 to 3.5.5 (#2470)
+6a03db83 | author 2026-03-06T19:06:13+11:00 | commit 2026-03-06T19:06:13+11:00 | Bump org.apache.maven.plugins:maven-surefire-plugin from 3.5.4 to 3.5.5 (#2471)
+49e58c20 | author 2026-03-06T19:03:51+11:00 | commit 2026-03-06T19:03:57+11:00 | Catch spurious `available()` throws
+b77e51ba | author 2026-03-06T18:13:36+11:00 | commit 2026-03-06T18:13:36+11:00 | Bump org.junit.jupiter:junit-jupiter from 5.14.2 to 5.14.3 (#2469)
+75a09696 | author 2026-03-06T17:11:30+11:00 | commit 2026-03-06T17:11:30+11:00 | Yes it's 2026 now
+a96388d2 | author 2026-03-06T17:06:37+11:00 | commit 2026-03-06T17:06:37+11:00 | Cover more NodeTraversor mutation cases and tighten recovery
+b6fabf85 | author 2026-03-06T14:30:09+11:00 | commit 2026-03-06T14:30:09+11:00 | Refactor NodeTraversor.traverse to have a clearer state machine impl
+f727535b | author 2026-02-10T14:58:17+11:00 | commit 2026-02-10T14:58:17+11:00 | Bump org.apache.maven.plugins:maven-compiler-plugin from 3.14.1 to 3.15.0 (#2467)
+1f6f77da | author 2026-02-03T16:07:10+11:00 | commit 2026-02-03T16:07:10+11:00 | Bump org.codehaus.mojo:animal-sniffer-maven-plugin from 1.26 to 1.27 (#2465)
+d61fcfbf | author 2026-01-27T14:22:47+11:00 | commit 2026-01-27T14:22:47+11:00 | Bump org.junit.jupiter:junit-jupiter from 5.14.1 to 5.14.2 (#2464)
+85174587 | author 2026-01-27T14:22:32+11:00 | commit 2026-01-27T14:22:32+11:00 | Bump org.sonatype.central:central-publishing-maven-plugin from 0.9.0 to 0.10.0 (#2463)
+945c5fa0 | author 2026-01-16T11:17:05+11:00 | commit 2026-01-16T11:17:05+11:00 | ProGuard rule to ignore the optional `re2j` dependency when not present
+7f45dbb7 | author 2026-01-16T10:02:39+11:00 | commit 2026-01-16T10:02:39+11:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.25.0 to 0.25.4 (#2460)
+62bec318 | author 2026-01-01T14:35:10+11:00 | commit 2026-01-01T14:35:10+11:00 | Typo fix
+e1a35141 | author 2026-01-01T13:40:22+11:00 | commit 2026-01-01T13:40:22+11:00 | [maven-release-plugin] prepare for next development iteration
+8dd66feb | author 2026-01-01T13:40:19+11:00 | commit 2026-01-01T13:40:19+11:00 | [maven-release-plugin] prepare release jsoup-1.22.1
+d924385d | author 2026-01-01T13:35:07+11:00 | commit 2026-01-01T13:35:25+11:00 | Changelog prep for v1.22.1
+0f3100c7 | author 2026-01-01T13:09:51+11:00 | commit 2026-01-01T13:09:51+11:00 | Bump actions/upload-artifact from 5 to 6 (#2457)
+cf6ac209 | author 2025-12-23T10:32:33+11:00 | commit 2025-12-23T10:32:33+11:00 | Bump org.apache.maven.plugins:maven-release-plugin from 3.3.0 to 3.3.1 (#2455)
+6bef9383 | author 2025-12-21T14:58:58+11:00 | commit 2025-12-21T14:59:53+11:00 | Fix parsing of SVG foreignObject in paragraphs
+9b1c0fc9 | author 2025-12-21T14:29:06+11:00 | commit 2025-12-21T14:29:06+11:00 | Bump org.apache.maven.plugins:maven-release-plugin from 3.2.0 to 3.3.0 (#2450)
+1415e64f | author 2025-12-21T14:28:48+11:00 | commit 2025-12-21T14:28:48+11:00 | Bump actions/checkout from 5 to 6 (#2451)
+0e99fd9b | author 2025-12-21T14:26:02+11:00 | commit 2025-12-21T14:26:02+11:00 | Isolate TagSet copies to prevent shared mutation (#2453)
+90019cb8 | author 2025-12-14T22:52:00+11:00 | commit 2025-12-14T22:52:00+11:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.24.2 to 0.25.0 (#2447)
+93952695 | author 2025-12-13T16:29:09+11:00 | commit 2025-12-13T16:29:09+11:00 | Don't preemptively close
+bd92bcac | author 2025-12-13T15:39:09+11:00 | commit 2025-12-13T16:05:12+11:00 | Control the remaining cap correctly for reuse
+b5c774d5 | author 2025-12-09T01:10:06+00:00 | commit 2025-12-09T01:10:06+00:00 | Bump org.apache.maven.plugins:maven-source-plugin from 3.3.1 to 3.4.0 (#2446)
+ce551fd0 | author 2025-12-09T01:09:50+00:00 | commit 2025-12-09T01:09:50+00:00 | Bump org.apache.maven.plugins:maven-resources-plugin from 3.3.1 to 3.4.0 (#2445)
+abd96760 | author 2025-12-05T11:22:27+11:00 | commit 2025-12-05T11:22:27+11:00 | Mark deprecated methods as slated for removal in 1.24.1
+bbb56af6 | author 2025-12-02T09:47:40+11:00 | commit 2025-12-02T09:47:40+11:00 | Normalize the evaluator key prior to validation
+b236a85d | author 2025-12-01T20:29:07+11:00 | commit 2025-12-01T20:29:07+11:00 | Make `<br>` inline not block
+3ec4a5d9 | author 2025-11-22T12:51:29+11:00 | commit 2025-11-22T12:51:29+11:00 | Introduce a cooldown on new versions
+6d24910a | author 2025-11-20T10:59:22+11:00 | commit 2025-11-20T10:59:22+11:00 | Document last-child selector limitations in StreamParser
+5340d4b7 | author 2025-11-18T19:25:17+11:00 | commit 2025-11-18T19:25:17+11:00 | Bump org.apache.maven.plugins:maven-jar-plugin from 3.4.2 to 3.5.0 (#2434)
+db7a072f | author 2025-11-14T11:28:20+11:00 | commit 2025-11-14T11:28:20+11:00 | Re2j complexity exception check
+b3bf673c | author 2025-11-14T10:58:01+11:00 | commit 2025-11-14T10:58:01+11:00 | Throw parse ex on invalid quoted selector
+9d3f82c2 | author 2025-11-14T10:49:59+11:00 | commit 2025-11-14T10:49:59+11:00 | Throw parse exception for `abs:` (no attribute key)
+408a2357 | author 2025-11-13T16:29:59+11:00 | commit 2025-11-13T16:29:59+11:00 | Simplified test loop
+ac4edeb4 | author 2025-11-13T16:25:41+11:00 | commit 2025-11-13T16:25:41+11:00 | Bump org.junit.jupiter:junit-jupiter from 5.14.0 to 5.14.1 (#2428)
+d71b0a74 | author 2025-11-13T16:23:19+11:00 | commit 2025-11-13T16:23:19+11:00 | Bump org.apache.maven.plugins:maven-release-plugin from 3.1.1 to 3.2.0 (#2431)
+674d184d | author 2025-11-13T16:23:04+11:00 | commit 2025-11-13T16:23:04+11:00 | Bump actions/upload-artifact from 4 to 5 (#2424)
+2cc74b6f | author 2025-11-13T14:22:22+09:00 | commit 2025-11-13T16:22:22+11:00 | Align maximum HTML depth handling with browsers (#2421)
+bcbac427 | author 2025-11-13T04:06:34+01:00 | commit 2025-11-13T14:06:34+11:00 | Fix #2422 - Cloned Parser does not reuse TagSet from original (#2423)
+cc90f726 | author 2025-11-13T13:27:11+11:00 | commit 2025-11-13T13:27:11+11:00 | Support parsing custom void tags
+f2128717 | author 2025-10-14T13:43:34+11:00 | commit 2025-10-14T13:43:34+11:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.24.1 to 0.24.2 (#2417)
+efdaba7c | author 2025-10-14T13:42:54+11:00 | commit 2025-10-14T13:42:54+11:00 | Bump github/codeql-action from 3 to 4 (#2419)
+d9c3b1de | author 2025-10-14T13:42:08+11:00 | commit 2025-10-14T13:42:08+11:00 | Bump org.codehaus.mojo:animal-sniffer-maven-plugin from 1.24 to 1.26 (#2418)
+3cc6dd0e | author 2025-10-08T19:29:40+11:00 | commit 2025-10-08T19:29:40+11:00 | Bind TLS test server to Localhost
+1a8fba6c | author 2025-10-07T14:26:17+11:00 | commit 2025-10-07T14:26:17+11:00 | Bump org.junit.jupiter:junit-jupiter from 5.13.4 to 5.14.0 (#2415)
+9844d209 | author 2025-10-07T14:09:28+11:00 | commit 2025-10-07T14:09:28+11:00 | Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.23.1 to 0.24.1 (#2414)
+e738926e | author 2025-10-07T14:06:41+11:00 | commit 2025-10-07T14:06:41+11:00 | Ignore junit v6+, as they no longer support Java 8
+acafbcf3 | author 2025-10-02T18:14:15+10:00 | commit 2025-10-02T18:14:15+10:00 | Clear eval cache for `selectFirst` directly after execution
+eeae0ff3 | author 2025-10-02T12:23:53+10:00 | commit 2025-10-02T12:24:06+10:00 | Remove Java 21 from CI
+7017b6ef | author 2025-10-02T12:10:24+10:00 | commit 2025-10-02T12:10:24+10:00 | Bump org.sonatype.central:central-publishing-maven-plugin from 0.8.0 to 0.9.0 (#2410)
+836350e0 | author 2025-10-02T12:08:12+10:00 | commit 2025-10-02T12:08:12+10:00 | Migrate away from internal Functions class (#2412)
+ff69df4c | author 2025-10-02T11:41:56+10:00 | commit 2025-10-02T11:41:56+10:00 | Reset evaluators immediately after use, not only on reuse
+e17d2a83 | author 2025-09-29T21:08:06+10:00 | commit 2025-09-29T21:08:06+10:00 | Added `Regex.usingRe2j()`
+05ac4d46 | author 2025-09-29T14:56:12+10:00 | commit 2025-09-29T14:56:12+10:00 | Undo smartquote
+f939ccf9 | author 2025-09-25T14:43:49+10:00 | commit 2025-09-25T14:43:49+10:00 | Added option to use re2j for CSS query regexes (#2407)
+c4bf5ba3 | author 2025-09-23T14:23:25+10:00 | commit 2025-09-23T14:23:25+10:00 | Fix IOOB on crafted fragment input
+62d042af | author 2025-09-23T01:18:55+00:00 | commit 2025-09-23T11:18:55+10:00 | Java 25 CI support (#2403)
+b29ba354 | author 2025-09-23T09:38:10+10:00 | commit 2025-09-23T09:38:10+10:00 | Bump org.apache.maven.plugins:maven-javadoc-plugin from 3.11.3 to 3.12.0 (#2404)
+bdb55f0e | author 2025-09-23T09:37:35+10:00 | commit 2025-09-23T09:37:35+10:00 | Bump org.apache.maven.plugins:maven-compiler-plugin from 3.14.0 to 3.14.1 (#2405)
+57338a3c | author 2025-09-16T12:19:11+10:00 | commit 2025-09-16T12:19:11+10:00 | Bump org.apache.maven.plugins:maven-surefire-plugin from 3.5.3 to 3.5.4 (#2400)
+2c290436 | author 2025-09-16T12:18:59+10:00 | commit 2025-09-16T12:18:59+10:00 | Bump com.google.code.gson:gson from 2.13.1 to 2.13.2 (#2399)
+0a21bdce | author 2025-09-16T12:18:35+10:00 | commit 2025-09-16T12:18:35+10:00 | Bump org.apache.maven.plugins:maven-failsafe-plugin from 3.5.3 to 3.5.4 (#2398)
+de2bfde1 | author 2025-09-15T14:31:18+10:00 | commit 2025-09-15T14:31:18+10:00 | Confirm current el is frameset before attempting to pop
+dedf6ab9 | author 2025-09-08T12:37:11+10:00 | commit 2025-09-08T12:37:11+10:00 | Normalize (remove or replace) nulls on body
+d1e31067 | author 2025-09-08T11:35:24+10:00 | commit 2025-09-08T11:35:24+10:00 | Dedupe changelog
+e8d5b979 | author 2025-09-08T11:26:48+10:00 | commit 2025-09-08T11:26:48+10:00 | Added an instance method `Parser#unsescape`, to enable error tracking (#2396)
+c42f4c37 | author 2025-08-29T16:50:58+10:00 | commit 2025-08-29T16:50:58+10:00 | Error vs throw if the insert after el was no longer on the stack
+5909b8f5 | author 2025-08-29T11:57:48+10:00 | commit 2025-08-29T11:57:48+10:00 | Reimplemented the StructuralEvaluator memo tests
+eb8410e4 | author 2025-08-29T09:23:05+10:00 | commit 2025-08-29T09:23:05+10:00 | Correct the fixed version of #2374
+3941022e | author 2025-08-28T10:36:37+09:00 | commit 2025-08-28T11:36:37+10:00 | Fix: Use system default ProxySelector in HttpClient #2388 (#2390)
+a62f7317 | author 2025-08-28T11:07:43+10:00 | commit 2025-08-28T11:07:43+10:00 | Bump actions/setup-java from 4 to 5 (#2389)
+582aaa0d | author 2025-08-28T11:05:29+10:00 | commit 2025-08-28T11:05:29+10:00 | Don't trim attribute value matchers
+6bdfd486 | author 2025-08-28T09:47:49+10:00 | commit 2025-08-28T09:47:49+10:00 | Tidy up
+e92e5060 | author 2025-08-28T06:18:54+10:00 | commit 2025-08-28T06:18:54+10:00 | Tidy up
+71b7ce59 | author 2025-08-28T06:10:16+10:00 | commit 2025-08-28T06:10:16+10:00 | Invalidate child element cache on node replacement
+d90a8190 | author 2025-08-25T09:42:48+10:00 | commit 2025-08-25T09:42:48+10:00 | [maven-release-plugin] prepare for next development iteration
+b02837b6 | author 2025-08-25T09:42:45+10:00 | commit 2025-08-25T09:42:45+10:00 | [maven-release-plugin] prepare release jsoup-1.21.2
+1f0c2070 | author 2025-08-25T09:40:25+10:00 | commit 2025-08-25T09:40:25+10:00 | v1.21.2 release date
+b0934637 | author 2025-08-25T09:39:20+10:00 | commit 2025-08-25T09:39:20+10:00 | Use central-publishing-maven-plugin
+615b9592 | author 2025-08-20T16:24:34+10:00 | commit 2025-08-20T16:24:34+10:00 | Updating sonatype deploy URLs
+69617205 | author 2025-08-20T05:59:12+10:00 | commit 2025-08-20T05:59:12+10:00 | Bump org.apache.maven.plugins:maven-javadoc-plugin from 3.11.2 to 3.11.3 (#2386)
+82864b24 | author 2025-08-20T05:56:54+10:00 | commit 2025-08-20T05:56:54+10:00 | Bump jetty.version from 9.4.57.v20241219 to 9.4.58.v20250814 (#2385)
+71f963ea | author 2025-08-16T11:35:36+10:00 | commit 2025-08-16T11:35:36+10:00 | Fix for HTML that breaks the select scope
+6b20f6e3 | author 2025-08-15T13:36:06+10:00 | commit 2025-08-15T13:38:44+10:00 | Removed effective recursion closing `</select>`
+eb2957a8 | author 2025-08-14T10:39:03+10:00 | commit 2025-08-14T10:39:03+10:00 | Bump actions/checkout from 4 to 5 (#2382)
+3a9a6c7c | author 2025-08-14T10:30:07+10:00 | commit 2025-08-14T10:31:28+10:00 | Fix ProxyTest in CI
+2e72020e | author 2025-07-29T18:51:03+10:00 | commit 2025-07-29T18:51:03+10:00 | Bump org.junit.jupiter:junit-jupiter from 5.13.3 to 5.13.4 (#2379)
+35a41811 | author 2025-07-26T12:49:41+10:00 | commit 2025-07-26T12:49:41+10:00 | Perf tweak: use childnodes directly vs requiring indexed siblings
+342e6a0d | author 2025-07-26T11:43:47+10:00 | commit 2025-07-26T11:43:47+10:00 | Fix a IOOB for mangled adoption
+976ec494 | author 2025-07-25T13:59:06+10:00 | commit 2025-07-25T13:59:06+10:00 | Keep unzipped
+cb8d6419 | author 2025-07-25T13:54:46+10:00 | commit 2025-07-25T13:54:46+10:00 | In adoption, don't remove body if adoptees malformed (#2377)
+2594e076 | author 2025-07-25T12:34:07+10:00 | commit 2025-07-25T12:34:07+10:00 | Data reader test

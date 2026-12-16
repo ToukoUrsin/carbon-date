@@ -1,0 +1,15 @@
+7110192 | author 2016-11-03T18:44:49+02:00 | commit 2016-11-03T18:44:49+02:00 | Add tests
+f3f7860 | author 2016-10-21T16:35:38+03:00 | commit 2016-10-21T16:35:38+03:00 | Tidy imports
+a43e45a | author 2016-09-01T17:30:27+03:00 | commit 2016-09-01T17:30:27+03:00 | Fix build
+ad0f610 | author 2016-08-30T17:27:32+03:00 | commit 2016-08-30T17:27:32+03:00 | Performance tweak
+674338d | author 2016-08-22T20:18:52+03:00 | commit 2016-08-22T20:18:52+03:00 | Clean up
+a049ab7 | author 2016-08-12T13:58:04+03:00 | commit 2016-08-12T13:58:04+03:00 | Improve error handling
+4753868 | author 2016-07-27T15:23:53+03:00 | commit 2016-07-27T15:23:53+03:00 | Refactor
+e250db7 | author 2016-07-25T21:58:26+03:00 | commit 2016-07-25T21:58:26+03:00 | Add core module
+5d3571d | author 2016-07-20T13:33:49+03:00 | commit 2016-07-20T13:33:49+03:00 | Support new option
+9cd4190 | author 2016-07-04T21:25:45+03:00 | commit 2016-07-04T21:25:45+03:00 | Bump version
+147bd48 | author 2016-06-29T19:04:36+03:00 | commit 2016-06-29T19:04:36+03:00 | Handle empty input
+c8bc0bf | author 2016-06-24T14:27:48+03:00 | commit 2016-06-24T14:27:48+03:00 | Fix typo
+fdb4003 | author 2016-04-15T21:54:19+03:00 | commit 2016-04-15T21:54:19+03:00 | Add examples
+70f01dd | author 2016-03-29T16:33:29+03:00 | commit 2016-03-29T16:33:29+03:00 | Fix edge case
+91cae70 | author 2016-03-10T15:19:19+02:00 | commit 2016-03-10T15:19:19+02:00 | Initial commit

@@ -39,6 +39,18 @@ out['note'] = 'A demo repository built for this page: a small Express app whose 
 json.dump(out, open(os.path.join(HERE, 'reports', 'example__backdated-portfolio.json'), 'w'))
 examples.append({'repo': 'example/backdated-portfolio', 'title': 'A backdated portfolio (synthetic)', 'note': '48 commits dated 2019 to 2021, packages installed in December 2026', 'synthetic': True})
 print('synthetic', out['summary']['level'], out['summary']['impossible'], flush=True)
+# --- a real public account named in a threat report
+o, n = 'GithubRealFan', 'ninja-trader-8'
+dd = os.path.join(W, n)
+sh('git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '--single-branch', 'https://github.com/%s/%s' % (o, n), dd)
+rep = analyze.analyze(dd, 1500, ref='HEAD')
+head = sh('git', 'rev-parse', 'HEAD', cwd=dd).strip()
+out = server.compact(o, n, head, rep)
+out['label'] = 'Named in a threat report'
+out['note'] = 'This GitHub account is listed in The Raven File report "DPRK IT workers unveiled" (28 Aug 2025, theravenfile.com) among suspected North Korean IT-worker accounts. Carbon Date only reads its public history.'
+json.dump(out, open(os.path.join(HERE, 'reports', server.key(o, n) + '.json'), 'w'))
+examples.insert(0, {'repo': o + '/' + n, 'title': 'A real account named in a threat report', 'note': 'GithubRealFan/ninja-trader-8: %d commits' % out['summary']['commits']})
+print('persona', out['summary']['level'], json.dumps(out['summary'].get('one_sitting')), flush=True)
 # --- real honest repositories
 for repo, title, note in [('typicode/json-server', 'typicode/json-server', 'A popular real project: consistent'), ('remy/nodemon', 'remy/nodemon', 'A real project with old rebased commits: consistent')]:
     o, n = repo.split('/')

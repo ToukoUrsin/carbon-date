@@ -1,0 +1,300 @@
+890f3c97 | author 2026-08-13T06:46:50+02:00 | commit 2026-08-13T06:46:50+02:00 | Add note about Java serialization (#1796)
+300468b1 | author 2026-04-25T13:30:35+02:00 | commit 2026-04-25T11:30:35+00:00 | Fix GitHub Actions build (#1790)
+ec49fe36 | author 2026-04-25T13:16:24+02:00 | commit 2026-04-25T13:16:24+02:00 | Remove outdated site reference
+71c33ce5 | author 2025-11-26T14:17:18+01:00 | commit 2025-11-26T14:17:18+01:00 | Point to junit.org directly
+84a9c469 | author 2025-06-24T10:46:49+02:00 | commit 2025-06-24T10:46:49+02:00 | Link to junit-framework repository
+0b8a67cf | author 2025-05-30T11:44:31+02:00 | commit 2025-05-30T11:44:31+02:00 | Document that JUnit 4 is in maintenance mode (#1786)
+1c0132d2 | author 2025-04-17T16:17:51+02:00 | commit 2025-04-17T16:19:17+02:00 | Update setup-java action
+72382db9 | author 2025-04-17T16:14:16+02:00 | commit 2025-04-17T16:19:17+02:00 | Migrate to Maven Central Publisher Portal
+ed47b7f4 | author 2024-05-06T12:31:17+02:00 | commit 2024-05-06T14:45:53+02:00 | Disable test on JDK 16 and later
+38a638b6 | author 2023-11-06T18:09:01+01:00 | commit 2024-05-06T14:45:53+02:00 | Replace JDK 18 with 21
+8003264f | author 2024-05-06T12:29:15+02:00 | commit 2024-05-06T12:29:15+02:00 | Upgrade Maven to 3.9.6 (#1774)
+be2f711e | author 2024-04-02T15:45:47-04:00 | commit 2024-05-06T12:19:41+02:00 | Fix build for Java 20 and above
+28fa2cae | author 2024-02-22T12:46:20-08:00 | commit 2024-02-22T12:46:20-08:00 | Merge pull request #1771 from cpovirk/primcon
+62e16b44 | author 2024-02-21T11:20:27-05:00 | commit 2024-02-21T11:20:27-05:00 | Migrate off constructors of boxed primitive types.
+16228f3c | author 2022-12-08T20:36:17+02:00 | commit 2023-05-01T16:25:25+02:00 | build: harden main.yml permissions
+e50487c9 | author 2023-02-06T19:44:22-08:00 | commit 2023-02-06T19:44:22-08:00 | Merge pull request #1757 from kcooney/eclipse-maven
+933814ef | author 2023-01-22T11:00:16-08:00 | commit 2023-01-22T11:00:46-08:00 | Recommend generating Eclipse project files with Maven
+354b7277 | author 2023-01-14T10:20:16-08:00 | commit 2023-01-14T10:20:16-08:00 | Merge pull request #1755 from kcooney/kcooney-email
+ab24d613 | author 2022-12-26T19:36:28-08:00 | commit 2022-12-27T09:48:34-08:00 | Update email address for kcooney in pom.xml
+b6d496aa | author 2022-12-10T11:47:28-08:00 | commit 2022-12-10T11:47:28-08:00 | Merge pull request #1753 from kluever/patch-3
+5652a869 | author 2022-11-29T11:10:35-05:00 | commit 2022-11-29T11:10:35-05:00 | Update WithParameterSupplier.java
+2a46ff3d | author 2022-11-23T14:10:05-08:00 | commit 2022-11-23T14:10:05-08:00 | Merge pull request #1749 from cpovirk/noforeach
+5cc2cdc9 | author 2022-11-21T12:30:46-08:00 | commit 2022-11-21T12:30:46-08:00 | Merge pull request #1719 from kluever/patch-2
+d5db99dc | author 2022-11-17T14:08:34-08:00 | commit 2022-11-17T14:08:34-08:00 | Merge pull request #1740 from junit-team/marc/1739-fix-compile-error-on-jdk-18
+86b979e1 | author 2022-11-14T10:15:36-05:00 | commit 2022-11-14T10:15:36-05:00 | Update AssertTest.java
+65684f6b | author 2022-10-10T16:22:16-04:00 | commit 2022-10-10T16:22:16-04:00 | Add a comment.
+e767bccc | author 2022-10-04T17:11:03-04:00 | commit 2022-10-04T17:11:03-04:00 | Use an indexed for loop to avoid defining an unused variable.
+d1f95df7 | author 2022-05-15T15:00:32+02:00 | commit 2022-05-15T15:00:32+02:00 | Allow running single test class from Maven via -Dtest=
+6ba9c4dc | author 2022-05-15T15:00:10+02:00 | commit 2022-05-15T15:00:10+02:00 | Remove usage of deprecated-for-removal SecurityManager
+7d2a5dfa | author 2022-05-15T14:12:35+02:00 | commit 2022-05-15T14:12:35+02:00 | Add CO build for JDK 18
+0eb5ce72 | author 2022-05-15T14:00:03+02:00 | commit 2022-05-15T14:09:29+02:00 | Fix compile error on JDK 18 and later
+80838a50 | author 2022-05-15T14:09:12+02:00 | commit 2022-05-15T14:09:18+02:00 | Revert "Update Maven to 3.8.5"
+a30434e9 | author 2022-05-15T14:04:13+02:00 | commit 2022-05-15T14:04:13+02:00 | Use Maven wrapper compatible with JDK 6
+543f60a9 | author 2022-05-15T13:59:13+02:00 | commit 2022-05-15T13:59:13+02:00 | Update Maven to 3.8.5
+cc7c5005 | author 2022-01-03T07:14:38-08:00 | commit 2022-01-03T07:14:38-08:00 | Merge pull request #1732 from cpoerschke/main-reduce-warnings-multi-commit
+43df829a | author 2021-12-31T09:23:05+00:00 | commit 2021-12-31T09:23:05+00:00 | code review feedback: reduce scope of the 'unchecked cast' warning fix a.k.a. @SuppressWarnings('unchecked')
+45be4aed | author 2021-12-30T08:50:42+00:00 | commit 2021-12-30T08:50:42+00:00 | fix JavaDoc warnings [unchecked cast]
+099d5881 | author 2021-12-30T08:48:43+00:00 | commit 2021-12-30T08:49:08+00:00 | fix JavaDoc warnings [no description for @param]
+cda74541 | author 2021-12-30T08:47:19+00:00 | commit 2021-12-30T08:47:46+00:00 | fix JavaDoc warnings [no description for @throws]
+0391e458 | author 2021-12-30T08:44:54+00:00 | commit 2021-12-30T08:44:54+00:00 | remove usages of deprecated org.junit.Assert.assertThat()
+ec20483b | author 2021-10-06T13:21:38-04:00 | commit 2021-10-06T13:21:38-04:00 | Fix "ReturnValueIgnored" errors flagged by error-prone
+7167b23b | author 2021-10-06T13:30:52+02:00 | commit 2021-10-06T13:30:52+02:00 | Use Java 8 for publishing snapshots
+3f7fc0cf | author 2021-10-06T13:25:28+02:00 | commit 2021-10-06T13:25:28+02:00 | Update build matrix to use GA version of JDK 17
+e6a4deda | author 2021-09-25T02:32:12+02:00 | commit 2021-10-06T08:34:34+02:00 | Fix dead link to the Ant task in faq.fml
+f3ffe841 | author 2021-09-13T13:55:14+02:00 | commit 2021-09-13T14:12:54+02:00 | Test against JDK 16
+b164fa21 | author 2021-09-13T13:54:52+02:00 | commit 2021-09-13T14:12:54+02:00 | Use setup-java's Maven cache and use Temurin JDK distribution
+01d4604a | author 2021-06-11T14:37:48+02:00 | commit 2021-06-11T14:37:48+02:00 | Add security policy
+9ad61c6b | author 2021-02-13T17:55:33+01:00 | commit 2021-02-13T17:55:33+01:00 | Change version to 4.13.3-SNAPSHOT
+8b2ff143 | author 2021-02-13T17:54:10+01:00 | commit 2021-02-13T17:54:10+01:00 | Link to 4.13.2 release notes
+384d8049 | author 2021-02-13T17:30:56+01:00 | commit 2021-02-13T17:30:56+01:00 | [maven-release-plugin] prepare for next development iteration
+05fe2a64 | author 2021-02-13T17:30:49+01:00 | commit 2021-02-13T17:30:49+01:00 | [maven-release-plugin] prepare release r4.13.2
+ff57344f | author 2021-02-13T14:48:19+01:00 | commit 2021-02-13T15:00:46+01:00 | Add build for JDK 17-ea
+02aaa01b | author 2021-01-20T07:54:36+01:00 | commit 2021-02-03T23:26:51+01:00 | Improve check that thread is stopped
+e9a75f4b | author 2021-01-20T07:22:19+01:00 | commit 2021-01-20T07:22:19+01:00 | Merge test for exception type and message
+d27ad525 | author 2021-01-20T07:12:53+01:00 | commit 2021-01-20T07:12:53+01:00 | Rename DelegateStatement to DelegatingStatement
+b83dc2e8 | author 2021-01-17T20:42:40+01:00 | commit 2021-01-20T07:09:23+01:00 | Better name for test that stops statement
+527f3a3d | author 2021-01-17T20:22:23+01:00 | commit 2021-01-20T07:09:23+01:00 | Replace InfiniteLoop with RunForASecond
+2db63942 | author 2021-01-02T16:54:40+01:00 | commit 2021-01-20T07:09:23+01:00 | Tidy up FailOnTimeoutTest
+64634e1c | author 2021-01-16T19:24:40-08:00 | commit 2021-01-17T13:14:04+01:00 | Update 4.13.2 release notes to document pull 1654
+f8ee4123 | author 2021-01-11T06:26:40+01:00 | commit 2021-01-10T21:26:40-08:00 | Fix serialization of AssumptionViolatedException (#1654)
+de77f666 | author 2021-01-09T20:14:02-08:00 | commit 2021-01-09T20:14:02-08:00 | Only create ThreadGroups if FailOnTimeout.lookForStuckThread is true. (#1691)
+877750a0 | author 2018-10-23T07:59:45+02:00 | commit 2021-01-04T23:25:55+01:00 | Extract sample test classes from StackTracesTest
+ba3799fa | author 2019-11-27T15:38:58+01:00 | commit 2021-01-04T23:02:30+01:00 | Reordering the modifiers to comply with the JLS:
+318e5a78 | author 2019-11-27T15:16:45+01:00 | commit 2021-01-04T23:01:53+01:00 | Clean up imports
+8d9690a8 | author 2019-11-27T15:13:42+01:00 | commit 2021-01-04T22:53:13+01:00 | Remove commented out code
+cfec8c7d | author 2021-01-04T13:35:35-08:00 | commit 2021-01-04T13:35:35-08:00 | Initial release notes for 4.13.2 (#1692)
+12547959 | author 2021-01-02T14:09:07-08:00 | commit 2021-01-02T14:09:07-08:00 | Mark ThreadGroups created by FailOnTimeout as daemon groups (#1687)
+8b39600f | author 2021-01-02T17:41:12+01:00 | commit 2021-01-02T17:41:12+01:00 | Update POM to reflect changed CI system
+2bca0a42 | author 2021-01-02T15:51:52+01:00 | commit 2021-01-02T17:35:58+01:00 | Delete Travis config and badge
+b4f26d24 | author 2021-01-02T15:09:55+01:00 | commit 2021-01-02T17:35:58+01:00 | Add GH Actions workflow
+66083734 | author 2021-01-02T15:41:57+01:00 | commit 2021-01-02T17:35:58+01:00 | Fix build for Java 12 and above
+116c1e7e | author 2021-01-02T14:53:45+01:00 | commit 2021-01-02T14:53:45+01:00 | Fix tests for floating point assertions (#1673)
+7852b90c | author 2020-10-11T17:41:24+02:00 | commit 2020-10-11T17:41:24+02:00 | Document security fix in release notes
+c40e88d2 | author 2020-10-11T17:32:06+02:00 | commit 2020-10-11T17:32:06+02:00 | Update Version.java
+db02762d | author 2020-10-11T17:18:57+02:00 | commit 2020-10-11T17:18:57+02:00 | [maven-release-plugin] prepare for next development iteration
+1b683f4e | author 2020-10-11T17:18:49+02:00 | commit 2020-10-11T17:18:49+02:00 | [maven-release-plugin] prepare release r4.13.1
+ce6ce3aa | author 2020-10-11T17:14:28+02:00 | commit 2020-10-11T17:14:28+02:00 | Draft 4.13.1 release notes
+c29dd823 | author 2020-10-11T17:05:06+02:00 | commit 2020-10-11T17:05:06+02:00 | Change version to 4.13.1-SNAPSHOT
+1d174861 | author 2020-01-01T18:05:50+01:00 | commit 2020-10-11T17:01:22+02:00 | Add a link to assertThrows in exception testing
+543905df | author 2020-01-01T17:26:59+01:00 | commit 2020-10-11T17:01:22+02:00 | Use separate line for annotation in Javadoc
+510e906b | author 2020-01-01T17:25:51+01:00 | commit 2020-10-11T17:01:22+02:00 | Add sub headlines to class Javadoc
+610155b8 | author 2020-10-11T16:56:21+02:00 | commit 2020-10-11T16:56:21+02:00 | Merge pull request from GHSA-269g-pwp5-87pp
+b6cfd1e3 | author 2020-09-07T02:53:35+09:00 | commit 2020-09-06T19:53:35+02:00 | Explicitly wrap float parameter for consistency (#1671)
+a5d205c7 | author 2020-09-06T18:51:58+01:00 | commit 2020-09-06T19:51:58+02:00 | Fix GitHub link in FAQ (#1672)
+3a5c6b4d | author 2020-08-02T23:54:18+05:30 | commit 2020-08-02T11:24:18-07:00 | Deprecated since jdk9 replacing constructor instance of Double and Float (#1660)
+714019f4 | author 2020-08-02T11:23:20-07:00 | commit 2020-08-02T11:23:20-07:00 | Merge pull request #1669 from pholser/issues/1668/make-framework-field-ctor-public
+5be301c6 | author 2020-07-20T09:45:28-05:00 | commit 2020-07-22T08:14:30-05:00 | Make FrameworkField ctor public. Fixes #1668
+c53a2773 | author 2020-07-20T09:42:31-05:00 | commit 2020-07-20T09:42:31-05:00 | Bump to 4.14-SNAPSHOT
+bef3bcaa | author 2020-06-21T19:10:39+02:00 | commit 2020-06-21T19:10:39+02:00 | Replace "master" with "main"
+50a285d3 | author 2020-04-10T13:40:42+02:00 | commit 2020-04-10T13:40:42+02:00 | Link to KEYS file in junit4 repo
+8c0df64f | author 2020-04-10T13:39:57+02:00 | commit 2020-04-10T13:39:57+02:00 | Add signing key
+4bbee02d | author 2020-04-10T13:38:43+02:00 | commit 2020-04-10T13:38:43+02:00 | Document signing key
+435d41f0 | author 2020-02-07T21:35:25+01:00 | commit 2020-02-19T11:13:01+01:00 | Use Google's Maven Central mirror
+95af9761 | author 2020-01-27T08:50:22+01:00 | commit 2020-01-27T08:50:22+01:00 | Add "Deprecate Assert#assertThat"
+2df7e088 | author 2020-01-01T16:56:21+01:00 | commit 2020-01-01T16:56:21+01:00 | Migrate release notes for 4.13 from wiki
+6f6f6c12 | author 2020-01-01T16:44:03+01:00 | commit 2020-01-01T16:44:03+01:00 | [maven-release-plugin] prepare for next development iteration
+038f7518 | author 2020-01-01T16:43:55+01:00 | commit 2020-01-01T16:43:55+01:00 | [maven-release-plugin] prepare release r4.13
+8fd0197c | author 2019-12-01T11:01:20+01:00 | commit 2019-12-01T11:01:20+01:00 | [maven-release-plugin] prepare for next development iteration
+c0bdd7d4 | author 2019-12-01T11:01:12+01:00 | commit 2019-12-01T11:01:12+01:00 | [maven-release-plugin] prepare release r4.13-rc-2
+ea2e2293 | author 2019-12-01T10:53:19+01:00 | commit 2019-12-01T10:53:19+01:00 | [maven-release-plugin] prepare for next development iteration
+0a5a2f81 | author 2019-12-01T10:53:11+01:00 | commit 2019-12-01T10:53:11+01:00 | [maven-release-plugin] prepare release r4.13-rc-2
+b51fa17f | author 2019-11-21T13:50:25-05:00 | commit 2019-11-27T20:46:16+01:00 | Ensure classes annotated with @OrderWith do not have @FixMethodOrder.
+7c2f12c9 | author 2019-11-21T13:49:00-05:00 | commit 2019-11-27T20:46:16+01:00 | Never reorder classes annotated with @FixMethodOrder
+6c5de817 | author 2019-11-02T14:05:11+01:00 | commit 2019-11-02T14:05:11+01:00 | Remove reference to obsolete mailing list
+6c7cb4b2 | author 2019-11-02T14:04:40+01:00 | commit 2019-11-02T14:04:40+01:00 | Delete outdated docs
+fc3938ac | author 2019-10-26T14:16:11+02:00 | commit 2019-10-26T14:16:11+02:00 | [maven-release-plugin] prepare for next development iteration
+17d340a7 | author 2019-10-26T14:16:03+02:00 | commit 2019-10-26T14:16:03+02:00 | [maven-release-plugin] prepare release r4.13-rc-1
+0f3f825b | author 2019-10-26T14:09:05+02:00 | commit 2019-10-26T14:09:05+02:00 | [maven-release-plugin] prepare for next development iteration
+eac719aa | author 2019-10-26T14:08:57+02:00 | commit 2019-10-26T14:08:57+02:00 | [maven-release-plugin] prepare release r4.13-rc-1
+58b3ab6c | author 2019-10-26T14:05:11+02:00 | commit 2019-10-26T14:05:11+02:00 | [maven-release-plugin] prepare for next development iteration
+f6961b9e | author 2019-10-26T14:05:04+02:00 | commit 2019-10-26T14:05:04+02:00 | [maven-release-plugin] prepare release r4.13-rc-1
+ec52ffa1 | author 2019-10-26T14:01:48+02:00 | commit 2019-10-26T14:01:48+02:00 | [maven-release-plugin] prepare for next development iteration
+30d55e18 | author 2019-10-26T14:01:41+02:00 | commit 2019-10-26T14:01:41+02:00 | [maven-release-plugin] prepare release r4.13-rc-1
+6a821fff | author 2019-10-26T13:56:45+02:00 | commit 2019-10-26T13:56:45+02:00 | Revert "[maven-release-plugin] prepare release r4.13-rc-1"
+720ee195 | author 2019-10-26T13:54:17+02:00 | commit 2019-10-26T13:54:17+02:00 | [maven-release-plugin] prepare release r4.13-rc-1
+ffbe5dbf | author 2019-10-26T13:50:19+02:00 | commit 2019-10-26T13:50:19+02:00 | [maven-release-plugin] prepare for next development iteration
+1d7e041d | author 2019-10-26T13:50:11+02:00 | commit 2019-10-26T13:50:11+02:00 | [maven-release-plugin] prepare release r4.13-rc-1
+f7002b51 | author 2019-10-18T20:42:04+02:00 | commit 2019-10-21T21:02:23+02:00 | Only deprecate ExpectedException.none()
+7065f378 | author 2019-10-18T20:47:07+02:00 | commit 2019-10-18T20:47:07+02:00 | Make @ValidateWith only applicable to annotation types (#1612)
+f727ecfd | author 2019-10-18T20:35:47+02:00 | commit 2019-10-18T20:35:47+02:00 | Ignore test for read-only temp folder on Windows (#1632)
+34cfd132 | author 2019-09-27T01:26:29+02:00 | commit 2019-10-13T20:24:08+02:00 | Don't use Assert#assertThat in our tests
+467c3f8e | author 2019-09-26T22:24:47+02:00 | commit 2019-10-13T20:24:00+02:00 | Deprecate Assert#assertThat
+1ba4b2b4 | author 2019-09-26T21:19:25+02:00 | commit 2019-10-13T20:18:09+02:00 | Revert "Deprecate APIs that use Hamcrest classes."
+dd6def82 | author 2019-09-27T00:50:23+02:00 | commit 2019-09-27T21:00:14+02:00 | Run tests on Ubuntu Trusty
+8c9e81da | author 2019-06-04T02:46:46+02:00 | commit 2019-06-20T23:17:52-07:00 | Rewrite Javadoc of RuleChain
+0fe662d1 | author 2019-06-20T19:52:29+02:00 | commit 2019-06-20T20:07:01+02:00 | Add test for failure message of assumeTrue/assumeFalse
+a5de8a09 | author 2019-06-20T17:02:35+03:00 | commit 2019-06-20T20:07:01+02:00 | Changed the assumeFalse method following this suggestion: https://github.com/junit-team/junit4/issues/1616
+fd27d362 | author 2019-05-05T14:50:29+02:00 | commit 2019-05-05T14:50:29+02:00 | [maven-release-plugin] prepare for next development iteration
+fc3813fb | author 2019-05-05T14:50:21+02:00 | commit 2019-05-05T14:50:21+02:00 | [maven-release-plugin] prepare release r4.13-beta-3
+d9861ecd | author 2019-04-13T14:44:15+02:00 | commit 2019-04-14T00:49:14+02:00 | Restore that fields shadow fields from super class
+29f930ac | author 2019-04-05T17:48:50+01:00 | commit 2019-04-06T17:12:57+02:00 | make junit4 path consistent with clone
+8a367c1b | author 2019-04-03T17:20:00+02:00 | commit 2019-04-04T11:22:28+02:00 | Revert "ExternalResource: declare after() to throw Throwable (#1421)"
+552bb392 | author 2019-03-31T20:03:43-07:00 | commit 2019-03-31T20:03:43-07:00 | Fix typo in CONTRIBUTING.md ("JUnit4" -> "JUnit5")
+37610e67 | author 2019-01-06T02:22:10-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: unwieldy
+7c2ac2b0 | author 2019-01-06T02:21:54-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: unmodifiable
+a0f07dd2 | author 2019-01-06T02:21:10-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: synchronized
+4c418a43 | author 2019-01-06T02:19:39-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: parameterized
+3c613190 | author 2019-01-06T02:19:26-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: overriding
+b9a1291c | author 2019-01-06T02:18:51-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: methods
+68e45a19 | author 2019-01-06T02:17:34-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: implementation
+5339b242 | author 2019-01-06T02:17:15-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: hierarchy
+d24a4f9c | author 2019-01-06T02:17:22-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: hierarchies
+421f31a7 | author 2019-01-06T02:16:16-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: elements
+a27c8913 | author 2019-01-06T02:16:04-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: different
+0d295554 | author 2019-01-06T02:15:00-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: corresponding
+fd9882a4 | author 2019-01-06T02:14:49-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: constraints
+721b819b | author 2019-01-06T02:14:37-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: confidential
+a5e71079 | author 2019-01-06T02:14:14-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: builder
+2101dad6 | author 2019-01-06T02:12:55-05:00 | commit 2019-03-15T09:05:34+01:00 | spelling: assert
+039dbd17 | author 2019-01-06T02:00:21-05:00 | commit 2019-03-15T09:04:33+01:00 | style: remove space
+6d0fad48 | author 2019-03-14T07:06:32-07:00 | commit 2019-03-14T07:06:32-07:00 | Remove usages of FrameworkMember as a raw type. (#1596)
+c8250adc | author 2019-03-14T07:06:03-07:00 | commit 2019-03-14T07:06:03-07:00 | Annotate ExpectedException with @Deprecated. (#1597)
+cbb66140 | author 2019-03-10T20:17:50+01:00 | commit 2019-03-11T07:32:24+01:00 | Document order attribute of Rule and ClassRule
+1844d843 | author 2019-02-02T14:58:20+01:00 | commit 2019-02-02T14:58:20+01:00 | [maven-release-plugin] prepare for next development iteration
+69424956 | author 2019-02-02T14:58:11+01:00 | commit 2019-02-02T14:58:11+01:00 | [maven-release-plugin] prepare release r4.13-beta-2
+49f1c5da | author 2019-01-12T14:39:56+01:00 | commit 2019-01-20T11:08:17+01:00 | Polish ThreadsTest
+faa0e334 | author 2018-10-26T20:01:38+05:30 | commit 2019-01-20T11:08:17+01:00 | Clear thread interrupt status after each test
+9a288480 | author 2019-01-20T10:47:03+01:00 | commit 2019-01-20T10:47:03+01:00 | Fix site:site build on OpenJDK 11.0.2
+138d2780 | author 2019-01-19T23:28:04+01:00 | commit 2019-01-19T23:28:04+01:00 | Fix Javadoc generation on OpenJDK 11.0.2
+c3715204 | author 2018-12-17T09:30:40+01:00 | commit 2018-12-17T18:56:27+01:00 | Re-introduce openjdk6 build
+61c3a030 | author 2018-12-17T19:38:44+02:00 | commit 2018-12-17T09:38:44-08:00 | ParentRunner.classRules() returns modifiable List (#1578)
+9b34c4b6 | author 2018-12-12T10:03:00+01:00 | commit 2018-12-12T10:03:00+01:00 | Remove openjdk6 from Travis pipeline for now
+e22bd95a | author 2018-11-25T19:48:18+01:00 | commit 2018-11-25T19:48:18+01:00 | Change links to point directly to junit4/5 repos
+c16e9326 | author 2018-11-25T19:42:34+01:00 | commit 2018-11-25T19:42:34+01:00 | Delete unused source file for changes site report
+fc46c042 | author 2018-11-25T19:38:17+01:00 | commit 2018-11-25T19:38:17+01:00 | Add link to 4.13 release notes to website
+ab7c9615 | author 2018-11-25T18:59:56+01:00 | commit 2018-11-25T19:06:04+01:00 | Merge branch 'junit-lambda-website'
+3681aa37 | author 2018-11-25T14:10:40+01:00 | commit 2018-11-25T14:10:40+01:00 | [maven-release-plugin] prepare for next development iteration
+6e1d2e6e | author 2018-11-25T14:10:32+01:00 | commit 2018-11-25T14:10:32+01:00 | [maven-release-plugin] prepare release r4.13-beta-1
+d89a403e | author 2018-11-23T20:17:34+01:00 | commit 2018-11-25T13:41:28+01:00 | Set 'junit' as `Automatic-Module-Name`
+10a863ee | author 2018-10-26T22:23:36+02:00 | commit 2018-11-01T10:40:21+01:00 | Improve message if file exists instead of folder
+01d7ec2c | author 2018-10-26T22:14:17+02:00 | commit 2018-10-26T22:44:40+02:00 | Check that newFolder fails for read only parent
+67d424b2 | author 2018-10-11T16:10:53+02:00 | commit 2018-10-12T15:12:19+02:00 | Fixed small incorrect javadoc link
+4c6975f9 | author 2018-10-10T23:34:48+05:30 | commit 2018-10-10T14:04:48-04:00 | replace for with foreach (#1560)
+23157b75 | author 2018-10-02T20:58:41+02:00 | commit 2018-10-03T12:31:34+02:00 | Fix typo in test name
+6973fa1d | author 2018-10-02T21:38:22+02:00 | commit 2018-10-03T11:57:57+02:00 | Set visibility of method "tryDelete" to private
+dc988e24 | author 2018-10-02T21:33:05+02:00 | commit 2018-10-03T11:57:47+02:00 | Use standard TemporaryFolder for test
+814faffa | author 2018-10-02T22:07:45+02:00 | commit 2018-10-03T11:09:44+02:00 | Add description for pull request #876
+b8300f0d | author 2018-10-03T13:32:59+05:30 | commit 2018-10-03T10:02:59+02:00 | Simplify DisableOnDebug and ParentRunner
+ec3d88ed | author 2018-10-03T13:29:16+05:30 | commit 2018-10-03T09:59:16+02:00 | Close ObjectOutputStream in a finally clause
+568424ad | author 2018-10-02T03:01:08+02:00 | commit 2018-10-02T20:43:59+02:00 | Improve test for assumption in Parameters method
+5bb66d32 | author 2018-10-02T03:16:08+02:00 | commit 2018-10-02T09:22:36+02:00 | Add assumption support to Javadoc of Parameterized
+78029cd9 | author 2018-09-30T20:47:01+02:00 | commit 2018-09-30T21:29:05+02:00 | Publish from Travis
+02c32802 | author 2018-07-30T10:07:50-07:00 | commit 2018-07-30T10:07:50-07:00 | Add Ordering, Orderable and @OrderWith (#1130)
+64eb7302 | author 2018-07-15T14:22:57+02:00 | commit 2018-07-15T14:23:58+02:00 | Fix link to JUnit Toolbox
+0e2d999c | author 2018-06-24T11:21:18+02:00 | commit 2018-06-24T15:55:52+02:00 | Download dependencies with JDK 8
+63fd2771 | author 2018-06-20T01:34:23-03:00 | commit 2018-06-20T00:34:23-04:00 | ThreadGroup instance leaked when using Timeout rule (#1517)
+54b338c3 | author 2018-06-18T09:44:18-04:00 | commit 2018-06-18T09:44:18-04:00 | Simplify NoExitSecurityManager. (#1529)
+f5dda835 | author 2018-06-16T22:26:48-04:00 | commit 2018-06-16T22:26:48-04:00 | Merge pull request #1530 from kcooney/fix-test-assumeWithExpectedException
+eb75886b | author 2018-06-05T08:45:08-07:00 | commit 2018-06-09T16:22:17-07:00 | Add tests for serialization of Result.assumptionFailureCount.
+0038617a | author 2018-05-09T07:46:26+02:00 | commit 2018-05-22T19:21:51+02:00 | Use assertThrows
+5aa5f164 | author 2018-05-07T13:52:54+02:00 | commit 2018-05-16T08:51:25+02:00 | fix ListTest testRemoveElement by using Integer.valueOf
+cceaf19c | author 2018-04-29T09:01:34+02:00 | commit 2018-05-16T08:49:18+02:00 | ListTest: using assertFalse
+5785d9df | author 2018-05-05T18:01:34+02:00 | commit 2018-05-05T09:01:34-07:00 | Deprecate rule ExpectedException (#1519)
+00f2f763 | author 2018-04-06T23:18:23+02:00 | commit 2018-04-06T23:32:08+02:00 | Recommend to set order for ExpectedException
+ed6813d3 | author 2018-04-03T19:57:23-07:00 | commit 2018-04-03T19:57:23-07:00 | Shadowed static methods/fields should override parent class behavior. (#1514)
+cf13399b | author 2018-02-13T04:14:57+01:00 | commit 2018-03-08T09:47:34+01:00 | Recommend to always set order for TestWatcher
+0bec5732 | author 2018-02-09T10:21:48+01:00 | commit 2018-03-08T09:47:16+01:00 | Tidy up tests for TestWatcher
+9b061ea8 | author 2018-02-16T11:00:58+01:00 | commit 2018-02-22T09:07:30+01:00 | Support building JUnit on JDK 9
+7a098547 | author 2018-02-22T08:57:29+01:00 | commit 2018-02-22T09:05:58+01:00 | Compare order of methods explicitly
+04d62454 | author 2018-02-22T08:51:20+01:00 | commit 2018-02-22T09:05:40+01:00 | Test that not annotated methods are ignored
+1d0688f5 | author 2018-02-19T15:38:18+01:00 | commit 2018-02-21T21:35:59+01:00 | Replace tabs with spaces
+d3d7a8b1 | author 2018-02-19T14:20:54+01:00 | commit 2018-02-21T21:26:00+01:00 | Identify reflection package jdk.internal.reflect
+660a3732 | author 2018-02-21T20:00:53+01:00 | commit 2018-02-21T20:14:56+01:00 | Add explicit type parameters for JDK 5
+aa02545c | author 2018-02-15T10:22:08+01:00 | commit 2018-02-17T15:21:11+01:00 | Improve tests with AssumptionViolatedExceptions
+926b1d49 | author 2018-02-15T10:07:10+01:00 | commit 2018-02-17T15:21:11+01:00 | Add some missing tests
+f7d4f283 | author 2018-02-15T08:04:36+01:00 | commit 2018-02-17T15:21:11+01:00 | Run ErrorCollectorTest with Parameterized runner
+3d7de190 | author 2018-02-15T11:54:16+01:00 | commit 2018-02-17T15:19:12+01:00 | Add test for handling InitializationError
+627b85ab | author 2018-02-15T13:26:25+07:00 | commit 2018-02-17T15:09:22+01:00 | rename expectThrows() to assertThrows()
+347eb809 | author 2018-02-14T16:15:15+01:00 | commit 2018-02-14T17:42:07+01:00 | Separate VerifierRuleTest and ErrorCollectorTest
+1b4ac073 | author 2018-02-08T10:23:58+01:00 | commit 2018-02-08T23:48:15+01:00 | Use LoggingTestWatcher (DRY)
+43cdf991 | author 2018-02-08T10:18:43+01:00 | commit 2018-02-08T23:48:15+01:00 | Improve expressiveness of test name
+41c8f3eb | author 2018-02-08T00:03:12+01:00 | commit 2018-02-08T23:39:55+01:00 | Delete unnecessary semicolons
+34359980 | author 2017-10-15T22:21:29+02:00 | commit 2018-02-07T08:07:57+01:00 | Build with Maven 3.1.1 (using Maven Wrapper)
+0900bc02 | author 2018-02-07T07:59:35+01:00 | commit 2018-02-07T07:59:35+01:00 | Use HTTPS for CloudBees banner
+039a24e6 | author 2017-12-31T12:36:56-08:00 | commit 2017-12-31T22:13:56+01:00 | Revert "Fluent expectations for ExpectedException". The change was not binary compatible with JUnit 4.12. In addition, the preferred way to check for exceptions in JUnit 4.13 is with Assert.assertThrows() so we will be not adding new major features to ExpectedException.
+03298e26 | author 2017-12-10T18:22:48-08:00 | commit 2017-12-10T18:22:48-08:00 | Simplify TemporaryFolder.recursiveDelete() (#1491)
+a832c5af | author 2017-10-16T07:03:29+02:00 | commit 2017-10-16T21:18:07+02:00 | Don't build with Oracle JDK 7 on Travis anymore
+24f6632a | author 2017-10-07T15:21:49+02:00 | commit 2017-10-16T21:17:45+02:00 | Install OpenJDK 6 on Travis
+d2b75f93 | author 2017-10-15T22:21:29+02:00 | commit 2017-10-16T21:16:59+02:00 | Build with Maven 3.1.1 (using Maven Wrapper)
+2510a7e8 | author 2017-09-10T21:00:16+02:00 | commit 2017-09-10T21:00:16+02:00 | Update JUnit 5 teaser
+376c2fc3 | author 2017-08-21T21:15:10-07:00 | commit 2017-08-21T21:15:10-07:00 | Generate Javadoc for the junit.* packages. (#1477)
+24dfdd76 | author 2017-08-08T13:38:45+03:00 | commit 2017-08-08T03:38:45-07:00 | Fix dead link to the ant task in FAQ (#1478)
+e024f837 | author 2017-05-25T23:36:45+07:00 | commit 2017-08-06T17:12:55-07:00 | deprecate RuleChain
+aad22b88 | author 2017-05-25T23:36:39+07:00 | commit 2017-08-06T17:11:20-07:00 | Declarative ordering of @Rule/@ClassRule rules
+bb48ff9a | author 2017-07-29T16:27:36-07:00 | commit 2017-07-29T16:27:36-07:00 | Support non-public base classes containing @Before or @Rule (#1470)
+6324fde3 | author 2017-06-13T00:00:00+00:00 | commit 2017-06-23T23:16:19+02:00 | Provide helpful message if parameter cannot be set.
+7111b962 | author 2017-06-15T02:06:03+07:00 | commit 2017-06-14T12:06:03-07:00 | Handle AssumptionViolatedException in @Parameters method (#1460)
+2cb24ea0 | author 2017-06-13T21:55:52+07:00 | commit 2017-06-13T07:55:52-07:00 | Remove exec permission from sources (#1464)
+3f736cf5 | author 2017-06-08T23:05:31+07:00 | commit 2017-06-08T09:05:31-07:00 | Call methodBlock() after fireTestStarted() (#1463)
+563d32cd | author 2017-05-26T13:03:57+07:00 | commit 2017-05-25T23:03:57-07:00 | Support suppressed exceptions when trimming stack trace (#1451)
+e0b5e243 | author 2017-05-26T13:02:59+07:00 | commit 2017-05-25T23:02:59-07:00 | Test for failures in ExternalResouce.after() when multiple rules (#1452)
+f34c4435 | author 2017-05-05T15:43:33-07:00 | commit 2017-05-25T09:19:34-07:00 | Update ParentRunner(TestClass) to check for a null parameter.
+efdcb373 | author 2017-05-05T14:25:45-07:00 | commit 2017-05-25T09:19:03-07:00 | Avoid unnecessary call to ParentRunner.createTestClass() for tests not annotated with @RunWith.
+de3404db | author 2017-05-05T14:24:26-07:00 | commit 2017-05-25T09:19:03-07:00 | Update Theories to pass the TestClass to BlockJUnit4ClassRunner.
+9d2fe4ef | author 2017-05-05T14:22:23-07:00 | commit 2017-05-25T09:19:03-07:00 | Reuse `TestClass` for parameterized tests.
+9cdf06c5 | author 2017-05-25T23:16:19+07:00 | commit 2017-05-25T09:16:19-07:00 | Consistent exception testing in AssertionTest (#1455)
+9ee38147 | author 2017-05-25T05:44:11+01:00 | commit 2017-05-24T21:44:11-07:00 | Remove fast-tests maven target.
+3dc8cce2 | author 2017-05-19T12:43:52-07:00 | commit 2017-05-19T12:43:52-07:00 | Fix incorrectly-ordered arguments in call to assertEquals(). (#1456)
+a81c5e2e | author 2017-05-19T08:00:56+07:00 | commit 2017-05-18T18:00:56-07:00 | Fix assertEquals() if toString() returns null (#1454)
+d07ed0bf | author 2017-05-06T20:57:34+02:00 | commit 2017-05-06T11:57:34-07:00 | Made ExpectedExceptio.isAnyExceptionExpected public. (#1443)
+7c94e33e | author 2017-05-05T14:08:09-07:00 | commit 2017-05-05T14:08:09-07:00 | Replace uses of synchronized(something) with ReentrantLock. (#1343)
+1bf8438b | author 2017-04-21T02:19:06+02:00 | commit 2017-04-20T17:19:06-07:00 | @BeforeParam/@AfterParam for Parameterized runner (#1435)
+3ce01b14 | author 2017-04-17T18:39:40+02:00 | commit 2017-04-17T09:39:40-07:00 | Fix title and broken link in 4.10 release notes (#1441)
+26d61457 | author 2017-03-07T17:52:26+01:00 | commit 2017-03-07T08:52:26-08:00 | Fix TemporaryFolderUsageTest on Windows (#1428)
+6838ac0e | author 2016-04-25T13:39:10+01:00 | commit 2017-03-02T06:45:28+01:00 | Refactor BlockJUnit4ClassRunner.possiblyExpectingExceptions
+113e8b7c | author 2017-03-01T23:40:28+01:00 | commit 2017-03-02T06:43:38+01:00 | Fix javadoc mentioning @Test's "expected" attribute
+cebbf5e1 | author 2017-02-27T01:14:55+01:00 | commit 2017-02-26T17:14:55-07:00 | ExternalResource: declare after() to throw Throwable (#1421)
+6d140c7c | author 2017-02-24T22:14:31-08:00 | commit 2017-02-25T07:40:04+01:00 | remove an an extra word
+a29f45a3 | author 2017-02-14T03:18:08+01:00 | commit 2017-02-13T18:18:08-08:00 | Tests expecting AssumptionViolatedException should be marked as passed, not skipped (#1291)
+a58d459d | author 2017-02-13T18:11:46-08:00 | commit 2017-02-13T18:11:46-08:00 | Classes annotated with @RunWith(Suite.class) do not need to be public. (#1408)
+39b8a92d | author 2017-01-22T20:03:11-08:00 | commit 2017-02-12T15:19:41-08:00 | Fix FrameworkMember so fields never shadow other fields.
+861569f2 | author 2017-01-17T19:14:48-08:00 | commit 2017-02-12T15:19:07-08:00 | Fix FrameworkMember so static methods do not shadow other methods.
+ead2fe7c | author 2017-02-05T16:35:28-08:00 | commit 2017-02-05T16:35:28-08:00 | Trim stack trace. (#1028)
+a03e02a2 | author 2017-01-23T13:19:23-08:00 | commit 2017-01-23T13:19:23-08:00 | Fix link to up-for-grab issues
+d066f522 | author 2017-01-22T15:04:09-08:00 | commit 2017-01-22T15:04:09-08:00 | Ignore bridge methods when scanning for annotated methods. (#1413)
+709b81e7 | author 2017-01-19T17:23:15-08:00 | commit 2017-01-19T17:23:15-08:00 | Update CONTRIBUTING.md to link to the coding style
+f15ee64e | author 2017-01-07T00:30:08-08:00 | commit 2017-01-18T23:34:12+01:00 | Fix method names in TemporaryFolderUsageTest.
+326f9bbc | author 2017-01-07T00:23:41-08:00 | commit 2017-01-18T23:34:12+01:00 | newFolder(String...) now throws IAE on an empty array
+852762b4 | author 2017-01-06T09:44:26-08:00 | commit 2017-01-18T23:34:12+01:00 | newFolder(String...) now supports passing in paths with file separators.
+a5acc2de | author 2017-01-06T09:40:52-08:00 | commit 2017-01-18T23:34:12+01:00 | Improve error message when TemporaryFolder.newFolder() fails.
+aea31f9f | author 2017-01-11T19:55:59+01:00 | commit 2017-01-11T19:55:59+01:00 | Update JUnit 5 teaser
+4d472c8b | author 2017-01-11T19:53:03+01:00 | commit 2017-01-11T19:53:03+01:00 | Update campaign spending
+d112596c | author 2017-01-09T19:18:30-08:00 | commit 2017-01-09T19:18:30-08:00 | Add public CategoryFilter constructor that was removed in JUnit 4.12 (#1403)
+ae28d978 | author 2017-01-09T19:17:26-08:00 | commit 2017-01-09T19:17:26-08:00 | Update Classes.getClass() to never use the bootstrap class loader. (#1404)
+b19ff583 | author 2017-01-09T22:27:32+01:00 | commit 2017-01-09T19:09:25-08:00 | Fixed failing tests when running on Windows.
+c85c6147 | author 2017-01-03T15:58:50-08:00 | commit 2017-01-03T15:58:50-08:00 | Fix regression in TemporaryFolder.newFolder(String) for paths with slashes. (#1402)
+24dab774 | author 2017-01-02T11:04:11-08:00 | commit 2017-01-02T11:04:11-08:00 | Use Unix-style line endings. (#1405)
+6f685561 | author 2017-01-01T15:02:57-08:00 | commit 2017-01-01T15:41:10-08:00 | Remove unused imports from AllExperimentalTests.java.
+47be7da0 | author 2016-12-18T11:47:06-08:00 | commit 2017-01-01T15:41:10-08:00 | Enable TestWatchmanTest
+d69cdd80 | author 2016-12-10T14:46:35+01:00 | commit 2016-12-10T14:46:35+01:00 | Fix dead link to xUnit frameworks in FAQ (#1399)
+8baae6ec | author 2016-12-08T10:16:32-08:00 | commit 2016-12-08T10:16:32-08:00 | Do not use @Override when implementing methods from interfaces.
+edcb8227 | author 2016-10-11T23:33:49-07:00 | commit 2016-12-04T23:10:21-08:00 | Update MultipleFailureException.assertEmpty() to wrap assumption failures if there are multiple exceptions.
+ac273c08 | author 2016-11-29T18:26:34-08:00 | commit 2016-12-04T23:06:13-08:00 | Update ErrorCollector.addError() to check for null
+88f63daa | author 2016-11-29T18:20:05-08:00 | commit 2016-12-04T23:06:13-08:00 | Wrap assumption violations in ErrorCollector.addError() and checkSucceeds().
+44cd8f80 | author 2016-11-30T10:38:13-08:00 | commit 2016-12-01T21:35:45+01:00 | Change generics on ExpectedException.expectCause().
+638e8243 | author 2016-11-30T12:56:54+08:00 | commit 2016-11-29T20:56:54-08:00 | Use %n in string.format() (#1346)
+29cb6cb3 | author 2016-11-28T23:13:10-07:00 | commit 2016-11-28T22:13:10-08:00 | Change javadoc reference of ThrowingRunnable on ExpectedException (#1392)
+4042487e | author 2016-11-27T11:24:22-08:00 | commit 2016-11-28T20:02:36-08:00 | Improve error message if the thrown exception has the same class but the classes are loaded from different class loaders.
+b87d766f | author 2016-11-27T11:20:58-08:00 | commit 2016-11-28T20:02:15-08:00 | Use canonical class name for failure message in expectThrows()
+a73dc0d5 | author 2016-11-23T10:25:55-07:00 | commit 2016-11-23T09:25:55-08:00 | Modified the JavaDoc to better suit the returning values of the function Request.filterWith (#1391)
+a068272d | author 2016-11-22T08:56:46-07:00 | commit 2016-11-22T07:56:46-08:00 | Improve ListTest sample test (#1389)
+45b990ae | author 2016-11-21T11:25:44-08:00 | commit 2016-11-21T11:25:44-08:00 | Add "Limitations" section to CONTRIBUTING.md
+25f96a30 | author 2016-11-21T19:40:51+01:00 | commit 2016-11-21T19:40:57+01:00 | Use fully qualified class name for failure message in expectThrows
+1887122f | author 2016-11-16T11:06:35-07:00 | commit 2016-11-16T10:06:35-08:00 | Remove unnecessary boxing on ListTest (#1385)
+394e199f | author 2016-11-15T22:25:42+01:00 | commit 2016-11-15T22:25:42+01:00 | Improve test method name.
+58f1598c | author 2016-10-31T16:17:38+01:00 | commit 2016-11-15T22:18:56+01:00 | Throw AssumptionViolatedException when single null is passed to Assume.assumeNotNull(Object... objects) method
+0138b154 | author 2016-11-07T11:52:04-07:00 | commit 2016-11-10T00:03:04+01:00 | Remove unnecessary modifiers "public" for TestRunListener interface
+23b0bb0e | author 2016-10-31T16:39:34+01:00 | commit 2016-10-31T08:39:34-07:00 | Test for #1320 - Description produced by Request.classes() shouldn't be null (#1377)
+d50032d6 | author 2016-10-31T16:37:31+01:00 | commit 2016-10-31T08:37:30-07:00 | Test for #1169 - Initializing MultipleFailureException with empty list should fail test (#1376)
+140f1cde | author 2016-10-28T15:01:53-05:00 | commit 2016-10-28T13:01:53-07:00 | Fixed some grammatical mistakes in the comments in junit.framework (#1184)
+a2518963 | author 2016-10-15T09:19:09+11:00 | commit 2016-10-14T15:19:09-07:00 | Catch SecurityException in addition to IOException. (#1227)
+25495b3e | author 2016-10-08T11:13:17-07:00 | commit 2016-10-08T11:13:17-07:00 | Fixes #1189: JUnit4TestAdapter blocks JUnit-3-style suites that are included via @RunWith(Suite.class) (#1344)
+ee440345 | author 2016-10-03T22:09:20+08:00 | commit 2016-10-03T07:09:20-07:00 | Improve confusing Javadoc about the Rule running order (#1149)
+36375506 | author 2016-09-18T19:34:02+02:00 | commit 2016-09-18T10:34:02-07:00 | Fix ResultMatchers#hasFailureContaining (#1292)
+93bcc8d5 | author 2016-09-18T10:30:10-07:00 | commit 2016-09-18T10:30:10-07:00 | Access java.lang.management.* via reflection (#1187)
+61f8c837 | author 2016-09-18T10:29:23-07:00 | commit 2016-09-18T10:29:23-07:00 | With ExpectedException, document that there should be no statements after the exceptional one. (#1199)
+756959c1 | author 2016-09-18T09:29:23+02:00 | commit 2016-09-18T09:29:23+02:00 | Document encoding, line delimiters, and formatting in style guide
+2b6fa701 | author 2016-09-18T01:41:10+03:00 | commit 2016-09-17T15:41:10-07:00 | Bug: ParentRunner lost test Class from a separate class loader (#1252)
+35c8fd37 | author 2016-09-17T17:31:28-05:00 | commit 2016-09-17T15:31:28-07:00 | Fix StackTrace printing when multiple exceptions occur (#1238) (#1359)
+41d44734 | author 2016-07-18T13:59:19+08:00 | commit 2016-07-18T07:59:19+02:00 | Fix inconsistencies with the constructor parameter (#1347)

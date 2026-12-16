@@ -1,0 +1,200 @@
+d68ea3a | author 2024-05-13T18:21:46+00:00 | commit 2024-05-13T18:21:46+00:00 | Merge pull request #422 from brianwing90/patch-1
+770c1ea | author 2023-07-10T16:58:36+00:00 | commit 2023-07-10T16:58:36+00:00 | Merge pull request #409 from hugovk/rm-eol
+ef7dfc5 | author 2023-07-09T18:18:56+00:00 | commit 2023-07-09T18:18:56+00:00 | Merge pull request #394 from hugovk/add-3.13
+2aa67ac | author 2023-07-08T15:22:18+00:00 | commit 2023-07-08T15:22:18+00:00 | Merge pull request #371 from dloez/fix-deprecated-actions
+3a6ee1f | author 2023-07-08T15:21:00+00:00 | commit 2023-07-08T15:21:00+00:00 | Merge pull request #403 from tartley/fix-ci
+067a01b | author 2021-12-01T12:49:19+00:00 | commit 2021-12-01T12:49:19+00:00 | Merge pull request #381 from hugovk/add-3.12
+af491ea | author 2021-08-23T19:48:01+00:00 | commit 2021-08-23T19:48:01+00:00 | Update README-hacking.md
+bd40f60 | author 2020-11-04T10:01:12+00:00 | commit 2020-11-04T10:01:12+00:00 | Merge pull request #363 from hugovk/add-3.11
+c0af1de | author 2020-11-02T02:17:59+00:00 | commit 2020-11-02T02:17:59+00:00 | Merge pull request #364 from donkopotamus/fix-enable-vt-processing-2.7
+3e59146 | author 2020-10-25T02:46:54+00:00 | commit 2020-10-25T02:46:54+00:00 | Update release checklist
+1f87659 | author 2020-10-25T02:26:01+00:00 | commit 2020-10-25T02:26:01+00:00 | bump version 0.4.6
+c892aff | author 2020-10-19T18:53:37+00:00 | commit 2020-10-19T18:53:37+00:00 | Format the CHANGELOG bullet list, no content change
+ba0e866 | author 2020-10-19T18:50:47+00:00 | commit 2020-10-19T18:50:47+00:00 | comment need for a fix after recent MP broke it
+d9958f5 | author 2020-10-19T18:50:08+00:00 | commit 2020-10-19T18:50:08+00:00 | fix test-release after recent MPs broke it
+8619fc1 | author 2020-10-19T18:25:39+00:00 | commit 2020-10-19T18:25:39+00:00 | README tweaks
+c0858d9 | author 2020-10-19T18:15:50+00:00 | commit 2020-10-19T18:15:50+00:00 | Bump version to 0.4.6rc1
+18df2f3 | author 2020-10-19T18:12:03+00:00 | commit 2020-10-19T18:12:03+00:00 | 'make bootstrap' uses system python3, not pinned v3.8
+08c4580 | author 2020-10-19T17:55:27+00:00 | commit 2020-10-19T17:55:27+00:00 | CHANGELOG updates for upcoming 0.4.6 release
+7d933b1 | author 2020-10-19T17:55:02+00:00 | commit 2020-10-19T17:55:02+00:00 | Tweak ordering of release checklist
+5bc42de | author 2020-10-17T14:20:26+00:00 | commit 2020-10-17T14:20:26+00:00 | Merge pull request #353 from LqdBcnAtWork/patch-1
+af1aa58 | author 2020-10-17T14:19:58+00:00 | commit 2020-10-17T14:19:58+00:00 | Merge pull request #352 from njsmith/just-fix-windows-console
+e593c1a | author 2020-10-16T20:14:16+00:00 | commit 2020-10-16T20:14:16+00:00 | Merge pull request #139 from segevfiner/win32-vt-processing
+795c1e3 | author 2020-06-20T05:57:43+00:00 | commit 2020-06-20T05:57:43+00:00 | Merge pull request #338 from ofek/modernize-metadata
+a1149c3 | author 2020-06-17T13:47:15+00:00 | commit 2020-06-17T13:47:15+00:00 | Update changelog and release process
+febdee8 | author 2020-06-16T12:43:05+00:00 | commit 2020-06-16T12:43:05+00:00 | bump to dev1 version suffix
+01c45ab | author 2020-06-16T12:35:28+00:00 | commit 2020-06-16T12:35:28+00:00 | Add voodoo sleep to test-release script
+8c7cb9c | author 2020-06-16T12:17:02+00:00 | commit 2020-06-16T12:17:02+00:00 | version bump 0.4.5
+f49fdba | author 2020-06-16T03:18:36+00:00 | commit 2020-06-16T03:18:36+00:00 | Release checklist: no need to rebuild
+5b9bad0 | author 2020-06-15T16:55:51+00:00 | commit 2020-06-15T16:55:51+00:00 | Omit demo06 from demos.sh
+b92e166 | author 2020-06-15T16:32:31+00:00 | commit 2020-06-15T16:32:31+00:00 | Further tweaks made to support the release
+1eeeada | author 2020-06-15T16:02:54+00:00 | commit 2020-06-15T16:02:54+00:00 | tweaks for build process
+84c31a0 | author 2020-06-14T23:32:49+00:00 | commit 2020-06-14T23:32:49+00:00 | Mention fixed ValueError at exit in CHANGELOG
+9010005 | author 2020-06-14T20:35:02+00:00 | commit 2020-06-14T20:35:02+00:00 | Merge pull request #328 from 3tilley/atexit-fix
+4b4c060 | author 2020-06-14T20:27:56+00:00 | commit 2020-06-14T20:27:56+00:00 | Merge pull request #346 from tartley/release-checklist-candidate
+5a6b412 | author 2020-03-29T08:17:32+00:00 | commit 2020-03-29T08:17:32+00:00 | Merge pull request #330 from hugovk/fix-pypy3
+487b82f | author 2020-03-29T08:16:02+00:00 | commit 2020-03-29T08:16:02+00:00 | Merge pull request #339 from DanielNoord/master
+0cf1d2f | author 2019-10-08T19:50:29+00:00 | commit 2019-10-08T19:50:29+00:00 | Merge pull request #100 from Timokasse/master
+0cfcfb4 | author 2019-10-08T19:43:00+00:00 | commit 2019-10-08T19:43:00+00:00 | Merge pull request #321 from hugovk/add-3.10
+1f5b8bf | author 2019-10-08T16:19:05+00:00 | commit 2019-10-08T16:19:05+00:00 | Merge pull request #322 from hugovk/replace-travis-with-gha
+e5ffc0b | author 2019-10-08T15:40:17+00:00 | commit 2019-10-08T15:40:17+00:00 | Update README-hacking.md
+8eb5891 | author 2019-10-08T15:39:40+00:00 | commit 2019-10-08T15:39:40+00:00 | Update README-hacking.md
+f7ba810 | author 2019-10-08T05:07:01+00:00 | commit 2019-10-08T05:07:01+00:00 | README suggests not using Colorama to print colors
+7cf5641 | author 2019-10-08T03:49:31+00:00 | commit 2019-10-08T03:49:31+00:00 | Merge pull request #290 from jdufresne/pypy3
+7cf52df | author 2019-10-08T03:48:26+00:00 | commit 2019-10-08T03:48:26+00:00 | Merge pull request #292 from jdufresne/unused
+5516798 | author 2019-10-08T03:13:40+00:00 | commit 2019-10-08T03:13:40+00:00 | Merge pull request #313 from George-Ogden/master
+f0be745 | author 2019-10-08T03:09:51+00:00 | commit 2019-10-08T03:09:51+00:00 | Merge pull request #315 from anntzer/redir
+3e45a63 | author 2019-10-08T03:06:40+00:00 | commit 2019-10-08T03:06:40+00:00 | Merge pull request #320 from cclauss/patch-1
+29f76db | author 2019-02-12T09:11:45+00:00 | commit 2019-02-12T09:11:45+00:00 | Merge pull request #294 from neirbowj/explicit_encoding
+6e2215f | author 2018-12-31T18:15:59+00:00 | commit 2018-12-31T18:15:59+00:00 | Merge pull request #188 from jdufresne/nose
+fdf9560 | author 2018-12-31T14:45:45+00:00 | commit 2018-12-31T14:45:45+00:00 | Merge pull request #289 from jdufresne/py39
+50ae396 | author 2018-10-18T19:48:19+00:00 | commit 2018-10-18T19:48:19+00:00 | Reference my blog p[ost about annotated tags
+46a2a6d | author 2018-10-17T03:57:54+00:00 | commit 2018-10-17T03:57:54+00:00 | README-hacking on tagging
+e24acc7 | author 2018-10-16T21:07:41+00:00 | commit 2018-10-16T21:07:41+00:00 | Add --extra-index-url to test-release scripts
+2b052a2 | author 2018-10-16T21:06:27+00:00 | commit 2018-10-16T21:06:27+00:00 | Add Makefile docstring to test-release
+b54b2bc | author 2018-10-16T18:43:00+00:00 | commit 2018-10-16T18:43:00+00:00 | Release scripts now include sdist.
+8d78827 | author 2018-10-16T04:33:25+00:00 | commit 2018-10-16T04:33:25+00:00 | README mentions Pypy compatibility.
+ce5c230 | author 2018-10-16T04:29:35+00:00 | commit 2018-10-16T04:29:35+00:00 | fix README-hacking typo
+bb04448 | author 2018-10-16T04:18:02+00:00 | commit 2018-10-16T04:18:02+00:00 | Fix README link markup
+543a8f3 | author 2018-10-16T04:16:52+00:00 | commit 2018-10-16T04:16:52+00:00 | Fix README link markup
+be7c3d6 | author 2018-10-16T04:15:09+00:00 | commit 2018-10-16T04:15:09+00:00 | Move contributing info to README-hacking.md
+1b21cba | author 2018-10-16T04:14:22+00:00 | commit 2018-10-16T04:14:22+00:00 | Fix Makefile PHONY declaration
+de161b2 | author 2018-10-16T04:13:42+00:00 | commit 2018-10-16T04:13:42+00:00 | Bump to version 0.4.5-pre
+f812dbe | author 2018-10-16T04:13:19+00:00 | commit 2018-10-16T04:13:19+00:00 | Fix Changelog markup
+f0aef30 | author 2018-10-16T03:30:58+00:00 | commit 2018-10-16T03:30:58+00:00 | Merge branch 'test-release'
+ad1b9fd | author 2018-10-16T03:30:54+00:00 | commit 2018-10-16T03:30:54+00:00 | Belated CHANGELOG entries for 0.4.4 release
+dd5d47e | author 2018-10-15T18:47:50+00:00 | commit 2018-10-15T18:47:50+00:00 | Unicode README chars that don't render on PyPI
+19473b8 | author 2018-10-14T13:57:30+00:00 | commit 2018-10-14T13:57:30+00:00 | Merge pull request #277 from tartley/fix-ansitowin32-tests
+c46b136 | author 2018-10-13T17:56:49+00:00 | commit 2018-10-13T17:56:49+00:00 | Merge branch 'readme-tweaks'
+04df1ca | author 2018-10-13T17:45:56+00:00 | commit 2018-10-13T17:45:56+00:00 | Merge branch 'readme-tweaks'
+db3dafe | author 2018-10-13T17:42:55+00:00 | commit 2018-10-13T17:42:55+00:00 | Merge pull request #275 from tartley/readme-tweaks
+60a3c6f | author 2018-10-13T17:29:21+00:00 | commit 2018-10-13T17:29:21+00:00 | Merge pull request #274 from tartley/donate-link
+7c6c670 | author 2018-10-11T03:22:38+00:00 | commit 2018-10-11T03:22:38+00:00 | Merge pull request #273 from tartley/improve-makefile
+cc019c9 | author 2018-04-29T16:16:49+00:00 | commit 2018-04-29T16:16:49+00:00 | Merge pull request #260 from mgorny/mock
+4f13c75 | author 2018-04-11T19:49:16+00:00 | commit 2018-04-11T19:49:16+00:00 | Merge pull request #253 from odidev/arm_support
+e3f3962 | author 2018-03-18T15:16:12+00:00 | commit 2018-03-18T15:16:12+00:00 | Merge pull request #251 from boxed/patch-1
+534338a | author 2018-02-25T18:04:15+00:00 | commit 2018-02-25T18:04:15+00:00 | Merge pull request #250 from mondeja/master
+87759b4 | author 2018-01-25T12:20:20+00:00 | commit 2018-01-25T12:20:20+00:00 | remove misleading comment
+0a9e2ed | author 2018-01-25T11:52:00+00:00 | commit 2018-01-25T11:52:00+00:00 | Fix #247: fix OSC regex and handling
+5318c26 | author 2017-12-12T11:50:44+00:00 | commit 2017-12-12T11:50:44+00:00 | Update changelog
+a9462c1 | author 2017-12-12T11:49:40+00:00 | commit 2017-12-12T11:49:40+00:00 | Merge pull request #242 from tartley/marketing-task-bonus
+3452af3 | author 2017-12-06T20:10:05+00:00 | commit 2017-12-06T20:10:05+00:00 | Merge pull request #239 from tartley/marketing-task-bonus
+b09eaef | author 2017-12-03T09:38:05+00:00 | commit 2017-12-03T09:38:05+00:00 | Merge pull request #237 from tartley/self-documenting-makefile
+bff9df4 | author 2017-11-06T11:08:20+00:00 | commit 2017-11-06T11:08:20+00:00 | Merge pull request #235 from timgates42/bugfix/typo_several
+da60c1e | author 2017-10-20T08:14:14+00:00 | commit 2017-10-20T08:14:14+00:00 | Merge pull request #228 from hugovk/add-3.7
+f9e6256 | author 2017-10-04T13:24:58+00:00 | commit 2017-10-04T13:24:58+00:00 | Merge pull request #231 from eyaltrabelsi/master
+a3c3e31 | author 2017-08-01T12:11:21+00:00 | commit 2017-08-01T12:11:21+00:00 | Add Tidelift information
+b437ae3 | author 2017-07-29T02:38:45+00:00 | commit 2017-07-29T02:38:45+00:00 | Creaste FUNDING.yml
+af10115 | author 2017-06-25T08:53:58+00:00 | commit 2017-06-25T08:53:58+00:00 | Merge pull request #225 from minho42/Fix-typo
+c0efacc | author 2017-04-23T21:35:43+00:00 | commit 2017-04-23T21:35:43+00:00 | Merge pull request #221 from aadibajpai/patch-1
+896e30e | author 2017-02-24T09:30:02+00:00 | commit 2017-02-24T09:30:02+00:00 | Merge pull request #212 from RDIL/patch-1
+4caf1af | author 2016-11-25T12:12:46+00:00 | commit 2016-11-25T12:12:46+00:00 | Bump version to 0.4.1
+817f460 | author 2016-11-03T13:39:42+00:00 | commit 2016-11-03T13:39:42+00:00 | Merge pull request #198 from Delgan/fix_196
+6fc1445 | author 2016-10-10T14:52:19+00:00 | commit 2016-10-10T14:52:19+00:00 | Update Makefile commands
+4ffdfd0 | author 2016-10-10T14:43:39+00:00 | commit 2016-10-10T14:43:39+00:00 | Bump version to 0.4.0
+1273105 | author 2016-10-09T13:20:45+00:00 | commit 2016-10-09T13:20:45+00:00 | Merge pull request #193 from RDIL/master
+ba8df59 | author 2016-10-09T13:20:35+00:00 | commit 2016-10-09T13:20:35+00:00 | Merge pull request #131 from segevfiner/dont-break-on-fd-redirection
+1475675 | author 2016-09-17T11:08:15+00:00 | commit 2016-09-17T11:08:15+00:00 | Merge pull request #192 from jdufresne/unused
+b99b960 | author 2016-09-16T11:46:06+00:00 | commit 2016-09-16T11:46:06+00:00 | Merge pull request #190 from jdufresne/pypy
+6943da4 | author 2016-09-16T11:45:40+00:00 | commit 2016-09-16T11:45:40+00:00 | Merge pull request #189 from jdufresne/tox
+47bf13b | author 2016-09-12T11:06:40+00:00 | commit 2016-09-12T11:06:40+00:00 | Merge pull request #164 from Delgan/fix_pycharm
+b1b0ba5 | author 2016-09-12T11:06:25+00:00 | commit 2016-09-12T11:06:25+00:00 | Merge pull request #186 from hoefling/master
+b10b0af | author 2016-06-15T08:53:25+00:00 | commit 2016-06-15T08:53:25+00:00 | Merge pull request #176 from jdufresne/ws
+4e70585 | author 2016-06-15T08:52:44+00:00 | commit 2016-06-15T08:52:44+00:00 | Merge pull request #177 from jdufresne/ignore
+e22d50c | author 2016-06-15T08:52:13+00:00 | commit 2016-06-15T08:52:13+00:00 | Merge pull request #174 from jdufresne/io
+8601ce0 | author 2016-06-14T06:34:25+00:00 | commit 2016-06-14T06:34:25+00:00 | Merge pull request #172 from jdufresne/pypi
+409e629 | author 2016-06-14T06:33:29+00:00 | commit 2016-06-14T06:33:29+00:00 | Merge pull request #171 from jdufresne/license
+ee251f2 | author 2016-06-14T06:32:33+00:00 | commit 2016-06-14T06:32:33+00:00 | Merge pull request #173 from jdufresne/pip
+1e0a77e | author 2016-05-03T15:58:10+00:00 | commit 2016-05-03T15:58:10+00:00 | Merge pull request #163 from veleek/pycharm
+60fb332 | author 2016-01-10T07:47:18+00:00 | commit 2016-01-10T07:47:18+00:00 | Merge pull request #156 from hugovk/rm-eol
+6b0a467 | author 2015-10-15T18:25:35+00:00 | commit 2015-10-15T18:25:35+00:00 | Fix #147: ignore invalid ansi codes
+2b706bf | author 2015-10-10T08:47:35+00:00 | commit 2015-10-10T08:47:35+00:00 | Merge pull request #146 from hugovk/patch-1
+4acfa9e | author 2015-09-04T13:19:09+00:00 | commit 2015-09-04T13:19:09+00:00 | change demo scripts demo.bat and demo.sh
+e4f4c1e | author 2015-09-04T09:34:19+00:00 | commit 2015-09-04T09:34:19+00:00 | Fix #142: reset LIGHT_EX colors with RESET_ALL
+c0a9b8e | author 2015-04-28T07:07:46+00:00 | commit 2015-04-28T07:07:46+00:00 | bump version
+283e411 | author 2015-04-28T07:05:41+00:00 | commit 2015-04-28T07:05:41+00:00 | Revert "Fix issue #103 - work around Python bug in input function"
+fb0dddf | author 2015-04-24T09:23:44+00:00 | commit 2015-04-24T09:23:44+00:00 | bump version to 0.3.8
+8aa904e | author 2015-04-21T15:08:14+00:00 | commit 2015-04-21T15:08:14+00:00 | Merge pull request #121 from scop/py36escseq
+b2449d5 | author 2014-10-14T11:09:14+00:00 | commit 2014-10-14T11:09:14+00:00 | Fix #110: pass unicode string to SetConsoleTitle
+ce1fa99 | author 2014-10-07T09:13:36+00:00 | commit 2014-10-07T09:13:36+00:00 | Fix issue #103 - work around Python bug in input function
+ab55cbf | author 2014-09-22T13:36:20+00:00 | commit 2014-09-22T13:36:20+00:00 | Merge pull request #106 from clenk/patch-1
+444b882 | author 2014-05-30T12:03:40+00:00 | commit 2014-05-30T12:03:40+00:00 | Merge pull request #97 from AndreLouisCaron/stderr-tty
+f482f5b | author 2014-03-09T09:15:04+00:00 | commit 2014-03-09T09:15:04+00:00 | bump version to 0.3.7
+e0c6e03 | author 2014-02-07T22:27:12+00:00 | commit 2014-02-07T22:27:12+00:00 | Fix #84: check if stream has 'closed' attribute before testing it
+18f845a | author 2014-02-07T22:38:42+00:00 | commit 2014-02-07T22:38:42+00:00 | Fix #74: objects might become None at exit
+8d97081 | author 2014-01-09T19:02:59+00:00 | commit 2014-01-09T19:02:59+00:00 | bumping version to 0.3.6
+bc4a899 | author 2013-12-14T08:11:21+00:00 | commit 2013-12-14T08:11:21+00:00 | Fix #81: fix ValueError when a closed stream was used
+2a6ec6c | author 2013-12-13T12:06:09+00:00 | commit 2013-12-13T12:06:09+00:00 | update metadata in setup.py
+b4970c9 | author 2013-12-12T21:41:05+00:00 | commit 2013-12-12T21:41:05+00:00 | bumping version to 0.3.5
+0f0973b | author 2013-12-12T21:36:34+00:00 | commit 2013-12-12T21:36:34+00:00 | update .gitignore
+5c73c3d | author 2013-12-12T21:20:34+00:00 | commit 2013-12-12T21:20:34+00:00 | bump version to 0.3.4
+a599a63 | author 2013-12-12T21:10:36+00:00 | commit 2013-12-12T21:10:36+00:00 | Fix #80 - strip ANSI codes if output is redirected
+c61e09e | author 2013-10-21T13:10:48+00:00 | commit 2013-10-21T13:10:48+00:00 | update readme
+56cf853 | author 2013-10-22T11:24:50+00:00 | commit 2013-10-22T11:24:50+00:00 | Merge pull request #76 from hugovk/container-based
+3fe8f78 | author 2013-10-21T12:33:37+00:00 | commit 2013-10-21T12:33:37+00:00 | add bullets to older entries in changelog
+d179976 | author 2013-10-21T12:32:03+00:00 | commit 2013-10-21T12:32:03+00:00 | Merge pull request #75 from hugovk/3.5
+9415bda | author 2013-10-21T12:31:56+00:00 | commit 2013-10-21T12:31:56+00:00 | Merge pull request #72 from tartley/issue71-readme-tidy
+9bcafa3 | author 2013-09-24T11:23:05+00:00 | commit 2013-09-24T11:23:05+00:00 | Fix #54: refactor to avoid pylint errors
+3e3fdc7 | author 2013-09-19T18:45:01+00:00 | commit 2013-09-19T18:45:01+00:00 | fix tests on Windows
+8e2116f | author 2013-09-18T19:00:36+00:00 | commit 2013-09-18T19:00:36+00:00 | on Windows try the API before enabling conversion
+7081b11 | author 2013-09-14T10:31:27+00:00 | commit 2013-09-14T10:31:27+00:00 | use print function in demos (for Python 3).
+6193adb | author 2013-09-14T10:30:27+00:00 | commit 2013-09-14T10:30:27+00:00 | Update changelog
+9c772ce | author 2013-09-14T10:23:53+00:00 | commit 2013-09-14T10:23:53+00:00 | Merge pull request #67 from digwanderlust/digwanderlust/contextmanager
+f6da33f | author 2013-08-13T13:46:49+00:00 | commit 2013-08-13T13:46:49+00:00 | README: add link to Blessings complementary package
+6a5bfc6 | author 2013-08-13T13:45:18+00:00 | commit 2013-08-13T13:45:18+00:00 | README: remove 'issues' link to old googlecode proj
+ed83506 | author 2013-07-09T18:16:31+00:00 | commit 2013-07-09T18:16:31+00:00 | Merge pull request #65 from dannguyen/patch-1
+10d4d59 | author 2013-06-29T17:01:21+00:00 | commit 2013-06-29T17:01:21+00:00 | Merge pull request #61 from Zearin/patch-2
+dd0b4c1 | author 2013-06-10T12:59:58+00:00 | commit 2013-06-10T12:59:58+00:00 | Merge pull request #64 from DavidHowlett/master
+4f33cf8 | author 2013-05-18T07:59:41+00:00 | commit 2013-05-18T07:59:41+00:00 | Update readme and changelog
+7cfc86e | author 2013-05-18T07:53:50+00:00 | commit 2013-05-18T07:53:50+00:00 | whitespace
+c3764ca | author 2013-05-18T07:52:01+00:00 | commit 2013-05-18T07:52:01+00:00 | Merge pull request #58 from andyneff/light_bug
+eb74f7a | author 2013-05-17T10:48:43+00:00 | commit 2013-05-17T10:48:43+00:00 | Fix #53: strip readline markers
+8a180a4 | author 2013-05-10T16:37:52+00:00 | commit 2013-05-10T16:37:52+00:00 | Fix #32: assign orig_stdout and orig_stderr when initialising
+d24f252 | author 2013-04-19T20:26:00+00:00 | commit 2013-04-19T20:26:00+00:00 | update readme and changelog
+08d15be | author 2013-04-26T13:18:51+00:00 | commit 2013-04-26T13:18:51+00:00 | Merge pull request #56 from Zearin/patch-1
+bdb71ae | author 2013-04-12T00:40:18+00:00 | commit 2013-04-12T00:40:18+00:00 | support wheel distribution
+e2d7ba6 | author 2013-04-12T00:40:02+00:00 | commit 2013-04-12T00:40:02+00:00 | fix autoreset when there is output redirection. Fixes issue #47
+256592e | author 2013-03-13T12:16:17+00:00 | commit 2013-03-13T12:16:17+00:00 | Merge pull request #45 from msabramo/tox
+49efc84 | author 2013-03-13T12:15:47+00:00 | commit 2013-03-13T12:15:47+00:00 | Merge pull request #44 from msabramo/patch-2
+01df897 | author 2013-03-13T12:15:03+00:00 | commit 2013-03-13T12:15:03+00:00 | Merge pull request #43 from msabramo/setup_py_url
+74f58de | author 2013-02-26T11:35:50+00:00 | commit 2013-02-26T11:35:50+00:00 | update README
+20e924e | author 2013-02-16T14:06:20+00:00 | commit 2013-02-16T14:06:20+00:00 | Fix travis badge image in README
+840c496 | author 2013-01-06T13:22:22+00:00 | commit 2013-01-06T13:22:22+00:00 | update changelog
+d11cce5 | author 2013-01-06T12:53:07+00:00 | commit 2013-01-06T12:53:07+00:00 | Merge pull request #30 from msabramo/patch-1
+9afe08a | author 2013-01-06T10:41:47+00:00 | commit 2013-01-06T10:41:47+00:00 | bump version to 0.3.3
+2ee65a1 | author 2012-12-11T18:01:47+00:00 | commit 2012-12-11T18:01:47+00:00 | Merge pull request #28 from merriam/master
+3c477e6 | author 2012-11-01T15:57:28+00:00 | commit 2012-11-01T15:57:28+00:00 | Merge pull request #23 from jszakmeister/adjust-names-for-extended-colors
+c45d9e1 | author 2012-10-31T15:59:25+00:00 | commit 2012-10-31T15:59:25+00:00 | remove unused imports
+4af1057 | author 2012-10-30T12:06:41+00:00 | commit 2012-10-30T12:06:41+00:00 | Fix #22 by using wintypes.LPCSTR instead of wintypes.c_char_p
+ba386f6 | author 2012-10-11T14:25:24+00:00 | commit 2012-10-11T14:25:24+00:00 | fix tests after merges
+788b84f | author 2012-10-11T14:15:26+00:00 | commit 2012-10-11T14:15:26+00:00 | Merge branch 'jszakmeister/add-support-for-light-colors'
+015a5b3 | author 2012-10-11T14:12:48+00:00 | commit 2012-10-11T14:12:48+00:00 | Merge branch 'ghost-master'
+f48f09f | author 2012-10-11T14:03:01+00:00 | commit 2012-10-11T14:03:01+00:00 | Merge branch 'ironpython'
+d8911e3 | author 2012-10-11T13:58:27+00:00 | commit 2012-10-11T13:58:27+00:00 | Merge branch 'issue16'
+f29e2a7 | author 2012-09-11T19:51:10+00:00 | commit 2012-09-11T19:51:10+00:00 | README: Add python 3.3, 3.4 to compatibilities.
+bde43c0 | author 2012-09-11T09:14:29+00:00 | commit 2012-09-11T09:14:29+00:00 | Merge pull request #5 from wiggin15/master
+6683e9e | author 2012-09-11T09:11:36+00:00 | commit 2012-09-11T09:11:36+00:00 | README: Add link to google code issues list
+d25d5cc | author 2012-09-05T22:21:35+00:00 | commit 2012-09-05T22:21:35+00:00 | Update CHANGELOG.rst
+e2f5477 | author 2012-09-03T22:11:59+00:00 | commit 2012-09-03T22:11:59+00:00 | fix README new filename in setup.py
+9e510d3 | author 2012-09-03T22:07:12+00:00 | commit 2012-09-03T22:07:12+00:00 | Add credits to changelog and bump version to 0.3.2
+998cbb3 | author 2012-09-03T20:03:57+00:00 | commit 2012-09-03T20:03:57+00:00 | Merge pull request #17 from weinimo/issue-50
+3956cfb | author 2012-09-03T20:02:41+00:00 | commit 2012-09-03T20:02:41+00:00 | Merge pull request #16 from svisser/patch-2
+469f855 | author 2012-09-03T20:01:53+00:00 | commit 2012-09-03T20:01:53+00:00 | Merge pull request #15 from svisser/patch-1
+0e82c3f | author 2012-09-03T19:57:15+00:00 | commit 2012-09-03T19:57:15+00:00 | Merge pull request #14 from The-Compiler/dont-wrap-none
+4edea27 | author 2012-09-03T19:56:00+00:00 | commit 2012-09-03T19:56:00+00:00 | Merge branch 'master' of github.com:tartley/colorama
+0d9c2d0 | author 2012-09-03T19:52:56+00:00 | commit 2012-09-03T19:52:56+00:00 | Merge branch 'remram44-github'
+9e2ebe7 | author 2012-09-03T19:34:03+00:00 | commit 2012-09-03T19:34:03+00:00 | Merge branch 'master' of github.com:tartley/colorama
+c8bb67c | author 2012-04-20T21:35:57+00:00 | commit 2012-04-20T21:35:57+00:00 | add '-e .' to requirements-dev.txt.
+e1a7835 | author 2012-04-19T22:49:35+00:00 | commit 2012-04-19T22:49:35+00:00 | setup.py no longer imports anything from colorama
+81203ad | author 2012-04-19T22:15:43+00:00 | commit 2012-04-19T22:15:43+00:00 | Use setuptools if present, fall back to distutils.
+6510114 | author 2012-04-19T22:10:11+00:00 | commit 2012-04-19T22:10:11+00:00 | Fix crash on exit with closed stdout, issue #50
+7f0b5be | author 2012-04-19T06:11:44+00:00 | commit 2012-04-19T06:11:44+00:00 | update README
+73489f5 | author 2012-04-17T22:19:12+00:00 | commit 2012-04-17T22:19:12+00:00 | Fix up win32 so it doesn't error on non-windows.
+cb42271 | author 2012-04-17T22:02:52+00:00 | commit 2012-04-17T22:02:52+00:00 | Bump version and CHANGELOG
+e9b4928 | author 2012-04-17T21:40:31+00:00 | commit 2012-04-17T21:40:31+00:00 | Fix issue #47, incompatible with pyreadline.
+1f89f9c | author 2012-04-17T21:04:34+00:00 | commit 2012-04-17T21:04:34+00:00 | Fix always crash on non-Win platforms (issue #54)
+ddd7ef2 | author 2012-04-17T20:56:31+00:00 | commit 2012-04-17T20:56:31+00:00 | Update refs to new code hosting on github
+365a276 | author 2012-04-17T20:41:35+00:00 | commit 2012-04-17T20:41:35+00:00 | Replace assertEquals with assertEqual
+16d95db | author 2012-04-17T20:39:20+00:00 | commit 2012-04-17T20:39:20+00:00 | add requirements.txt (explicitly empty) and requirements-dev.txt (mock)
+ec36525 | author 2012-04-17T20:37:45+00:00 | commit 2012-04-17T20:37:45+00:00 | make test runs without nose being installed
+13aafad | author 2012-04-17T20:30:37+00:00 | commit 2012-04-17T20:30:37+00:00 | Make it so

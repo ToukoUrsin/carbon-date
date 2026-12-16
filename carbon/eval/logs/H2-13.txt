@@ -1,0 +1,130 @@
+14432a2 | author 2026-09-16T17:37:37+00:00 | commit 2026-09-16T17:37:37+00:00 | Rewrap text to match surrounding style
+8b0a2b0 | author 2026-09-16T12:03:59-04:00 | commit 2026-09-16T13:35:47-04:00 | Deprecation notice + crate version bump
+efabe3f | author 2026-09-16T17:26:25+00:00 | commit 2026-09-16T17:26:25+00:00 | Add a changelog entry for the upcoming deprecation notice
+a66c2d4 | author 2026-06-22T20:22:36+00:00 | commit 2026-06-22T17:16:47-04:00 | Bump actions/checkout from 6 to 7
+bda9677 | author 2025-11-24T20:14:55+00:00 | commit 2025-11-26T13:12:57-05:00 | Bump actions/checkout from 5 to 6
+3510ca6 | author 2025-10-15T03:11:50-05:00 | commit 2025-10-15T03:11:50-05:00 | chore: release v1.0.4 (#95)
+15aec4a | author 2025-10-15T04:07:32-04:00 | commit 2025-10-15T03:07:32-05:00 | Support `cfg(true)` and `cfg(false)` (#99)
+036c64e | author 2025-09-15T16:04:27-05:00 | commit 2025-09-15T16:14:52-05:00 | Set and test a MSRV of 1.32
+5fd566f | author 2025-09-15T16:12:05-05:00 | commit 2025-09-15T16:14:52-05:00 | Set `-Dwarnings` via CI env rather than `cfg`
+8ef8e9f | author 2025-08-20T14:42:52+10:00 | commit 2025-09-15T16:07:28-05:00 | Have a single top-level rule.
+2400b38 | author 2025-08-20T14:27:46+10:00 | commit 2025-08-19T23:44:26-05:00 | Document and test for a subtle case.
+9c7bb0b | author 2025-08-19T15:31:21-04:00 | commit 2025-08-19T15:31:21-04:00 | chore: release v1.0.3 (#93)
+145894c | author 2025-08-19T19:26:19+00:00 | commit 2025-08-19T14:29:33-05:00 | Revert "Remove `@__identity` rule."
+9f747fe | author 2025-08-19T15:07:04-04:00 | commit 2025-08-19T15:07:04-04:00 | chore: release v1.0.2 (#88)
+97739b8 | author 2025-08-19T20:52:04+10:00 | commit 2025-08-19T14:04:56-05:00 | Fix some ugly and inconsistent formatting.
+4d7a585 | author 2025-08-19T20:48:18+10:00 | commit 2025-08-19T14:04:56-05:00 | Remove `@__identity` rule.
+527acbd | author 2025-08-12T04:56:51+00:00 | commit 2025-08-12T00:17:09-05:00 | Bump actions/checkout from 4 to 5
+dbfd663 | author 2025-06-09T21:42:55+00:00 | commit 2025-06-09T21:45:21+00:00 | chore: release v1.0.1
+1cc10c7 | author 2025-06-04T02:31:31+00:00 | commit 2025-06-09T21:41:58+00:00 | Remove `compiler-builtins` from `rustc-dep-of-std` dependencies
+0314c2b | author 2025-06-09T07:06:13+00:00 | commit 2025-06-09T07:06:13+00:00 | ci: Fix the release job branch
+ee3062f | author 2025-06-09T07:03:08+00:00 | commit 2025-06-09T07:03:08+00:00 | Remove redundant configuration from Cargo.toml
+3e3936e | author 2025-06-09T06:58:55+00:00 | commit 2025-06-09T06:58:55+00:00 | cleanup: Remove trailing whitespace
+0f01eff | author 2025-06-09T06:55:39+00:00 | commit 2025-06-09T06:55:39+00:00 | ci: Add a release job
+4edf327 | author 2024-10-28T16:07:44-05:00 | commit 2024-10-28T16:07:44-05:00 | Merge pull request #83 from rust-lang/dependabot/github_actions/actions/checkout-4.2.2
+d16050a | author 2024-10-28T20:57:10+00:00 | commit 2024-10-28T20:57:10+00:00 | Bump actions/checkout from 4.2.1 to 4.2.2
+b01c675 | author 2024-10-24T02:20:46+09:00 | commit 2024-10-24T02:20:46+09:00 | Merge pull request #82 from rust-lang/dependabot/github_actions/actions/checkout-4.2.1
+fdd1c00 | author 2024-10-07T20:07:45+00:00 | commit 2024-10-07T20:07:45+00:00 | Bump actions/checkout from 4.2.0 to 4.2.1
+83ac09f | author 2024-09-30T16:51:15-04:00 | commit 2024-09-30T16:51:15-04:00 | Merge pull request #81 from rust-lang/dependabot/github_actions/actions/checkout-4.2.0
+ec6e9eb | author 2024-09-30T20:31:10+00:00 | commit 2024-09-30T20:31:10+00:00 | Bump actions/checkout from 4.1.7 to 4.2.0
+7525968 | author 2024-08-06T17:49:50-05:00 | commit 2024-08-06T17:49:50-05:00 | Merge pull request #77 from rust-lang/dependabot/github_actions/actions/checkout-4.1.7
+02f3962 | author 2024-08-06T22:49:18+00:00 | commit 2024-08-06T22:49:18+00:00 | Bump actions/checkout from 4.1.4 to 4.1.7
+b8696b1 | author 2024-08-06T17:43:39-05:00 | commit 2024-08-06T17:43:39-05:00 | Merge pull request #79 from tgross35/check-cfg
+7fb2655 | author 2024-08-06T17:41:18-05:00 | commit 2024-08-06T17:42:55-05:00 | Disable the `unexpected_cfgs` lint when testing
+8785df1 | author 2024-08-06T17:28:58-05:00 | commit 2024-08-06T17:28:58-05:00 | Merge pull request #70 from stoeckmann/typo
+85ccfff | author 2024-04-30T19:38:50+09:00 | commit 2024-04-30T19:38:50+09:00 | Merge pull request #73 from rust-lang/dependabot/github_actions/actions/checkout-4.1.4
+92d7a48 | author 2024-04-29T21:00:25+00:00 | commit 2024-04-29T21:00:25+00:00 | Bump actions/checkout from 4.1.3 to 4.1.4
+c2a15a7 | author 2024-04-29T18:44:01+09:00 | commit 2024-04-29T18:44:01+09:00 | Merge pull request #72 from rust-lang/dependabot/github_actions/actions/checkout-4.1.3
+0b42561 | author 2024-04-22T20:29:55+00:00 | commit 2024-04-22T20:29:55+00:00 | Bump actions/checkout from 4.1.2 to 4.1.3
+114ee07 | author 2024-03-20T06:05:02+09:00 | commit 2024-03-20T06:05:02+09:00 | Merge pull request #71 from rust-lang/dependabot/github_actions/actions/checkout-4.1.2
+b84e0cb | author 2024-03-18T20:56:45+00:00 | commit 2024-03-18T20:56:45+00:00 | Bump actions/checkout from 4.1.1 to 4.1.2
+ecdc86c | author 2024-02-28T19:13:32+01:00 | commit 2024-02-28T19:13:32+01:00 | Fix typo in comment
+6445340 | author 2024-02-17T14:28:11+09:00 | commit 2024-02-17T14:28:11+09:00 | Merge pull request #69 from GuillaumeGomez/fix-warning
+c2ba4db | author 2024-02-16T16:07:38+01:00 | commit 2024-02-16T16:07:38+01:00 | Fix new dead code warning
+7f7f357 | author 2023-10-24T23:23:24+09:00 | commit 2023-10-24T23:23:24+09:00 | Merge pull request #68 from rust-lang/dependabot/github_actions/actions/checkout-4.1.1
+e578144 | author 2023-10-23T20:40:04+00:00 | commit 2023-10-23T20:40:04+00:00 | Bump actions/checkout from 4.1.0 to 4.1.1
+2285137 | author 2023-09-26T17:48:37+09:00 | commit 2023-09-26T17:48:37+09:00 | Merge pull request #65 from rust-lang/dependabot/github_actions/actions/checkout-4.1.0
+8fd5324 | author 2023-09-25T20:39:22+00:00 | commit 2023-09-25T20:39:22+00:00 | Bump actions/checkout from 4.0.0 to 4.1.0
+8e447ca | author 2023-09-05T23:24:20+09:00 | commit 2023-09-05T23:24:20+09:00 | Merge pull request #64 from rust-lang/dependabot/github_actions/actions/checkout-4.0.0
+9266d51 | author 2023-09-04T21:00:43+00:00 | commit 2023-09-04T21:00:43+00:00 | Bump actions/checkout from 3.5.2 to 4.0.0
+2c447e4 | author 2023-04-21T07:11:33+09:00 | commit 2023-04-21T07:11:33+09:00 | Merge pull request #61 from joycebrum/main
+92f7cc5 | author 2023-04-20T15:12:44-03:00 | commit 2023-04-20T15:12:44-03:00 | Update dependabot.yml
+9158374 | author 2023-04-20T15:10:22-03:00 | commit 2023-04-20T15:10:22-03:00 | Hash pin main.yml
+2621a59 | author 2023-03-15T20:06:13+09:00 | commit 2023-03-15T20:06:13+09:00 | Merge pull request #59 from joycebrum/main
+e06365b | author 2023-03-14T17:18:48-03:00 | commit 2023-03-14T17:18:48-03:00 | Update main.yml to contents read
+b9c2246 | author 2022-10-28T15:53:49+09:00 | commit 2022-10-28T15:53:49+09:00 | Merge pull request #57 from JohnTitor/tweak-ci
+e7e13b5 | author 2022-10-25T17:35:52+09:00 | commit 2022-10-25T17:35:52+09:00 | Remove gh-pages deployment
+ffea6bd | author 2022-10-25T17:34:58+09:00 | commit 2022-10-25T17:34:58+09:00 | Merge pull request #56 from JohnTitor/repo-metadata
+613e62c | author 2022-10-25T07:30:37+09:00 | commit 2022-10-25T07:30:37+09:00 | Tweak CI config
+cdf6046 | author 2022-10-25T07:29:19+09:00 | commit 2022-10-25T07:29:19+09:00 | Move gh-pages deployment to dedicated config
+60f0bd5 | author 2022-10-25T07:22:46+09:00 | commit 2022-10-25T07:22:46+09:00 | Update repository URL
+53939df | author 2022-10-25T07:19:59+09:00 | commit 2022-10-25T07:19:59+09:00 | Merge pull request #53 from atouchet/lic
+22def06 | author 2022-02-23T11:56:02-08:00 | commit 2022-02-23T11:56:02-08:00 | Use SPDX license format
+dc3b5d0 | author 2022-02-17T07:05:58-08:00 | commit 2022-02-17T09:05:58-06:00 | Remove Travis CI badge reference (#52)
+59f5b77 | author 2021-04-29T14:35:41-05:00 | commit 2021-04-29T14:35:41-05:00 | Upgrade to GitHub-native Dependabot (#45)
+40bd303 | author 2021-03-23T13:48:41-07:00 | commit 2021-03-23T15:48:41-05:00 | Use HTTPS (#42)
+3499136 | author 2020-12-07T10:48:40-05:00 | commit 2020-12-07T09:48:40-06:00 | More readable formatting and identifier names. (#39)
+8293c74 | author 2020-10-08T13:41:53-05:00 | commit 2020-10-08T13:41:53-05:00 | Add expanded example to readme (#38)
+e1fd92e | author 2020-10-06T11:44:55-07:00 | commit 2020-10-06T11:44:55-07:00 | Bump version in README
+e60fa1e | author 2020-10-06T11:43:50-07:00 | commit 2020-10-06T11:43:50-07:00 | Bump to 1.0.0
+7daa598 | author 2020-10-07T02:42:41+08:00 | commit 2020-10-06T13:42:41-05:00 | Prohibit multiple predicates (#37)
+f71bf60 | author 2019-09-26T13:26:38-07:00 | commit 2019-09-26T13:31:30-07:00 | Another attempt at gh-pages
+f779d28 | author 2019-09-26T13:20:30-07:00 | commit 2019-09-26T13:20:30-07:00 | Change push username for gh-pages
+4484a6f | author 2019-09-24T08:27:11-07:00 | commit 2019-09-24T08:27:11-07:00 | Bump to 0.1.10
+a625fbe | author 2019-09-24T08:24:57-07:00 | commit 2019-09-24T08:24:57-07:00 | Add a test for the body of an `impl`
+33a8869 | author 2019-09-24T10:22:59-05:00 | commit 2019-09-24T10:22:59-05:00 | Merge pull request #28 from Lokathor/token-trees
+571a28d | author 2019-09-24T08:57:25-06:00 | commit 2019-09-24T08:57:25-06:00 | remove the __apply internal macro
+75e817f | author 2019-09-24T08:53:54-06:00 | commit 2019-09-24T08:53:54-06:00 | adjust the test
+3e9d487 | author 2019-09-23T23:23:37-06:00 | commit 2019-09-23T23:23:37-06:00 | notes fix
+88456aa | author 2019-09-23T23:20:09-06:00 | commit 2019-09-23T23:20:09-06:00 | convert to token trees
+f71c600 | author 2019-09-06T07:19:36-07:00 | commit 2019-09-06T07:19:36-07:00 | Ok no badge for now
+a081784 | author 2019-09-06T07:17:45-07:00 | commit 2019-09-06T07:17:51-07:00 | Try adding a badge to the README
+9e5e35c | author 2019-09-06T09:04:34-05:00 | commit 2019-09-06T09:04:34-05:00 | Merge pull request #24 from nasso/patch-1
+53f5b44 | author 2019-09-06T00:11:09+02:00 | commit 2019-09-06T00:11:09+02:00 | Fix crate name in the contribution section
+fcc00b5 | author 2019-08-14T14:26:43-07:00 | commit 2019-08-14T14:26:43-07:00 | Remove outdated build badge
+0f41a2e | author 2019-08-14T12:43:38-07:00 | commit 2019-08-14T12:43:38-07:00 | Name the workflow
+0aa97e0 | author 2019-08-14T12:34:05-07:00 | commit 2019-08-14T12:34:05-07:00 | String interpolation does work!
+2a7d5ed | author 2019-08-14T12:32:44-07:00 | commit 2019-08-14T12:32:44-07:00 | Does string interpolation work?
+23941da | author 2019-08-14T12:30:55-07:00 | commit 2019-08-14T12:30:55-07:00 | Try eliding ACTOR
+fa8e012 | author 2019-08-14T11:57:24-07:00 | commit 2019-08-14T12:24:09-07:00 | Switch CI to GitHub Actions
+0619303 | author 2019-06-21T09:47:58-07:00 | commit 2019-06-21T09:47:58-07:00 | Update xcrate test to 2018
+171ba7f | author 2019-06-21T09:47:38-07:00 | commit 2019-06-21T09:47:38-07:00 | Migrate to the 2018 edition
+cb89f6a | author 2019-06-21T09:45:26-07:00 | commit 2019-06-21T09:45:26-07:00 | Update example usage
+416d240 | author 2019-05-14T17:44:04-07:00 | commit 2019-05-14T17:44:04-07:00 | Bump to 0.1.9
+349c18d | author 2019-05-14T17:42:54-07:00 | commit 2019-05-14T17:43:15-07:00 | Bump to 0.1.8
+3e31141 | author 2019-05-14T17:42:37-07:00 | commit 2019-05-14T17:42:37-07:00 | Add compatibility for compiling as part of std
+64599c3 | author 2019-03-04T13:18:05-08:00 | commit 2019-03-04T13:18:05-08:00 | Bump to 0.1.7
+5cd2f30 | author 2019-01-11T09:02:32-08:00 | commit 2019-01-11T09:02:32-08:00 | Document macro
+f2ca5c9 | author 2019-01-02T11:55:30-08:00 | commit 2019-01-02T11:55:30-08:00 | Update travis URL
+d7adf5f | author 2018-12-22T10:16:42-08:00 | commit 2018-12-22T10:16:42-08:00 | Yet another attempt
+6137648 | author 2018-12-22T10:02:14-08:00 | commit 2018-12-22T10:02:14-08:00 | Switch to a deploy provider
+15c0837 | author 2018-12-22T09:32:12-08:00 | commit 2018-12-22T09:32:12-08:00 | Test out deploy keys for gh-pages
+006e762 | author 2018-12-22T08:22:40-08:00 | commit 2018-12-22T08:22:40-08:00 | Tweak travis config
+4419f86 | author 2018-12-22T08:12:34-08:00 | commit 2018-12-22T08:12:34-08:00 | Tweak travis config
+a8626a4 | author 2018-10-19T19:28:31-07:00 | commit 2018-10-19T19:28:31-07:00 | Bump to 0.1.6
+ef0d9a5 | author 2018-10-19T22:28:12-04:00 | commit 2018-10-19T22:28:12-04:00 | Merge pull request #16 from billyrieger/master
+67e01e5 | author 2018-10-19T14:43:24-07:00 | commit 2018-10-19T14:43:24-07:00 | Add local_inner_macros attribute
+9106d58 | author 2018-08-12T19:04:30-07:00 | commit 2018-08-12T19:04:30-07:00 | Bump to 0.1.5
+161a7a5 | author 2018-08-12T18:59:44-07:00 | commit 2018-08-12T18:59:44-07:00 | Merge into one macro
+732abca | author 2018-06-27T10:54:48-05:00 | commit 2018-06-27T10:54:48-05:00 | Merge pull request #12 from GuillaumeGomez/intra-link
+d248f92 | author 2018-06-09T14:40:03+02:00 | commit 2018-06-27T15:05:08+02:00 | Update version
+a9650b7 | author 2018-06-09T14:39:17+02:00 | commit 2018-06-27T15:04:54+02:00 | Fix rustdoc intra-link failures
+41054f9 | author 2018-05-03T06:50:46-07:00 | commit 2018-05-03T06:50:46-07:00 | Bump to 0.1.3
+927058f | author 2018-05-03T06:47:04-07:00 | commit 2018-05-03T06:47:04-07:00 | Update Cargo.toml doc url
+ecd05a6 | author 2018-04-23T11:44:25-07:00 | commit 2018-04-23T11:44:25-07:00 | Update doc url
+5f657c4 | author 2017-12-16T16:53:27-08:00 | commit 2017-12-16T16:53:27-08:00 | Don't test the README
+3923e9a | author 2017-10-30T14:15:04-07:00 | commit 2017-10-30T14:15:09-07:00 | Clarify wording of license information in README.
+040b9d4 | author 2017-07-25T16:12:56-05:00 | commit 2017-07-25T16:12:56-05:00 | Merge pull request #5 from mgeisler/patch-1
+e950257 | author 2017-07-25T23:01:30+02:00 | commit 2017-07-25T23:01:30+02:00 | Add CI badge for crates.io
+9db1c70 | author 2017-07-05T07:50:07-07:00 | commit 2017-07-05T07:50:07-07:00 | Bump to 0.1.2
+cbf0113 | author 2017-06-30T15:39:56-07:00 | commit 2017-06-30T15:39:56-07:00 | Merge pull request #4 from clarcharr/master
+8a594d0 | author 2017-06-28T20:21:35-04:00 | commit 2017-06-28T20:21:35-04:00 | Allow blocks without else.
+5206f54 | author 2017-06-08T09:18:23-07:00 | commit 2017-06-08T09:18:23-07:00 | Bump to 0.1.1
+58fa471 | author 2017-02-21T06:42:51-08:00 | commit 2017-02-21T06:43:06-08:00 | Add missing license files
+b289bb2 | author 2016-12-26T17:58:19-08:00 | commit 2016-12-26T17:58:19-08:00 | Merge pull request #1 from dhylands/no-std
+99dac17 | author 2016-12-25T10:28:10-08:00 | commit 2016-12-25T10:28:10-08:00 | Removed not(test)
+c0d7048 | author 2016-12-24T13:38:22-08:00 | commit 2016-12-24T13:38:22-08:00 | Make create be no_std
+7868892 | author 2016-01-25T12:56:29-08:00 | commit 2016-01-25T12:56:29-08:00 | Move travis from 1.0.0 -> stable
+426756d | author 2015-07-07T18:09:13-07:00 | commit 2015-07-07T18:09:13-07:00 | Fix tests in README
+081f633 | author 2015-07-07T18:08:09-07:00 | commit 2015-07-07T18:08:09-07:00 | Add travis configuration
+3e9f521 | author 2015-07-07T18:07:04-07:00 | commit 2015-07-07T18:07:04-07:00 | Initial commit

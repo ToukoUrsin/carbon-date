@@ -1,0 +1,300 @@
+5626f79 | author 2026-01-10T12:54:37-08:00 | commit 2026-01-10T12:54:37-08:00 | Remove the reference to the old fork
+a3f5859 | author 2026-01-10T12:52:38-08:00 | commit 2026-01-10T12:52:38-08:00 | Add some examples to README
+e64ec7a | author 2026-01-10T12:48:30-08:00 | commit 2026-01-10T12:48:30-08:00 | Add upload target to the Makefile and update the links
+6731f19 | author 2026-01-10T12:26:38-08:00 | commit 2026-01-10T12:26:38-08:00 | Remove vendor directory
+dc0126a | author 2026-01-10T12:24:33-08:00 | commit 2026-01-10T12:24:33-08:00 | Use the standard library request cloner
+2a27143 | author 2026-01-10T12:22:04-08:00 | commit 2026-01-10T12:22:04-08:00 | Bump the go version
+0dce5de | author 2026-01-10T12:21:22-08:00 | commit 2026-01-10T12:21:22-08:00 | Remove custom min function
+a730114 | author 2026-01-10T12:19:52-08:00 | commit 2026-01-10T12:19:52-08:00 | Fix the broken fmt.Fprintf calls
+1bdb499 | author 2026-01-10T12:09:10-08:00 | commit 2026-01-10T12:09:10-08:00 | Remove obsolete build status badge from Travis
+289937f | author 2026-01-10T12:06:19-08:00 | commit 2026-01-10T12:06:19-08:00 | Fix go version format
+503e63c | author 2026-01-10T12:04:10-08:00 | commit 2026-01-10T12:04:16-08:00 | go mod tidy and go mod vendor
+18a4569 | author 2026-01-10T12:01:41-08:00 | commit 2026-01-10T12:02:17-08:00 | Use time.NewTicker() which returns a stoppable ticker
+50df51a | author 2026-01-10T11:58:02-08:00 | commit 2026-01-10T11:58:02-08:00 | Introduce CI with GitHub Actions (#332)
+011d039 | author 2026-01-10T11:55:48-08:00 | commit 2026-01-10T11:55:48-08:00 | Remove deprecated ioutil
+8985827 | author 2021-03-23T19:39:03-04:00 | commit 2021-03-23T16:39:03-07:00 | Updated User-Agent header (#87)
+718efda | author 2021-03-23T19:38:00-04:00 | commit 2021-03-23T16:38:00-07:00 | Upgrade deps (#178)
+01fa416 | author 2021-03-23T17:37:14-06:00 | commit 2021-03-23T16:37:14-07:00 | Fix DNS dialup detailed output in print.go (#207)
+33a965e | author 2020-12-18T19:26:43-08:00 | commit 2020-12-18T19:26:43-08:00 | Fix the broken download URLs
+cd86a70 | author 2020-11-24T21:27:55-05:00 | commit 2020-11-24T18:27:55-08:00 | Create Dockerfile (#226)
+af17706 | author 2020-08-06T04:32:57+02:00 | commit 2020-08-05T19:32:57-07:00 | Add Work.RequestFunc (#149)
+f3676ef | author 2020-01-22T22:04:26-05:00 | commit 2020-01-22T19:04:26-08:00 | Update README.md (#191)
+36f181a | author 2020-01-18T01:52:17-05:00 | commit 2020-01-17T22:52:17-08:00 | Clarify -c and -q flag description (#190)
+e409613 | author 2019-10-15T11:04:14-07:00 | commit 2019-10-15T11:04:14-07:00 | Fix installation
+e6a0e49 | author 2019-10-15T14:02:47-04:00 | commit 2019-10-15T11:02:47-07:00 | Add Homebrew installation option (#160)
+22735a3 | author 2019-09-27T12:59:11-07:00 | commit 2019-09-27T12:59:11-07:00 | Bump Go CI version to 1.12
+4c765ce | author 2019-08-01T13:50:24-07:00 | commit 2019-08-01T13:50:24-07:00 | Fix formatting on README
+1a1cc26 | author 2019-08-01T13:33:11-07:00 | commit 2019-08-01T13:33:11-07:00 | Add release script and publish binaries
+0180334 | author 2018-10-17T15:00:06-07:00 | commit 2018-10-17T15:00:06-07:00 | Switch to Go modules
+3dd8421 | author 2018-09-18T20:44:53+02:00 | commit 2018-09-18T11:44:53-07:00 | Add request offset to csv (#126)
+9fdda5a | author 2018-09-05T02:18:46+02:00 | commit 2018-09-04T17:18:46-07:00 | Print status code of each request in csv output (#122)
+f3e8979 | author 2018-04-27T20:19:23+03:00 | commit 2018-04-27T10:19:23-07:00 | Improve hey on Windows (#108)
+61cf992 | author 2018-03-12T20:26:25+01:00 | commit 2018-03-12T12:26:25-07:00 | Custom output formatter (#97)
+3565079 | author 2018-02-08T03:35:40-08:00 | commit 2018-02-08T12:35:40+01:00 | Add server name to TLS parameters (#69)
+ba48068 | author 2017-12-30T18:31:51+01:00 | commit 2017-12-30T18:31:51+01:00 | Reorganize the imports in hey.go to be more go-style compliant (#84)
+b633e22 | author 2017-12-26T20:57:38+01:00 | commit 2017-12-26T20:57:38+01:00 | On reused connections do not use connStart because GetConn is never called. Fixes issue #38 (#79)
+c2c7035 | author 2017-12-26T20:03:03+01:00 | commit 2017-12-26T20:03:03+01:00 | Actually set the hey user agent in the request. (#78)
+0e59549 | author 2017-12-26T15:58:29+01:00 | commit 2017-12-26T15:58:29+01:00 | Add a duration parameter z. If specified hey sends requests until giv… (#75)
+aae8135 | author 2017-12-26T15:21:40+01:00 | commit 2017-12-26T15:21:40+01:00 | Minor shuffle. Throttle only if we are sending somthing, remove message. (#77)
+d6f8b18 | author 2017-12-26T14:33:26+01:00 | commit 2017-12-26T14:33:26+01:00 | Allow QPS to be less than 1 (#52)
+59fcb32 | author 2017-12-21T13:57:30+01:00 | commit 2017-12-21T13:57:30+01:00 | Make result channel bounded by a reasonable value, not N. Incremental… (#74)
+32f75cf | author 2017-12-19T12:13:35-05:00 | commit 2017-12-19T18:13:35+01:00 | preset ContentLength in first http.Request (#48)
+ed20a4b | author 2017-12-13T15:18:10-08:00 | commit 2017-12-13T15:18:10-08:00 | travis: add go1.9 and remove the tip
+12f99f3 | author 2017-11-25T09:55:52-08:00 | commit 2017-11-25T09:55:52-08:00 | Remove references to -more option to enable tracing. (#57)
+6b333f0 | author 2017-08-19T16:27:39-07:00 | commit 2017-08-19T16:27:39-07:00 | add newline
+816cc9a | author 2017-08-19T16:24:46-07:00 | commit 2017-08-19T16:24:46-07:00 | more compact output
+5567391 | author 2017-08-19T16:06:26-07:00 | commit 2017-08-19T16:06:26-07:00 | various readability improvements
+7f5f712 | author 2017-07-29T00:25:04-07:00 | commit 2017-07-29T00:25:04-07:00 | doc: use svg build status badge
+79ff6f9 | author 2017-07-29T00:24:00-07:00 | commit 2017-07-29T00:24:00-07:00 | doc: reorg readme
+d5dbb20 | author 2017-07-29T00:22:48-07:00 | commit 2017-07-29T00:22:48-07:00 | doc: add logo
+886125b | author 2017-06-01T15:18:42-07:00 | commit 2017-06-01T15:18:42-07:00 | enable trace all the times
+2969c6a | author 2017-06-01T15:09:28-07:00 | commit 2017-06-01T15:09:28-07:00 | handle interrupt outside of the library, remove progress report.
+2e58a48 | author 2017-06-01T14:45:41-07:00 | commit 2017-06-01T14:45:41-07:00 | code reorg
+12b2d74 | author 2017-05-31T12:33:00-05:00 | commit 2017-05-31T10:33:00-07:00 | Add -disableRedirects flag to disable following of redirects (#41)
+fb2cc10 | author 2017-03-21T11:14:49-07:00 | commit 2017-03-21T11:14:49-07:00 | requester: support custom output writer (#47)
+13e2560 | author 2016-11-06T13:18:01-08:00 | commit 2016-11-06T13:18:01-08:00 | print report even if all requests resulted in error
+53cffab | author 2016-11-06T13:17:28-08:00 | commit 2016-11-06T13:17:28-08:00 | simplify finalization of the report
+74c4ca3 | author 2016-10-24T11:13:15-07:00 | commit 2016-10-24T11:13:15-07:00 | fix printing race between the report and the progress
+13f5f84 | author 2016-10-21T18:31:25-07:00 | commit 2016-10-21T18:31:25-07:00 | set body only if there is body
+76eaef9 | author 2016-10-21T17:58:49-07:00 | commit 2016-10-21T17:58:49-07:00 | Merge branch 'pr/24'
+ed439ee | author 2016-10-21T17:58:13-07:00 | commit 2016-10-21T17:58:13-07:00 | Simplify progress handling.
+4c2f90e | author 2016-10-22T01:09:46+05:30 | commit 2016-10-22T01:09:46+05:30 | fixed progress channel
+ee5c001 | author 2016-10-20T17:20:44-07:00 | commit 2016-10-20T17:20:44-07:00 | Reorg help text
+6f018b9 | author 2016-10-19T15:11:33-07:00 | commit 2016-10-19T15:11:33-07:00 | Merge branch 'master' of github.com:rakyll/hey
+07ebe67 | author 2016-10-19T15:11:27-07:00 | commit 2016-10-19T15:11:27-07:00 | add flag -D to set body from file
+edbda8a | author 2016-10-19T14:54:42-07:00 | commit 2016-10-19T14:54:42-07:00 | Merge pull request #22 from JRonak/trace
+e6dda19 | author 2016-10-16T16:50:35+05:30 | commit 2016-10-16T16:50:35+05:30 | added detailed report and csv for httptrace fields
+e449524 | author 2016-10-16T16:20:01+05:30 | commit 2016-10-16T16:20:01+05:30 | removed progressCounter
+0bbf003 | author 2016-10-16T15:56:53+05:30 | commit 2016-10-16T15:56:53+05:30 | Merge branch 'master' into progressBar
+c1c2687 | author 2016-10-15T14:53:33-07:00 | commit 2016-10-15T14:53:33-07:00 | clarify the timeout flag
+94a7335 | author 2016-10-15T14:48:16-07:00 | commit 2016-10-15T14:48:16-07:00 | fix the broken build
+4fb8d92 | author 2016-10-15T14:40:15-07:00 | commit 2016-10-15T14:40:15-07:00 | remove obsolete TODO
+8941a81 | author 2016-10-15T14:37:52-07:00 | commit 2016-10-15T14:37:52-07:00 | consistent error messages
+9cf60f7 | author 2016-10-15T14:36:02-07:00 | commit 2016-10-15T14:36:02-07:00 | body should be a byte slice
+8b85329 | author 2016-10-15T14:33:21-07:00 | commit 2016-10-15T14:33:43-07:00 | minor readability improvement
+94f800c | author 2016-10-15T14:31:31-07:00 | commit 2016-10-15T14:31:31-07:00 | Fix printing of HTTP Trace
+2826045 | author 2016-10-15T14:26:33-07:00 | commit 2016-10-15T14:26:33-07:00 | Merge pull request #20 from verygoodsoftwarenotvirus/master
+87fcf95 | author 2016-10-15T14:18:12-07:00 | commit 2016-10-15T14:18:12-07:00 | Merge pull request #28 from htlcnn/master
+8ebae62 | author 2016-10-09T23:10:23+07:00 | commit 2016-10-09T23:10:23+07:00 | fix typo
+3b84d04 | author 2016-09-27T18:59:43-07:00 | commit 2016-09-27T18:59:43-07:00 | Merge pull request #21 from geneh/master
+7210fc4 | author 2016-09-26T20:45:26+05:30 | commit 2016-09-26T20:45:26+05:30 | fixed progress bar counter
+baf4998 | author 2016-09-21T00:13:01+05:30 | commit 2016-09-21T00:13:01+05:30 | implemented progress bar
+1675796 | author 2016-09-16T13:21:28-07:00 | commit 2016-09-16T13:21:28-07:00 | Update README and usage string.
+299f193 | author 2016-09-15T22:42:11-05:00 | commit 2016-09-15T22:42:11-05:00 | Change every reference to QPS
+d4edc9c | author 2016-09-15T22:10:00-05:00 | commit 2016-09-15T22:10:00-05:00 | Avoid inconsistent initialisms
+80be8c1 | author 2016-09-15T10:14:20-07:00 | commit 2016-09-15T10:14:20-07:00 | Merge pull request #19 from erikus/master
+5835c1d | author 2016-09-15T00:04:43-07:00 | commit 2016-09-15T00:04:43-07:00 | Fix code review comment about -more.
+d48ef10 | author 2016-09-14T23:46:24-07:00 | commit 2016-09-14T23:46:24-07:00 | Tiny fixes to README.
+9b95da0 | author 2016-09-14T11:28:56-07:00 | commit 2016-09-14T11:28:56-07:00 | Merge pull request #17 from gummiboll/readme-update
+008353a | author 2016-09-13T14:05:16+02:00 | commit 2016-09-13T14:05:16+02:00 | Forgot to update README in PR #14
+8d491ea | author 2016-09-12T12:51:04-07:00 | commit 2016-09-12T12:51:04-07:00 | Merge pull request #14 from gummiboll/fix-for-timeouts
+328278f | author 2016-09-12T12:22:17-07:00 | commit 2016-09-12T12:22:17-07:00 | Merge pull request #16 from integrii/patch-1
+3d86161 | author 2016-09-12T06:50:38-10:00 | commit 2016-09-12T06:50:38-10:00 | Merge pull request #10 from siadat/round-to-nearest
+f8cc577 | author 2016-09-10T21:42:40-07:00 | commit 2016-09-10T21:42:40-07:00 | indicating that go 1.7 is required
+209d13c | author 2016-09-10T15:25:09+02:00 | commit 2016-09-10T15:25:09+02:00 | Changes behaviour of timeout
+e30f468 | author 2016-09-09T02:58:18+04:30 | commit 2016-09-09T03:08:53+04:30 | histogram: calculate lengths using round-to-nearest
+7ba4a57 | author 2016-09-06T09:52:37-07:00 | commit 2016-09-06T09:52:37-07:00 | Merge pull request #4 from JRonak/httptrace
+86bc95e | author 2016-09-06T19:01:42+05:30 | commit 2016-09-06T19:01:42+05:30 | refactored trace implementation and add -more flag
+c5ab336 | author 2016-09-04T21:19:02+05:30 | commit 2016-09-04T21:19:02+05:30 | updated README
+2b14fc4 | author 2016-09-04T21:16:33+05:30 | commit 2016-09-04T21:16:33+05:30 | added httptrace
+5d3e4bd | author 2016-09-02T15:36:50-07:00 | commit 2016-09-02T15:36:50-07:00 | remove the vanity URL
+f40d277 | author 2016-09-02T13:51:48-07:00 | commit 2016-09-02T13:51:48-07:00 | add -u to the installation step
+0d29027 | author 2016-09-02T12:46:56-07:00 | commit 2016-09-02T12:46:56-07:00 | Merge branch 'master' of github.com:rakyll/hey
+75dd2f2 | author 2016-09-02T12:46:29-07:00 | commit 2016-09-02T12:46:29-07:00 | don't use the vanity URL
+fdcc5e2 | author 2016-09-02T12:28:02-07:00 | commit 2016-09-02T12:28:02-07:00 | import from the vanity url
+2b9b998 | author 2016-09-02T03:34:22-07:00 | commit 2016-09-02T03:34:22-07:00 | build against go1.7
+029a2d1 | author 2016-09-02T03:34:02-07:00 | commit 2016-09-02T03:34:02-07:00 | make it clearer that project is renamed
+fae7ad4 | author 2016-09-02T03:27:53-07:00 | commit 2016-09-02T03:28:18-07:00 | add vanity URL
+e088812 | author 2016-09-02T03:27:36-07:00 | commit 2016-09-02T03:27:36-07:00 | update travis icon
+9061461 | author 2016-09-02T01:36:25-07:00 | commit 2016-09-02T02:46:30-07:00 | all: rename the tool to hey, add minor fixes
+e721321 | author 2016-07-26T17:44:12-07:00 | commit 2016-07-26T17:44:12-07:00 | Merge pull request #121 from rafael84/master
+7ed4259 | author 2016-07-07T13:05:35-07:00 | commit 2016-07-07T13:05:35-07:00 | Merge pull request #120 from xuqingfeng/h2
+4a00fe2 | author 2016-06-27T11:11:46-07:00 | commit 2016-06-27T11:11:46-07:00 | Merge pull request #115 from kevinburke/n-c-error
+8c48502 | author 2016-06-20T13:38:47-03:00 | commit 2016-06-20T13:39:21-03:00 | Allow overriding the HTTP Host header
+5b477b3 | author 2016-06-07T13:42:34+08:00 | commit 2016-06-07T13:42:34+08:00 | disable HTTP/2 if -h2 is turned off
+09d44d3 | author 2016-06-03T12:07:58-07:00 | commit 2016-06-03T12:07:58-07:00 | travis: build only against 1.6 and the tip
+1812960 | author 2016-05-26T17:22:14+08:00 | commit 2016-05-26T17:22:14+08:00 | feat: h2 - make HTTP2 request
+1881f0a | author 2016-05-02T11:20:03+02:00 | commit 2016-05-02T11:20:03+02:00 | Merge pull request #118 from Luit/master
+70d1de9 | author 2016-04-26T11:13:23+02:00 | commit 2016-04-26T11:13:23+02:00 | Update README removing -readall and -allow-insecure
+0e35f68 | author 2016-04-22T01:08:17-07:00 | commit 2016-04-22T01:08:17-07:00 | Error if n < c
+ad12069 | author 2016-03-24T09:46:42-07:00 | commit 2016-03-24T09:46:42-07:00 | Merge pull request #89 from missedone/issue/82
+d237b82 | author 2016-03-24T09:44:35-07:00 | commit 2016-03-24T09:44:35-07:00 | Merge pull request #109 from ericmdantas/travis-build
+da5191e | author 2016-03-23T20:14:43-07:00 | commit 2016-03-23T20:24:15-07:00 | #82: deprecate '-h'
+82c96f3 | author 2016-03-23T09:17:32-03:00 | commit 2016-03-23T09:17:32-03:00 | build: use different go versions
+bc64737 | author 2016-03-11T16:48:26-08:00 | commit 2016-03-11T16:48:47-08:00 | Always allow insecure connections; this is a tool used during development.
+154afdb | author 2016-03-11T16:12:49-08:00 | commit 2016-03-11T16:12:49-08:00 | Reformat the output.
+253eb08 | author 2016-03-11T16:09:12-08:00 | commit 2016-03-11T16:09:12-08:00 | Readability improvements
+7f4c622 | author 2016-03-11T16:06:06-08:00 | commit 2016-03-11T16:06:06-08:00 | readall is mandatory not to leak
+df3b89a | author 2016-03-11T16:03:28-08:00 | commit 2016-03-11T16:03:28-08:00 | Remove the progress bar and the throttling job channel.
+592ac38 | author 2016-03-11T15:32:53-08:00 | commit 2016-03-11T15:32:53-08:00 | Merge branch 'master' of github.com:rakyll/boom
+60215bb | author 2016-03-11T13:30:10-08:00 | commit 2016-03-11T13:30:10-08:00 | Fewer wait group calls
+3f2c4fe | author 2016-03-11T12:03:35-08:00 | commit 2016-03-11T12:03:35-08:00 | Exit on SIGINT
+758f414 | author 2015-12-22T22:33:34-08:00 | commit 2015-12-22T22:33:34-08:00 | Merge pull request #96 from gsquire/fix-auth-parsing
+ebe6ef6 | author 2015-12-22T17:12:17-08:00 | commit 2015-12-22T17:12:17-08:00 | fix auth RE to allow meta characters
+8ef8228 | author 2015-11-16T14:55:57-08:00 | commit 2015-11-16T14:55:57-08:00 | Revert global client for more idle connections per worker.
+9157efd | author 2015-11-13T13:08:50-08:00 | commit 2015-11-13T13:08:50-08:00 | Print the stats at interrupt.
+ff9faf7 | author 2015-11-13T11:01:51-08:00 | commit 2015-11-13T11:01:51-08:00 | Rename run_test.
+6d71554 | author 2015-11-11T13:09:24-08:00 | commit 2015-11-11T13:09:24-08:00 | Fix the broken build.
+9078dc9 | author 2015-11-11T13:09:11-08:00 | commit 2015-11-11T13:09:11-08:00 | Add the missing body to the cloned requests.
+62920bf | author 2015-11-11T11:50:02-08:00 | commit 2015-11-11T11:50:02-08:00 | Remove ReqOpts.
+d6d000d | author 2015-11-11T11:30:08-08:00 | commit 2015-11-11T11:30:08-08:00 | Readability improvements.
+b23e53f | author 2015-11-11T11:27:27-08:00 | commit 2015-11-11T11:27:27-08:00 | Don't report progress in csv mode.
+23ff3ed | author 2015-11-11T11:24:08-08:00 | commit 2015-11-11T11:24:08-08:00 | Reorganize progress reporting.
+4ca3297 | author 2015-11-11T11:15:44-08:00 | commit 2015-11-11T11:15:44-08:00 | Add a report constructor.
+4111a6d | author 2015-11-11T11:12:06-08:00 | commit 2015-11-11T11:12:06-08:00 | Reorganize boomer.
+94b8a90 | author 2015-11-11T11:09:54-08:00 | commit 2015-11-11T11:09:54-08:00 | Readability improvement.
+194ee49 | author 2015-11-11T11:07:50-08:00 | commit 2015-11-11T11:09:00-08:00 | Print malformed input when parsing fails.
+d772b7c | author 2015-11-05T06:14:08-08:00 | commit 2015-11-05T06:23:56-08:00 | fix issue #82: Header values cannot contain semicolons
+0233e03 | author 2015-11-04T14:48:24-08:00 | commit 2015-11-04T14:48:24-08:00 | Update README with -readall.
+84d1d38 | author 2015-11-04T14:47:23-08:00 | commit 2015-11-04T14:47:23-08:00 | Reuse the same http.Transport for better connection pooling.
+5d051b6 | author 2015-11-04T14:39:41-08:00 | commit 2015-11-04T14:39:41-08:00 | Introduce the readall flag to allow users to consume the request body entirely.
+7915376 | author 2015-08-19T10:26:26-07:00 | commit 2015-08-19T10:26:26-07:00 | Add license.
+504dbc6 | author 2015-08-19T10:24:08-07:00 | commit 2015-08-19T10:24:08-07:00 | Remove dead code.
+41d690a | author 2015-08-19T10:21:52-07:00 | commit 2015-08-19T10:23:43-07:00 | Don't abuse named return values.
+c17fdf0 | author 2015-08-19T10:21:28-07:00 | commit 2015-08-19T10:21:28-07:00 | Provide better help message for invalid output type.
+69e352b | author 2015-08-19T10:19:51-07:00 | commit 2015-08-19T10:19:51-07:00 | Remove manual DNS resolving.
+7119e46 | author 2015-08-19T10:10:25-07:00 | commit 2015-08-19T10:10:25-07:00 | Merge branch 'master' of github.com:rakyll/boom
+23b21b6 | author 2015-08-19T10:09:57-07:00 | commit 2015-08-19T10:09:57-07:00 | Remove line from bad merge.
+372ea3b | author 2014-11-03T11:54:34+11:00 | commit 2014-11-03T11:54:34+11:00 | Merge pull request #51 from SchumacherFM/bugfixUsageMessage
+80aca4c | author 2014-11-02T12:39:29+11:00 | commit 2014-11-02T12:39:29+11:00 | BUGFIX: Add display NumCPU in usage string
+6c26886 | author 2014-10-14T16:47:49-07:00 | commit 2014-10-14T16:51:26-07:00 | Fix proxying.
+f173312 | author 2014-10-14T15:04:15-07:00 | commit 2014-10-14T15:04:15-07:00 | Fix the build, remove test that require boomer to export the non-consumable results.
+713a46a | author 2014-10-14T14:09:38-07:00 | commit 2014-10-14T14:09:38-07:00 | Improving readability.
+5d2b920 | author 2014-10-14T14:07:05-07:00 | commit 2014-10-14T14:07:05-07:00 | Simplify the runner.
+2202489 | author 2014-10-14T12:31:34-07:00 | commit 2014-10-14T12:31:34-07:00 | Test against go 1.3.
+c32318f | author 2014-10-14T12:25:18-07:00 | commit 2014-10-14T12:25:18-07:00 | Revert back dial timeout, add TLS handshake timeout.
+e45d95f | author 2014-10-14T12:10:59-07:00 | commit 2014-10-14T12:10:59-07:00 | Adding timeout flag.
+6f0569e | author 2014-10-14T11:43:02-07:00 | commit 2014-10-14T11:43:02-07:00 | Merge branch 'master' of github.com:rakyll/boom
+2c5b2ce | author 2014-10-14T10:52:39-07:00 | commit 2014-10-14T11:27:37-07:00 | Formatting and readability improvements.
+ab9a0a9 | author 2014-09-21T12:41:14-07:00 | commit 2014-09-21T12:41:14-07:00 | Merge pull request #49 from beatrichartz/cleanup_regexp
+fe57084 | author 2014-09-21T13:24:10+01:00 | commit 2014-09-21T14:09:57+01:00 | Clean up regular expressions for headers and auth and fix | being allowed for headers, allow any characters for auth password
+ebef8db | author 2014-08-20T16:16:26+07:00 | commit 2014-08-20T16:16:26+07:00 | apply for pull request
+8d39b0d | author 2014-08-20T11:30:20+07:00 | commit 2014-08-20T11:30:20+07:00 | update README.md
+d6a716e | author 2014-08-20T11:20:11+07:00 | commit 2014-08-20T11:20:11+07:00 | add feature: cores - specify number of used cpu cores
+4791ce8 | author 2014-08-20T11:09:12+07:00 | commit 2014-08-20T11:09:12+07:00 | add feature: disable keepalive
+5fd251f | author 2014-08-20T11:03:47+07:00 | commit 2014-08-20T11:03:47+07:00 | add feature: disable compression
+db15474 | author 2014-08-09T00:10:06-07:00 | commit 2014-08-09T00:10:06-07:00 | Merge pull request #44 from ejholmes/accept-header
+1ce5d5a | author 2014-08-08T22:31:11-07:00 | commit 2014-08-08T22:31:11-07:00 | Allow for easy setting of the Accept header.
+02a4854 | author 2014-05-08T10:08:16+02:00 | commit 2014-05-08T10:08:16+02:00 | Merge pull request #37 from behrendtio/fix_http_auth_regex
+f17a096 | author 2014-04-14T16:14:35+02:00 | commit 2014-04-14T16:14:35+02:00 | Fix http auth regex to allow dash, dot and underscore, refs #36
+ab630f6 | author 2014-04-08T22:27:56+02:00 | commit 2014-04-08T22:27:56+02:00 | Merge pull request #34 from rubenk/master
+6c983d8 | author 2014-04-08T22:25:51+02:00 | commit 2014-04-08T22:25:51+02:00 | Fix a few typos
+629053f | author 2014-02-25T15:05:55+01:00 | commit 2014-02-25T15:05:55+01:00 | Renaming commands package.
+167a73e | author 2014-02-11T14:39:55+01:00 | commit 2014-02-11T14:39:55+01:00 | Merge pull request #33 from oxtoacart/master
+ace2003 | author 2014-02-11T07:16:15-06:00 | commit 2014-02-11T07:16:15-06:00 | Fixed usage note for proxy
+2a8e673 | author 2014-02-11T07:13:25-06:00 | commit 2014-02-11T07:13:25-06:00 | Fixed missiong io import
+3063711 | author 2014-02-11T06:29:35-06:00 | commit 2014-02-11T06:29:35-06:00 | Implemented feedback from Burcu
+e47d49c | author 2014-02-10T22:31:57-06:00 | commit 2014-02-10T22:31:57-06:00 | Added support for TCP/HTTP proxy
+7f0b198 | author 2014-02-07T16:24:42+01:00 | commit 2014-02-07T16:24:42+01:00 | Merge pull request #32 from mdakin/minicik
+a2ab02b | author 2014-02-07T14:50:30+01:00 | commit 2014-02-07T14:50:30+01:00 | Boom's current design is resilient to c > n situation, it still fires n requests and ends. No need to change n silently.
+384686a | author 2014-02-07T11:52:39+01:00 | commit 2014-02-07T11:52:39+01:00 | Merge pull request #31 from keramidasceid/data
+41cbfb5 | author 2014-02-07T01:55:17+02:00 | commit 2014-02-07T01:55:17+02:00 | Introduced some changes based on rakyll suggestions
+607dbd1 | author 2014-02-06T12:47:43+02:00 | commit 2014-02-06T12:47:43+02:00 | Do not print statistics if the site does not provide the Content Length
+ffa4a83 | author 2014-02-06T00:40:04+02:00 | commit 2014-02-06T00:40:04+02:00 | Merge branch 'data' of github.com:keramidasceid/boom into data
+5a7497f | author 2014-02-06T00:37:20+02:00 | commit 2014-02-06T00:39:47+02:00 | Merge branch 'data' of github.com:keramidasceid/boom into data
+a0c4521 | author 2014-02-06T00:37:20+02:00 | commit 2014-02-06T00:37:20+02:00 | Merge branch 'data' of github.com:keramidasceid/boom into data
+573ac20 | author 2014-02-05T22:38:56+02:00 | commit 2014-02-06T00:36:50+02:00 | Added Total Data Transferred to output
+f750cf9 | author 2014-02-05T22:38:56+02:00 | commit 2014-02-05T22:38:56+02:00 | Added Total Data Transferred to output
+cf6f995 | author 2014-02-05T20:37:15+01:00 | commit 2014-02-05T20:37:15+01:00 | ServerName should not contain a port.
+723957d | author 2014-02-04T01:18:49-08:00 | commit 2014-02-04T01:18:49-08:00 | Merge pull request #30 from matzhouse/master
+6654173 | author 2014-01-30T10:28:02+00:00 | commit 2014-01-30T10:28:02+00:00 | Use existing serverName variable
+abe6183 | author 2014-01-29T15:41:44+00:00 | commit 2014-01-29T15:41:44+00:00 | Send hostname all the way through the request as the Host header
+5592a15 | author 2014-01-27T12:07:07+01:00 | commit 2014-01-27T12:07:07+01:00 | Adding request testing.
+efa2dd7 | author 2014-01-27T11:33:42+01:00 | commit 2014-01-27T11:35:05+01:00 | Boom is the original title. Don't escape, don't lower.
+82937a0 | author 2014-01-27T11:30:01+01:00 | commit 2014-01-27T11:30:01+01:00 | Request should not be reused.
+bbb9c7b | author 2014-01-26T16:53:16+01:00 | commit 2014-01-26T16:53:16+01:00 | Merge branch 'master' of github.com:rakyll/boom
+4cf9b9a | author 2014-01-26T16:47:58+01:00 | commit 2014-01-26T16:47:58+01:00 | Put square brackets only around IPv6s.
+353bd37 | author 2014-01-24T07:41:46-08:00 | commit 2014-01-24T07:41:46-08:00 | Merge pull request #28 from mdakin/bom
+4961ce6 | author 2014-01-24T16:07:11+01:00 | commit 2014-01-24T16:07:11+01:00 | Merge branch 'bom' of github.com:mdakin/boom
+55d25c9 | author 2014-01-24T12:12:48+01:00 | commit 2014-01-24T12:12:48+01:00 | Adding tests for number of requests and rate limiting.
+32a6077 | author 2014-01-24T11:16:32+01:00 | commit 2014-01-24T11:16:32+01:00 | Test URL parsing with an URL with a path and raw query.
+a5afe6b | author 2014-01-24T02:05:42+01:00 | commit 2014-01-24T02:05:42+01:00 | Change pb to something more explosive.
+4131f24 | author 2014-01-24T00:28:06+01:00 | commit 2014-01-24T00:28:06+01:00 | Print lookup error instead of a custom message.
+fbcfd0d | author 2014-01-23T18:12:59+01:00 | commit 2014-01-23T18:12:59+01:00 | Adding tests for DNS resolving.
+232d50e | author 2014-01-23T16:22:13+01:00 | commit 2014-01-23T16:22:13+01:00 | Handling IPv6 and TLS handshake after IP resolve. Some cleanup.
+c10a28a | author 2014-01-23T15:29:01+01:00 | commit 2014-01-23T15:29:01+01:00 | Merge branch 'master' of github.com:rakyll/boom into dns_cache
+bf1c871 | author 2014-01-24T00:09:20+11:00 | commit 2014-01-24T00:09:20+11:00 | Use standard library functions to manipulate host/port combinations
+41f9b88 | author 2014-01-22T22:53:12+11:00 | commit 2014-01-22T22:53:12+11:00 | Moved hostname parsing and request creation into its own function
+95209ec | author 2014-01-22T22:25:43+11:00 | commit 2014-01-22T22:25:43+11:00 | Remove un-needed variable
+3bb14ff | author 2014-01-21T22:44:17+01:00 | commit 2014-01-21T22:44:17+01:00 | Making sure no histogram and latency summary is printed if all reqs fail. Minor formatting change for error reporting.
+226d329 | author 2014-01-21T22:26:49+01:00 | commit 2014-01-21T22:26:49+01:00 | Merge branch 'master' of github.com:rakyll/boom
+0cc76c8 | author 2014-01-21T13:24:42-08:00 | commit 2014-01-21T13:24:42-08:00 | Merge pull request #21 from pasc/valid_only_count
+c47c36d | author 2014-01-21T23:48:29+11:00 | commit 2014-01-21T23:48:29+11:00 | Only lookup the hostname once
+4e9e762 | author 2014-01-20T23:18:45+11:00 | commit 2014-01-21T20:18:15+11:00 | Show errors, and don't include them in timing stats
+8355b8c | author 2014-01-20T22:24:13+01:00 | commit 2014-01-20T22:24:13+01:00 | Remove unnecessary doc file.
+82956dc | author 2014-01-20T22:11:44+01:00 | commit 2014-01-20T22:11:44+01:00 | Dump all latencies in csv mode.
+8215487 | author 2014-01-20T14:34:26+01:00 | commit 2014-01-20T14:34:26+01:00 | Output error for invalid URIs. More verbose error reporting.
+c05a607 | author 2014-01-20T12:46:48+01:00 | commit 2014-01-20T12:46:48+01:00 | Tweaking the description of output flag, updating the usage on the README.
+c49a4dc | author 2014-01-20T03:30:15-08:00 | commit 2014-01-20T03:30:15-08:00 | Merge pull request #19 from pasc/csv_output
+e1b49c6 | author 2014-01-20T21:40:00+11:00 | commit 2014-01-20T21:40:00+11:00 | Disable status bar
+2988b28 | author 2014-01-20T21:39:35+11:00 | commit 2014-01-20T21:39:35+11:00 | Change output command format
+22b457a | author 2014-01-19T22:19:33+11:00 | commit 2014-01-19T22:19:33+11:00 | Added a CSV output option
+ada962a | author 2014-01-17T03:59:20-08:00 | commit 2014-01-17T03:59:20-08:00 | Merge pull request #18 from mdakin/minifix
+eaf001e | author 2014-01-17T06:43:11-05:00 | commit 2014-01-17T06:43:11-05:00 | Minor fix for latency percentiles.
+33d0a5e | author 2014-01-16T22:51:40+01:00 | commit 2014-01-16T22:51:40+01:00 | Import rakyll/pb, so pb doesn't break boom builds.
+4a56dff | author 2014-01-16T22:00:57+01:00 | commit 2014-01-16T22:00:57+01:00 | Avoiding to copy the response body to /dev/null
+b75ddf7 | author 2014-01-12T07:28:01-08:00 | commit 2014-01-12T07:28:01-08:00 | Merge pull request #14 from cheggaaa/master
+58270b9 | author 2014-01-12T13:57:47+03:00 | commit 2014-01-12T13:57:47+03:00 | New pb formatting, bar start
+b02c0c1 | author 2014-01-12T13:54:35+03:00 | commit 2014-01-12T13:54:35+03:00 | New pb formatting
+0794be4 | author 2014-01-11T20:36:47+01:00 | commit 2014-01-11T20:36:47+01:00 | Handle header values with spaces, allow header keys to contain dashes.
+0d1ba1c | author 2014-01-11T19:38:33+01:00 | commit 2014-01-11T19:38:33+01:00 | Replacing bar char with a medium sized.
+d15783a | author 2014-01-11T18:50:33+01:00 | commit 2014-01-11T18:51:41+01:00 | Renaming Boom fields and adding docs.
+1939f5e | author 2014-01-11T17:57:29+01:00 | commit 2014-01-11T18:02:02+01:00 | Code reorg and major rollback to old concurrency model, not supporting timeouts temporarily.
+72b0f33 | author 2014-01-11T16:36:14+01:00 | commit 2014-01-11T16:36:14+01:00 | More lightweight progress bar styling.
+af5a3e3 | author 2014-01-11T16:21:13+01:00 | commit 2014-01-11T16:22:21+01:00 | Replace sharp bars with solid bars.
+9966e9b | author 2014-01-11T04:14:35-08:00 | commit 2014-01-11T04:14:35-08:00 | Merge pull request #10 from mdakin/master
+a98ea55 | author 2014-01-11T08:00:48+01:00 | commit 2014-01-11T08:00:48+01:00 | Updare readme, fix ugliness.
+a93e0e5 | author 2014-01-11T01:25:59+01:00 | commit 2014-01-11T01:25:59+01:00 | Move more stuff to report, minor cleanup
+14f0ba2 | author 2014-01-10T15:38:16-08:00 | commit 2014-01-10T15:38:16-08:00 | Merge pull request #9 from mdakin/master
+0516805 | author 2014-01-10T23:09:38+01:00 | commit 2014-01-10T23:10:41+01:00 | Merge upstream.
+0404b86 | author 2014-01-10T23:06:29+01:00 | commit 2014-01-10T23:06:29+01:00 | Make report private, Make funcs in print funcs or report, address comments.
+c6903bb | author 2014-01-10T19:40:40+01:00 | commit 2014-01-10T19:40:40+01:00 | Simplfy, remove unnecessary timeout related code.
+2878968 | author 2014-01-10T19:11:54+01:00 | commit 2014-01-10T19:11:54+01:00 | Properly stop workers and request sender.
+ae36d48 | author 2014-01-10T17:48:51+01:00 | commit 2014-01-10T17:48:51+01:00 | Remove dead code.
+86fdf9e | author 2014-01-10T17:18:39+01:00 | commit 2014-01-10T17:18:39+01:00 | Remove dead code
+779cb1b | author 2014-01-10T16:40:51+01:00 | commit 2014-01-10T17:05:12+01:00 | Add simple timeout and throttling support, start collecting results immediately, refactor.
+2a112e1 | author 2014-01-10T11:04:21+01:00 | commit 2014-01-10T11:04:21+01:00 | Optionally allow insecure certificates.
+0eb9533 | author 2014-01-10T10:43:58+01:00 | commit 2014-01-10T10:43:58+01:00 | Read request body and forward it to dev/null.
+95565f1 | author 2014-01-10T01:42:03-08:00 | commit 2014-01-10T01:42:03-08:00 | Merge pull request #5 from Tanerax/master
+debc9f8 | author 2014-01-08T21:43:13+01:00 | commit 2014-01-08T21:43:13+01:00 | Fix output.
+ff0773a | author 2014-01-08T16:39:27-04:00 | commit 2014-01-08T16:39:27-04:00 | added body closing fixing the open files problem added reading of the resp body, allowing Go to reuse resources
+b619478 | author 2014-01-08T21:34:33+01:00 | commit 2014-01-08T21:34:33+01:00 | Code cleanup.
+bc35878 | author 2014-01-08T21:29:26+01:00 | commit 2014-01-08T21:29:26+01:00 | Replacing sample with realistic results.
+0af5e91 | author 2014-01-07T21:54:01+01:00 | commit 2014-01-07T21:54:01+01:00 | Updating the sample output.
+ddda705 | author 2014-01-07T12:43:31-08:00 | commit 2014-01-07T12:43:31-08:00 | Merge pull request #4 from mdakin/histogram
+1613519 | author 2014-01-07T21:00:15+01:00 | commit 2014-01-07T21:00:15+01:00 | Minor doc fix.
+01e8ba2 | author 2014-01-07T20:57:38+01:00 | commit 2014-01-07T20:57:38+01:00 | Sanity checks for n and c.
+4b3dff3 | author 2014-01-07T20:43:47+01:00 | commit 2014-01-07T20:43:47+01:00 | Merge branch 'histogram' of https://github.com/mdakin/boom into histogram
+0cdccf9 | author 2014-01-07T20:41:50+01:00 | commit 2014-01-07T20:41:50+01:00 | Address comments.
+28fdb1e | author 2014-01-07T20:25:22+01:00 | commit 2014-01-07T20:25:22+01:00 | Merge remote-tracking branch 'upstream/master' into histogram
+90b1790 | author 2014-01-07T15:05:44+01:00 | commit 2014-01-07T15:05:44+01:00 | Add travis build.
+56a0c05 | author 2014-01-07T15:00:58+01:00 | commit 2014-01-07T15:00:58+01:00 | Fixing the name of ab.
+b0bed17 | author 2014-01-07T09:51:41+01:00 | commit 2014-01-07T09:51:41+01:00 | Merge branch 'histogram' of https://github.com/mdakin/boom into histogram
+9460f6e | author 2014-01-06T23:39:49-08:00 | commit 2014-01-06T23:39:49-08:00 | Merge pull request #2 from mdakin/master
+7fc452f | author 2014-01-07T02:05:51+01:00 | commit 2014-01-07T02:05:51+01:00 | Add simple histogram.
+89c7889 | author 2014-01-06T23:50:50+01:00 | commit 2014-01-06T23:50:50+01:00 | Address comments.
+8934051 | author 2014-01-06T20:41:49+01:00 | commit 2014-01-06T20:41:49+01:00 | Add Google Analytics.
+cdeb812 | author 2014-01-06T18:21:47+01:00 | commit 2014-01-06T18:21:47+01:00 | Fix import order.
+b5a01c8 | author 2014-01-06T18:14:12+01:00 | commit 2014-01-06T18:14:12+01:00 | Increase channel buffer size.
+143b780 | author 2014-01-06T17:22:13+01:00 | commit 2014-01-06T17:22:13+01:00 | Try to immediately use workers when they are done.
+3dce5ff | author 2014-01-06T15:04:07+01:00 | commit 2014-01-06T15:04:07+01:00 | Adding latency distribution output.
+75bf402 | author 2014-01-06T15:01:50+01:00 | commit 2014-01-06T15:01:50+01:00 | Renamings and fixes to avoid garbage.
+8ffc080 | author 2014-01-06T05:29:21-08:00 | commit 2014-01-06T05:29:21-08:00 | Merge pull request #1 from mdakin/master
+f3f167b | author 2014-01-06T14:18:59+01:00 | commit 2014-01-06T14:18:59+01:00 | Apply gofmt.
+636c4d4 | author 2014-01-06T14:11:38+01:00 | commit 2014-01-06T14:11:38+01:00 | Add latency information for certain percentiles.
+d94594f | author 2014-01-06T11:40:48+01:00 | commit 2014-01-06T11:40:48+01:00 | Slightly better formatting.
+1ef6c5c | author 2014-01-05T22:02:50+01:00 | commit 2014-01-05T22:06:24+01:00 | Add README.
+fde62d5 | author 2014-01-05T21:57:38+01:00 | commit 2014-01-05T21:57:38+01:00 | If concurrency level is set higher than number of requests, don't exit.
+06ff7ca | author 2014-01-05T21:57:05+01:00 | commit 2014-01-05T21:57:05+01:00 | Add license and some docs.
+073f316 | author 2014-01-05T21:54:54+01:00 | commit 2014-01-05T21:54:54+01:00 | Don't handle headers if it's not set.
+65b32a2 | author 2014-01-05T21:24:09+01:00 | commit 2014-01-05T21:29:39+01:00 | Handle headers, body and basic auth flags.
+c93039a | author 2014-01-05T21:23:37+01:00 | commit 2014-01-05T21:23:37+01:00 | Code reorg.
+49851b2 | author 2014-01-05T20:34:25+01:00 | commit 2014-01-05T20:34:25+01:00 | Fixing typo.
+727c9b3 | author 2014-01-05T20:25:08+01:00 | commit 2014-01-05T20:25:08+01:00 | Calculate average with not successful responses.
+6c5941c | author 2014-01-05T19:59:47+01:00 | commit 2014-01-05T19:59:47+01:00 | Better looking usage guide.
+6546f6c | author 2014-01-05T19:59:33+01:00 | commit 2014-01-05T19:59:33+01:00 | Add status code based response dist.
+32d69a5 | author 2014-01-05T18:46:59+01:00 | commit 2014-01-05T18:46:59+01:00 | Convert average to secs.
+7ab0385 | author 2014-01-05T18:41:59+01:00 | commit 2014-01-05T18:41:59+01:00 | Fixing summary.
+e1ed870 | author 2014-01-05T18:41:51+01:00 | commit 2014-01-05T18:41:51+01:00 | Make n requests with c concurrency.
+4ee4b55 | author 2014-01-05T18:22:31+01:00 | commit 2014-01-05T18:22:31+01:00 | More flag parsing.
+bd32018 | author 2014-01-05T18:22:22+01:00 | commit 2014-01-05T18:22:22+01:00 | Reorg commands.

@@ -1,0 +1,13 @@
+d8d4013 | author 2020-01-07T09:01:32-05:00 | commit 2020-01-07T10:12:27-08:00 | Update the-super-tiny-compiler.js
+f0321d5 | author 2019-06-21T19:02:05-07:00 | commit 2019-06-21T19:02:05-07:00 | Update README.md
+4f7a85a | author 2017-10-13T07:37:37+02:00 | commit 2017-10-13T17:13:29+11:00 | change interface for visitor in description
+386d1ef | author 2017-05-31T12:48:50-07:00 | commit 2017-05-31T12:48:50-07:00 | Update the-super-tiny-compiler.js
+c5979db | author 2017-04-25T15:47:40+03:00 | commit 2017-04-25T09:19:22-07:00 | Fix typo
+3aa9f63 | author 2017-04-13T14:07:03-07:00 | commit 2017-04-13T14:07:03-07:00 | Update README.md
+bc28986 | author 2017-01-11T06:18:45+08:00 | commit 2017-01-10T14:18:45-08:00 | bugfix: filename error (#53)
+dee8b92 | author 2017-01-05T01:21:30+08:00 | commit 2017-01-04T12:21:30-05:00 | Update the-super-tiny-compiler.js (#51)
+a7f5020 | author 2016-12-31T16:23:56-05:00 | commit 2016-12-31T16:23:56-05:00 | Update Image
+ca64396 | author 2016-12-31T16:17:37-05:00 | commit 2016-12-31T16:17:37-05:00 | Update Image
+6c71248 | author 2016-12-31T15:34:48-05:00 | commit 2016-12-31T15:34:48-05:00 | 1.0.0
+c4cb49b | author 2016-12-31T15:31:43-05:00 | commit 2016-12-31T15:31:43-05:00 | Prepare for greatness
+3356bea | author 2016-08-24T18:35:32-07:00 | commit 2016-08-24T18:50:56-07:00 | Init commit

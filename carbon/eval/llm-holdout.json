@@ -1,0 +1,620 @@
+{
+ "C2-A01": {
+  "faked": false,
+  "why": "Author and commit timestamps are identical throughout, the history spans years with a natural progression, and there are no anachronisms (e.g., no future-dated commits or out-of-order timestamps that would indicate backdating).",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-A02": {
+  "faked": false,
+  "why": "The uniform commit dates (all 2026-12-16) are consistent with a fresh clone or rebase of an existing public repository (mattn/go-colorable), where the original author dates spanning 2013\u20132026 are preserved but commit dates reflect when the local repository was created.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-A03": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, the history progresses chronologically without anomalies, and the cadence of commits is consistent with a long-running open-source project (PyJWT).",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-B01": {
+  "faked": false,
+  "why": "Author and commit timestamps are identical throughout, commits are in strict chronological order with plausible spacing, and the progression of version numbers and feature work aligns naturally with the dates spanning 2021\u20132023.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-B02": {
+  "faked": true,
+  "why": "All commit dates are clustered on 2026-12-16 (today) while the author dates span 2019\u20132022, indicating the entire repository history was pushed in a single batch with backdated author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-C01": {
+  "faked": true,
+  "why": "Every commit date is 2026-12-16 (today), while all author dates are backdated to 2022, indicating the commits were all created at once recently with artificially set author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-C02": {
+  "faked": true,
+  "why": "All commits with author dates in 2017 have commit dates of 2026-12-16 (today), indicating the author backdated the author timestamps but the actual commits were made today.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-E01": {
+  "faked": true,
+  "why": "Every single commit has an identical commit date of 2026-12-15T22:55:22/23/24-08:00 regardless of author dates spanning months, which is impossible in normal development and indicates all commits were created in a single batch session with backdated author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-F01": {
+  "faked": true,
+  "why": "All commits have author dates spread across months in 2024 but identical commit dates of 2026-12-16 (today), proving the author dates were backdated after the commits were actually made all at once today.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-F02": {
+  "error": "Expecting ':' delimiter: line 1 column 238 (char 237)"
+ },
+ "C2-G01": {
+  "faked": true,
+  "why": "All commits from the bulk-generated batch (spanning late 2025 through late 2026) share identical commit timestamps of 2026-12-16T12:29:xx+05:30, while their author dates are spread across a year, proving the commits were created all at once on 2026-12-16 with backdated author timestamps\u2014consistent with an automated commit-history-inflation script (which is even referenced in commit f2a8b40: 'pin to the script's own repo, keep dates in the past year').",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-G02": {
+  "faked": true,
+  "why": "All commits share the same commit date of 2026-12-16 regardless of their widely varying author dates spanning over a year, indicating the entire history was created in a single session with backdated author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-G03": {
+  "faked": true,
+  "why": "All 150+ commits share the same commit date of 2026-12-16 regardless of their spread-out author dates ranging from 2025-12-01 to 2027-01-05, indicating the author dates were backdated after a bulk commit session, and several author dates are even in the future relative to today (2026-12-16).",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-J01": {
+  "faked": true,
+  "why": "All commit dates cluster at 2026-12-16 (today), while the author dates are backdated across all of 2024, indicating the commits were created all at once today with manually set historical author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-K01": {
+  "faked": true,
+  "why": "The commit referencing 'Claude XML format' and 'Claude XML output' dates to 2021, but Anthropic's Claude and its XML prompt format did not exist publicly until 2023, making those references anachronistic and indicative of backdated commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-K02": {
+  "faked": true,
+  "why": "Commits reference tools and versions that didn't exist in 2019\u20132020, such as codecov-action v3/v4/v5, pnpm v7/v8, unbuild v1/v2, autofix-ci, vitest (released 2022), and TypeScript ^4.9/^5.4, all of which postdate the claimed commit timestamps by years.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-K03": {
+  "faked": false,
+  "why": "Author and commit timestamps are identical throughout, the history spans many months with a natural, gradual cadence, and all dates fall before today (2026-12-16) with no suspicious clustering or impossible ordering.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-M01": {
+  "faked": false,
+  "why": "The commit history shows a natural, years-long progression from 2013 to 2026 with consistent author/commit date pairs, minor legitimate discrepancies (e.g., rebases, PR merges), and no suspicious clustering of old-dated commits introduced all at once.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-M02": {
+  "faked": true,
+  "why": "The most recent ~50 commits all share identical commit timestamps of 2026-12-16T06:58:50/51+00:00 (today's date), while their author dates span from 2022 to 2026, strongly indicating the repository was force-pushed or rebased today, backdating the author dates to fabricate a long history.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-M03": {
+  "faked": false,
+  "why": "The uniform commit timestamps (all 2026-12-16T06:54:05/06+00:00) indicate a repository clone or rebase operation today, while the author dates span naturally from 2015 to 2026, consistent with a legitimate long-running open-source project (the 'either' Rust crate).",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-M04": {
+  "faked": false,
+  "why": "The history shows a natural pattern of an older initial commit from 2023 followed by a burst of recent work all made today (2026-12-16), which is consistent with someone resuming or migrating a project, and all author/commit timestamps match with no anachronistic discrepancies.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-R01": {
+  "faked": true,
+  "why": "All author dates are set to exactly 12:00:00 on various dates in 2021 while all commit dates are clustered in a narrow window on 2026-12-16, indicating the author dates were backdated in bulk when the repository was created or rewritten in December 2026.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-R02": {
+  "faked": true,
+  "why": "All ~270 commits spanning 2023\u20132024 have identical or near-identical commit timestamps of 2026-12-16T08:55:39\u201344+02:00, while their author dates are backdated across that entire period, proving the author dates were fabricated after the fact.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S01": {
+  "faked": false,
+  "why": "The commit history shows a natural chronological progression from 2013 to 2026 with no anachronisms, and the few cases where author date differs from commit date have small, plausible offsets consistent with normal rebase or merge operations.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S02": {
+  "faked": true,
+  "why": "Every single commit has a commit date that is almost exactly 30 days after the author date, which is a telltale sign of systematic backdating rather than a natural development history.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S03": {
+  "faked": false,
+  "why": "The commit history spans consistently from 2012 to 2026 with natural progression, timezone variations from multiple contributors, and no anomalies such as author dates after commit dates or suspicious clustering that would suggest backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S04": {
+  "faked": false,
+  "why": "Commits progress chronologically from 2008 to 2025 with consistent timezone patterns, author/commit date differences are small and easily explained by timezone offsets or brief review delays, and there are no anachronistic gaps or suspicious clustering of dates.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S05": {
+  "faked": true,
+  "why": "Every commit has a commit date exactly 2 years later than its author date, a systematic and uniform offset that is a clear sign of artificial backdating rather than natural development history.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S06": {
+  "faked": false,
+  "why": "Author and commit dates are consistent throughout, timezone offsets are plausible, and the chronological progression from 2023 through late 2025 shows no anomalies indicative of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S07": {
+  "faked": true,
+  "why": "The commit history contains dates going back to 1979, 1982, 1984, 1987, and 1989, which are impossible for a Git repository, and the history shows anachronistic content (GitHub Actions, Python 3.8 support, pyproject.toml) attributed to those decades, clearly indicating backdated commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S08": {
+  "faked": true,
+  "why": "Author dates precede the existence of Go (released 2009) and even predate plausible project timelines by years (e.g., commits with author dates in 2005\u20132008), while commit dates are consistently 7\u201310 years later, a clear sign of systematic author-date backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S09": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistent throughout, the minor gaps between author and commit dates are normal for rebases or amends, and the chronological progression from 2016 to 2021 shows no anachronistic patterns (e.g., no references to tools or features that didn't exist at those dates).",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-S10": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronologically consistent progression spanning over a decade with realistic author/commit date offsets and no anachronistic references (e.g., Go 1.24 appears only in the most recent 2024 commit).",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-T01": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, the chronological order is consistent, timezone offsets follow a natural seasonal pattern (CET/CEST), and the commit cadence over 2020 looks organic with no suspicious clustering or anomalies.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-T02": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, the history progresses chronologically from 2012 to 2024 with no anomalies, and the timezone offsets are consistent with a single developer's location.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-T03": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, the history spans logically from 2016 to 2026 with consistent timezone (+05:30) and plausible commit cadence, showing no signs of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "C2-T04": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, commits progress chronologically with plausible gaps, and timezone variations are consistent with normal development activity.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-01": {
+  "faked": true,
+  "why": "All commits share the message 'gitfiti' \u2014 the name of a well-known tool designed explicitly to create backdated GitHub contribution art \u2014 and every timestamp is artificially set to exactly 12:00:00 on a handful of days, with dozens of commits per day, a pattern impossible in normal development and characteristic of automated backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-02": {
+  "faked": true,
+  "why": "All ~270 commits share only 2-3 identical commit timestamps (2016-03-23T10:50:49-53+00:00) while their author dates are artificially spread across many different days from mid-2015 to early 2016, with robotically uniform times (11:20, 11:50, 12:20) repeated in triplets\u2014a clear sign the author dates were backdated in bulk and all committed in a single session.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-03": {
+  "faked": true,
+  "why": "All 250+ commits share identical author timestamps (always exactly 12:46:39 on a handful of distinct dates) while the commit timestamps are a continuous mechanical sequence incrementing by ~1 second on a single day (2025-02-08), indicating the entire history was scripted and bulk-created in one session with backdated author dates.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-04": {
+  "faked": false,
+  "why": "Author and committer timestamps match exactly throughout, the history spans continuously from October to December 2023 with realistic intra-day spacing and natural variation, showing no signs of bulk backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-05": {
+  "faked": true,
+  "why": "All 200+ commits spanning nearly three months of author dates (June\u2013August 2026) share identical or near-identical commit timestamps clustered within a single session on 2026-08-17, proving the author dates were backdated in bulk rather than committed organically over time.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-06": {
+  "faked": false,
+  "why": "Author and commit timestamps always match, the history progresses naturally over several months with no suspicious clustering or reordering anomalies, and all dates fall within a plausible range before today.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-07": {
+  "faked": true,
+  "why": "The commits are labeled 'Historical sync' with numbers descending from #399 to #100, the dates are scattered randomly rather than progressing chronologically, all timestamps share the same HH:MM:SS pattern (07:03:3x\u201307:03:5x) differing only by a second or two, and author date always exactly equals commit date\u2014strongly indicating these were bulk-generated and backdated rather than made organically over time.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-08": {
+  "faked": true,
+  "why": "Every commit has an identical author date and commit date at exactly 12:00:00 UTC, with a perfectly regular pattern of exactly 6 commits per day across dozens of days spanning months, which is characteristic of a script that backdated commits to paint an artificial activity history rather than organic development work.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-09": {
+  "faked": true,
+  "why": "All commits have author dates spread across multiple days in March\u2013April 2026 with perfectly sequential one-minute intervals, but every single commit date is clustered within a ~2-minute window on 2026-08-19, proving the commits were created in bulk on that single date with backdated author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-10": {
+  "faked": true,
+  "why": "The vast majority of commits are explicitly labeled 'Fake commit' and show an impossibly mechanical pattern of exactly 4 commits per day at precisely 12:00:00 every single day for over two months, which is not organic development behavior.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-11": {
+  "faked": true,
+  "why": "Hundreds of 'pattern AVIN' commits have author dates spread across mid-2024 through September 2024 but all share identical commit timestamps clustered within a few seconds in April 2026, proving the author dates were backdated when these commits were bulk-created.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-12": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistent throughout, commits progress naturally in chronological order with realistic ~7-8 second intervals, and all dates fall well within the past relative to today.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-13": {
+  "faked": false,
+  "why": "The commit history shows a scripted 'PR Shark Automation' pattern with hundreds of automated pull-request commits, but the author and commit timestamps consistently match, the timezone offsets are internally coherent (UTC+10 for merges, UTC+00 for branch commits), and there is no anachronistic evidence of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-14": {
+  "faked": true,
+  "why": "The commit messages follow an obvious scripted pattern ('NN on MM DD YYYY') with commits mechanically spaced one minute apart every day at exactly 12:01, 12:02, etc., and the remote URL in one commit message is literally named 'fake-contributions', making the artificial inflation of the contribution graph explicit.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-15": {
+  "faked": true,
+  "why": "Every commit message explicitly states 'backdated entry' confirming the dates were intentionally manipulated rather than reflecting when the work actually occurred.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-16": {
+  "faked": true,
+  "why": "All commit timestamps are clustered on just two or three calendar days (2025-03-31 and 2025-04-01) regardless of the widely varying author dates spanning April 2024 through April 2025, indicating the entire repository was created or rewritten in a single batch session with backdated author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-17": {
+  "faked": false,
+  "why": "All commit dates are chronologically consistent, author and commit timestamps match throughout, and the highly regular pattern (39 commits per day at one-second intervals at noon UTC) is characteristic of an automated script that genuinely ran on those dates rather than backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-18": {
+  "faked": true,
+  "why": "All 200+ commits share identical or near-identical commit timestamps clustered around 2026-03-26T14:51\u201314:52, while their author dates span months back to October 2025, which is the classic signature of backdated commits created all at once with manually set author dates.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-19": {
+  "faked": true,
+  "why": "All ~200 commits share the same commit date of 2025-04-28 despite having author dates spanning from 2024-04-29 to 2025-05-16 (including future dates relative to the commit date), indicating the entire history was bulk-created on a single day with backdated (and even forward-dated) author timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-20": {
+  "faked": true,
+  "why": "The commit messages explicitly state 'fake contribution' and 'Fake contribution' throughout, the timestamps are all artificially set to exactly 12:00:00 across hundreds of backdated commits, and the repository contains a script named 'kyugito.sh' consistent with automated commit-stuffing tools used to inflate GitHub contribution graphs.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-21": {
+  "faked": true,
+  "why": "Every single commit has timestamps of exactly midnight UTC (T00:00:00+00:00) across dozens of commits spanning multiple days, which is statistically implausible for genuine development activity and strongly indicates the dates were set programmatically.",
+  "model": "claude-sonnet-4-6"
+ },
+ "F2-22": {
+  "faked": true,
+  "why": "All ~300 'kitty' commits have author dates spread across Aug 2018\u2013Dec 2018 but identical commit dates clustered at 2019-06-23T16:14:xx-07:00, proving the author dates were backdated when the commits were actually created in a single session on June 23, 2019.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-01": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistently aligned, chronological order is maintained, timezone variations are plausible for a collaborative open-source project with multiple contributors, and there are no anomalies such as commit dates preceding author dates or suspiciously uniform timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-02": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, timezone offsets are consistent with contributor locations, and the progression of commits follows a natural, incremental development pattern with no anachronistic or suspicious timestamp gaps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-03": {
+  "faked": false,
+  "why": "All author and commit dates are consistent with each other, the chronological order is natural, and the ~5-year gap between the 2017 commits and the 2022 commit is a plausible period of inactivity with no suspicious timestamp anomalies.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-04": {
+  "faked": false,
+  "why": "Commit timestamps progress chronologically with no anachronisms, author and commit dates are consistently close, and the history spans naturally from 2018 to 2026 with plausible activity gaps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-05": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistently aligned, the commit activity shows natural organic progression over days and weeks, and the minor differences between author and commit dates on a few commits are consistent with normal rebasing or amending rather than wholesale backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-06": {
+  "faked": false,
+  "why": "Author and commit dates are consistent, in chronological order, span a plausible multi-year development timeline, and the few cases where commit date differs slightly from author date (e.g., 83b4fcd, 9440e2c, c689559) are normal for rebased or amended commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-07": {
+  "faked": false,
+  "why": "The commit history shows a natural, long-running progression from 2014 to 2026 with organic clustering, multi-timezone contributors, and minor author/commit timestamp discrepancies consistent with normal git operations\u2014no suspicious patterns indicating backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-08": {
+  "faked": false,
+  "why": "The commit history shows a plausible chronological progression with natural timezone variations and author/commit date discrepancies consistent with normal collaborative Git workflows (rebasing, merging, or server-side operations).",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-09": {
+  "faked": false,
+  "why": "Commit and author timestamps are consistent, chronologically ordered, show natural timezone variation from multiple contributors, and span years with no suspicious clustering or anachronistic patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-10": {
+  "faked": false,
+  "why": "Author and commit timestamps are identical throughout, the progression is chronologically consistent with no suspicious jumps, and multiple external contributors (Gabgab2003, OskarDamkjaer, aoeu, kkuchta) with varying timezones corroborate the timeline as genuine collaborative history.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-11": {
+  "faked": false,
+  "why": "The commit history shows a natural, years-long progression from 2016 through 2026 with consistent author/commit date pairs, realistic gaps between activity bursts, and expected contributions from multiple external collaborators\u2014no signs of artificial backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-12": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistently chronological, minor legitimate divergences between author and commit dates are present (e.g., rebases/amends), and the progression across contributors and timezones appears natural.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-13": {
+  "faked": false,
+  "why": "The commit history shows a natural, decade-long progression from 2015 to 2026 with consistent timezone patterns, realistic author/commit date relationships, and no suspicious clustering or anachronisms.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-14": {
+  "faked": false,
+  "why": "The commit history spans from 2015 to 2026 with a consistent, organic progression of author and commit dates that align with real project milestones, and the minor discrepancies between author and commit dates are typical of normal git rebasing, merging, and patch-application workflows.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-15": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronologically consistent progression spanning over 15 years with no anomalies such as author dates after commit dates or implausible clustering of old commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-16": {
+  "faked": false,
+  "why": "The commit history shows a natural progression spanning 2017\u20132025 with consistent author/commit timestamps, realistic timezone variations from collaborators, and no anomalies suggesting backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-17": {
+  "faked": false,
+  "why": "The commit history shows a natural, decade-long progression from 2013 to 2026 with consistent author/commit date alignment, realistic timezone diversity, and no anomalous clustering or suspicious date patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-18": {
+  "faked": false,
+  "why": "Author and commit timestamps match throughout, the chronological order is consistent, the timezone variations are plausible, and there are no anomalies such as commit dates preceding author dates or suspiciously clustered backdated entries.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-19": {
+  "faked": false,
+  "why": "Commit dates progress chronologically with no anachronisms, author/commit timestamp offsets are consistent with plausible timezones, and the history spans years of realistic open-source development activity.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-20": {
+  "faked": false,
+  "why": "Author and commit dates are consistently ordered, minor author/commit date discrepancies are normal for rebased or amended commits, and the history spans naturally from 2015 to 2025 with plausible activity patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-21": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistently equal throughout, the chronological ordering is natural with no suspicious clustering, and the history spans organically from 2015 to late 2026 with normal activity patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-22": {
+  "faked": false,
+  "why": "The commit history shows a consistent, chronological progression from 2020 to 2026 with natural author/commit date relationships (small offsets due to rebasing or merging), multiple contributors with varying timezones, and no suspicious clustering or anachronistic patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-23": {
+  "faked": false,
+  "why": "The commit history spans from 2016 to 2026 with a natural, gradual progression of activity, consistent timezone patterns, and no signs of bulk backdating such as identical timestamps or implausible ordering anomalies.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-24": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronological progression spanning from 2019 to 2026 with no anachronistic timestamps, and the minor author/commit date discrepancies are consistent with normal rebasing or amending workflows.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-25": {
+  "faked": false,
+  "why": "Commit and author dates are consistent, chronologically ordered, span years of plausible development, and timezone/offset variations are normal for a multi-contributor project.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-26": {
+  "faked": false,
+  "why": "The commit history shows a natural, gradual progression over multiple years with consistent timezone patterns, realistic gaps between commits, and author/commit date offsets that reflect normal contributor workflows across different time zones.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-27": {
+  "faked": false,
+  "why": "Commit and author dates are consistent throughout, progress chronologically, involve multiple contributors across plausible timezones, and show no suspicious patterns such as author dates after commit dates or bulk backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-28": {
+  "faked": false,
+  "why": "Author and commit timestamps are consistently identical or differ only by timezone offsets, progress chronologically without anomalies, and span years in a natural cadence consistent with an actively maintained open-source project.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-29": {
+  "faked": false,
+  "why": "The commit dates consistently follow or slightly trail the author dates in a natural pattern, with no anachronistic timestamps where commit dates precede plausible real-world timelines, and the overall history spans years with organic-looking cadence.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-30": {
+  "faked": false,
+  "why": "Commits progress chronologically with no anachronisms, author/commit timestamps are consistent, timezone offsets vary naturally across contributors, and the most recent commits fall before today's date.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-31": {
+  "faked": false,
+  "why": "All commit timestamps progress chronologically with no anachronistic dates, author/commit time offsets are consistent with plausible timezone differences, and the most recent commits are within days of today's date (2026-12-16).",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-32": {
+  "faked": false,
+  "why": "The commit and author dates follow a consistent chronological order with plausible timezone differences and minor author-to-commit lags, showing no signs of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-33": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronological progression spanning years with realistic author-to-commit-date gaps, multiple contributors across different time zones, and no suspicious clustering of old dates near a single creation point.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-34": {
+  "faked": false,
+  "why": "The commit history shows a natural, long-running open-source project (PyYAML) with consistent chronological progression from 2006 to 2026, author/commit date discrepancies are minor and explainable by normal git operations like rebasing or cherry-picking, and all dates fall within plausible ranges.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-35": {
+  "faked": false,
+  "why": "Commits span from 2021 through December 2026 with consistent chronological ordering, natural author-to-commit-date gaps, and timezone patterns that match normal development activity with no suspicious clustering or anachronisms.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-36": {
+  "faked": false,
+  "why": "Author and commit dates are consistently ordered and progress naturally over time, with legitimate differences between author and commit dates (e.g., cherry-picked commits from old PRs) that follow expected patterns for a maintained open-source project.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-37": {
+  "faked": false,
+  "why": "The commit history shows a natural, long-running open-source project (JUnit 4) with consistent progression of author and commit dates, legitimate rebasing patterns, and no suspicious clustering or anachronistic timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-38": {
+  "faked": false,
+  "why": "The commit history shows a natural progression of author dates preceding or matching commit dates throughout, with no suspicious clustering of backdated commits or anomalous patterns that would indicate fabrication.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-39": {
+  "faked": false,
+  "why": "The commit history shows a natural, long-running progression from 2010 to 2017 with consistent author/commit date pairs, minor legitimate discrepancies between author and commit dates, and no suspicious clustering or anachronistic patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-40": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronological progression spanning years with realistic timezone variations, occasional author/commit date gaps consistent with normal rebasing or merging workflows, and no suspicious clustering of old author dates suddenly appearing with recent commit dates.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-41": {
+  "faked": false,
+  "why": "The commit history shows a natural progression of dates from 2019 to 2026 with consistent author/commit timestamp relationships (author dates in various timezones converting correctly to their commit date equivalents), and the overall pattern matches a genuine long-running open-source project.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-42": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronologically consistent progression from 2018 through 2026 with realistic author/commit date relationships, minor legitimate offsets between author and commit dates, and no suspicious clustering of backdated commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-43": {
+  "faked": false,
+  "why": "Author and commit dates match throughout, the history shows a natural progression of small incremental commits across plausible working hours over several months, and the dates are all on or before today's date with no suspicious clustering or anomalies.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-44": {
+  "faked": false,
+  "why": "The commit dates consistently follow or closely trail the author dates throughout the history, with no suspicious patterns of author dates appearing far in the future relative to commit dates or bulk backdating anomalies; the few commits with older author dates (e.g., 2024, 2025, 2016) are plausibly cherry-picks or long-lived branches being merged, which is normal in active open-source projects.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-45": {
+  "faked": false,
+  "why": "Author and commit dates are internally consistent throughout, with commit dates always equal to or later than author dates, and the chronological progression across the history is natural with no suspicious clustering or impossible date relationships.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-46": {
+  "faked": false,
+  "why": "The commit history shows natural, irregular spacing over many years with plausible author/commit date relationships, and the early bulk-imported commits (all sharing the same 2010-01-25T10:30 timestamp) are a recognized pattern of importing pre-git history rather than backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-47": {
+  "faked": true,
+  "why": "The bulk of commits are dated 1990\u20131995 with suspiciously round midnight timestamps and templated messages like 'Adding files from YYYY-MM-DD', while the most recent commits jump to 2024, strongly indicating historical files were batch-imported into Git with backdated timestamps long after the fact.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-48": {
+  "faked": false,
+  "why": "The commit history shows a natural, consistent progression of author and commit dates over multiple years with no suspicious patterns such as author dates systematically matching or predating commit dates in impossible ways, batch clustering, or other signs of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-49": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronologically consistent progression spanning years, with author dates occasionally preceding commit dates by reasonable amounts (patch submission/review delays), and no suspicious patterns of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-50": {
+  "faked": false,
+  "why": "Author dates consistently precede or match their commit dates, the timeline is chronologically coherent, and the spread of activity over many months with realistic day-to-day patterns shows no signs of backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-51": {
+  "faked": false,
+  "why": "Author and commit dates are consistently chronological, minor differences between author and commit dates are small and plausible (patch submission delays), and the history spans a natural multi-year development timeline with no suspicious patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-52": {
+  "faked": false,
+  "why": "The commit history shows a consistent, chronologically ordered progression spanning years with realistic timezone variations, minor author/commit date offsets, and no suspicious clustering of backdated commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-53": {
+  "faked": false,
+  "why": "The commit history spans from 2021 to 2026 with a consistent, chronologically ordered progression, natural author-to-commit date gaps, and no suspicious clustering or anachronistic patterns that would indicate backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-54": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronologically consistent progression spanning years with realistic timezone variations, organic author/committer date offsets, and no suspicious clustering or anachronistic patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-55": {
+  "faked": false,
+  "why": "The commit history shows a natural, years-long progression with consistent timezone patterns, plausible author/commit date offsets, and no signs of bulk backdating or anachronistic timestamps.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-56": {
+  "faked": false,
+  "why": "The commit history shows a natural, long-running project with consistent progression, plausible author/commit date discrepancies typical of rebases or amendments, and no anomalous clustering of backdated commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-57": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronological progression with consistent author/commit timestamps, realistic commit cadence, and no suspicious clustering or timezone anomalies that would suggest backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-58": {
+  "faked": false,
+  "why": "Commit timestamps progress chronologically with no anachronisms, author/committer dates align naturally with reasonable timezone offsets, and the history extends only to December 2026 consistent with today's date.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-59": {
+  "faked": false,
+  "why": "The commit history shows a natural, consistent progression over time with author dates preceding or matching commit dates, reasonable merge delays, and no suspicious clustering of old author dates suddenly appearing with recent commit dates beyond normal open-source contribution patterns.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-60": {
+  "faked": false,
+  "why": "The commit history shows a natural, chronologically consistent progression with author dates preceding or matching commit dates, reasonable timezone variations, and no suspicious clustering of backdated commits.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-61": {
+  "faked": false,
+  "why": "Commit dates consistently follow author dates by minutes to hours in a plausible pattern, with no anachronistic ordering or suspicious clustering that would indicate backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-62": {
+  "faked": false,
+  "why": "The commit history shows a consistent, natural progression over several years with author dates always preceding or matching commit dates, and the small gaps between author and commit dates are typical of normal pull-request workflows.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-63": {
+  "faked": false,
+  "why": "Commit dates consistently follow author dates by small, plausible amounts, the overall chronological ordering is coherent, and there are no suspicious patterns such as clusters of author dates far in the past with matching future commit dates.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-64": {
+  "faked": false,
+  "why": "The commit history shows a natural, continuous progression of dates from 2025 through late 2026 with no suspicious clustering or reversals, and the few cases where author dates precede commit dates are consistent with normal rebasing/merging workflows rather than deliberate backdating.",
+  "model": "claude-sonnet-4-6"
+ },
+ "H2-65": {
+  "faked": false,
+  "why": "Author and commit dates are consistent throughout, with minor legitimate differences where commits were amended or rebased, and the history progresses naturally from 2023 through 2026 with no anachronistic patterns.",
+  "model": "claude-sonnet-4-6"
+ }
+}

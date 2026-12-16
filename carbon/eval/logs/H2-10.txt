@@ -1,0 +1,22 @@
+b5a2e38 | author 2019-06-04T09:49:53+02:00 | commit 2019-06-04T09:49:53+02:00 | Merge pull request #20 from Gabgab2003/patch/double_clientids
+d3d0fe3 | author 2019-05-21T16:54:36+02:00 | commit 2019-05-21T16:54:36+02:00 | Work in kkuchta's changes
+806765f | author 2019-05-12T12:07:21+02:00 | commit 2019-05-12T12:07:21+02:00 | Fixed client_ids not clearing after restart
+4f47427 | author 2019-05-11T20:49:19+02:00 | commit 2019-05-11T20:49:19+02:00 | 	modified:   server.rb
+45044b5 | author 2019-05-10T16:30:08+02:00 | commit 2019-05-10T16:30:08+02:00 | Add Contributing file
+fce722d | author 2019-05-10T16:21:56+02:00 | commit 2019-05-10T16:21:56+02:00 | Update readme to point to Install file
+a38f106 | author 2019-05-09T14:25:50+02:00 | commit 2019-05-09T14:25:50+02:00 | Added install file
+455d720 | author 2019-05-09T12:07:23+02:00 | commit 2019-05-09T12:07:23+02:00 | Added MIT License
+9d86882 | author 2019-05-08T14:55:45+02:00 | commit 2019-05-08T14:55:45+02:00 | Merge pull request #10 from OskarDamkjaer/patch-1
+7526c5f | author 2019-05-08T14:11:18+02:00 | commit 2019-05-08T14:11:18+02:00 | Minor spell-fixes
+f3694ed | author 2019-05-08T12:23:25+02:00 | commit 2019-05-08T12:23:25+02:00 | Merge pull request #5 from aoeu/patch-1
+cf478a3 | author 2019-05-07T23:16:59-04:00 | commit 2019-05-07T23:16:59-04:00 | Fix mispelling
+f004f74 | author 2019-05-07T17:41:56+02:00 | commit 2019-05-07T17:41:56+02:00 | Update README.md
+1e6ace5 | author 2019-05-07T17:39:46+02:00 | commit 2019-05-07T17:39:46+02:00 | Update README.md
+3cd1ac5 | author 2019-05-07T17:29:46+02:00 | commit 2019-05-07T17:29:46+02:00 | Update README.md
+b9bc222 | author 2019-05-07T17:00:39+02:00 | commit 2019-05-07T17:00:39+02:00 | Update README.md
+c15c10b | author 2019-05-07T16:46:07+02:00 | commit 2019-05-07T16:46:07+02:00 | Update README.md
+fc3aa99 | author 2019-05-07T16:42:31+02:00 | commit 2019-05-07T16:42:31+02:00 | Create README.md
+c9b1c71 | author 2019-05-07T16:31:05+02:00 | commit 2019-05-07T16:31:05+02:00 | Cleaned up and using better CSS
+28cc0b1 | author 2019-05-07T11:47:02+02:00 | commit 2019-05-07T11:47:02+02:00 | Fix multiple windows
+3c7d651 | author 2019-05-06T18:31:12+02:00 | commit 2019-05-06T18:31:12+02:00 | Switched to using redis pubsub for async communication
+4a4e22f | author 2019-05-04T17:51:07+02:00 | commit 2019-05-04T17:51:07+02:00 | Sorta works

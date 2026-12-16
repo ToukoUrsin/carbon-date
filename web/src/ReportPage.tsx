@@ -42,9 +42,10 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
   const bad = useMemo(() => rep.commits.filter(c => c.k === 'impossible').sort((a, b) => (b.f! - b.c) - (a.f! - a.c)), [rep])
   const [showAll, setShowAll] = useState(false)
   const [copied, setCopied] = useState(false)
-  const fromY = bad.length ? year(Math.min(...bad.map(c => c.a))) : (rep.commits.length ? year(Math.min(...rep.commits.map(c => c.a))) : new Date().getUTCFullYear())
-  const toY = bad.length ? year(Math.min(...bad.map(allowed))) : undefined
-  const amberLine = s.tool_signature ? <>The commit messages match {s.tool_signature.tool}, a public tool for drawing contribution graphs.</>
+  const late = s.level === 'amber' ? rep.commits.filter(c => c.c - c.a > 86400) : []
+  const fromY = late.length && !bad.length ? year(Math.min(...late.map(c => c.a))) : bad.length ? year(Math.min(...bad.map(c => c.a))) : (rep.commits.length ? year(Math.min(...rep.commits.map(c => c.a))) : new Date().getUTCFullYear())
+  const toY = bad.length ? year(Math.min(...bad.map(allowed))) : late.length ? year(Math.max(...late.map(c => c.c))) : undefined
+  const amberLine = s.typed_clock && !s.one_sitting ? <>{n(s.typed_clock.commits)} commits on {n(s.typed_clock.days)} different days all show the same time to the second, {s.typed_clock.time}. A clock does not repeat like that; typed dates do.</> : s.tool_signature ? <>The commit messages match {s.tool_signature.tool}, a public tool for drawing contribution graphs.</>
     : s.one_sitting ? <>{n(s.one_sitting.commits)} commits showing dates across {n(s.one_sitting.author_span_days)} days were all recorded within one hour on {day(Date.parse(s.one_sitting.committed_from) / 1000)}.</>
     : s.block_shift ? <>{n(s.block_shift.commits)} commits were each recorded about {n(s.block_shift.days)} days after the date they show.</> : null
   const verdict = s.level === 'amber' ? <>The dates on this history were written after the work.</> : s.level === 'red'
@@ -66,11 +67,11 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
           <h1 className="verdict">{verdict}</h1>
           <p className="lede">{sub}</p>
         </div>
-        {toY ? <YearGlyph from={fromY} to={toY} cell={11} label={`commits dated ${fromY}, contents from ${toY}`} /> : null}
+        {toY ? <YearGlyph from={fromY} to={toY} cell={11} tone={bad.length ? 'red' : 'amber'} label={`commits dated ${fromY}, contents from ${toY}`} /> : null}
       </div>
       <section className="fig">
-        <Graph commits={rep.commits} />
-        <div className="legend"><span><i className="sw g" />Where the commit dates put the work</span>{bad.length > 0 && <span><i className="sw r" />Moved to the earliest date its contents allow</span>}<span><i className="sw k" />Contents consistent with the date</span></div>
+        <Graph commits={rep.commits} amber={s.level === 'amber'} />
+        <div className="legend"><span><i className="sw g" />Where the commit dates put the work</span>{bad.length > 0 && <span><i className="sw r" />Moved to the earliest date its contents allow</span>}{s.level === 'amber' && <span><i className="sw a" />Moved to the day it was really recorded</span>}<span><i className="sw k" />Contents consistent with the date</span></div>
       </section>
       {bad.length > 0 && <section>
         <h2>The proof, commit by commit</h2>

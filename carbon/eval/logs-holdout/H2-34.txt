@@ -1,0 +1,300 @@
+a93e028 | author 2026-12-14T11:57:22-08:00 | commit 2026-12-14T11:57:22-08:00 | limit sexagesimal int construction to 1000 places (#1036)
+d079425 | author 2026-12-14T09:49:14-08:00 | commit 2026-12-14T09:49:14-08:00 | Fix merge keys regressions, add tests (#1018)
+29d7735 | author 2026-11-20T14:34:25-08:00 | commit 2026-11-20T14:34:25-08:00 | Expose/test libyaml recursion controls (#1010)
+f5e4504 | author 2026-10-07T15:14:54-07:00 | commit 2026-10-07T15:14:54-07:00 | Minimal CI refresh for 3.15 (#971)
+34a9bf8 | author 2026-06-17T18:15:29-04:00 | commit 2026-06-17T18:15:29-04:00 | Dos in merge key (#937)
+d51d8a1 | author 2025-09-25T11:13:58-07:00 | commit 2025-09-25T11:13:58-07:00 | Update CI and Build Targets for Python 3.14 and Windows/arm64 (#864)
+69c141a | author 2024-08-06T15:43:04-07:00 | commit 2024-08-06T15:43:04-07:00 | Refresh CHANGES from release/6.0, bump to 7.0.0.dev0 (#821)
+f74f335 | author 2024-08-06T13:06:05-07:00 | commit 2024-08-06T13:06:05-07:00 | fix `setup.py test` and issue deprecation warning (#820)
+a2d19c0 | author 2024-06-10T15:24:15-07:00 | commit 2024-06-10T15:24:15-07:00 | Conditional support for Cython3.x, CI updates (#808)
+48838a3 | author 2023-11-14T08:25:37-08:00 | commit 2023-11-14T08:25:37-08:00 | restore windows x86_64 3.8 Python job (#765)
+a98fd60 | author 2021-11-24T16:37:09-08:00 | commit 2023-11-10T11:37:15-08:00 | Move tests to pytest
+155ec46 | author 2023-08-29T15:06:59-07:00 | commit 2023-08-29T15:07:06-07:00 | disable CI trigger on PR edits
+e9bf819 | author 2023-08-10T12:55:28-07:00 | commit 2023-08-28T15:29:42-07:00 | Python 3.12 + musllinux_1_1_x86_64 wheel support * misc CI updates
+a15d90a | author 2023-07-18T01:38:18+02:00 | commit 2023-08-28T15:29:27-07:00 | 6.0.1 release
+27f9a99 | author 2023-07-18T00:53:03+02:00 | commit 2023-08-28T15:29:14-07:00 | block Cython 3.0+ as a build dep (#702)
+957ae4d | author 2022-09-14T00:12:45+02:00 | commit 2022-09-13T15:22:16-07:00 | Add python 3.11 support (#663)
+0abad85 | author 2022-07-11T15:31:43-07:00 | commit 2022-07-11T17:31:22-07:00 | security disclosure docs
+8cdff2c | author 2021-10-13T12:04:44-07:00 | commit 2021-10-13T12:12:51-07:00 | 6.0 release
+a4fb55e | author 2021-10-13T12:00:50-07:00 | commit 2021-10-13T12:12:44-07:00 | Update Python 3.10 versions for Windows build
+e45b964 | author 2021-10-13T11:57:52-07:00 | commit 2021-10-13T11:57:52-07:00 | Add Python 3.10 to tox.ini
+4808fba | author 2021-09-29T14:32:20-07:00 | commit 2021-10-04T15:11:05-04:00 | 6.0b1 release
+d5aba40 | author 2021-09-23T16:14:47-07:00 | commit 2021-09-29T13:53:30-07:00 | Omnibus CI/artifact build update
+a6d384c | author 2021-09-23T15:30:53-07:00 | commit 2021-09-23T15:34:34-07:00 | Various setup fixes
+8f3f979 | author 2021-09-23T14:44:20-07:00 | commit 2021-09-23T14:44:20-07:00 | No longer using appveyor
+c274365 | author 2021-09-23T13:46:48-07:00 | commit 2021-09-23T14:43:55-07:00 | The yaml.load{,_all} functions require Loader= now
+2f87ac4 | author 2021-09-23T06:26:42-07:00 | commit 2021-09-23T14:43:02-07:00 | Add a basic test file for yaml.load and yaml.dump
+7bd92df | author 2021-09-22T15:49:45-07:00 | commit 2021-09-23T14:42:00-07:00 | Makefile tweaks
+8f27932 | author 2021-02-06T00:39:43+01:00 | commit 2021-09-23T14:42:00-07:00 | Fix float resolver for '.' and '._'
+575d2f4 | author 2021-09-22T16:32:47-04:00 | commit 2021-09-23T14:42:00-07:00 | Use with statements to eliminate ResourceWarnings
+779bdb1 | author 2021-09-22T22:47:11+03:00 | commit 2021-09-23T14:42:00-07:00 | Use python3 in the Makefile
+a31a4fb | author 2021-09-22T22:45:42+03:00 | commit 2021-09-23T14:42:00-07:00 | Remove Python 2 support and simplify
+fecae10 | author 2021-09-22T20:07:36+03:00 | commit 2021-09-23T14:42:00-07:00 | Define PyString_GetExact as Bytes
+82db283 | author 2021-09-22T19:11:10+03:00 | commit 2021-09-23T14:42:00-07:00 | Fix warning errors of the libyaml binding
+b3d2d67 | author 2021-09-22T01:18:03+02:00 | commit 2021-09-23T14:42:00-07:00 | Add a test for the YAML 1.1 types
+961ce9d | author 2021-09-22T11:51:14-04:00 | commit 2021-09-23T14:42:00-07:00 | Fix issue with representing Enum types
+141afdd | author 2021-09-22T10:30:55-04:00 | commit 2021-09-22T10:30:55-04:00 | Correct spelling of “hexadecimal”
+23120f8 | author 2021-09-05T16:09:26-04:00 | commit 2021-09-22T15:52:05+02:00 | Update tox.ini
+28af8b2 | author 2021-09-21T15:57:14-04:00 | commit 2021-09-22T15:52:05+02:00 | Remove 3.5 from Appveyor
+00be495 | author 2021-09-02T16:47:31-04:00 | commit 2021-09-22T15:52:05+02:00 | Simplify python_requires
+f5bd560 | author 2021-09-02T16:45:48-04:00 | commit 2021-09-22T15:52:05+02:00 | Remove 2.7 from CI
+f20947a | author 2021-09-02T16:41:22-04:00 | commit 2021-09-22T15:52:05+02:00 | Move code from lib3 to lib
+dc0c4c1 | author 2021-09-02T16:34:44-04:00 | commit 2021-09-22T15:52:05+02:00 | Remove 2.7 support
+e5f6dad | author 2021-09-02T14:34:48-04:00 | commit 2021-09-22T15:52:05+02:00 | Remove py35 from tox.ini
+7f35bb5 | author 2021-03-05T17:51:25-08:00 | commit 2021-09-22T15:52:05+02:00 | Explode multiarch matrix for ML2014/aarch64/s390x
+702b176 | author 2020-11-19T10:09:23-05:00 | commit 2021-09-02T09:23:19-07:00 | Updated the content of the README.md file
+99d27e7 | author 2019-08-05T12:20:59+02:00 | commit 2021-09-02T09:23:19-07:00 | Change README format to Markdown
+ee37f46 | author 2021-01-20T16:38:14-05:00 | commit 2021-01-20T16:40:50-05:00 | 5.4.1 release
+2b37f15 | author 2021-01-20T13:15:18-08:00 | commit 2021-01-20T16:39:29-05:00 | Fix stub compat with older pyyaml versions that may unwittingly load it
+58d0cb7 | author 2021-01-19T14:07:59-05:00 | commit 2021-01-19T14:07:59-05:00 | 5.4 release
+a60f7a1 | author 2020-01-22T16:07:06-05:00 | commit 2021-01-13T17:51:32-05:00 | Fix compatibility with Jython
+ee98abd | author 2021-01-13T13:44:38-08:00 | commit 2021-01-13T16:58:40-05:00 | Run CI on PR base branch changes
+ddf2033 | author 2020-04-06T11:14:45+02:00 | commit 2021-01-13T16:58:40-05:00 | constructor.timezone: __copy_ & __deepcopy__
+fc914d5 | author 2020-09-18T00:29:02-07:00 | commit 2021-01-13T16:58:40-05:00 | Avoid repeatedly appending to yaml_implicit_resolvers
+a001f27 | author 2021-01-09T10:53:23-05:00 | commit 2021-01-13T16:58:40-05:00 | Fix for CVE-2020-14343
+fe15062 | author 2020-12-23T11:23:58-05:00 | commit 2021-01-13T16:58:40-05:00 | Add 3.9 to appveyor file for completeness sake
+1e1c7fb | author 2020-12-23T11:05:57-05:00 | commit 2021-01-13T16:58:40-05:00 | Add a newline character to end of pyproject.toml
+0b6b7d6 | author 2020-12-23T10:49:12-05:00 | commit 2021-01-13T16:58:40-05:00 | Start sentences and phrases for capital letters
+c976915 | author 2020-12-23T10:38:09-05:00 | commit 2021-01-13T16:58:40-05:00 | Shell code improvements
+d6572c3 | author 2020-12-23T10:34:52-05:00 | commit 2021-01-13T16:58:40-05:00 | Remove unneeded quotes
+c5fb909 | author 2020-12-23T10:32:36-05:00 | commit 2021-01-13T16:58:40-05:00 | Use long forms for docker run options
+492bcba | author 2020-12-23T10:28:17-05:00 | commit 2021-01-13T16:58:40-05:00 | Better (non)use of literal form scalars
+c851ff7 | author 2020-12-23T10:07:24-05:00 | commit 2021-01-13T16:58:40-05:00 | Replace ${{ x }} with ${{x}}
+13c7aec | author 2020-12-23T10:03:03-05:00 | commit 2021-01-13T16:58:40-05:00 | Reduce long lines and adjust blank lines for clarity
+219fe65 | author 2020-12-23T09:53:43-05:00 | commit 2021-01-13T16:58:40-05:00 | Don't overindent sequences in maps
+6a19fd7 | author 2020-12-23T10:24:14-05:00 | commit 2021-01-13T16:58:40-05:00 | Rename ci.yml to YAML preferred ci.yaml
+4927e75 | author 2020-12-23T10:21:57-05:00 | commit 2021-01-13T16:58:40-05:00 | Add py29 to tox.ini envlist
+89f6085 | author 2020-12-11T21:12:08-05:00 | commit 2021-01-13T16:58:40-05:00 | Build modernization (GHA, wheels, setuptools) (#407)
+3effcec | author 2020-04-01T00:57:16+02:00 | commit 2020-04-01T00:57:16+02:00 | Update list of maintainers
+d0d660d | author 2020-03-20T00:19:38+05:30 | commit 2020-03-19T19:49:38+01:00 | Add ARM64 jobs in Travis-CI (#366)
+538b5c9 | author 2020-03-18T21:39:39+01:00 | commit 2020-03-18T14:09:19-07:00 | Update announcement.msg
+8a01c99 | author 2020-03-18T13:54:08-07:00 | commit 2020-03-18T21:58:22+01:00 | Move test files back into tests/data/
+91bca4b | author 2020-03-17T20:52:26+01:00 | commit 2020-03-17T20:52:26+01:00 | Update version to 5.3.1
+5080ba5 | author 2020-03-17T19:09:55+01:00 | commit 2020-03-17T19:09:55+01:00 | Prevents arbitrary code execution during python/object/new constructor (#386)
+2f463cf | author 2020-01-06T21:09:53+01:00 | commit 2020-01-06T21:13:22+01:00 | Update announcement.msg
+377092f | author 2020-01-06T20:37:50+01:00 | commit 2020-01-06T20:37:50+01:00 | Changes for 5.3
+69b025a | author 2019-12-20T20:41:29+01:00 | commit 2019-12-21T22:49:24+01:00 | Changes for 5.3b1
+4fcdcdb | author 2019-12-16T21:31:04+01:00 | commit 2019-12-20T20:38:46+01:00 | Add tests for timezone (#363)
+96d65f3 | author 2019-12-15T17:59:22+01:00 | commit 2019-12-20T20:38:46+01:00 | Create timezone-aware datetimes when parsed as such (#163)
+49b3548 | author 2019-12-14T00:59:14+01:00 | commit 2019-12-20T20:38:46+01:00 | tox.ini: passenv = PYYAML_TEST_GROUP
+36fdf0c | author 2019-12-14T00:40:56+01:00 | commit 2019-12-20T20:38:46+01:00 | remove some unused imports (#260)
+e1ffe1a | author 2019-12-13T17:30:52-06:00 | commit 2019-12-20T20:38:46+01:00 | increase size of index, line, and column fields (#310)
+f1ab37d | author 2019-12-09T17:32:56+02:00 | commit 2019-12-20T20:38:46+01:00 | Fix for Python 3.10 (#329)
+252b4fe | author 2019-12-08T09:46:19-08:00 | commit 2019-12-20T20:38:46+01:00 | Document that PyYAML is implemented with Cython (#244)
+d137e82 | author 2019-12-08T18:43:47+01:00 | commit 2019-12-20T20:38:46+01:00 | Use full_load in yaml-highlight example (#359)
+a826f54 | author 2019-12-08T17:01:02+01:00 | commit 2019-12-20T20:38:46+01:00 | Enable certain unicode tests when maxunicode not > 0xffff
+0716ae2 | author 2019-12-08T11:18:04-05:00 | commit 2019-12-20T20:38:46+01:00 | Fix reader for Unicode code points over 0xFFFF (#351)
+6549385 | author 2019-12-07T22:44:29+01:00 | commit 2019-12-07T22:44:29+01:00 | Add use of safe_load() function in README (#285)
+03b378d | author 2019-12-07T22:40:48+01:00 | commit 2019-12-07T22:40:48+01:00 | Allow add_multi_constructor with None (#358)
+5a0cfab | author 2019-12-07T22:34:23+01:00 | commit 2019-12-07T22:34:23+01:00 | Fix handling of __slots__ (#161)
+eb459f8 | author 2019-06-24T21:06:20+10:00 | commit 2019-12-04T00:31:05+01:00 | Fix up small typo
+e21af4a | author 2019-04-11T14:20:14+03:00 | commit 2019-12-04T00:04:05+01:00 | Use `is` instead of equality for comparing with None
+de11e43 | author 2019-03-15T11:21:40-07:00 | commit 2019-12-03T23:58:55+01:00 | fix typos and stylistic nit
+a7a9787 | author 2019-11-09T08:41:02+01:00 | commit 2019-12-03T23:38:13+01:00 | fixup! setup.py: python_requires='!=3.4.*',
+039c9eb | author 2019-11-09T08:39:19+01:00 | commit 2019-12-03T23:38:13+01:00 | setup.py: Remove support for EOL Python 3.4
+6544c30 | author 2019-11-09T08:38:06+01:00 | commit 2019-12-03T23:38:13+01:00 | tox.ini: Add py38 and remove py34
+6d854b1 | author 2019-11-09T08:36:44+01:00 | commit 2019-12-03T23:38:13+01:00 | Travis CI: Test on Python 3.8 production release
+15e0e80 | author 2019-12-03T00:11:10+01:00 | commit 2019-12-03T23:36:50+01:00 | Fix appveyor.yml to use libyaml tag not branch
+a5c2a04 | author 2019-12-02T20:58:55+01:00 | commit 2019-12-02T21:13:24+01:00 | Version 5.2
+f4fd3fb | author 2019-11-26T14:01:02-08:00 | commit 2019-11-27T23:00:21+01:00 | Windows build tweaks
+f813bc0 | author 2019-11-21T14:41:06+01:00 | commit 2019-11-25T23:39:55+01:00 | Changes for 5.2b1
+3f3c373 | author 2019-11-21T14:43:45-08:00 | commit 2019-11-25T23:39:55+01:00 | bump version to 5.2b1
+8c5e47f | author 2019-11-18T15:55:27+01:00 | commit 2019-11-20T20:48:47+01:00 | Move constructor for object/apply to Unsafe
+4a31b16 | author 2019-06-11T22:53:40+02:00 | commit 2019-11-18T12:28:20+01:00 | Change default loader for add_implicit_resolver, add_path_resolver
+a5394c0 | author 2019-03-19T10:34:39-07:00 | commit 2019-11-18T11:59:54+01:00 | Add custom constructors to multiple loaders
+8d7a780 | author 2019-03-31T16:17:49+02:00 | commit 2019-11-18T11:59:54+01:00 | Change default loader for yaml.add_constructor (#287)
+8a7d0ed | author 2019-03-31T16:16:27+02:00 | commit 2019-11-18T11:59:54+01:00 | Update CHANGES for 5.1 (#280)
+31f2279 | author 2019-03-31T16:14:50+02:00 | commit 2019-11-18T11:59:54+01:00 | Fix logic for quoting special characters (#276)
+0f64cbf | author 2019-07-30T17:40:33-07:00 | commit 2019-07-30T18:21:30-07:00 | changes for 5.1.2 release
+5986257 | author 2019-06-05T18:01:01-07:00 | commit 2019-06-06T15:14:10-07:00 | changes for 5.1.1 release
+e471e86 | author 2019-03-13T08:45:34-07:00 | commit 2019-03-13T08:45:34-07:00 | Updates for 5.1 release
+9141e90 | author 2019-03-12T11:35:50-07:00 | commit 2019-03-12T16:22:31-07:00 | Windows Appveyor build
+d6cbff6 | author 2019-03-07T11:52:02+01:00 | commit 2019-03-12T16:22:31-07:00 | Skip certain unicode tests when maxunicode not > 0xffff
+69103ba | author 2019-03-06T21:57:05-08:00 | commit 2019-03-12T16:22:20-07:00 | Update .travis.yml to use libyaml 0.2.2
+91c9435 | author 2019-02-23T22:43:32-08:00 | commit 2019-03-08T09:09:48-08:00 | Squash/merge pull request #105 from nnadeau/patch-1
+507a464 | author 2019-02-23T22:24:40+01:00 | commit 2019-03-08T09:09:48-08:00 | Make default_flow_style=False
+07c88c6 | author 2018-03-16T23:25:44+01:00 | commit 2019-03-08T09:09:48-08:00 | Allow to turn off sorting keys in Dumper
+611ba39 | author 2017-11-26T12:18:02-08:00 | commit 2019-03-08T09:09:48-08:00 | Include license file in the generated wheel package
+857dff1 | author 2019-02-23T21:12:43+01:00 | commit 2019-03-08T09:09:48-08:00 | Apply FullLoader/UnsafeLoader changes to lib3
+0cedb2a | author 2019-02-17T19:22:58-08:00 | commit 2019-03-08T09:09:48-08:00 | Deprecate/warn usage of yaml.load(input)
+d13a3d0 | author 2018-02-03T21:44:49-08:00 | commit 2019-02-27T18:07:29-08:00 | Fix for bug https://github.com/yaml/pyyaml/issues/118
+9959328 | author 2018-06-27T14:50:15+02:00 | commit 2019-02-27T18:06:38-08:00 | Import Hashable from collections.abc
+ccc40f3 | author 2018-06-29T10:04:58-07:00 | commit 2018-06-30T15:46:56-07:00 | Reverting https://github.com/yaml/pyyaml/pull/74
+a9c28e0 | author 2018-06-30T00:28:06+02:00 | commit 2018-06-30T15:42:55-07:00 | Build libyaml on travis
+69244c1 | author 2018-06-28T12:43:21-07:00 | commit 2018-06-30T22:49:26+02:00 | Install cython alongside tox
+d76d037 | author 2018-06-28T21:23:52+02:00 | commit 2018-06-30T22:49:22+02:00 | Force cython when building sdist
+d3eb7da | author 2018-06-24T23:56:07-04:00 | commit 2018-06-26T15:08:15-07:00 | Changes for 4.1 release
+4c2e993 | author 2018-06-24T17:08:57-06:00 | commit 2018-06-24T17:08:57-06:00 | Changes for 4.01 release
+f6049c8 | author 2018-04-15T13:39:34+02:00 | commit 2018-06-24T22:15:31+02:00 | Support escaped slash in double quotes "\/"
+e7a2f88 | author 2017-10-08T17:29:50+03:00 | commit 2018-06-24T13:49:12-06:00 | Drop unsupported Python 3.3
+b6cbfee | author 2018-01-31T10:29:58+02:00 | commit 2018-04-11T10:20:16-07:00 | Test on Python 3.7-dev
+801288d | author 2017-12-16T12:34:34-08:00 | commit 2018-04-11T10:02:31-07:00 | Remove commented out Psyco code
+0f2afde | author 2018-04-10T16:47:47-07:00 | commit 2018-04-10T16:51:43-07:00 | Revert PR #150 per @asomov
+a02d17a | author 2018-03-28T10:07:27+02:00 | commit 2018-03-28T10:07:27+02:00 | Remove redundant code in Scanner.peek_token()
+298e079 | author 2017-09-08T11:05:24-04:00 | commit 2017-09-11T19:23:05-05:00 | Fallback to Pure Python if Compilation fails
+802c4a6 | author 2017-08-27T19:44:04+09:00 | commit 2017-09-11T19:22:44-05:00 | add 3.12 changelog
+bbcf95f | author 2017-08-26T09:50:48-04:00 | commit 2017-08-26T10:26:01-05:00 | Now, for py3k!
+517e83e | author 2017-08-26T09:29:39-04:00 | commit 2017-08-26T10:26:01-05:00 | wtf, how did this typo happen
+7b68405 | author 2017-08-26T09:26:59-04:00 | commit 2017-08-26T10:26:01-05:00 | Make pyyaml safe by default.
+d856c20 | author 2017-01-22T12:42:27+01:00 | commit 2017-08-08T06:05:28-05:00 | Fix typos
+ef744d8 | author 2017-03-01T00:45:09-05:00 | commit 2017-08-08T06:02:01-05:00 | Improve RepresenterError creation
+2c55eb6 | author 2017-03-28T09:41:10-05:00 | commit 2017-08-07T19:45:44-05:00 | Resolves #57, update readme issues link
+24979fb | author 2017-04-16T15:12:55-07:00 | commit 2017-08-07T19:42:48-05:00 | Remove tox workaround for Travis CI
+2ed9948 | author 2017-04-16T15:05:06-07:00 | commit 2017-08-07T19:41:59-05:00 | Use Travis CI built in pip cache support
+8bca3eb | author 2017-04-16T15:02:35-07:00 | commit 2017-08-07T19:40:58-05:00 | Document and test Python 3.6 support
+94c3f07 | author 2017-05-10T09:38:57+10:00 | commit 2017-05-10T09:38:57+10:00 | Reverting README to old copy
+c67d8df | author 2017-05-10T07:53:42+10:00 | commit 2017-05-10T07:53:42+10:00 | Suspicious 'expected an exception' messages trimmed
+c60232d | author 2017-05-09T23:07:36+10:00 | commit 2017-05-09T23:07:36+10:00 | Added emoticon test data files (which will probably break testing)
+cf1c86c | author 2017-05-08T16:39:26+10:00 | commit 2017-05-08T16:39:26+10:00 | First attack at pyyaml does not support literals in unicode over codepoint 0xffff #25
+a06c1f6 | author 2017-05-07T08:53:49+10:00 | commit 2017-05-07T08:53:49+10:00 | A change to a message
+c5b135f | author 2017-02-08T14:50:53-05:00 | commit 2017-02-08T13:50:53-06:00 | Allow colon in a plain scalar in a flow context (#45)
+86a29eb | author 2016-11-23T17:26:13-06:00 | commit 2016-11-23T18:47:28-06:00 | Install tox in a virtualenv
+2414cad | author 2016-09-12T08:28:09-04:00 | commit 2016-09-12T08:28:09-04:00 | Add Travis Support
+a27099b | author 2016-09-12T08:21:24-04:00 | commit 2016-09-12T08:21:24-04:00 | Ignore common build/runtime artifacts
+bdf0794 | author 2016-09-12T08:20:01-04:00 | commit 2016-09-12T08:20:01-04:00 | Add a tox.ini to run tests
+93694d3 | author 2016-08-28T18:55:34-05:00 | commit 2016-08-28T18:55:34-05:00 | Added tag 3.12 for changeset 823acfc7b4ff
+7e026bf | author 2016-08-27T16:21:42-05:00 | commit 2016-08-27T16:21:42-05:00 | Updated README and announcement.
+eb9932a | author 2016-08-25T22:24:45-05:00 | commit 2016-08-25T22:24:45-05:00 | Fixed handling --verbose flag in the test appliance.
+37be8e0 | author 2016-08-25T22:20:32-05:00 | commit 2016-08-25T22:20:32-05:00 | Merged in scorphus/pyyaml (pull request #9)
+ca0ed1f | author 2016-08-25T22:03:41-05:00 | commit 2016-08-25T22:03:41-05:00 | Corrected libyaml definitions in _yaml.pxd.
+16bd7d0 | author 2016-08-25T17:52:48-05:00 | commit 2016-08-25T17:52:48-05:00 | Improved check for CPython (fixes issue #58).
+153a194 | author 2016-08-25T17:42:41-05:00 | commit 2016-08-25T17:42:41-05:00 | Adding an implicit resolver to a derived loader should not affect the base loader (fixes issue #57).
+c95586c | author 2016-08-25T17:30:28-05:00 | commit 2016-08-25T17:30:28-05:00 | Uniform representation for OrderedDict (fixes issue #61).
+f10d92f | author 2016-08-25T16:27:19-05:00 | commit 2016-08-25T16:27:19-05:00 | Fixed comparison to () (closes #64).
+d737907 | author 2016-08-25T15:55:09-05:00 | commit 2016-08-25T15:55:09-05:00 | Fixed comparison to None warning (closes issue #64).
+7eeba34 | author 2016-06-16T23:01:38-05:00 | commit 2016-06-16T23:01:38-05:00 | removed a test which fails when wheel is imported.
+7bd6e03 | author 2016-06-16T22:32:32-05:00 | commit 2016-06-16T22:32:32-05:00 | Support for wheel packages.
+491508b | author 2016-06-15T20:28:10-05:00 | commit 2016-06-15T20:28:10-05:00 | Raise an error when test suite failed.
+a57fe5c | author 2016-06-15T19:28:34-05:00 | commit 2016-06-15T19:28:34-05:00 | Dropped pyrex build support; Cython now supports Python 3.
+53b4c07 | author 2016-06-15T19:26:06-05:00 | commit 2016-06-15T19:26:06-05:00 | Bumped the version number.
+2c225b2 | author 2015-04-04T13:25:24-03:00 | commit 2015-04-04T13:25:24-03:00 | scanner: use infinitive verb after auxiliary word could
+a0c9902 | author 2014-11-28T11:53:36-06:00 | commit 2014-11-28T11:53:36-06:00 | Removed invalid simple key assertion.
+0f734fc | author 2014-03-26T19:34:48-05:00 | commit 2014-03-26T19:34:48-05:00 | Added tag 3.11 for changeset b361458ecb13
+96ee4cb | author 2014-03-26T19:34:36-05:00 | commit 2014-03-26T19:34:36-05:00 | Bumped the version number.
+b6c388a | author 2012-12-24T03:51:27+00:00 | commit 2012-12-24T03:51:27+00:00 | update tags
+9453e0a | author 2011-05-30T04:53:00+00:00 | commit 2011-05-30T04:53:00+00:00 | Removed build options for 2.3 and 2.4.
+af4ffe0 | author 2011-05-30T04:40:03+00:00 | commit 2011-05-30T04:40:03+00:00 | Updated the announcement.
+644385b | author 2011-05-30T04:19:04+00:00 | commit 2011-05-30T04:19:04+00:00 | Dropped support for Python 2.3 and 2.4.
+b1c7014 | author 2011-05-30T03:28:15+00:00 | commit 2011-05-30T03:28:15+00:00 | Updated the changelog and bumped the version number.
+7e1b5fa | author 2011-05-30T02:51:30+00:00 | commit 2011-05-30T02:51:30+00:00 | Clear cyclic references in the parser and the emitter to avoid extra GC calls.
+23c952f | author 2011-05-29T16:13:17+00:00 | commit 2011-05-29T16:13:17+00:00 | Do not attempt to build extensions on platforms other than CPython.
+20609ed | author 2009-08-31T10:36:34+00:00 | commit 2009-08-31T10:36:34+00:00 | Removed python-porting from the announcement list.
+1626bb3 | author 2009-08-31T09:09:21+00:00 | commit 2009-08-31T09:09:21+00:00 | Fixed tests on the Windows platform.
+3889e35 | author 2009-08-31T08:47:05+00:00 | commit 2009-08-31T08:47:05+00:00 | Fixed another encoding issue.
+03b28d0 | author 2009-08-30T20:06:16+00:00 | commit 2009-08-30T20:06:16+00:00 | Minor formatting cleanup.
+50bc638 | author 2009-08-30T19:32:07+00:00 | commit 2009-08-30T19:32:07+00:00 | Fixed Python 3.1 incompatibility issues.
+b3c9435 | author 2009-08-30T00:07:20+00:00 | commit 2009-08-30T00:07:20+00:00 | Preparing the next release.
+b8b826f | author 2009-08-30T00:04:52+00:00 | commit 2009-08-30T00:04:52+00:00 | Fixed sorting of dict.keys() generator.
+583ea8a | author 2009-08-29T22:37:18+00:00 | commit 2009-08-29T22:37:18+00:00 | Added a note that Python 3.1 is supported.
+ed9cd1b | author 2009-08-29T22:28:45+00:00 | commit 2009-08-29T22:28:45+00:00 | Merged some bug fixes from lib to lib3.
+335c344 | author 2009-08-29T22:12:45+00:00 | commit 2009-08-29T22:12:45+00:00 | Fixed a problem with a scanner error not detected when no line break at the end of the stream.
+51fd5cb | author 2009-08-29T21:33:36+00:00 | commit 2009-08-29T21:33:36+00:00 | Fixed a typo in docstring.
+fa14e18 | author 2009-08-29T20:59:56+00:00 | commit 2009-08-29T20:59:56+00:00 | Fixed emitting of invalid BOM for UTF-16.
+706e36a | author 2009-08-29T19:15:31+00:00 | commit 2009-08-29T19:15:31+00:00 | Fixed a problem when CDumper incorrectly serializes a node anchor.
+59bb2df | author 2009-08-29T19:13:27+00:00 | commit 2009-08-29T19:13:27+00:00 | Removed obsolete 'package_dir' line.
+7e04691 | author 2009-03-28T12:49:52+00:00 | commit 2009-03-28T12:49:52+00:00 | Fixed the Pyrex implementation of Mark class.
+6483cb7 | author 2009-03-28T12:49:11+00:00 | commit 2009-03-28T12:49:11+00:00 | Fixed a bug where folded scalar emitter did not respect the preffered line width (Thanks ingy for the report and the patch).
+08a55b9 | author 2009-02-23T19:17:29+00:00 | commit 2009-02-23T19:17:29+00:00 | Added a workaround against #116 (Thanks Andrey Somov).
+b8f1953 | author 2008-12-31T11:04:28+00:00 | commit 2008-12-31T11:04:28+00:00 | Restored Mark implementation in C as using the Python class causes a significant performance hit.
+6f51a53 | author 2008-12-30T20:23:49+00:00 | commit 2008-12-30T20:23:49+00:00 | Fixed a typo in the attribute name (Thanks ingy).
+466bc38 | author 2008-12-30T19:55:02+00:00 | commit 2008-12-30T19:55:02+00:00 | Added a MS VC 6.0 compatibility hack against Cython-generated C sources.
+f18dbe7 | author 2008-12-30T18:44:37+00:00 | commit 2008-12-30T18:44:37+00:00 | Added directories lib/yaml and lib3/yaml to MANIFEST.in.
+6a62e8e | author 2008-12-30T18:18:53+00:00 | commit 2008-12-30T18:18:53+00:00 | Final touches before the release.
+e2bf4f3 | author 2008-12-30T14:55:47+00:00 | commit 2008-12-30T14:55:47+00:00 | Minor compatibility fixes.
+bf272b0 | author 2008-12-30T13:30:52+00:00 | commit 2008-12-30T13:30:52+00:00 | Fixed str/bytes issues with Python 3 in _yaml.pyx.
+5f5e9a9 | author 2008-12-30T04:02:04+00:00 | commit 2008-12-30T04:02:04+00:00 | Handle the encoding of input and output streams in a uniform way.
+7d5f945 | author 2008-12-29T23:21:43+00:00 | commit 2008-12-29T23:21:43+00:00 | Use Cython if available; added Python 3 support to _yaml.pyx.
+ab8d940 | author 2008-12-29T19:05:11+00:00 | commit 2008-12-29T19:05:11+00:00 | Share data files between Py2 and Py3 test suites.
+ca836ef | author 2008-12-29T18:11:08+00:00 | commit 2008-12-29T18:11:08+00:00 | Fixed the remaining Python 3 compatibility issues.
+235ab98 | author 2008-12-29T17:24:05+00:00 | commit 2008-12-29T17:24:05+00:00 | Added basic support for Python 3 (Thanks idadesub(at)users(dot)sourceforge(dot)net).
+1310c51 | author 2008-12-28T23:34:19+00:00 | commit 2008-12-28T23:34:19+00:00 | Added CHANGES; updated the announcement; wording fixes in setup.py.
+8e88d11 | author 2008-12-28T21:42:35+00:00 | commit 2008-12-28T21:42:35+00:00 | Minor 2.3 and win32 compatibility fixes; clarify the 'feature not found' message in setup.py.
+1e84230 | author 2008-12-28T20:41:41+00:00 | commit 2008-12-28T20:41:41+00:00 | Fixed an issue with ReaderError generated by the LibYAML wrapper.
+aff84ff | author 2008-12-28T20:16:50+00:00 | commit 2008-12-28T20:16:50+00:00 | Refactored the test suite; updated include and library paths in setup.cfg.
+a667b61 | author 2008-12-27T19:11:55+00:00 | commit 2008-12-27T19:11:55+00:00 | Bumped the version number.
+5413848 | author 2008-12-27T19:10:31+00:00 | commit 2008-12-27T19:10:31+00:00 | Emit an explicit document end indicator when there is a possibility of ambiguous parsing.
+93f64d3 | author 2008-12-27T19:09:03+00:00 | commit 2008-12-27T19:09:03+00:00 | Fixed test errors for LibYAML bindings; added a test on emitting nodes in all possible styles.
+7baeadf | author 2008-12-27T14:54:07+00:00 | commit 2008-12-27T14:54:07+00:00 | Minor fixes in the test subsystem to prevent failures in LibYAML bindings tests.
+4cc504a | author 2008-12-27T14:50:08+00:00 | commit 2008-12-27T14:50:08+00:00 | Fixed a bug in CDumper when ascend_resolver() is never called.
+59f1f45 | author 2008-12-27T11:07:47+00:00 | commit 2008-12-27T11:07:47+00:00 | Refactored whitespace combination detector in the scalar analyzer: support dumping '^ <break> <space> ...' in the block style.
+3acc330 | author 2008-12-08T09:12:10+00:00 | commit 2008-12-08T09:12:10+00:00 | Fixed typos in attribute names (Thanks to ingy).
+9027393 | author 2008-12-05T19:37:52+00:00 | commit 2008-12-05T19:37:52+00:00 | Added a comment on Python 3 support.
+5d2ae6b | author 2008-12-05T19:35:24+00:00 | commit 2008-12-05T19:35:24+00:00 | Added trove classifiers for supported Python versions.
+6282bda | author 2008-12-04T11:32:12+00:00 | commit 2008-12-04T11:32:12+00:00 | Fixed a problem with emitting block scalars (thanks to Andrey Somov): no longer emit indentation spaces when they are not needed; emit the correct number of leading breaks for folded scalars; emit the '+' chomping indicator for a single break scalar.
+b78e494 | author 2008-12-04T11:27:55+00:00 | commit 2008-12-04T11:27:55+00:00 | Removed unused variable.
+d41df6a | author 2008-11-30T14:15:40+00:00 | commit 2008-11-30T14:15:40+00:00 | Removed a stale comment; fixes #102.
+3ea3d11 | author 2008-11-30T14:06:13+00:00 | commit 2008-11-30T14:06:13+00:00 | Pretend that PyYAML is a pure Python library when the LibYAML extension is explicitly disabled.
+0415f86 | author 2008-11-30T13:35:48+00:00 | commit 2008-11-30T13:35:48+00:00 | determine_chomp -> determine_block_hints
+ec77e13 | author 2008-11-30T10:20:49+00:00 | commit 2008-11-30T10:20:49+00:00 | Permit emitting block scalars with leading spaces or breaks.
+9768bab | author 2008-10-09T15:56:20+00:00 | commit 2008-10-09T15:56:20+00:00 | Fixed the distutils script to run when installed using easy_install and Pyrex is available.
+2b9937b | author 2008-10-03T18:31:01+00:00 | commit 2008-10-03T18:31:01+00:00 | Final touches in README.
+5d943d1 | author 2008-10-03T18:24:11+00:00 | commit 2008-10-03T18:24:11+00:00 | Dropped tests from the source distribution since LibYAML bindings do not pass them; updated README and announcement.msg; renamed 'yaml.__libyaml__' to 'yaml.__with_libyaml__'.
+f13e492 | author 2008-10-02T02:40:48+00:00 | commit 2008-10-02T02:40:48+00:00 | Python 2.3 and win32 compatibility fixes in setup.py.
+c0d6133 | author 2008-10-02T00:24:42+00:00 | commit 2008-10-02T00:24:42+00:00 | Check if libyaml is installed before attempting to compile the libyaml bindings.
+4692b60 | author 2008-10-01T23:16:55+00:00 | commit 2008-10-01T23:16:55+00:00 | Added the script tests/test_all.py.
+be82996 | author 2008-10-01T23:16:09+00:00 | commit 2008-10-01T23:16:09+00:00 | Dropped setuptools-based setup.py in favor of custom distribution and build_ext command.
+72189ab | author 2008-09-30T14:55:28+00:00 | commit 2008-09-30T14:55:28+00:00 | Fixed include_dirs and library_dirs for the Windows build.
+48da808 | author 2008-09-30T14:37:49+00:00 | commit 2008-09-30T14:37:49+00:00 | Updated the manifest file.
+9bc5618 | author 2008-09-30T13:46:13+00:00 | commit 2008-09-30T13:46:13+00:00 | Updated announcement.msg.
+f20210c | author 2008-09-30T13:44:04+00:00 | commit 2008-09-30T13:44:04+00:00 | Added attributes ``yaml.__version__`` and ``yaml.__libyaml__`` (fixes #85).
+61e06c4 | author 2008-09-30T13:29:34+00:00 | commit 2008-09-30T13:29:34+00:00 | Added a setuptools installer 'ez_setup.py'.
+ffb4666 | author 2008-09-30T13:12:03+00:00 | commit 2008-09-30T13:12:03+00:00 | Updated Makefile to use 'setup.py --with-libyaml'.
+c61d0ce | author 2008-09-30T13:08:14+00:00 | commit 2008-09-30T13:08:14+00:00 | Updated README, announcement and MANIFEST files for the 3.06 release.
+938ef71 | author 2008-09-30T12:25:27+00:00 | commit 2008-09-30T12:25:27+00:00 | Updated setup.cfg to use the stable branch of libyaml; added Python 2.6 options.
+3ded207 | author 2008-09-30T11:56:14+00:00 | commit 2008-09-30T11:56:14+00:00 | Added a test for single dot being a float bug.
+a69b98b | author 2008-09-30T11:45:18+00:00 | commit 2008-09-30T11:45:18+00:00 | Use setuptools for setup.py.  Dropped setup_with_libyaml.py; to build libyaml bindings, use --with-libyaml.
+487ac91 | author 2008-07-29T20:52:49+00:00 | commit 2008-07-29T20:52:49+00:00 | Fixed Python 2.3 compatibility (thanks to Julian Scheid for suggestion).
+09e388a | author 2008-05-20T11:52:49+00:00 | commit 2008-05-20T11:52:49+00:00 | Added a YAML lexer for Pygments.
+073f08e | author 2007-11-18T00:47:32+00:00 | commit 2007-11-18T00:47:32+00:00 | A single dot is not a float value (fixes #62).
+046f114 | author 2007-08-21T20:25:34+00:00 | commit 2007-08-21T20:25:34+00:00 | Make compose() and load() ensure that the input stream contains a single document.  Fixes #54.
+7b600d3 | author 2007-07-26T19:10:44+00:00 | commit 2007-07-26T19:10:44+00:00 | Fixed _yaml.pyx to work with the latest Pyrex.
+93ec8bc | author 2007-05-12T21:41:42+00:00 | commit 2007-05-12T21:41:42+00:00 | Added the setup.cfg options for building PyYAML Windows installer.
+e1d133a | author 2007-05-12T21:27:19+00:00 | commit 2007-05-12T21:27:19+00:00 | Update the package version.
+804f9d8 | author 2007-05-12T20:33:09+00:00 | commit 2007-05-12T20:33:09+00:00 | Prepare the 3.05 release.
+dafd164 | author 2007-05-08T20:38:29+00:00 | commit 2007-05-08T20:38:29+00:00 | Allow for immutable subclasses of YAMLObject. Fixes #53.
+69379ea | author 2007-05-05T19:03:39+00:00 | commit 2007-05-05T19:03:39+00:00 | Make the encoding of the unicode->str conversion explicit; fix [52].
+9eb838b | author 2007-04-17T17:39:13+00:00 | commit 2007-04-17T17:39:13+00:00 | Fixed a problem when the DOCUMENT-END event is not emitted until the beginning of the next document is available.  Fixed #51.  Thanks edward(at)sweetbytes.net for the bug report.
+96fcba3 | author 2007-03-22T16:13:32+00:00 | commit 2007-03-22T16:13:32+00:00 | Improve output of float values. Fix #49.
+e5059a1 | author 2007-03-22T16:12:36+00:00 | commit 2007-03-22T16:12:36+00:00 | Add the tests for checking the libyaml bug.
+04ff8e6 | author 2007-02-23T20:45:35+00:00 | commit 2007-02-23T20:45:35+00:00 | Fix the bug when the `path` in `add_path_resolver` contains boolean values.  Fix #43 (thanks to jstroud(at)mbi.ucla.edu for reporting and pointing to the cause).
+21483f2 | author 2006-12-08T15:36:53+00:00 | commit 2006-12-08T15:36:53+00:00 | Use the types module instead of constructing type objects by hand. Fix #41. Thanks to v.haisman@sh.cvut.cz for the patch.
+ed79023 | author 2006-10-04T07:42:50+00:00 | commit 2006-10-04T07:42:50+00:00 | Fix loss of microsecond precision in datetime.datetime constructor (fix #30). Thanks to edemaine@mit.edu for the bug report and the patch.
+cc9c738 | author 2006-09-12T13:53:30+00:00 | commit 2006-09-12T13:53:30+00:00 | Fix loading an empty YAML stream.
+fb2fd2a | author 2006-08-20T18:26:02+00:00 | commit 2006-08-20T18:26:02+00:00 | Amend the announce message.
+be67e2d | author 2006-08-20T10:41:50+00:00 | commit 2006-08-20T10:41:50+00:00 | Update README and the announcement message.
+320c697 | author 2006-08-20T09:34:59+00:00 | commit 2006-08-20T09:34:59+00:00 | Fix makefile and add setup.cfg.
+b4643e7 | author 2006-08-20T09:10:47+00:00 | commit 2006-08-20T09:10:47+00:00 | Fix a test to work under Python 2.3.
+1710a8d | author 2006-08-19T19:37:57+00:00 | commit 2006-08-19T19:37:57+00:00 | Preparing the next release.
+8f9b8be | author 2006-08-16T21:07:47+00:00 | commit 2006-08-16T21:07:47+00:00 | The 'N' plain scalar was still recognized as ``!!bool``. Fix it (close #26).
+29413ea | author 2006-08-16T18:22:38+00:00 | commit 2006-08-16T18:22:38+00:00 | Fix timestamp constructing and representing (close #25).
+17fa129 | author 2006-08-13T13:46:20+00:00 | commit 2006-08-13T13:46:20+00:00 | Completely rewrite the libyaml bindings.
+8b083c6 | author 2006-08-03T16:07:29+00:00 | commit 2006-08-03T16:07:29+00:00 | Subclass all base classes from `object`.
+2e6c774 | author 2006-07-30T12:51:05+00:00 | commit 2006-07-30T12:51:05+00:00 | Fix a bug when a block scalar is incorrectly emitted in the simple key context.
+e4c1238 | author 2006-07-21T13:52:03+00:00 | commit 2006-07-21T13:52:03+00:00 | Update libyaml bindings.
+056fe5c | author 2006-07-11T11:32:39+00:00 | commit 2006-07-11T11:32:39+00:00 | Fix a bug in Representer.represent_object: copy_reg.dispatch_table was not correctly handled.
+6743cf6 | author 2006-07-07T19:39:29+00:00 | commit 2006-07-07T19:39:29+00:00 | Update PyRex based bindings to libyaml to include Parser functions.
+95c8976 | author 2006-07-07T19:38:53+00:00 | commit 2006-07-07T19:38:53+00:00 | Fix some minor issues with the new Parser.
+63fa1bd | author 2006-07-03T11:29:45+00:00 | commit 2006-07-03T11:29:45+00:00 | To make porting easier, rewrite Parser not using generators.
+27de2ba | author 2006-06-30T08:10:36+00:00 | commit 2006-06-30T08:10:36+00:00 | Fix invalid output of single-quoted scalars in cases when a single quote is not escaped when preceeded by whitespaces or line breaks. (Fix #17).
+92243c6 | author 2006-06-30T08:07:42+00:00 | commit 2006-06-30T08:07:42+00:00 | Trying to make libyaml bindings faster.
+4b48dcf | author 2006-06-19T20:30:29+00:00 | commit 2006-06-19T20:30:29+00:00 | Add pyrex-based bindings for the libyaml scanner.
+47b72d2 | author 2006-06-19T16:30:56+00:00 | commit 2006-06-19T16:30:56+00:00 | Preparing the release: PyYAML-3.03
+72992fe | author 2006-06-18T18:04:15+00:00 | commit 2006-06-18T18:04:15+00:00 | Fix a typo in a plain scalar scanner.
+bcfc0b6 | author 2006-06-16T07:23:05+00:00 | commit 2006-06-16T07:23:05+00:00 | Fix several problems caused by ill-formed documents.
+d01a85f | author 2006-05-24T15:45:38+00:00 | commit 2006-05-24T15:45:38+00:00 | Add ind and qnan values to a float test.
+e51f97d | author 2006-05-22T20:00:11+00:00 | commit 2006-05-22T20:00:11+00:00 | Optimize slightly the float constructor.
+a109c6b | author 2006-05-22T19:50:32+00:00 | commit 2006-05-22T19:50:32+00:00 | Add a test case belonging to the previous commit.
+500659d | author 2006-05-22T19:49:54+00:00 | commit 2006-05-22T19:49:54+00:00 | Revamp the inf/nan handling again.
+ee2fb1c | author 2006-05-21T07:27:26+00:00 | commit 2006-05-21T07:27:26+00:00 | Add a test case for #15.
+149a437 | author 2006-05-21T07:26:05+00:00 | commit 2006-05-21T07:26:05+00:00 | Fixed #15 (pyyaml discards '-' sign on negative floats). Thanks to alex_(a)_alexmole_(o)_co_(o)_uk for reporting the bug.
+810977b | author 2006-05-15T18:43:58+00:00 | commit 2006-05-15T18:43:58+00:00 | Dynamically determine the inf and nan values. Should fix #14. Thanks to Scott Daniels for the report and the patch.
+eefe5f7 | author 2006-05-15T11:24:32+00:00 | commit 2006-05-15T11:24:32+00:00 | Final touches before the release.
+da8f3ca | author 2006-05-15T06:49:37+00:00 | commit 2006-05-15T06:49:37+00:00 | Preparing the next release.
+f87fec8 | author 2006-05-15T06:49:03+00:00 | commit 2006-05-15T06:49:03+00:00 | Rename yaml-hl to yaml-highlight.
+6fc24b4 | author 2006-05-14T15:12:42+00:00 | commit 2006-05-14T15:12:42+00:00 | Load yaml_hl.cfg from the script path.
+c3ab1fb | author 2006-05-12T09:17:39+00:00 | commit 2006-05-12T09:17:39+00:00 | Add the announcement message.
+d694099 | author 2006-05-12T09:14:33+00:00 | commit 2006-05-12T09:14:33+00:00 | Remake the YAML highlighting example.
+9bd0b4e | author 2006-05-11T21:27:20+00:00 | commit 2006-05-11T21:27:20+00:00 | Fix a bug in add_path_resolver: map -> dict.
+8f22ae6 | author 2006-05-07T14:36:42+00:00 | commit 2006-05-07T14:36:42+00:00 | Final touches before the initial release.
+43ffedd | author 2006-05-07T14:02:42+00:00 | commit 2006-05-07T14:02:42+00:00 | Allow first=None for add_implicit_resolver.
+dd2da8a | author 2006-05-06T22:12:53+00:00 | commit 2006-05-06T22:12:53+00:00 | Fix a bug in a test.

@@ -1,7 +1,7 @@
 import sys, json
 from playwright.sync_api import sync_playwright
 base = sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8080'
-pages = [('home', '/'), ('report-red', '/r/example/backdated-portfolio'), ('report-green', '/r/typicode/json-server'), ('method', '/method'), ('cand', '/r/example/backdated-portfolio?view=candidate')]
+pages = [('home', '/'), ('persona', '/r/GithubRealFan/ninja-trader-8'), ('report-red', '/r/example/backdated-portfolio'), ('report-green', '/r/typicode/json-server'), ('method', '/method'), ('cand', '/r/example/backdated-portfolio?view=candidate')]
 with sync_playwright() as p:
     b = p.chromium.launch()
     for w, h, tag in [(1440, 900, 'd'), (390, 844, 'm')]:

@@ -1,0 +1,300 @@
+1bb74a97 | author 2026-12-07T23:50:23+01:00 | commit 2026-12-07T23:50:23+01:00 | Build: Fix Chrome beta installation
+a4612c72 | author 2026-12-07T22:45:38+01:00 | commit 2026-12-07T22:45:38+01:00 | Tests: Switch the beforeunload test to a custom event
+22eaf0d5 | author 2026-12-07T19:13:19+01:00 | commit 2026-12-07T19:13:19+01:00 | Tests: Use beforeunload instead of unload in data tests
+3a0ae6f4 | author 2026-12-02T09:49:39-05:00 | commit 2026-12-02T09:49:39-05:00 | Build: Bump the github-actions group with 3 updates
+effd615f | author 2026-11-17T14:00:42-05:00 | commit 2026-11-17T14:00:42-05:00 | Release: remove dist files from main branch
+d81ebb2f | author 2026-11-17T13:59:29-05:00 | commit 2026-11-17T13:59:29-05:00 | Release: 4.1.0
+091a911b | author 2026-11-17T13:40:35-05:00 | commit 2026-11-17T13:40:35-05:00 | Release: Fix archiver import, drop allowScripts from dist (#5943)
+6ff7ce6f | author 2026-11-17T10:47:39-05:00 | commit 2026-11-17T10:47:39-05:00 | Build: Update dev dependencies
+146084e6 | author 2026-11-16T13:48:14-05:00 | commit 2026-11-16T13:48:14-05:00 | Build: Bump the npm-security group across 1 directory with 4 updates (#5926)
+70b37de6 | author 2026-11-16T13:13:18-05:00 | commit 2026-11-16T13:13:18-05:00 | Build: Fix Filestash upload failing on rrsync 3.5 (#5937)
+f37226f0 | author 2026-11-16T12:30:31-05:00 | commit 2026-11-16T18:30:31+01:00 | CSS: Empty the computeTableStyleTests probe table when it might be reused
+0eb590b4 | author 2026-11-16T12:15:46-05:00 | commit 2026-11-16T12:15:46-05:00 | Release: update AUTHORS.txt (#5935)
+feaa9fcd | author 2026-11-02T19:01:29+01:00 | commit 2026-11-02T19:01:29+01:00 | Tests: Expect reliableTrDimensions to fail in Chrome
+e5e1590c | author 2026-11-02T10:25:58-05:00 | commit 2026-11-02T10:25:58-05:00 | Build: Bump the github-actions group with 4 updates
+c2f27864 | author 2026-10-05T23:55:37+02:00 | commit 2026-10-05T23:55:37+02:00 | Build: Group Dependabot npm security update PRs
+dc2b78f9 | author 2026-10-01T09:48:31-04:00 | commit 2026-10-01T09:48:31-04:00 | Build: Bump the github-actions group with 3 updates (#5921)
+b75c1fef | author 2026-09-30T00:23:39+02:00 | commit 2026-09-30T00:23:39+02:00 | Docs: Add a new commercial support vendor: TuxCare
+b557a8c4 | author 2026-09-30T00:05:57+02:00 | commit 2026-09-30T00:05:57+02:00 | Selector: Work around a Safari 27 regex interepreter bug
+dd76d90d | author 2026-09-29T23:35:52+02:00 | commit 2026-09-29T23:35:52+02:00 | Build: Test on Safari 27, iOS 27 & iPadOS 27, drop Safari 18 & iOS 17
+5f8ed054 | author 2026-09-22T23:19:19+02:00 | commit 2026-09-22T23:19:19+02:00 | Core: Refactor loops to avoid going behind array bounds
+32bf84bc | author 2026-09-08T17:12:17-04:00 | commit 2026-09-08T17:12:17-04:00 | Build: upgrade dependencies, sans sinon, eslint, and jsdom (#5899)
+5ed303d0 | author 2026-09-01T22:38:27+02:00 | commit 2026-09-01T22:38:27+02:00 | Tests: Make the "jQuery.parseXML - error reporting" test less strict
+c7edc0d2 | author 2026-09-01T22:29:45+02:00 | commit 2026-09-01T22:29:45+02:00 | Build: Run `brew update` before installing Safari TP via Homebrew
+af8048dc | author 2026-09-01T12:21:12-04:00 | commit 2026-09-01T12:21:12-04:00 | Build: Bump the github-actions group with 3 updates
+e77f87c8 | author 2026-08-31T18:59:13+02:00 | commit 2026-08-31T18:59:13+02:00 | Selector: Fix the runescape regex in unescapeSelector
+71c0dd14 | author 2026-08-21T00:09:49+09:00 | commit 2026-08-20T11:09:49-04:00 | Docs: Fix spelling of XMLHttpRequest in README (#5903)
+1183ba16 | author 2026-08-06T10:54:12-04:00 | commit 2026-08-06T10:54:12-04:00 | Build: Bump the github-actions group with 5 updates
+51eb576c | author 2026-07-20T12:49:20-04:00 | commit 2026-07-20T12:49:20-04:00 | Docs: Add guidelines for machine-generated contributions
+7e1efd77 | author 2026-07-14T16:24:38+00:00 | commit 2026-07-14T12:24:38-04:00 | Selector: Decode invalid escape code points to U+FFFD (#5845)
+d6fb53bc | author 2026-07-01T10:49:08-04:00 | commit 2026-07-01T10:49:08-04:00 | Build: Bump the github-actions group with 4 updates
+0d9452b1 | author 2026-06-29T22:06:45+02:00 | commit 2026-06-29T22:06:45+02:00 | Build: Explicitly test on Safari 26, not latest
+dd7b28f4 | author 2026-06-19T16:19:46+02:00 | commit 2026-06-19T10:19:46-04:00 | Docs: Update the jQuery NES HeroDevs link in README (#5853)
+002639b4 | author 2026-06-18T19:12:39-04:00 | commit 2026-06-18T19:12:39-04:00 | Build: Upgrade node dependencies (#5852)
+99f32901 | author 2026-06-16T00:04:40+02:00 | commit 2026-06-16T00:04:40+02:00 | Tests: Accept old & new :enabled/:disabled option/optgroup semantics
+3818952f | author 2026-06-01T22:11:58+02:00 | commit 2026-06-01T22:11:58+02:00 | Tests: Add tests for `jQuery.text`
+e97748aa | author 2026-06-01T10:56:19-04:00 | commit 2026-06-01T10:56:19-04:00 | Build: Bump the github-actions group with 2 updates
+5691e03a | author 2026-05-16T21:49:55+02:00 | commit 2026-05-16T21:49:55+02:00 | Ajax: Add the `responseURL` field to jqXHR
+35789e76 | author 2026-05-11T22:15:17+05:30 | commit 2026-05-11T18:50:32+02:00 | Selector: Optimize jQuery.uniqueSort duplicate removal
+d31238e7 | author 2026-05-01T09:47:18-04:00 | commit 2026-05-01T09:47:18-04:00 | Build: Bump the github-actions group with 2 updates (#5828)
+5da206da | author 2026-04-21T09:07:47-04:00 | commit 2026-04-21T09:07:47-04:00 | Build: Upgrade dependencies; move pre-commit to pre-push (#5825)
+a104324d | author 2026-04-20T18:35:21+02:00 | commit 2026-04-20T18:35:21+02:00 | Selector: Be more strict in quick selection paths
+6dbe69f2 | author 2026-04-20T21:42:20+05:30 | commit 2026-04-20T18:12:20+02:00 | Build: Use variable interpolation in browserstack-dispatch.yml
+ac837496 | author 2026-04-16T00:00:33+01:00 | commit 2026-04-16T01:00:33+02:00 | Tests: Add unit tests for callback-only animation signatures
+53a2bcf9 | author 2026-04-13T18:49:37+02:00 | commit 2026-04-13T18:49:37+02:00 | Core: Drop getElementsBy{Tag,Class}Name in favor of querySelectorAll
+8ad1b914 | author 2026-04-06T11:50:51-04:00 | commit 2026-04-06T11:50:51-04:00 | Build: Bump defu from 6.1.4 to 6.1.6
+b43c8046 | author 2026-04-01T10:16:12-04:00 | commit 2026-04-01T10:16:12-04:00 | Build: Bump the github-actions group with 3 updates
+a05c3d73 | author 2026-03-31T00:12:28+02:00 | commit 2026-03-31T00:12:28+02:00 | Ajax: Support an alternative completeCallback API for transports
+d41cf7dd | author 2026-03-30T22:20:18+02:00 | commit 2026-03-30T22:20:18+02:00 | Selector: Fix ReDoS in identifier matching
+74439453 | author 2026-03-30T18:21:17+02:00 | commit 2026-03-30T18:21:17+02:00 | Selector: Use loose document comparisons everywhere
+1f14d241 | author 2026-03-26T11:04:29-04:00 | commit 2026-03-26T11:04:29-04:00 | Build: Bump picomatch
+6cb507fa | author 2026-03-23T19:25:27-04:00 | commit 2026-03-24T00:25:27+01:00 | Build: Upgrade dependencies, sans sinon and eslint
+eb9acfe9 | author 2026-03-16T17:57:15+01:00 | commit 2026-03-16T17:57:15+01:00 | Data: Shave off some bytes
+fef45254 | author 2026-03-12T12:20:41-04:00 | commit 2026-03-12T12:20:41-04:00 | Docs: Update active version table
+882be391 | author 2026-03-10T16:03:30+01:00 | commit 2026-03-10T16:03:30+01:00 | Tests: Re-enable the AJAX binary data tests in IE
+0872b898 | author 2026-03-09T17:45:40+01:00 | commit 2026-03-09T17:45:40+01:00 | Tests: Add jQuery.ajaxPrefilter & jQuery.ajaxTransport tests
+d1ff507a | author 2026-03-02T18:32:48+01:00 | commit 2026-03-02T18:32:48+01:00 | Tests: Add tests for `.data()` on SVG elements
+f4f2db8d | author 2026-03-01T13:21:22+01:00 | commit 2026-03-01T13:21:22+01:00 | Build: Add missing workflow permissions
+97f920a2 | author 2026-02-27T20:42:45+01:00 | commit 2026-02-27T20:42:45+01:00 | Build: Bump rollup, minimatch & browserstack-local & many others
+580c2ed0 | author 2026-02-27T09:22:37+01:00 | commit 2026-02-27T09:22:37+01:00 | Build: Bump basic-ftp from 5.0.5 to 5.2.0
+5bffcc1a | author 2026-02-25T18:01:37-05:00 | commit 2026-02-26T00:01:37+01:00 | Docs: update README with 4.0 release
+dcb31ae8 | author 2026-02-24T03:27:57+05:30 | commit 2026-02-23T22:57:57+01:00 | CSS: Use createElementNS to support XML documents
+680c320c | author 2026-02-23T22:20:27+01:00 | commit 2026-02-23T22:20:27+01:00 | Serialize: Support form-associated custom elements
+d97d76f1 | author 2026-02-23T18:59:18+01:00 | commit 2026-02-23T18:59:18+01:00 | Tests: Increase test coverage of the serialize module
+7aa01795 | author 2026-02-14T22:32:41+01:00 | commit 2026-02-14T22:32:41+01:00 | Release: NFC-normalize authors as in changelog generation
+1c2168aa | author 2026-02-14T21:46:44+01:00 | commit 2026-02-14T21:46:44+01:00 | Build: Update package-lock.json to remove extra `peer: true` entries
+a52eeaef | author 2026-02-09T18:47:58+01:00 | commit 2026-02-09T18:47:58+01:00 | Build: Bump webpack from 5.102.1 to 5.104.1
+df16f736 | author 2026-02-01T10:42:24-05:00 | commit 2026-02-01T10:42:24-05:00 | Build: Bump the github-actions group with 3 updates
+839c190e | author 2026-01-30T10:21:57-05:00 | commit 2026-01-30T10:21:57-05:00 | Release: fetch contributors with one fetch; other changelog fixes
+1b0efda4 | author 2026-01-26T18:55:26+01:00 | commit 2026-01-26T18:55:26+01:00 | Build: Update lockfile
+cee9b270 | author 2026-01-25T01:48:40+01:00 | commit 2026-01-25T01:48:40+01:00 | Build: Bump lodash from 4.17.21 to 4.17.23
+857b8150 | author 2026-01-17T20:38:02-06:00 | commit 2026-01-18T03:38:02+01:00 | Release: fix changelog for 4.0.0
+8f198093 | author 2026-01-17T18:28:14-06:00 | commit 2026-01-17T18:28:14-06:00 | Release: remove dist files from main branch
+4f2fae08 | author 2026-01-17T18:27:20-06:00 | commit 2026-01-17T18:27:20-06:00 | Release: 4.0.0
+c838cfb5 | author 2026-01-17T18:20:18-06:00 | commit 2026-01-17T18:20:18-06:00 | Release: remove dist files from main branch
+97525193 | author 2026-01-17T18:19:02-06:00 | commit 2026-01-17T18:19:02-06:00 | Release: 4.0.0-rc.2
+c128d5d8 | author 2026-01-17T18:17:08-06:00 | commit 2026-01-17T18:17:08-06:00 | Release: Update AUTHORS.txt
+5fe9c298 | author 2026-01-13T01:15:30+06:00 | commit 2026-01-12T14:15:30-05:00 | Build: De-dupe three authors via mailmap
+afdd032f | author 2026-01-07T00:48:39+01:00 | commit 2026-01-07T00:48:39+01:00 | Build: Post beta browser tests errors to jquery/dev on Matrix
+546a1eb0 | author 2026-01-02T09:59:42-05:00 | commit 2026-01-02T09:59:42-05:00 | Build: Bump the github-actions group with 4 updates
+ec738b31 | author 2025-12-22T18:37:58+01:00 | commit 2025-12-22T18:37:58+01:00 | Build: Fix Chrome beta tests
+c28c26ae | author 2025-12-02T23:17:27+01:00 | commit 2025-12-02T23:17:27+01:00 | Build: Add periodic tests on beta versions of browsers
+f513413a | author 2025-12-01T10:22:32-05:00 | commit 2025-12-01T10:22:32-05:00 | Build: Bump the github-actions group with 2 updates
+4dbe321a | author 2025-11-24T18:29:44+01:00 | commit 2025-11-24T18:29:44+01:00 | Build: Update glob form 10.4.5 to 10.5.0
+23d72cb1 | author 2025-11-24T18:25:00+01:00 | commit 2025-11-24T18:25:00+01:00 | Tests: Fix the "outside view position" test in Headless Chrome
+9572ae8a | author 2025-11-18T10:07:34-05:00 | commit 2025-11-18T10:07:34-05:00 | Build: Upgrade all dev dependencies (except sinon & eslint)
+5169d8f0 | author 2025-11-17T13:14:06-05:00 | commit 2025-11-17T13:14:06-05:00 | Build: Update jtr to 0.2.8; fixes Edge in IE mode
+dda0a022 | author 2025-11-15T10:37:19-05:00 | commit 2025-11-15T10:37:19-05:00 | Build: Verify release using dist repo tarball; Node 24.x  (#5719)
+fa41fe50 | author 2025-11-01T14:10:50-04:00 | commit 2025-11-01T14:10:50-04:00 | Build: Bump the github-actions group with 2 updates (#5718)
+25a1b080 | author 2025-10-28T23:09:51+01:00 | commit 2025-10-28T23:09:51+01:00 | Tests: Fix selector tests in Chrome 141
+65e35450 | author 2025-10-27T17:57:23+01:00 | commit 2025-10-27T17:57:23+01:00 | Selector: Remove the workaround for `:has`; test both on iPhone & iPad
+98cc8c83 | author 2025-10-14T23:55:49+02:00 | commit 2025-10-14T23:55:49+02:00 | Build: Separate Node.js & Browser Tests, update tested Node.js versions
+1c297241 | author 2025-10-13T18:13:53+02:00 | commit 2025-10-13T18:13:53+02:00 | Build: Update browsers tested in BrowserStack
+d6c1e238 | author 2025-10-12T14:14:20+02:00 | commit 2025-10-12T14:14:20+02:00 | Build: Bump the github-actions group with 2 updates
+ef743289 | author 2025-09-24T22:18:21+02:00 | commit 2025-09-24T22:18:21+02:00 | Build: Migrate lockbot to GitHub Actions
+5eab0a3c | author 2025-09-15T19:00:59+02:00 | commit 2025-09-16T00:51:03+02:00 | Tests: Increase nomodule test timeout for IE from 1s to 5s
+a5b0c431 | author 2025-09-16T00:42:53+02:00 | commit 2025-09-16T00:42:53+02:00 | Release: Fix release issues uncovered during the 4.0.0-rc.1 release
+5964acf3 | author 2025-09-15T18:27:13+02:00 | commit 2025-09-15T18:27:13+02:00 | Tests: Fix module/nomodule tests flakiness
+110e4657 | author 2025-09-15T18:14:22+02:00 | commit 2025-09-15T18:14:22+02:00 | Build: Simplify caching in CI, use `npm ci`
+02cf4ee0 | author 2025-09-09T16:30:02+02:00 | commit 2025-09-09T10:30:02-04:00 | docs: updated the vulnerability reporting process and added escalation steps
+607b25eb | author 2025-09-03T00:50:00+02:00 | commit 2025-09-03T00:50:00+02:00 | Build: Bump the github-actions group with 3 updates
+e4d4dd81 | author 2025-08-19T04:26:53+08:00 | commit 2025-08-18T22:26:53+02:00 | Docs: Fix some minor issues in comments
+9c84195b | author 2025-08-12T22:04:38+02:00 | commit 2025-08-12T22:04:38+02:00 | Build: Bump tmp and @inquirer/editor
+093e63f9 | author 2025-08-12T12:06:44-04:00 | commit 2025-08-12T12:06:44-04:00 | Docs: update herodevs link in README
+9d06c6dd | author 2025-08-11T19:16:41+02:00 | commit 2025-08-11T19:16:41+02:00 | Release: remove dist files from main branch
+586182f3 | author 2025-08-11T18:52:15+02:00 | commit 2025-08-11T18:52:15+02:00 | Release: 4.0.0-rc.1
+ff1f0eaa | author 2025-08-11T18:40:09+02:00 | commit 2025-08-11T18:40:09+02:00 | Release: Run `npm publish` in the post-release phase
+fb5ab0f5 | author 2025-08-11T17:47:14+02:00 | commit 2025-08-11T17:47:14+02:00 | Release: Only run browserless tests during the release
+f21a6ea6 | author 2025-08-11T17:43:01+02:00 | commit 2025-08-11T17:43:01+02:00 | Tests: Use releases.jquery.com as external host for AJAX testing
+a848611f | author 2025-08-06T15:08:32+02:00 | commit 2025-08-06T15:08:32+02:00 | Build: Make the sed usage portable across Linux & macOS
+3f79644b | author 2025-08-06T14:42:33+02:00 | commit 2025-08-06T14:42:33+02:00 | Release: Temporarily disable running tests on release
+70ee64fc | author 2025-08-06T12:55:25+02:00 | commit 2025-08-06T12:55:25+02:00 | Build: Bump form-data from 4.0.2 to 4.0.4
+958369f0 | author 2025-08-06T11:18:00+02:00 | commit 2025-08-06T11:18:00+02:00 | Build: Test on Safari 18 & 17 instead of "latest-1"
+19621e99 | author 2025-08-06T10:31:26+02:00 | commit 2025-08-06T10:31:26+02:00 | Build: Bump github/codeql-action in the github-actions group
+a865212d | author 2025-08-05T18:44:02-04:00 | commit 2025-08-06T00:44:02+02:00 | Release: publish tmp/release/dist folder when releasing
+ec9a387e | author 2025-08-06T00:21:57+02:00 | commit 2025-08-06T00:21:57+02:00 | Build: Update the jQuery license link in comment headers
+dc5d1f7c | author 2025-08-04T23:48:05+02:00 | commit 2025-08-04T23:48:05+02:00 | Build: Try to unpack Firefox ESR via xz, fall back to bzip2
+0ef60202 | author 2025-06-02T22:21:29+02:00 | commit 2025-06-02T22:21:29+02:00 | Build: Bump github/codeql-action in the github-actions group
+b668be0f | author 2025-05-15T18:03:46+02:00 | commit 2025-05-15T18:03:46+02:00 | Build: Bump undici and release-it
+05325801 | author 2025-05-12T17:50:52+02:00 | commit 2025-05-12T17:50:52+02:00 | Tests: Fix tests for `jQuery.get( String, null-ish, null-ish, String )`
+bd6b453b | author 2025-05-04T13:08:56+02:00 | commit 2025-05-04T13:08:56+02:00 | Build: Bump the github-actions group with 2 updates
+de2ecfc0 | author 2025-04-01T11:13:27+02:00 | commit 2025-04-01T11:13:27+02:00 | Build: Bump the github-actions group with 3 updates
+76687566 | author 2025-03-31T18:09:35+02:00 | commit 2025-03-31T18:09:35+02:00 | Tests: Add tests for `jQuery.get( String, null-ish, null-ish, String )`
+50ca9571 | author 2025-03-31T18:04:51+02:00 | commit 2025-03-31T18:04:51+02:00 | Build: ESLint: Remove the `outerIIFEBody` exception to `indent`
+447432f4 | author 2025-03-02T13:25:28+01:00 | commit 2025-03-02T13:25:28+01:00 | Build: Bump the github-actions group with 2 updates
+3a31866b | author 2025-02-24T23:56:11+01:00 | commit 2025-02-24T23:56:11+01:00 | Tests: Backport the `hidden="until-found"` attr tests from 3.x-stable
+eca2a564 | author 2025-02-24T18:43:56+01:00 | commit 2025-02-24T18:43:56+01:00 | CSS: Fix dimensions of table `<col>` elements
+e2fe97b7 | author 2025-02-24T18:27:30+01:00 | commit 2025-02-24T18:27:30+01:00 | Core: Remove obsolete workarounds, update support comments
+7c123dec | author 2025-02-18T20:54:09+01:00 | commit 2025-02-18T20:54:09+01:00 | Event: Use `.preventDefault()` in beforeunload
+047f8683 | author 2025-02-18T13:02:11-05:00 | commit 2025-02-18T13:02:11-05:00 | Build: upgrade dependencies, including jtr@0.2.5
+667321eb | author 2025-02-02T13:25:54+01:00 | commit 2025-02-02T13:25:54+01:00 | Build: Bump the github-actions group with 2 updates
+098591e6 | author 2025-01-14T11:29:12+01:00 | commit 2025-01-14T11:29:12+01:00 | Build: Bump the github-actions group across 1 directory with 2 updates
+733e62d2 | author 2025-01-13T22:36:10-05:00 | commit 2025-01-13T22:36:10-05:00 | Tests: migrate test runner to jquery-test-runner
+44667709 | author 2024-12-16T19:00:50+01:00 | commit 2024-12-16T19:00:50+01:00 | Tests: Add custom attribute getter tests to the selector module
+0e123509 | author 2024-12-11T00:38:27+01:00 | commit 2024-12-11T00:38:27+01:00 | Core: Switch `$.parseHTML` from `document.implementation` to `DOMParser`
+75b48e6a | author 2024-12-09T00:33:15+01:00 | commit 2024-12-09T00:33:15+01:00 | Build: Test on iOS 18, no longer test on iOS 15
+03e183c4 | author 2024-12-01T02:03:39+01:00 | commit 2024-12-01T02:03:39+01:00 | Build: Bump github/codeql-action from 3.27.0 to 3.27.5 in the github-actions group
+640d5825 | author 2024-11-26T00:23:19+01:00 | commit 2024-11-26T00:23:19+01:00 | CSS: Drop the cache in finalPropName
+e4b5e622 | author 2024-11-25T23:21:37+01:00 | commit 2024-11-25T23:21:37+01:00 | Build: Report Brotli sizes in compareSize
+041f6e34 | author 2024-11-21T05:21:42-05:00 | commit 2024-11-21T11:21:42+01:00 | Build: Fix pre release matching in compare size regex
+d5ebb464 | author 2024-11-05T22:54:34+01:00 | commit 2024-11-05T22:54:34+01:00 | Build: Make middleware-mockserver not crash on reading nonexistent files
+329661fd | author 2024-11-04T23:59:30+01:00 | commit 2024-11-04T23:59:30+01:00 | Selector: Properly deprecate `jQuery.expr[ ":" ]`/`jQuery.expr.filters`
+07c9f02b | author 2024-11-01T10:07:39-04:00 | commit 2024-11-01T10:07:39-04:00 | Build: Bump the github-actions group with 4 updates
+19716254 | author 2024-10-21T19:04:55+02:00 | commit 2024-10-21T19:04:55+02:00 | Build: Run tests on Node 22 & 23
+d9281061 | author 2024-10-14T19:04:41+02:00 | commit 2024-10-14T19:04:41+02:00 | Docs: Align CONTRIBUTING.md with `3.x-stable`
+4ef25b0d | author 2024-10-14T18:40:11+02:00 | commit 2024-10-14T18:40:11+02:00 | Docs: Update CONTRIBUTING.md
+cbc2bc1f | author 2024-10-13T15:30:15-04:00 | commit 2024-10-13T15:30:15-04:00 | Docs: add version support section to README
+d74fc265 | author 2024-10-09T21:57:23+05:30 | commit 2024-10-09T18:27:23+02:00 | Build: Enforce ECMAScript 5 in tests via ESLint
+3ebe89f6 | author 2024-09-30T20:23:58-04:00 | commit 2024-09-30T20:23:58-04:00 | Build: Bump the github-actions group with 3 updates
+559bc5ac | author 2024-09-30T18:48:46+02:00 | commit 2024-09-30T18:48:46+02:00 | Tests: Switch to an updated fork of promises-aplus-tests
+147964e1 | author 2024-09-25T01:03:42+02:00 | commit 2024-09-25T01:03:42+02:00 | Build: Bump rollup from 4.19.0 to 4.22.4
+3cad5c43 | author 2024-09-11T03:48:53+05:30 | commit 2024-09-11T00:18:53+02:00 | Manipulation: Make jQuery.cleanData not skip elements during cleanup
+6d78c076 | author 2024-09-09T18:24:28+02:00 | commit 2024-09-09T18:24:28+02:00 | Tests: Run tests in Edge in IE mode in GitHub Actions
+4b7ecbad | author 2024-09-06T14:35:55+02:00 | commit 2024-09-06T14:35:55+02:00 | Tests: Run tests on both real Firefox ESRs
+3658caf1 | author 2024-09-02T23:25:45+02:00 | commit 2024-09-02T23:25:45+02:00 | Build: Bump webpack from 5.93.0 to 5.94.0
+a6feeaa7 | author 2024-09-02T23:24:03+02:00 | commit 2024-09-02T23:24:03+02:00 | Build: Bump github/codeql-action from 3.25.15 to 3.26.6 in the github-actions group
+d5ae14f6 | author 2024-08-25T09:19:37-04:00 | commit 2024-08-25T09:19:37-04:00 | Tests: align mock.php spacing with 3.x-stable branch
+dbc9dac7 | author 2024-08-12T14:01:19-04:00 | commit 2024-08-12T14:01:19-04:00 | Tests: replace dead links in qunit fixture
+c85454a8 | author 2024-08-08T22:10:29-04:00 | commit 2024-08-08T22:10:29-04:00 | Tests: replace express with basic Node server
+7e6cee72 | author 2024-08-08T21:39:11-04:00 | commit 2024-08-08T21:39:11-04:00 | Build: align eslint config with 3.x branch as much as possible
+55bc35bc | author 2024-08-01T11:04:29+02:00 | commit 2024-08-01T11:04:29+02:00 | Build: Bump the github-actions group with 2 updates
+a7d3383e | author 2024-07-23T11:52:22-04:00 | commit 2024-07-29T12:34:41-04:00 | Build: upgrade dependencies, including requirejs to 2.3.7
+57ef12e0 | author 2024-07-23T10:59:06-04:00 | commit 2024-07-29T12:34:41-04:00 | Build: use --input-type=module in npm scripts
+53ad94f3 | author 2024-07-17T10:13:53-04:00 | commit 2024-07-29T12:34:41-04:00 | Release: correct build date in verification; other improvements
+be048a02 | author 2024-07-17T09:55:25-04:00 | commit 2024-07-17T10:00:13-04:00 | Release: remove dist files from main branch
+51fffe9f | author 2024-07-17T09:43:43-04:00 | commit 2024-07-17T09:43:43-04:00 | Release: 4.0.0-beta.2
+3e612aee | author 2024-07-17T09:32:02-04:00 | commit 2024-07-17T09:32:02-04:00 | Release: ensure builds have the proper version
+1fa8df5d | author 2024-07-12T15:43:41-04:00 | commit 2024-07-12T15:43:41-04:00 | Release: set preReleaseBase in config file
+5518b2da | author 2024-07-11T12:23:10-04:00 | commit 2024-07-11T12:23:10-04:00 | Release: fix running pre/post release scripts in windows
+862e7a18 | author 2024-07-10T11:44:21-04:00 | commit 2024-07-11T10:00:56-04:00 | Release: update AUTHORS.txt
+2646a8b0 | author 2023-07-27T11:24:49-04:00 | commit 2024-07-11T10:00:56-04:00 | Release: migrate release process to release-it
+3a98ef91 | author 2024-07-05T18:45:08+02:00 | commit 2024-07-05T18:45:08+02:00 | Build: Bump the github-actions group with 2 updates
+cb8ab6cc | author 2024-06-15T09:11:34-04:00 | commit 2024-06-15T09:11:34-04:00 | Build: upgrade dependencies; fix bundler tests on windows
+ea31e4d5 | author 2024-06-10T14:51:02-04:00 | commit 2024-06-10T14:51:02-04:00 | Tests: remove unnecessary scroll feature test
+74970524 | author 2024-06-06T09:56:44-04:00 | commit 2024-06-06T09:56:44-04:00 | Build: improve specificity of eslint config; add ecma versions
+46b9e480 | author 2024-06-06T00:05:28+02:00 | commit 2024-06-06T00:05:28+02:00 | Build: Bump the github-actions group with 2 updates
+3cac1465 | author 2024-06-06T00:00:32+02:00 | commit 2024-06-06T00:00:32+02:00 | Build: Group dependabot PRs updating GitHub Actions
+071f6dba | author 2024-06-03T18:15:23+02:00 | commit 2024-06-03T18:15:23+02:00 | CSS:Tests: Fix tests & support tests under CSS Zoom
+f2d9fde5 | author 2024-05-29T18:32:59+02:00 | commit 2024-05-29T18:32:59+02:00 | Tests: Align `:has` selector tests with `3.x-stable`
+fa73e2f1 | author 2024-05-29T11:06:23-04:00 | commit 2024-05-29T11:06:23-04:00 | Tests: revert concurrency group change
+527fb3dc | author 2024-05-20T18:05:19+02:00 | commit 2024-05-20T18:05:19+02:00 | Event: Increase robustness of an inner native event in leverageNative
+5880e027 | author 2024-04-25T13:07:55-04:00 | commit 2024-04-25T13:07:55-04:00 | Tests: include github ref in concurrency group
+399a78ee | author 2024-04-25T00:24:55+02:00 | commit 2024-04-25T00:24:55+02:00 | Tests: Make the beforeunload event tests work regardless of extensions
+7cdd8374 | author 2024-04-25T00:22:36+02:00 | commit 2024-04-25T00:22:36+02:00 | Docs: Update remaining HTTP URLs to HTTPS
+556eaf4a | author 2024-04-19T23:47:52+10:00 | commit 2024-04-19T15:47:52+02:00 | Offset: Increase search depth when finding the 'real' offset parent
+df1df950 | author 2024-04-02T23:35:25+02:00 | commit 2024-04-02T23:35:25+02:00 | Build: Bump actions/cache, actions/checkout & github/codeql-action
+284b082e | author 2024-04-01T10:23:36-04:00 | commit 2024-04-01T10:23:36-04:00 | Tests: share queue/browser handling for all worker types
+691c0aee | author 2024-03-29T21:23:24+01:00 | commit 2024-03-29T21:23:24+01:00 | Build: Bump express from 4.18.3 to 4.19.2
+b9d333ac | author 2024-03-27T10:36:35-04:00 | commit 2024-03-27T10:36:35-04:00 | Tests: improve diffing for values of different types
+063831b6 | author 2024-03-20T00:46:30+01:00 | commit 2024-03-20T00:46:30+01:00 | Attributes: Make `.attr( name, false )` remove for all non-ARIA attrs
+f80e78ef | author 2024-03-15T17:44:05-04:00 | commit 2024-03-15T17:44:05-04:00 | Tests: show any and all actual/expected values
+44fb7fa2 | author 2024-03-14T14:28:20-04:00 | commit 2024-03-14T14:28:20-04:00 | Tests: add diffing to test reporter
+1e84908b | author 2024-03-14T09:05:42-04:00 | commit 2024-03-14T09:05:42-04:00 | Tests: add actual and expected messages to test reporter
+60f11b58 | author 2024-03-12T00:39:34+01:00 | commit 2024-03-12T00:39:34+01:00 | Core: Fix the exports setup to make bundlers work with ESM & CommonJS
+fedffe74 | author 2024-03-11T10:51:06-04:00 | commit 2024-03-11T13:29:23-04:00 | Tests: fix worker restarts for failed browser acknowledgements
+783c9d69 | author 2024-03-10T12:27:22-04:00 | commit 2024-03-11T13:29:23-04:00 | Build: make compare size cache readable for manual edits
+8a3a74c4 | author 2024-03-10T12:19:58-04:00 | commit 2024-03-11T13:29:23-04:00 | Build: fix size comparison for slim files when the branch is dirty
+ae7f6139 | author 2024-03-10T12:19:15-04:00 | commit 2024-03-11T13:29:23-04:00 | Build: migrate more uses of fs.promises; use node: protocol
+822362e6 | author 2024-03-11T10:39:38-04:00 | commit 2024-03-11T10:39:38-04:00 | Tests: add --hard-retries option to test runner
+ae67ace6 | author 2024-03-10T10:37:30-04:00 | commit 2024-03-10T10:37:30-04:00 | Build: Bump github/codeql-action from 3.24.0 to 3.24.6
+68f772e0 | author 2024-03-10T10:36:56-04:00 | commit 2024-03-10T10:36:56-04:00 | Build: Bump actions/cache from 4.0.0 to 4.0.1
+0754d596 | author 2024-03-08T18:40:55-05:00 | commit 2024-03-09T10:36:47-05:00 | Tests: fix cleanup in cases where server doesn't stop
+5aa7ed88 | author 2024-03-08T18:18:24-05:00 | commit 2024-03-09T10:36:47-05:00 | Build: drop support for Node 10
+0293d3e3 | author 2024-03-08T15:07:52-05:00 | commit 2024-03-08T15:07:52-05:00 | Build: add GitHub Actions workflow to update Filestash
+02d23478 | author 2024-03-05T15:50:51-05:00 | commit 2024-03-05T15:50:51-05:00 | Tests: fix flakey message logs; ignore delete worker failures
+95a4c94b | author 2024-03-05T14:44:01-05:00 | commit 2024-03-05T14:44:01-05:00 | Tests: reuse browser workers in BrowserStack tests (#5428)
+2b97b6bb | author 2024-03-01T07:40:41+08:00 | commit 2024-03-01T00:40:41+01:00 | Tests: Use allowlist instead of whitelist
+c21c6f4d | author 2024-02-26T13:46:43-05:00 | commit 2024-02-26T13:46:43-05:00 | Build: update jenkins script to only build
+dfc693ea | author 2024-02-26T09:42:10-05:00 | commit 2024-02-26T09:42:10-05:00 | Tests: migrate testing infrastructure to minimal dependencies
+bf11739f | author 2024-02-11T01:45:15+01:00 | commit 2024-02-11T01:45:15+01:00 | Build: Bump actions/cache & github/codeql-action (#5402)
+1a324b07 | author 2024-02-08T19:42:51-05:00 | commit 2024-02-08T19:42:51-05:00 | Release: add factory files to release distribution
+d478a1c0 | author 2024-02-08T23:52:19+01:00 | commit 2024-02-08T23:52:19+01:00 | Tests: Fix Karma tests on Node.js 20
+b507c864 | author 2024-02-06T09:53:30-05:00 | commit 2024-02-06T09:53:30-05:00 | Release: use buildDefaultFiles directly and pass version
+63767650 | author 2024-02-05T12:56:33-05:00 | commit 2024-02-05T12:56:33-05:00 | Release: copy dist-module folder as well
+3a0ca684 | author 2024-02-05T11:51:11-05:00 | commit 2024-02-05T11:51:11-05:00 | Release: only published versioned files to cdn
+7eac932d | author 2024-02-05T10:36:47-05:00 | commit 2024-02-05T10:36:47-05:00 | Release: remove scripts and dev deps from dist package.json
+3b963a21 | author 2024-01-31T09:18:41-05:00 | commit 2024-01-31T09:18:41-05:00 | Release: update build command in Release.generateArtifacts
+b40a4807 | author 2024-01-31T01:47:11+01:00 | commit 2024-01-31T01:47:11+01:00 | Attributes: Shave off a couple of bytes
+805cdb43 | author 2024-01-22T22:13:23-05:00 | commit 2024-01-22T22:13:23-05:00 | Data: Refactor to reduce size
+af79c999 | author 2024-01-22T21:08:16-05:00 | commit 2024-01-22T21:08:16-05:00 | Build: migrate grunt authors to a custom script
+88690ebf | author 2024-01-12T18:19:33-05:00 | commit 2024-01-13T00:19:33+01:00 | Manipulation: Generalize a test to support IE
+e06ff088 | author 2024-01-12T01:18:03+01:00 | commit 2024-01-12T01:18:03+01:00 | Selector: Make `selector.js` module depend on `attributes/attr.js`
+56139394 | author 2024-01-12T01:12:52+01:00 | commit 2024-01-12T01:12:52+01:00 | Build: Bump follow-redirects from 1.15.1 to 1.15.4
+937923d9 | author 2024-01-08T12:30:39-05:00 | commit 2024-01-08T18:30:39+01:00 | Manipulation: Support $el.html(selfRemovingScript) (#5378)
+e8b7db4b | author 2024-01-04T01:06:40+01:00 | commit 2024-01-04T01:06:40+01:00 | Selector: Eliminate `selector.js` depenencies from various modules
+99151d7a | author 2024-01-01T00:53:22+00:00 | commit 2024-01-03T16:30:28+01:00 | Build: Bump actions/setup-node and github/codeql-action
+c98597ea | author 2023-11-20T18:20:16+01:00 | commit 2023-11-20T18:20:16+01:00 | Build: Reformat GitHub workflow Yaml files
+fb0cc272 | author 2023-11-13T18:44:30+01:00 | commit 2023-11-13T18:44:30+01:00 | Build: Bump @babel/traverse & multiple actions
+635cb152 | author 2023-11-13T18:18:20+01:00 | commit 2023-11-13T18:18:20+01:00 | Build: Don't run CI push workflows for dependabot branches
+b1e66a5f | author 2023-11-07T00:35:52+01:00 | commit 2023-11-07T00:35:52+01:00 | CSS: Fix reliableTrDimensions support test for initially hidden iframes
+f47c6a83 | author 2023-11-02T00:48:50+01:00 | commit 2023-11-02T00:48:50+01:00 | Build: Update ESLint-related packages, fix linting errors
+1ad66aeb | author 2023-10-16T18:54:54+02:00 | commit 2023-10-16T18:54:54+02:00 | Build: Run pretest before test:* npm scripts
+ace646f6 | author 2023-09-22T01:39:05+02:00 | commit 2023-09-22T01:39:05+02:00 | Docs: Fix module links in the package README
+a7fa303f | author 2023-09-21T17:45:33-04:00 | commit 2023-09-21T17:45:33-04:00 | Build: sort branches in compare_size; last run last
+cb763072 | author 2023-09-20T18:07:35-04:00 | commit 2023-09-20T18:20:59-04:00 | Build: run pretest in jenkins script
+7ef9099d | author 2023-09-20T17:19:21-04:00 | commit 2023-09-20T18:20:59-04:00 | Build: fix inconsistent builds in Node 20
+77d6ad71 | author 2023-09-20T18:10:57-04:00 | commit 2023-09-20T18:10:57-04:00 | Docs: update watch task in CONTRIBUTING.md
+09972bcc | author 2023-09-19T21:15:45-04:00 | commit 2023-09-20T15:43:30-04:00 | Build: add commit SHAs and last runs to comparisons
+79223841 | author 2023-09-19T22:20:10-04:00 | commit 2023-09-20T15:43:25-04:00 | Build: add new factory files to dist eslint
+53cf7244 | author 2023-09-20T02:31:35+02:00 | commit 2023-09-20T02:31:35+02:00 | CSS:Selector: Align with 3.x, remove the outer `selector.js` wrapper
+5f869590 | author 2023-09-20T01:29:05+02:00 | commit 2023-09-20T01:29:05+02:00 | Core: Add more info about named exports
+93ca49e6 | author 2023-09-20T00:54:40+02:00 | commit 2023-09-20T00:54:40+02:00 | Core: Simplify code post browser support reduction
+46f6e3da | author 2023-09-19T18:58:24+02:00 | commit 2023-09-19T18:58:24+02:00 | Core: Move the factory to separate exports
+b923047d | author 2023-09-18T16:39:28+00:00 | commit 2023-09-18T23:46:32+02:00 | Build: Bump qs, socket.io-parser, socket.io & json5
+2bdecf8b | author 2023-09-18T12:39:00-04:00 | commit 2023-09-18T12:39:00-04:00 | Build: migrate most grunt tasks off of grunt
+f75daab0 | author 2023-09-12T02:27:19+02:00 | commit 2023-09-12T02:27:19+02:00 | Core: Use named exports in `src/`
+42e50f8c | author 2023-09-01T00:37:59+00:00 | commit 2023-09-06T16:39:00+02:00 | Build: Bump actions/checkout, actions/setup-node & github/codeql-action
+699bcd39 | author 2023-08-25T15:19:15+01:00 | commit 2023-08-25T10:19:15-04:00 | Build: Update mailmap entry for Krinkle
+48cc402a | author 2023-08-10T21:13:24-04:00 | commit 2023-08-10T21:13:24-04:00 | Build: replace CRLF with LF during minify
+8be4c0e4 | author 2023-07-10T19:14:08+02:00 | commit 2023-07-10T19:14:08+02:00 | Build: Add `exports` to package.json, export slim & esm builds
+65b85031 | author 2023-07-10T18:33:05+02:00 | commit 2023-07-10T18:33:05+02:00 | CSS: Make the reliableTrDimensions support test work with Bootstrap CSS
+e2421875 | author 2023-07-10T18:23:07+02:00 | commit 2023-07-10T18:23:07+02:00 | Build: Switch form Terser to SWC for JS minification (#5286)
+198b41c8 | author 2023-07-10T18:19:52+02:00 | commit 2023-07-10T18:19:52+02:00 | Build: Make sure `*.cjs` & `*.mjs` files use UNIX line endings as well
+2b6b5e0a | author 2023-07-10T10:59:12-04:00 | commit 2023-07-10T10:59:12-04:00 | Build: switch preferred email for timmywil
+4a13266e | author 2023-07-01T00:28:46+00:00 | commit 2023-07-02T20:10:07+02:00 | Build: Bump github/codeql-action & actions/checkout
+620870a1 | author 2023-06-28T00:29:29+02:00 | commit 2023-06-28T00:29:29+02:00 | Docs: Fix typos found by codespell
+5701957b | author 2023-06-27T18:23:58+02:00 | commit 2023-06-27T18:23:58+02:00 | Build: Drop individual AMD modules
+62b9a258 | author 2023-06-27T18:05:46+02:00 | commit 2023-06-27T18:05:46+02:00 | Tests: Disable the ":lang respects escaped backslashes" test
+67cb1af7 | author 2023-06-23T09:43:26-04:00 | commit 2023-06-23T09:43:26-04:00 | Docs: remove stale gitter badge from readme
+784b9ba6 | author 2023-06-13T21:22:07+00:00 | commit 2023-06-13T23:22:07+02:00 | Build: Reference GitHub Actions by commit SHAs
+a75d6b52 | author 2023-06-12T22:12:15+01:00 | commit 2023-06-12T23:12:33+02:00 | Core: Fix regression in jQuery.text() on HTMLDocument objects
+338de359 | author 2023-06-12T22:58:55+02:00 | commit 2023-06-12T22:58:55+02:00 | Selector: Re-expose jQuery.find.{tokenize,select,compile,setDocument}
+27303c6b | author 2023-05-31T18:59:35+02:00 | commit 2023-05-31T18:59:35+02:00 | Build: Switch the minifier from UglifyJS to Terser
+988a5684 | author 2023-05-31T18:57:13+02:00 | commit 2023-05-31T18:57:13+02:00 | Docs: Remove the "Grunt build" section from the PR template
+44906a83 | author 2023-05-31T18:55:29+02:00 | commit 2023-05-31T18:55:29+02:00 | Build: Make the `eslint:dev` task not lint the `dist/` folder
+fd6ffc5e | author 2023-05-22T18:23:19+02:00 | commit 2023-05-22T18:23:19+02:00 | Deprecated: Define `.hover()` using non-deprecated methods
+6616acff | author 2023-05-22T16:21:35+02:00 | commit 2023-05-22T16:21:35+02:00 | Build: Test on Node.js 20, stop testing on Node.js 14 & 19
+89ef81f8 | author 2023-04-05T00:25:20+02:00 | commit 2023-04-05T00:34:39+02:00 | Tests: Indicate Chrome 112 & Safari 16.4 pass the cssHas support test
+bce13b72 | author 2023-04-04T16:00:55+02:00 | commit 2023-04-04T16:00:55+02:00 | CSS: Make `offsetHeight( true )`, etc. include negative margins
+bcaeb000 | author 2023-04-03T18:40:24+02:00 | commit 2023-04-03T18:40:24+02:00 | Event: Avoid collisions between jQuery.event.special & Object.prototype
+dfe212d5 | author 2023-04-03T18:21:15+02:00 | commit 2023-04-03T18:21:15+02:00 | Event: Simplify the check for saved data in leverageNative
+6ad3651d | author 2023-03-27T21:47:01+02:00 | commit 2023-03-27T21:47:01+02:00 | Event: Make trigger(focus/blur/click) work with native handlers
+ce60d318 | author 2023-03-27T21:22:38+02:00 | commit 2023-03-27T21:22:38+02:00 | Event: Simulate focus/blur in IE via focusin/focusout
+992a1911 | author 2023-03-21T00:36:00+01:00 | commit 2023-03-21T00:36:00+01:00 | Ajax: Don't treat array data as binary
+e77bd9d6 | author 2023-03-20T17:13:31+01:00 | commit 2023-03-20T17:13:31+01:00 | Build: Only install Playwright dependencies when needed
+ce264e07 | author 2023-03-20T17:08:51+01:00 | commit 2023-03-20T17:08:51+01:00 | Ajax: Allow `processData: true` even for binary data
+cff28998 | author 2023-03-15T11:44:08+01:00 | commit 2023-03-15T11:44:08+01:00 | Tests: Test AJAX deprecated event aliases properly
+258ca1ec | author 2023-03-14T22:32:45+01:00 | commit 2023-03-14T22:32:45+01:00 | Deferred: Rename `getStackHook` to `getErrorHook`
+f088c366 | author 2023-03-09T15:19:07-05:00 | commit 2023-03-09T20:19:07+00:00 | Release: add support for md5 sums in windows
+68aa2ef7 | author 2023-02-14T10:11:40+01:00 | commit 2023-02-14T10:11:40+01:00 | Selector: Stop relying on CSS.supports( "selector(...)" )
+2e644e84 | author 2023-02-13T18:34:41+01:00 | commit 2023-02-13T18:34:41+01:00 | Selector: Backport jQuery selection context logic to selector-native
+7e7bd062 | author 2023-02-02T01:43:00+01:00 | commit 2023-02-02T01:43:00+01:00 | Build: Bump actions/setup-node from 3.5.1 to 3.6.0
+a7ed9a7b | author 2023-02-01T13:48:35+01:00 | commit 2023-02-01T13:48:35+01:00 | Ajax: Support binary data (including FormData)
+0b9c5037 | author 2023-02-01T13:46:44+01:00 | commit 2023-02-01T13:46:44+01:00 | Deferred: Respect source maps in jQuery.Deferred.exceptionHook
+6d136443 | author 2023-02-01T13:40:55+01:00 | commit 2023-02-01T13:40:55+01:00 | Ajax: Support `headers` for script transport even when cross-domain
+b02a257f | author 2023-01-23T23:49:44+01:00 | commit 2023-01-23T23:49:44+01:00 | Build: Run GitHub Action browser tests on Playwright WebKit
+ce90a484 | author 2023-01-23T23:20:08+01:00 | commit 2023-01-23T23:20:08+01:00 | Build: Migrate middleware-mockserver to modern JS
+c66d4700 | author 2022-12-20T20:57:49+00:00 | commit 2022-12-20T20:57:49+00:00 | Build: remove stale Insight package from custom builds
+09d988b7 | author 2022-12-19T18:43:30+01:00 | commit 2022-12-19T18:43:30+01:00 | Selector: Make selector lists work with `qSA` again
+024d8719 | author 2022-12-12T22:27:59+01:00 | commit 2022-12-12T22:27:59+01:00 | Core:Selector: Move jQuery.contains from the selector to the core module
+c909d6b1 | author 2022-12-01T15:23:17+02:00 | commit 2022-12-01T14:23:17+01:00 | Build: Limit permissions for GitHub workflows
+5266f23c | author 2022-11-28T18:10:33+01:00 | commit 2022-11-28T18:10:33+01:00 | Selector: Implement the `uniqueSort` chainable method
+716130e0 | author 2022-11-25T00:54:56+01:00 | commit 2022-11-25T00:54:56+01:00 | Tests: Indicate Firefox 106+ passes the `cssSupportsSelector` test
+4c1171f2 | author 2022-11-21T23:23:39+01:00 | commit 2022-11-21T23:23:39+01:00 | Selector: Re-introduce selector-native.js
+f62d8e21 | author 2022-11-17T13:22:21+01:00 | commit 2022-11-17T13:22:21+01:00 | Build: Test on Node.js 18 & 19, stop testing on Node 12
+3299236c | author 2022-11-14T18:36:53+01:00 | commit 2022-11-14T23:17:23+01:00 | Selector:Manipulation: Fix DOM manip within template contents
+0208224b | author 2022-11-01T20:58:52+01:00 | commit 2022-11-01T20:58:52+01:00 | Build: Bump actions/setup-node from 3.5.0 to 3.5.1
+bcd9c2bc | author 2022-10-24T11:00:25-04:00 | commit 2022-10-24T11:00:25-04:00 | Docs: Remove stale badge from README
+74978b7e | author 2022-10-17T18:54:28+02:00 | commit 2022-10-17T18:54:28+02:00 | Ajax: Support `null` as success functions in `jQuery.get`
+8c7da22c | author 2022-10-11T11:55:46+02:00 | commit 2022-10-11T11:55:46+02:00 | Selector: Drop support for legacy pseudos, test custom pseudos
+ee6e8740 | author 2022-10-10T18:15:34+02:00 | commit 2022-10-10T18:15:34+02:00 | Manipulation: Extract domManip to a separate file

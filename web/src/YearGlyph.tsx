@@ -11,7 +11,7 @@ function cells(y: string) {
   return s
 }
 /** Builds year "from" out of grid cells, then rebuilds it into year "to" (the signature move). */
-export default function YearGlyph({ from, to, cell = 14, play = true, label }: { from: number; to?: number; cell?: number; play?: boolean; label?: string }) {
+export default function YearGlyph({ from, to, cell = 14, play = true, label, tone = 'red' }: { from: number; to?: number; cell?: number; play?: boolean; label?: string; tone?: 'red' | 'amber' }) {
   const [stage, setStage] = useState(0)
   useEffect(() => {
     setStage(0)
@@ -35,7 +35,7 @@ export default function YearGlyph({ from, to, cell = 14, play = true, label }: {
         const [x, y] = k.split(',').map(Number)
         const inA = A.has(k), inB = B.has(k)
         const on = stage === 0 ? inA : inB
-        const cls = stage === 1 && moved ? (inB ? 'gc red' : 'gc') : 'gc green'
+        const cls = stage === 1 && moved ? (inB ? 'gc ' + tone : 'gc') : 'gc green'
         return <rect key={k} className={cls} x={x * g + 1} y={y * g + 1} width={g - 2} height={g - 2}
           style={{ opacity: on ? 1 : 0, transitionDelay: (x * 28 + y * 18) + 'ms' }} />
       })}

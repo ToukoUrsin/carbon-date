@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Example, Report, getJSON, go, parseRepo, year, allowed } from './lib'
+import { Example, Report, getJSON, go, parseRepo, year, allowed, day } from './lib'
 import YearGlyph from './YearGlyph'
 import Graph from './Graph'
 
@@ -21,8 +21,11 @@ export default function Home() {
     go('/r/' + r)
   }
   const bad = feat?.commits.filter(c => c.k === 'impossible') || []
-  const fromY = bad.length ? year(Math.min(...bad.map(c => c.a))) : feat ? year(feat.commits[feat.commits.length - 1]?.a || 0) : 0
-  const toY = bad.length ? year(Math.min(...bad.map(c => allowed(c)))) : undefined
+  const amber = feat?.summary.level === 'amber'
+  const late = amber ? (feat?.commits.filter(c => c.c - c.a > 86400) || []) : []
+  const fromY = bad.length ? year(Math.min(...bad.map(c => c.a))) : late.length ? year(Math.min(...late.map(c => c.a))) : feat ? year(feat.commits[feat.commits.length - 1]?.a || 0) : 0
+  const toY = bad.length ? year(Math.min(...bad.map(c => allowed(c)))) : late.length ? year(Math.max(...late.map(c => c.c))) : undefined
+  const sit = feat?.summary.one_sitting
   return (
     <div className="wrap home">
       <section className="hero">
@@ -44,12 +47,14 @@ export default function Home() {
         <figure className="hero-fig">
           {feat ? <>
             <div className="fig-head">
-              <YearGlyph from={fromY} to={toY} cell={12} />
+              <YearGlyph from={fromY} to={toY} cell={12} tone={bad.length ? 'red' : 'amber'} />
               <figcaption><span className="mono">{feat.repo}</span>{feat.label ? <span className="tag">{feat.label}</span> : null}<br />
-                {bad.length ? <>Commits dated <b className="mono">{fromY}</b> contain packages first published in <b className="mono red-t">{toY}</b>.</> : <>Every datable commit is consistent.</>}</figcaption>
+                {bad.length ? <>Commits dated <b className="mono">{fromY}</b> contain packages first published in <b className="mono red-t">{toY}</b>.</>
+                  : amber && sit ? <>{sit.commits} commits dated <b className="mono">{fromY}</b> to {year(Date.parse(sit.author_to) / 1000)} were all recorded within {Math.max(1, Math.round((Date.parse(sit.committed_to) - Date.parse(sit.committed_from)) / 60000))} minutes on <b className="mono amber-t">{day(Date.parse(sit.committed_from) / 1000)}</b>.</>
+                  : <>Every datable commit is consistent.</>}</figcaption>
             </div>
-            <Graph commits={feat.commits} />
-            <div className="legend"><span><i className="sw g" />Where the commit dates put the work</span><span><i className="sw r" />Moved to the earliest date its contents allow</span></div>
+            <Graph commits={feat.commits} amber={amber} />
+            <div className="legend"><span><i className="sw g" />Where the commit dates put the work</span>{bad.length > 0 && <span><i className="sw r" />Moved to the earliest date its contents allow</span>}{amber && <span><i className="sw a" />Moved to the day it was really recorded</span>}</div>
           </> : <div className="fig-loading" aria-hidden="true" />}
         </figure>
       </section>

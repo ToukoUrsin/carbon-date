@@ -1,0 +1,300 @@
+1c00544 | author 2026-12-15T14:00:08-05:00 | commit 2026-12-15T14:27:54-05:00 | SECURITY.md: Update AI claim
+effa07c | author 2026-12-15T07:43:44-05:00 | commit 2026-12-15T14:27:34-05:00 | Fix uninit read w/2-pass quant,vsf=4,nsl=2,h=n*4-1
+d63fe94 | author 2026-12-15T06:23:49-05:00 | commit 2026-12-15T14:11:40-05:00 | djpeg: Improve opt. multi-scanline processing
+639af46 | author 2026-12-13T14:05:20-05:00 | commit 2026-12-13T14:17:57-05:00 | PNG reader: Reject interlaced PNG images
+917e7c8 | author 2026-12-12T23:59:53-05:00 | commit 2026-12-13T13:00:53-05:00 | v7+: Don't copy scaled img size w/ critical params
+fe59833 | author 2026-12-12T10:44:58-05:00 | commit 2026-12-13T00:23:28-05:00 | tj3TransformBufSize(): Account for > 1 ICC chunk
+2ea2675 | author 2026-12-12T09:53:47-05:00 | commit 2026-12-12T23:11:35-05:00 | jcicc.c: Reject ICC profiles > 16,707,345 bytes
+4b39320 | author 2026-12-08T14:02:19-05:00 | commit 2026-12-08T14:07:14-05:00 | Fix uninit read w/4:2:0 mrgd,h=8,sf={9,11,13,15}/8
+a991100 | author 2026-12-08T11:21:45-05:00 | commit 2026-12-08T13:13:30-05:00 | Use correct DHT selectors w/ YCbCr/YCCK lossless
+33a062f | author 2026-12-05T06:53:38-05:00 | commit 2026-12-05T08:40:06-05:00 | TJUnitTest: Prevent unwanted malloc() mem reuse #2
+cc3306d | author 2026-12-04T12:11:26-05:00 | commit 2026-12-04T12:38:53-05:00 | MMI: Fix regression test failures with QEMU
+4f4e8e8 | author 2026-12-04T11:53:18-05:00 | commit 2026-12-04T12:38:53-05:00 | RVV: Define __NR_riscv_hwprobe if necessary
+08fbb60 | author 2026-12-04T11:42:58-05:00 | commit 2026-12-04T12:38:44-05:00 | TJUnitTest: Prevent unwanted malloc() mem reuse
+45cc15d | author 2026-12-04T08:40:47-05:00 | commit 2026-12-04T11:50:29-05:00 | tjunittest: Seed random number generator on Un*x
+8c8cbed | author 2026-12-02T09:45:50-05:00 | commit 2026-12-03T18:18:50-05:00 | tj3DecompressToYUV*: Fix buf overrun/uninit copies
+5b2e0e9 | author 2026-11-23T12:36:42-05:00 | commit 2026-11-24T13:05:02-05:00 | Fix uninit read w/4:2:0 mrgd,h=8,sf={9,11,13,15}/8
+1631763 | author 2026-11-22T18:09:26-05:00 | commit 2026-11-22T18:14:29-05:00 | OSS-Fuzz: Test 2-bit to 15-bit lossless decomp.
+093bc6c | author 2026-11-20T20:24:48-05:00 | commit 2026-11-20T20:39:05-05:00 | TJUnitTest.java: Fix lossy-conversions warning
+907bec5 | author 2026-11-20T19:31:51-05:00 | commit 2026-11-20T19:31:51-05:00 | Fix/test additional GCC 15 compiler warnings
+91d74ea | author 2026-11-20T13:10:52-05:00 | commit 2026-11-20T13:14:46-05:00 | JNA: Fix/enable strict Java compiler warnings
+49e7ca0 | author 2026-11-19T09:04:00-05:00 | commit 2026-11-19T10:53:45-05:00 | Clarify mem dest mgr term_destination() behavior
+ab2cb1a | author 2026-11-16T17:25:58-05:00 | commit 2026-11-16T17:28:00-05:00 | tjunittest.c: Fix Solaris/32-bit -Wformat warning
+c4ca36c | author 2026-11-16T15:29:21-05:00 | commit 2026-11-16T16:39:31-05:00 | md5.c: Fix cross-platform endianness detection
+19988b2 | author 2026-11-16T14:01:40-05:00 | commit 2026-11-16T15:25:17-05:00 | zlib: Fix macro redefined warning #ifdef Z_WANT64
+c699689 | author 2026-11-16T10:40:06-05:00 | commit 2026-11-16T10:40:57-05:00 | BUILDING.md: Remove vestigial CMake 3.10+ comment
+3684d66 | author 2026-11-16T10:38:53-05:00 | commit 2026-11-16T10:38:53-05:00 | Update URLs
+3ef3367 | author 2026-11-09T15:58:30-05:00 | commit 2026-11-09T15:58:30-05:00 | Don't include in-tree spng.h if WITH_SYSTEM_SPNG
+1c8bded | author 2026-11-09T14:23:54-05:00 | commit 2026-11-09T14:50:03-05:00 | More aggressively rename in-tree 3rd-party symbols
+8d91b46 | author 2026-11-09T13:52:05-05:00 | commit 2026-11-09T13:57:15-05:00 | Upgrade in-tree zlib version to v1.4
+30087e2 | author 2026-11-09T12:36:08-05:00 | commit 2026-11-09T13:54:18-05:00 | TJBench: Account for # of iters in xform benchmark
+a7c8001 | author 2026-11-08T13:00:32-05:00 | commit 2026-11-08T13:00:32-05:00 | Build: Include jna/README.md in packages
+9ab1aa7 | author 2026-11-08T12:57:22-05:00 | commit 2026-11-08T12:57:22-05:00 | CI: Run 'apt update' in jpeg-8 job
+d0f92ed | author 2026-11-08T11:25:10-05:00 | commit 2026-11-08T11:25:10-05:00 | README.md: There are TWO licenses
+b0ddb1b | author 2026-11-04T16:14:49-05:00 | commit 2026-11-08T11:21:59-05:00 | JNA: De-confusification
+29e4d9b | author 2026-11-03T18:24:16-05:00 | commit 2026-11-04T15:45:18-05:00 | JNA: Don't use NativeLong to represent size_t
+88a188d | author 2026-11-03T15:36:53-05:00 | commit 2026-11-04T13:34:24-05:00 | TJUnitTest/JNA: Port bufReuseTest()
+d02120b | author 2026-11-04T11:43:12-05:00 | commit 2026-11-04T13:34:20-05:00 | tj3*Size()/Win: Allow buf size ret values > 2^32-1
+0103036 | author 2026-11-03T12:29:30-05:00 | commit 2026-11-03T12:58:10-05:00 | JNA: Pass tj3TransformBufSize() struct arg by ref
+1bfce84 | author 2026-11-03T12:10:54-05:00 | commit 2026-11-03T12:10:54-05:00 | tjunittest: Avoid overlapping memcpy()
+ad06dcb | author 2026-11-03T10:48:09-05:00 | commit 2026-11-03T11:55:44-05:00 | TJ: Fix/test error handling
+88f7fe5 | author 2026-11-03T08:32:16-05:00 | commit 2026-11-03T08:34:39-05:00 | TJUnitTest/JNA: Port extraMarkersTest()
+53edd17 | author 2026-11-03T08:13:04-05:00 | commit 2026-11-03T08:33:19-05:00 | TJUnitTest/JNA: Port YUV dec/fast DCT/scaling test
+af69403 | author 2026-11-03T08:09:08-05:00 | commit 2026-11-03T08:09:08-05:00 | JNA: Use only C++-style comments
+9dd0b49 | author 2026-11-02T15:35:58-05:00 | commit 2026-11-02T15:44:44-05:00 | TJBench/JNA: Fix memory leak w/ tiled comp/decomp
+e5acd6e | author 2026-11-02T14:38:28-05:00 | commit 2026-11-02T14:50:42-05:00 | TJBench/JNA: Fix dbl free if decomp fail w/o xform
+341faf5 | author 2026-11-02T04:24:20-05:00 | commit 2026-11-02T14:08:49-05:00 | TJBench: Fix buffer overrun w/ scaling factors > 1
+fd657e4 | author 2026-11-01T15:36:19-05:00 | commit 2026-11-01T15:36:19-05:00 | Bump version to 3.2.2 to prepare for new commits
+0541c8f | author 2026-11-01T14:17:58-05:00 | commit 2026-11-01T14:59:43-05:00 | CI: Fix build/test issues with Ubuntu 26.04
+abf1953 | author 2026-11-01T09:20:08-05:00 | commit 2026-11-01T14:17:21-05:00 | JNA: Fix TJ.Exception constr. range check buglet
+8f3954f | author 2026-10-31T15:43:29-04:00 | commit 2026-11-01T08:57:59-05:00 | TJUnitTest/JNA: Test TJ.PARAM_NOREALLOC = 1
+fa224eb | author 2026-10-29T19:51:44-04:00 | commit 2026-10-29T20:16:55-04:00 | zlib: Rename in-tree z_errmsg array
+7b49937 | author 2026-10-26T11:26:33-04:00 | commit 2026-10-26T12:31:39-04:00 | Build: Fix x86 build with Visual Studio generator
+3695679 | author 2026-10-21T15:21:08-04:00 | commit 2026-10-22T17:44:56-04:00 | Build: Test multi-line RGB565 conversion
+eb037b4 | author 2026-10-22T12:01:59-04:00 | commit 2026-10-22T17:44:47-04:00 | djpeg: Opt. read multiple scanlines at a time
+e0f9164 | author 2026-10-22T10:38:47-04:00 | commit 2026-10-22T17:31:28-04:00 | PPM writer: Support RGB565-to-RGB conversion
+c088544 | author 2026-10-22T15:25:53-04:00 | commit 2026-10-22T15:32:57-04:00 | ChangeLog.md: Further restrict the scope of #929
+ddfaec2 | author 2026-10-21T20:36:04-04:00 | commit 2026-10-21T20:36:04-04:00 | GitHub: Upgrade SignPath action
+44137c7 | author 2026-10-21T17:34:02-04:00 | commit 2026-10-21T19:31:04-04:00 | Fix issues with multi-line RGB565 color conversion
+6bdae7d | author 2026-10-20T16:15:40-04:00 | commit 2026-10-20T18:03:50-04:00 | jcdiffct.c: Allow for component indices > 4
+f59b3d4 | author 2026-10-20T13:49:34-04:00 | commit 2026-10-20T15:36:25-04:00 | TJ: Only track dst buf size if TJPARAM_NOREALLOC=0
+87c99de | author 2026-10-19T19:09:53-04:00 | commit 2026-10-20T11:23:19-04:00 | Build: Various multi-config generator fixes
+2fa570c | author 2026-10-12T15:16:54-04:00 | commit 2026-10-13T19:28:30-04:00 | TJ: Robustify/document tj3Transform() buffer reuse
+4ef751c | author 2026-10-10T18:06:18-04:00 | commit 2026-10-12T15:20:41-04:00 | TJ doc: Change tj3DecompressHeader note to warning
+43ea809 | author 2026-10-07T18:09:15-04:00 | commit 2026-10-07T18:14:42-04:00 | TJ doc: Clarify JPEG dest. buffer reuse behavior
+87453ed | author 2026-10-07T14:43:58-04:00 | commit 2026-10-07T14:43:58-04:00 | tjunittest: Simplify extraMarkersTest()
+879bc22 | author 2026-10-07T13:30:33-04:00 | commit 2026-10-07T13:37:56-04:00 | Implement 'jpegtran -drop' regression test
+2c2461a | author 2026-10-07T08:30:41-04:00 | commit 2026-10-07T08:39:06-04:00 | TJ: Minor extra marker handling/accounting tweaks
+21be2ba | author 2026-10-06T22:04:28-04:00 | commit 2026-10-07T00:58:23-04:00 | TJ: Add'l extra marker handling/accounting fixes
+3a0fd7c | author 2026-10-06T12:45:59-04:00 | commit 2026-10-06T13:07:11-04:00 | tj3TransformBufSize: Really account for xtra mrkrs
+2e586b2 | author 2026-10-06T12:03:27-04:00 | commit 2026-10-06T12:03:27-04:00 | bug-report.md: Require disclosure of AI tool usage
+09316bf | author 2026-10-05T16:18:06-04:00 | commit 2026-10-05T17:39:04-04:00 | Fix grayscale 'jpegtran -drop' w/ subsampled input
+2571da3 | author 2026-10-05T09:10:08-04:00 | commit 2026-10-05T12:04:41-04:00 | TJ doc: Warn against JPEG buffer realloc + reuse
+da20b14 | author 2026-10-04T18:20:21-04:00 | commit 2026-10-04T18:31:50-04:00 | tj3TransformBufSize: Account for all extra markers
+e59dc08 | author 2026-10-04T13:58:16-04:00 | commit 2026-10-04T16:22:02-04:00 | tj3DecompressHeader: Always free prev. ICC profile
+03c9a9d | author 2026-09-25T11:37:32-04:00 | commit 2026-09-25T14:50:23-04:00 | tj3DecompressHeader: Guard against ignoring error
+dd8ad79 | author 2026-09-24T11:44:32-04:00 | commit 2026-09-24T12:07:01-04:00 | jpegtran doc: Clarify that -restart 0 is default
+2a8bd38 | author 2026-09-22T11:32:14-04:00 | commit 2026-09-22T11:33:51-04:00 | TJDecomp: Claim ICC profile extraction support
+b33c60b | author 2026-09-17T15:47:12-04:00 | commit 2026-09-18T12:15:59-04:00 | Build: Mark WITH_SYSTEM_SPNG as experimental
+0431f80 | author 2026-09-16T14:39:51-04:00 | commit 2026-09-16T15:35:41-04:00 | Build: Handle dependencies in libturbojpeg.pc
+7b5fee3 | author 2026-09-10T13:53:35-04:00 | commit 2026-09-11T13:24:04-04:00 | jpeg*_skip*: Fix issues w/ h*v2+ non-fancy upsamp.
+3ad91cd | author 2026-09-10T17:43:39-04:00 | commit 2026-09-10T17:46:10-04:00 | Fix build if UPSAMPLE_MERGING_SUPPORTED undefined
+d9b5af9 | author 2026-09-09T11:00:10-04:00 | commit 2026-09-09T13:37:19-04:00 | Decomp: Don't enable 1-pass color quant w/ RGB565
+1157d37 | author 2026-08-27T09:56:35-04:00 | commit 2026-08-27T09:56:35-04:00 | ChangeLog.md: List CVE ID for f1465639
+5b34e09 | author 2026-08-25T10:00:18-04:00 | commit 2026-08-25T16:21:27-04:00 | Disable SIMD Huffman encoding by default w/ SIMDe
+2646fa3 | author 2026-08-18T18:17:33-04:00 | commit 2026-08-19T18:35:22-04:00 | Dec: Fix buf overrun w/4:2:0 merged/!SIMD/crop w<2
+d852960 | author 2026-08-17T13:49:39-04:00 | commit 2026-08-17T18:55:35-04:00 | Fix 4:2:0/4:1:0/2:4-->YUV U/V errs w/ 1/2 scaling
+e8ffbb9 | author 2026-08-15T15:58:06-04:00 | commit 2026-08-15T15:59:11-04:00 | indexedcolortest: Test tjcomp as well as cjpeg
+f146563 | author 2026-08-15T13:49:19-04:00 | commit 2026-08-15T15:04:10-04:00 | Fix FPE w/tj3LoadImage*/index clr PNG/TJPF_UNKNOWN
+b9132f0 | author 2026-08-05T15:02:01-04:00 | commit 2026-08-05T16:47:16-04:00 | libspng: Fix compile-time x86 SIMD detection
+c74ddb6 | author 2026-08-05T13:04:16-04:00 | commit 2026-08-05T16:14:43-04:00 | Doc: Clarify that cropping is post-transform
+b47f048 | author 2026-08-02T18:13:53-04:00 | commit 2026-08-02T18:16:00-04:00 | Build: Allow >1 CMAKE_OSX_ARCH. val if WITH_SIMD=0
+5966050 | author 2026-07-30T11:08:09-04:00 | commit 2026-07-30T12:15:12-04:00 | CONTRIBUTING.md: Further clarify AI policy
+52da609 | author 2026-07-27T17:00:58-04:00 | commit 2026-07-27T17:54:41-04:00 | Build: Fix official iOS builds
+e07ad51 | author 2026-07-27T16:20:57-04:00 | commit 2026-07-27T16:20:57-04:00 | Build: Improve RIGHT_SHIFT_IS_UNSIGNED test
+c082e86 | author 2026-07-23T07:41:35-04:00 | commit 2026-07-23T07:41:35-04:00 | turbojpeg.c: Fix Windows build
+fb7c5d2 | author 2026-07-22T16:02:39-04:00 | commit 2026-07-23T07:06:08-04:00 | tj3LoadImage*(): Fix overflow/overrun w/ huge img
+aea21a1 | author 2026-07-22T15:21:51-04:00 | commit 2026-07-22T15:44:59-04:00 | tj3*Image*(): Copy libjpeg err to primary instance
+fa81ff3 | author 2026-07-20T16:43:24-04:00 | commit 2026-07-20T17:58:40-04:00 | Build: Rename in-tree zlib symbols
+204e5c2 | author 2026-07-17T12:45:13-04:00 | commit 2026-07-17T12:45:13-04:00 | Build: Use spng::spng_static if spng::spng unavail
+cce89f3 | author 2026-07-16T14:07:12-04:00 | commit 2026-07-16T17:02:32-04:00 | Build/Un*x: Hide in-tree libspng/zlib symbols
+0da2276 | author 2026-07-16T12:09:54-04:00 | commit 2026-07-16T12:11:38-04:00 | libspng: Really remove gamma correction code
+240e20d | author 2026-07-16T11:22:01-04:00 | commit 2026-07-16T11:40:33-04:00 | Build: Try to find libspng via CMake config file
+9515623 | author 2026-07-15T13:03:38-04:00 | commit 2026-07-15T13:13:38-04:00 | Build: Fix CMake pkg config file if WITH_SYSTEM_*
+63735f7 | author 2026-07-14T17:39:10-04:00 | commit 2026-07-14T18:26:53-04:00 | tjdecomp: Fix int overflow with large dimensions
+1db93c2 | author 2026-06-19T14:43:58-04:00 | commit 2026-07-06T15:55:35-04:00 | RVV: Forward/inverse DCT optimizations
+213629f | author 2026-07-03T12:22:05-04:00 | commit 2026-07-03T12:22:05-04:00 | ChangeLog.md: Document 2e87acde
+8a99315 | author 2026-07-01T11:20:59-04:00 | commit 2026-07-01T11:27:02-04:00 | README.md: v7+ features are supported w/ all ABIs
+2e87acd | author 2026-07-01T10:57:44-04:00 | commit 2026-07-01T11:18:36-04:00 | Build: Fix Un*x build if PIC disabled
+c85e6b9 | author 2026-06-30T13:25:43-04:00 | commit 2026-06-30T13:25:43-04:00 | Bump version to 3.2.0
+01d607b | author 2026-06-18T14:46:12-04:00 | commit 2026-06-18T14:46:12-04:00 | CI: Fix Windows build
+ab4c3a8 | author 2026-06-18T14:22:41-04:00 | commit 2026-06-18T14:42:31-04:00 | tj3*YUV8(): Fix int overflow w/ large parameters
+9420155 | author 2026-06-18T11:42:02-04:00 | commit 2026-06-18T13:47:29-04:00 | tj3YUVBufSize(): Fix int overflow w/ large params
+8ed1573 | author 2026-06-18T11:06:38-04:00 | commit 2026-06-18T11:06:38-04:00 | TJBUFSIZE(): Fix int overflow w/ large dimensions
+25b6212 | author 2026-06-09T13:42:14-04:00 | commit 2026-06-09T13:42:14-04:00 | TJ: Don't allow stride < plane width
+b617126 | author 2026-06-09T13:27:21-04:00 | commit 2026-06-09T13:27:21-04:00 | SECURITY.md: Clarify our project's AI policy
+5f4f5f5 | author 2026-06-09T12:43:22-04:00 | commit 2026-06-09T12:46:00-04:00 | CONTRIBUTING.md: Various tweaks
+94d5ff4 | author 2026-06-03T09:43:18-04:00 | commit 2026-06-03T10:11:17-04:00 | tj3JPEGBufSize(): Fix int overflow w/ large dims
+afad69d | author 2026-04-23T17:56:59-04:00 | commit 2026-04-24T11:36:00-04:00 | jpegtran: Disallow flatten/reflect+trim w/ <1 iMCU
+9b09d51 | author 2026-04-14T11:29:33-04:00 | commit 2026-04-14T11:30:42-04:00 | turbojpeg-mp.c: Fix signed/unsigned comp. warning
+abf0f59 | author 2026-04-14T09:24:47-04:00 | commit 2026-04-14T10:42:13-04:00 | TJ: Don't allow pitch < (width * pixel size)
+0ff47f0 | author 2026-04-11T09:21:45-04:00 | commit 2026-04-11T11:39:12-04:00 | jpeg_crop_scanline: Throw error if raw data output
+ed00e0f | author 2026-04-10T16:57:07-04:00 | commit 2026-04-10T17:05:26-04:00 | libspng: Eliminate libm dependency
+faaf2f9 | author 2026-04-10T16:04:43-04:00 | commit 2026-04-10T16:07:09-04:00 | jdmaster.c: Fix tj*DecodeYUV*()
+4453e22 | author 2026-04-10T12:24:14-04:00 | commit 2026-04-10T14:03:55-04:00 | Decomp: Guard against bogus output data precision
+0bb25e1 | author 2026-04-09T12:21:27-04:00 | commit 2026-04-10T13:43:14-04:00 | PNG writer: Guard against out-of-range samples
+d49b16a | author 2026-04-10T11:52:41-04:00 | commit 2026-04-10T11:55:41-04:00 | indexedcolortest: Use correct path for md5cmp
+96c5446 | author 2026-04-06T12:18:38-04:00 | commit 2026-04-06T12:33:34-04:00 | Build: Set CPU_TYPE based on CMAKE_GEN*_PLATFORM
+ad16a42 | author 2026-04-06T12:01:25-04:00 | commit 2026-04-06T12:08:50-04:00 | libspng: Fix Arm64EC Windows builds
+1cf72d9 | author 2026-04-06T11:46:04-04:00 | commit 2026-04-06T11:46:04-04:00 | Bump version to 3.1.91 (3.2 beta2)
+6defa8c | author 2026-03-31T14:48:06-04:00 | commit 2026-03-31T15:40:45-04:00 | jdatadst*.c: Silence false pos overflow reports
+df05c3c | author 2026-03-31T15:20:48-04:00 | commit 2026-03-31T15:22:31-04:00 | jdatadst*.c: Use unique JERR_OUT_OF_MEMORY case #
+e1dbfa7 | author 2026-03-27T10:14:02-04:00 | commit 2026-03-27T15:53:53-04:00 | Build: Make package cfg files/install relocatable
+174da65 | author 2026-03-26T14:00:23-04:00 | commit 2026-03-26T15:45:53-04:00 | indexedcolortest: Test GIF, Targa, and OS/2 BMP
+2857448 | author 2026-03-26T13:45:19-04:00 | commit 2026-03-26T15:45:53-04:00 | rdpng.c: Autodetect grayscale indexed PNG images
+e8bc24b | author 2026-03-26T15:45:38-04:00 | commit 2026-03-26T15:45:38-04:00 | Merge branch 'main' into dev
+e352b02 | author 2025-08-11T12:27:16-04:00 | commit 2026-03-26T15:34:19-04:00 | Pkg/RPM: Eliminate cmake-filesystem dependency
+8ca57c8 | author 2026-03-26T14:24:37-04:00 | commit 2026-03-26T15:28:44-04:00 | rpm.spec.in: Fix RPM build errors/warnings
+5a55e5b | author 2026-03-26T12:33:26-04:00 | commit 2026-03-26T12:33:26-04:00 | spng.c: Silence warning about disabling SIMD opts
+fb02246 | author 2026-03-26T12:08:19-04:00 | commit 2026-03-26T12:08:19-04:00 | rdpng.c: Use size_t for intermediate values
+e24bc87 | author 2026-03-26T11:13:13-04:00 | commit 2026-03-26T11:13:35-04:00 | TJUnitTest.java: Fix code formatting issue
+57202c3 | author 2026-03-25T17:51:47-04:00 | commit 2026-03-26T11:07:19-04:00 | TJ: Don't expose TJSAMP_410/24 to TJ 3.1- callers
+c3b9e94 | author 2026-03-24T18:38:27-04:00 | commit 2026-03-25T16:09:44-04:00 | Support reading indexed-color PNG files
+c35d29e | author 2026-03-24T19:17:25-04:00 | commit 2026-03-25T08:58:02-04:00 | Doc: "true color" = "truecolor"
+ff920a8 | author 2026-03-24T16:07:47-04:00 | commit 2026-03-24T16:36:01-04:00 | WITH_PROFILE: Fix total decomp time calculation
+b79f424 | author 2026-03-24T13:30:52-04:00 | commit 2026-03-24T13:30:52-04:00 | zlib: Don't include (unneeded) gzip code
+c564588 | author 2026-03-24T12:48:58-04:00 | commit 2026-03-24T13:17:06-04:00 | Fuzz: Fix cjpeg fuzzer build
+f61af57 | author 2026-03-24T13:16:59-04:00 | commit 2026-03-24T13:16:59-04:00 | Merge branch 'main' into dev
+f2bc738 | author 2026-03-24T13:05:55-04:00 | commit 2026-03-24T13:05:55-04:00 | OSS-Fuzz: Reduce lossless scan limit to 50
+2303b7c | author 2026-03-24T11:00:21-04:00 | commit 2026-03-24T11:59:35-04:00 | JNI: Guard against signed int overflow w/huge vals
+17c3c30 | author 2026-03-23T15:05:02-04:00 | commit 2026-03-23T19:01:01-04:00 | wrpng.c: Use indexed PNG for quantized 8-bpc RGB
+4346a6c | author 2026-03-23T16:41:39-04:00 | commit 2026-03-23T16:41:39-04:00 | Fix quantized PNG output with JCS_EXT_BGR
+e157624 | author 2026-03-23T12:26:24-04:00 | commit 2026-03-23T15:41:31-04:00 | CI: Test TurboJPEG/JNA in jpeg-7/jpeg-8 builds
+c7da03c | author 2026-03-23T15:40:56-04:00 | commit 2026-03-23T15:40:56-04:00 | Merge branch 'main' into dev
+572f1ee | author 2026-03-23T15:31:50-04:00 | commit 2026-03-23T15:36:02-04:00 | Fix quantized BMP/PPM output with JCS_EXT_BGR
+d8e1c47 | author 2026-03-21T06:18:25-04:00 | commit 2026-03-23T12:14:55-04:00 | Allow building against system's libspng &/or zlib
+c39ea08 | author 2026-03-23T10:25:07-04:00 | commit 2026-03-23T10:57:03-04:00 | Build: Require CMake 3.15+
+58d3f69 | author 2026-03-21T06:47:11-04:00 | commit 2026-03-21T06:52:15-04:00 | jerror.h: Fix -Wstringop-truncation warning
+33ebdc5 | author 2026-03-21T06:45:25-04:00 | commit 2026-03-21T06:45:25-04:00 | Merge branch 'main' into dev
+31448a8 | author 2026-03-21T06:20:28-04:00 | commit 2026-03-21T06:39:04-04:00 | j*lossls.c: Throw error if cinfo.Ss < 1 or > 7
+f0e42e2 | author 2026-03-21T05:48:30-04:00 | commit 2026-03-21T05:55:16-04:00 | Build: "libjpeg-turbo" = "${CMAKE_PROJECT_NAME}"
+7c9d24d | author 2026-03-20T18:18:01-04:00 | commit 2026-03-20T18:18:01-04:00 | PNG: Guard against double free in finish methods
+42b7522 | author 2026-03-20T13:02:27-04:00 | commit 2026-03-20T17:51:37-04:00 | libspng: Use zlib v1.3.2 instead of miniz
+f040191 | author 2026-03-20T13:25:05-04:00 | commit 2026-03-20T13:25:05-04:00 | testclean.cmake: Clean up 4:1:0 and 2:4 files
+5b6a44a | author 2026-03-19T21:28:09-04:00 | commit 2026-03-19T21:28:09-04:00 | Bump revision to 3.1.90 to prepare for beta
+58cb2a5 | author 2026-02-25T13:51:16-03:00 | commit 2026-03-19T21:26:30-04:00 | jpegtran: Implement lossless roll transform
+5bb352f | author 2026-03-19T15:15:20-04:00 | commit 2026-03-19T15:28:57-04:00 | TJ: Throw libjpeg errors as instance errors
+deb273b | author 2026-03-19T14:50:05-04:00 | commit 2026-03-19T14:50:05-04:00 | Merge branch 'main' into dev
+c615a1a | author 2026-03-19T13:06:07-04:00 | commit 2026-03-19T14:35:43-04:00 | rdcolmap.c: Range-limit PPM values
+e7575e4 | author 2026-03-19T11:01:33-04:00 | commit 2026-03-19T12:04:48-04:00 | Harden the TurboJPEG API against libjpeg errors
+3efd0f9 | author 2026-03-18T16:53:19-04:00 | commit 2026-03-18T16:53:19-04:00 | Merge branch 'main' into dev
+bd77b2d | author 2026-03-18T12:31:38-04:00 | commit 2026-03-18T16:08:32-04:00 | Fix various issues if *_SUPPORTED macros undefined
+2468fdc | author 2026-03-18T14:44:24-04:00 | commit 2026-03-18T14:45:57-04:00 | Test: "420s-ifast-opt" --> "420s-islow-opt"
+f0dab2d | author 2026-02-07T00:07:50+09:00 | commit 2026-03-17T18:34:20-04:00 | miniz: Fix CVE-2018-12913 (code_len==0 inf. loop)
+bb2be99 | author 2026-03-17T15:13:06-04:00 | commit 2026-03-17T16:48:34-04:00 | Merge branch 'main' into dev
+c83ead3 | author 2026-03-17T13:33:27-04:00 | commit 2026-03-17T14:08:19-04:00 | Limit packed-pixel dimensions to 65500x65500 Pt. 2
+0908533 | author 2026-03-17T13:18:43-04:00 | commit 2026-03-17T13:18:43-04:00 | wrbmp.c: Use size_t for intermediate values
+95ebc92 | author 2026-03-16T18:39:43-04:00 | commit 2026-03-16T19:17:15-04:00 | rdpng.c: Work around libspng MSan false positives
+7f42f35 | author 2026-03-16T17:46:58-04:00 | commit 2026-03-16T19:15:20-04:00 | Fix memory leak if PNG initialization fails
+751b935 | author 2026-03-16T15:16:59-04:00 | commit 2026-03-16T16:34:44-04:00 | Merge branch 'main' into dev
+6c9fb70 | author 2026-03-16T11:47:32-04:00 | commit 2026-03-16T15:14:08-04:00 | Limit packed-pixel image dimensions to 65500x65500
+e500e4c | author 2026-03-16T14:35:31-04:00 | commit 2026-03-16T14:59:32-04:00 | rdppm.c: Use size_t for intermediate values
+fa5259d | author 2026-03-15T12:34:47+01:00 | commit 2026-03-16T11:46:55-04:00 | jmemmgr.c: Use size_t for intermediate values
+fa789ed | author 2026-03-14T10:51:49-04:00 | commit 2026-03-14T14:56:36-04:00 | TJ: Support 4:1:0 and 2:4 subsampling
+92a44b2 | author 2026-03-14T07:58:52-04:00 | commit 2026-03-14T14:09:47-04:00 | ChangeLog.md: Remove confusifying comma
+4fad033 | author 2026-03-14T14:09:30-04:00 | commit 2026-03-14T14:09:30-04:00 | Merge branch 'main' into dev
+ca98d58 | author 2026-03-14T14:05:31-04:00 | commit 2026-03-14T14:05:31-04:00 | tj3DecompressToYUVPlanes8(): Fix innocuous buglet
+55bdf1b | author 2026-03-14T10:32:33-04:00 | commit 2026-03-14T10:38:22-04:00 | TJ Doc: Fancy upsamp. requires 4:2:2, 4:2:0, 4:4:0
+239386b | author 2026-03-14T09:56:09-04:00 | commit 2026-03-14T09:56:09-04:00 | TJUnitTest: Test 1/8 scaling w/ 4:2:0 subsampling
+fa36351 | author 2026-03-14T07:07:18-04:00 | commit 2026-03-14T07:46:55-04:00 | TJ: Allow resetting JPEG colorspace to default
+a0f4d08 | author 2026-03-13T17:23:55-04:00 | commit 2026-03-13T17:24:10-04:00 | Fuzz: Fix cjpeg fuzzer build
+a1589d0 | author 2026-03-13T09:06:05-04:00 | commit 2026-03-13T09:06:05-04:00 | cjpeg, djpeg, jpegtran: Add -nooverwrite option
+ae3f087 | author 2026-03-12T18:13:48-04:00 | commit 2026-03-12T18:13:48-04:00 | wrpng.c: Fix memory leak
+54bd58c | author 2026-03-06T15:03:34-05:00 | commit 2026-03-12T17:45:51-04:00 | PNG image I/O support
+31dff48 | author 2026-03-11T14:48:49-04:00 | commit 2026-03-12T12:34:38-04:00 | tjbenchtest.cmake: Enable -alloc tests with JNA
+d42e297 | author 2026-03-12T12:34:12-04:00 | commit 2026-03-12T12:34:12-04:00 | Merge branch 'main' into dev
+fb8d8e2 | author 2026-03-12T11:20:44-04:00 | commit 2026-03-12T12:09:26-04:00 | tj3Transform(): Fix double ICC profile embedding
+622aafc | author 2026-03-12T08:10:04-04:00 | commit 2026-03-12T10:27:05-04:00 | Work around GCC 12+ -Wstringop-overflow false pos
+3dba481 | author 2026-03-11T12:49:41-04:00 | commit 2026-03-12T10:10:18-04:00 | Build: Clean up floating point tests
+371e80a | author 2026-03-11T12:46:54-04:00 | commit 2026-03-12T10:10:15-04:00 | tjunittest.c: Fix Visual C++ compiler warnings
+bf3ca94 | author 2026-03-11T09:30:37-04:00 | commit 2026-03-11T10:20:38-04:00 | Eliminate unnecessary sizeof([unsigned ]char) ops
+24f4b78 | author 2026-03-11T09:22:50-04:00 | commit 2026-03-11T10:10:34-04:00 | tj*test/croptest: Redirect stderr to test logs
+7ac8c64 | author 2026-03-09T18:28:22-04:00 | commit 2026-03-11T10:10:32-04:00 | rd*.c: Eliminate unnecessary compatibility macros
+0ed98f8 | author 2026-03-11T10:02:56-04:00 | commit 2026-03-11T10:05:20-04:00 | *ppm.c: Test BITS_IN_JSAMPLE == 8 at compile time
+b6053fe | author 2026-03-07T08:29:45-05:00 | commit 2026-03-11T09:59:22-04:00 | wrppm.c: Use fast path for 8-bit grayscale
+5b56dd2 | author 2026-03-05T15:04:43-05:00 | commit 2026-03-05T15:04:43-05:00 | Further document 8-to-12-bit decompression
+4d0df37 | author 2026-03-03T15:08:18-05:00 | commit 2026-03-03T16:27:49-05:00 | Allow 12-bit output when decompressing 8-bit JPEG
+14d0dbc | author 2026-02-27T12:26:01-05:00 | commit 2026-02-27T13:15:28-05:00 | RVV: Use 1/2 regs to improve DCT perf w/ VLEN>=256
+4991d69 | author 2026-02-26T15:53:11-05:00 | commit 2026-02-26T15:53:11-05:00 | Build: Fix JNA regression tests on Windows
+619ac56 | author 2026-02-26T14:10:57-05:00 | commit 2026-02-26T14:50:15-05:00 | JNA: Fix and validate TJ.*YUVPlanes8()
+61bf3c0 | author 2026-02-26T14:36:47-05:00 | commit 2026-02-26T14:36:47-05:00 | Merge branch 'main' into dev
+4d293d9 | author 2026-02-26T14:28:08-05:00 | commit 2026-02-26T14:28:08-05:00 | Java: Use C++-style comments where practical
+f1db784 | author 2026-02-26T09:36:29-05:00 | commit 2026-02-26T14:13:23-05:00 | TJUnitTest: Validate tj3*YUVPlanes8()
+326084f | author 2026-02-25T22:21:21-05:00 | commit 2026-02-25T22:21:21-05:00 | Fix Windows build
+ec3e6dc | author 2026-02-08T14:21:10-05:00 | commit 2026-02-25T22:07:45-05:00 | Replace the TurboJPEG Java API with a JNA wrapper
+8188870 | author 2026-02-25T20:12:48-05:00 | commit 2026-02-25T20:12:48-05:00 | Merge branch 'main' into dev
+43a7742 | author 2026-02-25T14:56:06-05:00 | commit 2026-02-25T15:00:17-05:00 | tjbench.c: Allow -alloc with -tile
+71592d9 | author 2026-02-25T11:30:34-05:00 | commit 2026-02-25T15:00:17-05:00 | BUILDING.md: Require Java 7 or later
+089172f | author 2026-02-25T11:01:15-05:00 | commit 2026-02-25T15:00:17-05:00 | tjbench.c: Remove unneeded code
+90a3920 | author 2026-02-24T18:31:38-05:00 | commit 2026-02-25T15:00:13-05:00 | Java & TJBench: Code readability tweaks
+d8878fa | author 2026-02-24T13:56:07-05:00 | commit 2026-02-24T13:56:07-05:00 | Merge branch 'main' into dev
+aa0a7a8 | author 2026-02-24T12:40:56-05:00 | commit 2026-02-24T12:40:56-05:00 | Java: Clean up cleanup
+ccfd365 | author 2026-02-23T23:05:33-05:00 | commit 2026-02-23T23:05:33-05:00 | Merge branch 'main' into dev
+f38f789 | author 2026-02-23T22:54:13-05:00 | commit 2026-02-23T22:54:50-05:00 | TurboJPEG example tests: Fix error if WITH_JAVA==0
+b1c3f82 | author 2026-02-23T20:31:35-05:00 | commit 2026-02-23T22:39:17-05:00 | jdatadst-tj.c: Fix mem leak/potential double free
+77e088f | author 2026-02-23T09:50:34-05:00 | commit 2026-02-23T10:25:25-05:00 | Build: Set WITH_TURBOJPEG=1 if WITH_JAVA==1
+3f75326 | author 2026-02-22T18:12:23-05:00 | commit 2026-02-23T10:25:20-05:00 | TJTran.java: Remove unneeded code
+7708b35 | author 2026-02-22T14:20:10-05:00 | commit 2026-02-22T14:23:22-05:00 | Java examples: "C API" = "Java API"
+b51fa6f | author 2026-02-22T13:53:31-05:00 | commit 2026-02-22T13:53:31-05:00 | Merge branch 'main' into dev
+e8f88e1 | author 2026-02-22T11:14:27-05:00 | commit 2026-02-22T11:14:27-05:00 | README.md: Document ZERO_BUFFERS
+84685c9 | author 2026-02-22T10:19:29-05:00 | commit 2026-02-22T10:19:29-05:00 | BUILDING.md: Fix Java command documentation buglet
+36dd2dd | author 2026-02-22T09:54:29-05:00 | commit 2026-02-22T10:16:53-05:00 | "TurboJPEG * wrapper" = "TurboJPEG * API"
+f44f4a7 | author 2026-02-22T09:36:30-05:00 | commit 2026-02-22T10:16:53-05:00 | Java doc: "function" = "method"
+53b91a9 | author 2026-02-22T09:14:59+11:00 | commit 2026-02-22T10:16:37-05:00 | turbojpeg-mp.c: Fix glibc 2.43 discarded qual wrng
+1429f34 | author 2026-02-21T08:50:03-05:00 | commit 2026-02-21T08:50:03-05:00 | Merge branch 'main' into dev
+27949ae | author 2026-02-20T15:40:41-05:00 | commit 2026-02-20T16:53:10-05:00 | java/README.md: Wordsmithing
+dea6ba4 | author 2026-02-20T07:01:07-05:00 | commit 2026-02-20T16:52:59-05:00 | JNI: Further guard against C/Java API mismatches
+16d0bcb | author 2026-02-18T10:12:47-05:00 | commit 2026-02-18T10:12:47-05:00 | Merge branch 'main' into dev
+c96e93b | author 2026-02-18T09:18:24-05:00 | commit 2026-02-18T09:22:11-05:00 | Build: Fix issues with blank install directories
+7980246 | author 2026-02-18T09:01:50-05:00 | commit 2026-02-18T09:01:50-05:00 | CI: Run 'apt update' before installing gcc-11
+5b9fddf | author 2026-02-18T08:56:57-05:00 | commit 2026-02-18T08:58:59-05:00 | BUILDING.md: Various tweaks
+4fd1089 | author 2026-02-18T08:06:02-05:00 | commit 2026-02-18T08:06:02-05:00 | make testclean: Remove 'TJUnitTest -bmp' images
+87cc945 | author 2026-02-17T21:15:27-05:00 | commit 2026-02-17T21:15:27-05:00 | Markdown version of java/README
+3c004e4 | author 2026-02-17T20:44:15-05:00 | commit 2026-02-17T20:44:15-05:00 | Java: Clean up Un*x JNI library loader
+eb97c87 | author 2026-02-17T19:48:13-05:00 | commit 2026-02-17T19:48:13-05:00 | ChangeLog.md: Add numeric vers to 3.1 beta1 header
+2fbf1db | author 2026-02-17T11:26:29-05:00 | commit 2026-02-17T11:26:29-05:00 | turbojpeg-jni.c: Fix typo
+9996dc9 | author 2026-02-16T18:46:39-05:00 | commit 2026-02-16T18:46:39-05:00 | Merge branch 'main' into dev
+1a3e45c | author 2026-02-16T18:29:13-05:00 | commit 2026-02-16T18:44:54-05:00 | TJBench: Reorder global variables
+067a78f | author 2026-02-16T10:41:49-05:00 | commit 2026-02-16T10:41:49-05:00 | Build: Only install TJ examples if(WITH_TURBOJPEG)
+cab42b7 | author 2026-02-15T16:44:18-05:00 | commit 2026-02-15T16:44:18-05:00 | Build: Improve readability of TurboJPEG unit tests
+a5939f7 | author 2026-02-15T12:25:49-05:00 | commit 2026-02-15T16:04:39-05:00 | RVV: Minor color conversion algorithm tweaks
+30a91ac | author 2026-02-15T16:03:32-05:00 | commit 2026-02-15T16:03:32-05:00 | Merge branch 'main' into dev
+1433233 | author 2026-02-15T12:56:02-05:00 | commit 2026-02-15T15:56:23-05:00 | TJUnitTest.java: Document -bmp in usage screen
+5029f55 | author 2026-02-15T11:59:12-05:00 | commit 2026-02-15T15:56:06-05:00 | TJUnitTest: Use TJ*UNSCALED
+f03eb4e | author 2026-02-15T11:52:12-05:00 | commit 2026-02-15T11:52:12-05:00 | tjunittest: Code formatting tweak
+58c5ba3 | author 2026-02-14T10:00:52-05:00 | commit 2026-02-14T10:00:52-05:00 | tjunittest: Destroy temp. YUV TJ instance on error
+e516270 | author 2026-02-13T16:18:30-05:00 | commit 2026-02-13T16:18:30-05:00 | jsimd_rvv.h: Use numbers for columns, not letters
+db1359e | author 2026-02-13T09:34:09-05:00 | commit 2026-02-13T15:57:35-05:00 | RVV: Various optimizations
+a017f8f | author 2026-02-10T10:08:38-05:00 | commit 2026-02-10T10:08:38-05:00 | Merge branch 'main' into dev
+325357b | author 2026-02-10T09:12:10-05:00 | commit 2026-02-10T09:54:19-05:00 | jpegtran: Fix div-by-0 err w/ malformed drop image
+e1acc2e | author 2026-02-09T14:16:31-05:00 | commit 2026-02-09T14:20:33-05:00 | SIMD: Allow WITH_SIMDE to be used with Emscripten
+09e6979 | author 2026-02-09T09:35:00-05:00 | commit 2026-02-09T09:35:00-05:00 | Merge branch 'main' into dev
+feb0fdb | author 2026-02-09T09:23:10-05:00 | commit 2026-02-09T09:33:22-05:00 | Remove "All Rights Reserved" in (C) notices, Pt. 2
+0278adb | author 2026-02-08T09:58:36-05:00 | commit 2026-02-08T09:59:45-05:00 | Doc: Wordsmithing
+ac8443a | author 2026-02-05T13:13:26-05:00 | commit 2026-02-05T13:52:24-05:00 | Improve low-level JPEG algorithm benchmark
+640cae2 | author 2026-02-03T17:57:00-05:00 | commit 2026-02-03T18:21:25-05:00 | Blurb: Don't enumerate supported CPU architectures
+8d2902f | author 2026-02-03T16:14:11-05:00 | commit 2026-02-03T16:14:11-05:00 | Merge branch 'main' into dev
+3f7c199 | author 2026-02-03T14:28:19-05:00 | commit 2026-02-03T16:12:41-05:00 | Compressor: Guard against 0 in quantization tables
+9817c40 | author 2026-02-02T19:30:46-05:00 | commit 2026-02-03T09:34:50-05:00 | RISC-V Vector (RVV) SIMD extensions
+34e04f6 | author 2026-02-02T10:15:49-05:00 | commit 2026-02-02T10:15:49-05:00 | SIMD: Move jcsample.h into a common directory
+076e5f1 | author 2026-01-25T14:28:03-05:00 | commit 2026-02-02T10:00:01-05:00 | Remove "All Rights Reserved" in copyright notices
+09d9002 | author 2026-02-02T08:58:50-05:00 | commit 2026-02-02T08:58:50-05:00 | Merge branch 'main' into dev
+e82016c | author 2026-02-02T08:12:28-05:00 | commit 2026-02-02T08:22:43-05:00 | Consistify copyright header formatting
+8282f9c | author 2026-02-01T10:13:18-05:00 | commit 2026-02-01T10:13:18-05:00 | Merge branch 'main' into dev
+ca657b5 | author 2026-02-01T07:21:04-05:00 | commit 2026-02-01T10:05:16-05:00 | SIMD: De-confusify upsample/downsample terminology
+b71b152 | author 2026-01-31T14:04:12-05:00 | commit 2026-01-31T14:04:12-05:00 | Merge branch 'main' into dev
+5a79cb5 | author 2026-01-31T13:54:09-05:00 | commit 2026-01-31T13:54:09-05:00 | ChangeLog.md: Document 7f3c4389
+2d3a4f5 | author 2026-01-31T11:39:06-05:00 | commit 2026-01-31T12:24:19-05:00 | SIMD: Use GETENV_S() in all dispatchers
+7f3c438 | author 2026-01-29T01:31:14-05:00 | commit 2026-01-31T12:24:13-05:00 | Use getauxval()/elf_aux_info() to detect Neon ...
+fa33033 | author 2026-01-31T08:44:59-05:00 | commit 2026-01-31T11:56:48-05:00 | SIMD: Back-port simdcoverage utility from dev
+3442f94 | author 2026-01-30T11:37:37-05:00 | commit 2026-01-30T11:37:37-05:00 | Merge branch 'main' into dev
+694d996 | author 2026-01-30T10:18:16-05:00 | commit 2026-01-30T11:24:10-05:00 | OSS-Fuzz: Reduce progressive scan limit to 100
+2655387 | author 2026-01-30T09:13:24-05:00 | commit 2026-01-30T09:22:53-05:00 | OSS-Fuzz: Fix cjpeg fuzzer
+b6b0d9e | author 2026-01-29T12:01:10-05:00 | commit 2026-01-29T12:30:25-05:00 | jversion.h.in: Eliminate long copyright message
+81ed455 | author 2026-01-29T12:29:52-05:00 | commit 2026-01-29T12:29:52-05:00 | Merge branch 'main' into dev
+3b18048 | author 2026-01-29T09:55:43-05:00 | commit 2026-01-29T11:22:06-05:00 | jversion.h.in: Update copyrights
+86a325c | author 2026-01-28T09:40:34-05:00 | commit 2026-01-28T09:40:34-05:00 | Merge branch 'main' into dev
+f2a48d7 | author 2026-01-28T09:06:51-05:00 | commit 2026-01-28T09:10:35-05:00 | Fix decompress_libjpeg fuzzer timeouts (again)
+cac8e41 | author 2026-01-28T07:45:02-05:00 | commit 2026-01-28T07:47:49-05:00 | Merge branch 'main' into dev
+f96518e | author 2026-01-27T20:57:13-05:00 | commit 2026-01-28T07:35:19-05:00 | Use getauxval() to detect AltiVec on Linux
+c75e65a | author 2026-01-27T15:05:50-05:00 | commit 2026-01-27T15:09:39-05:00 | Merge branch 'main' into dev
+c3daa33 | author 2026-01-27T14:48:52-05:00 | commit 2026-01-27T14:54:02-05:00 | PPC: Fix strict comp. wrngs. if -maltivec & !Linux
+b0ffa1d | author 2026-01-23T21:26:43-05:00 | commit 2026-01-27T14:53:51-05:00 | Use elf_aux_info() to detect AltiVec on OpenBSD
+2f13c38 | author 2026-01-27T11:07:13-05:00 | commit 2026-01-27T11:07:13-05:00 | Merge branch 'main' into dev
+9131c06 | author 2026-01-27T09:22:35-05:00 | commit 2026-01-27T11:06:00-05:00 | tjDecompress2(): Disallow scaling w/ lossless JPEG
+267be03 | author 2026-01-27T08:41:32-05:00 | commit 2026-01-27T08:41:32-05:00 | Bump version to 3.1.4 to prepare for new commits
+941b534 | author 2026-01-26T14:20:46-05:00 | commit 2026-01-26T14:20:46-05:00 | Merge branch 'main' into dev
+bcde0a0 | author 2026-01-26T12:05:13-05:00 | commit 2026-01-26T14:17:55-05:00 | SECURITY.md: Unmention GitHub security advisories
+d947dfb | author 2026-01-25T08:05:48-05:00 | commit 2026-01-25T08:05:48-05:00 | simd/README.md: Unmention MIPS-specific algorithms
+e2ae5d2 | author 2026-01-25T07:44:59-05:00 | commit 2026-01-25T07:47:48-05:00 | Align decimal points in profiling output
+313b544 | author 2026-01-24T15:52:48-05:00 | commit 2026-01-24T15:52:48-05:00 | SIMD/i386: Consistify module filenames

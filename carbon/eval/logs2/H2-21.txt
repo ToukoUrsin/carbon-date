@@ -1,0 +1,295 @@
+97ede6d | author 2026-11-17T09:39:20+09:00 | commit 2026-11-17T09:39:20+09:00 | Bump addressable from 2.9.0 to 2.9.1 (#103)
+b6d790f | author 2026-09-26T21:51:00+09:00 | commit 2026-09-26T21:51:00+09:00 | Merge pull request #102 from onevcat/dependabot/bundler/rubyzip-3.4.0
+08fd7ad | author 2026-09-26T06:31:05+00:00 | commit 2026-09-26T06:31:05+00:00 | Bump rubyzip from 2.4.1 to 3.4.0
+711ca90 | author 2026-09-23T00:08:10+08:00 | commit 2026-09-23T00:08:10+08:00 | Bump version to 4.2.2
+26f947c | author 2026-09-23T00:07:32+08:00 | commit 2026-09-23T00:07:32+08:00 | Prepare 4.2.2 release and fix release notes generation
+ebf88fa | author 2026-09-23T01:04:24+09:00 | commit 2026-09-23T01:04:24+09:00 | Merge pull request #101 from rupayon123/contribution/compound-sgr-reset-20260921
+f917698 | author 2026-09-22T08:23:01-04:00 | commit 2026-09-22T08:23:01-04:00 | Preserve reset intent when applying modes to styled text
+3fe5402 | author 2026-09-21T13:12:17-04:00 | commit 2026-09-21T13:12:17-04:00 | Honor reset ordering in compound SGR sequences
+22bba3a | author 2026-08-10T20:28:48+09:00 | commit 2026-08-10T20:28:48+09:00 | Merge pull request #100 from onevcat/dependabot/bundler/json-2.21.2
+9d42c8d | author 2026-08-09T17:02:42+00:00 | commit 2026-08-09T17:02:42+00:00 | Bump json from 2.20.0 to 2.21.2
+51ffe95 | author 2026-07-12T11:56:00+09:00 | commit 2026-07-12T11:56:00+09:00 | Merge branch 'master' of github.com:onevcat/Rainbow
+8cac224 | author 2026-07-11T15:01:23+09:00 | commit 2026-07-11T15:01:23+09:00 | Update Ruby release dependencies
+3721890 | author 2026-07-11T14:59:03+09:00 | commit 2026-07-11T14:59:03+09:00 | Update Bundler lockfile version
+aedc6da | author 2026-07-11T14:34:51+09:00 | commit 2026-07-11T14:34:51+09:00 | Bump concurrent-ruby from 1.3.5 to 1.3.7 (#94)
+27ff6f3 | author 2026-07-11T14:30:51+09:00 | commit 2026-07-11T14:30:51+09:00 | Bump activesupport from 7.2.2.1 to 7.2.3.1 (#91)
+2ea7ec1 | author 2026-07-11T14:25:38+09:00 | commit 2026-07-11T14:25:38+09:00 | Merge pull request #88 from Joannis/jo/windows
+c4f7a1f | author 2026-01-19T14:11:30+01:00 | commit 2026-07-11T14:17:33+09:00 | Update the Windows logic to use _isatty (isatty is underscored on Windows)
+640696f | author 2025-12-20T13:11:55+01:00 | commit 2026-07-11T14:17:33+09:00 | Enable console output target on Windows by default
+af5dee1 | author 2026-07-11T14:16:36+09:00 | commit 2026-07-11T14:16:36+09:00 | Merge pull request #97 from onevcat/agent/add-windows-ci
+661ddf4 | author 2026-07-11T10:29:12+09:00 | commit 2026-07-11T10:29:12+09:00 | Enable test discovery on Windows
+a630d0a | author 2026-07-11T10:23:30+09:00 | commit 2026-07-11T10:23:30+09:00 | Use current checkout action
+85eb4f9 | author 2026-07-11T10:21:47+09:00 | commit 2026-07-11T10:21:47+09:00 | Add Windows CI
+512628f | author 2026-07-11T09:43:23+09:00 | commit 2026-07-11T09:43:23+09:00 | Update bundled dependencies
+3c4dfbd | author 2026-07-11T09:40:13+09:00 | commit 2026-07-11T09:40:13+09:00 | Merge pull request #96 from onevcat/dependabot/bundler/excon-1.5.0
+c4429a5 | author 2026-07-10T23:54:36+00:00 | commit 2026-07-10T23:54:36+00:00 | Bump excon from 0.112.0 to 1.5.0
+0080dfa | author 2026-07-01T00:14:50+09:00 | commit 2026-07-01T00:14:50+09:00 | Merge pull request #95 from onevcat/dependabot/bundler/faraday-1.10.6
+c9b84fb | author 2026-06-30T13:55:07+00:00 | commit 2026-06-30T13:55:07+00:00 | Bump faraday from 1.10.4 to 1.10.6
+f0e6dc6 | author 2026-04-08T19:49:08+09:00 | commit 2026-04-08T19:49:08+09:00 | Merge pull request #92 from onevcat/dependabot/bundler/addressable-2.9.0
+844248b | author 2026-04-08T09:19:58+00:00 | commit 2026-04-08T09:19:58+00:00 | Bump addressable from 2.8.8 to 2.9.0
+105730a | author 2025-12-19T21:36:05+09:00 | commit 2025-12-19T21:36:05+09:00 | Add GitHub release automation
+4d35835 | author 2025-12-19T21:32:55+09:00 | commit 2025-12-19T21:32:55+09:00 | Fix changelog links and Info.plist paths
+cdf146a | author 2025-12-19T21:23:49+09:00 | commit 2025-12-19T21:23:49+09:00 | Bump version to 4.2.1
+e4e393b | author 2025-12-19T21:22:35+09:00 | commit 2025-12-19T21:22:35+09:00 | Prepare changelog and release tooling
+1e2c89f | author 2025-12-19T20:02:43+09:00 | commit 2025-12-19T20:02:43+09:00 | Merge pull request #85 from onevcat/dependabot/bundler/aws-sdk-s3-1.208.0
+40e38c8 | author 2025-12-19T19:56:05+09:00 | commit 2025-12-19T19:56:05+09:00 | Merge pull request #86 from onevcat/perf-optimize-plaintext
+9f1c7a9 | author 2025-12-19T15:41:53+09:00 | commit 2025-12-19T15:41:53+09:00 | Optimize Entry.plainText concatenation
+1c2dd8f | author 2025-12-18T19:32:26+00:00 | commit 2025-12-18T19:32:26+00:00 | Bump aws-sdk-s3 from 1.194.0 to 1.208.0
+dcabc6a | author 2025-12-10T11:10:09+09:00 | commit 2025-12-10T11:10:09+09:00 | Update README with demo
+481f3eb | author 2025-12-10T11:08:08+09:00 | commit 2025-12-10T11:08:08+09:00 | Add rainbow ASCII art hero banner to demo
+11f15a1 | author 2025-12-10T11:00:46+09:00 | commit 2025-12-10T11:00:46+09:00 | Add comprehensive demo showcasing all Rainbow features
+40ba60c | author 2025-09-18T10:34:59+09:00 | commit 2025-09-18T10:34:59+09:00 | Merge pull request #83 from onevcat/dependabot/bundler/rexml-3.4.2
+8bdc627 | author 2025-09-17T18:58:18+00:00 | commit 2025-09-17T18:58:18+00:00 | Bump rexml from 3.4.1 to 3.4.2
+16da5c6 | author 2025-07-26T16:25:31+09:00 | commit 2025-07-26T16:25:31+09:00 | Bump version to 4.2.0
+2a771e6 | author 2025-07-26T16:24:59+09:00 | commit 2025-07-26T16:24:59+09:00 | Upgrade gems
+bd7db9e | author 2025-07-26T16:15:28+09:00 | commit 2025-07-26T16:15:28+09:00 | Merge branch 'feature/strikethrough-tests'
+d9bb731 | author 2025-07-19T21:48:45+09:00 | commit 2025-07-19T21:48:45+09:00 | Merge pull request #82 from onevcat/feature/strikethrough-tests
+98de937 | author 2025-07-19T13:59:31+09:00 | commit 2025-07-19T13:59:31+09:00 | Add terminal compatibility note for strikethrough style
+26981d6 | author 2025-07-19T13:49:45+09:00 | commit 2025-07-19T13:49:45+09:00 | Update IMPROVEMENT_ROADMAP.md with strikethrough completion and style presets decision
+afa4fb8 | author 2025-07-19T13:41:49+09:00 | commit 2025-07-19T13:41:49+09:00 | Add strikethrough examples to Playground
+cdd5ad6 | author 2025-07-19T13:39:11+09:00 | commit 2025-07-19T13:39:11+09:00 | Add strikethrough style support and tests
+fd9683b | author 2025-07-18T22:51:06+09:00 | commit 2025-07-18T22:51:06+09:00 | Merge pull request #81 from onevcat/feature/conditional-styling
+7f76071 | author 2025-07-18T21:44:00+09:00 | commit 2025-07-18T21:44:00+09:00 | Add conditional styling examples to README.md
+b073e22 | author 2025-07-18T21:38:09+09:00 | commit 2025-07-18T21:38:09+09:00 | Update Xcode project configuration for conditional styling
+fb100fe | author 2025-07-18T21:36:05+09:00 | commit 2025-07-18T21:36:05+09:00 | Add comprehensive conditional styling feature
+f292c3c | author 2025-07-17T23:53:47+09:00 | commit 2025-07-17T23:53:47+09:00 | Merge pull request #80 from onevcat/feature/hsl-color-support
+f9f513e | author 2025-07-16T21:50:51+09:00 | commit 2025-07-16T21:50:51+09:00 | Update Xcode project configuration for HSL support
+4b809dc | author 2025-07-16T21:50:42+09:00 | commit 2025-07-16T21:50:42+09:00 | Update README with HSL color support and performance optimization
+0688b32 | author 2025-07-16T21:50:30+09:00 | commit 2025-07-16T21:50:30+09:00 | Add HSL color demonstration to playground
+3330ae5 | author 2025-07-16T21:47:14+09:00 | commit 2025-07-16T21:47:14+09:00 | Add comprehensive HSL color tests
+2f692ff | author 2025-07-16T21:47:01+09:00 | commit 2025-07-16T21:47:01+09:00 | Add HSL color support to String extensions
+9089fa8 | author 2025-07-16T21:43:40+09:00 | commit 2025-07-16T21:43:40+09:00 | Add HSL color converter with RGB conversion
+a58bc98 | author 2025-07-15T22:53:21+09:00 | commit 2025-07-15T22:53:21+09:00 | Merge pull request #79 from onevcat/feature/improve-test-coverage
+bd5f936 | author 2025-07-15T01:05:02+09:00 | commit 2025-07-15T01:05:02+09:00 | Add comprehensive edge case tests for improved test coverage
+ee6e9c2 | author 2025-07-15T00:53:00+09:00 | commit 2025-07-15T00:53:00+09:00 | Document hex method duplication analysis and rejection
+6349a7e | author 2025-07-15T00:30:42+09:00 | commit 2025-07-15T00:30:42+09:00 | Update roadmap with performance optimization results
+14b3ca0 | author 2025-07-12T13:43:26+09:00 | commit 2025-07-12T13:43:26+09:00 | Merge pull request #78 from onevcat/performance-optimization
+27db516 | author 2025-07-12T13:01:06+09:00 | commit 2025-07-12T13:01:06+09:00 | Ignore local claude setting
+3a4e414 | author 2025-07-11T18:27:16+09:00 | commit 2025-07-11T18:27:16+09:00 | Fix CI: Disable performance tests on Linux due to CFAbsoluteTime API unavailability
+13a19e8 | author 2025-07-11T17:48:57+09:00 | commit 2025-07-11T17:48:57+09:00 | Update doc
+60ac058 | author 2025-07-11T17:19:58+09:00 | commit 2025-07-11T17:19:58+09:00 | Update Xcode project configuration for new performance files
+1fc6d5d | author 2025-07-11T17:19:30+09:00 | commit 2025-07-11T17:19:30+09:00 | Update README with performance optimization information (v4.2.0+)
+ec47d39 | author 2025-07-11T17:19:02+09:00 | commit 2025-07-11T17:19:02+09:00 | Add comprehensive performance optimization guide
+29f63b4 | author 2025-07-11T17:18:47+09:00 | commit 2025-07-11T17:18:47+09:00 | Add comprehensive unit tests for StyledStringBuilder
+02f99ab | author 2025-07-11T17:18:22+09:00 | commit 2025-07-11T17:18:22+09:00 | Add high-performance batch operations API (v4.2.0+)
+18a1332 | author 2025-07-11T17:17:59+09:00 | commit 2025-07-11T17:17:59+09:00 | Optimize StringGenerator for better memory efficiency
+8e2fb4c | author 2025-07-11T17:17:33+09:00 | commit 2025-07-11T17:17:33+09:00 | Implement StyledStringBuilder for high-performance chaining (v4.2.0+)
+b73b8e9 | author 2025-07-11T17:17:10+09:00 | commit 2025-07-11T17:17:10+09:00 | Add comprehensive performance testing framework
+0159a90 | author 2025-07-11T16:18:27+09:00 | commit 2025-07-11T16:18:27+09:00 | Add Claude
+ce2ef58 | author 2025-01-08T16:15:12+09:00 | commit 2025-01-08T16:15:12+09:00 | Upgrade support version
+0c627a4 | author 2025-01-08T16:11:19+09:00 | commit 2025-01-08T16:11:19+09:00 | Upgrade project settings
+aed040d | author 2025-01-08T16:03:12+09:00 | commit 2025-01-08T16:03:12+09:00 | Bump version to 4.1.0
+4bf9872 | author 2025-01-08T16:01:41+09:00 | commit 2025-01-08T16:01:41+09:00 | Upgrade gem
+f57af89 | author 2025-01-08T15:59:14+09:00 | commit 2025-01-08T15:59:14+09:00 | Merge pull request #76 from onevcat/feature/FORCE_COLOR
+f7e7709 | author 2025-01-08T15:53:28+09:00 | commit 2025-01-08T15:56:50+09:00 | Update doc and readme
+90ab640 | author 2025-01-08T15:50:28+09:00 | commit 2025-01-08T15:50:28+09:00 | Refine support to contain 0 and empty as unset for env
+734aaf5 | author 2025-01-08T15:16:51+09:00 | commit 2025-01-08T15:16:51+09:00 | Support FORCE_COLOR env value
+f5004e4 | author 2024-10-29T09:38:11+09:00 | commit 2024-10-29T09:38:11+09:00 | Merge pull request #75 from onevcat/dependabot/bundler/rexml-3.3.9
+39f35ac | author 2024-10-28T18:42:21+00:00 | commit 2024-10-28T18:42:21+00:00 | Bump rexml from 3.3.6 to 3.3.9
+39a5714 | author 2024-08-23T10:34:29+09:00 | commit 2024-08-23T10:34:29+09:00 | Merge pull request #73 from onevcat/dependabot/bundler/rexml-3.3.6
+a36ab06 | author 2024-08-22T20:41:26+00:00 | commit 2024-08-22T20:41:26+00:00 | Bump rexml from 3.2.8 to 3.3.6
+1f057ea | author 2024-05-20T20:27:01+09:00 | commit 2024-05-20T20:27:01+09:00 | Merge pull request #72 from onevcat/dependabot/bundler/rexml-3.2.8
+d896233 | author 2024-05-16T19:04:01+00:00 | commit 2024-05-16T19:04:01+00:00 | Bump rexml from 3.2.5 to 3.2.8
+54d12f0 | author 2023-08-24T13:09:51+09:00 | commit 2023-08-24T13:09:51+09:00 | Merge pull request #70 from onevcat/dependabot/bundler/activesupport-6.1.7.6
+b02badb | author 2023-08-24T02:44:56+00:00 | commit 2023-08-24T02:44:56+00:00 | Bump activesupport from 6.1.7.3 to 6.1.7.6
+b1d3e7f | author 2023-03-17T16:05:36+09:00 | commit 2023-03-17T16:05:36+09:00 | Merge pull request #69 from onevcat/dependabot/bundler/activesupport-6.1.7.3
+3a927fc | author 2023-03-17T06:09:30+00:00 | commit 2023-03-17T06:09:30+00:00 | Bump activesupport from 6.1.7.1 to 6.1.7.3
+e891fea | author 2023-01-22T17:39:44+09:00 | commit 2023-01-22T17:39:44+09:00 | Merge pull request #68 from onevcat/dependabot/bundler/activesupport-6.1.7.1
+342b6b3 | author 2023-01-21T02:55:30+00:00 | commit 2023-01-21T02:55:30+00:00 | Bump activesupport from 6.1.4.1 to 6.1.7.1
+a14c9ce | author 2022-08-16T23:04:46+09:00 | commit 2022-08-16T23:04:46+09:00 | Merge pull request #66 from tzxdtc/master
+77feae3 | author 2022-08-13T18:44:13+09:00 | commit 2022-08-13T18:44:13+09:00 | fix indent
+c0c5059 | author 2022-06-08T11:38:34+09:00 | commit 2022-06-08T11:38:34+09:00 | Merge pull request #65 from onevcat/dependabot/bundler/jmespath-1.6.1
+af67738 | author 2022-06-07T21:53:53+00:00 | commit 2022-06-07T21:53:53+00:00 | Bump jmespath from 1.4.0 to 1.6.1
+12de40a | author 2022-04-11T01:15:28+09:00 | commit 2022-04-11T01:15:28+09:00 | Merge pull request #63 from onevcat/dependabot/bundler/cocoapods-downloader-1.6.3
+810a955 | author 2022-04-05T22:21:40+00:00 | commit 2022-04-05T22:21:40+00:00 | Bump cocoapods-downloader from 1.5.1 to 1.6.3
+e0dada9 | author 2021-09-29T22:28:37+09:00 | commit 2021-09-29T22:28:37+09:00 | Bump version to 4.0.1
+b6a0eca | author 2021-09-29T22:27:44+09:00 | commit 2021-09-29T22:27:44+09:00 | Upgrade gem
+69f9b6a | author 2021-09-29T22:23:19+09:00 | commit 2021-09-29T22:23:19+09:00 | Merge pull request #62 from onevcat/fix/reset-per-segment
+ab9a18f | author 2021-09-29T22:21:31+09:00 | commit 2021-09-29T22:21:44+09:00 | Add a playground for quick start
+185f745 | author 2021-09-29T22:08:40+09:00 | commit 2021-09-29T22:08:40+09:00 | Add reset control character to each segment
+8b73167 | author 2021-07-13T10:08:01+09:00 | commit 2021-07-13T10:08:01+09:00 | Merge pull request #59 from onevcat/dependabot/bundler/addressable-2.8.0
+e76c5cd | author 2021-07-12T20:40:13+00:00 | commit 2021-07-12T20:40:13+00:00 | Bump addressable from 2.7.0 to 2.8.0
+c37f21f | author 2021-05-08T21:03:49+09:00 | commit 2021-05-08T21:03:49+09:00 | Merge pull request #58 from onevcat/dependabot/bundler/rexml-3.2.5
+8831edd | author 2021-04-30T22:08:00+00:00 | commit 2021-04-30T22:08:00+00:00 | Bump rexml from 3.2.4 to 3.2.5
+4692c39 | author 2021-03-10T01:18:25+09:00 | commit 2021-03-10T01:18:25+09:00 | Update doc
+0f009db | author 2021-03-10T01:13:52+09:00 | commit 2021-03-10T01:13:52+09:00 | Update readme
+7c3dad0 | author 2021-03-10T00:59:25+09:00 | commit 2021-03-10T00:59:25+09:00 | Bump version to 4.0.0
+edf0d7d | author 2021-03-10T00:57:16+09:00 | commit 2021-03-10T00:57:16+09:00 | Update readme
+c57a3cf | author 2021-03-10T00:42:09+09:00 | commit 2021-03-10T00:42:09+09:00 | Mark generate string public
+29cc20f | author 2021-03-10T00:28:29+09:00 | commit 2021-03-10T00:28:29+09:00 | No need for arg label
+961a190 | author 2021-03-09T22:59:55+09:00 | commit 2021-03-09T22:59:55+09:00 | Merge pull request #57 from onevcat/fix/remove-header
+ac0e77a | author 2021-03-08T21:43:52+09:00 | commit 2021-03-08T21:43:52+09:00 | No header is necessary for a pure Swift lib
+c7f6fec | author 2021-03-06T11:42:46+09:00 | commit 2021-03-06T11:42:46+09:00 | Merge pull request #56 from onevcat/feature/color-to-8bit
+72abdb6 | author 2021-03-05T12:06:33+09:00 | commit 2021-03-05T12:06:33+09:00 | Hex color support
+ff61d7b | author 2021-03-05T09:47:57+09:00 | commit 2021-03-05T09:47:57+09:00 | Merge pull request #55 from onevcat/feature/crossline
+91325ad | author 2021-03-05T09:47:49+09:00 | commit 2021-03-05T09:47:49+09:00 | Merge pull request #54 from onevcat/feature/color-conversion
+62944c2 | author 2021-03-03T09:53:09+09:00 | commit 2021-03-03T09:53:09+09:00 | Support color conversion
+e775971 | author 2021-03-01T18:08:18+09:00 | commit 2021-03-01T18:08:18+09:00 | Add strikethrough style
+ae9b791 | author 2021-03-01T17:50:50+09:00 | commit 2021-03-01T17:50:50+09:00 | Merge pull request #53 from onevcat/ci
+ecad5ff | author 2021-03-01T17:45:15+09:00 | commit 2021-03-01T17:45:15+09:00 | Remove linux main
+9ca2f9b | author 2021-03-01T17:38:09+09:00 | commit 2021-03-01T17:38:09+09:00 | Discoverable test
+6ac76e2 | author 2021-03-01T17:30:33+09:00 | commit 2021-03-01T17:30:33+09:00 | Rename folder
+58df27b | author 2021-03-01T17:29:42+09:00 | commit 2021-03-01T17:29:42+09:00 | Merge pull request #52 from onevcat/ci
+f821357 | author 2021-03-01T17:28:44+09:00 | commit 2021-03-01T17:28:44+09:00 | Add GitHub CI
+215f9f6 | author 2021-03-01T17:16:03+09:00 | commit 2021-03-01T17:16:03+09:00 | Remove travis CI
+26ec112 | author 2021-03-01T16:54:39+09:00 | commit 2021-03-01T16:54:39+09:00 | Merge pull request #51 from onevcat/fix/nested-entry
+12b6f69 | author 2021-03-01T11:51:09+09:00 | commit 2021-03-01T11:51:09+09:00 | Support nested string style
+66fd24b | author 2021-03-01T11:23:21+09:00 | commit 2021-03-01T11:23:21+09:00 | Update removing color and style
+29e6b5c | author 2021-02-26T12:14:52+09:00 | commit 2021-02-26T12:14:52+09:00 | Segment based parsing
+3625bef | author 2021-02-26T11:14:24+09:00 | commit 2021-02-26T11:14:24+09:00 | Refactor to segment based impl
+ad797c3 | author 2021-02-24T16:43:44+09:00 | commit 2021-02-24T23:32:22+09:00 | Preparation and refactoring
+d52e49d | author 2021-02-24T23:32:04+09:00 | commit 2021-02-24T23:32:04+09:00 | Merge pull request #50 from onevcat/fix/light-named-bg
+b2bb769 | author 2021-02-24T23:31:57+09:00 | commit 2021-02-24T23:31:57+09:00 | Merge pull request #49 from onevcat/feature/color-lookup
+8ee2679 | author 2021-02-24T16:37:25+09:00 | commit 2021-02-24T16:37:25+09:00 | Add light bg colors
+b32417f | author 2021-02-24T14:16:57+09:00 | commit 2021-02-24T14:16:57+09:00 | New public methods and tests
+492ae7c | author 2021-02-24T12:40:21+09:00 | commit 2021-02-24T12:40:21+09:00 | Minor refactoring
+7040f46 | author 2021-02-24T12:27:58+09:00 | commit 2021-02-24T12:27:58+09:00 | Add generate string method for rich color
+ca1ea5f | author 2021-02-24T11:01:43+09:00 | commit 2021-02-24T11:01:43+09:00 | Add tests for color mode parsing
+5ef37cb | author 2021-02-23T18:49:32+09:00 | commit 2021-02-23T18:49:32+09:00 | Support parsing for 8bit and 24bit color
+fd453ec | author 2021-02-23T18:49:18+09:00 | commit 2021-02-23T18:49:18+09:00 | Refactor for code parse interface
+cca97cb | author 2021-02-23T17:03:17+09:00 | commit 2021-02-23T17:03:17+09:00 | New color type and refactor
+55a3fe6 | author 2021-02-23T16:20:01+09:00 | commit 2021-02-23T16:20:01+09:00 | Merge pull request #47 from onevcat/fix/remove-xcode-color
+de0ab9c | author 2021-02-19T14:06:16+09:00 | commit 2021-02-19T14:06:16+09:00 | Remove Xcode extractor
+9538f5d | author 2021-02-19T14:01:31+09:00 | commit 2021-02-19T14:01:31+09:00 | Remove support for XcodeColor
+bb5a7ed | author 2020-11-02T08:48:39+09:00 | commit 2020-11-02T08:48:39+09:00 | Update README.md
+389805c | author 2020-10-12T11:14:54+09:00 | commit 2020-10-12T11:14:54+09:00 | Update README.md
+18249dc | author 2020-10-05T23:01:41+09:00 | commit 2020-10-05T23:01:41+09:00 | Update README.md
+626c3d4 | author 2020-10-05T22:58:46+09:00 | commit 2020-10-05T22:58:46+09:00 | Bump version to 3.2.0
+c8c2691 | author 2020-10-05T22:57:20+09:00 | commit 2020-10-05T22:57:20+09:00 | Upgrade ruby env and gems
+dbedccb | author 2020-10-05T22:55:49+09:00 | commit 2020-10-05T22:55:49+09:00 | Merge pull request #40 from pvieito/patch-1
+1b9ba32 | author 2020-10-04T23:08:46+02:00 | commit 2020-10-04T23:08:46+02:00 | Added Windows support
+6471f2c | author 2020-01-19T17:46:12+09:00 | commit 2020-01-19T17:46:12+09:00 | Merge pull request #36 from onevcat/fix/linux-test
+94e3421 | author 2020-01-19T10:45:25+09:00 | commit 2020-01-19T10:45:25+09:00 | Fix linux test
+9e1730e | author 2020-01-19T10:36:05+09:00 | commit 2020-01-19T10:36:05+09:00 | Merge pull request #35 from msanders/ms/enum-namespace
+7cf1566 | author 2020-01-19T10:35:17+09:00 | commit 2020-01-19T10:35:17+09:00 | Merge pull request #34 from msanders/ms/no-color-support
+62b3544 | author 2020-01-19T10:30:29+09:00 | commit 2020-01-19T10:30:29+09:00 | Merge pull request #33 from onevcat/dependabot/bundler/excon-0.71.0
+833fd4f | author 2020-01-18T09:25:40-08:00 | commit 2020-01-18T09:25:40-08:00 | Update comment for Rainbow.enabled
+8b6607e | author 2020-01-18T09:14:12-08:00 | commit 2020-01-18T09:14:12-08:00 | Update to use case-less enum as a pure namespace for constants
+75c52f7 | author 2020-01-18T09:09:52-08:00 | commit 2020-01-18T09:09:52-08:00 | Add support for NO_COLOR env variable
+5e7486e | author 2019-12-16T21:00:18+00:00 | commit 2019-12-16T21:00:18+00:00 | Bump excon from 0.68.0 to 0.71.0
+cd82687 | author 2019-11-07T13:32:43+09:00 | commit 2019-11-07T13:32:43+09:00 | Update test script
+1d46d75 | author 2019-11-07T13:25:55+09:00 | commit 2019-11-07T13:25:55+09:00 | Upgrade gem
+9c52c19 | author 2019-04-03T10:37:25+09:00 | commit 2019-04-03T10:37:25+09:00 | Bump version to 3.1.5
+1f3fb16 | author 2019-04-03T10:35:48+09:00 | commit 2019-04-03T10:36:50+09:00 | Update gem
+160dcaf | author 2019-04-03T10:33:26+09:00 | commit 2019-04-03T10:33:26+09:00 | Merge pull request #31 from ApolloZhu/patch-1
+ca0ef06 | author 2019-03-28T12:28:22-04:00 | commit 2019-03-28T12:28:22-04:00 | Make compatible with Swift 4
+edd8cc6 | author 2019-03-27T19:11:47-04:00 | commit 2019-03-27T19:11:47-04:00 | Use `removeAll` for Swift 5
+797a68d | author 2018-05-19T22:55:20+09:00 | commit 2018-05-19T22:55:20+09:00 | Bump version to 3.1.4
+1a6beb2 | author 2018-05-19T22:53:30+09:00 | commit 2018-05-19T22:53:30+09:00 | Update fastlane
+4917594 | author 2018-05-19T22:50:02+09:00 | commit 2018-05-19T22:50:02+09:00 | Bump version to 3.1.3
+db9879a | author 2018-05-19T22:49:23+09:00 | commit 2018-05-19T22:49:23+09:00 | Bundle version
+a3f00bb | author 2018-05-19T22:46:53+09:00 | commit 2018-05-19T22:46:53+09:00 | Update gem
+9a5d46e | author 2018-05-19T22:44:32+09:00 | commit 2018-05-19T22:44:32+09:00 | Merge pull request #28 from dlmarquis/master
+874ece1 | author 2018-05-16T13:01:56-04:00 | commit 2018-05-16T13:01:56-04:00 | Use correct C lib under Cygwin
+7737750 | author 2018-04-13T22:20:37+09:00 | commit 2018-04-13T22:20:37+09:00 | Update pod spec
+8b41ae4 | author 2018-04-13T22:15:21+09:00 | commit 2018-04-13T22:15:21+09:00 | Bump version to 3.1.2
+127695f | author 2018-04-13T22:14:15+09:00 | commit 2018-04-13T22:14:15+09:00 | Upgrade to Swift 4.1
+f699615 | author 2018-01-26T22:39:14+09:00 | commit 2018-01-26T22:39:14+09:00 | Bump version to 3.1.1
+1836dd6 | author 2018-01-26T22:38:03+09:00 | commit 2018-01-26T22:38:03+09:00 | Update podspec version
+ce11df9 | author 2018-01-26T22:37:37+09:00 | commit 2018-01-26T22:37:37+09:00 | Remove swift version
+a95a41c | author 2018-01-26T22:35:08+09:00 | commit 2018-01-26T22:35:08+09:00 | Bump version to 3.1.0
+be8b875 | author 2018-01-26T22:34:30+09:00 | commit 2018-01-26T22:34:30+09:00 | Disable podspec bump temporarily
+0e7ec61 | author 2018-01-26T22:33:43+09:00 | commit 2018-01-26T22:33:43+09:00 | Correct podspec
+42a62f6 | author 2018-01-26T22:25:44+09:00 | commit 2018-01-26T22:25:44+09:00 | Bump version to 3.1.0
+28de8ba | author 2018-01-26T22:23:11+09:00 | commit 2018-01-26T22:23:11+09:00 | Support cocoapods static framework
+9cef866 | author 2018-01-26T22:21:42+09:00 | commit 2018-01-26T22:21:42+09:00 | Update gems
+87ebc15 | author 2018-01-26T22:21:00+09:00 | commit 2018-01-26T22:21:00+09:00 | Some simplify and style
+2c8a15f | author 2018-01-26T22:09:16+09:00 | commit 2018-01-26T22:09:16+09:00 | Copyright year
+f407235 | author 2017-11-27T21:03:40+09:00 | commit 2017-11-27T21:03:40+09:00 | Bump version to 3.0.3
+6c78a6b | author 2017-11-27T21:02:14+09:00 | commit 2017-11-27T21:02:14+09:00 | Merge pull request #24 from regexident/manifest
+c63d710 | author 2017-11-27T10:06:01+01:00 | commit 2017-11-27T10:32:28+01:00 | Improved Swift Manifest file
+17e3568 | author 2017-11-27T10:50:33+09:00 | commit 2017-11-27T10:50:33+09:00 | Bump version to 3.0.2
+f2e663e | author 2017-11-27T10:50:00+09:00 | commit 2017-11-27T10:50:00+09:00 | Update gem lock
+36a1ce2 | author 2017-11-27T10:48:09+09:00 | commit 2017-11-27T10:48:09+09:00 | Merge pull request #23 from onevcat/fix/package-manager-4.0
+3b40c83 | author 2017-11-27T10:47:59+09:00 | commit 2017-11-27T10:47:59+09:00 | Merge pull request #20 from regexident/patch-1
+9a248d1 | author 2017-11-27T10:43:19+09:00 | commit 2017-11-27T10:43:19+09:00 | Update to Swift Package Manager 4.0 syntax
+4299b07 | author 2017-11-26T19:35:28+01:00 | commit 2017-11-26T19:35:28+01:00 | Added swiftenv to '.travis.yml' to recognize content of '.swift-version'
+5d5e3d3 | author 2017-11-26T21:03:37+09:00 | commit 2017-11-26T21:03:37+09:00 | Bump version to 3.0.1
+a89c584 | author 2017-11-26T20:55:59+09:00 | commit 2017-11-26T20:55:59+09:00 | Merge pull request #19 from CodaFi/xcodes-not-yellow-its-chicken
+39cb857 | author 2017-11-03T19:38:43-04:00 | commit 2017-11-03T19:38:43-04:00 | [NFC] Silence String.character access warning
+a0097ea | author 2017-09-28T09:43:12+09:00 | commit 2017-09-28T09:43:12+09:00 | Merge pull request #18 from eneko/patch-1
+3f13df9 | author 2017-09-27T10:10:03-07:00 | commit 2017-09-27T10:10:03-07:00 | Update Swift Package Manager installation example for Swift 4
+dfe579a | author 2017-09-22T22:48:46+09:00 | commit 2017-09-22T22:48:46+09:00 | Bump version to 3.0.0
+b0e18b3 | author 2017-09-22T22:48:02+09:00 | commit 2017-09-22T22:48:02+09:00 | Update gem
+3fc82af | author 2017-09-22T22:44:52+09:00 | commit 2017-09-22T22:44:52+09:00 | Merge pull request #17 from onevcat/swift-4
+1a79680 | author 2017-09-22T22:16:32+09:00 | commit 2017-09-22T22:16:32+09:00 | Update readme
+14c9c4b | author 2017-09-22T22:13:41+09:00 | commit 2017-09-22T22:13:41+09:00 | Update podspec version number
+c1b224a | author 2017-08-08T22:39:58+09:00 | commit 2017-08-08T22:39:58+09:00 | Update xcode travis
+39d6295 | author 2017-08-08T22:29:57+09:00 | commit 2017-08-08T22:29:57+09:00 | Add a raw property to get raw string
+4a50194 | author 2017-08-08T21:35:43+09:00 | commit 2017-08-08T22:22:33+09:00 | Update objc inference for test target
+5917f58 | author 2017-08-03T12:03:36+09:00 | commit 2017-08-08T22:22:33+09:00 | Upgrade project to Swift 4
+df19743 | author 2017-08-03T12:25:11+09:00 | commit 2017-08-03T12:25:11+09:00 | Bump version to 2.1.0
+3547950 | author 2017-08-03T12:23:54+09:00 | commit 2017-08-03T12:23:54+09:00 | Merge pull request #16 from onevcat/fix/public-extract
+8c48c23 | author 2017-08-03T12:17:05+09:00 | commit 2017-08-03T12:17:05+09:00 | Expose extract method
+3e618dc | author 2017-05-08T10:48:39+09:00 | commit 2017-05-08T10:48:39+09:00 | Add demo image in readme
+5411022 | author 2017-05-08T10:36:50+09:00 | commit 2017-05-08T10:36:50+09:00 | Update README.md
+8fab0d1 | author 2017-05-08T10:36:26+09:00 | commit 2017-05-08T10:36:26+09:00 | Remove XcodeColors
+cf20643 | author 2017-03-28T10:49:39+09:00 | commit 2017-03-28T10:49:39+09:00 | Update README.md
+32d7ccc | author 2017-03-28T10:49:24+09:00 | commit 2017-03-28T10:49:24+09:00 | Update README.md
+28d6e31 | author 2016-12-06T00:00:17+09:00 | commit 2016-12-06T00:00:17+09:00 | Update README.md
+dc5811f | author 2016-09-30T20:42:05+09:00 | commit 2016-09-30T20:42:05+09:00 | Add readme
+4feb43c | author 2016-09-30T20:04:26+09:00 | commit 2016-09-30T20:04:26+09:00 | Bump version to 2.0.1
+296d6d4 | author 2016-09-30T20:03:18+09:00 | commit 2016-09-30T20:03:18+09:00 | Merge pull request #9 from rbukovansky/master
+24fed22 | author 2016-09-30T12:03:54+02:00 | commit 2016-09-30T12:03:54+02:00 | Update to Rainbow.xcodeproj/project.pbxproj to conform Travis CI
+ddd84e3 | author 2016-09-30T11:07:28+02:00 | commit 2016-09-30T11:07:28+02:00 | Updating README for better Swift PM support
+35206b8 | author 2016-09-30T10:50:36+02:00 | commit 2016-09-30T10:50:36+02:00 | Updating folders structure to conform swift build on Linux
+95d79e3 | author 2016-09-25T21:23:20+08:00 | commit 2016-09-25T21:23:20+08:00 | Bump version to 2.0.0
+2a09a0a | author 2016-09-24T16:15:57+08:00 | commit 2016-09-24T16:15:57+08:00 | Update podspec url
+696002c | author 2016-09-24T15:24:48+08:00 | commit 2016-09-24T15:24:48+08:00 | Update swift podspec
+b769a1f | author 2016-09-24T15:20:39+08:00 | commit 2016-09-24T15:20:39+08:00 | Merge pull request #5 from onevcat/swift-3.0
+7d0a1d2 | author 2016-08-07T21:09:49+09:00 | commit 2016-08-07T21:09:49+09:00 | Update tests
+3b71076 | author 2016-08-07T21:05:57+09:00 | commit 2016-08-07T21:05:57+09:00 | Modify an internal API to fit guideline
+1e9d0f1 | author 2016-07-24T23:36:57+09:00 | commit 2016-07-24T23:36:57+09:00 | Try to fix tests
+04a28a5 | author 2016-07-24T23:35:43+09:00 | commit 2016-07-24T23:35:43+09:00 | Update for Xcode 8 beta 3
+e19e2ff | author 2016-07-11T00:07:35+09:00 | commit 2016-07-11T00:07:35+09:00 | Follow Swift 3 API guideline
+c6173b7 | author 2016-07-10T23:39:48+09:00 | commit 2016-07-10T23:39:48+09:00 | Update to Xcode 8 beta 2
+468cfa8 | author 2016-05-23T08:24:52+09:00 | commit 2016-05-23T08:24:52+09:00 | Merge pull request #4 from FredLoh/Swift-3.0
+8156d3e | author 2016-05-16T20:51:53-06:00 | commit 2016-05-16T20:51:53-06:00 | Changed getEnvValue to guard syntax.
+2982e4f | author 2016-05-16T20:10:01-06:00 | commit 2016-05-16T20:10:01-06:00 | Added missing index advancment call. Fixed spacing to match original.
+e222388 | author 2016-05-16T18:12:40-06:00 | commit 2016-05-16T18:12:40-06:00 | Forgot to fix line that was commented out.
+c822916 | author 2016-05-16T17:46:03-06:00 | commit 2016-05-16T17:46:03-06:00 | Updated for Swift 3.0 per 2016-05-09 development snapshot.
+921ebf3 | author 2016-03-24T11:10:31+09:00 | commit 2016-03-24T11:10:31+09:00 | Bump version to 1.1.0
+752875f | author 2016-03-24T11:09:54+09:00 | commit 2016-03-24T11:09:54+09:00 | Update readme
+67a3cd3 | author 2016-03-24T11:07:34+09:00 | commit 2016-03-24T11:07:34+09:00 | Merge pull request #2 from dreymonde/swift2.2
+f436339 | author 2016-03-23T18:38:24+02:00 | commit 2016-03-23T18:38:24+02:00 | .travis.yml Xcode 7.3 OS X image (Swift 2.2 support)
+0fcbb00 | author 2016-03-23T17:01:46+02:00 | commit 2016-03-23T17:01:46+02:00 | typealias -> associatedtype. Swift 2.2 ready.
+8a59ffe | author 2015-12-24T17:52:17+09:00 | commit 2015-12-24T17:52:17+09:00 | Badge order
+a8d6a3a | author 2015-12-24T17:49:56+09:00 | commit 2015-12-24T17:49:56+09:00 | Update
+8c5639b | author 2015-12-24T17:49:16+09:00 | commit 2015-12-24T17:49:16+09:00 | Update badges
+904e8c9 | author 2015-12-24T17:35:26+09:00 | commit 2015-12-24T17:35:26+09:00 | Bump version to 1.0.1
+7e81014 | author 2015-12-24T17:35:10+09:00 | commit 2015-12-24T17:35:10+09:00 | Add documentation
+f0f2b67 | author 2015-12-24T17:08:07+09:00 | commit 2015-12-24T17:08:07+09:00 | Update readme and description
+d0a3ba0 | author 2015-12-24T16:48:08+09:00 | commit 2015-12-24T16:48:08+09:00 | Not alpha anymore
+4b1b3ce | author 2015-12-24T16:47:34+09:00 | commit 2015-12-24T16:47:34+09:00 | Update readme
+1a24de8 | author 2015-12-24T16:41:43+09:00 | commit 2015-12-24T16:41:43+09:00 | Bump version to 1.0.0
+ed67a51 | author 2015-12-24T16:41:31+09:00 | commit 2015-12-24T16:41:31+09:00 | git commit all
+4a03801 | author 2015-12-24T16:40:43+09:00 | commit 2015-12-24T16:40:43+09:00 | Reenable fast file
+4c4fdee | author 2015-12-24T16:36:59+09:00 | commit 2015-12-24T16:36:59+09:00 | Enable cov
+65db53c | author 2015-12-24T16:23:11+09:00 | commit 2015-12-24T16:23:11+09:00 | CI
+14c5443 | author 2015-12-24T16:11:54+09:00 | commit 2015-12-24T16:11:54+09:00 | Code signing
+4da9dab | author 2015-12-24T16:11:10+09:00 | commit 2015-12-24T16:11:10+09:00 | Code signing
+d938ea6 | author 2015-12-24T16:05:24+09:00 | commit 2015-12-24T16:05:24+09:00 | Platform name
+18b2c66 | author 2015-12-24T16:04:24+09:00 | commit 2015-12-24T16:04:24+09:00 | Add fastlane support
+187bcb9 | author 2015-12-24T15:54:01+09:00 | commit 2015-12-24T15:54:01+09:00 | Update readme
+db35dcb | author 2015-12-24T15:51:19+09:00 | commit 2015-12-24T15:51:19+09:00 | CocoaPods support
+18143e0 | author 2015-12-24T15:23:49+09:00 | commit 2015-12-24T15:23:49+09:00 | Add podspec
+120fbdb | author 2015-12-24T15:17:26+09:00 | commit 2015-12-24T15:17:26+09:00 | Update description
+fab4002 | author 2015-12-24T15:12:25+09:00 | commit 2015-12-24T15:12:25+09:00 | Project settings
+7513fc8 | author 2015-12-24T14:53:14+09:00 | commit 2015-12-24T14:53:14+09:00 | Add targets for all platforms
+48879e1 | author 2015-12-24T14:29:45+09:00 | commit 2015-12-24T14:29:45+09:00 | License source files
+48110cd | author 2015-12-24T14:17:57+09:00 | commit 2015-12-24T14:17:57+09:00 | Linux support
+b2e7d5c | author 2015-12-24T13:13:34+09:00 | commit 2015-12-24T13:13:34+09:00 | Readme and license
+bc45b89 | author 2015-12-24T12:03:16+09:00 | commit 2015-12-24T12:03:16+09:00 | Ignore resource
+35049ea | author 2015-12-23T23:33:50+09:00 | commit 2015-12-23T23:33:50+09:00 | Add enabled property and tests
+16375b3 | author 2015-12-23T23:19:59+09:00 | commit 2015-12-23T23:19:59+09:00 | Add tests for XcodeColors strings
+d2967f1 | author 2015-12-23T22:55:44+09:00 | commit 2015-12-23T22:55:44+09:00 | Fix tests for rainbow
+c7f9b07 | author 2015-12-23T22:31:54+09:00 | commit 2015-12-23T22:31:54+09:00 | Fix bound detecting for XcodeColors
+a462b7d | author 2015-12-23T22:16:50+09:00 | commit 2015-12-23T22:16:50+09:00 | Refactor string generator
+826dad0 | author 2015-12-23T21:36:58+09:00 | commit 2015-12-23T21:36:58+09:00 | Refactor for extractor and parser
+a6c28b3 | author 2015-12-23T16:45:41+09:00 | commit 2015-12-23T16:45:41+09:00 | Rename console string test
+aff034f | author 2015-12-23T16:42:15+09:00 | commit 2015-12-23T16:42:15+09:00 | Xcode Colors basic support
+5204be5 | author 2015-12-23T12:03:12+09:00 | commit 2015-12-23T12:03:12+09:00 | Add support for output targets
+5db6f36 | author 2015-12-23T00:52:39+09:00 | commit 2015-12-23T00:52:39+09:00 | Add string extension methods and tests
+826c404 | author 2015-12-22T23:57:47+09:00 | commit 2015-12-22T23:57:47+09:00 | Tests for string generator
+fe27211 | author 2015-12-22T23:49:30+09:00 | commit 2015-12-22T23:49:30+09:00 | Basic project
+4e47396 | author 2015-12-22T23:49:17+09:00 | commit 2015-12-22T23:49:17+09:00 | Init commit

@@ -1,0 +1,300 @@
+88ce45a1a | author 2026-12-14T13:25:07+00:00 | commit 2026-12-15T16:37:15+01:00 | http: make max-filesize check not count bodies that are never read
+443c41c9d | author 2026-12-15T14:27:03+01:00 | commit 2026-12-15T16:35:15+01:00 | urldata: use the headers API to get the content-type
+81540d892 | author 2026-12-15T09:21:53+01:00 | commit 2026-12-15T16:21:16+01:00 | http: do not treat a 206 for another range as a complete resume
+15c4923c5 | author 2026-12-14T02:36:51-08:00 | commit 2026-12-15T16:09:40+01:00 | http: process only the first HSTS header
+c1dc7046f | author 2026-12-15T14:33:59+01:00 | commit 2026-12-15T14:55:42+01:00 | test 1992: verify CURLINFO_CONTENT_TYPE
+a656d9b13 | author 2026-12-15T14:41:52+01:00 | commit 2026-12-15T14:51:30+01:00 | tests/FILEFORMAT.md: promote using testnum for random test numbers
+6f3415a26 | author 2026-12-11T00:12:04+01:00 | commit 2026-12-15T14:12:05+01:00 | tests: add ldapd as an LDAP test server
+b5d45eec1 | author 2026-12-11T00:12:04+01:00 | commit 2026-12-15T14:12:05+01:00 | ldap: sync up with openldap
+b4fcbbe86 | author 2026-12-11T00:12:03+01:00 | commit 2026-12-15T14:12:05+01:00 | openldap: Handled LDAP_RES_SEARCH_REFERENCE in oldap_recv()
+82e06cbbf | author 2026-12-15T10:53:28+01:00 | commit 2026-12-15T12:06:45+01:00 | hash: restrict the hash slot count to 16 bits
+a46e24e0c | author 2026-12-15T06:15:07+01:00 | commit 2026-12-15T11:36:01+01:00 | version: simplify TLS protocol guards
+3968b286e | author 2026-12-15T09:41:59+01:00 | commit 2026-12-15T09:41:59+01:00 | RELEASE-NOTES: synced
+bd5fb7f1e | author 2026-12-15T07:38:34+00:00 | commit 2026-12-15T09:18:00+01:00 | CI: update pyspelling to v2.14.1
+0f63da586 | author 2026-12-07T21:15:46+00:00 | commit 2026-12-15T08:37:37+01:00 | multi: rewind an upload that was read after the response arrived
+ad5684184 | author 2026-12-15T00:32:52+01:00 | commit 2026-12-15T03:56:27+01:00 | GHA: disable service restarts after `apt install`
+0511e76c7 | author 2026-12-13T03:40:38+01:00 | commit 2026-12-15T03:07:17+01:00 | sockfilt: replace local macro with standard one (Windows)
+c66b36acd | author 2026-12-14T18:33:21+01:00 | commit 2026-12-15T02:24:58+01:00 | cmake: require a TLS backend for legacy LDAPS (including WinLDAP)
+031464be9 | author 2026-12-14T23:22:34+01:00 | commit 2026-12-14T23:30:04+01:00 | testnum: accept a range argument
+e3a0f69e0 | author 2026-12-14T13:42:22+00:00 | commit 2026-12-14T22:58:50+01:00 | vauth: wipe temporary HTTP Digest credential material
+e04998a9a | author 2026-12-13T04:02:45+01:00 | commit 2026-12-14T18:29:05+01:00 | cmake: require TLS backend for LDAPS
+8f06986c0 | author 2026-12-14T12:50:17+01:00 | commit 2026-12-14T17:44:29+01:00 | CI: use system curl for test server verification on Windows
+e0538bbad | author 2026-12-14T16:16:14+01:00 | commit 2026-12-14T17:42:41+01:00 | transfer: flush old netrc cache on transfer start
+b6c8ab928 | author 2026-12-13T10:15:55+01:00 | commit 2026-12-14T17:37:19+01:00 | http_aws_sigv4: sign query parameters with an empty name
+324e0f333 | author 2026-12-13T11:58:32+11:00 | commit 2026-12-14T16:40:00+01:00 | mqtt: do not let incoming messages delay PINGREQ
+d06418c6e | author 2026-12-13T10:10:52-05:00 | commit 2026-12-14T16:38:34+01:00 | multi: close the connection when a transfer times out
+2e47d73ad | author 2026-12-14T01:16:34+00:00 | commit 2026-12-14T16:37:18+01:00 | httpsig: refuse non-ASCII bytes in Signature-Input strings
+53ae10f31 | author 2026-12-14T13:52:42+01:00 | commit 2026-12-14T16:36:05+01:00 | libtest: fix gitignore
+02d57b6d0 | author 2026-12-14T15:42:54+01:00 | commit 2026-12-14T16:19:01+01:00 | wolfssl: disable session reuse for ECH
+da7496b4b | author 2026-12-08T09:57:27+01:00 | commit 2026-12-14T16:05:22+01:00 | gnutls: tweak quic priority list
+ac01623fc | author 2026-12-14T13:52:38+01:00 | commit 2026-12-14T16:02:51+01:00 | gsasl: refuse excessive SCRAM iteration counts
+0830b5630 | author 2026-12-14T11:52:51+01:00 | commit 2026-12-14T13:29:04+01:00 | netrc: skip comments correctly
+667d81cc2 | author 2026-12-11T16:14:49+01:00 | commit 2026-12-14T13:28:14+01:00 | transfer: flush unpaused in perform
+5ff2d7979 | author 2026-12-14T11:27:08+01:00 | commit 2026-12-14T13:21:18+01:00 | VULN-DISCLOSURE-POLICY: not for broken proxies
+a7f4942f8 | author 2026-11-17T14:40:42+01:00 | commit 2026-12-14T12:57:42+01:00 | http/rtsp: response header limits in writer
+05a0823e2 | author 2026-12-14T10:32:25+01:00 | commit 2026-12-14T11:30:22+01:00 | pingpong: allow slow uploads for IMAP and SMTP
+cbe1080fe | author 2026-12-14T11:17:05+01:00 | commit 2026-12-14T11:29:14+01:00 | http: don't send "upgrade: h2c" to HTTP proxies
+8f0aaf20d | author 2026-12-14T10:43:47+01:00 | commit 2026-12-14T10:43:47+01:00 | HISTORY: fix typo
+b7510ab50 | author 2026-12-13T13:10:09+01:00 | commit 2026-12-13T13:10:27+01:00 | HISTORY: add three 2026 events
+cd29c5322 | author 2026-12-13T00:31:11+01:00 | commit 2026-12-13T00:59:09+01:00 | GHA: drop local fix for eMudhra certs
+8229fa5ea | author 2026-12-12T23:58:05+01:00 | commit 2026-12-12T23:58:05+01:00 | RELEASE-NOTES: synced
+0f11cfe39 | author 2026-12-07T09:46:35+01:00 | commit 2026-12-12T23:52:28+01:00 | http_aws_sigv4: sign an empty payload after a redirect to GET
+285af4422 | author 2026-12-07T15:16:39+00:00 | commit 2026-12-12T23:48:55+01:00 | multi: rewind the upload when downgrading to HTTP/1.1
+69734ce73 | author 2026-12-07T09:39:12+00:00 | commit 2026-12-12T23:47:06+01:00 | tool_help: show the manual entry for option aliases
+6c320eb29 | author 2026-12-09T15:46:26+01:00 | commit 2026-12-12T23:44:46+01:00 | content_encoding: make raw deflate detection independent of splits
+6db48e76a | author 2026-12-09T08:08:04-08:00 | commit 2026-12-12T23:42:45+01:00 | tool: free the found known_hosts path with curlx_free()
+858173715 | author 2026-12-04T17:14:59+01:00 | commit 2026-12-12T23:34:03+01:00 | lib: slist with less code, DoH with Accept: application/dns-message
+b72cc5c05 | author 2026-12-06T11:19:30+00:00 | commit 2026-12-12T22:28:52+01:00 | http_aws_sigv4: wipe temporary secret and signing keys on exit
+96f68ce5b | author 2026-12-07T09:37:42+00:00 | commit 2026-12-12T22:27:51+01:00 | tool: accept long decimal fractions in size limits
+92cac422d | author 2026-12-11T12:07:46+08:00 | commit 2026-12-12T22:26:35+01:00 | openssl: keep SSL_MODE_AUTO_RETRY for QUIC to process all session tickets
+559cc9f91 | author 2026-12-10T22:35:35+03:00 | commit 2026-12-12T22:24:58+01:00 | openssl: report the negotiated group with BoringSSL and AWS-LC
+e2e413871 | author 2026-12-11T18:32:34+01:00 | commit 2026-12-12T22:24:11+01:00 | pytest dnsd: improved reliability
+691c42b0a | author 2026-12-11T17:08:46+01:00 | commit 2026-12-12T22:20:26+01:00 | runtests: provide a %for instruction for test cases
+46edc8026 | author 2026-11-20T10:48:16+01:00 | commit 2026-12-12T22:18:14+01:00 | schannel-mockup: add
+859596cdf | author 2026-12-11T23:41:45+01:00 | commit 2026-12-12T00:43:35+01:00 | configure: without SSL, disable LDAPS too
+7e3456889 | author 2026-12-11T23:58:16+01:00 | commit 2026-12-12T00:06:07+01:00 | GHA/non-native: drop FreeBSD arm64 due to long prereq installs
+e85c4e672 | author 2026-12-11T22:39:34+01:00 | commit 2026-12-11T23:00:49+01:00 | tool_getparam: tweak GetSizeParameter to avoid size_t overflow
+145562002 | author 2026-12-11T14:46:07+00:00 | commit 2026-12-11T22:55:52+01:00 | GHA: update google/boringssl to v0.20261208.0
+869bab41f | author 2026-12-11T22:29:25+01:00 | commit 2026-12-11T22:54:08+01:00 | tool_writeout: remove superfluous check for non-NULL URL
+fd265b0ba | author 2026-12-11T16:17:42+01:00 | commit 2026-12-11T22:46:14+01:00 | gtls: shutdown without reading from peer
+a04d3569d | author 2026-12-11T13:16:48+01:00 | commit 2026-12-11T22:20:52+01:00 | tool: allow --cert to set a blank string
+f468ed316 | author 2026-12-11T16:18:57+01:00 | commit 2026-12-11T16:46:16+01:00 | http: fix `-Wunused-parameter` in !basic-auth + !bearer-auth builds
+187dcc687 | author 2026-12-11T16:09:04+01:00 | commit 2026-12-11T16:46:16+01:00 | vdns: fix !doh + https-rr + !threaded-resolver build error
+43d3d581b | author 2026-12-11T16:18:15+01:00 | commit 2026-12-11T16:43:04+01:00 | gitignore: extend previous ignore
+96394a910 | author 2026-12-11T14:46:36+01:00 | commit 2026-12-11T16:34:25+01:00 | libssh2: fix handling with a broken syntax known_hosts file
+b143f7bf8 | author 2026-12-11T16:12:09+01:00 | commit 2026-12-11T16:12:09+01:00 | RELEASE-NOTES: synced
+caeab313e | author 2026-12-11T11:12:05+01:00 | commit 2026-12-11T16:09:06+01:00 | cookie: sort cookies on prio when limited
+109f01a40 | author 2026-12-11T15:29:20+01:00 | commit 2026-12-11T16:05:03+01:00 | vdns: define `USE_CURL_ASYNC` macro early, from `curl_setup.h`
+5196f1273 | author 2026-12-11T15:12:32+01:00 | commit 2026-12-11T16:05:03+01:00 | vdns: fix !doh + https-rr + !threaded-resolver compiler warnings
+152ce1282 | author 2026-12-11T10:40:10+01:00 | commit 2026-12-11T14:38:59+01:00 | idn: avoid libidn2 fallback for deviation reasons
+3cdf93664 | author 2026-12-11T09:40:39+01:00 | commit 2026-12-11T14:19:47+01:00 | tool_operate: allow subsequent transfers to continue
+3e6192a80 | author 2026-12-10T19:05:08+01:00 | commit 2026-12-11T14:19:47+01:00 | tool_operate: fail transfer setups properly
+b54cbadfd | author 2026-12-10T08:53:38+01:00 | commit 2026-12-11T14:18:42+01:00 | setopt: HSTS stays enabled when dropping an HSTS share
+7e6d3c0db | author 2026-12-11T13:41:36+01:00 | commit 2026-12-11T13:51:07+01:00 | GHA/distcheck: install unzip explicitly on Windows
+3428c6b8c | author 2026-12-11T13:33:56+01:00 | commit 2026-12-11T13:51:07+01:00 | GHA/label: expand comment on read permission reasons
+78db27287 | author 2026-12-11T11:33:26+01:00 | commit 2026-12-11T11:49:13+01:00 | winldap: check user/password unicode conversion results before auth
+814cde2c5 | author 2026-12-11T11:24:25+01:00 | commit 2026-12-11T11:48:25+01:00 | GHA/non-native: bump/disable FreeBSD 14.x jobs
+712befecf | author 2026-12-11T08:33:53+01:00 | commit 2026-12-11T09:06:10+01:00 | share: make Curl_share_easy_unlink infallible
+d3759b872 | author 2026-12-11T06:36:15+00:00 | commit 2026-12-11T08:17:07+01:00 | getinmemory: limit the response body to 1 MiB
+cb6c97d07 | author 2026-12-10T18:12:42-05:00 | commit 2026-12-11T07:59:19+01:00 | unit1731: add unit tests for Curl_urldecode
+e9a38cc47 | author 2026-12-10T23:53:02+01:00 | commit 2026-12-11T00:21:44+01:00 | cookie: remove multiple trailing slashes from the 'path'
+80754b8c6 | author 2026-12-10T11:29:04+01:00 | commit 2026-12-11T00:05:37+01:00 | openssl+sectrust: handling of tlsv1.2 sessions
+f3864e808 | author 2026-12-11T05:35:31+07:00 | commit 2026-12-11T00:03:46+01:00 | BINDINGS: add Gabriel for Swift
+889ee8d2e | author 2026-12-10T22:18:32+01:00 | commit 2026-12-10T23:44:40+01:00 | http: fix unused arg/variable compiler warnings with auth methods disabled
+a1d84448a | author 2026-12-10T11:46:29+01:00 | commit 2026-12-10T18:41:39+01:00 | gitignore: ignore more generated files
+60d6af6e7 | author 2026-12-10T17:39:07+01:00 | commit 2026-12-10T17:55:38+01:00 | VULN-DISCLOSURE-POLICY.md: Unprotected data connections
+d0ff8ab0b | author 2026-12-10T15:33:46+01:00 | commit 2026-12-10T17:53:12+01:00 | ftp: fix path after wildcard handling
+8e64de198 | author 2026-12-10T14:48:52+01:00 | commit 2026-12-10T17:44:06+01:00 | h1-proxy: clear newurl on exiting connect loop
+1c4b6822f | author 2026-12-09T23:12:16+01:00 | commit 2026-12-10T15:16:39+01:00 | unittested: replace `find` and `grep` commands with Perl code
+47fbf8759 | author 2026-12-10T11:58:00+01:00 | commit 2026-12-10T12:57:05+01:00 | CURLOPT_PREREQFUNCTION: sometimes called after auth is done
+8c26e9118 | author 2026-12-10T09:22:54+03:00 | commit 2026-12-10T11:11:25+01:00 | gnutls: finish a server-initiated renegotiation before reading data
+759d2553f | author 2026-12-10T10:18:20+01:00 | commit 2026-12-10T11:10:27+01:00 | curl_setup: define __APPLE_USE_RFC_3542 for better QUIC
+cc4205689 | author 2026-12-10T08:36:12+00:00 | commit 2026-12-10T11:09:13+01:00 | GHA: update awslabs/aws-lc to v5.15.0
+01f5d959c | author 2026-12-10T09:48:59+01:00 | commit 2026-12-10T11:08:17+01:00 | digest: flush state for a different origin
+534a7d335 | author 2026-12-10T08:21:04+01:00 | commit 2026-12-10T10:38:06+01:00 | setopt: a NULLed COOKIEFILE disables cookie engine proper
+a5ece4d6a | author 2026-12-10T08:13:24+01:00 | commit 2026-12-10T10:29:12+01:00 | http: close stream/connection on 417
+a00ba1031 | author 2026-12-10T09:19:29+01:00 | commit 2026-12-10T09:34:39+01:00 | CURLOPT_SSL_CTX_FUNCTION.md: discourage use of this
+b3ade9c1f | author 2026-12-09T20:24:56+01:00 | commit 2026-12-10T00:50:09+01:00 | test2500, 2501: replace --http3 with --http3-only
+1bba70dca | author 2026-12-09T16:15:07+01:00 | commit 2026-12-10T00:49:12+01:00 | GHA/windows: install unzip where it started missing after a runner image update
+93e9b5946 | author 2026-12-09T17:05:43+00:00 | commit 2026-12-09T23:45:25+01:00 | ftp: pollset busy wait fix
+952f9a446 | author 2026-12-09T14:56:44+01:00 | commit 2026-12-09T15:58:05+01:00 | CURLOPT_COOKIEFILE: expand the security concerns
+c44bf807e | author 2026-12-03T14:08:54+00:00 | commit 2026-12-09T14:39:28+01:00 | tool: keep --url-query fields when using --get
+51c6e67ae | author 2026-12-09T14:37:52+01:00 | commit 2026-12-09T14:37:52+01:00 | RELEASE-NOTES: synced
+df557eec2 | author 2026-12-06T02:51:04+08:00 | commit 2026-12-09T14:33:18+01:00 | socks: always resolve A records for SOCKS4 proxies
+85517c78e | author 2026-12-06T15:59:32-08:00 | commit 2026-12-09T14:31:45+01:00 | multi: clear transfer timers before detaching in curl_multi_cleanup
+13cc7bc83 | author 2026-12-09T13:16:07+00:00 | commit 2026-12-09T14:30:25+01:00 | OS400: fix build: ccsidcurl
+9852ce5da | author 2026-12-06T21:32:24+00:00 | commit 2026-12-09T14:28:39+01:00 | write-out: honor --proto-default for input URL parts
+56bc3207c | author 2026-12-06T16:17:48-08:00 | commit 2026-12-09T14:27:49+01:00 | share: destroy connection pool on CURLSHOPT_UNSHARE
+8cc9eff17 | author 2026-12-09T11:32:20+01:00 | commit 2026-12-09T12:56:18+01:00 | tool: only accept a URL list file after --url
+602743f00 | author 2026-12-07T09:13:11+01:00 | commit 2026-12-09T12:51:54+01:00 | ws: make curl_ws_recv() fail after a decode error
+9cf5ed60b | author 2026-12-09T11:44:13+03:00 | commit 2026-12-09T12:39:25+01:00 | unit3308: normalize Max-Age flags before comparing
+f37c182e2 | author 2026-12-09T11:33:03+03:00 | commit 2026-12-09T09:39:49+01:00 | cookie: preserve expiry when ignoring an invalid max-age
+3a7c94d26 | author 2026-12-07T11:19:38+01:00 | commit 2026-12-09T09:18:12+01:00 | cookie: unit tests in 3308
+bfd016a0a | author 2026-12-09T09:04:42+01:00 | commit 2026-12-09T09:18:12+01:00 | cookie: expire immedately on negative overflow
+87f058aae | author 2026-12-09T05:13:31+00:00 | commit 2026-12-09T09:15:01+01:00 | tool_cb_hdr: match the Content-Disposition filename= parameter case-insensitively
+e84766b62 | author 2026-12-09T07:45:15+01:00 | commit 2026-12-09T07:45:15+01:00 | RELEASE-NOTES: synced
+8f513607d | author 2026-12-09T07:45:15+01:00 | commit 2026-12-09T07:45:15+01:00 | VERSIONS.md: curl 8.24.0 release date
+a03125c2d | author 2026-12-09T07:45:15+01:00 | commit 2026-12-09T07:45:15+01:00 | THANKS: add names from the 8.24.0 release
+247091fdf | author 2026-12-08T14:07:54+01:00 | commit 2026-12-08T15:23:54+01:00 | VULN-DISCLOSURE-POLICY: more things that are not vulnerabilities
+4e059691b | author 2026-12-07T14:45:16+01:00 | commit 2026-12-08T08:31:49+01:00 | lib: unify ipnum address checks
+f16af7b4c | author 2026-12-07T16:59:36+01:00 | commit 2026-12-07T17:06:51+01:00 | GHA/non-native: drop AmiSSL hash check
+e89dae910 | author 2026-12-07T15:49:16+01:00 | commit 2026-12-07T16:09:45+01:00 | tests: bump pip filelock
+0d45ba3e4 | author 2026-12-05T22:00:38+00:00 | commit 2026-12-07T16:09:45+01:00 | GHA: update dependency jens-maus/amissl to v6.2
+cb2349107 | author 2026-12-07T13:43:28+01:00 | commit 2026-12-07T14:30:10+01:00 | lib: enable curlx_inet_pton better without native IPv6
+ec24d5c6d | author 2026-12-07T13:35:47+01:00 | commit 2026-12-07T14:02:14+01:00 | gnutls: change curve order
+4984e235b | author 2026-12-07T11:12:17+01:00 | commit 2026-12-07T12:49:21+01:00 | CURLOPT_COOKIELIST. without domain, there is no guarantee
+596490d6d | author 2026-12-07T08:20:27+01:00 | commit 2026-12-07T11:32:37+01:00 | cookie: show only the domain in the bad tailmatch message
+a35bfd38d | author 2026-12-07T09:37:42+01:00 | commit 2026-12-07T11:17:53+01:00 | cookie: an invalid max-age value should just be ignored
+81567fe30 | author 2026-12-07T09:17:15+01:00 | commit 2026-12-07T11:15:43+01:00 | cookie: ignore path if not starting with slash
+4b5334b58 | author 2026-12-07T08:14:25+01:00 | commit 2026-12-07T10:40:42+01:00 | urlapi: simplify urlget_url
+c55e59ded | author 2026-12-06T18:48:50+01:00 | commit 2026-12-07T07:57:43+01:00 | cookie: use the last Expires attribute
+f2e8eb88a | author 2026-12-06T21:26:26+00:00 | commit 2026-12-07T07:56:34+01:00 | tool: parse fractional seconds at millisecond precision
+25b74ab60 | author 2026-12-06T18:05:42+01:00 | commit 2026-12-06T18:17:19+01:00 | urlapi: reduce urlget_url complexity
+5ee3226ae | author 2026-12-06T04:49:51-04:00 | commit 2026-12-06T17:53:08+01:00 | mqtt: reject unexpected zero-length packets
+656fe0e2c | author 2026-12-06T04:49:09-04:00 | commit 2026-12-06T17:52:59+01:00 | mqtt: verify CONNACK fixed header byte
+f888ac469 | author 2026-12-06T19:41:21+13:00 | commit 2026-12-06T17:51:28+01:00 | tool: set win stdin thread buffer to 64k for improved performance
+a98ea9748 | author 2026-12-06T17:18:40+01:00 | commit 2026-12-06T17:49:56+01:00 | urlapi: encode login separators for schemes with options
+fe4d49422 | author 2026-12-06T00:48:49+00:00 | commit 2026-12-06T17:48:33+01:00 | tool_help: show the manual entry for negated boolean options
+cf394dadf | author 2026-12-04T01:09:36+00:00 | commit 2026-12-06T17:44:15+01:00 | ws: flush automatic PONG before receive would block
+c98927957 | author 2026-12-04T12:58:17+01:00 | commit 2026-12-06T17:42:54+01:00 | docs: clarify command response capture with --dump-header
+fb33362e4 | author 2026-12-05T11:23:44+00:00 | commit 2026-12-05T22:59:54+01:00 | docs: correct the upper limit for --rate
+7799f720c | author 2026-11-26T22:26:01-05:00 | commit 2026-12-05T10:33:47-05:00 | openssl: skip Windows ca-native import of all eMudhra certs
+d491f139d | author 2026-12-05T15:00:15+01:00 | commit 2026-12-05T15:47:53+01:00 | DEPRECATE: take mbedtls off the list again
+121bdbaa4 | author 2026-12-05T09:03:34+00:00 | commit 2026-12-05T11:23:33+01:00 | tool: reject malformed transfer counts in --rate
+0a482d828 | author 2026-12-04T22:46:37+00:00 | commit 2026-12-05T00:04:10+01:00 | GHA: update openssl/openssl to v4.1.1 and v3.5.10
+0b9bef817 | author 2026-12-04T16:32:56+00:00 | commit 2026-12-04T23:45:01+01:00 | tool: scale fractional size limits accurately
+264991c1c | author 2026-12-04T02:02:37+01:00 | commit 2026-12-04T09:37:39+01:00 | scripts: silence shellcheck 0.12.0 false positives and fix new SC2337 warning
+0fbc528a7 | author 2026-12-04T00:53:12+00:00 | commit 2026-12-04T08:35:31+01:00 | write-out: flush before reopening an output file
+efd5d49b5 | author 2026-12-04T00:37:16+01:00 | commit 2026-12-04T01:11:40+01:00 | GHA: update LibreSSL tarball URL
+dcc2b63f4 | author 2026-12-03T08:31:03+00:00 | commit 2026-12-03T22:56:36+01:00 | docs: list supported protocols for time conditions
+f8f1f2e7a | author 2026-12-02T14:19:56+00:00 | commit 2026-12-03T22:40:34+01:00 | tool_getparam: let --tls-max default work with a minimum TLS version
+8721c88ef | author 2026-12-03T22:38:38+01:00 | commit 2026-12-03T22:38:38+01:00 | RELEASE-NOTES: synced
+8f836229a | author 2026-12-02T17:02:01+00:00 | commit 2026-12-03T22:31:33+01:00 | tool: stop reading stdin at the end of a variable range
+cb5c3c124 | author 2026-12-01T15:03:08+00:00 | commit 2026-12-03T22:30:01+01:00 | mime: report premature EOF in part data
+970c42e9d | author 2026-12-01T13:40:49-05:00 | commit 2026-12-03T22:28:51+01:00 | tftp: resend DATA packet on repeated OACK
+f02141652 | author 2026-12-03T21:55:14+01:00 | commit 2026-12-03T22:05:23+01:00 | openssl: spellfix a variable
+e799e37b5 | author 2026-12-02T14:50:00+00:00 | commit 2026-12-03T21:52:10+01:00 | file: cap range download size at the remaining file length
+e428748fe | author 2026-12-03T14:31:54+01:00 | commit 2026-12-03T21:49:55+01:00 | scorecard: make flamegraphs using perf
+2c5c4ff4a | author 2026-12-03T14:47:54+01:00 | commit 2026-12-03T21:46:25+01:00 | wolfssl: require build with filesystem support
+ca5151b13 | author 2026-12-03T15:10:51+01:00 | commit 2026-12-03T21:45:10+01:00 | wolfssl: fix failure handling in session reuse
+4088fc0b1 | author 2026-12-03T15:26:35+01:00 | commit 2026-12-03T21:43:53+01:00 | wolfssl: always free RNG once init succeeded
+3a0b27554 | author 2026-12-03T15:43:33+01:00 | commit 2026-12-03T21:41:30+01:00 | wolfssl: remove close notify bug workaround
+3b53dd876 | author 2026-12-03T10:37:36-08:00 | commit 2026-12-03T21:38:21+01:00 | strequal: stop at the byte limit in curl_strnequal
+3bc821130 | author 2026-12-03T13:23:04+01:00 | commit 2026-12-03T13:48:32+01:00 | wolfssl: acknowledge Curl_alpn_set_negotiated() errors
+85dbcf59d | author 2026-12-03T10:27:31+01:00 | commit 2026-12-03T13:07:23+01:00 | curl_mime_headers(): fix ownership handling
+98d183e3c | author 2026-12-03T11:39:53+01:00 | commit 2026-12-03T13:06:22+01:00 | curl_easy_setopt.md: drop mention of pre 7.17 functionality
+151e3353e | author 2026-12-03T13:15:25+02:00 | commit 2026-12-03T13:05:38+01:00 | socks5: fixed to build for systems without AF_INET6
+847adf196 | author 2026-12-01T22:56:05+08:00 | commit 2026-12-03T09:49:20+01:00 | wolfssl: verify the hostname when peer verification is disabled
+73cb0af5b | author 2026-12-03T02:11:52+11:00 | commit 2026-12-03T09:42:36+01:00 | tool_operate: honor sub-second retry delays in parallel mode
+6bb0e96c0 | author 2026-12-02T17:58:43+01:00 | commit 2026-12-03T08:38:04+01:00 | urldata: set.strings move
+9914cce89 | author 2026-12-02T02:05:28+00:00 | commit 2026-12-03T08:35:07+01:00 | http2: avoid doubling the receive window increase
+85df1bc9c | author 2026-12-03T08:12:32+01:00 | commit 2026-12-03T08:32:52+01:00 | frzn_strs: remove dead code
+b584dd98d | author 2026-12-02T23:40:59+01:00 | commit 2026-12-03T08:32:14+01:00 | curl man page: remove mentions of specific RFCs
+2d3588ad2 | author 2026-12-03T08:10:56+05:30 | commit 2026-12-03T08:24:02+01:00 | CURLOPT_FRESH_CONNECT: clarify that it only affects the first request
+904386e30 | author 2026-12-02T13:23:12+01:00 | commit 2026-12-03T00:10:08+01:00 | frzn_strs: additional checks
+4bc0d0585 | author 2026-12-01T00:40:15+11:00 | commit 2026-12-02T14:54:41+01:00 | tool_operate: start --retry-max-time at the first transfer attempt
+afcfc693e | author 2026-12-01T14:25:42-05:00 | commit 2026-12-02T14:50:49+01:00 | tool: honor max-time while reading upload stdin
+32102029b | author 2026-11-30T19:33:43-05:00 | commit 2026-12-02T14:48:25+01:00 | ws: reject a new CURLWS_OFFSET frame smaller than the buffer
+f2f00771e | author 2026-12-01T12:32:07+00:00 | commit 2026-12-02T14:07:37+01:00 | var: unescape literal braces without a variable substitution
+5b36ea548 | author 2026-12-02T10:40:27+00:00 | commit 2026-12-02T14:06:38+01:00 | var: honor byte ranges when importing environment variables
+35126ef8d | author 2026-12-02T12:11:58+01:00 | commit 2026-12-02T14:05:05+01:00 | sftp: honor --ftp-create-dirs
+222617aee | author 2026-12-01T11:02:42+00:00 | commit 2026-12-02T11:16:58+01:00 | write-out: honor --path-as-is for url.path and urle.path
+64a805048 | author 2026-12-02T11:04:45+01:00 | commit 2026-12-02T11:04:45+01:00 | RELEASE-NOTES: synced
+bf9476936 | author 2026-12-01T11:44:22+00:00 | commit 2026-12-02T10:59:17+01:00 | transfer: accept equal dates for If-Unmodified-Since
+23dacb52d | author 2026-12-01T13:51:52+01:00 | commit 2026-12-02T10:58:15+01:00 | lib: make header/proxyheader frozen strings
+0e75cf8f0 | author 2026-12-01T16:13:14+01:00 | commit 2026-12-02T10:54:02+01:00 | lib: update @unittest tags
+1cbf130b3 | author 2026-12-02T13:28:41+08:00 | commit 2026-12-02T10:35:33+01:00 | cf-socket: preserve errno when socket creation fails
+aff31eb32 | author 2026-12-01T20:59:51+01:00 | commit 2026-12-02T02:23:09+01:00 | GHA/windows: workaround case-sensitivity issue with ReFS + clang in MSYS2 jobs
+b4f81615d | author 2026-12-02T00:21:24+01:00 | commit 2026-12-02T00:45:37+01:00 | GHA/windows: log filesystems used by runner machine drives in MSYS2 jobs
+a5b460f3b | author 2026-12-01T16:23:50+00:00 | commit 2026-12-01T20:03:04+01:00 | GHA/windows: bump msys2/setup-msys2 from 2.33.0 to 2.34.0
+3b4667bce | author 2026-12-01T17:58:59+01:00 | commit 2026-12-01T19:48:55+01:00 | build: rename internal macro `HAVE_LIBZ` to avoid wolfSSL public header interference
+50bf337bd | author 2026-12-01T15:21:42+00:00 | commit 2026-12-01T17:22:18+01:00 | GHA: bump Actions and pips
+046385b01 | author 2026-12-01T16:43:06+01:00 | commit 2026-12-01T17:20:28+01:00 | GHA/non-native: bump cross-platform-actions, and NetBSD to 11.1
+cf2729ae0 | author 2026-12-01T16:42:13+01:00 | commit 2026-12-01T17:19:40+01:00 | runtests.pl: fix and simplify feature check for test 2343, fix indent
+c280d4bbc | author 2026-12-01T10:41:08+01:00 | commit 2026-12-01T13:04:16+01:00 | schannel: simplify schannel_recv()
+10fe5eb39 | author 2026-12-01T10:59:17+01:00 | commit 2026-12-01T12:02:04+01:00 | schannel: move windows versions checks to Curl_platform_supports
+360cb5706 | author 2026-11-25T18:29:33+11:00 | commit 2026-12-01T10:08:13+01:00 | tool_cb_wrt: adopt a numbered filename only on success
+bf5816b32 | author 2026-12-01T09:00:06+01:00 | commit 2026-12-01T09:11:43+01:00 | http: ignore several headers in 1xx responses:
+f79804c5f | author 2026-11-30T23:05:36+01:00 | commit 2026-12-01T08:14:14+01:00 | lib: tag functions with their unit test number
+9e82f00d5 | author 2026-11-30T16:11:08+01:00 | commit 2026-12-01T08:12:34+01:00 | libssh: avoid empty async writes at upload EOF
+d1a6a57ed | author 2026-11-30T18:57:25+01:00 | commit 2026-12-01T03:55:37+01:00 | tests: drop/replace redundant casts
+cd47e92fd | author 2026-11-24T12:08:33+01:00 | commit 2026-12-01T03:41:50+01:00 | tidy-up: miscellaneous
+b8dc8c613 | author 2026-11-28T10:46:34+00:00 | commit 2026-12-01T00:08:57+01:00 | openssl: clarify unexpected TLS EOF
+69bc4c437 | author 2026-11-30T10:25:30+01:00 | commit 2026-12-01T00:05:12+01:00 | openssl: open Windows cert stores read-only for CA import
+965b2a732 | author 2026-11-30T22:24:40+00:00 | commit 2026-12-01T00:03:07+01:00 | CURLOPT_DNS_CACHE_TIMEOUT: clarify shared cache lookups
+3984ccd82 | author 2026-11-27T12:40:38+01:00 | commit 2026-12-01T00:00:22+01:00 | lib: convert slists to frozen strings, almost all
+cc4fb3a18 | author 2026-11-30T17:01:51+01:00 | commit 2026-11-30T23:58:16+01:00 | curl_easy_reset: deny while added to multi
+2d651e253 | author 2026-11-24T18:00:19-08:00 | commit 2026-11-30T17:11:20+01:00 | transfer: start the rate limiters fresh for each transfer
+d3f842e28 | author 2026-11-30T16:22:35+01:00 | commit 2026-11-30T17:03:31+01:00 | tests/data/Makefile.am: suggest picking a random number
+e03623c0a | author 2026-11-24T16:49:31+01:00 | commit 2026-11-30T16:04:32+01:00 | cookie: check write errors before replacing the jar
+32d50c199 | author 2026-09-23T09:10:45+02:00 | commit 2026-11-30T16:00:06+01:00 | vdns: propagate an application-aborted HTTPS RR resolve
+47c361d0c | author 2026-11-06T09:51:15+01:00 | commit 2026-11-30T15:52:54+01:00 | multi: do not fail a completed connect because perform was called late
+dc8ab665e | author 2026-11-18T07:00:02-05:00 | commit 2026-11-30T15:45:38+01:00 | ws: fix stalls and progress accounting with queued control frames
+bd9871abe | author 2026-11-25T12:44:27+01:00 | commit 2026-11-30T13:35:28+01:00 | share: use curl_refcount and change checks
+13acfc9bb | author 2026-11-26T15:06:51+11:00 | commit 2026-11-30T13:32:09+01:00 | write-out: collect matching headers across redirect gaps
+f13c9e4f2 | author 2026-11-28T23:13:05+00:00 | commit 2026-11-30T13:18:07+01:00 | hsts, altsvc: preserve caches on write errors
+d8cbeb647 | author 2026-11-30T10:08:44+01:00 | commit 2026-11-30T10:31:42+01:00 | lib1560: verify a simple uppercase ipv6
+269fedf91 | author 2026-11-30T10:30:45+01:00 | commit 2026-11-30T10:30:45+01:00 | RELEASE-NOTES: synced
+b66cf85da | author 2026-11-22T13:56:13+08:00 | commit 2026-11-30T10:20:11+01:00 | docs: fix the proxy variable used for https:// URLs
+5faa0eb47 | author 2026-11-29T12:50:04+08:00 | commit 2026-11-30T10:18:24+01:00 | proxy: remove dead ::/0 check in cidr6_match
+9fb5891d4 | author 2026-11-29T12:43:03+02:00 | commit 2026-11-30T10:16:21+01:00 | hsts: merge duplicate entries when copying HSTS cache
+d2a55de20 | author 2026-11-28T23:01:20+01:00 | commit 2026-11-30T10:11:51+01:00 | curl_easy_reset.md: the handle must not be used when reset
+4a5208e9e | author 2026-11-30T08:57:09+01:00 | commit 2026-11-30T09:49:31+01:00 | urlapi: simplify ipv6_parse
+0e41b13c9 | author 2026-11-30T00:08:30+09:00 | commit 2026-11-30T08:28:26+01:00 | urlapi: normalize IPv6 addresses regardless of input length
+fccb17ebf | author 2026-11-25T15:55:42+01:00 | commit 2026-11-28T23:41:28+01:00 | socks5: retry on unsupported address type
+05e974cce | author 2026-11-27T03:57:27+05:30 | commit 2026-11-28T23:09:46+01:00 | tool: defer etag-save write until transfer completes
+a164af326 | author 2026-11-26T19:15:34+09:00 | commit 2026-11-28T23:07:49+01:00 | digest: clean up challenge state when an algorithm is not built in
+d0f2a9e1b | author 2026-11-27T07:24:48+01:00 | commit 2026-11-28T22:50:12+01:00 | http: ignore Set-Cookie in 1xx responses
+84c1f4e74 | author 2026-11-27T18:31:21+00:00 | commit 2026-11-28T22:48:46+01:00 | pop3: report premature EOF
+c4653f0a7 | author 2026-11-27T18:44:14+00:00 | commit 2026-11-28T22:48:15+01:00 | file: honor transfer timeouts
+23256cf75 | author 2026-11-25T10:00:09-07:00 | commit 2026-11-27T09:28:43-07:00 | pytest: improve typing and enable more pyrefly checks
+d5ec024cf | author 2026-11-25T19:46:29+00:00 | commit 2026-11-25T23:37:39+01:00 | mime: limit reads to the declared part size
+50f179cf6 | author 2026-11-25T19:39:48+00:00 | commit 2026-11-25T23:15:57+01:00 | libssh: report SFTP close errors
+f26b3ac90 | author 2026-11-25T14:23:52+01:00 | commit 2026-11-25T15:10:23+01:00 | setopt: clear the headers from MIME when set
+5a4d842e4 | author 2026-11-25T10:25:05+01:00 | commit 2026-11-25T10:40:33+01:00 | api: limit notify scope
+98de7a0c5 | author 2026-11-25T10:15:51+01:00 | commit 2026-11-25T10:28:34+01:00 | test-linter: verify test names < 70 characters
+f9e528d3a | author 2026-11-25T09:53:47+01:00 | commit 2026-11-25T10:27:19+01:00 | tests: shorten the name of test 3150
+4c87666d6 | author 2026-11-25T09:46:04+01:00 | commit 2026-11-25T09:46:04+01:00 | RELEASE-NOTES: synced
+2f5c65743 | author 2026-11-25T02:15:12+11:00 | commit 2026-11-25T08:16:30+01:00 | tool_operate: close named upload files on Windows
+9b3862a3d | author 2026-11-24T23:23:10-05:00 | commit 2026-11-25T07:54:32+01:00 | docs: CURLOPT_MAIL_AUTH example: remove angle brackets
+0e4583705 | author 2026-11-24T23:48:09+08:00 | commit 2026-11-25T00:41:48+01:00 | tool_operate: preserve transfer failure exit code in parallel mode
+9a02f98a8 | author 2026-11-24T17:36:49+01:00 | commit 2026-11-24T17:46:08+01:00 | digest: fix build without md5
+397689396 | author 2026-11-02T18:40:48+00:00 | commit 2026-11-24T17:12:54+01:00 | http: do not offer MD5 Digest when MD5 is unavailable
+bb43faa02 | author 2026-11-24T13:22:45+01:00 | commit 2026-11-24T17:11:06+01:00 | writer: make pauses take effect immediately
+efeac065d | author 2026-11-24T15:44:18+01:00 | commit 2026-11-24T17:07:19+01:00 | cf-socket: remove activate flag
+1009a4beb | author 2026-11-22T08:11:05+00:00 | commit 2026-11-24T16:14:52+01:00 | http: check remote size on resume after 416
+940b26231 | author 2026-11-24T17:05:09+03:00 | commit 2026-11-24T16:02:28+01:00 | tool_operate: only apply --remote-time to opened output files
+d0031b97b | author 2026-11-24T22:07:54+11:00 | commit 2026-11-24T16:01:22+01:00 | http2: limit shutdown to one receive per pass
+35f07bbf6 | author 2026-11-24T15:20:30+01:00 | commit 2026-11-24T15:58:27+01:00 | docs: remove statement about MQTT over TLS not being not supported
+8208f4b1b | author 2026-11-23T14:23:12+01:00 | commit 2026-11-24T15:49:45+01:00 | setopt: use Curl_frzn_strs. a list of frozen strings
+7d2f01bb7 | author 2026-11-24T16:21:47+11:00 | commit 2026-11-24T15:43:48+01:00 | vtls_spack: validate ticket and valid_until on unpack
+6af41e65d | author 2026-11-24T11:06:36+01:00 | commit 2026-11-24T14:48:24+01:00 | test 2155: URL globbing unit tests
+34af47478 | author 2026-11-24T11:42:10+01:00 | commit 2026-11-24T11:56:55+01:00 | curl_global_cleanup: clarify use a bit more
+d6e7fd543 | author 2026-11-24T07:57:18+01:00 | commit 2026-11-24T09:29:25+01:00 | urlapi: polish for performance
+4087abe08 | author 2026-11-24T15:44:30+11:00 | commit 2026-11-24T09:25:48+01:00 | mqtt: resume reading a fragmented SUBACK
+90b76d833 | author 2026-11-24T08:18:13+01:00 | commit 2026-11-24T08:40:30+01:00 | file: simplify file_do() with sub functions
+47ebb32e1 | author 2026-11-24T06:51:24+00:00 | commit 2026-11-24T08:03:51+01:00 | Dockerfile: update debian:bookworm-slim Docker digest to e67eeea
+ff6ba60fd | author 2026-11-24T11:15:41+05:00 | commit 2026-11-24T07:50:33+01:00 | parsedate: treat two-digit year 70 as 1970
+63de78bf3 | author 2026-11-20T17:19:59+01:00 | commit 2026-11-23T23:28:40+01:00 | ftp: drop the 'ctl_valid' bit
+ca321bc78 | author 2026-11-22T08:05:03+00:00 | commit 2026-11-23T23:17:22+01:00 | file: report upload close errors
+b79c279f1 | author 2026-11-23T16:37:44+01:00 | commit 2026-11-23T23:16:15+01:00 | cw-out: pausing 0-len write
+7a80cc6c3 | author 2026-11-23T16:53:51+01:00 | commit 2026-11-23T23:14:25+01:00 | websocket writer: remember error state
+6714c4942 | author 2026-11-23T12:15:26-08:00 | commit 2026-11-23T22:47:43+01:00 | urlapi: require IPv6 host closing bracket at the end
+64d03b252 | author 2026-11-23T16:12:18+01:00 | commit 2026-11-23T16:45:04+01:00 | appveyor: drop FTP test as a workaround to regain perf regression
+caa0c0084 | author 2026-11-23T15:56:23+01:00 | commit 2026-11-23T16:12:59+01:00 | ssh: pass port as address to unsigned int
+5a898cb27 | author 2026-11-14T22:17:29+05:30 | commit 2026-11-23T16:10:45+01:00 | sasl: avoid automatic GSSAPI selection with password
+3d2ebfbbd | author 2026-11-23T15:23:41+05:00 | commit 2026-11-23T16:05:53+01:00 | tool_getparam: keep the old value when a blank argument is rejected
+ff38e43ee | author 2026-11-16T14:27:40+00:00 | commit 2026-11-23T12:38:48+01:00 | GHA: update dependency google/boringssl to v0.20261105.0
+93e2d3745 | author 2026-11-23T08:33:42+05:00 | commit 2026-11-23T08:10:23+01:00 | tool_easysrc: stop the toohard loop when adding a line fails
+9e0d75528 | author 2026-11-23T07:57:39+01:00 | commit 2026-11-23T07:57:39+01:00 | RELEASE-NOTES: synced
+de4f2f780 | author 2026-11-22T17:16:38+01:00 | commit 2026-11-23T07:52:44+01:00 | rtsp: store received session Ids separately
+240094493 | author 2026-11-22T22:58:43+01:00 | commit 2026-11-23T07:46:13+01:00 | http: ignore location handling in 1xx responses
+575afad29 | author 2026-11-21T23:17:37+01:00 | commit 2026-11-23T07:44:52+01:00 | openssl: remove the common name fallback
+71eead337 | author 2026-11-23T01:50:31+01:00 | commit 2026-11-23T02:19:50+01:00 | GHA/http3-linux: bump to GnuTLS 3.8.14, fix build regressions
+59888a693 | author 2026-11-23T01:16:49+01:00 | commit 2026-11-23T01:33:45+01:00 | GHA/linux: fold long `if` expression differently to avoid zizmor 1.33.0 parse error
+01ae8286c | author 2026-11-23T00:08:47+00:00 | commit 2026-11-23T01:32:57+01:00 | GHA: bump Actions and pips
+0b6a84f7c | author 2026-11-23T01:08:52+01:00 | commit 2026-11-23T01:08:52+01:00 | GHA: update dependency gnutls/gnutls to v3.8.14 (revert)
+37ea0951b | author 2026-11-23T01:00:21+01:00 | commit 2026-11-23T01:06:56+01:00 | GHA/dependabot: adjust cooldown days to avoid new zizmor 1.33.0+ warning
+3ddb64028 | author 2026-11-21T22:20:16+00:00 | commit 2026-11-23T01:06:39+01:00 | GHA: update dependency gnutls/gnutls to v3.8.14
+01798a002 | author 2026-11-22T12:54:27+01:00 | commit 2026-11-22T15:38:53+01:00 | test 1395: add some other case variations
+c3cbc169a | author 2026-11-21T23:50:07+01:00 | commit 2026-11-22T00:21:48+01:00 | test1614: extend test and check all bits
+72b1c1053 | author 2026-11-16T08:55:52-05:00 | commit 2026-11-22T00:01:06+01:00 | mime: validate subparts before freeing the part's content
+3dde2fb68 | author 2026-11-22T03:31:08+08:00 | commit 2026-11-21T23:42:04+01:00 | proxy: let IPv4 /0 match all addresses
+c64b94390 | author 2026-11-19T16:53:07+00:00 | commit 2026-11-21T23:37:42+01:00 | file: detect premature EOF during downloads
+43639b58d | author 2026-11-20T11:21:49-03:00 | commit 2026-11-21T23:36:11+01:00 | http2: do not deliver response trailers twice
+08a9070a7 | author 2026-11-20T11:44:07-03:00 | commit 2026-11-21T23:30:29+01:00 | tool_operate: do not auto-resume compressed transfers
+9584b07b2 | author 2026-11-21T10:45:10+00:00 | commit 2026-11-21T23:29:40+01:00 | libssh2: propagate SFTP close errors
+e1e86c15e | author 2026-11-19T13:03:13+01:00 | commit 2026-11-21T23:21:56+01:00 | cfilter: add cfchain tracing
+16ba02856 | author 2026-11-20T11:53:10+01:00 | commit 2026-11-21T23:20:32+01:00 | h3: fix upload handling of EOS
+f4afa5f73 | author 2026-11-20T14:43:53+01:00 | commit 2026-11-21T23:19:16+01:00 | websockets: extend connecting phase
+7581da3ae | author 2026-11-20T17:36:34+01:00 | commit 2026-11-21T12:40:19+01:00 | urldata: store states as 8 bit variables
+8ff87fdeb | author 2026-11-20T16:47:42+01:00 | commit 2026-11-21T12:39:23+01:00 | test582: fix error handling
+19dc8b071 | author 2026-11-20T22:07:48+02:00 | commit 2026-11-21T12:36:41+01:00 | tftp: accept a zero tsize in OACK
+5de461046 | author 2026-11-21T12:01:32+01:00 | commit 2026-11-21T12:19:34+01:00 | GHA/macos: fix ngtcp2/openssl build fallout after upstream updates
+9a8af2e85 | author 2026-11-20T18:43:13+00:00 | commit 2026-11-21T11:10:51+01:00 | GHA: update dependency pyspelling to v2.14
+cb870c11c | author 2026-11-15T18:22:53-05:00 | commit 2026-11-20T13:17:57-05:00 | curl_refcount: Fix peer and creds refcount sanity checks
+1becd936a | author 2026-11-20T13:48:48+01:00 | commit 2026-11-20T14:49:39+01:00 | INFRASTRUCTURE.md: git mirror and more domains
+61e4aa432 | author 2026-11-18T16:35:31+01:00 | commit 2026-11-20T12:47:01+01:00 | http auth: some tweaks
+daeacceb4 | author 2026-11-20T10:05:32+01:00 | commit 2026-11-20T12:43:15+01:00 | cf-h2-proxy: correct input_pending on alive checks
+e54fc88a6 | author 2026-11-18T19:44:26+00:00 | commit 2026-11-20T10:47:06+01:00 | mime: propagate file read errors
+9d819e4d9 | author 2026-11-19T23:27:59+01:00 | commit 2026-11-20T09:00:16+01:00 | schannel: use the SCHANNEL_NAME_A define

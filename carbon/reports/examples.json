@@ -1,5 +1,10 @@
 [
  {
+  "repo": "GithubRealFan/ninja-trader-8",
+  "title": "A real account named in a threat report",
+  "note": "GithubRealFan/ninja-trader-8: 989 commits"
+ },
+ {
   "repo": "example/backdated-portfolio",
   "title": "A backdated portfolio (synthetic)",
   "note": "48 commits dated 2019 to 2021, packages installed in December 2026",

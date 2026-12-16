@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
-import { Commit, allowed, year } from './lib'
+import { Commit, allowed, movedKind, year } from './lib'
 const DAY = 86400, WEEK = 7 * DAY
 function weekStart(t: number) { const d = new Date(t * 1000); const s = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) / 1000; return s - d.getUTCDay() * DAY }
 
 /** Two rows on one time axis at the same scale: where the commits' dates put them, and where their contents allow them to be. */
-export default function Graph({ commits, play = true }: { commits: Commit[]; play?: boolean }) {
+export default function Graph({ commits, play = true, amber = false }: { commits: Commit[]; play?: boolean; amber?: boolean }) {
   const ref = useRef<HTMLDivElement>(null)
   const [w, setW] = useState(900)
   const [moved, setMoved] = useState(false)
@@ -57,18 +57,19 @@ export default function Graph({ commits, play = true }: { commits: Commit[]; pla
   const lower: ReactElement[] = []
   const seen2 = new Set<string>()
   commits.forEach((c, i) => {
-    const bad = c.k === 'impossible'
+    const mk = movedKind(c)
+    const bad = mk === 'red' || (amber && mk === 'late')
     const from = { x: colOf(c.a), y: rowOf(c.a) }, to = { x: colOf(allowed(c)), y: rowOf(allowed(c)) }
     const p = moved ? to : from
     const k = (bad ? 'r' : 'o') + p.x + ',' + p.y + (bad ? ',' + i : '')
     if (!bad && seen2.has(k)) return
     seen2.add(k)
     const dx = p.x * cell + 1, dy = top + rowH + gap + p.y * cell + 1
-    lower.push(<rect key={bad ? 'm' + i : k} className={bad ? 'cell-bad' : 'cell-ok'} width={cell - 2} height={cell - 2}
+    lower.push(<rect key={bad ? 'm' + i : k} className={mk === 'red' ? 'cell-bad' : bad ? 'cell-late' : 'cell-ok'} width={cell - 2} height={cell - 2}
       style={{ transform: `translate(${dx}px, ${dy}px)`, transitionDelay: bad ? (Math.min(i, 60) * 12) + 'ms' : '0ms' }} />)
   })
   const land = new Map<string, number>()
-  commits.forEach(c => { if (c.k === 'impossible') { const k = colOf(allowed(c)) + ',' + rowOf(allowed(c)); land.set(k, (land.get(k) || 0) + 1) } })
+  commits.forEach(c => { const mk = movedKind(c); if (mk === 'red' || (amber && mk === 'late')) { const k = colOf(allowed(c)) + ',' + rowOf(allowed(c)); land.set(k, (land.get(k) || 0) + 1) } })
   const callouts = [...land.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([k, cnt]) => { const [x, y] = k.split(',').map(Number); return { x: x * cell + cell / 2, y: top + rowH + gap + y * cell + cell / 2, cnt } })
   return (
     <div ref={ref} className="graph">
@@ -81,10 +82,10 @@ export default function Graph({ commits, play = true }: { commits: Commit[]; pla
         </g>
         {years.map(y => <g key={y.y}><line className="year-tick" x1={y.x} x2={y.x} y1={4} y2={H} /><text className="year-label" x={y.x + 4} y={13}>{y.y}</text></g>)}
         <text className="row-label" x={0} y={top - 8}>WHAT THE DATES SAY</text>
-        <text className="row-label" x={0} y={top + rowH + gap - 8}>WHAT THE CONTENTS ALLOW</text>
+        <text className="row-label" x={0} y={top + rowH + gap - 8}>WHAT THE CLOCKS SAY</text>
         {claimed}
         {lower}
-        {moved && callouts.map((c, i) => <g key={i} className="callout"><circle cx={c.x} cy={c.y} r={cell * 1.6} />
+        {moved && callouts.map((c, i) => <g key={i} className={'callout' + (amber && !commits.some(x => x.k === 'impossible') ? ' amber' : '')}><circle cx={c.x} cy={c.y} r={cell * 1.6} />
           <text x={Math.min(c.x - cell * 2, W - 6)} y={c.y + 4} textAnchor="end">{c.cnt} {c.cnt === 1 ? 'commit' : 'commits'} land here</text></g>)}
       </svg>
     </div>

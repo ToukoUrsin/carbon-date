@@ -1,0 +1,300 @@
+4e11127 | author 2026-10-02T17:01:42-07:00 | commit 2026-10-02T17:01:42-07:00 | update dependencies
+63b9aa8 | author 2026-10-02T16:58:02-07:00 | commit 2026-10-02T16:58:02-07:00 | drop python 3.10 (#538)
+92c867b | author 2026-10-02T16:51:06-07:00 | commit 2026-10-02T16:51:06-07:00 | drop python 3.10
+bc4f311 | author 2026-10-02T16:26:34-07:00 | commit 2026-10-02T16:26:34-07:00 | Merge branch 'stable'
+7e92543 | author 2026-10-02T16:08:50-07:00 | commit 2026-10-02T16:08:50-07:00 | release version 3.0.4 (#537)
+ece2607 | author 2026-10-02T09:44:36-07:00 | commit 2026-10-02T15:42:29-07:00 | release version 3.0.4
+620bc80 | author 2026-10-02T11:06:09-07:00 | commit 2026-10-02T15:42:29-07:00 | split archs
+73c3be1 | author 2026-10-02T09:31:48-07:00 | commit 2026-10-02T09:31:48-07:00 | fix wheel builds (#536)
+d8ae19e | author 2026-10-02T06:43:50-07:00 | commit 2026-10-02T09:28:23-07:00 | fix wheel builds
+ff1eaff | author 2026-10-02T06:41:46-07:00 | commit 2026-10-02T06:41:46-07:00 | Build Android and iOS wheels (#516)
+87e64f9 | author 2026-02-14T22:11:08+01:00 | commit 2026-10-02T06:33:28-07:00 | build Android and iOS wheels
+bc33c55 | author 2026-10-02T06:26:40-07:00 | commit 2026-10-02T06:26:40-07:00 | Build ppc64le wheels (#518)
+0ddd6ea | author 2026-02-16T16:19:04+05:30 | commit 2026-10-02T06:22:22-07:00 | build ppc64le wheels
+3e07758 | author 2026-10-02T06:14:30-07:00 | commit 2026-10-02T06:14:30-07:00 | Build armv7l wheels (#514)
+39b9aae | author 2026-02-09T11:41:20+01:00 | commit 2026-10-02T06:12:52-07:00 | build armv7l wheels
+09ec93a | author 2026-10-01T21:00:15-07:00 | commit 2026-10-01T21:00:15-07:00 | add zizmor to scan workflows (#535)
+d3e833d | author 2026-10-01T20:37:15-07:00 | commit 2026-10-01T20:57:49-07:00 | add zizmor to scan workflows
+e2a7d4b | author 2026-10-01T19:52:47-07:00 | commit 2026-10-01T19:52:47-07:00 | remove updating release (#534)
+546a01f | author 2026-10-01T19:42:50-07:00 | commit 2026-10-01T19:42:50-07:00 | remove updating release
+ff06d77 | author 2026-10-01T14:53:02-07:00 | commit 2026-10-01T14:53:02-07:00 | fix performance regression in striptags (#522)
+df5d581 | author 2026-04-10T11:35:23+02:00 | commit 2026-10-01T09:34:30-07:00 | improve performance of `striptags`
+b74f397 | author 2026-10-01T06:56:32-07:00 | commit 2026-10-01T06:56:32-07:00 | mention 3.15
+d07eea1 | author 2026-10-01T06:55:30-07:00 | commit 2026-10-01T06:55:30-07:00 | test Python 3.15
+f02a96e | author 2026-10-01T06:49:08-07:00 | commit 2026-10-01T06:49:08-07:00 | update dependencies
+c392c4e | author 2026-10-01T06:47:28-07:00 | commit 2026-10-01T06:47:28-07:00 | start version 3.0.4
+b2e4d9c | author 2025-09-27T11:45:34-07:00 | commit 2025-09-27T11:45:34-07:00 | Merge branch 'stable'
+adf9f3d | author 2025-09-27T11:38:34-07:00 | commit 2025-09-27T11:38:34-07:00 | release version 3.0.3 (#508)
+297fc8e | author 2025-09-27T11:08:12-07:00 | commit 2025-09-27T11:08:12-07:00 | release version 3.0.3
+7e4e6ce | author 2025-09-27T19:39:00+02:00 | commit 2025-09-27T10:39:00-07:00 | Free-threading: run with pytest-run-paralell (#507)
+6100b9c | author 2025-09-26T15:25:49-07:00 | commit 2025-09-26T15:25:49-07:00 | enable riscv64 wheels (#506)
+c9d5ecf | author 2025-09-25T12:36:30-07:00 | commit 2025-09-26T15:19:15-07:00 | enable riscv64 wheels
+2f9b337 | author 2025-09-25T09:10:51-07:00 | commit 2025-09-25T09:10:51-07:00 | tox for 3.14
+78d951a | author 2025-09-25T08:54:33-07:00 | commit 2025-09-25T08:54:33-07:00 | update dev dependencies
+bb6744e | author 2025-09-25T08:49:22-07:00 | commit 2025-09-25T08:49:22-07:00 | add entry
+65c4134 | author 2025-09-25T08:45:40-07:00 | commit 2025-09-25T08:45:40-07:00 | upgrade cibuildwheel, add `cp314` wheels and test on CPython 3.14 (#504)
+3a9bd88 | author 2025-08-04T17:16:17+02:00 | commit 2025-09-25T08:41:49-07:00 | add cp314 wheels
+1251593 | author 2025-06-14T13:32:48-07:00 | commit 2025-06-14T13:32:48-07:00 | Merge branch 'stable'
+aafe44d | author 2025-06-14T13:10:28-07:00 | commit 2025-06-14T13:10:28-07:00 | remove slsa provenance (#501)
+ee3efa9 | author 2025-06-14T13:08:42-07:00 | commit 2025-06-14T13:08:42-07:00 | remove slsa provenance
+d70c89a | author 2025-06-12T14:01:41-07:00 | commit 2025-06-12T14:01:41-07:00 | Merge branch 'stable'
+ff87c09 | author 2025-06-12T14:01:11-07:00 | commit 2025-06-12T14:01:11-07:00 | svg logo
+be09b1c | author 2025-06-11T11:32:26-07:00 | commit 2025-06-11T11:32:26-07:00 | Merge branch 'stable'
+ca3638d | author 2025-06-11T11:32:17-07:00 | commit 2025-06-11T11:32:17-07:00 | svg logo
+0494f0d | author 2025-06-11T11:19:12-07:00 | commit 2025-06-11T11:19:12-07:00 | Merge branch 'stable'
+a35d0f2 | author 2025-06-11T11:18:49-07:00 | commit 2025-06-11T11:18:49-07:00 | svg logo (#500)
+9e2dac4 | author 2025-06-11T11:17:32-07:00 | commit 2025-06-11T11:17:32-07:00 | svg logo
+dfa5816 | author 2025-05-28T21:06:03-07:00 | commit 2025-05-28T21:06:03-07:00 | remove previously deprecated code (#499)
+82cabf9 | author 2025-05-28T21:03:43-07:00 | commit 2025-05-28T21:03:43-07:00 | remove previously deprecated code
+0c422e1 | author 2025-05-28T21:02:31-07:00 | commit 2025-05-28T21:02:31-07:00 | drop end of life python versions (#498)
+3f3b67b | author 2025-05-28T21:00:26-07:00 | commit 2025-05-28T21:00:26-07:00 | drop end of life python versions
+4270353 | author 2025-05-28T20:57:18-07:00 | commit 2025-05-28T20:57:18-07:00 | Merge branch 'stable'
+5abca29 | author 2025-05-28T20:56:28-07:00 | commit 2025-05-28T20:56:28-07:00 | update CHANGES.rst
+e96a84f | author 2025-05-28T20:54:13-07:00 | commit 2025-05-28T20:54:13-07:00 | Adopt multi-phase initialisation (PEP 489) (#495)
+643a70a | author 2025-05-26T19:24:08+01:00 | commit 2025-05-28T20:51:37-07:00 | Adopt multi-phase init (PEP 489)
+dec39fe | author 2025-05-28T19:43:56-07:00 | commit 2025-05-28T19:43:56-07:00 | change to DeprecationWarning (#497)
+1b54b64 | author 2025-05-28T19:41:35-07:00 | commit 2025-05-28T19:41:35-07:00 | change to DeprecationWarning
+a743120 | author 2025-05-28T19:34:54-07:00 | commit 2025-05-28T19:34:54-07:00 | Enable Windows arm64 build (#486)
+4013ab0 | author 2025-03-17T12:28:51-07:00 | commit 2025-05-28T19:21:50-07:00 | add arm64 build
+55ce4f1 | author 2025-05-28T19:18:31-07:00 | commit 2025-05-28T19:18:31-07:00 | start version 3.0.3
+de44041 | author 2025-05-28T19:13:04-07:00 | commit 2025-05-28T19:13:04-07:00 | update uv.lock
+738306b | author 2025-05-28T19:10:40-07:00 | commit 2025-05-28T19:10:40-07:00 | Merge branch 'stable'
+730482d | author 2025-05-28T19:10:05-07:00 | commit 2025-05-28T19:10:05-07:00 | use uv (#496)
+f38ca06 | author 2025-05-28T18:49:20-07:00 | commit 2025-05-28T18:49:20-07:00 | use uv
+5f29807 | author 2025-01-14T13:45:28-08:00 | commit 2025-01-14T13:45:28-08:00 | use global contributing guide (#484)
+b9c2dba | author 2025-01-14T13:43:59-08:00 | commit 2025-01-14T13:43:59-08:00 | use global contributing guide
+620c06c | author 2024-10-24T14:44:14-07:00 | commit 2024-10-24T14:44:14-07:00 | Revert "delete CONTRIBUTING.rst"
+f651195 | author 2024-10-24T12:50:33-07:00 | commit 2024-10-24T12:50:33-07:00 | Merge branch 'stable'
+0f471f1 | author 2024-10-24T12:50:15-07:00 | commit 2024-10-24T12:50:15-07:00 | update test workflow trigger
+edf67f4 | author 2024-10-24T12:05:10-07:00 | commit 2024-10-24T12:05:10-07:00 | Merge branch 'stable'
+dc0938a | author 2024-10-24T12:04:03-07:00 | commit 2024-10-24T12:04:03-07:00 | update dev dependencies
+1504492 | author 2024-10-24T11:58:13-07:00 | commit 2024-10-24T11:58:13-07:00 | update dev dependencies
+b97dda5 | author 2024-10-23T18:04:38-07:00 | commit 2024-10-23T18:04:38-07:00 | delete CONTRIBUTING.rst
+34db900 | author 2024-10-18T08:25:00-07:00 | commit 2024-10-18T08:25:00-07:00 | start version 3.1.0
+f030667 | author 2024-10-18T08:23:21-07:00 | commit 2024-10-18T08:23:21-07:00 | release version 3.0.2 (#479)
+28ace20 | author 2024-10-18T08:02:00-07:00 | commit 2024-10-18T08:02:00-07:00 | release version 3.0.2
+6b51fd8 | author 2024-10-16T17:26:45-07:00 | commit 2024-10-16T17:26:45-07:00 | build requires at least setuptools 70.1 (#478)
+99dda9f | author 2024-10-16T17:23:11-07:00 | commit 2024-10-16T17:23:11-07:00 | build requires at least setuptools 70.1
+3d8fd8c | author 2024-10-16T17:20:27-07:00 | commit 2024-10-16T17:20:27-07:00 | fix version
+1933c4b | author 2024-10-16T17:19:45-07:00 | commit 2024-10-16T17:19:54-07:00 | fix version
+e85aff4 | author 2024-10-16T17:18:01-07:00 | commit 2024-10-16T17:18:01-07:00 | relax speedups str check (#477)
+8cb1691 | author 2024-10-16T17:07:09-07:00 | commit 2024-10-16T17:07:09-07:00 | relax speedups str check
+4dafb7c | author 2024-10-16T14:10:17-07:00 | commit 2024-10-16T14:10:17-07:00 | start version 3.1.0
+9c44ecf | author 2024-10-16T14:07:04-07:00 | commit 2024-10-16T14:07:04-07:00 | update docs build
+275c769 | author 2024-10-16T14:04:54-07:00 | commit 2024-10-16T14:04:54-07:00 | Merge branch '2.1.x' into 3.0.x
+d762f0d | author 2024-10-16T13:55:00-07:00 | commit 2024-10-16T13:55:00-07:00 | update docs build
+97725d1 | author 2024-10-16T13:50:19-07:00 | commit 2024-10-16T13:50:19-07:00 | Merge tag '2.0.x' into 2.1.x
+7ee787e | author 2024-10-16T13:43:30-07:00 | commit 2024-10-16T13:43:30-07:00 | update docs build
+f197e44 | author 2024-10-16T13:12:16-07:00 | commit 2024-10-16T13:12:16-07:00 | Merge tag '1.1.x' into HEAD
+dcfdffa | author 2024-10-16T12:50:52-07:00 | commit 2024-10-16T12:50:52-07:00 | update docs build
+7b72ed9 | author 2024-10-16T12:10:38-07:00 | commit 2024-10-16T12:10:38-07:00 | update docs build
+719576e | author 2024-10-08T10:01:58-07:00 | commit 2024-10-08T10:01:58-07:00 | release version 3.0.1 (#470)
+ef0b95e | author 2024-10-08T09:24:51-07:00 | commit 2024-10-08T09:24:51-07:00 | release version 3.0.1
+54bb00b | author 2024-10-08T09:23:21-07:00 | commit 2024-10-08T09:23:21-07:00 | fix exact str check (#469)
+7add29c | author 2024-10-08T09:16:25-07:00 | commit 2024-10-08T09:16:25-07:00 | fix exact str check
+b529164 | author 2024-10-08T09:08:18-07:00 | commit 2024-10-08T09:08:18-07:00 | cast to PyUnicodeObject (#468)
+cf4fc43 | author 2024-10-08T09:04:25-07:00 | commit 2024-10-08T09:04:25-07:00 | cast to PyUnicodeObject
+2c60930 | author 2024-10-08T09:00:39-07:00 | commit 2024-10-08T09:00:39-07:00 | start version 3.0.1
+85813f1 | author 2024-10-07T14:09:54-07:00 | commit 2024-10-07T14:09:54-07:00 | release version 3.0.0 (#465)
+7643710 | author 2024-10-07T13:32:03-07:00 | commit 2024-10-07T13:32:03-07:00 | release version 3.0.0
+44a54cd | author 2024-10-07T13:15:56-07:00 | commit 2024-10-07T13:15:56-07:00 | Build Python 3.13 wheels (#461)
+0a00cfe | author 2024-10-07T09:28:40-07:00 | commit 2024-10-07T09:28:40-07:00 | style changes
+b6ff4ad | author 2024-10-07T09:19:38-07:00 | commit 2024-10-07T09:19:38-07:00 | update CHANGES.rst
+9f8bcee | author 2024-10-06T11:51:31-07:00 | commit 2024-10-06T11:51:31-07:00 | Merge branch 'main' into cp313
+402311d | author 2024-10-06T11:49:42-07:00 | commit 2024-10-06T11:49:42-07:00 | update dev dependencies
+f56c105 | author 2024-10-06T11:48:39-07:00 | commit 2024-10-06T11:48:39-07:00 | drop support for python 3.8 (#464)
+9372f38 | author 2024-10-06T11:26:46-07:00 | commit 2024-10-06T11:46:46-07:00 | drop support for python 3.8
+27a2e43 | author 2024-10-02T23:02:38-06:00 | commit 2024-10-02T23:04:27-06:00 | Use `sys._is_gil_enabled()`
+cefaed9 | author 2024-09-27T17:57:22-06:00 | commit 2024-09-27T17:57:22-06:00 | Report Py_GIL_DISABLED config in pytest output
+9891736 | author 2024-09-27T17:56:56-06:00 | commit 2024-09-27T17:56:56-06:00 | Declare free-threaded support
+5408006 | author 2024-09-27T00:02:07-06:00 | commit 2024-09-27T00:16:19-06:00 | Test with free-threaded Python 3.13
+179cb77 | author 2024-09-26T23:58:43-06:00 | commit 2024-09-26T23:58:43-06:00 | Bump cibuildwheel to 2.21.1
+43f7d11 | author 2024-08-18T11:22:39-06:00 | commit 2024-09-26T23:56:27-06:00 | Build Python 3.13 wheels (non free-threaded)
+b43c029 | author 2024-09-01T09:04:13-07:00 | commit 2024-09-01T09:04:13-07:00 | set up pre-commit lite workflow
+9016905 | author 2024-09-01T08:48:02-07:00 | commit 2024-09-01T08:48:02-07:00 | set up pre-commit lite workflow
+235cd06 | author 2024-09-01T08:32:26-07:00 | commit 2024-09-01T08:32:26-07:00 | set up pre-commit lite workflow
+1b864c2 | author 2024-08-23T18:11:27-07:00 | commit 2024-08-23T18:11:27-07:00 | remove pre-commit.ci update
+645d5fb | author 2024-08-23T17:52:54-07:00 | commit 2024-08-23T17:52:54-07:00 | remove unused config
+f879402 | author 2024-08-23T17:52:34-07:00 | commit 2024-08-23T17:52:34-07:00 | update dev dependencies
+23c90b4 | author 2024-08-23T17:40:58-07:00 | commit 2024-08-23T17:40:58-07:00 | add gha-update, remove dependabot
+d2cb9c1 | author 2024-08-06T08:30:52-07:00 | commit 2024-08-06T08:30:52-07:00 | [pre-commit.ci] pre-commit autoupdate (#459)
+27a93d8 | author 2024-08-05T23:09:24+00:00 | commit 2024-08-05T23:09:24+00:00 | [pre-commit.ci] pre-commit autoupdate
+34c57f8 | author 2024-08-03T07:29:51-07:00 | commit 2024-08-03T07:29:51-07:00 | Bump the python-requirements group in /requirements with 5 updates (#458)
+a541d65 | author 2024-08-03T07:28:33-07:00 | commit 2024-08-03T07:28:33-07:00 | Bump the github-actions group with 5 updates (#457)
+6778944 | author 2024-08-01T12:56:17+00:00 | commit 2024-08-01T12:56:17+00:00 | Bump the python-requirements group in /requirements with 5 updates
+2e61567 | author 2024-08-01T12:02:38+00:00 | commit 2024-08-01T12:02:38+00:00 | Bump the github-actions group with 5 updates
+2390dd2 | author 2024-07-02T04:17:09-07:00 | commit 2024-07-02T04:17:09-07:00 | [pre-commit.ci] pre-commit autoupdate (#455)
+1f62a75 | author 2024-07-02T00:15:39+00:00 | commit 2024-07-02T00:15:39+00:00 | [pre-commit.ci] pre-commit autoupdate
+4930dfd | author 2024-07-01T16:22:20-07:00 | commit 2024-07-01T16:22:20-07:00 | Bump the github-actions group with 3 updates (#452)
+34b2696 | author 2024-07-01T16:21:53-07:00 | commit 2024-07-01T16:21:53-07:00 | Bump the python-requirements group in /requirements with 4 updates (#453)
+1cb82f7 | author 2024-07-01T12:52:52+00:00 | commit 2024-07-01T12:52:52+00:00 | Bump the python-requirements group in /requirements with 4 updates
+c01b08b | author 2024-07-01T12:44:23+00:00 | commit 2024-07-01T12:44:23+00:00 | Bump the github-actions group with 3 updates
+d120573 | author 2024-06-03T15:14:27-07:00 | commit 2024-06-03T15:14:27-07:00 | [pre-commit.ci] pre-commit autoupdate (#450)
+c221c1a | author 2024-06-03T22:10:28+00:00 | commit 2024-06-03T22:10:28+00:00 | [pre-commit.ci] pre-commit autoupdate
+0cf8634 | author 2024-06-01T06:04:58-07:00 | commit 2024-06-01T06:04:58-07:00 | Bump the python-requirements group in /requirements with 3 updates (#449)
+b22faa3 | author 2024-06-01T06:04:14-07:00 | commit 2024-06-01T06:04:14-07:00 | Bump the github-actions group with 2 updates (#448)
+880f076 | author 2024-06-01T12:20:11+00:00 | commit 2024-06-01T12:20:11+00:00 | Bump the python-requirements group in /requirements with 3 updates
+9a588b2 | author 2024-06-01T12:04:50+00:00 | commit 2024-06-01T12:04:50+00:00 | Bump the github-actions group with 2 updates
+53d7cb7 | author 2024-05-11T13:17:04-07:00 | commit 2024-05-11T13:17:04-07:00 | test with python 3.13 (#446)
+ceccb11 | author 2024-05-11T13:13:14-07:00 | commit 2024-05-11T13:14:34-07:00 | adjust leak test for jit
+a46facc | author 2024-05-11T10:39:24-07:00 | commit 2024-05-11T10:39:24-07:00 | test with python 3.13
+52d35f5 | author 2024-05-06T15:29:22-07:00 | commit 2024-05-06T15:29:22-07:00 | [pre-commit.ci] pre-commit autoupdate (#444)
+6d81204 | author 2024-05-06T22:05:42+00:00 | commit 2024-05-06T22:05:42+00:00 | [pre-commit.ci] pre-commit autoupdate
+ff0475e | author 2024-05-01T05:58:45-07:00 | commit 2024-05-01T05:58:45-07:00 | Bump the github-actions group with 2 updates (#443)
+c6b7897 | author 2024-05-01T05:58:32-07:00 | commit 2024-05-01T05:58:32-07:00 | Bump the python-requirements group in /requirements with 5 updates (#442)
+b59f83c | author 2024-05-01T12:27:45+00:00 | commit 2024-05-01T12:27:45+00:00 | Bump the github-actions group with 2 updates
+61a3adc | author 2024-05-01T12:04:14+00:00 | commit 2024-05-01T12:04:14+00:00 | Bump the python-requirements group in /requirements with 5 updates
+f490507 | author 2024-04-23T17:04:51-07:00 | commit 2024-04-23T17:36:32-07:00 | update for upload/download-artifact v4
+2d34515 | author 2024-04-23T16:45:44-07:00 | commit 2024-04-23T16:45:44-07:00 | Bump the github-actions group across 1 directory with 3 updates (#441)
+628223a | author 2024-04-23T23:43:25+00:00 | commit 2024-04-23T23:43:25+00:00 | Bump the github-actions group across 1 directory with 3 updates
+ce9aa68 | author 2024-04-23T16:38:03-07:00 | commit 2024-04-23T16:38:03-07:00 | unignore upload/download-artifact
+044f903 | author 2024-04-19T14:51:24-07:00 | commit 2024-04-19T14:51:24-07:00 | use __class__ instead of type()
+0a9df38 | author 2024-04-19T13:58:50-07:00 | commit 2024-04-19T13:58:50-07:00 | simplify speedups implementation (#437)
+dcb170b | author 2024-04-19T13:30:17-07:00 | commit 2024-04-19T13:45:58-07:00 | simplify speedups implementation
+9941bf2 | author 2024-04-19T11:33:29-07:00 | commit 2024-04-19T11:33:29-07:00 | Skip costly attribute check for unicode strings (#434)
+5311881 | author 2024-04-19T14:02:06+10:00 | commit 2024-04-19T11:26:55-07:00 | shortcut attribute check for strings
+c91b0b3 | author 2024-04-19T11:21:22-07:00 | commit 2024-04-19T11:21:22-07:00 | Bump the github-actions group with 2 updates (#436)
+a6582e0 | author 2024-04-19T18:19:39+00:00 | commit 2024-04-19T18:19:39+00:00 | Bump the github-actions group with 2 updates
+0b37e78 | author 2024-04-19T11:18:56-07:00 | commit 2024-04-19T11:18:56-07:00 | update project files (#435)
+80aff03 | author 2024-04-19T11:11:38-07:00 | commit 2024-04-19T11:14:30-07:00 | update project files
+31d9b66 | author 2024-04-17T08:04:14-07:00 | commit 2024-04-17T08:04:14-07:00 | update bench script
+8902171 | author 2024-03-12T12:57:47-07:00 | commit 2024-03-12T12:57:47-07:00 | Fix error in __version__ (#428)
+c33d98c | author 2024-03-12T20:29:56+01:00 | commit 2024-03-12T20:29:56+01:00 | Fix error in __version__
+cee5da7 | author 2024-02-02T08:59:18-08:00 | commit 2024-02-02T08:59:18-08:00 | build docs in place, use dirhtml
+328e09a | author 2024-02-02T08:53:26-08:00 | commit 2024-02-02T08:53:26-08:00 | fix license metadata
+2e4c5d7 | author 2024-02-02T08:50:50-08:00 | commit 2024-02-02T08:50:50-08:00 | update rtd env
+b3b0f02 | author 2024-02-02T08:50:05-08:00 | commit 2024-02-02T08:50:05-08:00 | use ruff for linting and formatting (#425)
+8169529 | author 2024-02-02T08:47:08-08:00 | commit 2024-02-02T08:47:08-08:00 | use ruff lint and format
+24b19bf | author 2024-02-02T08:42:59-08:00 | commit 2024-02-02T08:42:59-08:00 | update .gitignore
+872a117 | author 2024-02-02T08:38:06-08:00 | commit 2024-02-02T08:38:06-08:00 | Merge remote-tracking branch 'origin/2.1.x'
+056633e | author 2024-02-02T08:31:42-08:00 | commit 2024-02-02T08:31:42-08:00 | release version 2.1.5 (#424)
+fbba4ac | author 2024-02-02T07:47:58-08:00 | commit 2024-02-02T07:59:01-08:00 | release version 2.1.5
+c5fa23b | author 2024-02-02T07:58:46-08:00 | commit 2024-02-02T07:58:46-08:00 | update publish actions
+60a6512 | author 2024-02-02T07:45:31-08:00 | commit 2024-02-02T07:45:31-08:00 | striptags collapses spaces correctly (#418)
+d7800a8 | author 2024-02-02T07:40:58-08:00 | commit 2024-02-02T07:40:58-08:00 | Bump the github-actions group with 1 update (#423)
+0b6bee0 | author 2024-01-24T16:53:37-08:00 | commit 2024-02-02T07:39:42-08:00 | collapse spaces after stripping tags
+73e6a48 | author 2024-02-02T07:31:03-08:00 | commit 2024-02-02T07:31:03-08:00 | start version 2.1.5
+a0fe866 | author 2024-02-02T15:30:26+00:00 | commit 2024-02-02T15:30:26+00:00 | Bump the github-actions group with 1 update
+acad7fd | author 2024-02-02T07:29:25-08:00 | commit 2024-02-02T07:29:36-08:00 | update dev dependencies
+4542bc8 | author 2024-02-02T07:28:27-08:00 | commit 2024-02-02T07:28:27-08:00 | update ci python matrix
+e97d884 | author 2024-02-02T07:27:47-08:00 | commit 2024-02-02T07:27:47-08:00 | Merge remote-tracking branch 'origin/2.1.x'
+3cd9432 | author 2024-02-02T07:17:26-08:00 | commit 2024-02-02T07:17:26-08:00 | Bump the github-actions group with 3 updates (#422)
+2ee6411 | author 2024-02-02T15:13:16+00:00 | commit 2024-02-02T15:13:16+00:00 | Bump the github-actions group with 3 updates
+d704bf4 | author 2024-02-02T07:08:52-08:00 | commit 2024-02-02T07:08:52-08:00 | use pip-compile, dependabot updates (#419)
+1f82932 | author 2024-01-29T10:55:11-08:00 | commit 2024-02-02T07:05:56-08:00 | use pip-compile, dependabot updates
+2910214 | author 2024-01-19T15:29:32-08:00 | commit 2024-01-19T15:29:32-08:00 | fix grouped update config
+c404956 | author 2024-01-19T15:28:48-08:00 | commit 2024-01-19T15:28:48-08:00 | update actions versions
+9639a12 | author 2024-01-19T15:20:24-08:00 | commit 2024-01-19T15:21:37-08:00 | update version and description
+9d3f39c | author 2024-01-19T15:14:13-08:00 | commit 2024-01-19T15:14:13-08:00 | remove dynamic version
+c2d850e | author 2024-01-19T15:09:00-08:00 | commit 2024-01-19T15:09:00-08:00 | update dev dependencies
+e1b2934 | author 2024-01-19T14:57:57-08:00 | commit 2024-01-19T14:57:57-08:00 | simplify using assignment expressions
+084c62a | author 2024-01-19T14:55:58-08:00 | commit 2024-01-19T14:55:58-08:00 | Merge branch '2.1.x'
+25a640f | author 2024-01-19T14:50:49-08:00 | commit 2024-01-19T14:50:49-08:00 | release version 2.1.4 (#414)
+b7cd652 | author 2024-01-19T13:51:38-08:00 | commit 2024-01-19T14:22:44-08:00 | release version 2.1.4
+3bead8e | author 2024-01-19T14:22:04-08:00 | commit 2024-01-19T14:22:04-08:00 | update cibuildwheel for 3.12 wheels
+a24df39 | author 2024-01-19T13:39:29-08:00 | commit 2024-01-19T13:39:29-08:00 | improve striptags performance (#413)
+750e22b | author 2024-01-19T13:32:51-08:00 | commit 2024-01-19T13:32:51-08:00 | improve striptags performance
+4c397ef | author 2024-01-19T12:59:05-08:00 | commit 2024-01-19T12:59:05-08:00 | start version 2.1.4
+c7a412f | author 2023-12-04T14:26:47-08:00 | commit 2023-12-04T14:26:47-08:00 | [pre-commit.ci] pre-commit autoupdate (#408)
+fec2600 | author 2023-12-04T20:29:49+00:00 | commit 2023-12-04T20:29:49+00:00 | [pre-commit.ci] pre-commit autoupdate
+4afaf1a | author 2023-09-15T12:53:12-07:00 | commit 2023-09-15T12:53:12-07:00 | deprecate `__version__` attribute (#402)
+8d9c720 | author 2023-09-15T12:44:16-07:00 | commit 2023-09-15T12:44:16-07:00 | next version is 3.0.0
+965067f | author 2023-09-15T12:43:48-07:00 | commit 2023-09-15T12:43:48-07:00 | deprecate __version__ attribute
+562e82e | author 2023-09-15T09:38:39-07:00 | commit 2023-09-15T09:38:39-07:00 | use super
+ef4a839 | author 2023-09-15T09:27:53-07:00 | commit 2023-09-15T09:27:53-07:00 | some str methods no longer escape their argument
+6e353f9 | author 2023-09-15T07:47:48-07:00 | commit 2023-09-15T07:47:48-07:00 | update signatures and annotations (#400)
+53d3f45 | author 2023-09-15T07:09:59-07:00 | commit 2023-09-15T07:12:57-07:00 | check types with pyright
+c4be0f0 | author 2023-09-15T07:09:28-07:00 | commit 2023-09-15T07:12:57-07:00 | use positional-only arguments
+8f5de90 | author 2023-09-14T09:28:27-07:00 | commit 2023-09-14T09:29:16-07:00 | implement str methods directly
+a4f3da9 | author 2023-09-07T11:02:03-07:00 | commit 2023-09-07T11:03:04-07:00 | type check tests
+5594ecc | author 2023-09-07T10:40:36-07:00 | commit 2023-09-07T10:40:36-07:00 | use deferred evaluation of annotations
+02c4953 | author 2023-09-07T10:24:02-07:00 | commit 2023-09-07T10:24:02-07:00 | import from setuptools instead of distutils (#399)
+1f6697f | author 2023-09-07T10:17:17-07:00 | commit 2023-09-07T10:17:17-07:00 | import from setuptools instead of distutils
+be37450 | author 2023-09-07T10:10:48-07:00 | commit 2023-09-07T10:10:48-07:00 | update dependencies (#398)
+d353465 | author 2023-09-07T10:07:19-07:00 | commit 2023-09-07T10:07:19-07:00 | simplify python prerelease test env
+d3ff2fb | author 2023-09-07T10:00:00-07:00 | commit 2023-09-07T10:00:00-07:00 | update dev requirements
+a7f70d8 | author 2023-09-07T09:59:53-07:00 | commit 2023-09-07T09:59:53-07:00 | update pre-commit hook dependencies
+27a4077 | author 2023-09-07T09:59:37-07:00 | commit 2023-09-07T09:59:37-07:00 | pre-commit autoupdate targets main
+5c4a0cb | author 2023-09-07T09:44:09-07:00 | commit 2023-09-07T09:44:09-07:00 | group all dependabot updates
+b20b2e4 | author 2023-09-07T09:43:09-07:00 | commit 2023-09-07T09:43:09-07:00 | drop support for Python 3.7 (#397)
+0fdbb62 | author 2023-09-07T09:38:01-07:00 | commit 2023-09-07T09:38:01-07:00 | drop support for Python 3.7
+202274a | author 2023-09-07T09:13:25-07:00 | commit 2023-09-07T09:13:25-07:00 | start version 2.2.0
+83613b5 | author 2023-09-07T08:26:39-07:00 | commit 2023-09-07T08:26:39-07:00 | Merge branch '2.1.x'
+51783c8 | author 2023-09-06T09:03:08-07:00 | commit 2023-09-06T09:03:08-07:00 | Bump actions/checkout from 3.5.3 to 3.6.0 (#396)
+6f13ad5 | author 2023-09-06T09:02:59-07:00 | commit 2023-09-06T09:02:59-07:00 | Bump joerick/cibuildwheel from 2.14.1 to 2.15.0 (#395)
+cf70ba2 | author 2023-09-06T09:02:36-07:00 | commit 2023-09-06T09:02:36-07:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0 (#394)
+79ed785 | author 2023-09-06T09:02:26-07:00 | commit 2023-09-06T09:02:26-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10 (#393)
+821361a | author 2023-09-01T16:48:56+00:00 | commit 2023-09-01T16:48:56+00:00 | Bump actions/checkout from 3.5.3 to 3.6.0
+737ddc9 | author 2023-09-01T16:48:50+00:00 | commit 2023-09-01T16:48:50+00:00 | Bump joerick/cibuildwheel from 2.14.1 to 2.15.0
+6c622b6 | author 2023-09-01T16:48:42+00:00 | commit 2023-09-01T16:48:42+00:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0
+ac2243b | author 2023-09-01T16:48:36+00:00 | commit 2023-09-01T16:48:36+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10
+f962a73 | author 2023-08-01T09:51:15-07:00 | commit 2023-08-01T09:51:15-07:00 | Bump joerick/cibuildwheel from 2.13.1 to 2.14.1 (#388)
+e66a2b9 | author 2023-08-01T09:51:06-07:00 | commit 2023-08-01T09:51:06-07:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0 (#389)
+4178b5f | author 2023-08-01T09:51:00-07:00 | commit 2023-08-01T09:51:00-07:00 | Bump actions/setup-python from 4.6.1 to 4.7.0 (#390)
+7eb3fa9 | author 2023-08-01T09:50:49-07:00 | commit 2023-08-01T09:50:49-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8 (#391)
+daa4b85 | author 2023-08-01T16:37:39+00:00 | commit 2023-08-01T16:37:39+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8
+a4d2bbe | author 2023-08-01T16:37:35+00:00 | commit 2023-08-01T16:37:35+00:00 | Bump actions/setup-python from 4.6.1 to 4.7.0
+ea36838 | author 2023-08-01T16:37:30+00:00 | commit 2023-08-01T16:37:30+00:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0
+87934f9 | author 2023-08-01T16:37:27+00:00 | commit 2023-08-01T16:37:27+00:00 | Bump joerick/cibuildwheel from 2.13.1 to 2.14.1
+bc0cb5c | author 2023-08-01T07:39:37-07:00 | commit 2023-08-01T07:39:37-07:00 | [pre-commit.ci] pre-commit autoupdate (#387)
+35ab8a0 | author 2023-08-01T08:46:28+00:00 | commit 2023-08-01T08:46:28+00:00 | [pre-commit.ci] pre-commit autoupdate
+f5a40c7 | author 2023-07-04T06:18:27-07:00 | commit 2023-07-04T06:18:27-07:00 | [pre-commit.ci] pre-commit autoupdate (#386)
+8dd8dac | author 2023-07-04T06:36:48+00:00 | commit 2023-07-04T06:36:48+00:00 | [pre-commit.ci] pre-commit autoupdate
+3a048ed | author 2023-07-01T09:22:58-07:00 | commit 2023-07-01T09:22:58-07:00 | Bump actions/checkout from 3.5.2 to 3.5.3 (#385)
+bf813c2 | author 2023-07-01T09:22:50-07:00 | commit 2023-07-01T09:22:50-07:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1 (#384)
+5f70e0c | author 2023-07-01T09:22:43-07:00 | commit 2023-07-01T09:22:43-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7 (#383)
+bd30753 | author 2023-07-01T09:22:35-07:00 | commit 2023-07-01T09:22:35-07:00 | Bump joerick/cibuildwheel from 2.13.0 to 2.13.1 (#382)
+609c1ee | author 2023-07-01T09:22:21-07:00 | commit 2023-07-01T09:22:21-07:00 | Bump docker/setup-qemu-action from 2.1.0 to 2.2.0 (#381)
+eef6460 | author 2023-07-01T16:15:05+00:00 | commit 2023-07-01T16:15:05+00:00 | Bump actions/checkout from 3.5.2 to 3.5.3
+5f2a321 | author 2023-07-01T16:15:03+00:00 | commit 2023-07-01T16:15:03+00:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1
+93e68ce | author 2023-07-01T16:15:00+00:00 | commit 2023-07-01T16:15:00+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7
+e61bc01 | author 2023-07-01T16:14:57+00:00 | commit 2023-07-01T16:14:57+00:00 | Bump joerick/cibuildwheel from 2.13.0 to 2.13.1
+94586ad | author 2023-07-01T16:14:52+00:00 | commit 2023-07-01T16:14:52+00:00 | Bump docker/setup-qemu-action from 2.1.0 to 2.2.0
+fc74d27 | author 2023-06-27T08:36:17-07:00 | commit 2023-06-27T08:36:17-07:00 | Merge branch '2.1.x'
+e2fd390 | author 2023-06-27T08:35:49-07:00 | commit 2023-06-27T08:35:49-07:00 | update dependencies
+5b90004 | author 2023-06-07T13:36:39-07:00 | commit 2023-06-07T13:36:39-07:00 | Merge branch '2.1.x'
+5c9d0f4 | author 2023-06-06T09:22:09-07:00 | commit 2023-06-06T09:22:09-07:00 | [pre-commit.ci] pre-commit autoupdate (#380)
+ee27c4a | author 2023-06-06T04:21:49+00:00 | commit 2023-06-06T04:21:49+00:00 | [pre-commit.ci] pre-commit autoupdate
+58a1871 | author 2023-06-02T14:45:09-07:00 | commit 2023-06-02T14:45:09-07:00 | release version 2.1.3 (#378)
+496112e | author 2023-06-02T13:16:08-07:00 | commit 2023-06-02T14:10:18-07:00 | release version 2.1.3
+cc134bb | author 2023-06-02T14:09:21-07:00 | commit 2023-06-02T14:09:21-07:00 | use `Self` for return type annotation (#379)
+1e49fd5 | author 2023-06-02T14:01:17-07:00 | commit 2023-06-02T14:01:40-07:00 | use Self for return type annotation
+a95af9f | author 2023-06-02T13:37:50-07:00 | commit 2023-06-02T13:37:50-07:00 | Merge branch '2.1.x'
+5efbdb4 | author 2023-06-02T13:36:31-07:00 | commit 2023-06-02T13:36:38-07:00 | use trusted publisher config
+f3c78b1 | author 2023-06-02T11:05:31-07:00 | commit 2023-06-02T11:05:31-07:00 | implement missing `str` methods (#377)
+c438e4d | author 2023-06-02T08:21:45-07:00 | commit 2023-06-02T08:21:45-07:00 | implement more str methods
+391aa07 | author 2023-06-02T08:09:41-07:00 | commit 2023-06-02T08:09:41-07:00 | implement `format_map`
+60e7eb9 | author 2023-06-02T07:52:31-07:00 | commit 2023-06-02T07:52:31-07:00 | improve typing for `_simple_escaping_wrapper` (#376)
+04d7d4d | author 2023-04-12T12:07:46+02:00 | commit 2023-06-02T07:43:00-07:00 | improve typing for `_simple_escaping_wrapper`
+910ffff | author 2023-06-02T07:27:50-07:00 | commit 2023-06-02T07:27:50-07:00 | start version 2.1.3
+9ee5d52 | author 2023-06-01T14:15:05-07:00 | commit 2023-06-01T14:15:05-07:00 | Merge branch '2.1.x'
+c2b916e | author 2023-06-01T14:13:55-07:00 | commit 2023-06-01T14:13:55-07:00 | update dependencies
+a1c824d | author 2023-06-01T13:41:19-07:00 | commit 2023-06-01T13:41:19-07:00 | remove unused links
+ab5c104 | author 2023-06-01T13:40:33-07:00 | commit 2023-06-01T13:40:33-07:00 | update metadata
+dfd4daf | author 2023-06-01T11:49:45-07:00 | commit 2023-06-01T11:49:45-07:00 | Bump joerick/cibuildwheel from 2.12.3 to 2.13.0 (#374)
+20a5e22 | author 2023-06-01T11:49:19-07:00 | commit 2023-06-01T11:49:19-07:00 | Bump actions/setup-python from 4.6.0 to 4.6.1 (#372)
+c1a9853 | author 2023-06-01T11:47:55-07:00 | commit 2023-06-01T11:47:55-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.5 to 1.8.6 (#375)
+5ecf9dd | author 2023-06-01T11:46:52-07:00 | commit 2023-06-01T11:46:52-07:00 | Bump slsa-framework/slsa-github-generator from 1.5.0 to 1.6.0 (#373)
+ad25c57 | author 2023-06-01T16:57:08+00:00 | commit 2023-06-01T16:57:08+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.5 to 1.8.6
+9e6cf31 | author 2023-06-01T16:57:04+00:00 | commit 2023-06-01T16:57:04+00:00 | Bump joerick/cibuildwheel from 2.12.3 to 2.13.0
+249558d | author 2023-06-01T16:56:57+00:00 | commit 2023-06-01T16:56:57+00:00 | Bump slsa-framework/slsa-github-generator from 1.5.0 to 1.6.0
+874f987 | author 2023-06-01T16:56:53+00:00 | commit 2023-06-01T16:56:53+00:00 | Bump actions/setup-python from 4.6.0 to 4.6.1
+32e952c | author 2023-05-02T05:55:01-07:00 | commit 2023-05-02T05:55:01-07:00 | [pre-commit.ci] pre-commit autoupdate (#369)
+11dc5ba | author 2023-05-02T04:33:32+00:00 | commit 2023-05-02T04:33:32+00:00 | [pre-commit.ci] pre-commit autoupdate
+40065dd | author 2023-05-01T10:21:52-07:00 | commit 2023-05-01T10:21:52-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.4 to 1.8.5 (#368)
+0ebd58b | author 2023-05-01T10:21:23-07:00 | commit 2023-05-01T10:21:23-07:00 | Bump joerick/cibuildwheel from 2.12.1 to 2.12.3 (#366)
+258966d | author 2023-05-01T10:20:02-07:00 | commit 2023-05-01T10:20:02-07:00 | Bump actions/checkout from 3.5.0 to 3.5.2 (#365)
+b4dd4c1 | author 2023-05-01T17:17:36+00:00 | commit 2023-05-01T17:17:36+00:00 | Bump actions/checkout from 3.5.0 to 3.5.2
+af15a5e | author 2023-05-01T10:16:58-07:00 | commit 2023-05-01T10:16:58-07:00 | Bump actions/setup-python from 4.5.0 to 4.6.0 (#367)
+1b38763 | author 2023-05-01T16:57:16+00:00 | commit 2023-05-01T16:57:16+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.4 to 1.8.5
+7bd4102 | author 2023-05-01T16:57:12+00:00 | commit 2023-05-01T16:57:12+00:00 | Bump actions/setup-python from 4.5.0 to 4.6.0
+3582b56 | author 2023-05-01T16:57:09+00:00 | commit 2023-05-01T16:57:09+00:00 | Bump joerick/cibuildwheel from 2.12.1 to 2.12.3
+985c05e | author 2023-04-04T05:14:31-07:00 | commit 2023-04-04T05:14:31-07:00 | [pre-commit.ci] pre-commit autoupdate (#363)
+fceaf37 | author 2023-04-04T06:31:36+00:00 | commit 2023-04-04T06:31:36+00:00 | [pre-commit.ci] pre-commit autoupdate
+afde0d7 | author 2023-04-03T06:16:52-07:00 | commit 2023-04-03T06:16:52-07:00 | Bump pypa/gh-action-pypi-publish from 1.6.4 to 1.8.4 (#362)
+d14758e | author 2023-04-03T06:16:45-07:00 | commit 2023-04-03T06:16:45-07:00 | Bump joerick/cibuildwheel from 2.12.0 to 2.12.1 (#360)
+5c21eae | author 2023-04-03T06:16:32-07:00 | commit 2023-04-03T06:16:32-07:00 | Bump actions/cache from 3.2.6 to 3.3.1 (#361)
+84afad3 | author 2023-04-03T06:16:22-07:00 | commit 2023-04-03T06:16:22-07:00 | Bump actions/checkout from 3.3.0 to 3.5.0 (#359)
+66d042e | author 2023-04-01T16:57:22+00:00 | commit 2023-04-01T16:57:22+00:00 | Bump pypa/gh-action-pypi-publish from 1.6.4 to 1.8.4
+737d941 | author 2023-04-01T16:57:18+00:00 | commit 2023-04-01T16:57:18+00:00 | Bump actions/cache from 3.2.6 to 3.3.1
+b335244 | author 2023-04-01T16:57:12+00:00 | commit 2023-04-01T16:57:12+00:00 | Bump joerick/cibuildwheel from 2.12.0 to 2.12.1
