@@ -64,6 +64,14 @@ def run(job):
             old = json.load(open(cp))
             if old.get('head') == head:
                 job.update(state='done', report=old); return
+        try:
+            meta = json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/%s/%s' % (owner, name), headers={'User-Agent': 'carbon-date'}), timeout=10))
+            if meta.get('size', 0) > 600 * 1024:
+                raise ValueError('This repository is too large for the demo (%d MB on GitHub). Carbon Date is made for the candidate\'s own repositories; try one of those.' % (meta['size'] // 1024))
+        except ValueError:
+            raise
+        except Exception:
+            pass
         d = os.path.join(REPOS, key(owner, name))
         shutil.rmtree(d, ignore_errors=True)
         prog('copying the history (not the files)')
@@ -71,6 +79,14 @@ def run(job):
                             capture_output=True, text=True, timeout=90, env=env)
         if cl.returncode != 0:
             raise ValueError('We could not copy this repository from GitHub. Try again in a minute.')
+        n_files = 0
+        p = subprocess.Popen(['git', '-C', d, 'ls-tree', '-r', '--name-only', 'HEAD'], stdout=subprocess.PIPE)
+        for _ in p.stdout:
+            n_files += 1
+            if n_files > 60000: p.kill(); break
+        p.wait()
+        if n_files > 60000:
+            raise ValueError('This repository is too large for the demo (over 60,000 files). Carbon Date is made for the candidate\'s own repositories; try one of those.')
         prog('dating the commits')
         rep = analyze.analyze(d, MAX_COMMITS, progress=prog, ref='HEAD', budget=int(os.environ.get('CARBON_BUDGET', '90')), max_blobs=int(os.environ.get('CARBON_MAX_BLOBS', '160')))
         out = compact(owner, name, head, rep)
