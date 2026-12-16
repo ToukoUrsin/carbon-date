@@ -9,7 +9,11 @@ sys.path.insert(0, os.path.dirname(HERE))
 import analyze
 ts_dir, out_path = sys.argv[1], sys.argv[2]
 cases = [json.loads(l) for l in open(os.path.join(ts_dir, 'cases.jsonl')) if l.strip()]
-os.makedirs('work', exist_ok=True); os.makedirs('logs', exist_ok=True)
+if len(sys.argv) > 3:
+    si, sn = map(int, sys.argv[3].split('/'))
+    cases = [c for k, c in enumerate(cases) if k % sn == si]
+WORK = '/tmp/carbon-eval-work'
+os.makedirs(WORK, exist_ok=True); os.makedirs('eval/logs', exist_ok=True)
 try: done = {r['id']: r for r in json.load(open(out_path))}
 except Exception: done = {}
 env = {**os.environ, 'GIT_TERMINAL_PROMPT': '0'}
@@ -24,7 +28,7 @@ for c in cases:
     rec = {'id': c['id'], 'label': c['label'], 'kind': c.get('kind')}
     t0 = time.time()
     try:
-        d = os.path.join('work', c['id'])
+        d = os.path.join(WORK, c['id'])
         ref = None
         if c.get('bundle'):
             if not os.path.isdir(d):
@@ -42,7 +46,7 @@ for c in cases:
         f, frac = b2(d, ref)
         rec.update(b2=f, b2_frac=round(frac, 3))
         log = subprocess.run(['git', '-C', d, 'log', ref or '--all', '--date-order', '--format=%h | author %aI | commit %cI | %s', '-n', '300'], capture_output=True, text=True).stdout
-        open(os.path.join('logs', c['id'] + '.txt'), 'w').write(log)
+        open(os.path.join('eval/logs', c['id'] + '.txt'), 'w').write(log)
     except Exception as e:
         rec['error'] = str(e)[:300]
     rec['seconds'] = round(time.time() - t0, 1)

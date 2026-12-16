@@ -15,15 +15,18 @@ for r in idx:
     if not m: continue
     k = m.group(1); d = r['date']
     if k not in node or d < node[k]: node[k] = d
-out['node'] = {"src": "https://nodejs.org/dist/index.json (earliest release of each major)", "v": node}
+# nightlies and release candidates of a major appear months before its first release, and dist/index.json does not list
+# releases before 0.1.14, so majors below 4 are left out and every major is moved 180 days earlier
+node = {k: (datetime.date.fromisoformat(v) - datetime.timedelta(days=180)).isoformat() for k, v in node.items() if int(k) >= 4}
+out['node'] = {"src": "https://nodejs.org/dist/index.json (earliest release of each major, minus 180 days for nightlies and release candidates; majors below 4 not used)", "v": node}
 # Python, Go: endoflife.date cycles (releaseDate = first final release); previews make the true earliest date earlier,
 # so subtract the known pre-release lead (alpha 1 ~ 17 months before final for Python, rc ~ 6 weeks for Go) to stay conservative.
 py = get('https://endoflife.date/api/python.json')
 out['python'] = {"src": "https://endoflife.date/api/python.json releaseDate minus 540 days (alpha 1 comes about 17 months before the final release)",
   "v": {c['cycle']: (datetime.date.fromisoformat(c['releaseDate']) - datetime.timedelta(days=540)).isoformat() for c in py}}
 go = get('https://endoflife.date/api/go.json')
-out['go'] = {"src": "https://endoflife.date/api/go.json releaseDate minus 60 days (release candidates)",
-  "v": {c['cycle']: (datetime.date.fromisoformat(c['releaseDate']) - datetime.timedelta(days=60)).isoformat() for c in go}}
+out['go'] = {"src": "https://endoflife.date/api/go.json releaseDate minus 240 days (the Go tree names the next version when its development cycle opens, about six months before release)",
+  "v": {c['cycle']: (datetime.date.fromisoformat(c['releaseDate']) - datetime.timedelta(days=240)).isoformat() for c in go}}
 out['rust_edition'] = {"src": "https://doc.rust-lang.org/edition-guide/ ; conservative: well before each edition was first accepted on nightly (2018 edition stable in Rust 1.31, 2018-12-06; 2021 in 1.56, 2021-10-21; 2024 in 1.85, 2025-02-20)", "v": {"2018": "2018-03-01", "2021": "2020-10-01", "2024": "2024-03-01"}}
 # GitHub Actions majors: earliest tag of each major from the releases API
 acts = {}

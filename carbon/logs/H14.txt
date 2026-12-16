@@ -1,0 +1,104 @@
+888c55a | author 2025-08-27T07:02:58-04:00 | commit 2025-08-27T07:02:58-04:00 | chore: delete commented code
+342ff4f | author 2025-08-27T10:53:43+00:00 | commit 2025-08-27T10:53:43+00:00 | revert: back out `OnDisk()` method experiment
+818de77 | author 2025-08-25T07:55:13-04:00 | commit 2025-08-25T07:55:13-04:00 | fix: add license
+b86a1ba | author 2025-08-25T03:50:03+00:00 | commit 2025-08-25T03:51:16+00:00 | ci: use shellcheck
+c34dd6a | author 2025-08-25T03:43:49+00:00 | commit 2025-08-25T03:43:49+00:00 | docs: more of 'em, more notes on behavior.
+17dff5e | author 2025-08-25T02:25:54+00:00 | commit 2025-08-25T02:25:54+00:00 | revert: restrict `.RemoveAll()` to Dir
+63fd850 | author 2025-08-25T02:18:25+00:00 | commit 2025-08-25T02:18:25+00:00 | ci: add basic github workflow
+90e3ea1 | author 2025-08-25T02:14:19+00:00 | commit 2025-08-25T02:14:19+00:00 | style: fix formatting
+97876db | author 2025-08-25T02:10:46+00:00 | commit 2025-08-25T02:10:46+00:00 | chore: more test coverage.
+5ad51c6 | author 2025-08-25T01:39:19+00:00 | commit 2025-08-25T01:39:19+00:00 | fix: implementation links for FileHandle
+5ffa214 | author 2025-08-25T01:18:29+00:00 | commit 2025-08-25T01:18:29+00:00 | ci: fix example names
+0a7c4a4 | author 2025-08-25T01:18:15+00:00 | commit 2025-08-25T01:18:15+00:00 | refactor: Mover -> Remover
+ea301e1 | author 2025-08-25T00:43:27+00:00 | commit 2025-08-25T00:43:27+00:00 | style: formatting
+a1e9276 | author 2025-08-25T00:42:51+00:00 | commit 2025-08-25T00:42:51+00:00 | refactor: Handle struct -> FileHandle interface
+43a13da | author 2025-08-24T04:02:22+00:00 | commit 2025-08-24T04:02:22+00:00 | refactor: nicer globals examples
+928d263 | author 2025-08-24T03:40:15+00:00 | commit 2025-08-24T03:40:15+00:00 | fix: parent(path) should clean the path before returning the dir name
+fa8f4f6 | author 2025-08-24T03:20:56+00:00 | commit 2025-08-24T03:20:56+00:00 | chore: cleanup
+b855514 | author 2025-08-24T03:10:51+00:00 | commit 2025-08-24T03:10:51+00:00 | chore: more code coverage
+fce4c0f | author 2025-08-24T03:00:31+00:00 | commit 2025-08-24T03:00:31+00:00 | chore: increase code coverage
+1e80634 | author 2025-08-24T03:00:17+00:00 | commit 2025-08-24T03:00:17+00:00 | chore: format mise
+243c584 | author 2025-08-24T02:59:54+00:00 | commit 2025-08-24T02:59:54+00:00 | chore: bump go version
+d5da048 | author 2025-08-24T01:57:10+00:00 | commit 2025-08-24T01:57:10+00:00 | chore: lean more heavily on mise for dev tooling
+e51aafd | author 2025-08-24T01:56:37+00:00 | commit 2025-08-24T01:56:37+00:00 | chore: more test coverage
+a6a5226 | author 2025-08-22T12:33:12+00:00 | commit 2025-08-22T12:33:12+00:00 | fix: `File.Open` should actually use its `flag` arg
+c33f427 | author 2025-08-21T07:37:50-04:00 | commit 2025-08-21T07:37:50-04:00 | chore: try adding 1Password to devcontainer for gpg signing
+362a437 | author 2025-08-21T11:20:38+00:00 | commit 2025-08-21T11:23:46+00:00 | refactor!: split `Manipulator[P]` -> `Changer` + `Mover[P]`.
+21311b0 | author 2025-08-20T22:08:54+00:00 | commit 2025-08-20T22:08:54+00:00 | feat!: add `Handle` type to represent open file descriptors.
+46d72f0 | author 2025-08-19T12:50:36+00:00 | commit 2025-08-19T12:50:36+00:00 | ci: expand test coverage to 93%.
+31273fa | author 2025-08-18T11:02:55+00:00 | commit 2025-08-18T11:02:55+00:00 | revert: back out `Result[T]` -> `(T, error)`
+7f5df87 | author 2025-08-15T11:24:30+00:00 | commit 2025-08-15T11:24:30+00:00 | ci: more test coverage
+0592e3b | author 2025-08-12T12:42:59+00:00 | commit 2025-08-12T12:42:59+00:00 | fix: symlink.Lstat() should fail if lstat reveals a non-symlink file
+e392795 | author 2025-08-11T01:01:01-04:00 | commit 2025-08-11T01:01:01-04:00 | refactor: Dir.Lstat example
+6d5d286 | author 2025-08-11T00:43:10-04:00 | commit 2025-08-11T00:44:18-04:00 | refactor: eliminate unnecessary uses of pathlib.TempDir()
+c773664 | author 2025-08-11T00:39:08-04:00 | commit 2025-08-11T00:39:08-04:00 | docs: justify Result[T] tradeoffs
+9721323 | author 2025-08-11T00:28:55-04:00 | commit 2025-08-11T00:28:55-04:00 | chore: expand test coverage
+d2d0854 | author 2025-08-11T00:11:36-04:00 | commit 2025-08-11T00:11:36-04:00 | fix: file can't semantically have a RemoveAll() method
+64c49a0 | author 2025-08-10T23:13:20-04:00 | commit 2025-08-10T23:13:20-04:00 | fix: onDisk.String() should return the full string used to stat the file info
+af1ac76 | author 2025-08-10T20:41:03-04:00 | commit 2025-08-10T20:41:03-04:00 | chore: delete commented code
+420e903 | author 2025-08-10T20:40:05-04:00 | commit 2025-08-10T20:40:05-04:00 | chore: wrap @ 90ch
+de5d200 | author 2025-08-10T20:39:34-04:00 | commit 2025-08-10T20:39:34-04:00 | refactor!: make Result fields private
+6e50621 | author 2025-08-10T20:38:07-04:00 | commit 2025-08-10T20:38:07-04:00 | refactor: include full path string in onDisk
+c29b160 | author 2025-08-10T19:25:27-04:00 | commit 2025-08-10T20:34:12-04:00 | refactor!: return a `Result[T]` from `T.RemoveAll()`
+074cbb8 | author 2025-08-10T19:23:46-04:00 | commit 2025-08-10T19:23:46-04:00 | refactor: inline symlink mode check
+2771523 | author 2025-08-10T19:22:01-04:00 | commit 2025-08-10T19:22:48-04:00 | refactor: more explicit argument name in .Rel methods
+beed903 | author 2025-08-10T19:17:25-04:00 | commit 2025-08-10T19:20:28-04:00 | refactor!: add .String() convenience method to PurePath
+00cc7c0 | author 2025-08-10T19:15:44-04:00 | commit 2025-08-10T19:15:44-04:00 | refactor: PathStr.Join() example
+877efb2 | author 2025-08-10T19:14:11-04:00 | commit 2025-08-10T19:14:11-04:00 | fix: fallible global-var-lookup-functions shoudl return Result[T]s
+70ce696 | author 2025-08-10T19:12:08-04:00 | commit 2025-08-10T19:12:08-04:00 | ci: emit coverage information from tests
+4c5839d | author 2025-08-10T22:52:47+00:00 | commit 2025-08-10T22:52:47+00:00 | fix: filepath.Rel() invocation.
+e468db4 | author 2025-08-10T18:35:12+00:00 | commit 2025-08-10T18:35:12+00:00 | refactor: return `Result[T]` structs
+1658f2b | author 2025-08-10T18:33:22+00:00 | commit 2025-08-10T18:33:22+00:00 | chore: clean up unsued gitignore paths from nix
+a180198 | author 2025-08-10T18:32:36+00:00 | commit 2025-08-10T18:32:36+00:00 | chore: use golangci-lint for linting + formatting
+2e78eef | author 2025-08-06T21:47:35+00:00 | commit 2025-08-06T21:54:26+00:00 | refactor: consolidate logic in private generic functions.
+852728d | author 2025-08-05T12:09:05+00:00 | commit 2025-08-05T12:09:30+00:00 | refactor: rename module
+37edc83 | author 2025-08-05T12:08:28+00:00 | commit 2025-08-05T12:08:28+00:00 | refactor: add Path() P method to OnDisk[P] interface
+8c9510b | author 2025-08-03T21:27:04+00:00 | commit 2025-08-03T21:27:04+00:00 | fix: signature of MustMakeAll
+467bd02 | author 2025-08-02T21:39:58+00:00 | commit 2025-08-02T21:39:58+00:00 | chore: add devtools via go tool
+9e48be7 | author 2025-08-02T21:38:18+00:00 | commit 2025-08-02T21:38:18+00:00 | fix: implement missing infallible interfaces for Symlink.
+845582f | author 2025-08-02T21:29:54+00:00 | commit 2025-08-02T21:29:54+00:00 | ci: more doctests
+4819881 | author 2025-08-02T21:10:17+00:00 | commit 2025-08-02T21:10:17+00:00 | ci: more example-tests
+98f44b4 | author 2025-08-02T20:59:17+00:00 | commit 2025-08-02T20:59:17+00:00 | docs: reword README.
+9e30bfb | author 2025-08-02T20:33:47+00:00 | commit 2025-08-02T20:33:47+00:00 | refactor: don't track onDisk observation timestamps
+5696dc7 | author 2025-08-02T20:03:45+00:00 | commit 2025-08-02T20:03:45+00:00 | docs: more links to types/traits.
+e8e8591 | author 2025-08-02T19:57:03+00:00 | commit 2025-08-02T19:57:03+00:00 | chore: use a devcontainer
+2430080 | author 2025-07-30T22:37:17-04:00 | commit 2025-07-30T22:37:17-04:00 | docs: brief write-up of goals, prior art
+6964ca9 | author 2025-07-30T21:53:38-04:00 | commit 2025-07-30T21:53:38-04:00 | feat: fill out method docs
+51ff2b5 | author 2025-07-27T21:46:38-04:00 | commit 2025-07-27T21:46:38-04:00 | feat: implement Manipulator[_] for PathStr and its inheritors
+b230d64 | author 2025-07-27T18:57:10-04:00 | commit 2025-07-27T18:57:10-04:00 | feat: add infallible interfaces for nicer chained methods
+327fbf3 | author 2025-07-27T18:36:52-04:00 | commit 2025-07-27T18:36:52-04:00 | fix: actually implement Dir.Make()
+12bc233 | author 2025-07-27T17:29:38-04:00 | commit 2025-07-27T17:29:38-04:00 | docs: note that `.Join("/foo/")` is equivalent to `.Join("foo")`
+30e7798 | author 2025-07-27T17:27:52-04:00 | commit 2025-07-27T17:27:52-04:00 | refactor: shuffle functions between files
+91dfdc2 | author 2025-07-27T17:21:55-04:00 | commit 2025-07-27T17:21:55-04:00 | feat: add an `Observed() time.Time` accessor to `Ondisk[T]`.
+f824c3a | author 2025-07-27T16:50:10-04:00 | commit 2025-07-27T16:50:10-04:00 | docs: reword dir equality example
+81aebe2 | author 2025-07-27T16:45:15-04:00 | commit 2025-07-27T16:45:15-04:00 | chore: delete unused comments
+aa1d3ed | author 2025-07-27T16:40:15-04:00 | commit 2025-07-27T16:40:15-04:00 | fix: don't expand `~` in `~foo`
+9e14c96 | author 2025-07-25T07:56:31-04:00 | commit 2025-07-25T07:56:31-04:00 | chore: replace nix with mise
+66135f3 | author 2025-06-15T16:29:15+00:00 | commit 2025-06-15T16:29:15+00:00 | feat: add a `File` type
+8e4d70f | author 2025-06-15T14:51:15+00:00 | commit 2025-06-15T15:00:34+00:00 | feat: experimental Ancestors() iterator
+ce27ecc | author 2025-06-15T14:46:38+00:00 | commit 2025-06-15T14:46:38+00:00 | feat: add public `Parts() []string` to `PurePath`
+d44e6fe | author 2025-06-14T19:55:41+00:00 | commit 2025-06-14T19:55:41+00:00 | refactor: export wrappers around `os.User*` from lib.go
+0c330c7 | author 2025-06-14T19:35:39+00:00 | commit 2025-06-14T19:35:39+00:00 | refactor: split path_str.go into sections by interface
+f7df7c9 | author 2025-06-14T19:18:13+00:00 | commit 2025-06-14T19:18:36+00:00 | feat: add `Eq(Self) bool` to `Transformer[Self]`
+6998dfd | author 2025-06-14T18:54:56+00:00 | commit 2025-06-14T18:54:56+00:00 | chore: delete unused `NearestDir` method on `onDisk`
+a547b51 | author 2025-06-14T18:53:23+00:00 | commit 2025-06-14T18:53:23+00:00 | fix: implement Clean for Symlink
+c5f9efc | author 2025-06-14T18:36:00+00:00 | commit 2025-06-14T18:36:00+00:00 | chore: stash comments
+fbad87a | author 2025-06-14T18:13:58+00:00 | commit 2025-06-14T18:13:58+00:00 | feat: add `Clean() Self` to `Transformer[Self]` interface
+4db8327 | author 2025-06-14T14:35:15+00:00 | commit 2025-06-14T14:35:15+00:00 | refactor: make `NearestDir()` exclusive to `OnDisk[P]`
+b7c0a27 | author 2025-06-14T13:27:27+00:00 | commit 2025-06-14T13:28:55+00:00 | feat: add an error type, `WrongTypeOnDisk[P]`
+e6c0f39 | author 2025-06-10T12:15:17+00:00 | commit 2025-06-10T12:15:17+00:00 | refactor: more shuffling of methods, brainstorming
+2ea4e07 | author 2025-06-08T21:21:19+00:00 | commit 2025-06-08T21:21:19+00:00 | refactor: make Manipulator[P ~string] methods return (P, error)
+0514c29 | author 2025-06-07T13:58:47+00:00 | commit 2025-06-07T13:58:47+00:00 | chore: implement some examples for PathStr
+acd6da9 | author 2025-06-07T13:58:10+00:00 | commit 2025-06-07T13:58:10+00:00 | refactor: hide OnDisk's underlying fs.FileInfo pointer
+d5ea1fd | author 2025-06-07T12:35:08+00:00 | commit 2025-06-07T12:35:08+00:00 | refactor: shuffle type definitions between files
+e1f926d | author 2025-06-01T20:03:36+00:00 | commit 2025-06-01T20:03:36+00:00 | refactor: play around with type constraints
+96d221e | author 2025-06-01T13:29:16+00:00 | commit 2025-06-01T13:29:16+00:00 | chore: re-export PathStr methods on Dir
+e0a3d7a | author 2025-06-01T13:25:13+00:00 | commit 2025-06-01T13:25:13+00:00 | feat: chdir, chmod
+fc000ae | author 2025-05-31T15:39:22+00:00 | commit 2025-05-31T15:39:22+00:00 | feat: make Ext() public
+ce37582 | author 2025-05-31T15:01:30+00:00 | commit 2025-05-31T15:01:36+00:00 | refactor: introduce result ADT
+fdfdde8 | author 2025-05-31T14:45:14+00:00 | commit 2025-05-31T14:45:14+00:00 | Merge branch 'main' of https://github.com/SKalt/go-pathlib
+4663d9a | author 2025-05-31T14:45:09+00:00 | commit 2025-05-31T14:45:09+00:00 | temp
+d1ae644 | author 2025-05-12T10:07:23-04:00 | commit 2025-05-12T10:07:23-04:00 | Merge pull request #1 from SKalt/dependabot/go_modules/golang.org/x/crypto-0.35.0
+a4ba785 | author 2025-05-11T19:34:55+00:00 | commit 2025-05-11T19:34:55+00:00 | build(deps): bump golang.org/x/crypto from 0.18.0 to 0.35.0
+67029d1 | author 2025-05-11T19:32:07+00:00 | commit 2025-05-11T19:32:07+00:00 | feat: use `golines` for `prettier`-style formatting
+e4f7cae | author 2025-04-29T22:26:18-04:00 | commit 2025-04-29T22:26:18-04:00 | Initial commit

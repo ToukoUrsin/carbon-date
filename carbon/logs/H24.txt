@@ -1,0 +1,300 @@
+6ecc29b | author 2026-04-30T10:24:05+02:00 | commit 2026-04-30T10:24:05+02:00 | Remove sponsors
+8eb6d47 | author 2026-02-14T13:53:54+01:00 | commit 2026-02-14T13:53:54+01:00 | Bump version to v0.17.0
+5d05382 | author 2026-02-14T13:50:33+01:00 | commit 2026-02-14T13:50:33+01:00 | Update README
+626f03b | author 2026-02-14T13:49:10+01:00 | commit 2026-02-14T13:49:10+01:00 | Fix #254
+04d74ba | author 2026-02-14T05:33:23-07:00 | commit 2026-02-14T13:33:23+01:00 | feat: handle standard input "-" (#257)
+96e427c | author 2026-02-14T05:09:13-07:00 | commit 2026-02-14T13:09:13+01:00 | Improve crate && fix CI (#256)
+7f8db4f | author 2026-02-14T13:08:00+01:00 | commit 2026-02-14T13:08:00+01:00 | Add colors to --help (#253)
+2e26437 | author 2025-10-20T03:38:21+08:00 | commit 2025-10-19T21:38:21+02:00 | Add option to output result in C include file style (#242) (#246)
+269860b | author 2025-09-23T19:38:25+02:00 | commit 2025-09-23T19:38:25+02:00 | Update README
+2c8be77 | author 2025-09-04T09:00:03+02:00 | commit 2025-09-04T09:00:22+02:00 | Update README
+f16e2c9 | author 2025-08-31T21:40:15+02:00 | commit 2025-08-31T21:40:15+02:00 | Fix CHANGELOG formatting
+585d062 | author 2025-08-31T21:39:17+02:00 | commit 2025-08-31T21:39:17+02:00 | Add shell completion (#251)
+909dd7d | author 2025-08-31T21:22:59+02:00 | commit 2025-08-31T21:22:59+02:00 | Update Windows runners
+5a29529 | author 2025-08-31T21:21:22+02:00 | commit 2025-08-31T21:21:22+02:00 | Fix formatting
+38301f3 | author 2025-08-31T21:17:54+02:00 | commit 2025-08-31T21:17:54+02:00 | Fix clippy, CI
+f2547ae | author 2025-08-31T21:13:57+02:00 | commit 2025-08-31T21:13:57+02:00 | Add new braille character table and color schemes (#247)
+9ef7c34 | author 2025-06-16T13:41:37-07:00 | commit 2025-06-16T22:41:37+02:00 | Enable custom colors with environment variables (#248)
+6220cae | author 2025-06-08T14:35:42-05:00 | commit 2025-06-08T21:35:42+02:00 | Check if terminal_width is less than offset and return 1 (see #244) (#245)
+ad553e9 | author 2025-06-08T21:11:18+02:00 | commit 2025-06-08T21:11:18+02:00 | Merge pull request #249 from dan-hipschman/fix-ci
+fbbd5e3 | author 2025-05-13T12:21:12-07:00 | commit 2025-05-13T15:18:02-07:00 | Fix CI
+742c2fc | author 2025-03-09T19:29:26+01:00 | commit 2025-03-09T19:29:26+01:00 | Update README
+79f7076 | author 2025-03-02T19:28:12+01:00 | commit 2025-03-02T19:28:12+01:00 | Merge pull request #239 from ilmanzo/issue238
+cba09bf | author 2025-02-19T21:39:49+01:00 | commit 2025-02-19T21:39:49+01:00 | Merge pull request #241 from saulvaldelvira/master
+06ff4b7 | author 2025-02-19T12:41:30+01:00 | commit 2025-02-19T12:44:08+01:00 | Fix some clippy warnings
+630d92f | author 2025-01-26T18:54:13+01:00 | commit 2025-01-26T18:54:13+01:00 | Fix issue #238
+abc20a3 | author 2024-12-27T14:43:18+01:00 | commit 2024-12-27T14:43:18+01:00 | Bump version
+dd89c22 | author 2024-12-27T14:42:27+01:00 | commit 2024-12-27T14:42:27+01:00 | Remove color reference from README
+45a557e | author 2024-12-27T14:41:12+01:00 | commit 2024-12-27T14:41:12+01:00 | Merge pull request #235 from sahinfalcon/print-colour-table
+73cfd05 | author 2024-12-27T14:37:04+01:00 | commit 2024-12-27T14:37:04+01:00 | Minor updates
+37e9ef6 | author 2024-12-13T00:38:14+00:00 | commit 2024-12-27T14:35:04+01:00 | cargo fmt
+568f38a | author 2024-12-13T00:11:15+00:00 | commit 2024-12-27T14:35:03+01:00 | PR #229 • Add option to print color table
+6e0bff2 | author 2024-12-27T14:29:34+01:00 | commit 2024-12-27T14:29:34+01:00 | Merge pull request #234 from Integral-Tech/error-on-dir
+1783fe6 | author 2024-12-27T14:26:02+01:00 | commit 2024-12-27T14:26:02+01:00 | Merge pull request #233 from lunrenyi/patch-1
+733b9e1 | author 2024-12-27T14:25:01+01:00 | commit 2024-12-27T14:25:01+01:00 | Fix CI
+19198c2 | author 2024-12-27T14:23:02+01:00 | commit 2024-12-27T14:23:02+01:00 | Minor updates
+c65b298 | author 2024-11-21T00:54:16+08:00 | commit 2024-11-21T00:55:37+08:00 | fix: throw an error when try to view a directory
+f986c19 | author 2024-11-12T14:30:33+08:00 | commit 2024-11-12T14:30:33+08:00 | docs(install): add x-cmd method to install hexyl
+dbed12e | author 2024-10-29T22:44:53+01:00 | commit 2024-10-29T22:44:53+01:00 | Update MSRV
+1927610 | author 2024-10-29T22:42:12+01:00 | commit 2024-10-29T22:42:12+01:00 | Update MSRV
+f8531b3 | author 2024-10-29T22:17:12+01:00 | commit 2024-10-29T22:17:12+01:00 | Updates for v0.15.0
+427a552 | author 2024-09-08T13:09:17+02:00 | commit 2024-09-08T13:09:17+02:00 | Merge pull request #226 from v1gnesh/master
+120cf29 | author 2024-08-04T15:18:38+05:30 | commit 2024-08-04T15:18:38+05:30 | Add codepage 1047 for EBCDIC
+d2cc025 | author 2024-07-16T21:29:59+02:00 | commit 2024-07-16T21:29:59+02:00 | Merge pull request #225 from sorairolake/rewrite-in-derive-api
+f8b87cc | author 2024-07-02T18:23:30+09:00 | commit 2024-07-02T18:23:30+09:00 | Change help output
+252a6db | author 2024-07-01T22:39:28+09:00 | commit 2024-07-01T22:39:28+09:00 | Rewrite CLI using derive API
+16cc5d9 | author 2024-06-22T21:35:19+02:00 | commit 2024-06-22T21:35:19+02:00 | Merge pull request #222 from wxpppp/master
+d51086e | author 2024-06-06T10:17:30+08:00 | commit 2024-06-06T10:17:30+08:00 | deps: bump libc from 0.2.147 to 0.2.155
+d8a26da | author 2024-01-25T09:15:36+01:00 | commit 2024-01-25T09:15:36+01:00 | Merge pull request #216 from FilipRazek/fix-upload-artifact-job
+dcce9e1 | author 2024-01-22T17:54:37+01:00 | commit 2024-01-24T22:38:28+01:00 | ci: Fix Debian artifact names
+651087c | author 2023-12-11T23:42:43+01:00 | commit 2023-12-11T23:42:43+01:00 | Remove 'simple' adjective
+3bd84fd | author 2023-12-11T23:42:22+01:00 | commit 2023-12-11T23:42:22+01:00 | Adapt version number
+0634a06 | author 2023-12-11T23:38:51+01:00 | commit 2023-12-11T23:38:51+01:00 | Update CHANGELOG
+7a9234c | author 2023-12-11T23:31:17+01:00 | commit 2023-12-11T23:31:17+01:00 | Merge pull request #212 from sharkdp/add-ascii-character-table
+45fa72e | author 2023-12-11T23:22:36+01:00 | commit 2023-12-11T23:22:36+01:00 | Add ASCII character table
+711627b | author 2023-12-11T23:00:49+01:00 | commit 2023-12-11T23:00:49+01:00 | Rename ascii-only to 'default', as it is not only ASCII
+ba89e88 | author 2023-12-11T22:58:42+01:00 | commit 2023-12-11T22:58:42+01:00 | Update dependencies
+1792090 | author 2023-12-11T22:55:38+01:00 | commit 2023-12-11T22:55:38+01:00 | Merge pull request #211 from sharifhsn/devzero
+33d5b4d | author 2023-12-11T16:41:26-05:00 | commit 2023-12-11T16:41:26-05:00 | Flush output on first print for `/dev/zero` fix
+921327f | author 2023-12-11T20:11:38+01:00 | commit 2023-12-11T20:11:38+01:00 | Merge pull request #210 from sharkdp/fix-no-color
+4bf8750 | author 2023-12-11T20:06:10+01:00 | commit 2023-12-11T20:06:10+01:00 | Fix NO_COLOR behavior
+a78c00b | author 2023-12-11T19:47:59+01:00 | commit 2023-12-11T19:47:59+01:00 | Remove unused character_table field
+2bab0c7 | author 2023-12-11T19:42:12+01:00 | commit 2023-12-11T19:42:12+01:00 | Merge pull request #195 from sharifhsn/cp437
+1310b1d | author 2023-12-11T13:33:44-05:00 | commit 2023-12-11T13:33:44-05:00 | Adjust color function to not take character_table as arg
+a56b3b0 | author 2023-12-11T13:32:46-05:00 | commit 2023-12-11T13:32:46-05:00 | Adjust color function to not include character_table
+7ca0027 | author 2023-12-10T13:18:25-05:00 | commit 2023-12-10T13:21:23-05:00 | Correct docs
+dfb5d57 | author 2023-12-10T13:15:43-05:00 | commit 2023-12-10T13:21:23-05:00 | Remove block coloring option for refactor
+a0a7d67 | author 2023-06-14T16:00:47-04:00 | commit 2023-12-10T13:21:23-05:00 | Refactor color components into new module
+7ef8e5a | author 2023-06-14T15:53:46-04:00 | commit 2023-12-10T13:21:23-05:00 | Add test for code page 437
+8d5b355 | author 2023-06-14T15:27:05-04:00 | commit 2023-12-10T13:21:23-05:00 | Correct asterisk colorization
+19f325a | author 2023-06-14T12:15:35-04:00 | commit 2023-12-10T13:21:23-05:00 | Implement block character table
+10ddbba | author 2023-06-14T11:26:44-04:00 | commit 2023-12-10T13:21:23-05:00 | Use U+FB00 LATIN SMALL LIGATURE FF (ﬀ) for FFh
+58c8c06 | author 2023-06-14T11:24:24-04:00 | commit 2023-12-10T13:21:23-05:00 | Clarify use of ␀
+78477a9 | author 2023-06-13T15:21:21-04:00 | commit 2023-12-10T13:21:23-05:00 | Close quotation in help text
+9362c23 | author 2023-06-13T16:46:29-04:00 | commit 2023-12-10T13:21:23-05:00 | Attribute original author of CP437
+e363f2f | author 2023-06-13T16:42:11-04:00 | commit 2023-12-10T13:21:23-05:00 | Remove old `as_char` implementation
+29e3350 | author 2023-06-13T16:41:34-04:00 | commit 2023-12-10T13:21:23-05:00 | Rename `CharTable` to `CharacterTable`
+0c192e9 | author 2023-06-13T16:39:50-04:00 | commit 2023-12-10T13:21:23-05:00 | Make `CharTable` non-exhaustive
+c4f9195 | author 2023-06-13T16:38:55-04:00 | commit 2023-12-10T13:21:23-05:00 | Add default value for character table
+4e66357 | author 2023-06-13T14:49:52-04:00 | commit 2023-12-10T13:21:23-05:00 | Use hyphens instead of underscores
+6a230d3 | author 2023-06-13T14:47:44-04:00 | commit 2023-12-10T13:21:23-05:00 | Implement character table control and codepage 437 option
+663e4c1 | author 2023-09-23T21:49:32+02:00 | commit 2023-09-23T21:49:32+02:00 | Merge pull request #208 from 0323pin/master
+894ca71 | author 2023-09-23T20:01:55+02:00 | commit 2023-09-23T20:01:55+02:00 | fix for ...
+e85953e | author 2023-09-11T08:43:18+02:00 | commit 2023-09-11T08:43:18+02:00 | Merge pull request #206 from 0323pin/master
+f5ce994 | author 2023-09-11T08:35:32+02:00 | commit 2023-09-11T08:35:32+02:00 | Add NetBSD
+668054f | author 2023-08-27T22:17:32+02:00 | commit 2023-08-27T22:17:32+02:00 | Merge pull request #205 from cdump/master
+d6cb7af | author 2023-08-27T22:11:29+03:00 | commit 2023-08-27T22:11:29+03:00 | fix arch linux repo link in readme
+7b59a3f | author 2023-08-21T19:16:46+02:00 | commit 2023-08-21T19:16:46+02:00 | Merge pull request #203 from VlkrS/OpenBSD-Instruction-Fix
+3c69797 | author 2023-08-21T17:27:30+02:00 | commit 2023-08-21T17:27:30+02:00 | Correct OpenBSD instructions
+7e9bc51 | author 2023-08-21T16:39:54+02:00 | commit 2023-08-21T16:39:54+02:00 | Merge pull request #202 from GrigorenkoPV/deps
+ce70246 | author 2023-08-21T16:39:22+02:00 | commit 2023-08-21T16:39:22+02:00 | Merge pull request #201 from GrigorenkoPV/tests
+a306c82 | author 2023-08-21T16:37:49+02:00 | commit 2023-08-21T16:37:49+02:00 | Merge pull request #199 from VlkrS/openbsd-doc
+e1e5333 | author 2023-08-21T15:37:47+03:00 | commit 2023-08-21T16:01:22+03:00 | Move tests to a separate `#[cfg(test)]` module
+c9f113c | author 2023-08-21T15:42:40+03:00 | commit 2023-08-21T15:42:40+03:00 | cargo update
+59557bd | author 2023-08-21T15:41:07+03:00 | commit 2023-08-21T15:42:02+03:00 | Bump `predicates` to not depend on both 2.x & 3.x
+39a9437 | author 2023-08-06T20:39:31+02:00 | commit 2023-08-06T20:39:31+02:00 | Add instructions for OpenBSD
+5981fc8 | author 2023-07-26T08:54:15+02:00 | commit 2023-07-26T08:54:15+02:00 | Bump MSRV to 1.66
+f4515b0 | author 2023-07-26T08:50:47+02:00 | commit 2023-07-26T08:51:26+02:00 | Update CHANGELOG
+e3d406d | author 2023-07-26T08:47:03+02:00 | commit 2023-07-26T08:47:03+02:00 | Update dependencies
+b6b7e2c | author 2023-07-23T13:07:31+02:00 | commit 2023-07-23T13:07:31+02:00 | Merge pull request #197 from sharifhsn/stdin-fix
+dfad7b3 | author 2023-06-20T10:55:07-04:00 | commit 2023-06-20T10:55:07-04:00 | Refactor to avoid code duplication
+ef9b530 | author 2023-06-20T10:46:48-04:00 | commit 2023-06-20T10:46:48-04:00 | Finish comment
+a3268b8 | author 2023-06-20T10:45:13-04:00 | commit 2023-06-20T10:45:13-04:00 | Correctly handle discontinuous input i.e. stdin
+2a53448 | author 2023-05-25T15:27:04+02:00 | commit 2023-05-25T15:27:04+02:00 | Update README.md
+e6ba196 | author 2023-05-25T15:26:11+02:00 | commit 2023-05-25T15:26:11+02:00 | Merge pull request #193 from v0idx/master
+d0bd971 | author 2023-05-25T15:24:41+02:00 | commit 2023-05-25T15:24:41+02:00 | Merge pull request #192 from LemmingAvalanche/master
+8eed3ca | author 2023-05-22T02:33:41+01:00 | commit 2023-05-22T02:33:41+01:00 | Add color reference table to README.md
+38a9662 | author 2023-05-18T17:31:31+02:00 | commit 2023-05-18T17:31:31+02:00 | Bump version in readme (0.13.0)
+e10136d | author 2023-05-10T22:19:07+02:00 | commit 2023-05-10T22:19:07+02:00 | Updates for 0.13
+5f03731 | author 2023-05-10T22:09:19+02:00 | commit 2023-05-10T22:09:19+02:00 | Add --characters, change meaning of -C
+57d1848 | author 2023-04-26T14:53:37+02:00 | commit 2023-04-26T14:53:37+02:00 | Add Copy and Clone for Endianness
+816779e | author 2023-04-25T09:20:23+02:00 | commit 2023-04-25T09:20:23+02:00 | Merge pull request #189 from RinHizakura/master
+9be018f | author 2023-04-25T09:12:26+02:00 | commit 2023-04-25T09:12:26+02:00 | Add -e alias for --endianness=little
+cba717b | author 2023-04-25T08:51:31+02:00 | commit 2023-04-25T08:51:31+02:00 | Minor doc comment adjustment
+580f865 | author 2023-04-25T08:50:55+02:00 | commit 2023-04-25T08:50:55+02:00 | Rename function
+2045031 | author 2023-04-25T08:48:39+02:00 | commit 2023-04-25T08:48:39+02:00 | Help text adjustments, do not require group-size to be present
+b251575 | author 2023-04-24T23:44:49+08:00 | commit 2023-04-24T23:44:49+08:00 | Change design for endianness command line option
+58b038a | author 2023-04-24T23:13:28+08:00 | commit 2023-04-24T23:13:28+08:00 | Change le to non-abbreviated name little endian
+d703cdf | author 2023-04-24T23:10:25+08:00 | commit 2023-04-24T23:10:25+08:00 | Fix comment error and grammarly
+43f8b92 | author 2023-04-22T13:14:35+08:00 | commit 2023-04-24T22:59:23+08:00 | Fix test for endianness
+a966896 | author 2023-04-22T13:06:17+08:00 | commit 2023-04-24T22:59:23+08:00 | Fix integration test module name
+08b9032 | author 2023-04-22T12:56:28+08:00 | commit 2023-04-24T22:59:19+08:00 | Change endianness from boolean type to enum
+dd601e4 | author 2023-04-21T21:28:52+02:00 | commit 2023-04-21T21:28:52+02:00 | Run cargo fmt
+564cf64 | author 2023-04-18T19:01:18+08:00 | commit 2023-04-21T21:26:43+02:00 | Support both little and big endian dump
+c242806 | author 2023-04-21T21:25:27+02:00 | commit 2023-04-21T21:25:27+02:00 | Merge pull request #191 from sharkdp/ci-sync
+bfa2726 | author 2023-04-21T20:41:43+02:00 | commit 2023-04-21T21:02:49+02:00 | CI update
+d6af232 | author 2023-02-26T19:53:56+01:00 | commit 2023-02-26T19:53:56+01:00 | Merge pull request #188 from sharkdp/ci-update
+cc6987e | author 2023-02-26T13:44:08+01:00 | commit 2023-02-26T13:44:08+01:00 | CI: macos 12
+ee56a33 | author 2022-12-07T23:47:47+01:00 | commit 2022-12-07T23:48:29+01:00 | Bump version
+4833c2a | author 2022-12-07T23:42:54+01:00 | commit 2022-12-07T23:42:54+01:00 | Merge pull request #183 from sharifhsn/owo
+dfd7bde | author 2022-12-07T17:33:35-05:00 | commit 2022-12-07T17:33:35-05:00 | Update src/bin/hexyl.rs
+fd4aee2 | author 2022-12-07T16:51:30-05:00 | commit 2022-12-07T16:51:30-05:00 | Merge branch 'master' into owo
+cf8e7ec | author 2022-12-07T16:48:20-05:00 | commit 2022-12-07T16:48:20-05:00 | Revert default color option to always
+faa9866 | author 2022-12-07T16:44:11-05:00 | commit 2022-12-07T16:44:11-05:00 | Change `group_bytes` to satisfy merge conflict
+1df35ee | author 2022-12-07T21:50:12+01:00 | commit 2022-12-07T21:50:12+01:00 | Renme --group-bytes to --group-size
+437a15f | author 2022-12-07T21:35:34+01:00 | commit 2022-12-07T21:35:34+01:00 | One panel by default is terminal is not wide enough
+70fa092 | author 2022-12-07T21:30:10+01:00 | commit 2022-12-07T21:33:20+01:00 | Do not fail if output is not a TTY for `--panels=auto`
+b2f0e75 | author 2022-12-06T13:22:34-05:00 | commit 2022-12-06T13:22:34-05:00 | Satisfy `clippy`
+4fc0c1f | author 2022-12-06T11:27:16-05:00 | commit 2022-12-06T11:27:16-05:00 | Replace `anstyle` with `owo-colors`
+4ce6e9d | author 2022-12-06T11:26:19-05:00 | commit 2022-12-06T11:26:19-05:00 | Remove now unnecessary `byte_char_panel_g`
+5bd76fd | author 2022-12-06T11:24:53-05:00 | commit 2022-12-06T11:24:53-05:00 | Replace `is-terminal` with `supports-color` and make `auto` default for color
+c7e2235 | author 2022-12-05T10:01:03+01:00 | commit 2022-12-05T10:01:03+01:00 | Update CHANGELOG
+421bd73 | author 2022-12-05T09:52:27+01:00 | commit 2022-12-05T09:52:27+01:00 | Revert "Replace `libc` with `rustix`"
+e888021 | author 2022-12-05T09:48:10+01:00 | commit 2022-12-05T09:48:10+01:00 | Update version in README, man page
+7d38f70 | author 2022-12-05T09:45:38+01:00 | commit 2022-12-05T09:45:38+01:00 | Show 0x00-bytes as '⋄' instead of '0', closes #166
+c6af2ed | author 2022-12-05T09:32:07+01:00 | commit 2022-12-05T09:32:07+01:00 | Bump version
+a7fadfa | author 2022-12-05T09:31:43+01:00 | commit 2022-12-05T09:31:43+01:00 | Update dependencies
+8577a17 | author 2022-12-05T09:27:26+01:00 | commit 2022-12-05T09:30:13+01:00 | Ignore EPIPE silently
+2d8b600 | author 2022-12-05T09:11:47+01:00 | commit 2022-12-05T09:11:47+01:00 | Update CHANGELOG
+f8601e5 | author 2022-12-05T09:03:40+01:00 | commit 2022-12-05T09:03:40+01:00 | Merge pull request #180 from sharifhsn/altdeps
+9770b89 | author 2022-12-05T09:03:03+01:00 | commit 2022-12-05T09:03:03+01:00 | Merge pull request #178 from sharifhsn/base
+571312d | author 2022-12-04T21:48:10-05:00 | commit 2022-12-04T21:48:10-05:00 | Replace `libc` with `rustix`
+fcd09ff | author 2022-12-04T21:43:03-05:00 | commit 2022-12-04T21:43:03-05:00 | Relax `anstyle` version
+188e753 | author 2022-12-04T21:42:44-05:00 | commit 2022-12-04T21:42:44-05:00 | Replace `atty` with `is-terminal`
+030235a | author 2022-12-04T21:36:42-05:00 | commit 2022-12-04T21:36:42-05:00 | Improve help text for `--base`
+7847e8c | author 2022-11-27T19:45:33-05:00 | commit 2022-11-27T19:45:33-05:00 | Remove debug statement
+32f4ce9 | author 2022-11-27T17:52:29-05:00 | commit 2022-11-27T17:52:29-05:00 | `cargo fmt`
+2a4b17a | author 2022-11-27T17:32:18-05:00 | commit 2022-11-27T17:32:18-05:00 | Add tests for alternate base
+5e3c49f | author 2022-11-27T17:19:48-05:00 | commit 2022-11-27T17:19:48-05:00 | `cargo fmt`
+fc794b2 | author 2022-11-27T17:19:33-05:00 | commit 2022-11-27T17:19:33-05:00 | Account for new panel arguments
+e6000a5 | author 2022-11-27T17:18:38-05:00 | commit 2022-11-27T17:18:38-05:00 | Parse `-b` argument
+2861cd5 | author 2022-11-27T17:17:52-05:00 | commit 2022-11-27T17:17:52-05:00 | Adjust panel calculation to account for base and group
+a8cffbb | author 2022-11-27T17:17:25-05:00 | commit 2022-11-27T17:17:25-05:00 | Move `group_bytes` so it can be used for panels
+7bb6343 | author 2022-11-27T17:16:48-05:00 | commit 2022-11-27T17:16:48-05:00 | Add `--base`/`-b` argument
+7de17c4 | author 2022-11-27T17:15:26-05:00 | commit 2022-11-27T17:15:26-05:00 | Adjust spaces on empty lines
+ec61c2a | author 2022-11-27T17:14:30-05:00 | commit 2022-11-27T17:14:30-05:00 | Print header only if non-empty
+7f7b88a | author 2022-11-27T17:13:36-05:00 | commit 2022-11-27T17:13:36-05:00 | Adjust tests
+85fa75b | author 2022-11-27T17:11:55-05:00 | commit 2022-11-27T17:11:55-05:00 | Differentiate format on base
+d5d645f | author 2022-11-27T17:11:21-05:00 | commit 2022-11-27T17:11:21-05:00 | Add `Base` to `Printer`
+8d3aa65 | author 2022-11-27T21:02:26+01:00 | commit 2022-11-27T21:02:26+01:00 | Merge pull request #176 from sharifhsn/anstyle
+252b4e8 | author 2022-11-27T10:03:53-05:00 | commit 2022-11-27T10:03:53-05:00 | Merge branch 'master' into anstyle
+3dc118d | author 2022-11-27T09:47:38-05:00 | commit 2022-11-27T09:47:38-05:00 | `cargo update`
+b1ff8b6 | author 2022-11-26T12:54:04-05:00 | commit 2022-11-26T20:18:21+01:00 | added squeeze tests
+fe65792 | author 2022-11-26T13:06:28+01:00 | commit 2022-11-26T13:07:06+01:00 | Add CHANGELOG entry
+31c0bcf | author 2022-11-26T13:05:37+01:00 | commit 2022-11-26T13:07:06+01:00 | Improve error messages
+c0f94ad | author 2022-10-03T20:52:57+08:00 | commit 2022-11-26T13:07:06+01:00 | Refine the support of byte grouping
+55fed5e | author 2022-11-21T10:46:26+08:00 | commit 2022-11-26T13:07:06+01:00 | Fix for clap4
+aeee0a1 | author 2022-11-21T10:32:52+08:00 | commit 2022-11-26T13:07:06+01:00 | Add new integration tests for group bytes feature
+179c8f4 | author 2022-10-03T20:52:57+08:00 | commit 2022-11-26T13:07:06+01:00 | Support byte grouping
+fb2500d | author 2022-11-19T11:40:03-05:00 | commit 2022-11-19T11:40:03-05:00 | Include `Cargo.lock`
+ad9ecda | author 2022-11-19T11:04:59-05:00 | commit 2022-11-19T11:04:59-05:00 | Remove `once_cell` dependency
+c43effe | author 2022-11-19T11:04:13-05:00 | commit 2022-11-19T11:04:13-05:00 | `cargo fmt`
+0b6454e | author 2022-11-19T10:50:31-05:00 | commit 2022-11-19T10:50:31-05:00 | Use `Vec` of enums for color instead of `HashMap`
+557ae66 | author 2022-11-18T16:15:49-05:00 | commit 2022-11-18T16:15:49-05:00 | Update `Cargo.lock`
+df1afdc | author 2022-11-18T16:15:12-05:00 | commit 2022-11-18T16:15:12-05:00 | Merge branch 'anstyle' of https://github.com/sharifhsn/hexyl into anstyle
+9106b89 | author 2022-11-16T15:29:15-05:00 | commit 2022-11-18T19:22:24+01:00 | Bump MSRV
+df1c36e | author 2022-11-16T15:28:48-05:00 | commit 2022-11-18T19:22:24+01:00 | Satisfy clippy
+ac610f7 | author 2022-11-16T15:27:45-05:00 | commit 2022-11-18T19:22:24+01:00 | Add `get_one` and fix ordering
+7677408 | author 2022-11-16T15:19:53-05:00 | commit 2022-11-18T19:22:24+01:00 | Update predicate for `default_value_if`
+1fb324f | author 2022-11-16T15:15:20-05:00 | commit 2022-11-18T19:22:24+01:00 | Use `ArgAction` for flags
+3d0bc3d | author 2022-11-16T13:57:18-05:00 | commit 2022-11-18T19:22:24+01:00 | Replace 'value_of` with `get_one::<String>`
+8a52261 | author 2022-11-16T13:51:36-05:00 | commit 2022-11-18T19:22:24+01:00 | Replace `possible_values` with `value_parser`
+ccc4fb9 | author 2022-11-14T10:21:13-05:00 | commit 2022-11-18T19:22:24+01:00 | Replace `takes_value` with `num_args`
+0baa22f | author 2022-11-14T10:18:03-05:00 | commit 2022-11-18T19:22:24+01:00 | `DeriveDisplayOrder` now default
+165ced9 | author 2022-11-14T10:17:21-05:00 | commit 2022-11-18T19:22:24+01:00 | Update to `clap` 4.0
+3888a20 | author 2022-11-18T11:06:18-05:00 | commit 2022-11-18T11:06:18-05:00 | Bump MSRV
+75b37fa | author 2022-11-18T11:01:39-05:00 | commit 2022-11-18T11:01:39-05:00 | Use compatible lockfile
+794e193 | author 2022-11-18T10:39:54-05:00 | commit 2022-11-18T10:39:54-05:00 | Prerender color strings for better performance
+c49aa07 | author 2022-11-18T08:19:13-05:00 | commit 2022-11-18T08:19:13-05:00 | Add color only when needed
+675ef6d | author 2022-11-17T22:33:49-05:00 | commit 2022-11-17T22:33:49-05:00 | Remove calls to `ansi_term`
+eade38c | author 2022-11-17T22:33:03-05:00 | commit 2022-11-17T22:33:03-05:00 | Explicitly paint with style formatting
+98ceec1 | author 2022-11-17T22:15:53-05:00 | commit 2022-11-17T22:15:53-05:00 | Replace colors with ANSI styles
+a49f295 | author 2022-11-17T22:12:00-05:00 | commit 2022-11-17T22:12:00-05:00 | Replace deprecated `ansi_term` with `anstyle`
+0caab15 | author 2022-11-05T12:15:42-04:00 | commit 2022-11-13T22:15:41+01:00 | Document the main loop
+828fb21 | author 2022-11-05T12:08:13-04:00 | commit 2022-11-13T22:15:41+01:00 | Use repeat byte when discovering squeeze
+1e43783 | author 2022-11-05T12:03:49-04:00 | commit 2022-11-13T22:15:41+01:00 | Clean up flags for ergonomics
+6b7cfef | author 2022-11-05T11:45:19-04:00 | commit 2022-11-13T22:15:41+01:00 | Use repeated byte optimization on nonzero bytes
+5f82942 | author 2022-11-04T18:24:48-04:00 | commit 2022-11-13T22:15:41+01:00 | Add second check if `read` fails unexpectedly
+f6a1c4e | author 2022-11-04T18:23:27-04:00 | commit 2022-11-13T22:15:41+01:00 | Add unit tests for new implementation of squeeze
+b4fb1b0 | author 2022-10-15T09:12:29-04:00 | commit 2022-11-13T22:15:41+01:00 | Print last line only when squeezed
+f9f59d6 | author 2022-10-15T09:10:11-04:00 | commit 2022-11-13T22:15:41+01:00 | Print asterisk when no position panel
+c82695f | author 2022-10-15T08:57:50-04:00 | commit 2022-11-13T22:15:41+01:00 | Fix incomplete line ending when squeezed
+9d938b1 | author 2022-10-15T08:43:51-04:00 | commit 2022-11-13T22:15:41+01:00 | Remove unnecessary ending case (covered by next)
+d5982c0 | author 2022-10-15T08:38:20-04:00 | commit 2022-11-13T22:15:41+01:00 | Optimize line check when squeezing zero bytes
+1502419 | author 2022-10-13T18:59:09-04:00 | commit 2022-11-13T22:15:41+01:00 | Document `byte_hex_panel_g`
+f5be845 | author 2022-10-13T18:58:01-04:00 | commit 2022-11-13T22:15:41+01:00 | Satisfy `clippy`
+6640254 | author 2022-10-13T13:43:47-04:00 | commit 2022-11-13T22:15:41+01:00 | Alter when position panel is called
+074bc79 | author 2022-10-13T13:38:41-04:00 | commit 2022-11-13T22:15:41+01:00 | Fix incomplete line ending
+77a4ad2 | author 2022-10-13T12:33:12-04:00 | commit 2022-11-13T22:15:41+01:00 | Remove unnecessary import
+ca31d46 | author 2022-10-13T11:07:12-04:00 | commit 2022-11-13T22:15:41+01:00 | Keep newline consistent
+945e7a3 | author 2022-10-13T10:59:44-04:00 | commit 2022-11-13T22:15:41+01:00 | Remove unnecessary squeezer module
+75d612f | author 2022-10-13T10:59:33-04:00 | commit 2022-11-13T22:15:41+01:00 | Alter newline usage
+15e8abf | author 2022-10-13T10:55:49-04:00 | commit 2022-11-13T22:15:41+01:00 | Complete architectural rewrite (intentionally fails)
+b36d74e | author 2022-10-09T15:40:44-04:00 | commit 2022-11-13T22:15:41+01:00 | Track `squeeze_byte` correctly
+094bf63 | author 2022-10-08T22:45:32-04:00 | commit 2022-11-13T22:15:41+01:00 | Eliminate unnecessary call to `active`
+e0e870d | author 2022-10-08T22:42:42-04:00 | commit 2022-11-13T22:15:41+01:00 | Store squeezed byte instead of pushing to vector
+966421c | author 2022-10-08T10:03:38-04:00 | commit 2022-11-13T22:15:41+01:00 | Undo inlining to satisfy MSRV
+166c2cc | author 2022-10-08T09:43:44-04:00 | commit 2022-11-13T22:15:41+01:00 | Inline `StdoutLock` variable
+74a5e4b | author 2022-10-08T09:30:42-04:00 | commit 2022-11-13T22:15:41+01:00 | Print first line always
+363ea0a | author 2022-10-08T09:14:33-04:00 | commit 2022-11-13T22:15:41+01:00 | Undo perf regression on squeezer
+1c4c7ed | author 2022-10-08T09:04:49-04:00 | commit 2022-11-13T22:15:41+01:00 | Satisfy `clippy`
+b5c224c | author 2022-10-08T09:03:36-04:00 | commit 2022-11-13T22:15:41+01:00 | Fix for no position panel
+d6e34d9 | author 2022-10-08T08:39:18-04:00 | commit 2022-11-13T22:15:41+01:00 | Fix issues with `hello_world_elf64`
+1cb346b | author 2022-10-07T21:48:12-04:00 | commit 2022-11-13T22:15:41+01:00 | Fixes `--no-characters` causes output artifacts when squeezing lines #171
+daa4090 | author 2022-10-07T21:30:15-04:00 | commit 2022-11-13T22:15:41+01:00 | Fix char panel showing even if disabled
+d98c6ed | author 2022-10-07T21:29:30-04:00 | commit 2022-11-13T22:15:41+01:00 | Fix overflow when printing without char panel
+73bfc68 | author 2022-10-07T20:20:01-04:00 | commit 2022-11-13T22:15:41+01:00 | `cargo fmt`
+5d3f36d | author 2022-10-07T19:54:07-04:00 | commit 2022-11-13T22:15:41+01:00 | Remove `write!` formatting from hot loop
+d214bc6 | author 2022-10-07T18:36:22-04:00 | commit 2022-11-13T22:15:41+01:00 | Precalculate position formatting in `Printer` state
+a6aeabf | author 2022-10-07T17:28:35-04:00 | commit 2022-11-13T22:15:41+01:00 | Refactor code to replace manual buffering with `BufReader` and `BufWriter`
+9602667 | author 2022-10-04T08:49:19-04:00 | commit 2022-10-04T18:09:47+02:00 | Rename `with_panels` to `num_panels`
+9ccf18f | author 2022-10-03T23:19:29-04:00 | commit 2022-10-04T18:09:47+02:00 | Update CHANGELOG.md with PrinterBuilder
+aa921ca | author 2022-10-03T23:07:52-04:00 | commit 2022-10-04T18:09:47+02:00 | Rename `with_squeeze` to `enable_squeezing`
+4823523 | author 2022-10-03T23:05:53-04:00 | commit 2022-10-04T18:09:47+02:00 | Remove superfluous `with_writer` function
+4569c8f | author 2022-10-03T23:00:25-04:00 | commit 2022-10-04T18:09:47+02:00 | Self-document `simple.rs` example with builder API
+8016376 | author 2022-09-17T09:46:15-04:00 | commit 2022-10-04T18:09:47+02:00 | Implement builder pattern
+9bc8182 | author 2022-09-10T11:11:02-04:00 | commit 2022-09-11T21:45:06+02:00 | Update CHANGELOG
+273ef0c | author 2022-09-10T11:06:18-04:00 | commit 2022-09-11T21:45:06+02:00 | Remove short options for `panels` and `terminal-width`
+ac1a67e | author 2022-09-05T10:07:35-04:00 | commit 2022-09-11T21:45:06+02:00 | Fix abbreviation clash
+12324d6 | author 2022-09-05T09:51:34-04:00 | commit 2022-09-11T21:45:06+02:00 | Rename `--columns` to `--panels`
+6b062ba | author 2022-09-05T09:43:42-04:00 | commit 2022-09-11T21:45:06+02:00 | Fix typo
+8c7c3a0 | author 2022-07-18T18:02:48-04:00 | commit 2022-09-11T21:45:06+02:00 | Use `--columns=auto` instead of `--auto-width`
+0565901 | author 2022-07-17T15:53:56-04:00 | commit 2022-09-11T21:45:06+02:00 | Return a proper error if terminal size fails
+41b3241 | author 2022-07-17T15:53:23-04:00 | commit 2022-09-11T21:45:06+02:00 | Change columns type to `u16`
+975a406 | author 2022-07-17T15:48:05-04:00 | commit 2022-09-11T21:45:06+02:00 | Remove debugging line
+aa43c20 | author 2022-07-17T15:26:43-04:00 | commit 2022-09-11T21:45:06+02:00 | Bump MSRV
+1fdd770 | author 2022-07-17T15:20:00-04:00 | commit 2022-09-11T21:45:06+02:00 | Implement -a and -t for terminal width setting
+a3fde45 | author 2022-07-17T13:37:25-04:00 | commit 2022-09-11T21:45:06+02:00 | Added test for multiple columns
+85659a9 | author 2022-07-17T11:31:46-04:00 | commit 2022-09-11T21:45:06+02:00 | Prevent overflow when columns >= 32
+2a4a22c | author 2022-07-17T08:54:24-04:00 | commit 2022-09-11T21:45:06+02:00 | Update src/squeezer.rs
+b820bdf | author 2022-07-12T11:49:50-04:00 | commit 2022-09-11T21:45:06+02:00 | `cargo fmt`
+b9348ff | author 2022-07-12T11:39:24-04:00 | commit 2022-09-11T21:45:06+02:00 | Adds --columns for Print using custom width #13
+55cf7b0 | author 2022-06-23T12:33:12-03:00 | commit 2022-06-23T21:56:49+02:00 | Add Fedora install instructions
+c622c82 | author 2022-05-23T15:09:40+03:00 | commit 2022-05-24T18:57:21+02:00 | doc: Add example usage with terminal pager
+49484fa | author 2022-05-22T22:26:57+02:00 | commit 2022-05-22T22:26:59+02:00 | Bump MSRV
+3661b06 | author 2022-05-22T22:24:47+02:00 | commit 2022-05-22T22:24:47+02:00 | Update CHANGELOG
+f5814d4 | author 2022-05-22T22:22:46+02:00 | commit 2022-05-22T22:23:25+02:00 | Update version
+49ebf47 | author 2022-05-22T22:21:49+02:00 | commit 2022-05-22T22:21:49+02:00 | Update to clap 3
+4904a7e | author 2022-05-22T21:53:26+02:00 | commit 2022-05-22T21:53:26+02:00 | Relax constraints
+becc1b8 | author 2022-05-22T21:52:44+02:00 | commit 2022-05-22T21:52:44+02:00 | Update dependencies
+1fb5263 | author 2022-05-22T21:48:40+02:00 | commit 2022-05-22T21:48:40+02:00 | Fix clippy suggestions
+0ae8916 | author 2022-05-22T21:36:04+02:00 | commit 2022-05-22T21:39:42+02:00 | Update CHANGELOG
+6873867 | author 2022-05-22T14:14:07-05:00 | commit 2022-05-22T21:34:26+02:00 | table -> panel
+f15e049 | author 2022-05-21T16:06:44-05:00 | commit 2022-05-22T21:34:26+02:00 | added proposed table suffix to no_chars and no_position
+1d04cdf | author 2022-05-06T19:07:31-05:00 | commit 2022-05-22T21:34:26+02:00 | bump min version
+5d92f07 | author 2022-04-22T15:59:10-05:00 | commit 2022-05-22T21:34:26+02:00 | cargo clippy warning
+a4ed50e | author 2022-04-22T15:48:54-05:00 | commit 2022-05-22T21:34:26+02:00 | clippy feedback
+f7f7447 | author 2022-04-22T15:33:26-05:00 | commit 2022-05-22T21:34:26+02:00 | added --plain functionality
+e4f0e8a | author 2022-05-17T15:12:45+08:00 | commit 2022-05-18T20:10:29+02:00 | fix some typos
+a23645d | author 2022-03-24T01:42:10+09:00 | commit 2022-03-27T10:22:14+02:00 | Add man page
+7da04c6 | author 2022-03-25T22:54:56+09:00 | commit 2022-03-25T22:00:40+01:00 | Change `-l` to conflict with `-n` and `-c`
+c497c1f | author 2022-03-25T21:19:52+09:00 | commit 2022-03-25T22:00:40+01:00 | Fix Clippy warnings
+653cf02 | author 2022-03-25T20:37:22+09:00 | commit 2022-03-25T22:00:40+01:00 | Add `rustfmt` and `clippy` to the CI
+18cdbe0 | author 2021-11-14T09:36:30+01:00 | commit 2021-11-14T09:36:35+01:00 | Fix Debian package description
+d1ae685 | author 2021-11-10T22:47:17+01:00 | commit 2021-11-14T09:26:21+01:00 | Make code compatible with rust 1.46
+7a225fe | author 2021-11-10T22:39:41+01:00 | commit 2021-11-14T09:26:21+01:00 | Apply clippy suggestions
+1b33e51 | author 2021-11-10T18:52:52+01:00 | commit 2021-11-14T09:26:21+01:00 | Move hex number processing into own function
+55d02c9 | author 2021-11-10T18:52:52+01:00 | commit 2021-11-14T09:26:21+01:00 | Move sign (+/-) processing into own function
+b8ed8d5 | author 2021-11-10T18:15:17+01:00 | commit 2021-11-14T09:26:21+01:00 | Raise minimum Rust version for executable to 1.46
+641c32e | author 2021-11-07T22:40:55+01:00 | commit 2021-11-14T09:26:21+01:00 | Mention new feature in CHANGELOG
+51b28ed | author 2021-11-07T22:10:21+01:00 | commit 2021-11-14T09:26:21+01:00 | Allow hex numbers for --block-size
+825100c | author 2021-11-07T22:19:08+01:00 | commit 2021-11-14T09:26:21+01:00 | Deny 'block' as unit for --block-size
+1b1fc4b | author 2021-11-07T22:10:21+01:00 | commit 2021-11-14T09:26:21+01:00 | Allow units for --block-size
+c3dd4e8 | author 2021-11-06T23:46:33+01:00 | commit 2021-11-14T09:26:21+01:00 | Use extraction function for length arg parsing
+923bcef | author 2021-11-06T23:22:52+01:00 | commit 2021-11-14T09:26:21+01:00 | Add function to extract num and unit from string
+2942d24 | author 2021-11-01T21:15:00+01:00 | commit 2021-11-14T09:26:21+01:00 | Introduce enum for byte size units
+37d4180 | author 2021-10-31T15:29:41+01:00 | commit 2021-11-14T09:26:21+01:00 | Refactor default block size into constant
+99435cd | author 2021-10-20T22:40:53+02:00 | commit 2021-10-20T22:52:01+02:00 | Mention ability to specify length in hex
+27f039d | author 2021-09-18T16:21:49+08:00 | commit 2021-09-20T08:41:25+02:00 | README: Add `scoop` instruction (on Windows)
+e72422e | author 2021-08-27T21:36:56+00:00 | commit 2021-08-28T09:56:56+02:00 | Trim trailing whitespace
+3c56ed2 | author 2021-08-27T21:36:36+00:00 | commit 2021-08-28T09:56:56+02:00 | Fix typos

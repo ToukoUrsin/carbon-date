@@ -1,0 +1,36 @@
+b57ef14 | author 2025-05-22T16:29:42-04:00 | commit 2025-05-22T16:29:42-04:00 | Release v0.5.4
+8bdd6f8 | author 2025-05-22T15:55:14-04:00 | commit 2025-05-22T15:55:14-04:00 | Release v0.5.3
+c771424 | author 2025-05-22T15:52:42-04:00 | commit 2025-05-22T15:52:42-04:00 | Release v0.5.3
+2263d73 | author 2025-05-22T13:56:47-04:00 | commit 2025-05-22T13:56:47-04:00 | Release v0.5.2
+7644821 | author 2025-05-22T08:37:45-04:00 | commit 2025-05-22T08:37:45-04:00 | Release v0.5.1
+4004f65 | author 2025-05-22T07:47:11-04:00 | commit 2025-05-22T07:47:11-04:00 | Release v0.5.0
+faf3c71 | author 2025-04-30T19:31:06-04:00 | commit 2025-04-30T19:31:06-04:00 | Release v0.4.4
+a1cecb8 | author 2025-04-30T15:48:13-04:00 | commit 2025-04-30T15:48:13-04:00 | Release v0.4.3
+a78d362 | author 2025-04-30T10:28:36-04:00 | commit 2025-04-30T10:28:36-04:00 | Release version 0.4.2
+13a54b0 | author 2025-04-30T10:23:08-04:00 | commit 2025-04-30T10:23:08-04:00 | Release v0.4.1
+e4712c0 | author 2025-04-30T09:04:00-04:00 | commit 2025-04-30T09:04:00-04:00 | Release v0.4.0
+7a721c4 | author 2025-04-30T08:14:05-04:00 | commit 2025-04-30T08:14:05-04:00 | Release v0.3.10
+61746ce | author 2025-04-30T06:14:28-04:00 | commit 2025-04-30T06:14:28-04:00 | Release v0.3.9
+af8bf21 | author 2025-04-29T09:18:43-04:00 | commit 2025-04-29T09:18:43-04:00 | Update pyproject.toml
+e5ecaff | author 2025-04-29T09:15:45-04:00 | commit 2025-04-29T09:15:45-04:00 | Release v0.3.7
+b05c176 | author 2025-04-28T19:11:23-04:00 | commit 2025-04-28T19:11:23-04:00 | corrected NOT
+6c5deee | author 2025-04-28T18:35:31-04:00 | commit 2025-04-28T18:35:31-04:00 | Release v0.3.5
+20d2fc9 | author 2025-04-28T18:09:17-04:00 | commit 2025-04-28T18:09:17-04:00 | Release v0.3.4
+c7ffc6a | author 2025-04-28T17:56:22-04:00 | commit 2025-04-28T17:56:22-04:00 | Version bump
+2cb062a | author 2025-04-28T17:51:44-04:00 | commit 2025-04-28T17:51:44-04:00 | Correct version
+fcbacf4 | author 2025-04-28T17:39:08-04:00 | commit 2025-04-28T17:39:08-04:00 | Release v0.3.2
+0c8df89 | author 2025-04-28T14:23:03-04:00 | commit 2025-04-28T14:23:03-04:00 | Release v0.3.1
+6f8c0f4 | author 2025-04-28T13:01:28-04:00 | commit 2025-04-28T13:01:28-04:00 | Release v0.3.0
+44506a2 | author 2025-04-25T23:24:10-04:00 | commit 2025-04-25T23:24:10-04:00 | Merge branch 'main' of https://github.com/OHDSI/searchpubmed
+ef7791c | author 2025-04-25T23:23:52-04:00 | commit 2025-04-25T23:23:52-04:00 | v0.2.6
+4ef9944 | author 2025-04-25T23:20:37-04:00 | commit 2025-04-25T23:20:37-04:00 | Release v0.2.5
+493effa | author 2025-04-25T23:19:15-04:00 | commit 2025-04-25T23:19:15-04:00 | fix version number
+ee30d02 | author 2025-04-25T23:02:28-04:00 | commit 2025-04-25T23:02:28-04:00 | Release v0.24.0
+b78ac87 | author 2025-04-25T16:51:22-04:00 | commit 2025-04-25T16:51:22-04:00 | v0.2.3
+0ccd572 | author 2025-04-25T16:21:09-04:00 | commit 2025-04-25T16:21:09-04:00 | Bug fix - join on pmid and pmcid
+63da907 | author 2025-04-25T10:21:11-04:00 | commit 2025-04-25T10:21:11-04:00 | Update pyproject.toml
+0c69c30 | author 2025-04-25T10:03:59-04:00 | commit 2025-04-25T10:03:59-04:00 | Release v0.2.0
+f08b8f4 | author 2025-04-25T09:54:12-04:00 | commit 2025-04-25T10:01:41-04:00 | Add more tests
+8f5f3c7 | author 2025-04-25T09:01:52-04:00 | commit 2025-04-25T09:01:52-04:00 | v0.1.0
+2243775 | author 2025-04-25T08:36:08-04:00 | commit 2025-04-25T09:00:38-04:00 | v0.1.0
+9a0d3e7 | author 2025-04-24T21:23:38-04:00 | commit 2025-04-25T08:29:49-04:00 | Initial commit

@@ -1,0 +1,14 @@
+92a0191 | author 2025-08-31T18:11:13+01:00 | commit 2025-08-31T18:11:13+01:00 | make repo executable
+a86bd90 | author 2025-07-02T08:49:25-05:00 | commit 2025-07-02T08:49:25-05:00 | Update README.md
+892dc6f | author 2025-07-02T08:47:24-05:00 | commit 2025-07-02T08:47:24-05:00 | Update README.md
+2e9a391 | author 2025-05-03T12:24:37-05:00 | commit 2025-05-03T12:24:37-05:00 | fix logging bug
+e758d58 | author 2025-05-03T12:18:29-05:00 | commit 2025-05-03T12:18:29-05:00 | add a `download` query param
+43417b8 | author 2025-04-30T08:22:19-05:00 | commit 2025-04-30T08:22:19-05:00 | Fix error on 404 page
+bcdb9fc | author 2025-04-24T12:53:01-05:00 | commit 2025-04-24T12:53:01-05:00 | add docker compose example
+6753998 | author 2025-04-24T12:50:50-05:00 | commit 2025-04-24T12:50:50-05:00 | fix default database path
+9b575c2 | author 2025-04-17T11:45:55+01:00 | commit 2025-04-17T11:45:55+01:00 | add react homepage with lightning qrcode
+6b1f203 | author 2025-04-16T18:15:01+01:00 | commit 2025-04-16T18:15:01+01:00 | fix readme
+fbbcd90 | author 2025-04-16T18:14:00+01:00 | commit 2025-04-16T18:14:00+01:00 | add simple web UI
+226b25a | author 2025-04-16T17:22:01+01:00 | commit 2025-04-16T17:22:01+01:00 | add docker image
+81e1c92 | author 2025-04-16T17:12:16+01:00 | commit 2025-04-16T17:12:16+01:00 | Setup payout and prune cron jobs
+107c33f | author 2025-04-16T15:56:45+01:00 | commit 2025-04-16T15:56:45+01:00 | setup server

@@ -1,0 +1,300 @@
+8b823515ad | author 2026-12-15T18:46:19-05:00 | commit 2026-12-15T16:44:31-08:00 | test: skip escape_rangefunc_inline.go with GOEXPERIMENT=newinliner
+bb64adf010 | author 2026-12-14T14:01:23-05:00 | commit 2026-12-15T15:25:38-08:00 | cmd/go: test: run analysis tool in vet directory
+ec31997be8 | author 2026-12-15T11:02:48-05:00 | commit 2026-12-15T15:25:32-08:00 | cmd/go: reject -vet names of analyzers that go.vet files disable
+8e01bcb3c0 | author 2026-12-15T17:42:54-05:00 | commit 2026-12-15T15:09:10-08:00 | cmd/cgo/internal/testshared: use -vet=off in go test -linkshared tests
+79e5c796b5 | author 2026-12-15T02:27:12+00:00 | commit 2026-12-15T15:05:57-08:00 | cmd/compile: avoid int32 truncation in s390x Zero lowering
+91c8fb16ec | author 2026-12-03T19:20:16+00:00 | commit 2026-12-15T13:46:16-08:00 | internal/coverage/cfile: fix concurrent meta-data emit to a shared dir
+90feb166e1 | author 2026-12-14T13:47:33-05:00 | commit 2026-12-15T12:33:55-08:00 | cmd/go: ensure tests pass with/without GOEXPERIMENT=vetfiles
+f90883365a | author 2026-12-15T17:08:16+07:00 | commit 2026-12-15T12:24:15-08:00 | cmd/compile: give combined shift counts a 64-bit type
+3efa3c7708 | author 2026-11-26T09:17:14+01:00 | commit 2026-12-15T12:00:16-08:00 | simd/archsimd/internal/simd_test: check for AVX under simdstable
+a05bbaf3f6 | author 2026-12-15T13:55:34-05:00 | commit 2026-12-15T11:12:30-08:00 | simd/archsimd: re-ignore _gen/extern
+cfc8822fd3 | author 2026-12-15T12:46:43-05:00 | commit 2026-12-15T10:40:58-08:00 | simd: move go:generate directive from archsimd to simd
+f04ae5b1ea | author 2026-12-15T11:06:17-05:00 | commit 2026-12-15T10:40:53-08:00 | simd: update references to archsimd/_gen after move to internal/_gen
+9508c289f8 | author 2026-12-15T11:04:19-05:00 | commit 2026-12-15T10:40:46-08:00 | simd: move archsimd/_gen to internal/_gen
+9c70d511c4 | author 2026-12-15T20:51:46+08:00 | commit 2026-12-15T09:42:04-08:00 | cmd/internal/obj/loong64:fix loads and stores with large offsets
+726c74ac42 | author 2026-12-15T20:51:46+08:00 | commit 2026-12-15T09:41:53-08:00 | cmd/internal/obj/mips: fix loads and stores with large offset
+5660c632a4 | author 2026-12-11T10:26:47-05:00 | commit 2026-12-15T09:34:00-08:00 | crypto/tls: document the default upki cache dir locations
+6a3df537c4 | author 2026-12-14T11:13:10-05:00 | commit 2026-12-15T09:19:26-08:00 | crypto/internal/fips140test: correct ACVP OneStepNoCounter secret length
+13671f4d72 | author 2026-12-14T10:41:22-05:00 | commit 2026-12-15T09:19:15-08:00 | crypto/internal/fips140test: enable ACVP ML-KEM encapsulationKeyCheck
+e2ba1ba871 | author 2026-11-10T14:53:38-05:00 | commit 2026-12-15T09:19:06-08:00 | crypto/internal/fips140test: enable ACVP HKDF multi-expansion
+669c0ec575 | author 2026-11-10T13:47:00-05:00 | commit 2026-12-15T09:18:58-08:00 | crypto/internal/fips140test: enable ACVP hybrid HKDF
+42978d08ab | author 2026-11-10T12:25:12-05:00 | commit 2026-12-15T09:18:45-08:00 | crypto/internal/fips140test: update ACVP HKDF capabilities
+7ace220cc8 | author 2026-11-10T11:54:16-05:00 | commit 2026-12-15T09:18:37-08:00 | crypto/internal/fips140test: update ACVP SHAKE capabilities
+dbdd5f2a4a | author 2026-11-10T11:00:09-05:00 | commit 2026-12-15T09:18:25-08:00 | crypto/internal/fips140test: update ACVP DRBG capabilities
+0ffa719e37 | author 2026-11-09T17:12:55-05:00 | commit 2026-12-15T09:18:17-08:00 | crypto/internal/fips140test: ACVP HMAC rev 2.0 capability
+9be24c46ab | author 2026-11-10T10:39:26-05:00 | commit 2026-12-15T09:18:03-08:00 | crypto/internal/fips140test: allow a local BoringSSL checkout
+daac4b095a | author 2026-12-15T17:28:16+07:00 | commit 2026-12-15T09:14:33-08:00 | test: add regression test for #21282
+9b4b4f101d | author 2026-12-14T16:38:40-08:00 | commit 2026-12-15T09:11:54-08:00 | cmd/compile: optimize static assignments in all init function parts
+1eed52a46a | author 2026-12-11T13:56:53-08:00 | commit 2026-12-15T09:11:46-08:00 | encoding/json/jsontext: make syntactic errors independent of buffering
+e2c3a58bcb | author 2026-12-14T09:19:39+00:00 | commit 2026-12-15T09:11:37-08:00 | hash/crc32: check IEEE and Castagnoli capabilities separately in TestArchMisaligned
+236b80a0eb | author 2026-12-14T11:17:56+00:00 | commit 2026-12-15T09:11:17-08:00 | cmd/internal/obj/wasm: encode the memarg of all vector loads and stores
+51b09dc77e | author 2026-12-11T03:17:52+00:00 | commit 2026-12-15T08:32:25-08:00 | crypto/ecdh: run Wycheproof vectors with non-fixed-size private keys
+b66dc1255f | author 2026-12-09T00:56:15+00:00 | commit 2026-12-15T08:32:17-08:00 | compress/bzip2: keep the first read error
+4208ef2c0e | author 2026-12-13T19:57:23-07:00 | commit 2026-12-15T08:29:42-08:00 | crypto: fix assembly generators that no longer run
+02475a7ff0 | author 2026-12-10T10:14:26-08:00 | commit 2026-12-15T08:26:55-08:00 | net: document that empty IPMask and HardwareAddr marshal to ""
+5aee0c3b14 | author 2026-12-05T08:28:36+00:00 | commit 2026-12-15T08:26:47-08:00 | reflect: fix Type.Name for tags containing brackets
+356ba63393 | author 2026-12-02T16:14:14-08:00 | commit 2026-12-15T08:26:39-08:00 | all: gofmt
+c18ab257d3 | author 2026-12-09T11:10:05+01:00 | commit 2026-12-15T08:15:57-08:00 | runtime: tolerate transient overshoots in TestMemoryLimitNoGCPercent
+1ae05c2d07 | author 2026-11-02T22:31:03-08:00 | commit 2026-12-15T08:15:30-08:00 | net: document that Resolver.Dial is not used by the native resolver
+4cb8ef4d14 | author 2026-12-13T01:52:53+00:00 | commit 2026-12-15T07:58:58-08:00 | cmd/compile: Move generic.rules type parameters from Consts to roots
+0cb6e5d569 | author 2026-12-10T16:29:07+00:00 | commit 2026-12-15T07:26:49-08:00 | crypto/internal/fips140/bigmod: strengthen TestAddMulVVWSized
+8804246a29 | author 2026-12-14T14:08:54-05:00 | commit 2026-12-15T07:20:50-08:00 | cmd/go: go test -debug-vetprofile: list gob-encoded fact types
+d2b3dd20e3 | author 2026-12-10T16:34:25-05:00 | commit 2026-12-15T06:55:08-08:00 | internal/analysis/gotestchecker: lazy, copyable, compact fact encoding
+390a53f9ae | author 2026-12-10T16:32:45-05:00 | commit 2026-12-14T20:11:39-08:00 | internal/analysis/gotestchecker: simplify construction of fact sets
+52a3fce63b | author 2026-12-08T22:36:08-05:00 | commit 2026-12-14T20:11:30-08:00 | internal/analysis/gotestchecker/fob: a compact encoding of plain data
+90095ab0db | author 2026-12-10T14:04:06+08:00 | commit 2026-12-14T19:02:29-08:00 | test: disable fixedbugs/issue80271.go on mips/mips64
+32b186b03b | author 2026-12-07T15:35:54-05:00 | commit 2026-12-14T17:47:49-08:00 | cmd/go: go test -debug-vetprofile: profile go.vet checks
+16fc5611ba | author 2026-12-14T22:23:11+00:00 | commit 2026-12-14T16:13:41-08:00 | cmd/compile: preserve pointer type in 386 fractional-word Zero rule
+3e31bb4e85 | author 2026-12-12T17:08:51+00:00 | commit 2026-12-14T14:55:44-08:00 | cmd/compile: prevent int32 offset overflow in amd64 MOVOstore rule
+237ff2312a | author 2026-12-12T17:08:54+00:00 | commit 2026-12-14T14:49:07-08:00 | cmd/compile: compute amd64 MOVQstoreconst offset delta in int64
+6da909141a | author 2026-12-13T07:26:14+00:00 | commit 2026-12-14T14:24:19-08:00 | cmd/compile: use XOR/XORI for riscv64 EqB/NeqB/Not
+e2f51fb917 | author 2026-12-10T21:18:32+00:00 | commit 2026-12-14T11:11:42-08:00 | runtime: recheck for syscall Ps during STW
+8e3c41294e | author 2026-12-11T18:49:05-05:00 | commit 2026-12-14T10:16:56-08:00 | cmd/internal/testwasm: gate stack-switching tests on GOWASM
+9122a0164f | author 2026-12-14T12:14:30-05:00 | commit 2026-12-14T09:35:22-08:00 | go/types/.../contraire, types2/.../contraire: disable crashes
+8b66a5f510 | author 2026-12-10T19:28:58-08:00 | commit 2026-12-11T16:23:03-08:00 | go/types, types2: don't silently overflow array/slice lengths to zero
+f0bd462e01 | author 2026-12-10T02:07:17+00:00 | commit 2026-12-11T14:29:00-08:00 | cmd/internal/obj/ppc64: fix RLDCLCC encoding in oprrr
+58fdf5c419 | author 2026-12-11T16:54:10-05:00 | commit 2026-12-11T14:28:24-08:00 | test/fixedbugs: no-build issue83580.go for wasm32 & loong64
+0fb948b721 | author 2026-12-11T03:23:55+00:00 | commit 2026-12-11T14:20:24-08:00 | cmd/compile: use UInt32 aux type for s390x CMPUconst
+1c69a1eac0 | author 2026-12-11T09:43:46-08:00 | commit 2026-12-11T13:33:12-08:00 | net/http: reparse query parameters in ParseForm when r.Form is nil
+366a1f58ed | author 2026-12-11T09:28:11-08:00 | commit 2026-12-11T13:30:20-08:00 | net/http: always return an error on form parsing when req.Body is nil
+a9f6169172 | author 2026-12-10T09:12:11-08:00 | commit 2026-12-11T13:26:28-08:00 | cmd/compile: don't turn a widened SLW into EXTSWSLI on ppc64
+1eeabe4d77 | author 2026-12-10T01:21:29+00:00 | commit 2026-12-11T12:48:13-08:00 | cmd/compile: handle EscapeNonString of instantiated interface types
+c9a57ba806 | author 2026-12-10T02:07:54+00:00 | commit 2026-12-11T12:44:32-08:00 | cmd/internal/obj/arm: preserve condition codes in rewriteToUseGot
+a5c13864f6 | author 2026-12-07T20:47:40-08:00 | commit 2026-12-11T11:52:12-08:00 | go/printer: format long expressions in linear time
+07cfe89283 | author 2026-12-11T18:03:21+00:00 | commit 2026-12-11T11:28:57-08:00 | cmd/compile: require non-negative OffPtr offset in Zero/Move rules
+da085d5e23 | author 2026-12-10T12:03:44-08:00 | commit 2026-12-11T10:41:10-08:00 | go/printer: support formatting of untyped composite literals
+eba13a09a7 | author 2026-12-11T12:52:52-05:00 | commit 2026-12-11T10:37:57-08:00 | cmd/vet, cmd/fix: update x/tools/internal/stdlib
+322b8abf7e | author 2026-12-10T13:48:40-08:00 | commit 2026-12-11T10:37:49-08:00 | go/printer: parenthesize composite literals at top-level expression
+0c70973788 | author 2026-12-10T13:19:47-08:00 | commit 2026-12-11T10:37:42-08:00 | go/printer: add more test cases
+05d55327cf | author 2026-12-11T11:18:10-05:00 | commit 2026-12-11T08:45:51-08:00 | api, doc: move go/types/exportdata API from next/ to go1.28.txt
+8ad8b45336 | author 2026-12-10T12:32:11-08:00 | commit 2026-12-11T08:03:55-08:00 | test: add tests for issues 82775 and 83579
+1896f602bb | author 2026-12-10T19:14:07+00:00 | commit 2026-12-11T05:39:35-08:00 | cmd/compile: check shift count sign in constant rotate rules
+a2f4817c50 | author 2026-12-06T23:25:34+00:00 | commit 2026-12-11T05:30:41-08:00 | cmd/compile: compute DWARF location lists once for identical variables
+6cc5b8a98f | author 2026-12-08T17:10:56-05:00 | commit 2026-12-11T05:22:44-08:00 | go/types, types2: fix self-deadlock while expanding methods
+24e8bc0b48 | author 2026-12-08T18:51:18+08:00 | commit 2026-12-10T17:03:55-08:00 | cmd/internal/obj/riscv: check shamt range for Zbs
+411c18ac7d | author 2026-12-10T08:41:07-08:00 | commit 2026-12-10T13:33:16-08:00 | go/printer: factor needsParens out of stripParensCompLit
+6d01e95695 | author 2026-12-10T09:33:01-08:00 | commit 2026-12-10T13:02:23-08:00 | api, doc: remove 1.28 api & docs from next/
+aeff46aef2 | author 2026-12-09T10:09:15-05:00 | commit 2026-12-10T11:09:40-08:00 | net/http/pprof: fix broken procmem link on /debug/pprof
+2a67631d1d | author 2026-12-04T15:54:06+08:00 | commit 2026-12-10T10:01:28-08:00 | cmd/internal/obj/riscv: fix loads and stores with large offsets
+da53d51105 | author 2026-12-08T09:23:00+08:00 | commit 2026-12-10T09:58:22-08:00 | cmd/internal/obj/riscv: clarify non-commutative operand for riscv64
+f1f73ad6d9 | author 2026-12-09T07:19:58+00:00 | commit 2026-12-10T09:28:24-08:00 | hash/crc32: fix riscv64 CLMUL byte-alignment operand order
+9b00b877ea | author 2026-12-06T12:46:40+00:00 | commit 2026-12-10T09:25:36-08:00 | internal/profile: avoid field number truncation in protobuf decoding
+c35ecfee10 | author 2026-12-10T08:40:08-08:00 | commit 2026-12-10T09:22:25-08:00 | go/printer: add stripParens1 and use it to implement stripParens
+2838d39660 | author 2026-12-08T08:59:05+01:00 | commit 2026-12-10T09:22:14-08:00 | os/user: skip the rest of long comment lines in passwd and group files
+000d49437b | author 2026-12-10T08:39:12-08:00 | commit 2026-12-10T09:18:42-08:00 | go/printer: rename stripParens and stripParensAlways
+bcd178b057 | author 2026-12-01T12:52:57-07:00 | commit 2026-12-10T09:11:54-08:00 | runtime: take spans for sweep assists in batches
+8c00b98fd7 | author 2026-12-10T10:40:55-05:00 | commit 2026-12-10T08:37:45-08:00 | .github/ISSUE_TEMPLATE: ask for discovery method in gopls issue template
+4215728830 | author 2026-12-09T00:56:32+00:00 | commit 2026-12-10T05:49:15-08:00 | time: open zone files with O_CLOEXEC
+871633803c | author 2026-12-09T09:48:58-05:00 | commit 2026-12-09T19:10:11-08:00 | runtime: avoid dirtying upper vector state in non-XSAVEC asyncPreempt restore on amd64
+94c88c80ac | author 2026-12-08T10:12:16-05:00 | commit 2026-12-09T19:04:16-08:00 | runtime: clear vector state after saving in non-XSAVEC asyncPreempt on amd64
+d94d154569 | author 2026-12-09T09:35:35-05:00 | commit 2026-12-09T18:47:34-08:00 | runtime: move asyncPreempt clearState after the non-XSAVEC save paths on amd64
+62657d6897 | author 2026-12-04T14:32:40-08:00 | commit 2026-12-09T16:29:01-08:00 | test: add test for zero extension issue
+9e881fdead | author 2026-12-07T15:34:25-05:00 | commit 2026-12-09T16:09:13-08:00 | cmd/go: test -debug-vetconfig flag displays go.vet configuration
+46311eff45 | author 2026-11-25T13:57:17-05:00 | commit 2026-12-09T16:09:00-08:00 | cmd/go: test -vet=names selects analyzers uniformly
+a0f022b238 | author 2026-11-13T13:50:52-08:00 | commit 2026-12-09T16:07:58-08:00 | net/http: Server-level configuration of query/form limits
+ab37219c52 | author 2026-11-13T14:34:22-08:00 | commit 2026-12-09T16:07:47-08:00 | net/http: add support for parsing only query parameters to request
+7f04791bae | author 2026-11-04T16:56:08-08:00 | commit 2026-12-09T16:07:35-08:00 | mime/multipart: add Reader.ReadFormWithLimits
+e8fdc64cf8 | author 2026-11-04T16:19:57-08:00 | commit 2026-12-09T16:07:21-08:00 | net/http: add Request.ParsePostForm(WithLimits)
+e1de35266d | author 2026-11-04T14:45:47-08:00 | commit 2026-12-09T16:06:43-08:00 | net/url: add ParseQueryWithLimits
+214def12c1 | author 2026-12-07T12:56:49-05:00 | commit 2026-12-09T16:00:32-08:00 | cmd/go: test: add //line directives to go.vet
+0ae575198b | author 2026-12-01T11:46:48-05:00 | commit 2026-12-09T16:00:22-08:00 | cmd/go: load go.vet analyzer packages during main loading
+590a53d12d | author 2026-12-01T12:50:59-07:00 | commit 2026-12-09T13:57:22-08:00 | runtime: register sweep assists as sweepers once per call
+3b5ce333f7 | author 2026-11-23T16:18:13+00:00 | commit 2026-12-09T13:47:20-08:00 | cmd/internal/sys: allow merging loads on wasm32
+9fec5bcbf8 | author 2026-12-08T14:53:45-05:00 | commit 2026-12-09T13:23:43-08:00 | net/http/internal/http3: respect Transport.ResponseHeaderTimeout
+88b491bc6d | author 2026-11-30T23:54:16+00:00 | commit 2026-12-09T13:20:28-08:00 | cmd/internal/obj/arm64: reject P8-P15 as the SVE SPLICE predicate
+c9b0e87ba0 | author 2026-12-08T15:21:27+00:00 | commit 2026-12-09T13:20:16-08:00 | cmd/compile: compare files when cse moves a statement mark
+472f68ec68 | author 2026-12-08T08:17:25+00:00 | commit 2026-12-09T12:21:25-08:00 | cmd/internal/obj/wasm: report errors instead of panicking on bad assembly
+32c0bb4bb1 | author 2026-12-05T09:21:22+00:00 | commit 2026-12-09T11:58:11-08:00 | container/ring: avoid overflow in Ring.Unlink
+016c6b97c1 | author 2026-10-25T14:26:59+01:00 | commit 2026-12-09T11:52:05-08:00 | internal/trace: compare re-read traces one event at a time
+08539f1b02 | author 2026-12-09T17:54:25+00:00 | commit 2026-12-09T11:40:55-08:00 | go/types: do not attach CheckExpr scopes to the package tree
+43c6980b3d | author 2026-12-04T15:55:04+00:00 | commit 2026-12-09T11:13:05-08:00 | database/sql/driver: reject out-of-range strings in Int32
+3ba6cd8153 | author 2026-12-06T07:38:55+00:00 | commit 2026-12-09T10:57:17-08:00 | cmd/compile: ignore labels in func literals when rewriting range-over-func
+9190e08c81 | author 2026-11-14T23:07:40+08:00 | commit 2026-12-09T10:54:49-08:00 | archive/zip: return ErrFormat for a negative base offset
+bdd926c75a | author 2026-12-08T18:45:36-05:00 | commit 2026-12-09T09:08:35-08:00 | cmd/compile: return SIMD obj registers from ssa.ObjRegForAbiReg
+188acd2bde | author 2026-12-08T18:43:52-05:00 | commit 2026-12-09T09:05:53-08:00 | cmd/compile/internal/amd64: replace simdReg/maskReg/simdOrMaskReg with Value.Reg
+1029b87e95 | author 2026-12-09T11:18:22-05:00 | commit 2026-12-09T09:03:08-08:00 | go/types, types2: remove brokenAliases remnants
+727a2bbccc | author 2026-12-08T18:38:54-05:00 | commit 2026-12-09T09:02:59-08:00 | cmd/compile: make ssa.Value.Reg return SIMD obj registers directly
+be26c592b3 | author 2026-12-08T13:38:14+00:00 | commit 2026-12-09T08:19:13-08:00 | crypto/internal: specialize fips140/bigmod for wasm32
+27d233a4f1 | author 2026-12-08T22:49:05-08:00 | commit 2026-12-09T08:13:33-08:00 | cmd/compile: fix arm32 extension rules
+cee0439ab2 | author 2026-12-08T21:33:49-05:00 | commit 2026-12-09T07:59:34-08:00 | all: use linknamestd for new linknames
+44c5f6a6a3 | author 2026-12-08T22:22:39-05:00 | commit 2026-12-08T19:52:11-08:00 | go/types/.../contraire, types2/.../contraire: suppress crashes
+c3516e823c | author 2026-12-08T16:01:08-08:00 | commit 2026-12-08T17:52:46-08:00 | cmd/compile: fix loong64 shift-of-x+x rules
+31ea2d8898 | author 2026-12-08T15:39:05-08:00 | commit 2026-12-08T17:52:27-08:00 | cmd/compile: fix extend-after-shift ppc64 rules
+059b45607a | author 2026-12-08T15:16:32-08:00 | commit 2026-12-08T17:52:05-08:00 | cmd/compile: fix loong64 zero extension rule
+77aed06d63 | author 2026-12-08T14:32:11-08:00 | commit 2026-12-08T17:14:58-08:00 | net/smtp: document as not hardened
+1aa8af4a44 | author 2026-12-08T14:26:30-08:00 | commit 2026-12-08T17:14:46-08:00 | net/rpc/jsonrpc: document as not hardened
+6d73fea8fa | author 2026-12-08T14:17:11-08:00 | commit 2026-12-08T17:14:36-08:00 | net/http/cgi, net/http/fcgi: document as not hardened
+594a7effb5 | author 2026-11-25T13:49:23-05:00 | commit 2026-12-08T16:30:59-08:00 | cmd/go: treat go.vet enable declarations as module-loading edges
+ed9e6c5c56 | author 2026-12-08T17:34:20-05:00 | commit 2026-12-08T15:25:48-08:00 | all: update to x/net v0.64.0
+596554ebd6 | author 2026-09-07T20:00:47+08:00 | commit 2026-12-08T15:14:23-08:00 | simd: support wasm32
+ecbec10eff | author 2026-12-05T14:50:41-05:00 | commit 2026-12-08T15:04:22-08:00 | encoding/xml: do not call Value.Interface for an innerxml field
+2e6960a491 | author 2026-12-05T14:50:13-05:00 | commit 2026-12-08T15:04:16-08:00 | encoding/asn1: use Value.IsZero to detect an omitted optional field
+71f2fe7aa9 | author 2026-12-05T14:31:07-05:00 | commit 2026-12-08T15:04:10-08:00 | database/sql/driver: check CanInterface before following a pointer
+fceabfbf63 | author 2026-12-05T14:28:08-05:00 | commit 2026-12-08T15:04:03-08:00 | text/template, html/template: handle values that cannot be interfaced
+91dfe864d8 | author 2026-12-08T17:36:33-05:00 | commit 2026-12-08T14:52:46-08:00 | go/types/.../contraire, types2/.../contraire: stop suppressing panics
+9a0c2a9d40 | author 2026-12-06T12:45:22+00:00 | commit 2026-12-08T14:49:42-08:00 | runtime: fix notesleep cgo_yield loop condition in lock_sema
+49f342394f | author 2026-12-06T20:12:40+00:00 | commit 2026-12-08T14:48:40-08:00 | cmd/compile: fix DWARF location list updates on register spills
+8a10f4fe04 | author 2026-11-18T11:36:12+00:00 | commit 2026-12-08T14:45:49-08:00 | cmd/compile: add tests for returns in range-over-func loop bodies
+f07c79ef31 | author 2026-12-08T14:38:47-05:00 | commit 2026-12-08T14:30:48-08:00 | go/types, types2: traverse aliases in hasVarSize
+a8b1d41a37 | author 2026-12-06T07:39:10+00:00 | commit 2026-12-08T14:00:36-08:00 | cmd/compile: keep call init order before arg temps in b.Loop
+258d9955bd | author 2026-11-19T13:39:26-08:00 | commit 2026-12-08T13:59:50-08:00 | cmd/compile: widen the inputs a zero-extension removal depends on
+0a7373edf6 | author 2026-12-03T22:50:17-08:00 | commit 2026-12-08T13:59:18-08:00 | cmd/compile: more extension tests
+88d589bb3f | author 2026-09-15T11:03:40-07:00 | commit 2026-12-08T13:58:44-08:00 | cmd/compile: redo how redundant sign/zero extension removal is handled
+ff2df52164 | author 2026-12-08T01:17:34+00:00 | commit 2026-12-08T13:29:34-08:00 | cmd/compile: fix int32 overflow when folding SUBQconst pairs on amd64
+5285839196 | author 2026-12-08T14:42:02-05:00 | commit 2026-12-08T13:16:40-08:00 | lib/time: update to 2026f/2026f
+c884e0bff5 | author 2026-12-02T21:09:34+00:00 | commit 2026-12-08T13:03:32-08:00 | cmd/compile: fixes to loop treatment in simd specialization (midway)
+4b65d10072 | author 2026-12-05T17:54:14-05:00 | commit 2026-12-08T12:13:56-08:00 | cmd/compile: more tests for sign/zero extension CL 833045
+607a044aec | author 2026-11-15T08:27:54-08:00 | commit 2026-12-08T12:11:44-08:00 | test: add more sign/zero extension tests
+837a23e469 | author 2026-12-05T14:11:09-05:00 | commit 2026-12-08T11:18:00-08:00 | reflect: disallow copies of not-in-heap values
+c4af22ec49 | author 2026-12-05T14:00:23-05:00 | commit 2026-12-08T10:24:25-08:00 | cmd/compile: reject conversion of not-in-heap values to interfaces
+88a25229e3 | author 2026-12-08T13:02:40-05:00 | commit 2026-12-08T10:18:37-08:00 | go/types/.../contraire, types2/.../contraire: suppress panics for #83876
+4ce11907cf | author 2026-12-07T15:39:57-05:00 | commit 2026-12-08T10:17:22-08:00 | cmd/go/internal/cache: use a more conservative trim baseline for large projects
+0e167b72ce | author 2026-12-05T12:27:03-05:00 | commit 2026-12-08T10:13:29-08:00 | reflect: do not treat pointers to not-in-heap types as GC pointers in calls
+1dcb4a9a0d | author 2026-12-04T18:13:58-05:00 | commit 2026-12-08T09:59:35-08:00 | reflect: reject allocation of not-in-heap types
+d04ec0e9d1 | author 2026-12-04T18:11:30-05:00 | commit 2026-12-08T09:56:50-08:00 | reflect: fix synthesized pointer and slice types for not-in-heap elements
+e3f4f6fc9f | author 2026-12-04T18:06:49-05:00 | commit 2026-12-08T09:51:26-08:00 | reflect: propagate not-in-heap through ArrayOf and StructOf
+04ddda32fc | author 2026-11-20T11:28:04-08:00 | commit 2026-12-08T09:51:20-08:00 | encoding/json: avoid repeated error allocation with legacy error semantics
+10c082b25e | author 2026-11-19T17:33:25-08:00 | commit 2026-12-08T09:51:13-08:00 | mime/multipart: don't pin a large content-disposition header
+cc2ba941aa | author 2026-11-19T16:15:58-08:00 | commit 2026-12-08T09:51:05-08:00 | all: avoid excessive allocations in MIME media type decoding
+1bdf4243a9 | author 2026-12-04T18:01:05-05:00 | commit 2026-12-08T09:47:54-08:00 | internal/abi, cmd/compile: record not-in-heap in type descriptors
+a94cb05334 | author 2026-11-30T16:20:33-08:00 | commit 2026-12-08T09:37:12-08:00 | cmd/compile: require nil check if pointer is used outside FaultOnNil* insns
+ae26abab08 | author 2026-12-02T16:59:31-05:00 | commit 2026-12-08T09:19:16-08:00 | go/types, types2: add unsafe.Sizeof to contraire
+e74b69a6d5 | author 2026-12-08T16:37:36+00:00 | commit 2026-12-08T09:18:37-08:00 | math/rand: reject non-finite Zipf parameters
+3d011224d3 | author 2026-12-05T13:50:35-05:00 | commit 2026-12-08T09:01:09-08:00 | cmd/compile: do not use convTslice for slices of not-in-heap types
+a8277a01ce | author 2026-12-05T12:42:38-05:00 | commit 2026-12-08T08:58:20-08:00 | cmd/compile: store data pointer of not-in-heap slices in split stores
+1fc5491894 | author 2026-12-05T12:38:31-05:00 | commit 2026-12-08T08:43:05-08:00 | cmd/compile: reject slice literals of not-in-heap types
+4084096d51 | author 2026-12-05T12:34:40-05:00 | commit 2026-12-08T08:42:56-08:00 | cmd/compile: reject not-in-heap map and chan types everywhere
+cee2a103a6 | author 2026-12-07T21:31:09-05:00 | commit 2026-12-08T08:21:04-08:00 | net/http: fix inaccurate HTTP/2 limits
+3e7e64afb7 | author 2026-12-07T14:03:02-05:00 | commit 2026-12-08T08:21:00-08:00 | net/http/internal/http2: release empty dataBuffer chunks on Read
+cc5b1d79ea | author 2026-12-04T18:26:30+00:00 | commit 2026-12-08T08:16:10-08:00 | net: mention HardwareAddr / IPMask netmarshal GODEBUG
+f5ade15869 | author 2026-12-07T17:03:07-05:00 | commit 2026-12-08T07:56:49-08:00 | go/types, types2: integrate contraire with the invariant suite
+df9a530f25 | author 2026-12-07T16:57:55-05:00 | commit 2026-12-08T07:56:41-08:00 | go/types: generate contraire
+13e0ea1645 | author 2026-12-07T16:44:31-05:00 | commit 2026-12-08T07:56:33-08:00 | cmd/compile/internal/contraire: move contraire into types2
+d1b8f660cb | author 2026-12-07T16:21:10-05:00 | commit 2026-12-08T07:56:24-08:00 | cmd/compile/internal/contraire: drop -std flag
+e68cedc668 | author 2026-12-07T15:52:07-05:00 | commit 2026-12-08T07:56:16-08:00 | go/types, types2: extract invariant validation into internal/validate
+0ae9e4dea6 | author 2026-12-05T07:05:55+00:00 | commit 2026-12-08T07:05:54-08:00 | cmd/cgo: read values of unsigned 64-bit enums as unsigned
+1192fc9be8 | author 2026-12-04T17:54:17-05:00 | commit 2026-12-08T05:34:50-08:00 | reflect: store pointers to not-in-heap types indirectly in Values
+747bcf6f41 | author 2026-12-07T14:41:12-08:00 | commit 2026-12-07T18:27:07-08:00 | net/http: disable default OPTIONS * handler for http2.ServeConn
+5642724fac | author 2026-12-07T14:00:48-05:00 | commit 2026-12-07T18:23:37-08:00 | net/http/internal/http2: restore 16KiB default client MaxReadFrameSize
+4c6cb90a60 | author 2026-12-07T22:23:54+00:00 | commit 2026-12-07T18:10:18-08:00 | cmd/compile: mark simd dispatch functions as wrappers
+99eecde402 | author 2026-12-07T17:31:53-08:00 | commit 2026-12-07T17:53:29-08:00 | cmd/compile: test for correct uintptr/unsafe.Pointer conversion
+60f42fb3e2 | author 2026-12-04T15:57:22-05:00 | commit 2026-12-07T17:32:24-08:00 | go/types, types2: identify invariant violations
+25382077bf | author 2026-12-07T17:10:05-05:00 | commit 2026-12-07T17:29:32-08:00 | cmd/compile/internal/contraire: allow suppressing failure modes
+514b1758ec | author 2026-12-03T21:29:07-08:00 | commit 2026-12-07T17:26:14-08:00 | cmd/compile: add Convert ops when doing store+load of ptr/nonptr pair
+9013abea94 | author 2026-12-02T15:24:31-08:00 | commit 2026-12-07T15:42:01-08:00 | image/jpeg: limit scan count and validate progressive scan progression
+1d9e066693 | author 2026-12-03T08:07:07-08:00 | commit 2026-12-07T15:32:48-08:00 | cmd/dist: mark aix/ppc64 as broken
+17f8db8ef6 | author 2026-12-03T03:56:44+05:30 | commit 2026-12-07T15:20:12-08:00 | bufio: set lastByte correctly when ReadLine puts back a '\r'
+75fc2013cf | author 2026-11-05T20:00:13-05:00 | commit 2026-12-07T15:16:41-08:00 | cmd/go: test: report non-hermetic analyzers
+5791b813f1 | author 2026-11-18T16:30:59-05:00 | commit 2026-12-07T15:09:00-08:00 | cmd/compile: emit structured Wasm control flow under GOWASM=stackswitch
+85a93f59dc | author 2026-11-18T16:30:45-05:00 | commit 2026-12-07T15:08:38-08:00 | cmd/compile/internal/ssacompile: add the Wasm structure pass
+395c80cd67 | author 2026-11-15T17:49:48-05:00 | commit 2026-12-07T15:07:37-08:00 | runtime/pprof: keep test PCs inside f1 and f2 on Wasm
+7ab5f740ea | author 2026-11-18T16:37:52-05:00 | commit 2026-12-07T15:04:34-08:00 | cmd/internal/obj/wasm: drop call resume points under GOWASM=stackswitch
+11f6eabaf5 | author 2026-11-20T13:48:44-05:00 | commit 2026-12-07T15:04:21-08:00 | runtime: return from nested js callbacks without waiting for idle
+ba442e0637 | author 2026-12-07T15:53:44+00:00 | commit 2026-12-07T15:00:15-08:00 | cmd/compile/internal/syntax: fix EndPos for slice expressions
+0b60fb0b8e | author 2026-11-12T20:20:20-05:00 | commit 2026-12-07T14:07:20-08:00 | runtime, cmd/internal/obj/wasm: recover panics across host calls
+fa661ffd62 | author 2026-11-18T16:36:51-05:00 | commit 2026-12-07T14:06:56-08:00 | cmd/internal/obj/wasm, runtime: unwind panics to the recovering frame
+f56e37bf7d | author 2026-12-04T22:34:41-05:00 | commit 2026-12-07T12:54:07-08:00 | cmd/compile: share panic block in SIMD immediate jump tables
+56394b1b60 | author 2026-12-04T14:00:24-05:00 | commit 2026-12-07T12:51:04-08:00 | cmd/compile: emit VZEROUPPER only where the upper bits may be dirty
+9c9a26eb29 | author 2026-12-04T13:16:54-05:00 | commit 2026-12-07T12:29:52-08:00 | cmd/compile: clear upper vector bits before calls and returns on amd64
+c34284f7e0 | author 2026-12-05T11:23:33-05:00 | commit 2026-12-07T12:24:18-08:00 | cmd/internal/obj/x86: clear upper vector bits before morestack
+674072970e | author 2026-12-04T22:25:22-05:00 | commit 2026-12-07T12:21:20-08:00 | runtime, cmd/compile: clear AVX upper bits in gopanic and block on amd64
+d05932a667 | author 2026-11-29T22:41:17-05:00 | commit 2026-12-07T11:59:30-08:00 | cmd/compile: restrict escape self-assignment filter in multi-assignments
+b01a231103 | author 2026-12-06T07:38:36+00:00 | commit 2026-12-07T11:48:03-08:00 | go/types, types2: fix array length tracking when indexing type parameters
+852a874c79 | author 2026-12-02T19:22:46+00:00 | commit 2026-12-07T11:40:00-08:00 | math/cmplx: keep the sign of imag(x) in Sqrt after rescaling
+5089b926ab | author 2026-12-05T17:54:44+09:00 | commit 2026-12-07T11:27:41-08:00 | cmd/compile: don't fold SB into MOV*BR on s390x
+70f3c95d47 | author 2026-11-27T02:52:17+05:30 | commit 2026-12-07T11:22:02-08:00 | cmd/compile: pass the word mask to the ppc64 rotate rules
+416540c1e8 | author 2026-12-06T17:14:04+00:00 | commit 2026-12-07T11:11:40-08:00 | cmd/compile, runtime: document variablemakethreshold size class requirement
+70f1bbd876 | author 2026-12-07T09:34:34-08:00 | commit 2026-12-07T10:26:15-08:00 | Revert "cmd/link: enable internal linking PIE on freebsd/amd64"
+7b384e7f7c | author 2026-12-01T10:22:28-05:00 | commit 2026-12-07T09:58:56-08:00 | cmd/go: report the go.vet declaration that enabled an analyzer
+c1eba181c0 | author 2026-10-11T14:20:16+03:00 | commit 2026-12-07T09:38:35-08:00 | internal/poll, runtime: retry datagram writes after EAGAIN
+085fde4b7d | author 2026-12-06T19:09:56+01:00 | commit 2026-12-07T07:06:11-08:00 | cmd/go: run a subprocess instead of exec on Plan 9
+22b67d1f2c | author 2026-11-18T16:33:27-05:00 | commit 2026-12-07T06:35:57-08:00 | cmd/internal/obj/wasm: test preprocess output without GOWASM=stackswitch
+8b87348ac0 | author 2026-11-18T16:30:38-05:00 | commit 2026-12-07T06:33:34-08:00 | runtime: throw $exit from exit under GOWASM=stackswitch
+78b766c92f | author 2026-12-04T07:28:48+01:00 | commit 2026-12-07T01:18:04-08:00 | runtime/pprof: drop unused metrics read in writeHeapInternal
+d67cb8fcbc | author 2026-12-04T07:25:23+01:00 | commit 2026-12-07T01:17:43-08:00 | runtime: refer to memory profiles in the plural in mprof.go
+d625c8eeec | author 2026-12-04T09:26:30+01:00 | commit 2026-12-07T01:17:23-08:00 | runtime/pprof: frame procmem docs around process memory rather than RSS
+2b4de27439 | author 2026-12-05T15:46:32+00:00 | commit 2026-12-06T19:21:18-08:00 | cmd/covdata, internal/coverage: replace stale MD5 references
+286791cc09 | author 2026-12-05T08:28:19+00:00 | commit 2026-12-06T19:20:27-08:00 | reflect: reject send-only channels in Type.CanSeq
+8e59a975b3 | author 2026-12-05T08:07:56+00:00 | commit 2026-12-06T19:18:55-08:00 | reflect: correct the documented Value.String format
+eb34da3bdc | author 2026-11-22T07:55:01+00:00 | commit 2026-12-06T19:17:59-08:00 | bytes: clarify Split results for empty and boundary inputs
+704e6bb141 | author 2026-12-04T11:19:54+00:00 | commit 2026-12-06T19:14:11-08:00 | reflect: check comparability of zero-length array types
+eb0f49bc95 | author 2026-11-30T14:56:20-08:00 | commit 2026-12-06T06:02:10-08:00 | crypto/tls: don't provide QUIC early data read secret until verify
+6b5c4f5c45 | author 2026-11-25T13:48:05-05:00 | commit 2026-12-05T17:18:32-08:00 | cmd/go: honor go.vet files outside std
+0ef6ddc5c6 | author 2026-12-04T07:12:18+01:00 | commit 2026-12-05T09:01:55-08:00 | runtime/pprof: rename remaining rss* procmem identifiers to procmem*
+ebb2c53226 | author 2026-12-03T18:02:15+01:00 | commit 2026-12-05T09:01:47-08:00 | runtime/pprof: rename memory.go and memory_test.go to procmem.go and procmem_test.go
+aff33660f5 | author 2026-12-04T07:30:37+01:00 | commit 2026-12-05T09:01:39-08:00 | runtime/pprof: rename procmem sample type from memory_space to procmem_space
+40a00e1158 | author 2026-12-03T18:02:14+01:00 | commit 2026-12-05T09:01:30-08:00 | runtime, runtime/pprof, net/http/pprof: rename memory profile to procmem
+aa4949ab3d | author 2026-11-28T12:03:10-05:00 | commit 2026-12-05T04:46:36-08:00 | runtime: check wg.elem bounds before adding elemsize in findwghi
+9067494c61 | author 2026-12-03T14:16:31+08:00 | commit 2026-12-04T20:14:23-08:00 | cmd/compile: avoid folding conditional SUBW on riscv64
+2e937a979c | author 2026-12-01T23:41:29+00:00 | commit 2026-12-04T19:55:01-08:00 | runtime: count leaked goroutines as durably blocked in synctest bubbles
+23a2e42b24 | author 2026-12-04T15:08:11-05:00 | commit 2026-12-04T14:27:32-08:00 | crypto/go.vet: enable fipsdit analyzer in crypto tree
+cf00cbea92 | author 2026-12-03T10:29:45+01:00 | commit 2026-12-04T13:29:56-08:00 | os: ignore EINTR in (*Root).{Rename,Link,Symlink}
+e2a64d8480 | author 2026-12-03T14:16:41+01:00 | commit 2026-12-04T13:29:48-08:00 | internal/poll: ignore EINTR in (*FD).Fchdir
+de63c93836 | author 2026-12-04T15:59:20-05:00 | commit 2026-12-04T13:26:34-08:00 | cmd/go: run the go.vet overlay tests on Windows
+89aae5f8ab | author 2026-11-12T16:13:20+00:00 | commit 2026-12-04T13:23:47-08:00 | cmd/compile: put stack offsets into wasm loads and stores
+212859f359 | author 2026-12-04T16:46:54+00:00 | commit 2026-12-04T13:21:05-08:00 | testing: document the B/op and allocs/op benchmark columns
+1c52a60bf8 | author 2026-12-04T15:32:59-05:00 | commit 2026-12-04T13:20:56-08:00 | crypto/tls: add tlskex and tlsauth GODEBUG settings
+fbcaf99ac0 | author 2026-12-01T19:17:36+00:00 | commit 2026-12-04T13:20:53-08:00 | net/netip: preserve the zero Addr in Next
+e8def4047f | author 2026-11-25T00:28:43+00:00 | commit 2026-12-04T13:20:45-08:00 | os: avoid kill(-1) when Signal races with Release
+0a8418d92f | author 2026-12-03T15:40:38+01:00 | commit 2026-12-04T13:17:52-08:00 | cmd/go/internal/web: fatal on failed Get in TestUserAgent
+2bba4454b5 | author 2026-12-04T05:55:04+00:00 | commit 2026-12-04T13:17:43-08:00 | go/doc/comment: preserve arbitrary list numbers in Markdown
+2e0ff1095d | author 2026-11-28T21:58:09+00:00 | commit 2026-12-04T13:14:22-08:00 | cmd/go/internal/auth: run 'git credential approve/reject' in GOAUTH dir
+6a241febce | author 2026-11-18T16:30:38-05:00 | commit 2026-12-04T12:38:57-08:00 | cmd/internal/testwasm: test the modules linked under GOWASM=stackswitch
+395913f525 | author 2026-11-18T15:32:00-05:00 | commit 2026-12-04T12:38:26-08:00 | runtime, cmd/internal/obj/wasm: run //go:wasmexport in a continuation
+e56d62c6b7 | author 2026-11-18T15:32:00-05:00 | commit 2026-12-04T12:38:10-08:00 | runtime: reuse one continuation per level of host callback
+0430a57d41 | author 2026-11-18T15:26:39-05:00 | commit 2026-12-04T12:31:47-08:00 | runtime: pool dead goroutines' continuations under GOWASM=stackswitch
+f195425bc5 | author 2026-11-18T15:24:50-05:00 | commit 2026-12-04T12:31:14-08:00 | runtime, cmd/internal/obj/wasm: switch goroutines with Wasm continuations
+28e60c4c3a | author 2026-10-28T17:00:19-04:00 | commit 2026-12-04T12:24:42-08:00 | runtime: add wasm_scheduler_loop, wasm_resume, and wasm_goentry
+ed85594ba0 | author 2026-11-16T16:15:00-05:00 | commit 2026-12-04T12:21:54-08:00 | cmd/internal/obj/wasm, cmd/link/internal/wasm: add Throw and TryTable
+9fcc512f24 | author 2026-11-30T17:41:43-05:00 | commit 2026-12-04T12:17:08-08:00 | cmd/go: require ML-DSA signature alongside Ed25519 for sum.golang.org
+ad935b611a | author 2026-11-30T17:41:43-05:00 | commit 2026-12-04T12:16:45-08:00 | all: update to x/mod@dd05bf97a6a5
+1731f45c39 | author 2026-11-17T15:44:46-05:00 | commit 2026-12-04T12:07:12-08:00 | cmd/go/internal/checks/vetfilesexperiment: housekeeping check
+9d5807a09a | author 2026-12-03T09:31:45-05:00 | commit 2026-12-04T11:44:05-08:00 | crypto/tls: send P-384 as the 2nd default key share
+108707de74 | author 2026-12-04T10:37:21-05:00 | commit 2026-12-04T11:32:00-08:00 | cmd/cgo,cmd/go: remove broken builder check from cgobindings check
+6fb89cf0c5 | author 2026-11-28T15:25:26-07:00 | commit 2026-12-04T11:26:20-08:00 | sync: hand off the P to the writer woken by RUnlock
+71f2cd330d | author 2026-10-28T17:15:39-04:00 | commit 2026-12-04T11:09:25-08:00 | cmd/go: define GOWASM_stackswitch for Wasm assembly
+7f75be471b | author 2026-10-28T17:00:19-04:00 | commit 2026-12-04T11:06:39-08:00 | cmd/internal/obj/wasm, cmd/link/internal/wasm: test existing encodings
+97a6ae621a | author 2026-11-20T13:47:16-05:00 | commit 2026-12-04T11:03:13-08:00 | cmd/go: compute arch tool tags from go.env values
+88d59863f0 | author 2026-11-24T11:24:45-08:00 | commit 2026-12-04T11:01:41-08:00 | runtime: deflake TestPingPongHog
+e81d1ed3da | author 2026-12-03T21:29:56-05:00 | commit 2026-12-04T10:53:34-08:00 | cmd/go: test: support go.vet disable by reference
+ae3ccd98ac | author 2026-12-01T14:51:09-05:00 | commit 2026-12-04T10:35:23-08:00 | runtime: make TestHasAVX independent of GODEBUG
+0356517f65 | author 2026-11-25T15:30:12-05:00 | commit 2026-12-04T10:08:13-08:00 | cmd/go: test: configure core vet checks using go.vet files
+ab2c6b20da | author 2026-11-17T12:41:18+00:00 | commit 2026-12-04T09:16:41-08:00 | runtime: fix order of m.vdso* writes
+b99f446dc4 | author 2026-12-03T11:47:34-05:00 | commit 2026-12-04T08:44:26-08:00 | crypto/tls: clarify which UPKI errors fail the handshake
+146327d7b3 | author 2026-11-25T15:30:10-05:00 | commit 2026-12-03T16:25:48-08:00 | cmd/go/internal/vetfile: parse go.vet files
+ae2c2b417c | author 2026-12-03T14:21:06-05:00 | commit 2026-12-03T15:19:51-08:00 | cmd/go/internal/work: clean up object files once packed
+546bf4cc42 | author 2026-12-03T16:33:45-05:00 | commit 2026-12-03T14:57:28-08:00 | cmd/compile/internal/contraire: add trailing newline to ouptut files
+aa9ae07ce5 | author 2026-12-03T16:21:45-05:00 | commit 2026-12-03T14:57:18-08:00 | cmd/compile/internal/contraire: make timeout configurable
+19e48c05b8 | author 2026-09-07T20:00:47+08:00 | commit 2026-12-03T12:08:01-08:00 | all: enable the wasip1/wasm32 port
+b57f2d2694 | author 2026-12-03T08:23:30+00:00 | commit 2026-12-03T12:06:19-08:00 | bufio: reject UnreadRune after a Read or ReadSlice that returns no data
+1e2c62db45 | author 2026-12-03T14:33:25-05:00 | commit 2026-12-03T11:57:14-08:00 | cmd/fix: remove omitzero from the suite
+af3811dd36 | author 2026-12-03T11:28:10-05:00 | commit 2026-12-03T11:46:45-08:00 | go/types/exportdata: skip on noopt builder
+3884b860eb | author 2026-12-03T13:57:43-05:00 | commit 2026-12-03T11:15:54-08:00 | cmd/compile/internal/contraire: further increase timeout
+765aa02cd9 | author 2026-12-03T13:57:20-05:00 | commit 2026-12-03T11:15:45-08:00 | cmd/compile/internal/contraire: reduce trials on longtest builders
+1b7bab1ea8 | author 2026-12-02T23:08:17+05:30 | commit 2026-12-03T08:55:52-08:00 | hash/maphash: flush a full buffer in WriteComparable
+370863bab1 | author 2026-12-02T18:21:45-05:00 | commit 2026-12-03T08:22:49-08:00 | cmd/compile/internal/contraire: give trials a reasonable default
+b30ccffde9 | author 2026-12-02T18:15:41-05:00 | commit 2026-12-03T08:22:42-08:00 | cmd/compile/internal/contraire: bump up timeout
+afe85f586a | author 2026-12-02T16:48:23-05:00 | commit 2026-12-03T08:16:59-08:00 | cmd/compile/internal/contraire: add array types
+43cd737cdc | author 2026-12-02T16:43:33-05:00 | commit 2026-12-03T08:16:53-08:00 | cmd/compile/internal/contraire: add slice types
+e78d82f4c9 | author 2026-12-02T16:42:01-05:00 | commit 2026-12-03T08:16:46-08:00 | cmd/compile/internal/contraire: add map types
+7765e59d67 | author 2026-12-02T14:39:42-05:00 | commit 2026-12-03T07:36:21-08:00 | all: use go/types/exportdata instead of vendored gcexportdata
+a298359589 | author 2026-11-23T18:15:25-05:00 | commit 2026-12-03T07:36:08-08:00 | go/types/exportdata: publish codec for i-format type export data
+1d26622c9c | author 2026-12-02T23:30:13-05:00 | commit 2026-12-03T07:28:18-08:00 | go/analysis: document String methods
+766d2941bd | author 2026-12-02T16:34:04-05:00 | commit 2026-12-03T06:51:25-08:00 | cmd/compile/internal/contraire: add support for aliases
+feba533eb2 | author 2026-12-02T16:27:28-05:00 | commit 2026-12-03T06:48:22-08:00 | cmd/compile/internal/contraire: guard typeExpr depth
+c3a64c8be9 | author 2026-12-02T15:04:45-05:00 | commit 2026-12-03T06:48:13-08:00 | cmd/compile/internal/contraire: put another head on contraire
+1313f54b53 | author 2026-11-25T13:25:01-05:00 | commit 2026-12-03T06:45:10-08:00 | cmd/compile/internal/contraire: put head on contraire
+9f5405cb10 | author 2026-09-07T20:00:36+08:00 | commit 2026-12-03T06:27:24-08:00 | runtime, syscall: use typed WASI pointers on wasm32
+74f57fa2fc | author 2026-11-29T23:07:35-05:00 | commit 2026-12-02T19:18:19-08:00 | cmd/compile: check for negative shift values in combineStores
+b625939c65 | author 2026-12-02T14:00:01-08:00 | commit 2026-12-02T18:14:59-08:00 | reflect: zero both words when calling Set with a nil interface
+9918e5a29e | author 2026-12-02T11:10:39+01:00 | commit 2026-12-02T18:14:49-08:00 | os: ignore EINTR in (*Root).Lstat and (*Root).Stat
+94c71c0755 | author 2026-12-02T19:35:05-05:00 | commit 2026-12-02T17:37:55-08:00 | cmd/go/internal/cache: skip TestCacheLogRotation on wasip1
+eb4e81a9a4 | author 2026-12-02T13:26:05-08:00 | commit 2026-12-02T15:42:09-08:00 | go/types, types2: don't use generic parameter types for untyped composite literals
+00722f832c | author 2026-12-02T20:22:05+00:00 | commit 2026-12-02T14:50:26-08:00 | go/token: avoid overflow in File.Offset for positions before the file
+ce991fa819 | author 2026-12-02T20:21:40+00:00 | commit 2026-12-02T14:50:18-08:00 | go/types, types2: fix order-dependent variadic check in NewSignatureType
+0702ed104f | author 2026-11-30T14:56:20-08:00 | commit 2026-12-02T14:50:08-08:00 | net/http: handle runtime.Goexit in handlers, panics in some hooks
+ec7267caa3 | author 2026-09-07T20:00:34+08:00 | commit 2026-12-02T14:21:07-08:00 | all: share WebAssembly library implementations with wasm32
+c7505270f4 | author 2026-12-02T17:46:26+01:00 | commit 2026-12-02T13:12:11-08:00 | test: add regression test for s390x "width not calculated" ICE
+4d188ce6a4 | author 2026-12-01T12:38:32+00:00 | commit 2026-12-02T12:50:15-08:00 | math: fix sign of J1 for small negative arguments
+e4710a89e8 | author 2026-11-24T15:40:12-08:00 | commit 2026-12-02T11:31:12-08:00 | net/http: add GODEBUG=httptransportcancelrequest=1
+8a6f1b1746 | author 2026-11-25T12:26:21-05:00 | commit 2026-12-02T11:28:38-08:00 | cmd/compile/internal/compare: implement the driver

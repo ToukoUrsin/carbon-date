@@ -1,0 +1,300 @@
+e21022f5 | author 2026-12-15T11:52:25+00:00 | commit 2026-12-16T13:49:52+11:00 | upstream: Regress test for junk in MaxStartups and
+37866559 | author 2026-12-15T23:45:33+00:00 | commit 2026-12-16T13:49:38+11:00 | upstream: Document mldsa87_p384 files
+7ca15aa2 | author 2026-12-15T21:32:22+00:00 | commit 2026-12-16T13:49:29+11:00 | upstream: satisfy weak warning checks in older compilers; ok djm
+e50fdeca | author 2026-12-15T12:13:18+00:00 | commit 2026-12-16T13:49:29+11:00 | upstream: Pref reordering with '^' should still allow algorithm
+ce620076 | author 2026-12-15T11:57:51+00:00 | commit 2026-12-15T22:59:34+11:00 | upstream: same deal; sscanf() isn't great so use a manual parser +
+c9ed671c | author 2026-12-15T11:51:58+00:00 | commit 2026-12-15T22:58:50+11:00 | upstream: don't rely on sscanf(3) to parse colon-separated lists of
+e6aacbcd | author 2026-12-15T11:45:12+00:00 | commit 2026-12-15T22:46:44+11:00 | upstream: regress test for long LocalForward
+0a3408e9 | author 2026-12-15T10:16:00+00:00 | commit 2026-12-15T22:46:43+11:00 | upstream: regress test for "name,name key" known_hosts lines vs
+6cc628d9 | author 2026-12-15T10:06:38+00:00 | commit 2026-12-15T22:46:38+11:00 | upstream: regress test for GatewayPorts vs PermitListen
+89e3813b | author 2026-12-15T11:44:46+00:00 | commit 2026-12-15T22:46:31+11:00 | upstream: don't silently truncate overly long LocalForward and
+eefc4a8d | author 2026-12-15T22:36:33+11:00 | commit 2026-12-15T22:36:33+11:00 | avoid overflow in getline() replacement
+9d9d7af0 | author 2026-12-15T11:23:22+00:00 | commit 2026-12-15T22:24:25+11:00 | upstream: reject overly long usernames and certificate principal names
+a4de1105 | author 2026-12-15T11:12:45+00:00 | commit 2026-12-15T22:13:22+11:00 | upstream: be more strict in cipher_init(), require that the key length
+25c854e2 | author 2026-12-15T22:02:11+11:00 | commit 2026-12-15T22:02:11+11:00 | handle being started with argv[0]="" and empty env
+0bafbec5 | author 2026-12-15T21:51:43+11:00 | commit 2026-12-15T21:51:43+11:00 | avoid some out of bounds reads on NaN/Inf
+11788a7e | author 2026-12-15T10:14:58+00:00 | commit 2026-12-15T21:19:25+11:00 | upstream: rename variable because of -Wshadow
+2ebf244a | author 2026-12-15T10:13:09+00:00 | commit 2026-12-15T21:19:25+11:00 | upstream: don't try to update known_hosts lines via UpdateHostkeys
+2655a539 | author 2026-12-15T10:06:19+00:00 | commit 2026-12-15T21:19:25+11:00 | upstream: in a battle of GatewayPorts=yes vs PermitListen, make
+c416c96e | author 2026-12-15T20:00:24+11:00 | commit 2026-12-15T20:00:24+11:00 | fix sshsig ECDSA384-SK inside ENABLE_SK too
+637fdd7b | author 2026-12-15T19:57:32+11:00 | commit 2026-12-15T19:57:32+11:00 | move ECDSA384-SK tests to inside ENABLE_SK block
+fdc6f43a | author 2026-12-15T08:44:32+00:00 | commit 2026-12-15T19:45:28+11:00 | upstream: sshsig.c r1.46 added support for checking FIDO user presence,
+6d728c06 | author 2026-12-15T08:44:32+00:00 | commit 2026-12-15T19:45:21+11:00 | upstream: sshsig.c r1.46 added support for checking FIDO user presence,
+15b50b78 | author 2026-12-15T05:35:51+00:00 | commit 2026-12-15T19:07:44+11:00 | upstream: regress test for legacy scp protocol filtering
+b9eb0841 | author 2026-12-15T05:13:43+00:00 | commit 2026-12-15T19:07:43+11:00 | upstream: sshsig verify-require regress test
+540bb679 | author 2026-12-15T05:05:38+00:00 | commit 2026-12-15T19:07:43+11:00 | upstream: regress test for no-touch-required in sshsig
+bb2beb64 | author 2026-12-15T06:56:12+00:00 | commit 2026-12-15T19:07:37+11:00 | upstream: limit the length of authorized_keys/authorized_principals
+242e801a | author 2026-12-15T06:12:52+00:00 | commit 2026-12-15T19:07:36+11:00 | upstream: require user-specific agent socket paths that fall
+8f7f553e | author 2026-12-15T05:34:30+00:00 | commit 2026-12-15T19:07:36+11:00 | upstream: tighten the filter used for matching paths supplied from
+47ada9f4 | author 2026-12-15T05:22:25+00:00 | commit 2026-12-15T19:07:36+11:00 | upstream: limit length of signal name in logging
+699c74a7 | author 2026-12-15T05:13:24+00:00 | commit 2026-12-15T16:14:24+11:00 | upstream: while we're here, add support for "verify-required" for
+15d503bc | author 2026-12-15T05:03:26+00:00 | commit 2026-12-15T16:14:24+11:00 | upstream: add support for no-touch-required in sshsig
+f3d3e4cc | author 2026-12-15T04:39:19+00:00 | commit 2026-12-15T16:01:16+11:00 | upstream: waitpid() on PKCS#11 helper processes
+9626d572 | author 2026-12-15T04:26:04+00:00 | commit 2026-12-15T16:00:52+11:00 | upstream: tighten permissions on existing directories during
+1b9fce02 | author 2026-12-15T01:20:35+00:00 | commit 2026-12-15T15:14:15+11:00 | upstream: Make -b easier to maintain
+5e113a3b | author 2026-12-15T01:09:59+00:00 | commit 2026-12-15T15:14:14+11:00 | upstream: ECDSA is now the default
+84e0e2eb | author 2026-12-14T22:00:38+00:00 | commit 2026-12-15T15:14:14+11:00 | upstream: sshd: verify the exchange hash in the monitor before
+99f8c73a | author 2026-12-14T10:37:09+00:00 | commit 2026-12-14T21:40:24+11:00 | upstream: regress test for dynamically-allocated forwarding
+434c7e23 | author 2026-12-14T08:15:29+00:00 | commit 2026-12-14T21:40:11+11:00 | upstream: regress tests for kex_names_valid()
+d6040381 | author 2026-12-14T07:51:41+00:00 | commit 2026-12-14T21:39:40+11:00 | upstream: regress test for kex_names_cat()
+45a66b64 | author 2026-12-14T10:36:33+00:00 | commit 2026-12-14T21:39:02+11:00 | upstream: Avoid bug where a failed remote forward with a
+e8f8080a | author 2026-12-14T08:13:06+00:00 | commit 2026-12-14T20:05:09+11:00 | upstream: reject empty tokens (e.g. ',,') in kex_names_valid()
+29f40e95 | author 2026-12-14T08:08:15+00:00 | commit 2026-12-14T20:05:09+11:00 | upstream: fix memleak of pubkeys not selected by IdentitiesOnly
+cc05d480 | author 2026-12-14T07:51:23+00:00 | commit 2026-12-14T20:05:09+11:00 | upstream: fix a bug in kex_names_cat() that could truncate a
+00e96d12 | author 2026-12-14T07:27:14+00:00 | commit 2026-12-14T20:05:09+11:00 | upstream: Handle failure in gss_indicate_mechs(), avoiding possible
+79370fb5 | author 2026-12-14T07:22:33+00:00 | commit 2026-12-14T20:05:08+11:00 | upstream: fix fd leak on ssh-keygen fork error() bz4075 from Liheng
+9d8c4c1c | author 2026-12-14T07:20:13+00:00 | commit 2026-12-14T20:05:08+11:00 | upstream: fix memory leak of challenge prompts in
+cd3ad2a4 | author 2026-12-14T07:11:48+00:00 | commit 2026-12-14T20:05:03+11:00 | upstream: make LogFacility first-match-wins
+d8759054 | author 2026-12-14T06:00:07+00:00 | commit 2026-12-14T17:00:38+11:00 | upstream: don't return success to the dispatch loop if a
+cbc196c7 | author 2026-12-14T04:38:04+00:00 | commit 2026-12-14T15:42:31+11:00 | upstream: don't use .Sx to refer to sections that only exist in other
+97f42cce | author 2026-12-14T03:35:21+00:00 | commit 2026-12-14T14:36:56+11:00 | upstream: make sure there is enough data sent through the connection
+126065d9 | author 2026-12-14T02:42:04+00:00 | commit 2026-12-14T13:47:27+11:00 | upstream: take a pwcopy() of a non-NULL getpwnam() result at the start
+2ae00cee | author 2026-12-14T13:44:58+11:00 | commit 2026-12-14T13:44:58+11:00 | depend
+0aea8567 | author 2026-12-14T02:24:12+00:00 | commit 2026-12-14T13:27:17+11:00 | upstream: off-by-one in check caused extra newline to be always
+4727833c | author 2026-12-14T02:21:32+00:00 | commit 2026-12-14T13:27:17+11:00 | upstream: ssh-pkcs11: bound ECDSA C_Sign result length by the
+202ac0fc | author 2026-12-14T02:18:22+00:00 | commit 2026-12-14T13:27:17+11:00 | upstream: ssh-agent: properly skip path in agent_cleanup_stale when
+17c70671 | author 2026-12-14T02:16:43+00:00 | commit 2026-12-14T13:26:26+11:00 | upstream: g/c unused variable after strtonum() conversion
+0dd2cc54 | author 2026-12-14T02:14:05+00:00 | commit 2026-12-14T13:26:26+11:00 | upstream: Fix max_pk_ok default not being set when
+cdb5db99 | author 2026-12-14T13:20:12+11:00 | commit 2026-12-14T13:20:12+11:00 | same for ssh_host_mldsa87_p384_key
+09099964 | author 2026-10-12T22:42:30+09:00 | commit 2026-12-14T13:19:09+11:00 | Respect sysconfdir for ssh_host_mldsa44_ed25519_key path
+57f4affe | author 2026-10-29T11:52:50+08:00 | commit 2026-12-14T13:11:47+11:00 | port-net: return failure after TUNSIFHEAD ioctl error
+21b0189a | author 2026-12-14T02:06:22+00:00 | commit 2026-12-14T13:06:51+11:00 | upstream: Use strtonum to set copy_buffer_len, and add appropriate
+35d9942b | author 2026-12-14T02:03:59+00:00 | commit 2026-12-14T13:06:51+11:00 | upstream: use strtonum() to parse num_requests and institute some
+632a1859 | author 2026-12-14T01:56:31+00:00 | commit 2026-12-14T13:06:50+11:00 | upstream: fix possible heap over-read on X11 cookie, potentially
+ab1ed5b8 | author 2026-12-14T01:52:38+00:00 | commit 2026-12-14T13:06:50+11:00 | upstream: Fix ename leak in ssh_gssapi_getclient
+a9dca063 | author 2026-12-03T00:57:26+00:00 | commit 2026-12-14T12:50:33+11:00 | seccomp sandbox: allow MAP_NORESERVE in mmap(2)
+0fdc6ab6 | author 2026-12-14T12:46:34+11:00 | commit 2026-12-14T12:46:34+11:00 | coalesce some PAM call sites in the monitor
+fd513ea3 | author 2026-12-03T13:17:43+00:00 | commit 2026-12-14T12:45:19+11:00 | monitor: start PAM for invalid users too
+eb024b44 | author 2026-12-14T01:33:48+00:00 | commit 2026-12-14T12:36:53+11:00 | upstream: regression test for previous; ok markus
+51e12e3d | author 2026-12-14T01:36:10+00:00 | commit 2026-12-14T12:36:47+11:00 | upstream: fix some cases where the function argument type (int)
+17759bec | author 2026-12-14T01:33:22+00:00 | commit 2026-12-14T12:36:46+11:00 | upstream: Refactor verify_host_key() and check_host_key() in
+bba8027a | author 2026-12-14T01:07:45+00:00 | commit 2026-12-14T12:08:27+11:00 | upstream: add barrier to avoid data-dependent timing side-channel.
+d1fbebca | author 2026-12-13T11:46:34+00:00 | commit 2026-12-13T22:49:29+11:00 | upstream: add detection for another kind of timeout that can occur
+bde56109 | author 2026-12-12T12:17:29+00:00 | commit 2026-12-13T22:49:29+11:00 | upstream: regress test for ProxyJump loop detection
+a7835d58 | author 2026-12-12T11:52:23+00:00 | commit 2026-12-13T22:49:28+11:00 | upstream: regress test for UpdateHostKeys vs symlinks
+1302b0ae | author 2026-12-12T11:47:03+00:00 | commit 2026-12-13T22:49:23+11:00 | upstream: regress test for not expanding braces in remote files
+9f1ac376 | author 2026-12-12T11:18:52+00:00 | commit 2026-12-13T22:48:00+11:00 | upstream: regression test for @revoked keys vs destination
+32ddd9f4 | author 2026-12-12T10:44:48+00:00 | commit 2026-12-13T22:48:00+11:00 | upstream: test that "scp -r foo:.* ./" doesn't match ".."
+c20fad77 | author 2026-12-12T10:26:07+00:00 | commit 2026-12-13T22:47:55+11:00 | upstream: test for certificate principals with bad characters
+b99a4dbf | author 2026-12-12T10:25:43+00:00 | commit 2026-12-13T22:47:55+11:00 | upstream: mixed case hashed known_hosts test
+3f35b940 | author 2026-12-13T09:53:17+00:00 | commit 2026-12-13T22:47:48+11:00 | upstream: better environment variable name from markus@
+bf39967e | author 2026-12-13T04:29:04+00:00 | commit 2026-12-13T22:47:30+11:00 | upstream: Add a $SSH_SCP_DISABLE environment variable that disables
+2d9647f2 | author 2026-12-13T04:25:29+00:00 | commit 2026-12-13T22:47:14+11:00 | upstream: manpage fixes from Colin Watson via bz4084
+d9672092 | author 2026-12-13T04:11:12+00:00 | commit 2026-12-13T15:16:01+11:00 | upstream: move an string construction to earlier in a loop, makes
+fd8171c2 | author 2026-12-13T04:03:15+00:00 | commit 2026-12-13T15:12:21+11:00 | upstream: transport packets can have type 0xff; previously we would
+4b8787d0 | author 2026-12-13T03:58:15+00:00 | commit 2026-12-13T15:12:20+11:00 | upstream: memleaks; from bz4045
+8e65ca15 | author 2025-09-24T07:35:43+00:00 | commit 2026-12-13T14:54:42+11:00 | Don't include an unused EVP_CIPHER_CTX_get_iv() stub
+6b4ac9d0 | author 2026-12-13T11:01:50+11:00 | commit 2026-12-13T11:01:50+11:00 | Properly remove krb5 ccache
+37e729b1 | author 2026-12-13T10:59:00+11:00 | commit 2026-12-13T10:59:00+11:00 | Revert forcing pam_acct_mgmt() to use store_conv
+909ce542 | author 2026-12-13T10:48:10+11:00 | commit 2026-12-13T10:48:10+11:00 | build 3p crypto code without -ftrapv
+d7b8a8ac | author 2026-12-12T12:24:09+00:00 | commit 2026-12-13T10:43:54+11:00 | upstream: fix possible buffer overflop in tab-completion when paths
+4b7c2269 | author 2026-12-12T12:17:04+00:00 | commit 2026-12-12T23:20:58+11:00 | upstream: don't let ProxyJump become a fork-bomb under
+a3969d6a | author 2026-12-12T12:13:17+00:00 | commit 2026-12-12T23:20:58+11:00 | upstream: monitor hardening: repeat GSSAPI mech OID supported check
+194a1f21 | author 2026-12-12T12:09:43+00:00 | commit 2026-12-12T23:20:58+11:00 | upstream: don't fall back to opening a fresh mux connection of a -O
+c6e1c57b | author 2026-12-12T12:07:50+00:00 | commit 2026-12-12T23:20:57+11:00 | upstream: monitor hardening: don't allow a compromised sshd-auth to
+7cb05981 | author 2026-12-12T12:02:12+00:00 | commit 2026-12-12T23:20:57+11:00 | upstream: avoid a silly, mild DoS where an attacker sends only \r
+2d5f53c4 | author 2026-12-12T11:51:27+00:00 | commit 2026-12-12T23:20:57+11:00 | upstream: when doing UpdateHostKeys, don't behave badly if
+d0547592 | author 2026-12-12T11:48:35+00:00 | commit 2026-12-12T23:20:57+11:00 | upstream: disable GSSAPI credential delegation if the remote
+d033d27a | author 2026-12-12T11:46:25+00:00 | commit 2026-12-12T23:20:56+11:00 | upstream: in sftp, don't glob(3) expand braces that have been
+7474f413 | author 2026-12-12T22:37:39+11:00 | commit 2026-12-12T22:37:39+11:00 | g/c auth_sock reference
+531fdf71 | author 2026-12-12T11:34:59+00:00 | commit 2026-12-12T22:37:05+11:00 | upstream: when running sshd with hostkeys hosted ssh-agent, only
+b22ca8a1 | author 2026-12-12T11:29:52+00:00 | commit 2026-12-12T22:35:36+11:00 | upstream: some extra strictness for the (off-by-default) UseDNS
+3a946e16 | author 2026-12-12T11:18:24+00:00 | commit 2026-12-12T22:35:35+11:00 | upstream: Disregard @revoked hostkeys when loading destination
+8f6b08c3 | author 2026-12-12T22:14:09+11:00 | commit 2026-12-12T22:14:09+11:00 | similar check for PAM
+0d8aae2d | author 2026-12-12T11:07:54+00:00 | commit 2026-12-12T22:12:50+11:00 | upstream: monitor hardening: check that authentication methods
+6f6dbf10 | author 2026-12-12T10:57:44+00:00 | commit 2026-12-12T22:12:50+11:00 | upstream: poison destination constraints when a session bind
+9e755ea7 | author 2026-12-12T10:55:08+00:00 | commit 2026-12-12T22:12:49+11:00 | upstream: when sftp ls lists user/group names, look up the names
+83635ae0 | author 2026-12-12T10:44:19+00:00 | commit 2026-12-12T22:12:42+11:00 | upstream: when copying dotfiles using scp, e.g. "scp -r foo:.*
+50634422 | author 2026-12-12T10:24:19+00:00 | commit 2026-12-12T22:11:56+11:00 | upstream: ensure hashed hostnames (boy do I regret adding
+442a66b0 | author 2026-12-12T10:20:42+00:00 | commit 2026-12-12T22:11:56+11:00 | upstream: when writing KRLs using ssh-keygen, atomically replace
+6e4feb7d | author 2026-12-12T10:14:48+00:00 | commit 2026-12-12T22:11:56+11:00 | upstream: don't flush kbd-int responses; let the caller do it
+afe74595 | author 2026-12-12T10:11:49+00:00 | commit 2026-12-12T22:11:55+11:00 | upstream: use debug_f() to simplify, fix some bad wrapping.
+96b307eb | author 2026-12-12T10:04:50+00:00 | commit 2026-12-12T22:11:55+11:00 | upstream: be stricted with sshsig certificate principals:
+4a2b51b7 | author 2026-12-12T09:54:05+00:00 | commit 2026-12-12T22:11:40+11:00 | upstream: use an intermediate buffer of appropriate size when
+46089b7a | author 2026-12-12T09:46:30+00:00 | commit 2026-12-12T22:09:36+11:00 | upstream: stray character in debug message
+1a9fb491 | author 2026-12-12T09:39:20+00:00 | commit 2026-12-12T22:09:36+11:00 | upstream: mention that "Match canonical" blocks are also
+fd14de37 | author 2026-12-12T09:36:22+00:00 | commit 2026-12-12T22:09:36+11:00 | upstream: Don't send authopt details to peer after authentication
+7588c2c2 | author 2026-12-12T09:27:38+00:00 | commit 2026-12-12T22:09:35+11:00 | upstream: retire the SSH_OLD_FORWARD_ADDR compat bit. It isn't
+d3950436 | author 2026-12-12T08:29:56+00:00 | commit 2026-12-12T22:09:35+11:00 | upstream: don't select PKCS#11 keys for authentication that were
+d4ea2ee3 | author 2026-12-12T08:09:47+00:00 | commit 2026-12-12T22:09:35+11:00 | upstream: recommend that the client's hostname(s) are configured
+9fc0557d | author 2026-12-12T08:07:42+00:00 | commit 2026-12-12T22:09:34+11:00 | upstream: run ssh-keysign with an empty environment to avoid
+0583566b | author 2026-12-11T17:32:56+00:00 | commit 2026-12-12T22:09:34+11:00 | upstream: new libcrux does weird stuff and some compilers need
+4db72d54 | author 2026-12-11T10:16:35+00:00 | commit 2026-12-12T22:08:45+11:00 | upstream: r1.474 (ANT-2026-KM8MV6JI) added better window
+f548f68f | author 2026-12-11T10:01:59+00:00 | commit 2026-12-12T22:08:45+11:00 | upstream: pass correct sequence number of cipher_crypt() on
+a18af5b3 | author 2026-12-11T09:57:10+00:00 | commit 2026-12-12T22:08:44+11:00 | upstream: comment for process_lock_agent() too
+5baa689a | author 2026-12-11T09:55:18+00:00 | commit 2026-12-12T22:08:44+11:00 | upstream: add a comment to remove_all_identities() to hopefully
+3b2eda60 | author 2026-12-12T21:52:16+11:00 | commit 2026-12-12T21:52:16+11:00 | lock account is /etc/passwd contains lock prefix
+dc4e139a | author 2026-12-12T21:17:40+11:00 | commit 2026-12-12T21:17:40+11:00 | drop tunnel fwd packets that can't be forwarded
+6e7b0c61 | author 2026-12-12T13:35:42+11:00 | commit 2026-12-12T13:35:42+11:00 | Define dummy values for ecdsa NIDs w/out OpenSSL.
+9f9fecb3 | author 2026-12-02T10:00:02+03:00 | commit 2026-12-12T13:08:47+11:00 | Fix fuzzing build
+41744268 | author 2026-12-10T23:42:08+00:00 | commit 2026-12-11T10:43:47+11:00 | upstream: Update to libcrux-v0.0.8, which includes some barrier
+55602ea2 | author 2026-12-10T19:56:35+00:00 | commit 2026-12-11T06:59:03+11:00 | upstream: reshuffle #ifdef to put WITH_OPENSSL in the right place
+b99a212a | author 2026-12-10T19:52:43+00:00 | commit 2026-12-11T06:56:45+11:00 | upstream: add ssh-mldsa87-p384 to allowed CA signature algorithms,
+26870ee2 | author 2026-12-10T10:08:27+00:00 | commit 2026-12-11T06:56:45+11:00 | upstream: ssh-agent: advance pollfd index, ok djm@
+17c39acb | author 2026-12-10T09:29:12+00:00 | commit 2026-12-11T06:56:45+11:00 | upstream: Ensure clients automatically learn new Hostkeys in more
+1c1ef896 | author 2026-12-09T09:35:16+00:00 | commit 2026-12-11T06:56:44+11:00 | upstream: Fix debugging log message on hostkeyupdate accounting
+3e691fba | author 2026-12-07T23:55:57+00:00 | commit 2026-12-11T06:56:44+11:00 | upstream: When multiple keys are available, prefer modern
+acb35033 | author 2026-12-07T09:01:10+00:00 | commit 2026-12-07T20:01:47+11:00 | upstream: Enable ssh-mldsa87-p384 in default proposal, preferenced
+6fb15f4c | author 2026-12-06T04:48:42+00:00 | commit 2026-12-07T20:01:47+11:00 | upstream: When doing UpdateHostKeys, move the "found XX key under
+0b7ebf77 | author 2026-12-06T01:24:14+00:00 | commit 2026-12-06T12:25:41+11:00 | upstream: rename KEY_ECDSA_SK => KEY_ECDSA_P256_SK and same for
+697b05bb | author 2026-12-06T01:22:22+00:00 | commit 2026-12-06T12:25:35+11:00 | upstream: disable p384 webauthn test until I can manually assemble
+bf77e45e | author 2026-12-06T01:24:14+00:00 | commit 2026-12-06T12:24:57+11:00 | upstream: rename KEY_ECDSA_SK => KEY_ECDSA_P256_SK and same for _CERT
+6e19e340 | author 2026-12-06T00:28:46+00:00 | commit 2026-12-06T11:31:51+11:00 | upstream: quality of life improvements:
+6cdd962b | author 2026-12-06T00:23:56+00:00 | commit 2026-12-06T11:31:51+11:00 | upstream: regress for ES384 webauthn
+76e2ec52 | author 2026-12-06T00:23:40+00:00 | commit 2026-12-06T11:30:48+11:00 | upstream: webauthn bits for ES384 keys
+2bbe81e5 | author 2026-12-06T00:13:18+00:00 | commit 2026-12-06T11:14:50+11:00 | upstream: once again I forget to cvs add stuff
+bb0564ae | author 2026-12-06T00:10:07+00:00 | commit 2026-12-06T11:14:28+11:00 | upstream: remove ENABLE_SK preprocessor
+a80500e1 | author 2026-12-06T00:06:07+00:00 | commit 2026-12-06T11:08:02+11:00 | upstream: Fix rfc4716 import of large keys (e.g. ML-DSA 87/p384)
+83cd7f35 | author 2026-12-06T11:02:57+11:00 | commit 2026-12-06T11:02:57+11:00 | depend
+da6d3a68 | author 2026-12-05T23:47:47+00:00 | commit 2026-12-06T11:02:40+11:00 | upstream: regress for ES384 FIDO keys
+67e5abf8 | author 2026-12-05T23:46:51+00:00 | commit 2026-12-06T10:58:45+11:00 | upstream: Support for ES384 FIDO keys. Tested against Yubikey and
+3faca290 | author 2026-12-05T12:43:57+00:00 | commit 2026-12-06T10:57:40+11:00 | upstream: move OPENSSL guard to Makefile
+7b3c96b0 | author 2026-12-05T12:32:34+00:00 | commit 2026-12-06T10:56:21+11:00 | upstream: Update man pages with a few missing An macros
+3ea03d57 | author 2026-12-05T09:10:08+00:00 | commit 2026-12-06T10:56:20+11:00 | upstream: Fix mandoc -Tlint warnings
+ad8bbb13 | author 2026-12-05T06:27:06+00:00 | commit 2026-12-05T20:49:58+11:00 | upstream: regress and unit tests for mldsa87-p384
+5ac268ad | author 2026-12-01T10:15:00+00:00 | commit 2026-12-05T20:45:04+11:00 | upstream: check for glob characters in filename; Antrhopic
+eeed86e8 | author 2026-11-29T10:29:08+00:00 | commit 2026-12-05T20:45:04+11:00 | upstream: test missing KnownHostsCommand
+1435ae55 | author 2026-11-29T10:10:20+00:00 | commit 2026-12-05T20:45:04+11:00 | upstream: regress test for checking multiple files are copied to a
+d2a45f10 | author 2026-11-29T10:05:06+00:00 | commit 2026-12-05T20:45:03+11:00 | upstream: unit test for addr_match_list() doing IPv6 wildcard
+006b6e66 | author 2026-11-29T10:01:25+00:00 | commit 2026-12-05T20:45:03+11:00 | upstream: regress test for ssh-keygen -Y find principals with
+1e91a743 | author 2026-11-29T05:33:50+00:00 | commit 2026-12-05T20:45:03+11:00 | upstream: regress test for accepting certificates in place of CA
+d3da69df | author 2026-11-29T05:22:33+00:00 | commit 2026-12-05T20:45:03+11:00 | upstream: unit test for addr_match_cidr_list()
+a116809b | author 2026-11-29T05:18:25+00:00 | commit 2026-12-05T20:45:02+11:00 | upstream: regress test for ChannelTimeout applying to mux proxy
+fc1155e2 | author 2026-12-05T02:22:18+00:00 | commit 2026-12-05T20:44:22+11:00 | upstream: missing comma
+3818a3ea | author 2026-12-05T01:37:35+00:00 | commit 2026-12-05T20:44:22+11:00 | upstream: missing file for ML-DSA 87 / ECDSA p384; spotted by
+995a89e4 | author 2026-12-05T01:17:37+00:00 | commit 2026-12-05T20:43:35+11:00 | upstream: more missing mldsa87_p384 bits
+85522406 | author 2026-12-05T01:02:15+00:00 | commit 2026-12-05T20:43:35+11:00 | upstream: Raise log level to 'verbose' for partially completed
+8ff3e6f9 | author 2026-12-05T00:54:49+00:00 | commit 2026-12-05T20:43:34+11:00 | upstream: mention mldsa87-p384 as keytype
+fc6f2653 | author 2026-12-05T00:42:45+00:00 | commit 2026-12-05T20:43:34+11:00 | upstream: Add support for composite ML-DSA 87 / ECDSA p384
+310181f8 | author 2026-12-04T23:02:00+00:00 | commit 2026-12-05T20:43:34+11:00 | upstream: actually change the default signature algorithm
+644bb427 | author 2026-12-04T21:18:40+00:00 | commit 2026-12-05T20:43:34+11:00 | upstream: add some omitted details and tweak markup
+f32a9f60 | author 2026-12-04T09:23:54+00:00 | commit 2026-12-05T20:43:33+11:00 | upstream: Sync man page, default key type was changed from
+0b47a8f6 | author 2026-12-03T08:41:40+00:00 | commit 2026-12-05T20:43:33+11:00 | upstream: change the default signature algorithm preference order
+5b63da24 | author 2026-12-03T08:40:32+00:00 | commit 2026-12-05T20:43:33+11:00 | upstream: switch default key type generated to ECDSA NISTP384; ok
+c512206d | author 2026-12-01T11:05:14+00:00 | commit 2026-12-05T20:43:32+11:00 | upstream: don't bail out on checking SSHFP records if an key type
+8424a6d0 | author 2026-12-01T10:58:07+00:00 | commit 2026-12-05T20:43:32+11:00 | upstream: disallow FIDO host keys for ssh-keysign, as otherwise
+4449882d | author 2026-12-01T10:55:17+00:00 | commit 2026-12-05T20:43:32+11:00 | upstream: reserve a few fds so a client that opens lots of
+1552e7e2 | author 2026-12-01T10:50:06+00:00 | commit 2026-12-05T20:19:54+11:00 | upstream: disallow FIDO application strings that contain control
+33c290d5 | author 2026-12-01T10:43:50+00:00 | commit 2026-12-05T20:19:37+11:00 | upstream: don't leave a downloaded file world-readable if the
+c5655905 | author 2026-12-01T10:33:26+00:00 | commit 2026-12-05T20:18:40+11:00 | upstream: recommend wildcard hostnames for revocations
+c51c1635 | author 2026-12-01T10:28:04+00:00 | commit 2026-12-05T20:18:40+11:00 | upstream: reuse existing sshkey_match_keyname_to_sigalgs()
+c037e297 | author 2026-12-01T10:22:39+00:00 | commit 2026-12-05T20:17:48+11:00 | upstream: when copying files specified by ssh:// URIs, don't
+dfc2b841 | author 2026-12-01T10:19:48+00:00 | commit 2026-12-05T20:17:48+11:00 | upstream: clear GSSAPI state from process memory once it is no
+dd4f252d | author 2026-12-01T10:17:41+00:00 | commit 2026-12-05T20:17:47+11:00 | upstream: check SSH_MSG_USERAUTH_REQUEST service name in monitor,
+fdea2df7 | author 2026-12-01T10:14:02+00:00 | commit 2026-12-05T20:17:42+11:00 | upstream: disallow glob(3) characters in hostnames specified on
+d511158b | author 2026-12-01T10:10:05+00:00 | commit 2026-12-05T20:17:42+11:00 | upstream: no need to leave stderr attached to unpriv sshd-auth
+7eb0ba1c | author 2026-11-30T10:40:35+00:00 | commit 2026-11-30T22:01:06+11:00 | upstream: Explicitly check for whitespace-separated "hostname namelist"
+69e2d5d1 | author 2026-11-29T10:31:33+00:00 | commit 2026-11-29T21:35:00+11:00 | upstream: propagate fclose() errors when adding hosts to
+c1e71c8e | author 2026-11-29T10:28:24+00:00 | commit 2026-11-29T21:35:00+11:00 | upstream: make failure to execute a configured KnownHostsCommand
+154cdf3f | author 2026-11-29T10:26:05+00:00 | commit 2026-11-29T21:34:59+11:00 | upstream: PerSourcePenalties=no wasn't being treated as
+0d83da35 | author 2026-11-29T10:24:02+00:00 | commit 2026-11-29T21:34:59+11:00 | upstream: when listing contents of a directory via SFTP, pull
+dceff04c | author 2026-11-29T10:09:28+00:00 | commit 2026-11-29T21:34:59+11:00 | upstream: when performing a remote-to-remote copy, if multiple
+4940d913 | author 2026-11-29T10:03:42+00:00 | commit 2026-11-29T21:34:58+11:00 | upstream: make IPv6 wildcards in Match Address block correctly
+17e194da | author 2026-11-29T10:00:57+00:00 | commit 2026-11-29T21:34:58+11:00 | upstream: make ssh-keygen -Y find-principals handle CA principal
+cd0f28f8 | author 2026-11-29T09:52:34+00:00 | commit 2026-11-29T21:34:58+11:00 | upstream: avoid hung X11 channel when the client EOFs before
+4eece8f4 | author 2026-11-29T09:46:47+00:00 | commit 2026-11-29T21:34:58+11:00 | upstream: make monitor check PermitTTY before granting the unpriv
+39385750 | author 2026-11-29T09:45:35+00:00 | commit 2026-11-29T21:34:57+11:00 | upstream: Don't run "Match Exec" in included files that
+8503d11f | author 2026-11-29T09:36:15+00:00 | commit 2026-11-29T21:34:57+11:00 | upstream: correct channel type name for -D forwardings, makes
+9808789a | author 2026-11-29T09:31:39+00:00 | commit 2026-11-29T21:34:57+11:00 | upstream: propagate errors from scp -p / sftp -p chmod/utimes
+8784f732 | author 2026-11-29T09:28:49+00:00 | commit 2026-11-29T21:33:52+11:00 | upstream: If a channel in state OPENING has been open longer than
+0c4fbbbf | author 2026-11-29T09:21:40+00:00 | commit 2026-11-29T21:33:51+11:00 | upstream: don't load unusable ECDSA keys (e.g. brainpool) from
+b1d7378b | author 2026-11-29T09:05:10+00:00 | commit 2026-11-29T21:33:51+11:00 | upstream: sftp copy-data extension could incorrectly report
+f2abb742 | author 2026-11-29T09:04:07+00:00 | commit 2026-11-29T21:33:51+11:00 | upstream: log client user and client hostname for hostbased auth
+9df487fa | author 2026-11-29T09:01:50+00:00 | commit 2026-11-29T21:33:51+11:00 | upstream: clamp maximum length of user/group names in "ls -l"
+67ab72a7 | author 2026-11-29T08:54:53+00:00 | commit 2026-11-29T21:33:50+11:00 | upstream: let sshd only log the first unsupported certificate
+90758986 | author 2026-11-29T08:50:12+00:00 | commit 2026-11-29T21:33:50+11:00 | upstream: reject a nonsensical option combination
+03f3f3ed | author 2026-11-29T08:45:19+00:00 | commit 2026-11-29T21:33:50+11:00 | upstream: fix case where ssh-agent could incorrectly poll fd0
+986b9cee | author 2026-11-29T08:29:27+00:00 | commit 2026-11-29T21:33:49+11:00 | upstream: get the user to confirm clobber of a pubkey when
+0cd8c96e | author 2026-11-29T08:20:24+00:00 | commit 2026-11-29T21:33:49+11:00 | upstream: close a unlikely race where if a connection finishes
+5e88181d | author 2026-11-29T05:37:46+00:00 | commit 2026-11-29T21:33:49+11:00 | upstream: make the multiplexing control process handle unknown
+9dffec3d | author 2026-11-29T05:36:10+00:00 | commit 2026-11-29T21:33:49+11:00 | upstream: tohex() was somehow quadratic, which is pretty
+b71f5fe8 | author 2026-11-29T05:31:01+00:00 | commit 2026-11-29T21:33:48+11:00 | upstream: fatal when the user attempts to create a KRL CA section
+ef417901 | author 2026-11-29T20:49:00+11:00 | commit 2026-11-29T20:49:22+11:00 | clean up after failed btmp write
+f3e51ec8 | author 2026-11-29T05:29:07+00:00 | commit 2026-11-29T16:31:56+11:00 | upstream: fix off-by-one stack overread
+62da150a | author 2026-11-29T05:27:34+00:00 | commit 2026-11-29T16:31:56+11:00 | upstream: When uploading, open files in non-blocking mode so we
+e97cac12 | author 2026-11-29T05:26:03+00:00 | commit 2026-11-29T16:31:55+11:00 | upstream: ignore keys loaded from a PKCS#11 provider that don't
+9615d13a | author 2026-11-29T05:24:41+00:00 | commit 2026-11-29T16:31:54+11:00 | upstream: Make IPQoS work in sshd_config(5) match blocks
+e1c0fedb | author 2026-11-29T05:21:29+00:00 | commit 2026-11-29T16:31:54+11:00 | upstream: break when we encounter bad characters in a CIDR pattern;
+5da9f979 | author 2026-11-29T05:18:02+00:00 | commit 2026-11-29T16:31:53+11:00 | upstream: revert change to try to keep reading public keys after a
+b9973a30 | author 2026-11-29T05:05:35+00:00 | commit 2026-11-29T16:31:52+11:00 | upstream: Add an explicit minimum packet length check. Prevents
+3794837d | author 2026-11-29T05:03:13+00:00 | commit 2026-11-29T16:31:52+11:00 | upstream: in ssh(1), activate ChannelTimeout correctly for mux
+0b19684b | author 2026-11-29T04:56:17+00:00 | commit 2026-11-29T16:18:53+11:00 | upstream: propagate fsync(2) and close(2) errors when downloading
+6ec4f030 | author 2026-11-29T04:46:38+00:00 | commit 2026-11-29T16:18:52+11:00 | upstream: when hashing known_hosts entries, don't let whitespace
+7aede260 | author 2026-11-29T04:35:00+00:00 | commit 2026-11-29T16:18:51+11:00 | upstream: use qsort(3) to avoid quadratic behaviour when building
+88da74e1 | author 2026-11-29T04:27:34+00:00 | commit 2026-11-29T16:18:51+11:00 | upstream: when completing a resumed partial upload, propagate error
+628dc2ce | author 2026-11-29T04:22:21+00:00 | commit 2026-11-29T16:18:50+11:00 | upstream: Fix memleak on error path
+3f16c5e8 | author 2026-11-29T04:49:21+00:00 | commit 2026-11-29T16:18:18+11:00 | upstream: regress test for keyscan hashing address list white space
+2f27a4fe | author 2026-11-28T02:27:44+00:00 | commit 2026-11-29T16:18:16+11:00 | upstream: regress test for previous
+bcb3be30 | author 2026-11-29T15:51:44+11:00 | commit 2026-11-29T15:51:44+11:00 | avoid logspam on closed tty with buffered data
+74264d2b | author 2026-11-28T07:08:20+00:00 | commit 2026-11-28T18:09:28+11:00 | upstream: when dropping a datagram on the write path, we still need
+3c7c54bb | author 2026-11-28T07:04:46+00:00 | commit 2026-11-28T18:08:57+11:00 | upstream: correctly account for datagram string encoding overhead
+ea8b8989 | author 2026-11-27T09:57:21-08:00 | commit 2026-11-28T17:51:46+11:00 | configure: test for HEADER.ac fails spuriously
+21754aae | author 2026-11-28T02:41:23+00:00 | commit 2026-11-28T13:46:52+11:00 | upstream: in parse_absolute_time() reject any time with a year
+3ae53910 | author 2026-11-28T02:37:54+00:00 | commit 2026-11-28T13:46:51+11:00 | upstream: datagram channels were not updating their alive time
+03978196 | author 2026-11-28T02:35:02+00:00 | commit 2026-11-28T13:45:58+11:00 | upstream: Refuse multiplex proxy when hostkey is untrusted
+01dc8578 | author 2026-11-28T02:33:49+00:00 | commit 2026-11-28T13:45:58+11:00 | upstream: slightly more paranoia in monitor child reaping
+7b71de8d | author 2026-11-28T02:33:10+00:00 | commit 2026-11-28T13:45:26+11:00 | upstream: m_child_reaped should be sig_atomic_t
+323fd56d | author 2026-11-28T02:32:00+00:00 | commit 2026-11-28T13:45:26+11:00 | upstream: better language for allow-remote-pkcs11 and
+1b5e2378 | author 2026-11-28T02:27:01+00:00 | commit 2026-11-28T13:45:25+11:00 | upstream: handle pubkey lines appearing in the middle of what is
+3cfc359d | author 2026-11-28T02:24:49+00:00 | commit 2026-11-28T13:45:25+11:00 | upstream: the fix for ANT-2026-KVP4Z2O3 added some paranoia for
+89aeed88 | author 2026-11-28T02:23:05+00:00 | commit 2026-11-28T13:45:25+11:00 | upstream: the fix for ANT-2026-P86OLVI7 reserved 32 fds that
+e2031e87 | author 2026-11-28T02:21:11+00:00 | commit 2026-11-28T13:45:25+11:00 | upstream: fix another tab-completion corner-case, relating to
+a4c0f584 | author 2026-11-28T02:08:17+00:00 | commit 2026-11-28T13:45:24+11:00 | upstream: when poisoning the packet context because of a protocol
+fae300e2 | author 2026-11-28T02:01:19+00:00 | commit 2026-11-28T13:45:24+11:00 | upstream: there are some cases where we can't track the lifecycle
+5ba4de7b | author 2026-11-28T01:11:46+00:00 | commit 2026-11-28T13:45:24+11:00 | upstream: Fix incorrect logic that could make ssh incorrectly
+5727a20b | author 2026-11-27T19:55:40+00:00 | commit 2026-11-28T06:57:44+11:00 | upstream: fix a bug where if an exit-status message arrives and then
+038aa3f3 | author 2026-11-27T19:21:51+00:00 | commit 2026-11-28T06:22:35+11:00 | upstream: cleanup streamlocal listeners at close; ok millert
+d3fbc36b | author 2026-11-27T18:52:41+00:00 | commit 2026-11-28T05:53:38+11:00 | upstream: set a maximum size for the sftp-server input and output
+0413ba1d | author 2026-11-27T18:51:23+00:00 | commit 2026-11-28T05:53:32+11:00 | upstream: check POLLERR on output fd to avoid possible spin on exit
+59aa4845 | author 2026-11-27T18:38:32+00:00 | commit 2026-11-28T05:39:14+11:00 | upstream: Some performance improvements for sshbuf
+c417c780 | author 2026-11-28T05:21:51+11:00 | commit 2026-11-28T05:21:51+11:00 | depend
+335a166e | author 2026-11-27T18:15:18+00:00 | commit 2026-11-28T05:21:42+11:00 | upstream: add async DNS resolution for dynamic (SOCKS 4a/5)
+9e3040d6 | author 2026-11-27T12:30:29+00:00 | commit 2026-11-28T05:19:52+11:00 | upstream: Tidy up after Anthropic ANT-2026-I34Q5SJK broke the
+648151a9 | author 2026-11-26T23:34:34+00:00 | commit 2026-11-28T05:19:51+11:00 | upstream: typos
+8038f615 | author 2026-11-26T22:26:35+00:00 | commit 2026-11-27T09:34:07+11:00 | upstream: cap the number of keys that can be loaded into an agent
+dca5a910 | author 2026-11-26T22:16:57+00:00 | commit 2026-11-27T09:33:50+11:00 | upstream: don't let the monitor kill a stale unpriv child PID
+6af3afdb | author 2026-11-26T21:51:26+00:00 | commit 2026-11-27T09:33:05+11:00 | upstream: When ForwardX11Timeout=0, explicitly ask for a xauth
+7506311c | author 2026-11-26T21:43:27+00:00 | commit 2026-11-27T08:44:49+11:00 | upstream: better handle key lines with embedded \r in ssh-keygen -l
+6b4f4361 | author 2026-11-26T21:35:58+00:00 | commit 2026-11-27T08:44:49+11:00 | upstream: disallow users of forwarded agents from adding FIDO keys
+9ecd8aac | author 2026-11-26T20:10:36+00:00 | commit 2026-11-27T08:18:12+11:00 | upstream: regression test for krl control file comment parsing
+ded40d4d | author 2026-11-26T19:31:25+00:00 | commit 2026-11-27T08:18:12+11:00 | upstream: check ForwardAgent first-match-winsicity
+069c6b35 | author 2026-11-26T19:27:26+00:00 | commit 2026-11-27T08:18:12+11:00 | upstream: check parse_absolute_time() with times before epoch
+f154eff2 | author 2026-11-26T20:09:35+00:00 | commit 2026-11-27T08:17:58+11:00 | upstream: when building a KRL from a control file, do not treat a
+a21faee8 | author 2026-11-26T20:05:40+00:00 | commit 2026-11-27T08:17:58+11:00 | upstream: Make StreamLocalBindUnlink check that the thing that
+51d7163f | author 2026-11-26T20:01:05+00:00 | commit 2026-11-27T08:17:57+11:00 | upstream: Don't let a cert mask lookup of a plain key recorded as
+9bf51f64 | author 2026-11-26T19:50:53+00:00 | commit 2026-11-27T08:17:57+11:00 | upstream: run mux channels during KEX so closures are promptly
+d91d57bb | author 2026-11-26T19:30:34+00:00 | commit 2026-11-27T08:17:57+11:00 | upstream: Make ForwardAgent=yes properly first-match-wins when a
+407de08c | author 2026-11-26T19:25:34+00:00 | commit 2026-11-27T08:17:57+11:00 | upstream: make parse_absolute_time() reject times before epoch
+7a5192ba | author 2026-11-26T19:18:53+00:00 | commit 2026-11-27T08:17:56+11:00 | upstream: Don't let AddKeysToAgent clobber keys already in the
+72223254 | author 2026-11-26T06:24:26+00:00 | commit 2026-11-27T08:17:56+11:00 | upstream: escape some more less-trusted strings before printing
+5ac91c47 | author 2026-11-26T05:42:21+00:00 | commit 2026-11-27T08:17:56+11:00 | upstream: check for expired/signal-deleted keys before processing
+86fc9a74 | author 2026-11-26T05:37:28+00:00 | commit 2026-11-27T08:17:01+11:00 | upstream: increase maximum message length for PKCS#11 helper to
+9b515d66 | author 2026-11-27T07:14:38+11:00 | commit 2026-11-27T07:14:38+11:00 | enable KDC authenticate against host keytab
+582f3cff | author 2026-11-26T03:45:20+00:00 | commit 2026-11-26T14:46:55+11:00 | upstream: better check for mux becoming ready. Would have
+bcd3cf71 | author 2026-11-25T23:01:06+00:00 | commit 2026-11-26T14:45:54+11:00 | upstream: regress test for sftp lls vs shell metacharacters
+b05f4ba1 | author 2026-11-26T03:44:28+00:00 | commit 2026-11-26T14:45:25+11:00 | upstream: Let's try this again:
+7374d90c | author 2026-11-26T03:12:24+00:00 | commit 2026-11-26T14:13:37+11:00 | upstream: revert:
+baffa08f | author 2026-11-25T23:17:47+00:00 | commit 2026-11-26T10:20:41+11:00 | upstream: fix -Wuninitialized from previous
+9e4fbc60 | author 2026-11-25T22:58:30+00:00 | commit 2026-11-26T10:20:40+11:00 | upstream: run local sftp "lls" command using
+de9d0750 | author 2026-11-25T22:14:23+00:00 | commit 2026-11-26T10:20:40+11:00 | upstream: limit the number and total size of packets that we will
+1d6becc7 | author 2026-11-25T21:53:11+00:00 | commit 2026-11-26T10:20:40+11:00 | upstream: reserve 32 fds that forwardings are not allowed to use
+9778f401 | author 2026-11-25T21:21:51+00:00 | commit 2026-11-26T10:20:08+11:00 | upstream: in olde-RCP protocol mode, don't allow embedded
+a342b8bd | author 2026-11-25T21:16:32+00:00 | commit 2026-11-26T10:20:07+11:00 | upstream: clamp amount of auth_debug data that we'll buffer for
+00a05007 | author 2026-11-25T21:16:04+00:00 | commit 2026-11-26T10:20:02+11:00 | upstream: ratelimit logs arising from authorized_keys, etc
+ca22af23 | author 2026-11-25T21:08:49+00:00 | commit 2026-11-26T10:20:01+11:00 | upstream: use the remote address returned from accept(2) for
+f91468b5 | author 2026-11-25T21:02:17+00:00 | commit 2026-11-26T10:19:32+11:00 | upstream: have sshbuf_read_fd() pre-allocate its sshbuf using the
+dd239d7b | author 2026-11-25T20:48:31+00:00 | commit 2026-11-26T10:19:31+11:00 | upstream: when doing a `sftp -r host:`, verify the host returns a
+a68166f6 | author 2026-11-25T20:42:32+00:00 | commit 2026-11-26T10:19:03+11:00 | upstream: Record authentication attempts earlier in server
+8d51a6f3 | author 2026-11-25T20:07:42+00:00 | commit 2026-11-26T10:18:26+11:00 | upstream: destroy the kerberos ticket cache with user rather than
+3d5fabfe | author 2026-11-25T20:02:49+00:00 | commit 2026-11-26T10:18:26+11:00 | upstream: when performing a remote-to-local recursive copy from a
+3ae36fb6 | author 2026-11-25T17:08:58+00:00 | commit 2026-11-26T10:18:25+11:00 | upstream: use fmprintf() to escape banner printed as comment in
+4fb278a5 | author 2026-11-26T08:24:50+11:00 | commit 2026-11-26T08:24:50+11:00 | don't kill already-reaped kbdint PAM subprocess
+70dd584c | author 2026-11-26T04:03:06+11:00 | commit 2026-11-26T04:03:06+11:00 | sync glob.c with OpenBSD
+07d888ef | author 2026-11-25T08:49:18+00:00 | commit 2026-11-25T19:55:50+11:00 | upstream: regression test for sshsig signatured with certificate
+0ff72cd8 | author 2026-11-20T22:53:47+00:00 | commit 2026-11-25T19:55:50+11:00 | upstream: check valid before merging
+0d69a4cb | author 2026-11-25T08:48:52+00:00 | commit 2026-11-25T19:55:39+11:00 | upstream: check certificate critical options when verifying
+79a1f945 | author 2026-11-25T08:37:34+00:00 | commit 2026-11-25T19:55:38+11:00 | upstream: don't run ~/.ssh/rc and co for forced command and
+7256a32b | author 2026-11-25T08:31:58+00:00 | commit 2026-11-25T19:55:38+11:00 | upstream: when choosing a channel for the server to sent
+7af9e6ee | author 2026-11-25T08:26:59+00:00 | commit 2026-11-25T19:55:38+11:00 | upstream: Schedule client/server alive checked based on the time
+3868ac7e | author 2026-11-25T08:11:39+00:00 | commit 2026-11-25T19:55:37+11:00 | upstream: close a path where a client that triggered
+70be2fd8 | author 2026-11-25T07:57:58+00:00 | commit 2026-11-25T19:55:37+11:00 | upstream: clear state if do_exec fails on a subsystem request, as

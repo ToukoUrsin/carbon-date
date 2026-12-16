@@ -44,11 +44,14 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
   const [copied, setCopied] = useState(false)
   const fromY = bad.length ? year(Math.min(...bad.map(c => c.a))) : (rep.commits.length ? year(Math.min(...rep.commits.map(c => c.a))) : new Date().getUTCFullYear())
   const toY = bad.length ? year(Math.min(...bad.map(allowed))) : undefined
-  const verdict = s.level === 'red'
+  const amberLine = s.tool_signature ? <>The commit messages match {s.tool_signature.tool}, a public tool for drawing contribution graphs.</>
+    : s.one_sitting ? <>{n(s.one_sitting.commits)} commits showing dates across {n(s.one_sitting.author_span_days)} days were all recorded within one hour on {day(Date.parse(s.one_sitting.committed_from) / 1000)}.</>
+    : s.block_shift ? <>{n(s.block_shift.commits)} commits were each recorded about {n(s.block_shift.days)} days after the date they show.</> : null
+  const verdict = s.level === 'amber' ? <>The dates on this history were written after the work.</> : s.level === 'red'
     ? <>{plural(s.impossible, 'commit was', 'commits were')} recorded before something inside {s.impossible === 1 ? 'it' : 'them'} existed.</>
     : s.level === 'grey' ? <>Nothing in this repository can be dated.</>
     : <>Every datable commit is consistent with its contents.</>
-  const sub = s.level === 'red'
+  const sub = s.level === 'amber' ? <>{amberLine} Honest tools that move or rebuild a history can do this too, so it is not proof. Ask the candidate which tool they used and why.</> : s.level === 'red'
     ? <>Each one pins a package version that was published after the date the commit carries. Git cannot record that honestly unless the computer's clock was wrong. The proof for each is below.</>
     : s.level === 'grey' ? <>It has no package lock files or tool versions to check against. That is common for small projects and says nothing bad about the author.</>
     : <>{n(s.datable)} of {n(s.commits)} commits were checked against {n(s.pins_dated + s.toolchain_facts)} public publish dates. None was recorded before its contents existed.</>

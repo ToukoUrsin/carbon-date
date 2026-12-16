@@ -1,0 +1,125 @@
+fa34544 | author 2022-06-26T11:50:09-07:00 | commit 2022-06-26T11:50:09-07:00 | 4.1.5
+ec20016 | author 2022-06-26T20:48:13+02:00 | commit 2022-06-26T11:48:13-07:00 | fix: supply `process.env` fallback (#54)
+06f28e0 | author 2022-06-26T11:44:23-07:00 | commit 2022-06-26T11:44:23-07:00 | chore: add "types" export conditions (#57)
+598f24c | author 2021-01-22T12:16:24-08:00 | commit 2021-01-22T12:16:24-08:00 | 4.1.4
+19764d4 | author 2021-01-22T12:14:39-08:00 | commit 2021-01-22T12:14:39-08:00 | chore: update benchmarks
+86a7db8 | author 2021-01-22T20:12:51+00:00 | commit 2021-01-22T12:12:51-08:00 | chore: replace `includes` with `indexOf` for older browsers (#45)
+fc9cc25 | author 2020-09-29T21:31:49-07:00 | commit 2020-09-29T21:31:49-07:00 | 4.1.3
+01963cc | author 2020-09-30T01:29:39-03:00 | commit 2020-09-29T21:29:39-07:00 | fix: check `process.stdout` existence (#42)
+2cc92dd | author 2020-09-26T11:25:33-07:00 | commit 2020-09-26T11:25:33-07:00 | 4.1.2
+b329629 | author 2020-09-26T11:24:46-07:00 | commit 2020-09-26T11:24:46-07:00 | chore: add `NO_COLOR=` bash tests (#41)
+ef5d4a8 | author 2020-09-25T20:15:54-05:00 | commit 2020-09-25T18:15:54-07:00 | fix: disable via `NO_COLOR=` usage (#39)
+b08ad63 | author 2020-08-18T22:59:22-07:00 | commit 2020-08-18T22:59:22-07:00 | 4.1.1
+cc66a6f | author 2020-08-18T22:57:43-07:00 | commit 2020-08-18T22:57:43-07:00 | chore: rename `kleur.d.ts` file
+06923d0 | author 2020-08-18T22:57:25-07:00 | commit 2020-08-18T22:57:25-07:00 | fix(types): extract `kleur/colors` definitions
+6093124 | author 2020-08-12T20:02:32-07:00 | commit 2020-08-12T20:02:32-07:00 | 4.1.0
+16bc034 | author 2020-08-12T19:58:29-07:00 | commit 2020-08-12T19:58:29-07:00 | chore: enable sponsor button
+d839af7 | author 2020-08-12T21:54:46-05:00 | commit 2020-08-12T19:54:46-07:00 | feat: add `NO_COLOR` support (#37)
+6607ca4 | author 2020-07-31T11:14:40-07:00 | commit 2020-07-31T11:14:40-07:00 | 4.0.3
+303e502 | author 2020-07-31T11:08:42-07:00 | commit 2020-07-31T11:08:42-07:00 | fix: conditional `process` check (#36)
+a9b0ac4 | author 2020-06-24T16:23:31-07:00 | commit 2020-06-24T16:23:31-07:00 | 4.0.2
+3b3742a | author 2020-06-24T16:22:02-07:00 | commit 2020-06-24T16:22:02-07:00 | chore: readme spacing
+5fd93ba | author 2020-06-24T16:19:36-07:00 | commit 2020-06-24T16:19:36-07:00 | chore: update test runner
+3a6a272 | author 2020-06-24T16:11:57-07:00 | commit 2020-06-24T16:11:57-07:00 | chore: add TTY notes & example to readme
+5c7353f | author 2020-06-24T19:03:44-04:00 | commit 2020-06-24T16:03:44-07:00 | fix: disable if no TTY session (eg; command pipe) (#33)
+4f2e8aa | author 2020-06-18T21:43:27-07:00 | commit 2020-06-18T21:43:27-07:00 | 4.0.1
+8c01d93 | author 2020-06-18T21:41:54-07:00 | commit 2020-06-18T21:41:54-07:00 | fix: revert "engines" bump;
+f2f33a8 | author 2020-06-18T21:40:50-07:00 | commit 2020-06-18T21:40:50-07:00 | fix: swap `print` overload order
+741318f | author 2020-06-16T20:06:53-07:00 | commit 2020-06-16T20:06:53-07:00 | 4.0.0
+840d3c0 | author 2020-06-16T20:02:44-07:00 | commit 2020-06-16T20:02:44-07:00 | chore: rename section title
+9f09249 | author 2020-06-16T19:54:22-07:00 | commit 2020-06-16T19:54:22-07:00 | chore: fix readme examples
+e2291ef | author 2020-06-16T19:52:14-07:00 | commit 2020-06-16T19:52:14-07:00 | chore: swap readme section order
+049c080 | author 2020-06-16T19:40:53-07:00 | commit 2020-06-16T19:40:53-07:00 | feat: add "colors" module
+88f9f72 | author 2020-06-16T13:54:28-07:00 | commit 2020-06-16T13:54:28-07:00 | chore: detach travisci
+06e3ba4 | author 2020-06-16T13:48:53-07:00 | commit 2020-06-16T13:48:53-07:00 | chore: use `c8` for coverage
+942e38d | author 2020-06-16T13:39:34-07:00 | commit 2020-06-16T13:39:34-07:00 | break: require Node 10+
+f39b294 | author 2020-06-16T13:36:53-07:00 | commit 2020-06-16T13:36:53-07:00 | chore: swap test runner
+61d0d58 | author 2020-05-14T12:11:08-07:00 | commit 2020-06-16T11:05:16-07:00 | chore: simplify bench runner
+2da16a9 | author 2020-06-16T11:00:20-07:00 | commit 2020-06-16T11:00:20-07:00 | feat: include "module" entry and "export" map (#30)
+c91f3e3 | author 2020-04-29T10:29:40-07:00 | commit 2020-04-29T10:29:40-07:00 | fix(action): downrank nyc version
+6841483 | author 2020-04-29T10:26:45-07:00 | commit 2020-04-29T10:26:45-07:00 | chore: fix dirname typo
+f0b5da4 | author 2020-04-29T10:24:40-07:00 | commit 2020-04-29T10:24:40-07:00 | chore: import Action script
+46cc8d8 | author 2019-11-23T14:14:47-08:00 | commit 2019-11-23T14:14:47-08:00 | chore: update benchmark;
+92cc1ba | author 2019-04-07T15:01:53-07:00 | commit 2019-04-07T15:01:53-07:00 | 3.0.3
+70e682d | author 2019-04-07T23:59:58+02:00 | commit 2019-04-07T14:59:58-07:00 | fix(types): export interfaces (#23)
+35cbbc0 | author 2019-04-06T18:57:31-07:00 | commit 2019-04-06T18:57:31-07:00 | chore: update benchmarks
+c74f538 | author 2019-04-06T18:52:24-07:00 | commit 2019-04-06T18:52:24-07:00 | chore: update & add nested tests
+896c801 | author 2019-04-06T18:41:13-07:00 | commit 2019-04-06T18:41:13-07:00 | chore: update expectants’ open sequences
+e9dbd08 | author 2019-04-06T18:34:47-07:00 | commit 2019-04-06T18:34:47-07:00 | golf: initialize codes inline;
+10981d2 | author 2019-04-06T18:32:59-07:00 | commit 2019-04-06T18:32:59-07:00 | fix: reopen code on shared close code
+b1b41a8 | author 2019-04-06T18:27:53-07:00 | commit 2019-04-06T18:27:53-07:00 | fix: only replace code if present
+59bdd40 | author 2019-04-01T07:39:24+02:00 | commit 2019-03-31T22:39:24-07:00 | feat: add "grey" alias (#21)
+24eeba4 | author 2019-02-07T13:23:38-08:00 | commit 2019-02-07T13:23:38-08:00 | 3.0.2
+9a3f313 | author 2019-02-07T13:15:49-08:00 | commit 2019-02-07T13:15:49-08:00 | chore: update benchmarks
+3d3a4cb | author 2019-02-07T13:15:24-08:00 | commit 2019-02-07T13:15:24-08:00 | fix: prevent `this` context conflicts;
+59d7d74 | author 2018-12-07T11:27:32-08:00 | commit 2018-12-07T11:27:32-08:00 | 3.0.1
+48b3027 | author 2018-12-07T20:18:34+01:00 | commit 2018-12-07T11:18:34-08:00 | fix: enumerable properties; improve typings (#18)
+7528bcd | author 2018-11-15T13:28:01-08:00 | commit 2018-11-15T13:28:01-08:00 | 3.0.0
+a26bacd | author 2018-11-15T12:12:57-08:00 | commit 2018-11-15T13:25:39-08:00 | docs: update benchmark results
+eac76c5 | author 2018-11-15T12:11:51-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: check `txt` against void;
+08dc786 | author 2018-11-14T16:22:49-08:00 | commit 2018-11-15T13:25:39-08:00 | docs: update benchmark results
+0673462 | author 2018-11-14T16:19:49-08:00 | commit 2018-11-15T13:25:39-08:00 | rearrange file contents
+a7c16c4 | author 2018-11-14T16:18:30-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: define `chain` methods the long way
+0459965 | author 2018-11-14T16:17:56-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: use `Object.define` for safe property writes
+86375c7 | author 2018-11-14T16:14:06-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: use `Reflect.get` for safe property acces
+e89ab4b | author 2018-11-14T16:13:20-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: set `tmp` type in `run()`
+d0b5ccb | author 2018-11-14T16:12:08-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: define color codes inline;
+6070194 | author 2018-11-11T17:42:27-08:00 | commit 2018-11-15T13:25:39-08:00 | docs: update benchmark
+ef4c34f | author 2018-11-11T17:41:19-08:00 | commit 2018-11-15T13:25:39-08:00 | rename `step` -> `link`
+f7d0299 | author 2018-11-11T17:01:30-08:00 | commit 2018-11-15T13:25:39-08:00 | test: assert deep chain references
+a400b8b | author 2018-11-11T17:01:17-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: allow deeply-named chains;
+5f9a75e | author 2018-11-08T11:17:38-08:00 | commit 2018-11-15T13:25:39-08:00 | test: additional `disabled` test
+00b1f43 | author 2018-11-08T11:17:17-08:00 | commit 2018-11-15T13:25:39-08:00 | test: partial requires
+2f56e68 | author 2018-11-07T11:41:05-08:00 | commit 2018-11-15T13:25:39-08:00 | refactor: simplify typings
+15f1d51 | author 2018-11-07T11:17:22-08:00 | commit 2018-11-15T13:25:39-08:00 | docs: update readme
+493985b | author 2018-11-07T02:25:50-08:00 | commit 2018-11-15T13:25:39-08:00 | feat: simple built-in color support
+5eb4b91 | author 2018-11-07T02:13:15-08:00 | commit 2018-11-15T13:25:39-08:00 | chore: update bench
+f7d422c | author 2018-11-07T02:09:12-08:00 | commit 2018-11-15T13:25:39-08:00 | ~> replace old version
+6af87fc | author 2018-11-07T02:08:12-08:00 | commit 2018-11-15T13:25:39-08:00 | test: update usages
+886811e | author 2018-11-07T01:59:47-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: prevent duplicate keys when hoisted to var
+7d69447 | author 2018-11-07T00:57:32-08:00 | commit 2018-11-15T13:25:39-08:00 | refactor: rename `input` -> `apply`
+467cd48 | author 2018-11-07T00:57:23-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: skip keys mgmt if disabled
+7dfb9c6 | author 2018-11-07T00:47:51-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: maintain binding when isolated;
+0277899 | author 2018-11-07T00:45:55-08:00 | commit 2018-11-15T13:25:39-08:00 | fix: use bindings & clone keys
+07bcb5f | author 2018-07-21T09:26:26-07:00 | commit 2018-11-15T13:25:39-08:00 | first version;
+4abf9da | author 2018-10-16T16:58:29+02:00 | commit 2018-10-16T07:58:29-07:00 | docs: fix anchor link (#15)
+6c0b800 | author 2018-08-28T15:25:45-07:00 | commit 2018-08-28T15:25:45-07:00 | 2.0.2
+05ccfa8 | author 2018-08-28T18:22:30-04:00 | commit 2018-08-28T15:22:30-07:00 | Fix TypeScript declarations (#14)
+37c6203 | author 2018-07-20T22:08:09-07:00 | commit 2018-07-20T22:08:09-07:00 | 2.0.1
+7cf06dd | author 2018-07-20T22:07:45-07:00 | commit 2018-07-20T22:07:45-07:00 | ~> update bench results
+1ed6120 | author 2018-07-20T22:05:38-07:00 | commit 2018-07-20T22:05:38-07:00 | fix: always coerce to string type
+e7c96db | author 2018-07-20T22:05:04-07:00 | commit 2018-07-20T22:05:04-07:00 | add integer-type tests
+157fb46 | author 2018-07-20T11:34:16-07:00 | commit 2018-07-20T11:34:16-07:00 | 2.0.0
+bcb0d8a | author 2018-07-20T11:30:30-07:00 | commit 2018-07-20T11:30:30-07:00 | ~> remove clear() from typings
+5b2d22d | author 2018-07-20T11:29:12-07:00 | commit 2018-07-20T11:29:12-07:00 | [Major] 2.0 (#12)
+231e614 | author 2018-07-20T11:27:06-07:00 | commit 2018-07-20T11:27:06-07:00 | Merge branch 'master' into next
+d3f5c58 | author 2018-07-20T02:02:54-07:00 | commit 2018-07-20T10:30:19-07:00 | update readme w/ results
+92ac5f0 | author 2018-07-20T02:00:55-07:00 | commit 2018-07-20T02:00:55-07:00 | fmt w/o arrays, derp
+af7d733 | author 2018-07-20T01:41:03-07:00 | commit 2018-07-20T01:41:03-07:00 | bind with original key;
+3b6c52a | author 2018-07-20T01:37:46-07:00 | commit 2018-07-20T01:37:46-07:00 | inline CODES definitions;
+830fc67 | author 2018-07-20T01:26:33-07:00 | commit 2018-07-20T01:26:33-07:00 | update bench & tests;
+34db34a | author 2018-07-20T01:24:07-07:00 | commit 2018-07-20T01:24:07-07:00 | overwrite index w/ foo
+bff446c | author 2018-07-19T23:27:32-07:00 | commit 2018-07-19T23:27:32-07:00 | add multiline tests
+ac07608 | author 2018-07-19T23:27:01-07:00 | commit 2018-07-19T23:27:25-07:00 | use `ANSI` test helper
+146d627 | author 2018-07-18T11:12:11-04:00 | commit 2018-07-18T08:12:11-07:00 | readme: update badges (#10)
+6a3633d | author 2018-07-17T13:25:56-07:00 | commit 2018-07-17T13:25:56-07:00 | 1.0.2
+94d4f96 | author 2018-07-17T13:25:43-07:00 | commit 2018-07-17T13:25:43-07:00 | update readme
+ed55798 | author 2018-07-17T13:13:47-07:00 | commit 2018-07-17T13:13:47-07:00 | bench updates
+8cce02d | author 2018-07-16T02:17:52-07:00 | commit 2018-07-17T13:00:28-07:00 | ~> fix: could not reuse same function
+0b44261 | author 2018-07-17T12:42:48-07:00 | commit 2018-07-17T12:42:48-07:00 | import type definitions (#8)
+91ba279 | author 2018-07-17T11:08:38-07:00 | commit 2018-07-17T11:08:38-07:00 | docs: fix typo (#9)
+455e5f7 | author 2018-07-16T01:29:08-07:00 | commit 2018-07-16T01:29:08-07:00 | ~> first attempt
+58496c9 | author 2018-07-14T12:27:05-07:00 | commit 2018-07-14T12:27:32-07:00 | docs: fix enabled example;
+46205a9 | author 2018-07-12T09:33:40+09:00 | commit 2018-07-11T17:33:40-07:00 | bench: update clorox usage (#3)
+ded788e | author 2018-07-11T14:53:19-07:00 | commit 2018-07-11T14:53:19-07:00 | 1.0.1
+1ad595c | author 2018-07-11T12:50:24-07:00 | commit 2018-07-11T12:50:24-07:00 | bench: update results~
+e865520 | author 2018-07-11T12:44:32-07:00 | commit 2018-07-11T12:44:32-07:00 | bench: update clorox ~> 2.x
+9d1a735 | author 2018-07-11T12:43:25-07:00 | commit 2018-07-11T12:43:25-07:00 | revert to CODE objects;
+9da1922 | author 2018-07-11T12:12:36-07:00 | commit 2018-07-11T12:12:36-07:00 | remove unnecessary new function & spread;
+8a7f980 | author 2018-07-10T09:32:38-07:00 | commit 2018-07-10T09:32:38-07:00 | 1.0.0
+78a8b57 | author 2018-07-10T09:27:16-07:00 | commit 2018-07-10T09:27:16-07:00 | add readme, logo, & visuals
+db91220 | author 2018-07-10T00:20:42-07:00 | commit 2018-07-10T00:20:42-07:00 | import bench suite
+a1afb07 | author 2018-07-09T23:56:18-07:00 | commit 2018-07-09T23:56:18-07:00 | attach pkg keywords
+d125bd5 | author 2018-07-09T23:55:51-07:00 | commit 2018-07-09T23:55:51-07:00 | add tests
+41e4696 | author 2018-07-08T20:29:40-07:00 | commit 2018-07-08T20:34:58-07:00 | complete module logic
+a904163 | author 2018-07-08T12:42:14-07:00 | commit 2018-07-08T12:42:14-07:00 | initial

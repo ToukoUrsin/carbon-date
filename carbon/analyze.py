@@ -78,6 +78,14 @@ def pypi(name):
         for v, files in (d.get('releases') or {}).items():
             t = [ts(f['upload_time_iso_8601']) for f in files if f.get('upload_time_iso_8601')]
             if t: out[v] = [min(t), None, None]
+        # PyPI files can be deleted and uploaded again later (seen: a whole project re-uploaded in one day in 2022),
+        # which moves their upload time forward. Versions that share an upload day with 2 or more other versions
+        # are not used as a clock.
+        days = {}
+        for v, rec in out.items(): days.setdefault(int(rec[0] // 86400), []).append(v)
+        for dd, vs in days.items():
+            if len(vs) >= 3:
+                for v in vs: out.pop(v, None)
     with _lock: CACHE[k] = out
     return out
 
@@ -397,6 +405,14 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
             best = dict(best); best['file'] = blobs[bl]
         blobfloor[bl] = best
     rows = []
+    ct_of = {c['sha']: c['ct'] for c in commits}
+    # newest commit date among each commit's ancestors (parents first: commits are listed newest first)
+    maxanc = {}
+    for c in reversed(commits):
+        m = 0
+        for p in c['parents']:
+            m = max(m, ct_of.get(p, 0), maxanc.get(p, 0))
+        maxanc[c['sha']] = m
     for c in commits:
         files = trees[c['sha']]
         parent_files = {}
@@ -414,42 +430,61 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
             r['floor'] = {k: (iso(v) if k == 'date' else v) for k, v in floor.items()}
             r['floor_ts'] = floor['date']
             r['impossible'] = c['ct'] < floor['date'] - SLACK
+            # a commit recorded before its own parent was rebased with its old dates kept
+            # (git rebase --committer-date-is-author-date); its tree comes from the newer base, so it is not a finding
+            if r['impossible'] and maxanc.get(c['sha'], 0) > c['ct'] + SLACK:
+                r['impossible'] = False; r['kept_dates_note'] = True
             r['own_change'] = (not r['impossible']) and own is not None and c['at'] < own['date'] - SLACK
             if r['own_change']:
                 r['own_floor'] = {k: (iso(v) if k == 'date' else v) for k, v in own.items()}
             r['rebased_note'] = (not r['impossible']) and (not r['own_change']) and c['at'] < floor['date'] - SLACK
             r['gap_days'] = round((c['ct'] - floor['date']) / 86400, 1)
         rows.append(r)
-    # one sitting: commits committed within one window whose author dates span a long time
-    sitting = None
-    if len(commits) >= 10:
+    # history clocks (context, never proof): signs that a history was recorded in one batch or shifted as a block
+    sitting, shift = None, None
+    n = len(commits)
+    tool = None
+    TOOLS = [('gitfiti', r'^gitfiti$'), ('fake-git-history', r'^fake commit$'), ('github-activity-generator', r'^Contribution: \d{4}-\d{2}-\d{2} \d{2}:\d{2}$'), ('github-activity-generator (aliifam)', r'^commit ke \d+$')]
+    if n >= 5:
+        for tname, pat in TOOLS:
+            hits = sum(1 for c in commits if re.match(pat, c['subject'].strip()))
+            if hits >= 0.5 * n:
+                tool = {'tool': tname, 'commits': hits}; break
+    if n >= 5:
+        # batch: many commits recorded within one hour while the dates they show are spread over two weeks or more
         cts = sorted(commits, key=lambda c: c['ct'])
-        best = None
-        j = 0
-        for i in range(len(cts)):
-            while cts[i]['ct'] - cts[j]['ct'] > 6 * 3600: j += 1
+        j = 0; best = None
+        for i in range(n):
+            while cts[i]['ct'] - cts[j]['ct'] > 3600: j += 1
             win = cts[j:i + 1]
-            if len(win) >= 20 and len(win) >= 0.6 * len(commits):
+            if len(win) >= max(5, 0.5 * n):
                 span = (max(c['at'] for c in win) - min(c['at'] for c in win)) / 86400
-                if span >= 180 and (best is None or len(win) > best[0]):
+                if span >= 14 and (best is None or len(win) > best[0]):
                     best = (len(win), span, win[0]['ct'], win[-1]['ct'], min(c['at'] for c in win), max(c['at'] for c in win))
         if best:
             sitting = {'commits': best[0], 'author_span_days': round(best[1]), 'committed_from': iso(best[2]), 'committed_to': iso(best[3]),
                        'author_from': iso(best[4]), 'author_to': iso(best[5])}
+        # block shift: almost every commit recorded the same number of days after the date it shows
+        offs = sorted((c['ct'] - c['at']) / 86400 for c in commits)
+        med = offs[n // 2]
+        if med >= 7:
+            near = sum(1 for o in offs if abs(o - med) <= 1)
+            if near >= 0.8 * n:
+                shift = {'commits': near, 'days': round(med)}
     dat = [r for r in rows if r['datable']]
     summary = {
         'commits': len(rows), 'datable': len(dat),
         'impossible': sum(1 for r in dat if r['impossible']),
         'own_change': sum(1 for r in dat if r.get('own_change')),
-        'rebased_notes': sum(1 for r in dat if r.get('rebased_note')),
-        'one_sitting': sitting,
+        'rebased_notes': sum(1 for r in dat if r.get('rebased_note')) + sum(1 for r in dat if r.get('kept_dates_note')),
+        'one_sitting': sitting, 'block_shift': shift, 'tool_signature': tool,
         'first_author_date': iso(min(c['at'] for c in commits)) if commits else None,
         'last_author_date': iso(max(c['at'] for c in commits)) if commits else None,
         'seconds': round(time.time() - t0, 1), **stats,
     }
     if summary['impossible']:
         level = 'red'
-    elif sitting:
+    elif sitting or shift or tool:
         level = 'amber'
     elif dat:
         level = 'green'

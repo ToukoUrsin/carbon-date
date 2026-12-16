@@ -1,0 +1,300 @@
+2c3c814 | author 2026-12-11T22:43:24-08:00 | commit 2026-12-11T22:43:24-08:00 | v0.42.0
+a5c1ab3 | author 2026-12-11T22:39:09-08:00 | commit 2026-12-11T22:39:09-08:00 | [Fix] `release-notes.sh`: list `[Breaking]` commits first, under "Breaking Changes"
+d223600 | author 2026-12-11T22:31:58-08:00 | commit 2026-12-11T22:31:58-08:00 | [Dev Deps] update `semver`
+e7beee7 | author 2026-12-11T15:33:39-08:00 | commit 2026-12-11T21:58:37-08:00 | [Docs] `nvm reinstall-packages`: note that globals are reinstalled from the registry by name
+1c2337a | author 2026-12-11T15:25:17-08:00 | commit 2026-12-11T21:58:30-08:00 | [Fix] `install.sh`: don't clone from a local path named like the source URL
+b32a751 | author 2026-12-11T15:21:49-08:00 | commit 2026-12-11T21:58:13-08:00 | [Fix] reject a path in place of a version
+f4cbe21 | author 2026-12-11T15:02:34-08:00 | commit 2026-12-11T21:58:05-08:00 | [Fix] reject backslash-separated `..` components in alias names and versions
+52ca60c | author 2026-12-11T14:43:20-08:00 | commit 2026-12-11T16:11:18-08:00 | [Fix] `nvm_process_nvmrc`: compare the device too when checking the file read
+60ebd6f | author 2026-12-11T11:29:47+00:00 | commit 2026-12-11T13:46:32-08:00 | [Fix] `nvm_auto use`: report why an `.nvmrc` version can't be used
+9499979 | author 2026-12-11T19:22:46+08:00 | commit 2026-12-11T11:49:19-08:00 | [Fix] Honor stored LTS aliases through version and package selection
+d90eaec | author 2026-12-11T19:22:46+08:00 | commit 2026-12-11T11:47:34-08:00 | [Fix] `nvm reinstall-packages`: keep the `current` symlink on the active version
+c839771 | author 2026-12-11T11:36:12-08:00 | commit 2026-12-11T11:36:12-08:00 | [meta] opt out of the fleet README drift report
+0bcbb6f | author 2026-12-10T02:41:38+08:00 | commit 2026-12-10T02:41:38+08:00 | [Fix] `nvm install-latest-npm`: propagate failed npm upgrade exit codes
+dc5993e | author 2026-12-10T22:32:19-08:00 | commit 2026-12-10T22:32:19-08:00 | [Tests] `nvm reinstall-packages`: drop the zsh word splitting workaround
+923aad0 | author 2026-12-10T02:42:19+08:00 | commit 2026-12-10T02:42:19+08:00 | [Fix] `nvm reinstall-packages`: relink multiple local packages in zsh
+da15363 | author 2026-12-10T14:42:23-08:00 | commit 2026-12-10T14:42:23-08:00 | [Fix] `nvm_npmrc_bad_news_bears`: detect quoted `prefix` and `globalconfig` keys
+57fbba5 | author 2026-12-10T02:44:42+08:00 | commit 2026-12-10T02:44:42+08:00 | [Fix] Detect `npmrc` prefix and globalconfig keys surrounded by whitespace
+09a7067 | author 2026-12-10T02:43:18+08:00 | commit 2026-12-10T02:43:18+08:00 | [Fix] Let source installs recover from incomplete version directories
+739a1f2 | author 2026-12-10T12:18:23-08:00 | commit 2026-12-10T12:18:23-08:00 | [Fix] `nvm install`: reuse an installation completed while waiting for the lock
+b55f4e0 | author 2026-12-10T02:42:50+08:00 | commit 2026-12-10T02:42:50+08:00 | [Fix] Report global npm package migration failures without stopping
+cbf8018 | author 2026-12-11T00:10:10+08:00 | commit 2026-12-11T00:10:10+08:00 | [Fix] `nvm install`: restore Git Bash and Cygwin installs without unzip
+b866404 | author 2026-12-09T11:01:42+08:00 | commit 2026-12-09T11:01:42+08:00 | [Fix] `nvm ls`: print one N/A for an alias to an uninstalled version
+fd1d6f2 | author 2026-12-09T11:08:56+08:00 | commit 2026-12-09T00:18:45-08:00 | [Fix] `nvm uninstall`: remove an incomplete installation directory
+c944949 | author 2026-12-09T01:54:03+08:00 | commit 2026-12-08T23:28:02-08:00 | [Fix] `nvm install`: keep selected, active, and saved versions aligned
+a0fcbf0 | author 2026-12-09T01:59:25+08:00 | commit 2026-12-09T01:59:25+08:00 | [Tests] Deduplicate Xenial ARM source builds and install hook tests
+3948c56 | author 2026-12-09T00:17:46+08:00 | commit 2026-12-08T12:50:30-08:00 | [Fix] `nvm uninstall`: remove extracted caches for the selected version
+17afb61 | author 2026-12-06T23:52:31+08:00 | commit 2026-12-06T23:52:31+08:00 | [Perf] Skip the exclusion scan for an LTS default
+0b0765a | author 2026-12-05T21:46:05-08:00 | commit 2026-12-07T23:04:03-08:00 | [meta] `AGENTS.md`: strengthen regression tests and shell compatibility
+2cc556f | author 2026-12-05T21:17:05-08:00 | commit 2026-12-07T17:28:47-08:00 | [Fix] `nvm uninstall`: report failures when removing version aliases
+1952e4a | author 2026-12-05T21:16:59-08:00 | commit 2026-12-05T21:16:59-08:00 | [Fix] `nvm use --save`: persist the exact version after activation
+79f2597 | author 2026-12-05T21:16:54-08:00 | commit 2026-12-05T21:16:54-08:00 | [Fix] `nvm install --save`: preserve failures for installed versions
+f34debc | author 2026-12-05T19:14:51-08:00 | commit 2026-12-05T19:14:51-08:00 | [Fix] `nvm prune`: retain the newest complete install per release group
+97ecc70 | author 2026-12-05T17:22:46-08:00 | commit 2026-12-07T09:47:56-08:00 | [Fix] Preserve quotes and backslashes in default package npm arguments
+67ac28d | author 2026-12-07T00:10:35-08:00 | commit 2026-12-07T00:10:35-08:00 | [Fix] `nvm install`: claim a stale install lock before removing it
+6e86d18 | author 2026-12-05T17:18:58-08:00 | commit 2026-12-06T23:58:29-08:00 | [Fix] `nvm install`: honor the timeout when stale lock removal fails
+26e312c | author 2026-12-05T21:56:01+08:00 | commit 2026-12-06T23:19:59-08:00 | [Fix] `nvm alias`: report alias write failures
+e96a331 | author 2026-12-05T13:24:48+05:30 | commit 2026-12-05T13:24:48+05:30 | [Fix] `nvm debug`: print the os-release `VERSION` again
+c5ed25a | author 2026-11-25T11:33:46+05:00 | commit 2026-11-25T11:33:46+05:00 | [Fix] write `mktemp` files with `>|`, so `noclobber` can't block them
+5e346e6 | author 2026-12-03T21:15:44+07:00 | commit 2026-12-04T15:22:02-08:00 | [Fix] `nvm unalias`: report alias removal failures
+f22f8cc | author 2026-12-02T20:01:50+05:30 | commit 2026-12-04T14:39:25-08:00 | [Perf] `nvm_version`: resolve an exact version that is not installed without `nvm_ls`
+9ac2cbb | author 2026-12-02T01:41:30+03:00 | commit 2026-12-04T13:08:03-08:00 | [Fix] Ignore a UTF-8 BOM in default-packages
+0f3a258 | author 2026-12-03T10:46:28+08:00 | commit 2026-12-04T11:46:36-08:00 | [Fix] `nvm_process_nvmrc`: strip a UTF-8 BOM from `.nvmrc`
+896380e | author 2026-12-04T11:40:02-08:00 | commit 2026-12-04T11:40:02-08:00 | [Fix] `nvm_npm_global_modules`: don't turn blank lines into a `-` package
+17fba8f | author 2026-12-04T10:36:29-08:00 | commit 2026-12-04T10:36:29-08:00 | [Tests] Alpine: keep testing arm64 dash 0.5.13.5
+deaffdb | author 2026-12-04T10:36:29-08:00 | commit 2026-12-04T10:36:29-08:00 | [Fix] `nvm_npm_global_modules`: keep npm's tree drawing out of shell variables
+885a8fa | author 2026-12-03T23:20:36-08:00 | commit 2026-12-03T23:20:36-08:00 | [Tests] Alpine: allow `cdn.alpinelinux.org` through harden-runner
+efdcfb0 | author 2026-12-03T22:47:22-08:00 | commit 2026-12-03T22:47:22-08:00 | [Docs] manual uninstall: expand the default `NVM_DIR`
+22714eb | author 2026-12-03T16:19:12-08:00 | commit 2026-12-03T16:19:12-08:00 | [Refactor] declare one variable per `local`, and assign it separately
+2404c00 | author 2026-11-29T20:39:32-08:00 | commit 2026-11-29T20:39:32-08:00 | [Docs] `nvm --help`: list `nvm use --delete-prefix`
+43a65b3 | author 2026-12-01T04:06:53-08:00 | commit 2026-12-03T00:59:03-08:00 | [Fix] `nvm install --offline`: try cached versions meeting the minimum
+a549731 | author 2026-12-01T04:05:23-08:00 | commit 2026-12-02T15:22:57-08:00 | [Fix] `install.sh`: propagate requested Node.js installation failures
+2d393cb | author 2026-12-02T14:35:48-08:00 | commit 2026-12-02T14:35:48-08:00 | [Fix] `nvm uninstall`: remove aliases once a partial deletion takes the binary
+d6297b5 | author 2026-12-02T00:20:35-08:00 | commit 2026-12-02T00:20:35-08:00 | [Fix] `nvm uninstall`: report version directory removal failures
+2f736f5 | author 2026-12-01T03:57:04-08:00 | commit 2026-12-01T03:57:04-08:00 | [Fix] `install.sh`: abort when adding the required Git remote fails
+6c74a83 | author 2026-11-26T03:13:20+08:00 | commit 2026-11-26T03:13:20+08:00 | [Fix] Respect Linux CPU affinity when selecting make jobs
+9488714 | author 2026-11-23T19:28:17+00:00 | commit 2026-11-23T19:28:17+00:00 | [Fix] `nvm current`, `nvm which system`: find node without `which`
+16744eb | author 2026-11-30T18:07:34-08:00 | commit 2026-11-30T18:07:34-08:00 | [Tests] `nvm_wget_with_url_credentials`: add unit tests
+e9d1021 | author 2026-11-30T18:07:33-08:00 | commit 2026-11-30T18:07:33-08:00 | [Tests] `nvm_validate_min_version`: add unit tests
+e3d6850 | author 2026-11-30T18:07:33-08:00 | commit 2026-11-30T18:07:33-08:00 | [Tests] `nvm_type`: add unit tests
+41b489f | author 2026-11-30T18:07:32-08:00 | commit 2026-11-30T18:07:32-08:00 | [Tests] `nvm_set_colors`: add unit tests
+0f09d20 | author 2026-11-30T18:07:31-08:00 | commit 2026-11-30T18:07:31-08:00 | [Tests] `nvm_select_lts_from_nvmrc`: add unit tests
+f69c4e5 | author 2026-11-30T18:07:30-08:00 | commit 2026-11-30T18:07:30-08:00 | [Tests] `nvm_resolve_local_alias`: add unit tests
+fd1b2e1 | author 2026-11-30T18:07:29-08:00 | commit 2026-11-30T18:07:29-08:00 | [Tests] `nvm_resolve_alias`: add unit tests
+d870148 | author 2026-11-30T18:07:29-08:00 | commit 2026-11-30T18:07:29-08:00 | [Tests] `nvm_replace_literal`: add unit tests
+28e240d | author 2026-11-30T18:07:28-08:00 | commit 2026-11-30T18:07:28-08:00 | [Tests] `nvm_prune`: add unit tests
+318d9ec | author 2026-11-30T18:07:28-08:00 | commit 2026-11-30T18:07:28-08:00 | [Tests] `nvm_process_parameters`: add unit tests
+e09a43d | author 2026-11-30T18:07:28-08:00 | commit 2026-11-30T18:07:28-08:00 | [Tests] `nvm_print_formatted_alias`: add unit tests
+87ba950 | author 2026-11-30T18:07:27-08:00 | commit 2026-11-30T18:07:27-08:00 | [Tests] `nvm_only_includes`: add unit tests
+e279879 | author 2026-11-30T18:07:27-08:00 | commit 2026-11-30T18:07:27-08:00 | [Tests] `nvm_npmrc_bad_news_bears`: add unit tests
+55bdfd1 | author 2026-11-30T18:07:27-08:00 | commit 2026-11-30T18:07:27-08:00 | [Tests] `nvm_npm_global_modules`: add unit tests
+90965e3 | author 2026-11-30T18:07:26-08:00 | commit 2026-11-30T18:07:26-08:00 | [Tests] `nvm_npm`: add unit tests
+d86011b | author 2026-11-30T18:07:26-08:00 | commit 2026-11-30T18:07:26-08:00 | [Tests] `nvm_normalize_version`: add unit tests
+9c71dec | author 2026-11-30T18:07:26-08:00 | commit 2026-11-30T18:07:26-08:00 | [Tests] `nvm_needs_lts_status`: add unit tests
+9165bf1 | author 2026-11-30T18:07:25-08:00 | commit 2026-11-30T18:07:25-08:00 | [Tests] `nvm_match_version`: add unit tests
+a95fabb | author 2026-11-30T18:07:25-08:00 | commit 2026-11-30T18:07:25-08:00 | [Tests] `nvm_lts_status_path`: add unit tests
+72178b2 | author 2026-11-30T18:07:25-08:00 | commit 2026-11-30T18:07:25-08:00 | [Tests] `nvm_ls_remote_index_tab`: add unit tests
+08763e4 | author 2026-11-30T18:07:24-08:00 | commit 2026-11-30T18:07:24-08:00 | [Tests] `nvm_list_aliases`: add unit tests
+aa20d99 | author 2026-11-30T18:07:24-08:00 | commit 2026-11-30T18:07:24-08:00 | [Tests] `nvm_is_zsh`: add unit tests
+4b12bf4 | author 2026-11-30T18:07:24-08:00 | commit 2026-11-30T18:07:24-08:00 | [Tests] `nvm_is_version_selected`: add unit tests
+866a9d6 | author 2026-11-30T18:07:23-08:00 | commit 2026-11-30T18:07:23-08:00 | [Tests] `nvm_is_version_or_alias`: add unit tests
+fb17d36 | author 2026-11-30T18:07:23-08:00 | commit 2026-11-30T18:07:23-08:00 | [Tests] `nvm_is_below_min_version`: add unit tests
+43a4ea2 | author 2026-11-30T18:07:23-08:00 | commit 2026-11-30T18:07:23-08:00 | [Tests] `nvm_install_npm_if_needed`: add unit tests
+e27de13 | author 2026-11-30T18:07:23-08:00 | commit 2026-11-30T18:07:23-08:00 | [Tests] `nvm_grep`: add unit tests
+e3cc267 | author 2026-11-30T18:07:22-08:00 | commit 2026-11-30T18:07:22-08:00 | [Tests] `nvm_get_remote_aliases`: add unit tests
+10dada1 | author 2026-11-30T18:07:22-08:00 | commit 2026-11-30T18:07:22-08:00 | [Tests] `nvm_find_nvmrc`: add unit tests
+0527e34 | author 2026-11-30T18:07:22-08:00 | commit 2026-11-30T18:07:22-08:00 | [Tests] `nvm_filter_min_versions`: add unit tests
+b2ad630 | author 2026-11-30T18:07:21-08:00 | commit 2026-11-30T18:07:21-08:00 | [Tests] `nvm_filter_lts_versions`: add unit tests
+6bdf17f | author 2026-11-30T18:07:21-08:00 | commit 2026-11-30T18:07:21-08:00 | [Tests] `nvm_explain_excluded_version`: add unit tests
+300ab22 | author 2026-11-30T18:07:21-08:00 | commit 2026-11-30T18:07:21-08:00 | [Tests] `nvm_err_with_colors`: add unit tests
+4c22736 | author 2026-11-30T18:07:20-08:00 | commit 2026-11-30T18:07:20-08:00 | [Tests] `nvm_ensure_lts_status`: add unit tests
+a5eef55 | author 2026-11-30T18:07:20-08:00 | commit 2026-11-30T18:07:20-08:00 | [Tests] `nvm_echo_with_colors`: add unit tests
+8baffe9 | author 2026-11-30T18:07:20-08:00 | commit 2026-11-30T18:07:20-08:00 | [Tests] `nvm_cd_root`: add unit tests
+7773328 | author 2026-11-30T18:07:19-08:00 | commit 2026-11-30T18:07:19-08:00 | [Tests] `nvm_cache_dir`: add unit tests
+c4bb986 | author 2026-11-30T18:07:19-08:00 | commit 2026-11-30T18:07:19-08:00 | [Tests] `nvm_binary_available`: add unit tests
+74544c1 | author 2026-11-24T19:09:58+05:30 | commit 2026-11-24T19:09:58+05:30 | [Fix] `nvm install`: explain native Windows curl write failures
+41041a9 | author 2026-11-22T22:41:58+05:30 | commit 2026-11-22T22:41:58+05:30 | [Tests] `nvm_check_file_permissions`: symlinked directories and cycles are not traversed
+35519ec | author 2026-11-22T08:26:23-08:00 | commit 2026-11-22T08:26:23-08:00 | [Fix] `nvm reinstall-packages`: fail when the version is not installed
+a66a5ae | author 2026-11-28T06:30:00+00:00 | commit 2026-11-28T06:30:00+00:00 | [Fix] `nvm.sh`: use NVM_-prefixed locals in the sourcing path
+585b6ec | author 2026-02-23T13:21:38-05:00 | commit 2026-02-23T13:21:38-05:00 | [New] add `prune` command
+eb0c8b9 | author 2026-11-26T03:13:13+08:00 | commit 2026-11-26T03:13:13+08:00 | [Tests] Verify explicit make jobs without redundant source builds
+bea27fb | author 2026-02-02T00:32:12+08:00 | commit 2026-11-25T13:23:26-08:00 | [New] `bash_completion`: complete options and arguments in context
+3bf6686 | author 2020-11-21T13:33:12-08:00 | commit 2020-11-21T13:33:12-08:00 | [Robustness] handle an overridden `type`
+a858cc3 | author 2016-04-19T15:56:45+03:00 | commit 2016-04-19T15:56:45+03:00 | [readme] bash `.nvmrc` auto-switching: don't bypass another `cd` function
+adf35d7 | author 2026-11-22T08:26:23-08:00 | commit 2026-11-22T08:26:23-08:00 | [Fix] `nvm_get_default_packages`: ignore leading and trailing blanks
+0a6e489 | author 2026-11-23T14:47:07-08:00 | commit 2026-11-23T14:47:07-08:00 | [actions] WSL: cap jobs at 10 minutes, since a frozen runner otherwise holds one for 45; don't wait on Ubuntu's mirror
+ee8fa8d | author 2026-11-22T04:14:10+08:00 | commit 2026-11-22T04:14:10+08:00 | [Fix] `install.sh`: support `.bash_login`
+3f17b84 | author 2026-11-21T05:44:45+00:00 | commit 2026-11-21T05:44:45+00:00 | [Perf] `nvm_alias`, `nvm_normalize_lts`: avoid forks on alias lookup
+9abb216 | author 2026-11-22T12:21:33-08:00 | commit 2026-11-22T12:24:35-08:00 | [Fix] `install.sh`: detect the profile from the login shell that ran the installer
+ea0fcdb | author 2026-02-14T08:35:21+04:00 | commit 2026-11-20T14:53:54-08:00 | [readme] Ansible: use `ansible_facts.env` rather than the deprecated injected `ansible_env`
+f6e169b | author 2026-11-20T14:31:22-08:00 | commit 2026-11-20T14:31:22-08:00 | [readme] Docker: improve the "Docker For Development Environment" section
+11f7827 | author 2026-11-20T12:37:11-08:00 | commit 2026-11-20T12:37:11-08:00 | [readme] update outdated Node.js version examples in `nvm --help` and the readme
+62adf80 | author 2026-11-20T10:36:47-08:00 | commit 2026-11-20T10:36:47-08:00 | [Fix] `--lts=<name>`: match codenames containing the name, not as a regex
+dbda4b9 | author 2026-11-19T22:51:28-08:00 | commit 2026-11-19T22:51:28-08:00 | [Fix] `install.sh`: update from nvm's remote; `nvm_ls`: list versions without globs; `nvm_ensure_version_installed`: do not leak `VERSION`
+a4fadf1 | author 2026-11-05T11:04:35+00:00 | commit 2026-11-05T11:04:35+00:00 | [readme] zsh `load-nvmrc`: skip during tab completion
+ecf142d | author 2026-11-19T16:09:22-08:00 | commit 2026-11-19T16:09:39-08:00 | [Refactor] `nvm_version`: simplify the `stable` fast path's condition
+b0a377a | author 2026-11-19T15:55:24-08:00 | commit 2026-11-19T16:05:28-08:00 | [Perf] `nvm_ls`: check whether a version directory has entries without forking
+887c296 | author 2026-11-19T11:22:40+05:30 | commit 2026-11-19T15:39:47-08:00 | [Perf] `nvm_version`: list installed versions once for `node`/`stable`
+e8144d4 | author 2026-08-18T17:23:11+08:00 | commit 2026-08-18T17:23:11+08:00 | [New] Add support for OpenHarmony platform
+0054ed6 | author 2026-11-18T22:54:36-08:00 | commit 2026-11-18T22:54:36-08:00 | [Dockerfile] remove the apt mirror; it broke the build
+60e2ec3 | author 2026-10-10T12:01:49-04:00 | commit 2026-10-10T12:01:49-04:00 | [Docs] security policy: link to the threat model and incident response plan with absolute URLs
+9442329 | author 2026-11-18T16:15:16-08:00 | commit 2026-11-18T16:20:53-08:00 | [Fix] `nvm_process_nvmrc_content`: a key containing a space is not a duplicate of each word in it
+e8cfc39 | author 2026-11-18T11:59:49-08:00 | commit 2026-11-18T11:59:49-08:00 | [Tests] `nvm_process_nvmrc_content`: compare `.nvmrc` keys literally
+ad42d90 | author 2026-11-16T15:13:13-08:00 | commit 2026-11-16T15:13:13-08:00 | [Fix] `nvm_ls_remote_index_tab`, `nvm_compare_checksum`: also keep non-ASCII controls from the mirror off the terminal
+f3ad1d2 | author 2026-11-12T14:28:16+03:00 | commit 2026-11-12T14:28:16+03:00 | [Fix] `nvm_ls_remote_index_tab`, `nvm_compare_checksum`: keep control characters from the mirror off the terminal
+d66749b | author 2026-11-16T15:31:02-08:00 | commit 2026-11-16T15:31:02-08:00 | [Fix] `install.sh`: run the system npm outside the project
+e837e16 | author 2026-11-16T15:31:01-08:00 | commit 2026-11-16T15:31:01-08:00 | [Fix] run npm outside the project for `nvm use`, `install-latest-npm`, and global package installs
+f07f4ed | author 2026-11-16T15:21:25-08:00 | commit 2026-11-16T15:21:25-08:00 | [Fix] `nvm debug`: do not let a project `.npmrc` configure npm
+2abfc38 | author 2026-11-16T15:15:25-08:00 | commit 2026-11-16T15:15:25-08:00 | [Fix] `nvm_download`: pass a mirror URL with credentials to curl and GNU Wget on stdin, not as an argument
+cb7b66c | author 2026-11-16T15:09:20-08:00 | commit 2026-11-16T15:09:20-08:00 | [Fix] `nvm_download_artifact`: give each download a path no other process knows
+f39a6cb | author 2026-11-16T15:08:32-08:00 | commit 2026-11-16T15:08:32-08:00 | [Fix] `nvm_write_nvmrc`: don't let a symlink swapped in after the check be written through
+391a1cc | author 2026-11-16T15:12:18-08:00 | commit 2026-11-16T15:12:18-08:00 | [Fix] `nvm_process_nvmrc`: check that the file read is the regular file at the path
+f7280d1 | author 2026-11-16T15:08:59-08:00 | commit 2026-11-16T15:08:59-08:00 | [Fix] `nvm_echo`: in pdksh and mksh, use `print`, not `/usr/bin/printf`
+5671e68 | author 2026-11-16T11:35:44-08:00 | commit 2026-11-16T11:35:44-08:00 | [readme] zsh and fish auto-switch hooks: let nvm parse `.nvmrc`
+e4fcf98 | author 2026-11-16T11:34:02-08:00 | commit 2026-11-16T11:34:02-08:00 | [Fix] `nvm_process_nvmrc_content`, `nvm_is_valid_version`: keep `.nvmrc` content out of commands' arguments
+ceef142 | author 2026-10-29T20:23:46+08:00 | commit 2026-10-29T20:23:46+08:00 | [New] `ls-remote`, `install`, `version-remote`: add `--min=`
+68986f7 | author 2026-11-17T10:22:51-08:00 | commit 2026-11-17T10:22:51-08:00 | [Refactor] `nvm_ls`: check for a system version where it is listed
+a2c0eba | author 2026-11-14T22:28:35+09:00 | commit 2026-11-14T22:28:35+09:00 | [Perf] `nvm_ls`: only look for a system node when the pattern can list it
+e759a03 | author 2026-11-13T18:33:49+05:30 | commit 2026-11-13T18:33:49+05:30 | [Docs] Document Cygwin curl setup
+6294413 | author 2026-11-13T13:15:55+05:30 | commit 2026-11-13T13:15:55+05:30 | [Fix] Report remote version index download failures
+682b430 | author 2026-11-13T13:02:08+05:30 | commit 2026-11-13T13:02:08+05:30 | [Docs] Correct upstream branch in contribution instructions
+6f5767a | author 2026-11-16T10:43:29-08:00 | commit 2026-11-16T10:43:29-08:00 | [Fix] `nvm_extract_tarball`: don't let tar rewrite member names
+09e620c | author 2026-11-11T15:23:25-08:00 | commit 2026-11-11T15:23:25-08:00 | [Fix] `nvm_download_artifact`: without a checksum tool, fail before touching the cache or downloading
+362f5e2 | author 2026-11-06T03:13:03+00:00 | commit 2026-11-06T03:13:03+00:00 | [Breaking] `nvm_compare_checksum`: refuse a file whose checksum cannot be verified
+015c4f1 | author 2026-11-11T12:55:38+00:00 | commit 2026-11-11T12:55:38+00:00 | [Fix] `install-latest-npm`: npm v12 is out
+4e8758a | author 2026-11-04T15:14:05-06:00 | commit 2026-11-04T15:14:05-06:00 | v0.41.0
+e1927f5 | author 2026-11-04T14:12:38-06:00 | commit 2026-11-04T14:12:38-06:00 | [Tests] make fast tests pass as root, without `sudo`, and without a terminal
+c314f1c | author 2026-11-04T11:17:14-06:00 | commit 2026-11-04T11:17:14-06:00 | [readme] `cdnvm`: let nvm parse `.nvmrc`, so a symlinked `.nvmrc`'s content is not printed
+d0ebdd3 | author 2026-11-02T13:44:48-06:00 | commit 2026-11-02T13:44:48-06:00 | [Fix] `nvm`: treat a bare `--only` like an empty `--only=`
+ed2de88 | author 2026-11-04T13:32:35+05:30 | commit 2026-11-04T13:32:35+05:30 | [Fix] `nvm_ls_remote`, `nvm_remote_version`: match dots between version components literally
+699c898 | author 2026-10-17T22:38:06-07:00 | commit 2026-10-17T22:38:06-07:00 | [Robustness] `nvm_nvmrc_invalid_msg`: only show an excerpt of the parsed content
+cfb33c8 | author 2026-10-17T22:38:05-07:00 | commit 2026-10-17T22:38:05-07:00 | [Fix] `nvm_nvmrc_invalid_msg`: respect `--silent`
+903e349 | author 2026-10-17T22:28:01-07:00 | commit 2026-10-17T22:28:01-07:00 | [Fix] `nvm_download`: pass `$NVM_AUTH_HEADER` to curl and GNU Wget in a config file, not as an argument
+bce663e | author 2026-10-16T22:28:12-07:00 | commit 2026-10-16T22:28:12-07:00 | [Fix] `nvm_ls_remote_index_tab`, `nvm_remote_version`, `nvm_ls_cached`: pass the version pattern to grep with `-e`
+4049296 | author 2026-10-16T20:08:01-07:00 | commit 2026-10-16T20:08:01-07:00 | [Fix] `nvm_die_on_prefix`: never let a project `.npmrc` choose which npmrc file `--delete-prefix` edits
+1f99e4c | author 2026-10-16T22:02:45-07:00 | commit 2026-10-16T22:02:45-07:00 | [Fix] `nvm_download_artifact`: only put an archive in the cache once its checksum has passed
+aa0572b | author 2026-10-16T21:35:44-07:00 | commit 2026-10-16T21:35:44-07:00 | [Fix] `nvm_normalize_lts`, `nvm_ls_remote_index_tab`: keep untrusted text out of shell arithmetic and LTS aliases
+6131a26 | author 2026-11-04T00:37:28+05:30 | commit 2026-11-04T00:37:28+05:30 | [Fix] `nvm install`: keep nvm options after the version out of `./configure`
+d190476 | author 2026-11-04T00:35:16+05:30 | commit 2026-11-04T00:35:16+05:30 | [Fix] `nvm install`: apply `--alias`, `--default` and `--save` after every install
+00cc205 | author 2026-11-03T16:46:55-06:00 | commit 2026-11-03T16:46:55-06:00 | [Fix] `nvm install`: don't leave `NVM_NO_PROGRESS` set in the caller's shell
+17270cd | author 2026-11-03T14:42:50-06:00 | commit 2026-11-03T14:42:50-06:00 | [Perf] `nvm_print_implicit_alias`: classify implicit aliases in one awk pass
+84b176d | author 2026-11-02T01:47:37+09:00 | commit 2026-11-02T01:47:37+09:00 | [Fix] `nvm_get_default_packages`: ignore CRLF line endings
+edde7ce | author 2026-10-29T17:46:35+00:00 | commit 2026-10-29T17:46:35+00:00 | [Refactor] `install.sh`: check profile lines through one comment-aware helper
+db03e5e | author 2026-06-13T20:53:10+05:30 | commit 2026-11-03T13:21:38-06:00 | [Fix] `install.sh`: ignore commented-out profile source lines
+7ab48a6 | author 2026-10-29T17:08:50+00:00 | commit 2026-10-29T17:08:50+00:00 | [Fix] `nvm_print_implicit_alias`: keep `STABLE` bound, and `STABLE` and `UNSTABLE` independent of the caller
+c8dc8c9 | author 2026-10-29T16:59:39+00:00 | commit 2026-10-29T16:59:39+00:00 | [Fix] `nvm_ls`: treat a version dir with only hidden entries as empty
+c6bf252 | author 2026-10-29T14:59:29+00:00 | commit 2026-10-29T14:59:29+00:00 | [Fix] `ls`: list versions whose directory is a symlink
+970ed9e | author 2026-10-29T09:48:45+09:00 | commit 2026-10-29T09:48:45+09:00 | [Fix] `nvm_die_on_prefix`: check a nonexistent prefix on Windows
+c7a1b34 | author 2026-10-15T18:13:32+05:30 | commit 2026-10-15T18:13:32+05:30 | [Fix] `install.sh`: only write `$HOME` when `$NVM_DIR` is inside it
+93da659 | author 2026-11-02T15:58:23-06:00 | commit 2026-11-02T15:58:23-06:00 | [Fix] `nvm_is_version_or_alias`: reject uppercase LTS names in every locale
+67268eb | author 2026-11-02T11:34:39-06:00 | commit 2026-11-02T11:34:39-06:00 | [Fix] `nvm_process_nvmrc`: don't show the content of a symlinked `.nvmrc`
+3f8411e | author 2026-11-02T11:27:17-06:00 | commit 2026-11-02T11:27:17-06:00 | [Fix] `nvm_write_nvmrc`: don't write through a symlinked `.nvmrc`
+03f74a8 | author 2026-11-02T13:53:00-06:00 | commit 2026-11-02T13:53:00-06:00 | [Fix] `nvm_ls`: match `NVM_DIR` literally
+bfabdbc | author 2026-10-14T20:53:08+03:00 | commit 2026-10-14T20:53:08+03:00 | [Fix] `nvm use`: do not pile up `PATH` entries in nested sessions
+799de1d | author 2026-11-02T13:42:07-06:00 | commit 2026-11-02T13:42:07-06:00 | [actions] TOC: use `node/install` instead of `setup-node`
+16df5aa | author 2026-11-02T12:24:48-06:00 | commit 2026-11-02T12:30:15-06:00 | [Fix] `nvm_filter_installed_versions`, `nvm_filter_lts_versions`, `nvm_record_lts_status`, `nvm_get_default_packages`: keep backslashes in `NVM_DIR` paths
+8486d07 | author 2026-10-14T23:00:32+08:00 | commit 2026-11-02T12:16:01-06:00 | [Fix] `nvm_strip_path`: preserve literal backslashes in `NVM_DIR`
+5e38bc0 | author 2026-10-28T10:37:00-07:00 | commit 2026-10-28T10:37:00-07:00 | [Tests] pin `--lts` and `node` installs to end-of-life lines, so a new node release can't break them
+ea84cb3 | author 2026-10-23T13:54:04+03:00 | commit 2026-10-23T13:54:04+03:00 | [Fix] `nvm_find_up`, `nvm_find_project_dir`: stop at a Windows drive root instead of looping forever
+13eee46 | author 2026-10-27T20:08:55-07:00 | commit 2026-10-27T20:08:55-07:00 | [Fix] `nvm_ls_cached`: match dots in the version literally, and ignore a trailing dot
+f0d372b | author 2026-10-20T19:31:46+08:00 | commit 2026-10-27T16:28:52-07:00 | [Fix] `install.sh`: `nvm_check_global_modules`: don't run a Windows npm under WSL
+3fda4d5 | author 2026-10-21T14:09:18-07:00 | commit 2026-10-21T14:09:18-07:00 | [New] select versions by category: `alpha`, `lts`, `non-lts`, `iojs`; exclude alphas by default
+11df5ed | author 2026-10-21T13:09:25-07:00 | commit 2026-10-21T13:09:25-07:00 | [Perf] `nvm_is_installed_exact_version`: also take the fast path for an exact prerelease
+fe2900d | author 2026-10-21T12:57:19-07:00 | commit 2026-10-21T12:57:19-07:00 | [New] `nvm alias`: store `--lts` and `--lts=<name>`
+e5f1288 | author 2026-10-21T12:52:04-07:00 | commit 2026-10-21T12:52:04-07:00 | [New] record every node version's LTS status
+4007c0d | author 2026-10-26T11:11:53-07:00 | commit 2026-10-26T11:11:53-07:00 | [Tests] `bash_completion`: don't let zsh's `compinit` wait for an answer
+139ed9c | author 2026-10-21T12:48:18-07:00 | commit 2026-10-21T12:48:18-07:00 | [Fix] `nvm`: ignore option variables set by the caller
+6a085bc | author 2026-10-21T12:47:13-07:00 | commit 2026-10-21T12:47:13-07:00 | [Fix] `nvm reinstall-packages`: don't print `VERSION=''` in zsh
+fe017ae | author 2026-10-21T12:46:19-07:00 | commit 2026-10-21T12:46:19-07:00 | [Fix] `nvm_alias`, `nvm_ls_remote_index_tab`, `nvm use`: return the exit code of a failed check
+fd23eb2 | author 2026-10-21T13:52:16-07:00 | commit 2026-10-21T13:52:16-07:00 | [Fix] `nvm_print_versions`: don't mark `N/A` as installed
+6cef0ed | author 2026-10-21T12:44:44-07:00 | commit 2026-10-21T12:44:44-07:00 | [Fix] `nvm_ls`: no blank line before `system` when nothing is installed
+d65637f | author 2026-10-21T12:44:19-07:00 | commit 2026-10-21T12:44:19-07:00 | [Fix] `nvm_print_versions`: widen the version column for long versions
+f58d43f | author 2026-10-21T12:43:37-07:00 | commit 2026-10-21T12:43:37-07:00 | [Fix] `nvm_ls`: match a prerelease only up to a `.`
+aed19eb | author 2026-10-21T12:40:42-07:00 | commit 2026-10-21T12:40:42-07:00 | [Fix] `nvm_ls`: list every installed prerelease, in semver order
+7921424 | author 2026-10-21T12:39:28-07:00 | commit 2026-10-21T12:39:28-07:00 | [Fix] `nvm uninstall`: only remove aliases that point at the uninstalled version
+43a2abb | author 2026-10-21T12:39:00-07:00 | commit 2026-10-21T12:39:00-07:00 | [Fix] `nvm_ls_cached`: only match whole version numbers
+e7363fa | author 2026-10-25T11:43:54-07:00 | commit 2026-10-25T11:43:54-07:00 | [actions] `tests-alpine`: time out jobs well before GitHub's 6-hour limit
+898124f | author 2026-10-25T11:42:45-07:00 | commit 2026-10-25T11:42:45-07:00 | [Fix] `nvm debug`: don't let the shell read stdin when asked for its version
+e780535 | author 2026-10-18T23:19:51-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm_download`: with GNU Wget, follow only same-origin redirects when sending `$NVM_AUTH_HEADER`
+e3aa232 | author 2026-10-18T23:19:14-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm_download`: only send `$NVM_AUTH_HEADER` to URLs under a mirror it applies to
+6bbbf3e | author 2026-10-18T23:18:31-07:00 | commit 2026-10-23T08:53:59-07:00 | [Tests] `nvm_download`: point the httpbin Authorization check at a configured mirror
+00217de | author 2026-10-18T23:18:20-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `install.sh`: don't let a git repository in the current directory affect `git ls-remote`
+0333df5 | author 2026-10-18T23:18:01-07:00 | commit 2026-10-23T08:53:59-07:00 | [Robustness] `install.sh`, `nvm uninstall`: pass the version to grep with `-e`
+cbd8f8e | author 2026-10-18T23:17:34-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm_remote_versions`: only consult io.js's version list for majors 1 through 3
+59e008f | author 2026-10-18T23:16:40-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm_remote_versions`: place io.js versions by major version, not at the literal `v4.0.0`
+35d6e5a | author 2026-10-18T23:16:03-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm.sh`: detect `NVM_DIR` without `$0`/`$_`; fall back to the default install location instead of the working directory
+c07e872 | author 2026-10-18T23:14:46-07:00 | commit 2026-10-23T08:53:59-07:00 | [Tests] `nvm_get_arch_unofficial`: set `NVM_DIR` when sourcing `nvm.sh` in the chroots
+3649f2b | author 2026-10-18T23:14:27-07:00 | commit 2026-10-23T08:53:59-07:00 | [meta] `Makefile`: default `NVM_DIR` to the checkout when it is not set
+8610e15 | author 2026-10-18T23:13:57-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm_process_nvmrc_content`: reject control characters
+4a1f7d2 | author 2026-10-18T23:13:19-07:00 | commit 2026-10-23T08:53:59-07:00 | [Fix] `nvm_download_artifact`, `nvm debug`: mask credentials in mirror URLs when printing them
+37c578d | author 2026-10-18T23:12:42-07:00 | commit 2026-10-23T08:53:58-07:00 | [Fix] `nvm_install_binary`, `nvm_install_source`: only use a tarball that `nvm_download_artifact` put in the cache
+c8a2a81 | author 2026-10-18T23:11:39-07:00 | commit 2026-10-23T08:53:58-07:00 | [Fix] `nvm_download`, `nvm_get_latest`, `install.sh`: pass `-q` to curl first, so `.curlrc` is ignored again
+013b291 | author 2026-10-18T23:10:37-07:00 | commit 2026-10-23T08:53:58-07:00 | [meta] `release-notes.sh`: replace control characters in commit subjects
+d639676 | author 2026-10-18T23:09:59-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm_is_version_installed`: fail when `nvm_version_path` fails
+39fca6c | author 2026-10-18T23:09:34-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm use`, `nvm-exec`: stop option parsing at `--`
+020503b | author 2026-10-18T23:08:48-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm install`: validate an inherited `NVM_MAKE_JOBS` like `-j`
+813b5f6 | author 2026-10-18T23:08:21-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm_is_natural_num`: reject anything but digits
+8df6357 | author 2026-10-18T23:07:54-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm_remote_version`: match the requested version as a whole version component
+cac4c8d | author 2026-10-18T23:07:14-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `install.sh`: a failed script-method download no longer clobbers the install or reports success
+66228bd | author 2026-10-18T23:06:20-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm_ls`: match the version pattern literally
+b076039 | author 2026-10-18T23:10:53-07:00 | commit 2026-10-22T20:10:42-07:00 | [Tests] `nvm install v1 works`: get the version from `nvm_remote_version`, not the `ls-remote` display
+6b9650c | author 2026-10-18T23:04:41-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `bash_completion`: list alias and version names without expanding them
+d8b39c7 | author 2026-10-18T23:03:46-07:00 | commit 2026-10-22T20:10:42-07:00 | [Fix] `nvm_sanitize_auth_header`: strip newlines, so wrapped `base64` credentials work
+b1b3a00 | author 2026-10-09T21:16:17-07:00 | commit 2026-10-09T21:16:17-07:00 | [Fix] `nvm_cd`: bypass a user-defined `cd` function
+6dc3765 | author 2026-09-15T21:28:51-07:00 | commit 2026-09-15T21:28:51-07:00 | [readme] Fix a Docker warning from using Docker installation instructions
+5c05fb6 | author 2026-10-09T14:14:20-07:00 | commit 2026-10-09T14:14:20-07:00 | [actions] cache container images, verified against digests looked up live
+37be73f | author 2026-10-09T14:04:54-07:00 | commit 2026-10-09T14:04:54-07:00 | [actions] pull container images through Google's Docker Hub mirror
+906fb60 | author 2026-10-01T16:35:00+05:00 | commit 2026-10-01T16:35:00+05:00 | [Fix] `nvm use`: handle regex-special characters in `$NVM_DIR`
+e45c2df | author 2026-10-08T18:50:50+05:00 | commit 2026-10-08T18:50:50+05:00 | [Fix] `install.sh`: start a new line before appending to a profile that does not end with one
+d55a55c | author 2026-10-07T15:30:01-03:00 | commit 2026-10-07T15:30:01-03:00 | [Perf] `nvm_version_greater`, `nvm_version_greater_than_or_equal_to`: avoid `awk` where possible
+9c8cac4 | author 2026-10-06T18:01:38-03:00 | commit 2026-10-06T18:01:38-03:00 | [Perf] `nvm_is_valid_version`, `nvm_validate_implicit_alias`: avoid forks
+66640e6 | author 2026-10-06T17:54:48-03:00 | commit 2026-10-06T17:54:48-03:00 | [Perf] `nvm_echo`: use the `printf` shell builtin under zsh
+1dd1d8c | author 2026-10-06T14:23:02-03:00 | commit 2026-10-06T14:23:02-03:00 | [Perf] `nvm_get_os`: read `/etc/os-release` instead of forking `uname -a`
+c28f2b7 | author 2026-10-06T14:01:11-03:00 | commit 2026-10-06T14:01:11-03:00 | [Perf] `nvm_npmrc_bad_news_bears`: scan npmrc files without forking `grep`
+f296b8d | author 2026-10-06T14:00:46-03:00 | commit 2026-10-06T14:00:46-03:00 | [Perf] `nvm_die_on_prefix`: detect the OS only when it is needed
+c7ba8d2 | author 2026-10-06T12:43:22-03:00 | commit 2026-10-06T12:43:22-03:00 | [Perf] `nvm_version`: resolve an exact, installed version without `nvm_ls`
+d211d5f | author 2026-10-06T12:43:22-03:00 | commit 2026-10-06T12:43:22-03:00 | [Perf] `nvm_is_version_installed`: check the modern layout's path before the full lookup
+913b8cb | author 2026-10-04T02:22:58+05:30 | commit 2026-10-04T02:22:58+05:30 | [Perf] `nvm_resolve_local_alias`: skip `nvm_version` for an exact, installed version
+f1f3d46 | author 2026-10-01T09:51:16+05:30 | commit 2026-10-01T09:51:16+05:30 | [Perf] `nvm use`: skip re-resolving an exact, installed version
+077156e | author 2026-10-08T11:10:27-07:00 | commit 2026-10-08T11:10:27-07:00 | [actions] never let an apt install wait on a prompt
+50e73c4 | author 2026-10-07T15:10:36-07:00 | commit 2026-10-07T15:10:36-07:00 | [actions] retry apt package installs through Ubuntu mirror outages
+ed1b96f | author 2026-10-04T00:49:18+05:30 | commit 2026-10-04T00:49:18+05:30 | [readme] explain the misleading `npm install` error from `npm run test/fast`
+5326eaa | author 2026-10-03T12:49:00+05:30 | commit 2026-10-03T12:49:00+05:30 | [Tests] add unit coverage for `nvm_version_greater_than_or_equal_to`
+a27fb0b | author 2026-10-03T11:51:31+05:30 | commit 2026-10-03T11:51:31+05:30 | [Tests] add unit tests for `nvm_version_greater_than_or_equal_to`
+cb96d2a | author 2026-09-11T16:49:46+08:00 | commit 2026-09-11T16:49:46+08:00 | [Fix] Handle filesystem identity when checking path containment
+46ca42f | author 2026-10-05T10:52:19-07:00 | commit 2026-10-05T10:52:19-07:00 | [Tests] `nvm install --reinstall-packages-from`: mock the remote version instead of fetching it
+52a1e55 | author 2026-09-30T16:12:14+09:00 | commit 2026-09-30T16:12:14+09:00 | [actions] run the fast suite on macOS and WSL too
+79bc9b9 | author 2026-09-30T16:09:09+09:00 | commit 2026-09-30T16:09:09+09:00 | [Tests] make the fast suite pass on macOS
+e2f57b7 | author 2026-09-30T15:56:49+09:00 | commit 2026-09-30T15:56:49+09:00 | [Fix] `nvm alias`: do not drop output from background jobs on bash 3.2
+0add6b8 | author 2026-09-30T15:50:38+09:00 | commit 2026-09-30T15:50:38+09:00 | [Fix] `nvm`: do not change or export the caller's `IFS`
+3bfc2b4 | author 2026-09-30T15:25:38+09:00 | commit 2026-09-30T15:25:38+09:00 | [actions] rename `windows-npm` workflow to `windows-nvm`, since it tests `nvm install`
+04ac3f2 | author 2026-10-05T10:02:48-07:00 | commit 2026-10-05T10:02:48-07:00 | [Fix] `nvm install`: do not remove the caller's `TMPDIR` after a failed download
+a8bb497 | author 2026-09-23T21:35:43+00:00 | commit 2026-09-23T21:35:43+00:00 | [New] `nvm ls-remote`: annotate versions with the `node` alias and local aliases
+04fbd95 | author 2026-09-29T17:08:36+09:00 | commit 2026-09-29T17:08:36+09:00 | [New] add `nvm_has_italics`, to detect terminal italics support via terminfo
+0982203 | author 2026-09-28T15:05:28+09:00 | commit 2026-09-28T15:05:28+09:00 | [Fix] `nvm exec`/`nvm run`: do not treat filenames with digits as versions
+a885b88 | author 2026-09-21T10:23:47+08:00 | commit 2026-09-21T10:23:47+08:00 | v0.40.8
+072622c | author 2026-09-21T10:01:34+08:00 | commit 2026-09-21T10:01:34+08:00 | [Fix] `nvm_alias`, `nvm_version_path`: reject `..` path components
+60a8da7 | author 2026-09-18T16:33:51-07:00 | commit 2026-09-18T16:33:51-07:00 | [meta] remove CLAUDE.md symlink in favor of AGENTS.md
+5267556 | author 2026-09-21T09:17:45+08:00 | commit 2026-09-21T09:17:45+08:00 | [Tests] homebrew/actions changed their default branch
+a4f801e | author 2026-09-10T17:08:50-07:00 | commit 2026-09-10T17:08:50-07:00 | [Fix] `nvm_get_make_jobs`: count cores on platforms the `case` does not name
+7fc22fc | author 2026-09-10T17:11:20-07:00 | commit 2026-09-10T17:11:20-07:00 | [readme] document platforms with no official node binaries
+b6d7823 | author 2026-07-23T08:24:46+05:00 | commit 2026-07-23T08:24:46+05:00 | [Docs] `install.sh`: Fix missing words in bash/zsh completion message
+3fb99c6 | author 2026-09-10T03:58:50+08:00 | commit 2026-09-10T03:58:50+08:00 | [Docs] Remove stray closing HTML tag
+74bb42e | author 2026-09-08T23:47:09-07:00 | commit 2026-09-08T23:47:09-07:00 | [Fix] `nvm-exec`: improve the no-version failure message
+cd84623 | author 2026-09-03T12:24:16+05:30 | commit 2026-09-03T12:24:16+05:30 | [Perf] Optimize nvm_tree_contains_path with in-memory POSIX parent-walk
+e361b93 | author 2026-09-04T23:59:33-07:00 | commit 2026-09-08T11:01:03-07:00 | [Fix] `nvm use`: do not clobber `man`'s default search path
+a5ff3a3 | author 2026-09-06T12:15:39-07:00 | commit 2026-09-08T11:01:02-07:00 | [actions] WSL: pin every distribution, and test the newest of each line
+ccb49e5 | author 2026-08-25T21:35:28+05:00 | commit 2026-09-04T14:08:01-07:00 | [Fix] `nvm_err`, `nvm_err_with_colors`: do not fail when stderr is closed
+aeace46 | author 2026-09-04T09:16:10-07:00 | commit 2026-09-04T09:16:10-07:00 | [Fix] `nvm_hash_reset`: only run `hash -r` where the shell supports it
+80e700e | author 2026-09-03T20:54:28-07:00 | commit 2026-09-03T20:54:28-07:00 | [Fix] `nvm_alias`: unset zsh's `extendedglob` while reading an alias file
+25b3783 | author 2026-09-03T20:44:59-07:00 | commit 2026-09-03T20:44:59-07:00 | [Fix] zsh: restore `nomatch` and `markdirs` rather than clobbering them
+3a72926 | author 2026-09-03T12:10:19-07:00 | commit 2026-09-03T12:10:19-07:00 | [Fix] `nvm --help`: render the set-colors legend in color
+38f0f2c | author 2026-09-03T15:12:34-07:00 | commit 2026-09-03T15:12:34-07:00 | [Tests] `nvm_print_color_legend`: look up the function with `PATH` emptied
+812a76b | author 2026-09-03T13:57:58-07:00 | commit 2026-09-03T13:57:58-07:00 | [Fix] `nvm unload`: drop the undefined `nvm_format_help_message_colors`
+26fef4f | author 2026-09-03T12:08:18-07:00 | commit 2026-09-03T12:08:18-07:00 | [Tests] `nvm_print_color_legend`: check for the function, not a same-named file
+17f12a1 | author 2026-09-03T11:54:45-07:00 | commit 2026-09-03T11:54:45-07:00 | [Tests] `nvm_print_color_legend`: fix the `fast` suite on GNU userlands
+ab83657 | author 2026-09-03T10:17:16-07:00 | commit 2026-09-03T10:17:16-07:00 | [Refactor] `nvm --help`: extract the set-colors legend into `nvm_print_color_legend`
+10a277e | author 2026-09-02T19:40:47-07:00 | commit 2026-09-02T19:40:47-07:00 | [Fix] `nvm_get_mirror`: allow ports, userinfo, IPv6 hosts, and percent-encoding
+dd0f702 | author 2026-09-02T19:35:06-07:00 | commit 2026-09-02T19:36:04-07:00 | [Fix] `nvm_sanitize_auth_header`: allow `~`, completing RFC 7235 `token68`
+6798d1d | author 2026-08-17T23:33:17-07:00 | commit 2026-08-17T23:33:17-07:00 | [actions] `release.yml`: provide `GH_TOKEN` so release-notes PR lookup can run
+df7a936 | author 2026-08-17T23:21:32-07:00 | commit 2026-08-17T23:21:32-07:00 | [meta] add `release-notes.sh`, the release notes generator
+f0b0c6b | author 2026-08-17T23:08:13-07:00 | commit 2026-08-17T23:08:13-07:00 | v0.40.7
+0b8ed9f | author 2026-08-17T22:59:46-07:00 | commit 2026-08-17T22:59:46-07:00 | [Dev Deps] update `markdown-link-check`
+65ded65 | author 2026-07-24T11:11:57-07:00 | commit 2026-07-24T11:11:57-07:00 | [readme] link every referenced person and project to its canonical page
+809f3ee | author 2026-07-24T10:55:58-07:00 | commit 2026-07-24T10:55:58-07:00 | [New] `nvm install`: serialize concurrent installs of the same version
+9570a22 | author 2026-07-24T10:54:17-07:00 | commit 2026-07-24T10:54:17-07:00 | [New] `nvm install`: add `NVM_NO_SOURCE_FALLBACK` to disable the source fallback
+aee1f83 | author 2026-07-24T10:51:53-07:00 | commit 2026-07-24T10:51:53-07:00 | [Robustness] `nvm install`: reject a structurally broken installed version
+72a8784 | author 2026-07-24T10:50:47-07:00 | commit 2026-07-24T10:50:47-07:00 | [Robustness] `nvm_install_binary_extract`: replace a broken version dir atomically
+b17550a | author 2026-07-15T15:55:21-07:00 | commit 2026-07-15T15:55:21-07:00 | [Robustness] `install.sh`: `nvm_download`: avoid `eval` so arguments aren't re-parsed by the shell
+52047ed | author 2026-07-15T15:02:22-07:00 | commit 2026-07-15T15:02:22-07:00 | [Tests] install_nvm_from_git: don't fail when master is at the latest release tag
+b6cf55f | author 2026-07-15T14:09:54-07:00 | commit 2026-07-15T14:09:54-07:00 | v0.40.6
+9275c5b | author 2026-07-15T13:46:52-07:00 | commit 2026-07-15T13:46:52-07:00 | [Robustness] reject unsafe LTS alias names from a mirror's index.tab
+882ed79 | author 2026-07-15T13:44:04-07:00 | commit 2026-07-15T13:44:04-07:00 | [Docs] threat model: document the mirror payload/metadata trust boundary
+d83da5d | author 2026-07-14T23:18:07-07:00 | commit 2026-07-14T23:18:07-07:00 | [actions] add `tests-alpine`: a green fast suite and a musl-binary regression matrix
+438009f | author 2026-07-14T23:17:01-07:00 | commit 2026-07-14T23:17:01-07:00 | [Tests] make the fast suite pass on Alpine
+f1e7a84 | author 2026-07-14T23:16:39-07:00 | commit 2026-07-14T23:16:39-07:00 | [Robustness] avoid a `set -u` error when `$_` is unset
+86c9374 | author 2026-07-14T23:10:33-07:00 | commit 2026-07-14T23:10:33-07:00 | [Robustness] `nvm_get_arch`: only apply the Alpine musl suffix when the OS is linux
+ce157c1 | author 2026-05-23T01:35:12+09:00 | commit 2026-05-23T01:35:12+09:00 | [Fix] support arm64-musl on Alpine Linux
+c7d5d77 | author 2026-07-09T22:40:07-07:00 | commit 2026-07-09T22:40:07-07:00 | [Tests] run every remaining test file: exec bits, fixes; add `check-exec` to CI
+4e48294 | author 2026-07-09T22:35:15-07:00 | commit 2026-07-09T22:35:15-07:00 | [Fix] `nvm_ls_cached`: include source-cached and io.js artifacts
+1a39786 | author 2026-07-09T22:35:15-07:00 | commit 2026-07-09T22:35:15-07:00 | [Tests] `nvm_offline_version`: make it executable; pin `nvm_ls_cached` cache visibility

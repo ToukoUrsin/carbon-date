@@ -1,0 +1,300 @@
+96b2a98 | author 2026-12-14T21:48:22+09:00 | commit 2026-12-14T21:48:22+09:00 | 0.76.0
+dde46ef | author 2026-12-14T21:14:37+09:00 | commit 2026-12-14T21:40:03+09:00 | Add toggle-zoom action
+e536545 | author 2026-12-14T13:41:23+02:00 | commit 2026-12-14T20:41:23+09:00 | fish: Improve ALT-C (#4982)
+7a0ffa2 | author 2026-12-14T20:35:04+09:00 | commit 2026-12-14T20:35:29+09:00 | fish: Use -xpc for "--" check on fish 4.0+
+eae8dde | author 2026-12-14T17:12:44+09:00 | commit 2026-12-14T18:51:28+09:00 | Match both NFC and NFD forms of query terms
+9fe00e0 | author 2026-12-13T23:03:51+09:00 | commit 2026-12-13T23:07:44+09:00 | Call super in setup and teardown of shell integration tests
+0bc6a82 | author 2026-12-12T20:14:41+09:00 | commit 2026-12-13T22:35:26+09:00 | Restore terminal modes after execute-silent pauses fzf
+fecbe40 | author 2026-12-12T20:05:39+09:00 | commit 2026-12-13T22:35:26+09:00 | Check input with select for non-blocking reads in getch
+e63141c | author 2026-12-12T19:57:59+09:00 | commit 2026-12-13T22:35:25+09:00 | Query cursor position again on click after resize or CTRL-Z
+6307f4d | author 2026-12-12T13:52:41+09:00 | commit 2026-12-12T13:54:35+09:00 | Quote placeholders for Nushell child shell
+03f2357 | author 2026-12-12T10:58:34+09:00 | commit 2026-12-12T11:07:54+09:00 | Add --spinner and --no-spinner options
+e14bf32 | author 2026-11-24T08:21:32-07:00 | commit 2026-12-12T10:44:56+09:00 | fish: Preserve quoted arguments during completion
+7351f38 | author 2026-11-24T03:30:37-07:00 | commit 2026-12-12T10:44:56+09:00 | fish: Preserve option prefixes after quoted arguments
+de0d115 | author 2026-11-24T15:20:27-07:00 | commit 2026-12-12T10:44:56+09:00 | fish: Declare list variable as local in fzf_complete
+e95d8d9 | author 2026-12-12T10:39:26+09:00 | commit 2026-12-12T10:44:19+09:00 | Cite issue numbers in CHANGELOG
+b6b0931 | author 2026-10-31T13:44:05+02:00 | commit 2026-12-11T12:11:58+02:00 | fish: Rewrite fzf-history-widget
+75bf7e1 | author 2026-12-09T12:15:07+09:00 | commit 2026-12-09T15:45:35+09:00 | Escape start directory passed to tmux
+216fe66 | author 2026-12-09T14:47:59+09:00 | commit 2026-12-09T15:45:35+09:00 | Drop image passthrough with control characters in preview
+818c59a | author 2026-12-09T14:47:59+09:00 | commit 2026-12-09T15:45:35+09:00 | Ignore hyperlink with control characters
+2ee251a | author 2026-12-09T12:18:39+09:00 | commit 2026-12-09T15:45:35+09:00 | [fzf-preview.sh] Do not read file name as option
+c45e0a2 | author 2026-12-09T12:18:04+09:00 | commit 2026-12-09T15:45:35+09:00 | Do not split become records on NUL in proxy mode
+dd60c50 | author 2026-12-09T14:47:59+09:00 | commit 2026-12-09T15:45:35+09:00 | [install] Use private temporary paths
+564d119 | author 2026-12-09T12:16:11+09:00 | commit 2026-12-09T15:45:34+09:00 | [fzf-tmux] Allow a letter only for -x and -y
+2d269e1 | author 2026-12-09T12:15:52+09:00 | commit 2026-12-09T15:45:34+09:00 | [fzf-tmux] Use LINES and COLUMNS only when numeric
+58b62c2 | author 2026-12-09T11:57:34+09:00 | commit 2026-12-09T11:57:34+09:00 | Fix preview follow after a delayed preview output
+4ed1e6e | author 2026-11-29T23:13:16-08:00 | commit 2026-12-01T10:36:29+09:00 | Fix Kitty image preview in tmux popups
+ed173e7 | author 2026-11-24T21:48:56+09:00 | commit 2026-11-24T21:48:56+09:00 | Bump github/codeql-action from 4.37.4 to 4.39.4 (#4965)
+1437066 | author 2026-11-24T21:41:29+09:00 | commit 2026-11-24T21:42:43+09:00 | [bash] Fix CTRL-R duplicating oldest entry with empty line
+8541cc3 | author 2026-11-22T18:26:24-07:00 | commit 2026-11-24T21:27:54+09:00 | Disable bracketed paste mode query for Terminal.app
+9a07058 | author 2026-11-22T20:24:38+09:00 | commit 2026-11-22T20:24:38+09:00 | Bump vedantmgoyal2009/winget-releaser (#4933)
+0029be8 | author 2026-11-22T20:24:22+09:00 | commit 2026-11-22T20:24:22+09:00 | Bump github/codeql-action from 4 to 4.37.4 (#4886)
+ea69a9e | author 2026-11-22T20:20:09+09:00 | commit 2026-11-22T20:20:12+09:00 | Remove PULL_REQUEST_TEMPLATE.md
+bf4869b | author 2026-11-19T23:07:41+09:00 | commit 2026-11-19T23:09:03+09:00 | [vim] Create popup terminal at its final size
+eea2081 | author 2026-11-19T03:55:45-07:00 | commit 2026-11-19T22:58:49+09:00 | Fix prompt overwrite with zero input and a one-line picker
+4499615 | author 2026-11-12T10:51:45+09:00 | commit 2026-11-12T10:51:45+09:00 | Fix --info inline-right:PREFIX not clearing previous output (#4954)
+c7bf2b8 | author 2026-11-07T20:58:45+09:00 | commit 2026-11-07T20:58:45+09:00 | 0.75.0
+6911466 | author 2026-11-07T20:35:04+09:00 | commit 2026-11-07T20:37:20+09:00 | Fix data races on preview placeholders and merger.final
+96028e2 | author 2026-11-06T10:45:01+09:00 | commit 2026-11-06T10:45:01+09:00 | Add MSI installers for Windows and offer them through winget (#4948)
+99bfd5a | author 2026-11-02T22:14:08+09:00 | commit 2026-11-02T22:14:08+09:00 | Add change-info-command and transform variants
+26ff936 | author 2026-10-25T22:33:38+09:00 | commit 2026-10-25T22:33:38+09:00 | Check walker ancestor symlinks against the current root only
+b412a45 | author 2026-10-22T08:17:27+09:00 | commit 2026-10-22T08:24:40+09:00 | Avoid O(n^2) string concatenation in maskActionContents
+ac28b8c | author 2026-10-20T11:15:40-07:00 | commit 2026-10-21T20:00:06+09:00 | docs: add commit goods badge and utm tags to merch links
+2adb741 | author 2026-10-21T15:03:01+09:00 | commit 2026-10-21T15:05:38+09:00 | Respect --no-sort in non-streaming filter mode
+a38ab11 | author 2026-10-21T15:03:10+09:00 | commit 2026-10-21T15:05:17+09:00 | Add CHANGELOG entry for #4941
+903a4da | author 2026-10-21T14:47:16+09:00 | commit 2026-10-21T14:47:16+09:00 | Avoid control characters in Neovim terminal buffer name
+d3d6e40 | author 2026-10-20T16:19:59+09:00 | commit 2026-10-21T08:29:43+09:00 | change-nth: empty value restores default --nth
+c943963 | author 2026-10-20T14:44:55+09:00 | commit 2026-10-20T16:19:06+09:00 | change-(with-)nth: apply value after current one
+a0f6bac | author 2026-10-20T14:09:55+09:00 | commit 2026-10-20T14:09:55+09:00 | transform-(with-)nth: use whole output, no cycling
+55c122f | author 2026-10-16T22:10:52-04:00 | commit 2026-10-17T11:10:52+09:00 | fix(nushell): adapt the completer to the 0.116 contract (#4934)
+c8c2d08 | author 2026-10-14T19:03:09+09:00 | commit 2026-10-15T10:31:52+09:00 | Fix Windows shell detection with explicit --with-shell
+c0a193e | author 2026-10-11T11:28:08+09:00 | commit 2026-10-11T11:29:16+09:00 | 0.74.5
+cbc11e4 | author 2026-09-16T09:42:54+09:00 | commit 2026-10-11T11:27:06+09:00 | completion(zsh): use private mktemp dir for completion FIFO
+f126ff2 | author 2026-09-16T09:42:04+09:00 | commit 2026-10-11T11:27:05+09:00 | fzf-tmux: validate attached layout size value
+d8aeec3 | author 2026-10-11T11:16:10+09:00 | commit 2026-10-11T11:22:03+09:00 | Preserve tmux window zoom when opening a floating pane
+981f153 | author 2026-10-11T11:05:23+09:00 | commit 2026-10-11T11:05:23+09:00 | Run itest in a separate tmux server
+25adb67 | author 2026-10-10T20:59:13+09:00 | commit 2026-10-10T20:59:13+09:00 | Trigger focus event after reload (#4931)
+33a3456 | author 2026-10-08T21:42:32+09:00 | commit 2026-10-08T21:42:32+09:00 | Fix panic on a read error during the second-chance read
+b563e20 | author 2026-10-08T21:34:46+09:00 | commit 2026-10-08T21:34:46+09:00 | Check escape sequence bytes before counting them (#4929)
+c009c10 | author 2026-10-08T20:17:03+09:00 | commit 2026-10-08T20:17:03+09:00 | Drop unrecognized escape sequences instead of typing them (#4926)
+b1be3a8 | author 2026-09-14T12:13:03+09:00 | commit 2026-09-14T12:16:10+09:00 | Update issue template
+961793c | author 2026-09-13T19:31:31+09:00 | commit 2026-09-13T19:31:36+09:00 | Fix --gap-line cutting a grapheme cluster
+a140afe | author 2026-09-12T09:21:00+09:00 | commit 2026-09-12T09:21:00+09:00 | 0.74.4
+758b1ac | author 2026-09-11T22:13:35+09:00 | commit 2026-09-11T22:16:00+09:00 | Document adaptive height waiting for the input (#4915)
+013532d | author 2026-09-11T21:54:58+09:00 | commit 2026-09-11T21:54:58+09:00 | Update CHANGELOG
+fe04475 | author 2026-09-11T21:46:03+09:00 | commit 2026-09-11T21:46:03+09:00 | [nushell] Quote paths inserted by CTRL-T (#4919)
+b224480 | author 2026-09-10T23:19:38+09:00 | commit 2026-09-10T23:19:38+09:00 | Do not erase the line the prompt was on (#4918)
+1578b7c | author 2026-09-10T17:56:15+09:00 | commit 2026-09-10T17:56:15+09:00 | Fix spurious exit while waiting for a key with --listen
+63e82a9 | author 2026-09-08T20:20:02-04:00 | commit 2026-09-09T09:20:02+09:00 | nushell: keybinds support for helix mode (#4914)
+a1e983b | author 2026-09-08T18:14:48+03:00 | commit 2026-09-09T00:14:48+09:00 | fish: Optimize description alignment of completions (#4912)
+ad151d8 | author 2026-09-07T02:36:30+03:00 | commit 2026-09-07T08:36:30+09:00 | fish: Improve custom CTRL-T command execution (#4909)
+7e63399 | author 2026-09-06T19:36:40+09:00 | commit 2026-09-06T19:36:40+09:00 | Fix stale progress in --listen status payload (#4907)
+1372d04 | author 2026-09-06T11:21:53+09:00 | commit 2026-09-06T11:27:17+09:00 | Fix adaptive height with an inline header or footer border
+a52ac84 | author 2026-09-06T00:36:08+09:00 | commit 2026-09-06T00:36:08+09:00 | [vim] Open fzf in a tmux or Zellij floating pane by default (#4905)
+52f4319 | author 2026-08-31T19:09:35+09:00 | commit 2026-08-31T19:09:35+09:00 | Update CHANGELOG
+b395cfb | author 2026-08-31T18:54:53+09:00 | commit 2026-08-31T18:57:12+09:00 | Fix --tiebreak=pathname with non-ASCII text
+f7ae439 | author 2026-08-21T22:03:42+08:00 | commit 2026-08-26T09:06:03+09:00 | Pin $SHELL to cmd in TestQuoteEntry and TestReplacePlaceholder
+d46bfd0 | author 2026-08-24T09:22:28+09:00 | commit 2026-08-24T09:54:09+09:00 | Keep a minimum wait for a sequence in flight
+d0377ed | author 2026-08-24T00:40:06+09:00 | commit 2026-08-24T00:40:06+09:00 | Wait for rest of escape sequence before parsing (#4901)
+5cb7bab | author 2026-08-23T23:23:51+09:00 | commit 2026-08-23T23:23:51+09:00 | Run fzf asynchronously in the Vim plugin (#4897)
+956562d | author 2026-08-21T13:28:14+09:00 | commit 2026-08-21T13:28:14+09:00 | Fix CI: Pin nushell version to 0.114 (#4898)
+15f64c4 | author 2026-08-16T20:37:18+09:00 | commit 2026-08-17T12:05:05+09:00 | 0.74.3
+bd4efa2 | author 2026-08-12T20:09:32+08:00 | commit 2026-08-14T19:16:31+09:00 | Use the platform quote placeholder for {fzf:prompt}
+63f6cfe | author 2026-08-12T20:08:36+08:00 | commit 2026-08-14T19:16:31+09:00 | Split the doubled and plain backslash cases in the quoting test
+d4b6ba7 | author 2026-08-12T20:06:41+08:00 | commit 2026-08-14T19:16:31+09:00 | Match the current temp file name in the powershell {f} test
+85a2a33 | author 2026-08-12T19:40:24+08:00 | commit 2026-08-14T19:16:30+09:00 | Close the temp ttyout file in the SGR deduplication test
+ca4c1b8 | author 2026-08-11T23:42:09+09:00 | commit 2026-08-11T23:42:09+09:00 | Erase 'p' on Terminal.app
+dab626b | author 2026-08-10T17:52:18+09:00 | commit 2026-08-10T22:36:25+09:00 | Restore bracketed paste mode instead of forcing it off
+2885df8 | author 2026-08-10T18:10:00+09:00 | commit 2026-08-10T22:36:25+09:00 | Clean up comments and tests
+715d26f | author 2026-08-08T19:10:52+09:00 | commit 2026-08-08T19:48:04+09:00 | Parenthesize an assert_equal argument in the zsh chpwd test
+ab1ee05 | author 2026-08-08T19:10:52+09:00 | commit 2026-08-08T19:48:04+09:00 | Update CHANGELOG
+7b16e44 | author 2026-08-08T19:10:51+09:00 | commit 2026-08-08T19:48:04+09:00 | Copy the item text in replace-query
+9dfdba4 | author 2026-08-08T19:10:45+09:00 | commit 2026-08-08T19:48:04+09:00 | Prefilter rune-mode input for non-ASCII patterns
+465837f | author 2026-08-08T19:10:37+09:00 | commit 2026-08-08T19:48:04+09:00 | Skip the normalization map for runes that cannot normalize
+a650900 | author 2026-08-08T19:10:28+09:00 | commit 2026-08-08T19:48:04+09:00 | Prefilter rune-mode input
+793e58b | author 2026-08-08T11:08:01+09:00 | commit 2026-08-08T19:48:04+09:00 | Skip rune decoding for ASCII bytes in ToChars
+759b7c3 | author 2026-08-08T11:07:59+09:00 | commit 2026-08-08T19:48:04+09:00 | Avoid over-allocation in ToChars
+0579bb0 | author 2026-08-07T22:02:55+09:00 | commit 2026-08-07T22:49:21+09:00 | Break preview lines on IND to support chafa in preview window on tmux
+3337be9 | author 2026-08-01T09:07:07+09:00 | commit 2026-08-01T09:07:37+09:00 | 0.74.2
+e365764 | author 2026-07-30T17:18:30+02:00 | commit 2026-07-31T01:32:32+09:00 | fix(zsh): avoid double call for 'chpwd' in alt-c
+ca51a57 | author 2026-07-30T17:15:49+02:00 | commit 2026-07-31T01:32:32+09:00 | test(zsh): verify chpwd fires once in alt-c widget
+b661538 | author 2026-07-30T00:53:50+09:00 | commit 2026-07-30T00:53:50+09:00 | Update CHANGELOG
+8cf40cb | author 2026-07-29T16:51:33+09:00 | commit 2026-07-29T23:01:11+09:00 | Do not split preview header through an image
+5763168 | author 2026-07-28T22:54:14+09:00 | commit 2026-07-29T20:59:53+09:00 | Escape trailing semicolon in tmux command argument
+50e6c02 | author 2026-07-28T21:20:53+09:00 | commit 2026-07-29T20:59:52+09:00 | Separate floating pane border label from pane title
+b5f2ba4 | author 2026-07-28T10:45:34+09:00 | commit 2026-07-29T20:31:46+09:00 | Wrap bare Kitty graphics sequences in tmux passthrough
+d39595a | author 2026-07-27T23:21:20+09:00 | commit 2026-07-27T23:21:20+09:00 | Bump ruby/setup-ruby from 1.314.0 to 1.321.0 (#4874)
+548dfcb | author 2026-07-27T23:20:57+09:00 | commit 2026-07-27T23:20:57+09:00 | Bump json from 2.9.1 to 2.19.9 (#4873)
+4215d89 | author 2026-07-27T23:20:25+09:00 | commit 2026-07-27T23:20:25+09:00 | Bump actions/setup-go from 6 to 7 (#4867)
+62f9610 | author 2026-07-27T23:19:27+09:00 | commit 2026-07-27T23:19:27+09:00 | Bump actions/labeler from 6 to 7 (#4876)
+ad41cb2 | author 2026-07-27T23:18:58+09:00 | commit 2026-07-27T23:18:58+09:00 | Bump github.com/mattn/go-isatty from 0.0.22 to 0.0.24 (#4875)
+13a83e3 | author 2026-07-27T21:33:01+09:00 | commit 2026-07-27T21:33:01+09:00 | Strengthen fast-path equivalence tests
+f779e6a | author 2026-07-27T21:19:37+09:00 | commit 2026-07-27T21:19:37+09:00 | Add fast path for two-character patterns in FuzzyMatchV2
+2327221 | author 2026-07-27T05:31:41+02:00 | commit 2026-07-27T21:16:59+09:00 | fix(zsh): fzf-history-widget exit status for perl
+7129f9e | author 2026-07-27T05:27:04+02:00 | commit 2026-07-27T21:16:59+09:00 | test(zsh): check capture for fzf exit status in widget
+0efef29 | author 2026-07-24T16:29:47+09:00 | commit 2026-07-24T21:38:18+09:00 | Skip all-zero passes in radix sort of results
+2209a94 | author 2026-07-23T21:27:30+09:00 | commit 2026-07-23T21:30:47+09:00 | Update CHANGELOG
+9c401f9 | author 2026-07-23T20:48:20+09:00 | commit 2026-07-23T21:27:29+09:00 | Add fast path for single-character patterns in FuzzyMatchV2
+224310d | author 2026-07-23T20:47:31+09:00 | commit 2026-07-23T20:47:31+09:00 | Fix nondeterministic highlight positions in FuzzyMatchV2 backtrace
+235a726 | author 2026-07-20T13:12:12+09:00 | commit 2026-07-20T13:12:12+09:00 | Unregister interrupt signal handler when Loop exits
+dc384af | author 2026-07-20T13:09:06+09:00 | commit 2026-07-20T13:09:06+09:00 | Terminate resize notification when Loop exits
+6e65d86 | author 2026-07-19T23:53:02+08:00 | commit 2026-07-19T23:53:02+08:00 | Detect terminal resize on Windows (fix #4790)
+b163463 | author 2026-07-19T10:38:31+03:00 | commit 2026-07-19T10:38:31+03:00 | fish: Don't use exported variable for history command (#4863)
+eae8d9d | author 2026-07-18T21:50:12+09:00 | commit 2026-07-18T21:50:12+09:00 | 0.74.1
+e58c5e6 | author 2026-07-18T13:21:28+09:00 | commit 2026-07-18T16:43:23+09:00 | Hide separator next to preview window at 'next' position when decidable
+7fe4831 | author 2026-07-18T13:21:28+09:00 | commit 2026-07-18T16:43:23+09:00 | Apply facing-line rule to input border as well
+6030226 | author 2026-07-18T10:51:49+09:00 | commit 2026-07-18T16:43:23+09:00 | Hide default separator when a border separates input from list
+e877b6f | author 2026-07-17T12:00:31+09:00 | commit 2026-07-17T14:44:20+09:00 | Update CHANGELOG
+b9cbe3a | author 2026-07-17T10:57:38+09:00 | commit 2026-07-17T14:44:20+09:00 | Publish .deb package for each release
+7e134f0 | author 2026-07-17T10:47:56+09:00 | commit 2026-07-17T10:47:56+09:00 | Update CHANGELOG
+3c0de84 | author 2026-07-16T23:40:54+09:00 | commit 2026-07-17T10:34:42+09:00 | Skip redundant SGR sequences in light renderer
+374b012 | author 2026-07-16T23:19:15+09:00 | commit 2026-07-16T23:20:29+09:00 | Wrap frames in synchronized update mode (2026)
+c086025 | author 2026-07-16T22:59:46+09:00 | commit 2026-07-16T23:00:39+09:00 | Use DECSC/DECRC instead of CSI s/u
+1462f13 | author 2026-07-15T18:30:17+09:00 | commit 2026-07-15T18:30:17+09:00 | Comment cleanup
+8e340da | author 2026-07-15T18:23:08+09:00 | commit 2026-07-15T18:23:08+09:00 | Use CHA for absolute horizontal cursor movement
+4dcedc0 | author 2026-07-12T10:54:40+09:00 | commit 2026-07-15T17:45:08+09:00 | Comment why floating pane requires TMUX_PANE
+24832e9 | author 2026-07-09T15:24:41-04:00 | commit 2026-07-10T13:49:47+09:00 | nushell: fix 0.114.0 nushell str downcase deprecated error
+6765f46 | author 2026-07-06T22:11:35+09:00 | commit 2026-07-06T22:21:21+09:00 | 0.74.0
+c110aec | author 2026-07-06T21:06:27+09:00 | commit 2026-07-06T21:06:27+09:00 | Update CHANGELOG
+e54f11c | author 2026-07-06T21:04:35+09:00 | commit 2026-07-06T21:04:35+09:00 | Default to native border for Zellij floating pane (#4854)
+f7392a8 | author 2026-07-05T20:15:05+09:00 | commit 2026-07-05T22:00:55+09:00 | Pre-create become file with O_EXCL
+eee92b1 | author 2026-07-05T19:56:30+09:00 | commit 2026-07-05T20:02:36+09:00 | Clear border text of the floating pane when no label is given
+77e6394 | author 2026-07-05T19:35:34+09:00 | commit 2026-07-05T19:35:34+09:00 | Set --border-label as the title of the tmux floating pane (#4853)
+1e31e5d | author 2026-07-05T14:15:11+09:00 | commit 2026-07-05T14:15:11+09:00 | Use floating pane instead of popup on tmux 3.7 or above (#4850) (#4852)
+a1fb014 | author 2026-07-05T11:08:58+09:00 | commit 2026-07-05T11:22:02+09:00 | Copy input snapshot on bracketed paste begin
+978ded5 | author 2026-07-05T11:08:46+09:00 | commit 2026-07-05T11:22:02+09:00 | Pass bracketed paste actions through wait/track block
+743930a | author 2026-07-05T11:07:44+09:00 | commit 2026-07-05T11:22:02+09:00 | Run bg-transform callbacks while wait/track-blocked
+8ec443b | author 2026-07-05T11:05:57+09:00 | commit 2026-07-05T11:22:02+09:00 | Add 'wait' action to block until search completion (#4825)
+9e28565 | author 2026-06-28T08:05:16-04:00 | commit 2026-06-28T22:15:03+09:00 | Add mouse wheel tests
+9e4f8e7 | author 2026-06-28T08:05:05-04:00 | commit 2026-06-28T22:15:03+09:00 | Fix horizontal mouse wheel being treated as vertical scroll
+f2e4515 | author 2026-06-23T20:49:50+09:00 | commit 2026-06-23T20:50:12+09:00 | Skip FZF_CURRENT_ITEM export for items larger than 64 KB
+1090578 | author 2026-06-23T13:36:49+09:00 | commit 2026-06-23T13:36:49+09:00 | Bump actions/checkout from 5 to 7 (#4844)
+0fd4777 | author 2026-06-23T13:36:36+09:00 | commit 2026-06-23T13:36:36+09:00 | Bump ruby/setup-ruby from 1.308.0 to 1.314.0 (#4843)
+3c9965a | author 2026-06-14T14:52:45+00:00 | commit 2026-06-14T17:52:45+03:00 | fish: Make CTRL-R work on empty/invalid $fish_color{normal,comment} (#4831)
+3951df8 | author 2026-06-14T21:55:48+09:00 | commit 2026-06-14T21:55:48+09:00 | Bind alt-left/alt-right to backward-word/forward-word by default
+5dd698b | author 2026-06-14T19:37:22+09:00 | commit 2026-06-14T19:37:22+09:00 | Add result-final event
+f5fbfd8 | author 2026-06-07T18:06:07+09:00 | commit 2026-06-07T18:12:19+09:00 | Let bw theme inherit overridden colors
+dea7283 | author 2026-06-07T18:05:59+09:00 | commit 2026-06-07T18:12:19+09:00 | Keep base fg/bg when resolving colors in bw theme
+abee152 | author 2026-06-05T05:12:49+02:00 | commit 2026-06-05T16:24:27+09:00 | test: ALT-C regression tests
+bf114bc | author 2026-06-05T05:11:44+02:00 | commit 2026-06-05T16:24:27+09:00 | test: install nushell in Dockerfile
+838ac75 | author 2026-06-02T20:23:23+09:00 | commit 2026-06-02T20:23:23+09:00 | make lint
+ae78a5c | author 2026-06-02T20:20:51+09:00 | commit 2026-06-02T20:21:04+09:00 | Allow bare put action in transform output
+7d647c7 | author 2026-05-30T00:40:40+08:00 | commit 2026-05-31T12:38:12+09:00 | [shell][zsh] Don't resolve symlinks in ALT-c (#4816)
+6bd17f8 | author 2026-05-31T12:37:05+09:00 | commit 2026-05-31T12:37:05+09:00 | Revert "[shell][zsh] Don't resolve symlinks in ALT-c (#4816) (#4817)"
+249a6df | author 2026-05-31T12:34:58+09:00 | commit 2026-05-31T12:34:58+09:00 | [shell][zsh] Don't resolve symlinks in ALT-c (#4816) (#4817)
+a506193 | author 2026-05-28T23:02:34+09:00 | commit 2026-05-28T23:02:34+09:00 | [install] Fix empty-shell detection in install script
+5ef8dea | author 2026-05-28T10:26:43+09:00 | commit 2026-05-28T10:26:43+09:00 | Prevent nushell source contamination in install shell loop (#4812)
+845752f | author 2026-05-25T22:14:08+09:00 | commit 2026-05-25T22:28:11+09:00 | Update README
+9a61a14 | author 2026-05-25T21:11:25+09:00 | commit 2026-05-25T21:11:25+09:00 | Bump action versions for Node.js 24 support
+dfcacb4 | author 2026-05-25T21:08:56+09:00 | commit 2026-05-25T21:09:25+09:00 | Allow manual dispatch of Winget workflow
+5412f39 | author 2026-05-25T21:08:48+09:00 | commit 2026-05-25T21:08:48+09:00 | Use PAT in release workflow
+07c5cd4 | author 2026-05-25T14:39:05+09:00 | commit 2026-05-25T14:39:05+09:00 | Fix typo in CHANGELOG
+ce4bef7 | author 2026-05-25T14:32:35+09:00 | commit 2026-05-25T14:35:03+09:00 | 0.73.1
+25868a6 | author 2026-05-25T14:24:28+09:00 | commit 2026-05-25T14:31:51+09:00 | Address code scanning alerts
+7963a2c | author 2026-05-25T14:10:04+09:00 | commit 2026-05-25T14:10:52+09:00 | server: avoid O(n^2) body accumulation in HTTP listener
+4b23aa4 | author 2026-05-25T14:06:50+09:00 | commit 2026-05-25T14:06:50+09:00 | Skip FZF_CURRENT_ITEM export when item contains NUL
+3953d1c | author 2026-05-24T01:19:01+09:00 | commit 2026-05-24T01:19:01+09:00 | Add `make tag` for release tagging
+5e13761 | author 2026-05-24T00:59:41+09:00 | commit 2026-05-24T00:59:41+09:00 | Add GitHub Actions release workflow
+a24deef | author 2026-05-24T00:15:16+09:00 | commit 2026-05-24T00:15:16+09:00 | 0.73.0
+1b6e17c | author 2026-05-24T00:13:24+09:00 | commit 2026-05-24T00:13:24+09:00 | nushell: [uninstall] Query nu for autoload directory
+94f6daa | author 2026-05-23T23:36:24+09:00 | commit 2026-05-23T23:36:24+09:00 | nushell: [install] Query nu for autoload directory
+02594f8 | author 2026-05-23T23:34:04+09:00 | commit 2026-05-23T23:34:04+09:00 | nushell: Rename duplicate __fzf_defaults in completion.nu
+f81cb19 | author 2026-05-23T23:32:00+09:00 | commit 2026-05-23T23:32:00+09:00 | nushell: [install] Print absolute path to the generated file
+290b18d | author 2026-05-23T10:13:46-04:00 | commit 2026-05-23T23:13:46+09:00 | shell: nushell integration scripts (#4630)
+ccedd06 | author 2026-05-23T23:06:47+09:00 | commit 2026-05-23T23:09:58+09:00 | Fix integer overflow in FuzzyMatchV2 guard on 32-bit builds
+d4352a0 | author 2026-05-23T23:09:26+09:00 | commit 2026-05-23T23:09:26+09:00 | Bump github.com/mattn/go-isatty from 0.0.20 to 0.0.22 (#4785)
+665bef5 | author 2026-05-23T23:08:58+09:00 | commit 2026-05-23T23:08:58+09:00 | Bump ruby/setup-ruby from 1.299.0 to 1.308.0 (#4799)
+e912cdb | author 2026-05-23T23:08:43+09:00 | commit 2026-05-23T23:08:43+09:00 | Bump actions/dependency-review-action from 4 to 5 (#4794)
+de1fca9 | author 2026-05-23T22:28:03+09:00 | commit 2026-05-23T22:28:03+09:00 | Export FZF_CURRENT_ITEM to child processes (#4803)
+677e854 | author 2026-05-23T10:32:19+09:00 | commit 2026-05-23T10:32:19+09:00 | Add --preview-window=next position (#4801)
+67319ae | author 2026-05-19T18:54:35+09:00 | commit 2026-05-19T18:54:35+09:00 | Fix rendering glitch with preview window on the left + footer
+367177d | author 2026-05-19T18:54:15+09:00 | commit 2026-05-19T18:54:15+09:00 | Fix RuboCop errors
+5819e5f | author 2026-05-18T18:48:00+09:00 | commit 2026-05-18T18:48:00+09:00 | Fix bg-transform reload/exclude
+fcc3c6a | author 2026-05-17T23:54:59+09:00 | commit 2026-05-17T23:54:59+09:00 | Add every(N) bind event and FZF_IDLE_TIME env var (#4797)
+e0d0819 | author 2026-05-15T00:46:36+09:00 | commit 2026-05-15T00:46:36+09:00 | Reward non-word match at word boundary
+263eb47 | author 2026-05-05T09:56:59+09:00 | commit 2026-05-05T09:56:59+09:00 | Strip UTF-8-encoded C1 control characters from rendered items
+b4a86a9 | author 2026-05-02T15:40:41+09:00 | commit 2026-05-02T15:40:41+09:00 | Preserve wrap state across change-preview-window
+6fefe02 | author 2026-04-26T17:41:25+09:00 | commit 2026-04-26T18:04:37+09:00 | 0.72.0
+f783582 | author 2026-04-26T14:47:57+09:00 | commit 2026-04-26T14:47:57+09:00 | Rename internal variables to match user-facing names
+af42fde | author 2026-04-26T14:47:06+09:00 | commit 2026-04-26T14:47:06+09:00 | Fix rubocop errors
+27dab24 | author 2026-04-21T18:48:00+09:00 | commit 2026-04-21T18:48:00+09:00 | Change the example command in the 0.72.0 changelog
+56be412 | author 2026-04-21T18:41:48+09:00 | commit 2026-04-21T18:41:48+09:00 | Redraw when change-footer changes line count
+7782da6 | author 2026-04-19T13:55:26+09:00 | commit 2026-04-20T22:23:41+09:00 | Add dashed border style
+43f0508 | author 2026-04-20T00:55:43+09:00 | commit 2026-04-20T00:55:43+09:00 | Update CHANGELOG (0.72.0)
+1986d10 | author 2026-04-19T22:24:30+09:00 | commit 2026-04-20T00:47:16+09:00 | Redraw when change-header changes line count
+dd7a081 | author 2026-04-19T21:27:55+09:00 | commit 2026-04-20T00:47:16+09:00 | Let inline sections take precedence over --header-first
+d247284 | author 2026-04-19T20:42:33+09:00 | commit 2026-04-20T00:47:16+09:00 | Set inline separator caps per side
+6f3e5de | author 2026-04-19T19:15:10+09:00 | commit 2026-04-20T00:47:16+09:00 | Update man page: clarify inline list-border shape requirements
+0142fe9 | author 2026-04-19T19:14:26+09:00 | commit 2026-04-20T00:47:16+09:00 | Update CHANGELOG: clarify inline list-border shape requirements
+251b08b | author 2026-04-19T19:12:51+09:00 | commit 2026-04-20T00:47:16+09:00 | Fix misleading comment on printHeader nil-window guard
+01567b4 | author 2026-04-19T19:02:25+09:00 | commit 2026-04-20T00:47:16+09:00 | Fix inline header/footer border color when falling back to line
+d754cfa | author 2026-04-18T19:34:56+09:00 | commit 2026-04-20T00:47:16+09:00 | Add --{header,header-lines,footer}-border=inline
+ef6eba1 | author 2026-04-18T13:10:40+09:00 | commit 2026-04-20T00:47:16+09:00 | Add a test case for click-header with --header and --header-lines combined
+faa6a7e | author 2026-04-18T13:10:16+09:00 | commit 2026-04-20T00:47:16+09:00 | Add test cases for click-header and click-footer
+8b66489 | author 2026-04-19T19:19:43+09:00 | commit 2026-04-20T00:47:16+09:00 | Clean up non-ascii characters
+780a624 | author 2026-04-17T22:58:37+02:00 | commit 2026-04-20T00:25:02+09:00 | [vim] Move and resize popup window when detecting VimResized event
+1ad7c61 | author 2026-04-18T17:18:43+02:00 | commit 2026-04-19T14:38:36+09:00 | fix: add no-modifiers fallbacks
+06e7057 | author 2026-04-13T10:47:18+02:00 | commit 2026-04-13T20:07:55+09:00 | Update Makefile to support builds on Illumos
+bd4a18d | author 2026-04-12T10:43:47+09:00 | commit 2026-04-12T10:43:47+09:00 | Replace sort.Sort(ByOrder(...)) with slices.SortFunc
+1b0d448 | author 2026-04-12T09:57:26+09:00 | commit 2026-04-12T09:57:26+09:00 | Update README: --tmux -> --popup
+f584cf3 | author 2026-04-11T17:02:34+09:00 | commit 2026-04-11T17:03:25+09:00 | [bash] Persist history deletion when histappend is on
+0eb2ae9 | author 2026-04-08T23:28:10+09:00 | commit 2026-04-08T23:28:10+09:00 | Fix gutter display in --style=minimal
+1831500 | author 2026-04-05T22:20:25+09:00 | commit 2026-04-05T22:20:25+09:00 | Update README
+62899fd | author 2026-04-04T14:04:34+09:00 | commit 2026-04-04T14:04:34+09:00 | 0.71.0
+d1cea64 | author 2026-04-04T10:13:19+09:00 | commit 2026-04-04T10:13:19+09:00 | Allow adaptive height with negative value
+d7a132b | author 2026-04-02T11:54:16+03:00 | commit 2026-04-04T09:48:00+09:00 | Update changelog
+59b8267 | author 2026-03-30T19:39:59+03:00 | commit 2026-04-04T09:47:59+09:00 | fish: Key bindings now requires fish v3.4.0+
+c516aca | author 2026-03-21T22:12:50+02:00 | commit 2026-04-04T09:47:59+09:00 | Add .fish to .editorconfig shell script rules
+11ff474 | author 2026-03-21T22:07:31+02:00 | commit 2026-04-04T09:47:59+09:00 | Fix typo in install script
+23164c2 | author 2026-03-21T22:04:52+02:00 | commit 2026-04-04T09:47:59+09:00 | fish: Completion script rewrite (SHIFT-TAB)
+9f8294d | author 2026-03-07T14:36:10+02:00 | commit 2026-04-04T09:47:59+09:00 | fish: Fixes and improvements to CTRL-R (#4703)
+b7138e6 | author 2026-04-03T18:53:02+09:00 | commit 2026-04-03T18:58:57+09:00 | Update README
+0f0751b | author 2026-04-03T00:01:37+09:00 | commit 2026-04-03T00:01:37+09:00 | Add CODEOWNERS
+cc16a97 | author 2026-03-31T00:10:35+09:00 | commit 2026-03-31T00:10:35+09:00 | Bump ruby/setup-ruby from 1.296.0 to 1.299.0 (#4753)
+3ccf162 | author 2026-03-30T00:20:11-04:00 | commit 2026-03-30T13:20:11+09:00 | fix: pin 6 unpinned action(s) (#4750)
+fff7eda | author 2026-03-28T23:40:24-04:00 | commit 2026-03-29T12:40:24+09:00 | Terminate child processes on Windows (#4723)
+d198c0c | author 2026-03-28T15:05:52+00:00 | commit 2026-03-28T15:05:52+00:00 | Deploying to master from @ junegunn/fzf@55d5b153e627784fa43982fa3c01d0ab86ef0224 🚀
+55d5b15 | author 2026-03-27T02:01:12-04:00 | commit 2026-03-27T15:01:12+09:00 | docs: fix duplicate table rows and minor grammar/formatting in fzf.txt (#4743)
+57695b0 | author 2026-03-26T21:35:14+09:00 | commit 2026-03-26T21:35:14+09:00 | Remove deprecated FZF_TMUX vars from shell script headers
+6f17d49 | author 2026-03-26T21:32:56+09:00 | commit 2026-03-26T21:32:56+09:00 | Support zellij floating pane via --popup (new name for --tmux) (#4145)
+87586ac | author 2026-03-26T21:02:35+09:00 | commit 2026-03-26T21:06:58+09:00 | Only use --no-same-owner with tar when supported
+12be5e7 | author 2026-03-26T20:55:51+09:00 | commit 2026-03-26T20:56:36+09:00 | Skip adaptive height validation when --tmux overrides --height
+1acf980 | author 2026-03-25T14:22:49+08:00 | commit 2026-03-25T15:22:49+09:00 | enhancement: move server declaration to go func to allocate it in stack (#4739)
+14e3995 | author 2026-03-23T08:55:00+08:00 | commit 2026-03-23T09:55:00+09:00 | Fix nthTransformer parts slice preallocation (#4734)
+2202481 | author 2026-03-22T10:18:17+09:00 | commit 2026-03-22T10:18:17+09:00 | Add devel branch to Linux CI workflow trigger
+6153004 | author 2026-03-22T10:04:29+09:00 | commit 2026-03-22T10:09:57+09:00 | Always check hasPreviewWindow() before processing preview mouse events
+95f186f | author 2026-03-22T09:55:07+09:00 | commit 2026-03-22T09:55:07+09:00 | Fix preview scrollbar not rendered after toggle-preview
+58b2855 | author 2026-03-22T09:19:54+09:00 | commit 2026-03-22T09:20:51+09:00 | bash: Fix CTRL-R batch deletion
+a00df93 | author 2026-03-21T21:41:22+09:00 | commit 2026-03-21T21:41:22+09:00 | bash: CTRL-R now supports multi-select and batch deletion
+76efddd | author 2026-03-21T21:10:43+09:00 | commit 2026-03-21T21:10:43+09:00 | bash: shift-delete to delete history entries during CTRL-R
+b638ff4 | author 2026-03-20T23:06:16+09:00 | commit 2026-03-20T23:06:16+09:00 | Include match positions in GET / HTTP response
+259e841 | author 2026-03-20T22:50:12+09:00 | commit 2026-03-20T22:50:12+09:00 | Add pull request template with contribution policy
+f0a2f5e | author 2026-03-18T20:38:52+09:00 | commit 2026-03-18T20:43:00+09:00 | Skip symlinks targeting ancestors of walker root to prevent resource exhaustion
+2ae7367 | author 2026-03-18T18:57:40+09:00 | commit 2026-03-18T18:57:40+09:00 | Revert "Use IgnoreDuplicateDirs to prevent duplicate directory traversal"
+6f33df7 | author 2026-03-18T09:07:56+09:00 | commit 2026-03-18T10:17:49+09:00 | Use IgnoreDuplicateDirs to prevent duplicate directory traversal
+2aec7d5 | author 2026-03-16T22:45:00-04:00 | commit 2026-03-17T11:45:00+09:00 | Fix typo in 0.71 changelog entry (#4721)
+fc60406 | author 2026-03-17T13:44:13+11:00 | commit 2026-03-17T11:44:13+09:00 | Add "unix" and "fattr" promises (#4719)
+cf57950 | author 2026-03-15T11:31:36+09:00 | commit 2026-03-15T11:31:36+09:00 | Add --id-nth to bash option completion
+48c4913 | author 2026-03-15T11:30:55+09:00 | commit 2026-03-15T11:30:55+09:00 | 'reload' should not preserve multi-selection
+17f2aa1 | author 2026-03-14T22:10:55+09:00 | commit 2026-03-14T22:11:46+09:00 | Reorder info line: N/M (X) (S%) +S +T*
+b5f7221 | author 2026-03-14T21:49:16+09:00 | commit 2026-03-14T21:49:16+09:00 | Replace --track=NTH with --id-nth for cross-reload item identity
+e6b9a08 | author 2026-03-14T19:56:55+09:00 | commit 2026-03-14T20:52:04+09:00 | Defer list rendering until pending event actions are processed
+8dbb3b3 | author 2026-03-14T17:19:00+09:00 | commit 2026-03-14T20:52:04+09:00 | Do not restart matcher during reload-sync with the intermediate list
+9f42285 | author 2026-03-13T01:18:43+09:00 | commit 2026-03-14T20:52:04+09:00 | Add field-based tracking across reloads (--track=NTH)
+7a811f0 | author 2026-03-14T20:43:30+09:00 | commit 2026-03-14T20:43:30+09:00 | Fix --no-sort jumpiness by merging results in index order
+b80059e | author 2026-03-12T19:21:04-05:00 | commit 2026-03-13T09:21:04+09:00 | Fix zsh history widget when `sh_glob` option is on (#4714)
+26de195 | author 2026-03-13T09:08:01+09:00 | commit 2026-03-13T09:08:01+09:00 | Update typos.toml
+b59f27e | author 2026-03-09T22:09:27+09:00 | commit 2026-03-09T22:09:36+09:00 | Fix --with-shell not handling quoted arguments correctly
+f3ca0b1 | author 2026-03-08T13:47:56+09:00 | commit 2026-03-08T13:55:14+09:00 | Fix OSC8 hyperlinks mangled when URL contains unicode
+a8e1ef0 | author 2026-03-08T11:54:56+09:00 | commit 2026-03-08T11:54:56+09:00 | Add CHANGELOG.md entry for 0.70.1
+2f27a3e | author 2026-03-08T11:40:37+09:00 | commit 2026-03-08T11:49:28+09:00 | Replace []Result cache with bitmap cache for reduced memory usage
+9249ea1 | author 2026-03-07T15:02:15+00:00 | commit 2026-03-07T15:02:15+00:00 | Deploying to master from @ junegunn/fzf@92bfe68c741913cb663e19386269bc28119e0961 🚀
+92bfe68 | author 2026-03-07T18:00:23+09:00 | commit 2026-03-07T18:26:42+09:00 | Use a shared work queue instead of static partitioning in matcher
+92dc40e | author 2026-03-07T17:18:58+09:00 | commit 2026-03-07T18:13:38+09:00 | Print ingestion time in --bench output
+12a280b | author 2026-03-07T18:13:23+09:00 | commit 2026-03-07T18:13:38+09:00 | Fix lint errors
+0c6ead6 | author 2026-03-07T14:19:05+09:00 | commit 2026-03-07T14:19:05+09:00 | Replace procFun map with fixed-size array for faster algo dispatch
+280a011 | author 2026-03-07T13:39:55+09:00 | commit 2026-03-07T13:39:55+09:00 | With a non-default --delimiter, --{accept,with}-nth should not remove trailing whitespaces
+d324580 | author 2026-03-07T11:45:02+09:00 | commit 2026-03-07T11:45:02+09:00 | Fix AWK tokenizer not treating a new line character as whitespace
+f9830c5 | author 2026-03-06T19:43:16+09:00 | commit 2026-03-06T19:43:16+09:00 | Fix test cases not to fail on small screens (contd.)
+95bc5b8 | author 2026-03-06T19:40:57+09:00 | commit 2026-03-06T19:42:42+09:00 | Fix test cases not to fail on small screens
+0b08f0d | author 2026-03-06T19:21:22+09:00 | commit 2026-03-06T19:21:22+09:00 | Fix preview follow/scroll with long wrapped lines
+e7300fe | author 2026-03-06T18:53:23+09:00 | commit 2026-03-06T18:53:23+09:00 | Fix tab width when --frozen-left is used
+260d160 | author 2026-03-02T23:58:37+09:00 | commit 2026-03-02T23:58:37+09:00 | Bump actions/labeler from 5 to 6 (#4700)
+d57ed15 | author 2026-03-02T14:55:13+01:00 | commit 2026-03-02T22:55:13+09:00 | Remove tmppath pledge on OpenBSD (#4699)
+9226bc6 | author 2026-03-02T22:49:54+09:00 | commit 2026-03-02T22:49:54+09:00 | Fix typos CI failure by excluding .s files
+eacef5e | author 2026-03-02T16:56:13+09:00 | commit 2026-03-02T16:56:13+09:00 | 0.70.0
+96eb68c | author 2026-03-02T15:49:28+09:00 | commit 2026-03-02T15:49:28+09:00 | Add SIMD indexByteTwo/lastIndexByteTwo doc
+50be8bc | author 2026-03-02T12:23:01+09:00 | commit 2026-03-02T12:23:01+09:00 | Add fuzz tests for SIMD indexByteTwo to CI
+b4e5857 | author 2026-03-02T12:00:21+09:00 | commit 2026-03-02T12:00:21+09:00 | Fix nth attr merge order to respect precedence hierarchy (#4697)
+97ac779 | author 2026-03-02T10:37:55+09:00 | commit 2026-03-02T10:40:42+09:00 | Add SIMD indexByteTwo/lastIndexByteTwo for faster prefiltering
+4866c34 | author 2026-03-01T10:13:16+00:00 | commit 2026-03-01T19:13:16+09:00 | Replace printf with builtin printf to by pass local indirections (#4684)
+3cfee28 | author 2026-03-01T16:09:54+09:00 | commit 2026-03-01T16:09:54+09:00 | Add change-with-nth action to dynamically change --with-nth (#4691)
+5887edc | author 2026-02-28T11:35:34+09:00 | commit 2026-03-01T15:57:39+09:00 | Use LSD radix sort for Result sorting in matcher
+3e751c4 | author 2026-02-28T15:03:30+09:00 | commit 2026-03-01T15:57:39+09:00 | Add direct algo fast path in matchChunk
+8452c78 | author 2026-02-28T15:02:06+09:00 | commit 2026-03-01T15:57:39+09:00 | Return Result by value from MatchItem
+2db14b4 | author 2026-03-01T11:16:52+09:00 | commit 2026-03-01T11:16:52+09:00 | Enhance --bench output with formatted times, match count, and selectivity
+90c4269 | author 2026-02-28T15:01:49+00:00 | commit 2026-02-28T15:01:49+00:00 | Deploying to master from @ junegunn/fzf@608705530515037a3d4a57f566e9df1b15e4209a 🚀
+6087055 | author 2026-02-28T10:19:18+09:00 | commit 2026-02-28T14:42:28+09:00 | Enable uint64 compareRanks on arm64
+2f9df91 | author 2026-02-26T14:51:59+09:00 | commit 2026-02-26T14:51:59+09:00 | Add --threads option to control matcher concurrency
+12e24d3 | author 2026-02-25T10:15:13+09:00 | commit 2026-02-25T10:16:37+09:00 | Add --bench flag for repeatable filter-mode timing
+55193ee | author 2026-02-25T00:50:43+09:00 | commit 2026-02-25T00:50:47+09:00 | Fix double subtraction of header lines from FZF_TOTAL_COUNT

@@ -1,0 +1,25 @@
+3a7232c | author 2026-05-04T21:04:01-07:00 | commit 2026-08-02T21:04:01-07:00 | link to microgpt
+6c30e2c | author 2020-01-19T12:15:25-07:00 | commit 2020-04-18T12:15:25-07:00 | add setup.py to allow registering micrograd as package under pypi
+6b5abcd | author 2020-01-19T11:11:47-07:00 | commit 2020-04-18T11:11:47-07:00 | license should not be markdown, fixing
+e438a8a | author 2020-01-19T02:18:56-07:00 | commit 2020-04-18T02:18:56-07:00 | rename test file to agree better with standard naming schema
+4920da9 | author 2020-01-19T02:12:20-07:00 | commit 2020-04-18T02:12:20-07:00 | fix typo in readme
+3ea26eb | author 2020-01-19T02:11:17-07:00 | commit 2020-04-18T02:11:17-07:00 | make puppy image better by matching width and cropping a bit
+a9aa8d0 | author 2020-01-19T02:04:24-07:00 | commit 2020-04-18T02:04:24-07:00 | add brief section of the training demo
+ff121ec | author 2020-01-19T01:54:25-07:00 | commit 2020-04-18T01:54:25-07:00 | attempt to produce svgs instead of pngs and lay them out LR to save some space
+ca62db3 | author 2020-01-19T01:28:58-07:00 | commit 2020-04-18T01:28:58-07:00 | small tweaks and bug fixes to docs
+7b8b1e1 | author 2020-01-18T21:47:00-07:00 | commit 2020-04-17T21:47:00-07:00 | add a number of more ops including -,/,**, and supporting unit tests
+916ea46 | author 2020-01-16T10:22:35-07:00 | commit 2020-04-15T10:22:35-07:00 | Merge pull request #5 from bpesquet/master
+1502cc7 | author 2020-01-16T10:22:16+02:00 | commit 2020-04-15T10:22:16+02:00 | Actually use h variable in example
+f8bc18f | author 2020-01-15T02:29:52-07:00 | commit 2020-04-14T02:29:52-07:00 | last few silly tweaks, really off to bed now
+82b87f9 | author 2020-01-15T02:24:34-07:00 | commit 2020-04-14T02:24:34-07:00 | add a super basic test comparing our grad backward pass to that of pytorch
+4cfe951 | author 2020-01-15T02:08:42-07:00 | commit 2020-04-14T02:08:42-07:00 | actually include the tracing notebook. i guess it's getting late
+cae335e | author 2020-01-15T02:07:41-07:00 | commit 2020-04-14T02:07:41-07:00 | actually include the output
+b29435e | author 2020-01-15T02:07:06-07:00 | commit 2020-04-14T02:07:06-07:00 | add graphviz gracing utility which I think is cute
+c7a4c2d | author 2020-01-15T01:21:57-07:00 | commit 2020-04-14T01:21:57-07:00 | ok much cleaner to use a set here to not have too much state and side effects
+42c0f4c | author 2020-01-15T00:29:50-07:00 | commit 2020-04-14T00:29:50-07:00 | add tiny example usage
+069c46b | author 2020-01-15T00:25:30-07:00 | commit 2020-04-14T00:25:30-07:00 | fix a bug, end up in a much better spot overall. thank you @sinjax and @evcu for help and contributions on which i drew for this commit
+e3370a5 | author 2020-01-14T10:27:07-07:00 | commit 2020-04-13T10:27:07-07:00 | change MicroGrad to micrograd. This feels important
+88a4a70 | author 2020-01-13T21:56:36-07:00 | commit 2020-04-12T21:56:36-07:00 | fix typo in neuron call from back when i was debugging, use generator there is no need to construct a list here
+2ad15f5 | author 2020-01-13T21:50:34-07:00 | commit 2020-04-12T21:50:34-07:00 | explain a bit more more
+d0a61fa | author 2020-01-13T21:48:55-07:00 | commit 2020-04-12T21:48:55-07:00 | explain bit more
+39b9f16 | author 2020-01-13T21:36:00-07:00 | commit 2020-04-12T21:36:00-07:00 | haha

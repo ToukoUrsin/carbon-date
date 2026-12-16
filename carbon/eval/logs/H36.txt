@@ -1,0 +1,300 @@
+ac250c8a | author 2026-12-15T17:10:06+01:00 | commit 2026-12-15T17:10:06+01:00 | Merge pull request #1591 from libexpat/public-api-only-test-suite-option
+bef227cd | author 2026-12-15T14:56:57+01:00 | commit 2026-12-15T15:44:47+01:00 | linux.yml: Cover `-DEXPAT_BUILD_INTERNAL_TESTS=OFF`
+f0dc9b0b | author 2026-12-15T14:16:49+01:00 | commit 2026-12-15T15:44:47+01:00 | CMake: Waterproof `-DEXPAT_BUILD_INTERNAL_TESTS=OFF`
+e6883dd8 | author 2026-12-15T14:06:34+01:00 | commit 2026-12-15T15:44:47+01:00 | Guard access to internals behind `defined(XML_TESTING)`
+6b364888 | author 2026-12-15T14:14:17+01:00 | commit 2026-12-15T15:44:47+01:00 | CMake: Extract variable `_RUNTESTS_C_SOURCES`
+8ff9a303 | author 2026-12-15T15:43:55+01:00 | commit 2026-12-15T15:44:47+01:00 | lib: Make `expat_external.h` ensure availabity of `wchar_t`
+28414f46 | author 2026-12-14T17:16:45+01:00 | commit 2026-12-14T17:16:45+01:00 | Merge pull request #1587 from libexpat/improve-contributions-md
+64a72f25 | author 2026-12-14T11:35:13+01:00 | commit 2026-12-14T14:42:11+01:00 | CONTRIBUTING.md: Add links to issues and pull requests for AI
+4feea00b | author 2026-12-14T14:08:12+01:00 | commit 2026-12-14T14:08:12+01:00 | Merge pull request #1586 from libexpat/ci-cppcheck-2-23-0
+13b6d8fb | author 2026-12-14T11:34:39+01:00 | commit 2026-12-14T11:36:17+01:00 | CONTRIBUTING.md: Mention to not expose vulnerabilities
+36cc1f30 | author 2026-12-14T11:34:03+01:00 | commit 2026-12-14T11:34:03+01:00 | Merge pull request #1585 from libexpat/ci-wasi-35
+ac31fdb4 | author 2026-12-14T11:26:49+01:00 | commit 2026-12-14T11:26:49+01:00 | CONTRIBUTING.md: Say a few words about unit testing
+8264a74f | author 2026-12-14T11:25:46+01:00 | commit 2026-12-14T11:25:46+01:00 | CONTRIBUTING.md: Sync XML 1.0 edition
+515b57fe | author 2026-12-14T09:58:33+01:00 | commit 2026-12-14T10:37:49+01:00 | cppcheck.yml: Bump Cppcheck to 2.23.0
+3e6660b5 | author 2026-12-14T09:53:29+01:00 | commit 2026-12-14T09:53:53+01:00 | wasi_sdk.yml: Bump to WASI SDK 35
+91590ace | author 2026-12-14T09:51:06+01:00 | commit 2026-12-14T09:51:06+01:00 | Merge pull request #1582 from libexpat/give-parent-parsers-access-to-subparsers
+9744d5a8 | author 2026-12-13T15:49:12+01:00 | commit 2026-12-13T17:25:58+01:00 | lib: Migrate subparser registration to a double-linked list
+a48e7395 | author 2026-12-11T22:06:39+01:00 | commit 2026-12-11T22:08:03+01:00 | lib: Simplify registration code in `parserCreate`
+1923f564 | author 2026-12-11T17:20:41+01:00 | commit 2026-12-11T22:08:03+01:00 | lib: Give parent parsers access to their subparser instances
+7ddf8b03 | author 2026-12-11T18:49:25+01:00 | commit 2026-12-11T22:08:03+01:00 | lib: Add additional whitespace in `parserCreate` for clarity
+3b903282 | author 2026-12-11T18:40:57+01:00 | commit 2026-12-11T22:08:01+01:00 | lib: Extract variable `parserInitFailed`
+37faaa09 | author 2026-12-11T17:12:55+01:00 | commit 2026-12-11T21:08:30+01:00 | lib: Extract function `parserFree`
+db1c5f16 | author 2026-12-11T16:31:18+01:00 | commit 2026-12-11T17:22:28+01:00 | lib: Extract functions for subparser registration
+28488cf1 | author 2026-12-10T12:00:10+01:00 | commit 2026-12-10T12:00:10+01:00 | Merge pull request #1576 from bluhm/change-utf
+4077ff35 | author 2026-12-10T10:50:01+01:00 | commit 2026-12-10T10:50:01+01:00 | Merge pull request #1523 from libexpat/address-hash-table-strict-aliasing
+0428e1ef | author 2026-12-08T18:30:38+01:00 | commit 2026-12-08T18:36:46+01:00 | Changes: Remove non visible UTF-8 characters from change log
+05ebec80 | author 2026-12-08T13:29:54+01:00 | commit 2026-12-08T13:29:54+01:00 | Merge pull request #1567 from XueHua-s/codex/xmlwf-1560
+1804eced | author 2026-12-05T22:59:22+08:00 | commit 2026-12-08T12:50:19+08:00 | xmlwf: fix internal entity meta output
+308095de | author 2026-12-07T23:19:37+01:00 | commit 2026-12-07T23:19:37+01:00 | Merge pull request #1566 from thalha-a9/fix-half-done-element-type-entries
+cf702bd1 | author 2026-12-07T22:34:13+05:30 | commit 2026-12-07T22:45:39+05:30 | lib: stop leaving half-done element type entries behind on OOM
+5ebca47c | author 2026-12-07T22:33:32+05:30 | commit 2026-12-07T22:45:23+05:30 | xmlparse: add missing poolDiscard calls to setElementTypePrefix
+a49fdca3 | author 2026-12-07T22:33:21+05:30 | commit 2026-12-07T22:45:21+05:30 | xmlparse: remove dead hashTableInit guard in storeAtts
+1a0f64ea | author 2026-12-07T16:53:13+01:00 | commit 2026-12-07T16:53:13+01:00 | Merge pull request #1569 from ChinesePrince07/docs/builtin-encoding-precedence
+81bc3053 | author 2026-12-07T16:45:28+01:00 | commit 2026-12-07T16:45:28+01:00 | Merge pull request #1573 from libexpat/issue-1563-xmlwf-meta-xml-namespace-separator
+f126e7e2 | author 2026-12-07T15:46:08+01:00 | commit 2026-12-07T15:51:08+01:00 | xmlwf: Stop making `-m -n` from printing \x01 namespace separator bytes
+78fd6c72 | author 2026-12-07T14:19:25+00:00 | commit 2026-12-07T14:19:25+00:00 | List UTF-16BE and UTF-16LE as built-in encodings
+75a1ba59 | author 2026-12-07T14:19:25+00:00 | commit 2026-12-07T14:19:25+00:00 | Document built-in encoding precedence
+5dab006e | author 2026-12-07T13:38:48+01:00 | commit 2026-12-07T13:38:48+01:00 | Merge pull request #1571 from libexpat/issue-1561-xmlwf-oom
+c50efcc7 | author 2026-12-07T13:38:09+01:00 | commit 2026-12-07T13:38:09+01:00 | Merge pull request #1558 from libexpat/november-2-issue-8
+d404b2f8 | author 2026-12-07T13:33:30+01:00 | commit 2026-12-07T13:33:30+01:00 | Merge pull request #1570 from ChinesePrince07/docs/xml-declaration-callback
+fcfec5f4 | author 2026-12-07T13:32:38+01:00 | commit 2026-12-07T13:32:38+01:00 | Merge pull request #1568 from shengwen0928/fix/1562-xmlwf-c-n-order
+b9f734d5 | author 2026-12-07T13:32:16+01:00 | commit 2026-12-07T13:32:16+01:00 | Merge pull request #1572 from libexpat/mingw-ci-runtime
+a4704ed6 | author 2026-12-07T12:50:16+01:00 | commit 2026-12-07T12:50:16+01:00 | mingw-clang.yml: Give case `-DEXPAT_CHAR_TYPE=wchar_t` case more leeway
+b13a4145 | author 2026-12-07T11:38:37+01:00 | commit 2026-12-07T11:38:37+01:00 | xmlwf: Make `XML_ProcessFile` report `STDIN` fior a file as needed
+5b737143 | author 2026-12-07T11:28:50+01:00 | commit 2026-12-07T11:28:50+01:00 | xmlwf: Resolve call to exit for a cleaner shutdown
+c6c920af | author 2026-12-07T11:27:59+01:00 | commit 2026-12-07T11:27:59+01:00 | xmlwf: Append missing `\n` to error message output
+7299d7a6 | author 2026-12-06T18:16:36+00:00 | commit 2026-12-06T18:16:36+00:00 | Apply the repository HTML formatter to the callback reference
+177abc9e | author 2026-12-06T18:15:05+00:00 | commit 2026-12-06T18:15:05+00:00 | Document version values in the XML declaration callback
+78a8929b | author 2026-12-06T16:12:40+00:00 | commit 2026-12-06T16:12:40+00:00 | xmlwf: Make -c turn off -n regardless of option order
+ab3aabe5 | author 2026-12-04T15:13:44+01:00 | commit 2026-12-04T18:04:51+01:00 | tests: Cover `XML_ParserFree` refusal to free
+a8bde070 | author 2026-12-04T14:57:08+01:00 | commit 2026-12-04T18:04:51+01:00 | lib: Protect `XML_ParserFree` from damaging subparsers
+c76d2e86 | author 2026-12-04T14:56:15+01:00 | commit 2026-12-04T18:04:51+01:00 | lib: Document the effect of `XML_ParserFree` refusal
+74eda1b1 | author 2026-12-04T14:19:35+01:00 | commit 2026-12-04T18:04:51+01:00 | tests: Cover `XML_ParserReset` with subparsers present
+995be5c4 | author 2026-12-04T14:19:05+01:00 | commit 2026-12-04T18:04:42+01:00 | lib: Stop `XML_ParserReset` from damaging subparsers
+d900c1b3 | author 2026-12-04T14:18:06+01:00 | commit 2026-12-04T18:04:39+01:00 | lib: Register subparsers with their parent
+3ded53a7 | author 2026-12-04T14:14:52+01:00 | commit 2026-12-04T17:44:51+01:00 | lib: Clean up initialization of `m_parentParser`
+cdd27bad | author 2026-12-04T13:50:19+01:00 | commit 2026-12-04T17:44:51+01:00 | tests: Fix mistaken test name
+a623cd8f | author 2026-12-04T16:37:05+01:00 | commit 2026-12-04T16:37:05+01:00 | Merge pull request #1554 from libexpat/november-2-issue-12
+c6dad633 | author 2026-12-04T13:47:06+01:00 | commit 2026-12-04T13:47:06+01:00 | Merge pull request #1556 from libexpat/bump-mingw-clang
+52121e92 | author 2026-12-04T13:46:38+01:00 | commit 2026-12-04T13:46:38+01:00 | Merge pull request #1557 from libexpat/strict-sha256sum
+1e6ec70d | author 2026-12-04T12:51:45+01:00 | commit 2026-12-04T12:51:45+01:00 | Use `sha256sum` with `--strict` consistently
+a80fb4a3 | author 2026-12-04T12:21:50+01:00 | commit 2026-12-04T12:42:07+01:00 | mingw-clang.yml: Bump LLVM MinGW to 20261202 with LLVM 23.1.7
+33aca750 | author 2026-12-03T20:27:10+01:00 | commit 2026-12-03T20:27:10+01:00 | Merge pull request #1555 from libexpat/november-2-issue-10
+1ef196b4 | author 2026-12-03T14:36:20+01:00 | commit 2026-12-03T14:36:20+01:00 | lib: Protect against hash salt changes after parsing
+8e4c46fd | author 2026-12-03T14:20:31+01:00 | commit 2026-12-03T14:20:31+01:00 | lib: Turn an empty branch into a guard `getAttributeId`
+7d19adc1 | author 2026-12-03T14:17:45+01:00 | commit 2026-12-03T14:17:45+01:00 | lib: Resolve `if (true)` in `getAttributeId`
+64ab6bdd | author 2026-12-03T13:40:30+01:00 | commit 2026-12-03T14:01:40+01:00 | lib: Stop leaving half-done attribute entries behind in `getAttributeId`
+9f78c42b | author 2026-12-03T13:30:16+01:00 | commit 2026-12-03T13:32:00+01:00 | lib: Add missing calls to `poolDiscard` to `getAttributeId`
+9c315fc0 | author 2026-12-03T13:25:28+01:00 | commit 2026-12-03T13:25:28+01:00 | lib: Add missing out-of-memory handling to `getAttributeId`
+d053bdf6 | author 2026-12-02T18:20:41+01:00 | commit 2026-12-02T18:20:41+01:00 | Merge pull request #1553 from libexpat/bump-libprotobuf-mutator
+1cda0a47 | author 2026-12-02T18:18:38+01:00 | commit 2026-12-02T18:18:38+01:00 | Merge pull request #1552 from libexpat/mingw-clang-ci-fix-names
+7be485e9 | author 2026-12-02T17:24:59+01:00 | commit 2026-12-02T17:28:49+01:00 | CMake: Bump pinned libprotobuf-mutator to 1.5
+0ed91677 | author 2026-12-02T16:21:31+01:00 | commit 2026-12-02T16:23:31+01:00 | mingw-clang.yml: Fix job names
+75424958 | author 2026-12-02T16:18:59+01:00 | commit 2026-12-02T16:18:59+01:00 | Merge pull request #1551 from rvandermeulen/lib-array-bounds-32bit
+666ce27e | author 2026-12-02T13:01:27+01:00 | commit 2026-12-02T09:33:25-05:00 | mingw-clang.yml: Cover `-DEXPAT_CHAR_TYPE=wchar_t` with 32bit
+c59d9642 | author 2026-12-02T09:33:25-05:00 | commit 2026-12-02T09:33:25-05:00 | xmlwf: Avoid Clang `-Warray-bounds` for 32-bit builds with 2-byte `XML_Char`
+a1326ac5 | author 2026-12-01T22:53:55-05:00 | commit 2026-12-02T08:59:11-05:00 | lib: Avoid Clang `-Warray-bounds` for 32-bit builds with 2-byte `XML_Char`
+1f5c0ad6 | author 2026-12-02T13:21:57+01:00 | commit 2026-12-02T13:21:57+01:00 | Merge pull request #1549 from libexpat/test-suite-timing
+5dbbe392 | author 2026-12-02T12:52:01+01:00 | commit 2026-12-02T12:52:01+01:00 | Merge pull request #1550 from libexpat/mingw-clang-ci-runtime-limit
+c878885f | author 2026-12-02T12:10:16+01:00 | commit 2026-12-02T12:10:16+01:00 | Merge pull request #1545 from libexpat/cdata-entity-suspend
+d6febd89 | author 2026-12-02T12:08:42+01:00 | commit 2026-12-02T12:08:42+01:00 | Merge pull request #1535 from ozataknurullah/harden/implied-attdef-loop
+849766ed | author 2026-12-01T18:10:30+01:00 | commit 2026-12-01T21:13:05+01:00 | tests: Make runtests output report runtime per test in seconds
+a3740295 | author 2026-12-01T18:10:10+01:00 | commit 2026-12-01T21:13:05+01:00 | tests: Introduce a monotonic timer
+b448ca1b | author 2026-12-01T19:44:15+01:00 | commit 2026-12-01T19:44:15+01:00 | Merge pull request #1548 from libexpat/september-24-issue-1-hardening
+672ebf33 | author 2026-12-01T18:57:06+01:00 | commit 2026-12-01T19:34:30+01:00 | mingw-clang.yml: Give case `-DEXPAT_CHAR_TYPE=wchar_t` case more leeway
+d3f882d6 | author 2026-12-01T17:10:16+01:00 | commit 2026-12-01T17:25:25+01:00 | lib: Make tag closing level comparison more robust
+0c34a8df | author 2026-12-01T16:47:51+01:00 | commit 2026-12-01T16:47:51+01:00 | Merge pull request #1547 from libexpat/bump-perl-integration-ci
+2f2d1c0d | author 2026-12-01T16:26:34+01:00 | commit 2026-12-01T16:26:34+01:00 | Merge pull request #1546 from libexpat/dependabot/github_actions/zizmorcore/zizmor-action-0.9.2
+46a3c023 | author 2026-12-01T14:23:16+01:00 | commit 2026-12-01T14:23:16+01:00 | perl-integration.yml: Bump to XML::Parser 2.61
+9f447ecd | author 2026-12-01T16:13:38+03:00 | commit 2026-12-01T16:13:38+03:00 | tests: cover implied default attributes added without a value
+8c34d959 | author 2026-12-01T16:13:38+03:00 | commit 2026-12-01T16:13:38+03:00 | lib: avoid per-tag scan over valueless default attribute declarations
+7fe489c0 | author 2026-12-01T13:01:59+00:00 | commit 2026-12-01T13:01:59+00:00 | Actions(deps): Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2
+855096f9 | author 2026-12-01T12:40:18+01:00 | commit 2026-12-01T12:44:26+01:00 | tests: Cover suspension of incomplete entity-based CDATA sections
+0ee77e3a | author 2026-11-30T17:40:26+01:00 | commit 2026-12-01T12:44:22+01:00 | tests: Cover suspension of entity-based CDATA sections
+c30aaa27 | author 2026-11-30T18:31:40+01:00 | commit 2026-12-01T12:44:08+01:00 | lib: Fix handling of suspension during entity-based CDATA section
+71c72679 | author 2026-11-30T19:34:17+01:00 | commit 2026-12-01T12:41:29+01:00 | lib: Address clang-tidy concern about potential NULL pointer arithmetic in `internalEntityProcessor`
+506dc142 | author 2026-12-01T11:57:55+01:00 | commit 2026-12-01T11:57:55+01:00 | Merge pull request #1542 from libexpat/november-2-issue-11
+e5ba0c51 | author 2026-11-30T18:36:12+01:00 | commit 2026-11-30T19:14:43+01:00 | lib: Drop a needless `else` from `doContent`
+ed7fd9b9 | author 2026-11-30T18:59:57+01:00 | commit 2026-11-30T18:59:57+01:00 | Merge pull request #1543 from libexpat/november-2-issue-5
+ecada7fc | author 2026-11-30T17:01:45+01:00 | commit 2026-11-30T17:01:45+01:00 | Merge pull request #1544 from libexpat/fix-set-hash-salt-docs
+a0b5cdae | author 2026-11-30T15:26:16+01:00 | commit 2026-11-30T15:26:45+01:00 | doc/reference.html: Drop false statement about `XML_SetHashSalt`
+d6492919 | author 2026-11-30T15:08:03+01:00 | commit 2026-11-30T15:08:03+01:00 | lib: In `xmlSetHashSalt` only write `m_hash_secret_salt_128` when needed
+be4e19b0 | author 2026-11-30T14:59:45+01:00 | commit 2026-11-30T14:59:45+01:00 | lib: Extract variable `usableSalt` with `xmlSetHashSalt`
+747f052f | author 2026-11-30T14:52:30+01:00 | commit 2026-11-30T14:59:07+01:00 | lib: Fix `XML_SetHashSalt` for 0 after prior non-0 calls
+37ab297f | author 2026-11-30T14:10:24+01:00 | commit 2026-11-30T14:13:02+01:00 | lib: Fix handling of short reads in `writeRandomBytes_dev_urandom`
+307189a1 | author 2026-11-30T14:04:48+01:00 | commit 2026-11-30T14:13:02+01:00 | lib: Fix type of `success` in `writeRandomBytes_dev_urandom`
+ae1ada35 | author 2026-11-30T12:29:59+01:00 | commit 2026-11-30T12:29:59+01:00 | Merge pull request #1537 from libexpat/september-24-issue-2
+3050ac82 | author 2026-11-28T18:56:04+01:00 | commit 2026-11-28T18:56:04+01:00 | Merge pull request #1536 from libexpat/robust-utf8-trim
+192e4de4 | author 2026-11-28T13:41:03+01:00 | commit 2026-11-28T13:41:03+01:00 | Merge pull request #1539 from andretorresdg/doc-xmlwf-environment
+e1759e34 | author 2026-11-27T13:11:00+01:00 | commit 2026-11-28T12:03:04+01:00 | lib: Rename variable in `trimToCompleteUtf8Characters`
+22ee6b15 | author 2026-11-27T13:03:49+01:00 | commit 2026-11-28T12:03:04+01:00 | tests: Extend test `test_utf8_auto_align`
+aed1dca4 | author 2026-11-27T13:03:23+01:00 | commit 2026-11-28T12:03:04+01:00 | tests: Speed up test `test_utf8_auto_align`
+c9087a07 | author 2026-11-27T13:01:38+01:00 | commit 2026-11-28T12:03:04+01:00 | lib: Make `trimToCompleteUtf8Characters` more robust towards malformed UTF-8
+e06b823b | author 2026-11-27T12:08:16+01:00 | commit 2026-11-28T12:03:04+01:00 | lib: Resolve needless `else` in `trimToCompleteUtf8Characters`
+f19730c2 | author 2026-11-27T12:10:15+01:00 | commit 2026-11-28T12:03:04+01:00 | lib: Rename function to `trimToCompleteUtf8Characters`
+09b69606 | author 2026-11-27T23:46:50+00:00 | commit 2026-11-27T23:46:50+00:00 | doc/xmlwf.xml: Document environment variables
+96a2c3bc | author 2026-11-27T23:46:50+00:00 | commit 2026-11-27T23:46:50+00:00 | doc/xmlwf.xml: Fix "the the" typo in the documentation of -k
+3d0b684c | author 2026-11-27T19:33:41+01:00 | commit 2026-11-27T19:33:41+01:00 | Merge pull request #1538 from libexpat/november-2-issue-4
+8ee5a2df | author 2026-11-27T16:57:28+01:00 | commit 2026-11-27T17:47:59+01:00 | test: Cover suspension from within XML declaration handler
+e54f3b23 | author 2026-11-27T16:32:30+01:00 | commit 2026-11-27T17:17:55+01:00 | lib: Fix handling of suspension from within an XML declaration handler
+e263ba02 | author 2026-11-27T16:55:40+01:00 | commit 2026-11-27T16:55:40+01:00 | Merge pull request #1534 from libexpat/no-ge-unicode
+accaab52 | author 2026-11-27T14:45:53+01:00 | commit 2026-11-27T16:12:15+01:00 | lib: Fix incomplete attribute list duplicate detection
+1675c169 | author 2026-11-27T16:10:41+01:00 | commit 2026-11-27T16:10:41+01:00 | Merge pull request #1530 from andretorresdg/doc-reference-prototypes
+d1ad6236 | author 2026-11-27T16:08:26+01:00 | commit 2026-11-27T16:08:26+01:00 | Merge pull request #1531 from andretorresdg/tests-error-string-known-codes
+3b0162db | author 2026-11-27T13:18:38+00:00 | commit 2026-11-27T13:18:38+00:00 | lib: Remind to keep error code test in sync with enum XML_Error
+f809d51e | author 2026-11-27T13:18:28+00:00 | commit 2026-11-27T13:18:28+00:00 | doc/reference.html: Fix prototypes that disagree with expat.h
+779e6228 | author 2026-11-27T13:18:28+00:00 | commit 2026-11-27T13:18:28+00:00 | doc/reference.html: Fix link to non-existing anchor "#XML_StartElementHandler"
+f2c5941c | author 2026-11-27T13:18:28+00:00 | commit 2026-11-27T13:18:28+00:00 | doc/reference.html: Fix "will have also have" typo
+391ae8f4 | author 2026-11-26T17:15:10+01:00 | commit 2026-11-27T10:10:44+01:00 | mingw-clang.yml: Add mode `-DEXPAT_CHAR_TYPE=wchar_t -DEXPAT_DTD=OFF -DEXPAT_GE=OFF` to CI
+caa656b1 | author 2026-11-26T17:12:05+01:00 | commit 2026-11-27T10:10:44+01:00 | lib: Fix `storeSelfEntityValue` for `XML_GE == 0 && defined(XML_UNICODE)`
+b07a801d | author 2026-11-25T17:15:00+01:00 | commit 2026-11-25T17:15:00+01:00 | Merge pull request #1532 from libexpat/qa-sh-type-sanitizer
+3f019df7 | author 2026-11-25T16:38:08+01:00 | commit 2026-11-25T16:38:08+01:00 | Merge pull request #1529 from ievav100/codex/verify-tidy-ci-package
+2ba2c4b2 | author 2026-11-23T12:47:28+01:00 | commit 2026-11-25T15:58:50+01:00 | qa.sh: Be strict about unsupported combinations
+d65d7228 | author 2026-11-23T12:42:52+01:00 | commit 2026-11-25T15:58:50+01:00 | qa.sh: Make Clang-only sanitizers as such in help output
+6c8a6cc9 | author 2026-11-23T12:41:03+01:00 | commit 2026-11-25T15:58:46+01:00 | qa.sh: Add support for TypeSanitizer (TySan) with Clang
+ddc8b256 | author 2026-11-25T15:27:38+01:00 | commit 2026-11-25T15:27:38+01:00 | CI: Verify the HTML Tidy package before installation
+6341e524 | author 2026-11-25T07:46:07-03:00 | commit 2026-11-25T07:46:07-03:00 | tests: Cover XML_ErrorString for all known error codes
+cd97b390 | author 2026-11-23T13:13:24+01:00 | commit 2026-11-24T15:51:32+01:00 | Use `void*` instead of a pointer to a prefix struct in hash table implementation
+f7a71d28 | author 2026-11-24T15:18:30+01:00 | commit 2026-11-24T15:18:30+01:00 | Merge pull request #1527 from ievav100/codex/verify-minimum-cmake-installer
+844e711e | author 2026-11-24T14:29:04+01:00 | commit 2026-11-24T14:29:04+01:00 | Merge pull request #1526 from libexpat/issue-1525-drop-test-buffer-can-grow-to-max
+ea832b0a | author 2026-11-24T14:27:51+01:00 | commit 2026-11-24T14:27:51+01:00 | CI: Verify the minimum-version CMake installer
+6d29dda8 | author 2026-11-24T12:15:49+01:00 | commit 2026-11-24T12:15:49+01:00 | Merge pull request #1524 from andretorresdg/tests-attlist-fixed
+a40a63f3 | author 2026-11-24T11:59:31+01:00 | commit 2026-11-24T11:59:31+01:00 | tests: Drop test `test_buffer_can_grow_to_max`
+17db901b | author 2026-11-24T00:48:20-03:00 | commit 2026-11-24T00:48:20-03:00 | tests: Cover #FIXED attribute declarations with XML_AttlistDeclHandler
+bbdb35e8 | author 2026-11-23T15:33:53+01:00 | commit 2026-11-23T15:33:53+01:00 | Merge pull request #1494 from libexpat/prepare-release
+505e6a91 | author 2026-11-20T13:33:44+01:00 | commit 2026-11-23T13:50:35+01:00 | Set release date for 2.11.0
+949516c1 | author 2026-11-20T13:17:41+01:00 | commit 2026-11-23T13:50:35+01:00 | Bump version to 2.11.0
+ace84c2c | author 2026-11-20T13:17:08+01:00 | commit 2026-11-23T13:50:35+01:00 | Bump version info from 14:1:13 to 15:0:14
+e445e562 | author 2026-11-07T21:04:53+01:00 | commit 2026-11-23T13:50:35+01:00 | Changes: Document changes in Expat 2.11.0
+ff1d33ef | author 2026-11-08T21:19:08+01:00 | commit 2026-11-23T13:50:35+01:00 | Changes: Document fix to issue 967 with release 2.8.5
+11be1aae | author 2026-11-23T13:49:35+01:00 | commit 2026-11-23T13:50:35+01:00 | Changes: Thank TrustInSoft where Pascal Cuoq helped in the past
+5a5dd73e | author 2026-11-20T13:30:15+01:00 | commit 2026-11-23T13:31:34+01:00 | Sync file headers
+927cdcd9 | author 2026-11-20T13:26:25+01:00 | commit 2026-11-23T13:31:34+01:00 | .mailmap: Add entry for Basheer Al-Jarrah
+75fe1f0b | author 2026-11-20T13:20:29+01:00 | commit 2026-11-23T13:31:34+01:00 | .mailmap: Add Pu Cheng's other e-mail address
+2637721b | author 2026-11-23T13:30:04+01:00 | commit 2026-11-23T13:30:04+01:00 | Merge pull request #1521 from libexpat/tests-address-memset-warning
+7d90cefb | author 2026-11-23T12:22:38+01:00 | commit 2026-11-23T12:22:38+01:00 | tests: Address harmless memset truncation warning
+0d6dacce | author 2026-11-22T18:33:15+01:00 | commit 2026-11-22T18:33:15+01:00 | Merge pull request #1519 from libexpat/november-2-issue-2
+f44d58fd | author 2026-11-21T14:22:56+01:00 | commit 2026-11-21T20:29:20+01:00 | tests: Add previously failing tests for non-host endianness UTF-16 data
+a26a15c8 | author 2026-11-20T17:12:36+01:00 | commit 2026-11-21T18:54:05+01:00 | tests: Stress UTF-16 conversion
+81e0738e | author 2026-11-20T17:11:52+01:00 | commit 2026-11-21T18:54:05+01:00 | lib: Make the UTF-16 decoders with explicit endianess accessible to the test suite
+702389c8 | author 2026-11-20T15:43:13+01:00 | commit 2026-11-21T18:54:05+01:00 | lib: Access the right "last two bytes" with UTF-16 decoding
+6cc37da2 | author 2026-11-21T18:53:41+01:00 | commit 2026-11-21T18:53:41+01:00 | Merge pull request #1520 from libexpat/tests-utf8-helpers-rfc-3629
+25db35bb | author 2026-11-21T18:17:53+01:00 | commit 2026-11-21T18:17:53+01:00 | tests: Turn some additions in `encodeCharUtf8` into binary or
+dd671c66 | author 2026-11-21T18:11:59+01:00 | commit 2026-11-21T18:16:58+01:00 | tests: Briefly document `dup_utf8_to_utf16` API assumptions
+981d3133 | author 2026-11-21T17:22:31+01:00 | commit 2026-11-21T17:22:31+01:00 | tests: Stop potential overread in `dup_utf8_to_utf16`
+4ba64298 | author 2026-11-21T16:53:11+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Cover malformed UTF-8 with its decoder
+c78c6330 | author 2026-11-21T16:29:21+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Cover `utf8LeadLen` in detail
+74be8464 | author 2026-11-21T16:09:00+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Make `utf8CharLen` reject surrogates
+03e2dd05 | author 2026-11-21T16:04:50+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: make UTF-8 lead byte classification more strict
+0e3d389a | author 2026-11-21T15:30:16+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Make the UTF-8 decoder reject isolated surrogates
+d4104a38 | author 2026-11-21T15:26:02+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Make UTF-8 decoder reject values > 0x10FFFF
+98303002 | author 2026-11-21T15:22:13+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Make UTF-8 decoder check the last contination byte
+7ec8973e | author 2026-11-21T17:19:03+01:00 | commit 2026-11-21T17:19:31+01:00 | tests: Resolve `if (true)`
+e857a55d | author 2026-11-21T15:00:23+01:00 | commit 2026-11-21T17:18:19+01:00 | tests: Stop the UTF-8 encoder from encoding surrogates for RFC 3629
+fbf7f127 | author 2026-11-21T14:47:39+01:00 | commit 2026-11-21T17:17:47+01:00 | tests: Make UTF-8 decoder stricter for RFC 3629
+284de874 | author 2026-11-21T14:41:09+01:00 | commit 2026-11-21T17:17:47+01:00 | tests: Introduce variables for upcoming extension
+71530d53 | author 2026-11-21T14:37:54+01:00 | commit 2026-11-21T17:17:46+01:00 | tests: Extract UTF-8 and UTF-16 helpers for reuse
+ab0ae35e | author 2026-11-20T11:12:33+01:00 | commit 2026-11-20T11:12:33+01:00 | Merge pull request #1518 from libexpat/xmlwf-fix-strict-tcstoull
+b9c22e0c | author 2026-11-20T10:30:03+01:00 | commit 2026-11-20T10:30:03+01:00 | Merge pull request #1517 from GeekQAQ/idattindex-init
+816b47dc | author 2026-11-20T10:08:20+01:00 | commit 2026-11-20T10:08:20+01:00 | xmlwf: Restore support for "0" with `strict_tcstoull`
+c67c6f76 | author 2026-11-20T05:47:05+08:00 | commit 2026-11-20T05:47:05+08:00 | tests: Cover XML_GetIdAttributeIndex before the first start tag
+98b5ec1e | author 2026-11-20T05:47:05+08:00 | commit 2026-11-20T05:47:05+08:00 | lib: Initialize m_idAttIndex in parserInit
+e0cef540 | author 2026-11-19T17:56:50+01:00 | commit 2026-11-19T17:56:50+01:00 | Merge pull request #1515 from libexpat/bump-inno-setup
+9c4ef274 | author 2026-11-19T17:56:43+01:00 | commit 2026-11-19T17:56:43+01:00 | Merge pull request #1514 from libexpat/xmlwf-tcstoull-calls
+a851cc8c | author 2026-11-19T17:55:50+01:00 | commit 2026-11-19T17:55:50+01:00 | Merge pull request #1516 from libexpat/bump-llvm-mingw
+1d1f45aa | author 2026-11-19T17:29:58+01:00 | commit 2026-11-19T17:29:58+01:00 | Merge pull request #1513 from libexpat/windows-binaries-validate-downloads
+0272af93 | author 2026-11-19T17:25:35+01:00 | commit 2026-11-19T17:25:35+01:00 | Merge pull request #1512 from libexpat/build-system-gennmtab
+a21d35dd | author 2026-11-19T12:22:36+01:00 | commit 2026-11-19T12:55:57+01:00 | xmlwf: Make `strict_tcstoull` more strict
+90aac954 | author 2026-11-19T12:50:19+01:00 | commit 2026-11-19T12:50:19+01:00 | mingw-clang.yml: Bump Clang-based MinGW to 20261117 with Clang 23.1.6
+a2ec9c6f | author 2026-11-19T12:38:10+01:00 | commit 2026-11-19T12:38:32+01:00 | windows-binaries.yml: Bump Inno Setup to 7.1.1
+0acbe3f6 | author 2026-11-19T12:19:56+01:00 | commit 2026-11-19T12:19:56+01:00 | xmlwf: Extract function `strict_tcstoull`
+71f63ef4 | author 2026-11-19T11:44:27+01:00 | commit 2026-11-19T11:45:13+01:00 | windows-binaries.yml: Drop workarounds for innoextract 1.9
+259bc78f | author 2026-11-19T11:42:26+01:00 | commit 2026-11-19T11:42:50+01:00 | windows-binaries.yml: Bump Innoextract to version 1.13.0
+b69a7fdb | author 2026-11-19T11:29:58+01:00 | commit 2026-11-19T11:35:37+01:00 | windows-binaries.yml: Start validating Inno Setup download
+49e2bdb8 | author 2026-11-19T11:28:11+01:00 | commit 2026-11-19T11:35:37+01:00 | windows-binaries.yml: Start validating Innoextract download
+cb8071af | author 2026-11-19T11:26:11+01:00 | commit 2026-11-19T11:26:11+01:00 | windows-binaries.yml: Extract variable `${zipname}`
+c0d11652 | author 2026-11-18T22:19:02+01:00 | commit 2026-11-18T22:19:02+01:00 | Merge pull request #1511 from libexpat/windows-binaries-get-rid-of-powershell
+f37d5f5a | author 2026-11-18T21:51:19+01:00 | commit 2026-11-18T21:52:43+01:00 | Add gennmtab binary to `.gitignore`
+649e767a | author 2026-11-18T21:50:45+01:00 | commit 2026-11-18T21:52:43+01:00 | Autotools: Integrate `gennmtab.c`
+7908f370 | author 2026-11-18T21:50:21+01:00 | commit 2026-11-18T21:52:21+01:00 | CMake: Integrate `gennmtab.c`
+895b4926 | author 2026-11-18T16:13:45+01:00 | commit 2026-11-18T16:31:23+01:00 | windows-binaries.yml: Get rid of PowerShell with "Install Inno Setup"
+ff4f8d19 | author 2026-11-18T15:55:58+01:00 | commit 2026-11-18T16:31:20+01:00 | windows-binaries.yml: Get rid of PowerShell with "Run installer"
+95d1feed | author 2026-11-18T12:20:15+01:00 | commit 2026-11-18T12:20:15+01:00 | Merge pull request #1507 from libexpat/xml-1-0-fifth-edition-names
+95be0749 | author 2026-11-17T17:09:22+01:00 | commit 2026-11-17T17:17:33+01:00 | tests: Cover name character set with UTF-16
+ae75d5ec | author 2026-11-17T11:23:59+01:00 | commit 2026-11-17T17:10:26+01:00 | tests: Add UTF-16 encoding and decoding helper
+586f5389 | author 2026-11-17T13:45:09+01:00 | commit 2026-11-17T17:01:34+01:00 | lib/latin1tab.h: Fix U+00AA(=170), U+00B5(=181) and U+00BA(=186)
+4e6a4a9f | author 2026-11-17T14:20:16+01:00 | commit 2026-11-17T17:01:34+01:00 | lib: Start recognizing 4-byte name characters with UTF-16
+57fd0146 | author 2026-11-16T18:36:46+01:00 | commit 2026-11-17T17:01:34+01:00 | CMake|Autotools: Upgrade XML test suite to 2008-08-27
+55e0c878 | author 2026-11-16T19:14:37+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Extend test `test_utf8_in_start_tags``for XML 1.0r5
+151d7551 | author 2026-11-16T19:05:28+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Fix test `test_utf8_in_start_tags` for XML 1.0r5
+c98ce799 | author 2026-11-16T19:05:38+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Fix test `test_fifth_edition_name_characters` for XML 1.0r5
+ffc4b91e | author 2026-11-16T19:05:18+01:00 | commit 2026-11-17T17:01:34+01:00 | lib: Fix `utf8_isNmstrt4` for XML 1.0r5
+ec38b6d6 | author 2026-11-16T19:05:03+01:00 | commit 2026-11-17T17:01:34+01:00 | lib: Apply name and namestart rules from XML 1.0r5 to `nametab.h`
+c7f591e6 | author 2026-11-16T17:30:00+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Cover status quo XML 1.0r4 name character set
+8f85464b | author 2026-11-16T17:29:16+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Introduce UTF-8 encoding and decoding helpers
+748d9fc7 | author 2026-11-13T19:29:07+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Introduce an empty test suite dedicated to the fifth edition of XML 1.0
+1081897b | author 2026-11-16T15:00:41+01:00 | commit 2026-11-17T17:01:34+01:00 | gennmtab: Migrate to XML 1.0r5 character set
+d11de7db | author 2026-11-16T14:49:16+01:00 | commit 2026-11-17T17:01:34+01:00 | gennmtab: Address warning `-Wmissing-field-initializers`
+c5d01161 | author 2026-11-16T16:13:58+01:00 | commit 2026-11-17T17:01:34+01:00 | tests: Make test `test_long_utf8_character` support XML 1.0r5
+cc8d97ba | author 2026-11-16T17:06:54+01:00 | commit 2026-11-17T17:01:34+01:00 | lib: Rename function `isNever` to `utf8_isNmstrt4`
+88cb1eb4 | author 2026-11-17T16:19:06+01:00 | commit 2026-11-17T16:19:06+01:00 | Merge pull request #1508 from libexpat/dependabot/github_actions/vmactions/freebsd-vm-1.6.0
+9f0ce71b | author 2026-11-17T12:32:35+00:00 | commit 2026-11-17T12:32:35+00:00 | Actions(deps): Bump vmactions/freebsd-vm from 1.5.9 to 1.6.0
+ab16d922 | author 2026-11-13T17:01:33+01:00 | commit 2026-11-13T17:01:33+01:00 | Merge pull request #1506 from libexpat/eventptr-error-case
+8e8d42e2 | author 2026-11-13T16:25:14+01:00 | commit 2026-11-13T16:26:47+01:00 | tests: Cover `eventPtr` independence from `s` with initial error parse
+5780e969 | author 2026-11-13T13:18:37+01:00 | commit 2026-11-13T16:26:47+01:00 | lib: Make `eventPtr` independent from `s` in initial error parse
+3d3f3aed | author 2026-11-13T13:12:08+01:00 | commit 2026-11-13T13:12:08+01:00 | Merge pull request #1502 from libexpat/xmlwf-symlink-truncation
+a930111b | author 2026-11-13T13:11:55+01:00 | commit 2026-11-13T13:11:55+01:00 | Merge pull request #1504 from libexpat/autotools-sync-cmake-files-macos
+e94098d9 | author 2026-11-13T12:16:18+01:00 | commit 2026-11-13T12:18:59+01:00 | autotools: Sync CMake templates with CMake 4.5.0 for macOS
+a68b7bd1 | author 2026-11-12T18:08:29+01:00 | commit 2026-11-12T18:08:29+01:00 | Merge pull request #1495 from libexpat/back-to-no-strict-aliasing
+26f00fc7 | author 2026-11-12T14:56:45+01:00 | commit 2026-11-12T14:56:53+01:00 | xmlwf: Create files with `0600 & ~umask` rather than `0666 & ~umask`
+7e52b22b | author 2026-11-12T12:08:21+01:00 | commit 2026-11-12T14:56:38+01:00 | xmlwf: Plug symlink attacks with `-d <directory>` mode
+a331588e | author 2026-11-12T14:41:47+01:00 | commit 2026-11-12T14:41:47+01:00 | Merge pull request #1503 from libexpat/fix-test-for-win64
+c80312b8 | author 2026-11-12T13:49:46+01:00 | commit 2026-11-12T13:49:46+01:00 | tests: Fix test `test_buffer_can_grow_to_max` for MinGW Win64
+9421bdd4 | author 2026-11-11T18:27:33+01:00 | commit 2026-11-11T18:27:33+01:00 | Merge pull request #1491 from libexpat/advance-eventptr
+60dd46d7 | author 2026-11-06T14:10:12+01:00 | commit 2026-11-11T16:39:09+01:00 | tests: Cover advancement of `m_eventPtr`
+3ce14fca | author 2026-11-06T14:10:06+01:00 | commit 2026-11-11T16:39:09+01:00 | lib: Advance `m_eventPtr` to `m_bufferPtr` when possible
+9664a72c | author 2026-11-10T15:31:18+01:00 | commit 2026-11-11T16:39:09+01:00 | lib: Extract constant `contextSize` for upcoming extension
+56dbcfaa | author 2026-11-11T16:21:52+01:00 | commit 2026-11-11T16:21:52+01:00 | Merge pull request #1501 from libexpat/clusterfuzz-finding
+7fcabec9 | author 2026-11-11T11:40:45+01:00 | commit 2026-11-11T13:14:38+01:00 | tests: Cover healthy `m_eventPtr` and `m_positionPtr` pairing after final parse
+0a37cb1a | author 2026-11-11T12:53:51+01:00 | commit 2026-11-11T13:14:38+01:00 | lib: Ensure healthy `m_eventPtr` and `m_positionPtr` pairing after final parse
+477c766b | author 2026-11-10T16:29:59+01:00 | commit 2026-11-10T16:29:59+01:00 | Merge pull request #1498 from libexpat/dependabot/github_actions/zizmorcore/zizmor-action-0.8.1
+04ca87db | author 2026-11-10T12:32:28+00:00 | commit 2026-11-10T12:32:28+00:00 | Actions(deps): Bump zizmorcore/zizmor-action from 0.8.0 to 0.8.1
+f4bed799 | author 2026-11-09T18:09:16+01:00 | commit 2026-11-09T19:14:26+01:00 | linux.yml: Detect strict aliasing violations with GCC
+585b7dd8 | author 2026-11-09T14:21:52+01:00 | commit 2026-11-09T19:14:26+01:00 | tests: Detect strict aliasing mis-optimization
+dfb4dfa1 | author 2026-11-09T18:56:07+01:00 | commit 2026-11-09T18:56:07+01:00 | Merge pull request #1497 from libexpat/xmlwf-size-t
+a35bf539 | author 2026-11-09T13:54:27+01:00 | commit 2026-11-09T17:48:25+01:00 | Restore `-fno-strict-aliasing` for security
+fc4dac47 | author 2026-11-09T16:43:48+01:00 | commit 2026-11-09T17:40:21+01:00 | xmlwf: Migrate `nsi` to `size_t`
+0d5522de | author 2026-11-09T16:17:27+01:00 | commit 2026-11-09T17:40:21+01:00 | xmlwf: Inline `XML_MAX_CHUNK_LEN` and sync with `XML_Parse64`
+ec6f799d | author 2026-11-09T17:31:04+01:00 | commit 2026-11-09T17:31:04+01:00 | Merge pull request #1496 from Smattr/smattr/ecc4fcd6-ec46-4a3e-8c62-cce081e2ec13
+ba9b77b0 | author 2026-11-09T16:12:36+01:00 | commit 2026-11-09T16:12:36+01:00 | xmlwf: Extract variable `processArgs` and add a `const`
+76a991fe | author 2026-11-09T16:11:10+01:00 | commit 2026-11-09T16:11:10+01:00 | xmlwf: Drop obsolete comment on `processFile`
+bb93b227 | author 2026-11-09T16:01:56+01:00 | commit 2026-11-09T16:01:56+01:00 | xmlwf: Extract variable `digit`
+84258a8c | author 2026-11-09T15:55:09+01:00 | commit 2026-11-09T15:55:49+01:00 | xmlwf: Migrate to new function `characterData64`
+60655b31 | author 2026-11-09T15:41:53+01:00 | commit 2026-11-09T15:47:59+01:00 | xmlwf: Migrate `nAtts` to `size_t`
+52750dc9 | author 2026-11-09T15:00:29+01:00 | commit 2026-11-09T15:00:29+01:00 | Merge pull request #1455 from libexpat/leverage-initial-nobuffer-parse
+d0c8c7e1 | author 2026-11-08T17:32:20-08:00 | commit 2026-11-08T17:41:06-08:00 | lib: lookupWithLength: decrease scope of `step`
+b6e07a0e | author 2026-11-08T17:32:20-08:00 | commit 2026-11-08T17:41:06-08:00 | lib: lookupWithLength: decrease scope of `tsize` and constify
+dbf04c54 | author 2026-11-08T14:53:09+01:00 | commit 2026-11-08T14:53:09+01:00 | Merge pull request #1493 from LD-RW/tests-oom-leak-coverage
+3f839767 | author 2026-11-07T21:36:19+01:00 | commit 2026-11-07T21:36:19+01:00 | Merge pull request #1492 from libexpat/overread-unknown-encoding-decoder
+86646faa | author 2026-11-07T11:55:35+03:00 | commit 2026-11-07T11:55:35+03:00 | tests: Check for leaks on allocation-failure code paths
+05075975 | author 2026-11-06T18:22:39+01:00 | commit 2026-11-06T19:26:09+01:00 | tests: Cover overread in `unknown_toUtf8`
+3d775676 | author 2026-11-06T18:35:50+01:00 | commit 2026-11-06T19:16:58+01:00 | lib: Reject overread in `unknown_toUtf8` and `unknown_toUtf16`
+bf26290d | author 2026-11-06T19:16:22+01:00 | commit 2026-11-06T19:16:58+01:00 | lib: Resolve needless `else` in `unknown_toUtf16`
+18633b3a | author 2026-11-05T14:17:21+01:00 | commit 2026-11-06T16:31:08+01:00 | lib: Leverage initial no-buffer parse also for `XML_CONTEXT_BYTES > 0`
+51d58207 | author 2026-11-05T14:15:10+01:00 | commit 2026-11-06T16:30:12+01:00 | lib: Move buffer check into `else` branch
+1f3714d7 | author 2026-11-06T16:08:18+01:00 | commit 2026-11-06T16:08:18+01:00 | Merge pull request #1490 from 1234binpig/fix-xmlwf-zero-read-size
+dd2c0f51 | author 2026-11-06T16:15:41+08:00 | commit 2026-11-06T21:04:19+08:00 | xmlwf: reject zero read buffer size
+9319d9e6 | author 2026-11-06T12:32:25+01:00 | commit 2026-11-06T12:32:25+01:00 | Merge pull request #1488 from libexpat/examples-limits
+0bc8fb29 | author 2026-11-05T21:25:04+01:00 | commit 2026-11-05T23:40:28+01:00 | examples/element_declarations.c: Fix `ptrdiff_t` truncation for 64bit
+a0f3c3cf | author 2026-11-05T21:21:01+01:00 | commit 2026-11-05T23:40:28+01:00 | examples/element_declarations.c: Migrate level to `size_t`
+e6a19f9d | author 2026-11-05T21:15:23+01:00 | commit 2026-11-05T23:40:28+01:00 | examples/outline.c: Migrate memory-bound attributes loop to `size_t`
+0449e47f | author 2026-11-05T21:12:11+01:00 | commit 2026-11-05T23:40:26+01:00 | examples: Migrate depth counter from `int` to `size_t`
+1f5f13ba | author 2026-11-05T21:13:35+01:00 | commit 2026-11-05T23:39:25+01:00 | examples: Join variable declaration with definition
+5f084970 | author 2026-11-05T21:08:04+01:00 | commit 2026-11-05T23:39:25+01:00 | examples: Drop needless casts related to void pointers
+fff936bf | author 2026-11-05T23:24:45+01:00 | commit 2026-11-05T23:24:45+01:00 | Merge pull request #1489 from libexpat/increase-buffer-size
+7dd99ef0 | author 2026-11-05T23:24:41+01:00 | commit 2026-11-05T23:24:41+01:00 | Merge pull request #1476 from libexpat/parse-64-external
+11938315 | author 2026-11-05T21:04:54+01:00 | commit 2026-11-05T21:56:49+01:00 | examples: Increase buffer size from 1 KiB to 32 KiB
+ed56ed44 | author 2026-11-05T21:04:18+01:00 | commit 2026-11-05T21:56:49+01:00 | xmlwf: Increase default buffer size from 8 KiB to 32 KiB
+0ceb7ee0 | author 2026-11-05T20:55:11+01:00 | commit 2026-11-05T21:39:47+01:00 | examples: Migrate to `size_t`-based parsing functions
+d9870eaa | author 2026-11-05T19:31:46+01:00 | commit 2026-11-05T20:57:27+01:00 | xmlwf: Raise limit for `-g <buffersize>` to `INT_MAX`
+ac49a6a5 | author 2026-11-05T19:25:52+01:00 | commit 2026-11-05T19:36:49+01:00 | xmlwf: Migrate to `size_t`-based parsing functions
+8cb8427d | author 2026-11-05T19:08:19+01:00 | commit 2026-11-05T19:36:49+01:00 | xmlwf: Fix `tcstoull` return type
+0475b652 | author 2026-11-05T18:51:29+01:00 | commit 2026-11-05T19:36:49+01:00 | doc/reference.html: Document the `size_t`-based parsing functions
+47865304 | author 2026-11-05T18:42:08+01:00 | commit 2026-11-05T19:36:49+01:00 | tests: Add basic tests for `size_t`-based parsing functions
+d3f1b5ec | author 2026-11-05T18:37:51+01:00 | commit 2026-11-05T19:36:49+01:00 | tests: Add `size_t`-based versions of single-bytes parsing helpers
+ebc060c8 | author 2026-11-03T14:05:05+01:00 | commit 2026-11-05T19:36:49+01:00 | lib: Drop artifical limit to <=INT_MAX in `internalGetBuffer64`
+c16a0491 | author 2026-10-26T21:08:28+01:00 | commit 2026-11-05T18:53:04+01:00 | lib: Add public functions `XML_GetBuffer64`, `XML_ParseBuffer64`, `XML_Parse64`
+c03a87be | author 2026-11-05T18:26:53+01:00 | commit 2026-11-05T18:53:00+01:00 | lib: Drop obsolete API comment for `XML_Parse` and `XML_ParseBuffer`
+092e7920 | author 2026-11-05T18:07:00+01:00 | commit 2026-11-05T18:52:46+01:00 | tests: Cover error code for `XML_GetBuffer` for `len < 0`
+69663037 | author 2026-11-05T18:03:04+01:00 | commit 2026-11-05T18:52:34+01:00 | tests: Leverage `XML_CONTEXT_BYTES` value
+777fcb8a | author 2026-11-05T15:23:11+01:00 | commit 2026-11-05T15:23:11+01:00 | Merge pull request #1487 from libexpat/getattributeid-size-t
+7ce90b21 | author 2026-11-05T14:42:34+01:00 | commit 2026-11-05T14:42:34+01:00 | Merge pull request #1486 from libexpat/mingw-clang-23-1-5
+e66138d9 | author 2026-11-05T14:42:14+01:00 | commit 2026-11-05T14:42:14+01:00 | Merge pull request #1485 from libexpat/handler-reset
+f0dddc42 | author 2026-11-05T14:41:58+01:00 | commit 2026-11-05T14:41:58+01:00 | Merge pull request #1483 from libexpat/parse-single-bytes-rename
+8e7a57c5 | author 2026-11-05T13:26:55+01:00 | commit 2026-11-05T13:26:55+01:00 | mingw-clang.yml: Bump to release 20261104 with LLVM/Clang 23.1.5
+293b14d1 | author 2026-11-05T13:21:43+01:00 | commit 2026-11-05T13:22:18+01:00 | lib: Be robust towards character data handler reset
+32831d2e | author 2026-11-05T13:18:04+01:00 | commit 2026-11-05T13:18:04+01:00 | lib: Be robust towards default handler reset
+c7574fd0 | author 2026-11-04T16:02:17+01:00 | commit 2026-11-05T12:58:37+01:00 | tests: Drop leading underscore from `_XML_Parse_SINGLE_BYTES`
+5fbbb69b | author 2026-11-05T12:57:49+01:00 | commit 2026-11-05T12:57:49+01:00 | Merge pull request #1484 from libexpat/fix-ci-runner-image-typo
+cd73b797 | author 2026-11-05T12:51:43+01:00 | commit 2026-11-05T12:51:43+01:00 | Merge pull request #1481 from libexpat/eventptr-tests

@@ -1,0 +1,52 @@
+dbf4b2d | author 2020-06-18T17:03:53+01:00 | commit 2020-06-18T17:03:53+01:00 | Create FUNDING.yml
+ee6abde | author 2020-04-05T12:08:38+01:00 | commit 2020-04-05T12:08:38+01:00 | Updated README for loc changes
+1107782 | author 2020-04-05T12:06:41+01:00 | commit 2020-04-05T12:06:41+01:00 | Updated copyright year: 2019 => 2020
+6d080a1 | author 2020-04-05T11:56:43+01:00 | commit 2020-04-05T12:04:05+01:00 | Additional string tests
+2e76cfb | author 2020-04-05T11:53:21+01:00 | commit 2020-04-05T11:56:28+01:00 | Fixed bug in `parse_string`'s escape sequence handling
+8aa6007 | author 2020-04-05T10:31:12+01:00 | commit 2020-04-05T10:31:45+01:00 | Added currently failing test case for `u` preceded with multiple `\` in tests
+d1e3b0f | author 2019-06-21T22:44:42+01:00 | commit 2019-06-21T22:44:42+01:00 | Version 0.1.2
+69b714a | author 2019-04-09T20:20:50+01:00 | commit 2019-04-09T20:20:50+01:00 | Updated copyright year (2018 -> 2019)
+f049daf | author 2019-04-09T20:10:27+01:00 | commit 2019-04-09T20:10:27+01:00 | Merge pull request #15 from nikeinikei/master
+fd58f29 | author 2019-01-11T19:22:45+01:00 | commit 2019-01-11T19:22:45+01:00 | Merge branch 'master' of https://github.com/nikeinikei/json.lua
+d3f417d | author 2019-01-11T19:12:00+01:00 | commit 2019-01-11T19:22:04+01:00 | fix array detection when using overloaded indexing
+e1abe1c | author 2019-01-11T19:12:00+01:00 | commit 2019-01-11T19:12:00+01:00 | fix array detection when using overloaded indexing
+bee7ee3 | author 2018-04-08T16:17:25+01:00 | commit 2018-04-08T16:17:25+01:00 | Version 0.1.1
+eb6e343 | author 2018-03-10T14:28:50+00:00 | commit 2018-03-10T14:28:50+00:00 | Added checking and tests for trailing garbage when decoding
+19cc024 | author 2018-03-10T14:13:08+00:00 | commit 2018-03-10T14:16:05+00:00 | Updated copyright year (2015 -> 2018), moved full license to json.lua
+e1dbe93 | author 2015-09-30T21:03:27+01:00 | commit 2015-09-30T21:03:27+01:00 | Commented-out "strict decode" tests
+cc98335 | author 2015-09-15T22:34:55+01:00 | commit 2015-09-15T22:34:55+01:00 | Version 0.1.0
+bf3ebf6 | author 2015-09-06T14:07:28+01:00 | commit 2015-09-06T14:07:28+01:00 | Added argument type-checking to json.decode()
+89b0e90 | author 2015-09-06T10:31:54+01:00 | commit 2015-09-06T10:32:25+01:00 | Changed empty table to be treated as array when encoding
+19b61e0 | author 2015-09-05T19:56:53+01:00 | commit 2015-09-05T19:56:53+01:00 | Improved error message when encoding mixed/bad key types
+4fb28bb | author 2015-08-31T18:43:08+01:00 | commit 2015-08-31T18:43:08+01:00 | Fixed decoding of escaped '/', added test
+45cd518 | author 2015-08-30T21:37:10+01:00 | commit 2015-08-30T21:37:10+01:00 | Fixed mistake in README
+cd8ecd3 | author 2015-08-30T19:21:05+01:00 | commit 2015-08-30T19:32:43+01:00 | Updated point in Notes section
+9fbfcde | author 2015-08-30T19:16:36+01:00 | commit 2015-08-30T19:17:58+01:00 | Improved error messages when encoding invalid table
+a674e3e | author 2015-08-30T19:11:19+01:00 | commit 2015-08-30T19:11:19+01:00 | Updated tests for encoding sparse/mixed key-type tables
+70556cc | author 2015-08-30T19:08:50+01:00 | commit 2015-08-30T19:08:50+01:00 | Added checking for sparseness and mixed key types when encoding array
+3845cef | author 2015-08-20T18:54:00+01:00 | commit 2015-08-20T18:54:00+01:00 | Renamed 'keyword' -> 'literal'
+83164fb | author 2015-08-19T21:15:32+01:00 | commit 2015-08-19T21:15:32+01:00 | Removed unused `chr` argument from internal parse funcs
+2547923 | author 2015-08-19T21:03:25+01:00 | commit 2015-08-19T21:03:25+01:00 | Updated README for increase in code size
+425c8b3 | author 2015-08-19T21:00:40+01:00 | commit 2015-08-19T21:00:40+01:00 | Replaced use of string.sub() + .byte() in parse_string with just .byte()
+6fdbd28 | author 2015-08-19T19:59:44+01:00 | commit 2015-08-19T20:00:11+01:00 | Replaced new-line-in-string check with control-char check; tests
+7f823ab | author 2015-08-19T19:27:52+01:00 | commit 2015-08-19T19:28:10+01:00 | Fixed parse_string() to handle "\\" correctly, added tests
+50f4512 | author 2015-08-15T11:56:02+01:00 | commit 2015-08-15T11:58:06+01:00 | Added additional case in 'numbers' test
+9beca8a | author 2015-08-15T11:42:38+01:00 | commit 2015-08-15T11:52:07+01:00 | Changed encode_number() number->string conversion method
+7b8aef0 | author 2015-08-15T11:02:43+01:00 | commit 2015-08-15T11:02:43+01:00 | Fixed test for Lua5.1 - can't use %s format spec with table
+3cfffd2 | author 2015-08-15T10:52:31+01:00 | commit 2015-08-15T10:56:01+01:00 | Fixed codepoint_to_utf8()'s string.char usage for Lua5.3
+b51b7a5 | author 2015-08-15T10:41:39+01:00 | commit 2015-08-15T10:41:39+01:00 | Minor formatting change to parse() func
+d1ebba0 | author 2015-08-14T20:00:26+01:00 | commit 2015-08-14T20:00:48+01:00 | Fixed indentation in benchmark util script
+ced32bd | author 2015-08-14T19:42:00+01:00 | commit 2015-08-14T19:53:23+01:00 | README updates
+9720bb9 | author 2015-08-14T19:21:42+01:00 | commit 2015-08-14T19:21:42+01:00 | Added warmup for JIT in benchmark scripts
+8cb56f3 | author 2015-08-14T19:09:20+01:00 | commit 2015-08-14T19:09:20+01:00 | Changed decode benchmark script to prevent use of lpeg
+c8e460b | author 2015-08-13T19:04:55+01:00 | commit 2015-08-13T19:11:09+01:00 | Added benchmark scripts
+31564c4 | author 2015-08-13T18:40:09+01:00 | commit 2015-08-13T18:40:09+01:00 | Changed project overview text in README
+8bd7c4f | author 2015-08-13T18:37:57+01:00 | commit 2015-08-13T18:37:57+01:00 | Added more parts to the "strict decode" test
+89a5a96 | author 2015-08-13T18:33:18+01:00 | commit 2015-08-13T18:33:18+01:00 | Removed support for numbers starting with "."
+8d14272 | author 2015-08-13T18:31:21+01:00 | commit 2015-08-13T18:31:21+01:00 | Fixed parse_object() to disallow non-string keys
+e150a52 | author 2015-08-13T18:30:44+01:00 | commit 2015-08-13T18:30:44+01:00 | Tests
+05ad7be | author 2015-08-12T19:38:01+01:00 | commit 2015-08-12T19:38:01+01:00 | Updated README for surrogate pair support and increased size
+10811fb | author 2015-08-12T19:37:03+01:00 | commit 2015-08-12T19:37:03+01:00 | Added support for decoing surrogate pairs
+f36b2f3 | author 2015-08-12T18:23:30+01:00 | commit 2015-08-12T18:23:30+01:00 | Removed use of loadstring() in parse_string()
+157fa12 | author 2015-08-11T21:10:17+01:00 | commit 2015-08-11T21:15:49+01:00 | Fixed parse_keyword() from making null -> false
+8b9c820 | author 2015-08-11T21:08:33+01:00 | commit 2015-08-11T21:08:33+01:00 | Initial commit
