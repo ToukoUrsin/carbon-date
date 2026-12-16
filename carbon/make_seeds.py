@@ -49,7 +49,8 @@ out = server.compact(o, n, head, rep)
 out['label'] = 'Named in a threat report'
 out['note'] = 'This GitHub account is listed in The Raven File report "DPRK IT workers unveiled" (28 Aug 2025, theravenfile.com) among suspected North Korean IT-worker accounts. Carbon Date only reads its public history.'
 json.dump(out, open(os.path.join(HERE, 'reports', server.key(o, n) + '.json'), 'w'))
-examples.insert(0, {'repo': o + '/' + n, 'title': 'A real account named in a threat report', 'note': 'GithubRealFan/ninja-trader-8: %d commits' % out['summary']['commits']})
+sit = out['summary'].get('one_sitting') or {}
+examples.insert(0, {'repo': o + '/' + n, 'title': 'A real account named in a threat report', 'note': '%d commits dated %s to %s, recorded in one sitting' % (sit.get('commits', 0), (sit.get('author_from') or '')[:4], (sit.get('author_to') or '')[:4])})
 print('persona', out['summary']['level'], json.dumps(out['summary'].get('one_sitting')), flush=True)
 # --- real honest repositories
 for repo, title, note in [('typicode/json-server', 'typicode/json-server', 'A popular real project: consistent'), ('remy/nodemon', 'remy/nodemon', 'A real project with old rebased commits: consistent')]:

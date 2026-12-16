@@ -17,6 +17,7 @@ export default function Home() {
   const submit = (e: React.FormEvent) => {
     e.preventDefault()
     const r = parseRepo(v)
+    if (r.user) { go('/u/' + r.user); return }
     if (!r.repo) { setErr(r.error || 'Paste a public GitHub repository, like github.com/owner/name.'); return }
     go('/r/' + r.repo)
   }
@@ -33,8 +34,8 @@ export default function Home() {
           <h1>Is this GitHub history as old as it looks?</h1>
           <p className="lede">Carbon Date checks each commit against dates nobody can change: the day every package it uses was first published. A commit recorded before something inside it existed shows up, with the public record that proves it.</p>
           <form className="check" onSubmit={submit} noValidate>
-            <label htmlFor="repo" className="sr">GitHub repository</label>
-            <input id="repo" value={v} onChange={e => { setV(e.target.value); setErr('') }} placeholder="github.com/owner/repository" autoComplete="off" spellCheck={false} inputMode="url" aria-invalid={!!err} aria-describedby={err ? 'repo-err' : undefined} />
+            <label htmlFor="repo" className="sr">GitHub account or repository</label>
+            <input id="repo" value={v} onChange={e => { setV(e.target.value); setErr('') }} placeholder="github.com/candidate or a repository" autoComplete="off" spellCheck={false} inputMode="url" aria-invalid={!!err} aria-describedby={err ? 'repo-err' : undefined} />
             <button type="submit">Check dates</button>
           </form>
           {err && <p className="form-err" id="repo-err" role="alert">{err}</p>}

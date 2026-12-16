@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Home from './Home'
 import ReportPage from './ReportPage'
 import Method from './Method'
+import Profile from './Profile'
 import { go } from './lib'
 
 function useRoute() {
@@ -20,6 +21,7 @@ export default function App() {
   let page: React.ReactNode
   const m = path.match(/^\/(?:r|github\.com)\/([^/]+)\/([^/]+)\/?$/)
   if (m) page = <ReportPage owner={m[1]} name={m[2]} candidate={route.includes('view=candidate')} />
+  else if (/^\/(?:u|github\.com)\/[A-Za-z0-9-]+\/?$/.test(path)) page = <Profile user={path.split('/')[2]} />
   else if (path === '/method') page = <Method />
   else page = <Home />
   return (

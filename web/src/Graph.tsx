@@ -45,6 +45,8 @@ export default function Graph({ commits, play = true, amber = false }: { commits
     const W0 = cols * cell
     const shown: { x: number; y: number }[] = []
     years.forEach(y => { if (y.x <= W0 - 34 && (!shown.length || y.x - shown[shown.length - 1].x >= 44)) shown.push(y) })
+    const lastY = year(t1 - 86400)
+    if (!shown.some(s => s.y === lastY)) { const lx = Math.max(0, W0 - 34); if (!shown.length || lx - shown[shown.length - 1].x >= 36) shown.push({ x: lx, y: lastY }); else shown[shown.length - 1] = { x: lx, y: lastY } }
     years.length = 0; years.push(...shown)
     return { cols, cell, colOf, rowOf, count, max, years, per }
   }, [commits, w])

@@ -60,6 +60,18 @@ def http_json(url, headers=None):
             time.sleep(1 + 2 * i)
     return None
 
+def http_bytes(url):
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410): return None
+            time.sleep(1 + 2 * i)
+        except Exception:
+            time.sleep(1 + 2 * i)
+    return None
+
 # ---------- registries: name -> {version: [publish_ts, sha512_integrity, sha1hex]} ----------
 _npm_sem = threading.Semaphore(int(os.environ.get('CARBON_NPM_PARALLEL', '24')))
 def npm(name, want=None):
@@ -70,7 +82,27 @@ def npm(name, want=None):
         if want is None or all(v in c or ('-' + v) in c for v in want): return c
     if _dl() and time.time() > _dl(): return CACHE.get(k, {})
     with _npm_sem:
-        d = http_json('https://registry.npmjs.org/' + name.replace('/', '%2f'))
+        raw = http_bytes('https://registry.npmjs.org/' + name.replace('/', '%2f'))
+        d = None
+        if raw is not None and len(raw) <= 2_500_000:
+            try: d = _loads(raw)
+            except Exception: d = None
+        elif raw is not None:
+            # very large package documents (typescript: 16 MB): read only the "time" map, skip the hash check
+            i = raw.rfind(b'"time":{')
+            j = raw.find(b'}', i) if i >= 0 else -1
+            out = dict(CACHE.get(k, {}))
+            if i >= 0 and j > i:
+                try:
+                    times = _loads(raw[i + 7:j + 1])
+                    for v in (want if want is not None else times.keys()):
+                        if v in times: out[v] = [ts(times[v]), None, None]
+                        elif want is not None: out['-' + v] = None
+                except Exception: pass
+            raw = None
+            with _lock: CACHE[k] = out
+            return out
+        raw = None
     out = dict(CACHE.get(k, {}))
     if d and 'time' in d:
         times = d['time']; vers = d.get('versions') or {}
@@ -395,12 +427,12 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     deadline = (t0 + budget) if budget else None
     _tl.deadline = deadline
     scope = [ref] if ref else ['--all']
-    raw = git(repo, 'log', *scope, '--date-order', '--format=%H\x1f%P\x1f%at\x1f%ct\x1f%s', '-n', str(max_commits))
+    raw = git(repo, 'log', *scope, '--date-order', '--format=%H\x1f%P\x1f%at\x1f%ct\x1f%ae\x1f%s', '-n', str(max_commits))
     commits = []
     for l in raw.split('\n'):
         if not l.strip(): continue
-        h, parents, at, ct, subj = (l.split('\x1f') + [''] * 5)[:5]
-        commits.append({'sha': h, 'parents': parents.split(), 'at': int(at), 'ct': int(ct), 'subject': subj[:120]})
+        h, parents, at, ct, ae, subj = (l.split('\x1f') + [''] * 6)[:6]
+        commits.append({'sha': h, 'parents': parents.split(), 'at': int(at), 'ct': int(ct), 'subject': subj[:120], 'ae': ae.lower()})
     paths = sorted({p for p in git(repo, 'log', *scope, '--name-only', '--format=', '-n', str(max_commits)).split('\n') if p and relevant(p)})
     trees = {}
     if paths:
@@ -571,9 +603,17 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     TOOLS = [('gitfiti', r'^gitfiti$'), ('fake-git-history', r'^fake commit$'), ('github-activity-generator', r'^Contribution: \d{4}-\d{2}-\d{2} \d{2}:\d{2}$'), ('github-activity-generator (aliifam)', r'^commit ke \d+$')]
     if n >= 5:
         for tname, pat in TOOLS:
-            hits = sum(1 for c in commits if re.match(pat, c['subject'].strip()))
+            hits = sum(1 for c in commits if re.match(pat, c['subject'].strip().strip('"\''), re.I))
             if hits >= 0.5 * n:
                 tool = {'tool': tname, 'commits': hits}; break
+        if not tool:
+            # messages that name their own (author) date, recorded a day or more later: how graph generators write commits
+            named = 0
+            for c in commits:
+                d = datetime.datetime.fromtimestamp(c['at'], datetime.timezone.utc).strftime('%Y-%m-%d')
+                if d in c['subject'] and c['ct'] - c['at'] > 86400: named += 1
+            if named >= max(5, 0.5 * n):
+                tool = {'tool': 'a contribution-graph generator (messages name their own back-dated day)', 'commits': named}
     machine = None
     if n >= 30:
         # typed clocks: half the commits show the same time of day to the second on 14 or more different days.
@@ -596,7 +636,10 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         for i in range(n):
             while cts[i]['ct'] - cts[j]['ct'] > 3600: j += 1
             win = cts[j:i + 1]
-            if len(win) >= max(5, 0.5 * n):
+            authors = {}
+            for c in win: authors[c['ae']] = authors.get(c['ae'], 0) + 1
+            one_author = max(authors.values()) >= 0.9 * len(win) if win else False
+            if len(win) >= max(5, 0.5 * n) and one_author:
                 span = (max(c['at'] for c in win) - min(c['at'] for c in win)) / 86400
                 if span >= 14 and (best is None or len(win) > best[0]):
                     best = (len(win), span, win[0]['ct'], win[-1]['ct'], min(c['at'] for c in win), max(c['at'] for c in win))
@@ -608,7 +651,9 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         med = offs[n // 2]
         if med >= 7:
             near = sum(1 for o in offs if abs(o - med) <= 1)
-            if near >= 0.8 * n:
+            au = {}
+            for c in commits: au[c['ae']] = au.get(c['ae'], 0) + 1
+            if near >= 0.8 * n and max(au.values()) >= 0.9 * n:
                 shift = {'commits': near, 'days': round(med)}
     dat = [r for r in rows if r['datable']]
     summary = {

@@ -54,14 +54,14 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
   const amberLine = s.typed_clock && !s.one_sitting ? <>{n(s.typed_clock.commits)} commits on {n(s.typed_clock.days)} different days all show the same time to the second, {s.typed_clock.time}. A clock does not repeat like that; typed dates do.</> : s.tool_signature ? <>The commit messages match {s.tool_signature.tool}, a public tool for drawing contribution graphs.</>
     : s.one_sitting ? <>{n(s.one_sitting.commits)} commits showing dates across {n(s.one_sitting.author_span_days)} days were all recorded within one hour on {day(Date.parse(s.one_sitting.committed_from) / 1000)}.</>
     : s.block_shift ? <>{n(s.block_shift.commits)} commits were each recorded about {n(s.block_shift.days)} days after the date they show.</> : null
-  const verdict = s.level === 'amber' ? <>The dates on this history were written after the work.</> : s.level === 'red'
+  const verdict = s.level === 'amber' ? <>This history was recorded in one go, long after the dates it shows.</> : s.level === 'red'
     ? <>{plural(s.impossible, 'commit was', 'commits were')} recorded before something inside {s.impossible === 1 ? 'it' : 'them'} existed.</>
     : s.level === 'grey' ? <>Nothing in this repository can be dated.</>
-    : <>Every datable commit is consistent with its contents.</>
-  const sub = s.level === 'amber' ? <>{amberLine} Honest tools that move or rebuild a history can do this too, so it is not proof. Ask the candidate which tool they used and why.</> : s.level === 'red'
+    : s.partial ? <>No impossible dates in the part we checked.</> : <>Every datable commit is consistent with its contents.</>
+  const sub = s.level === 'amber' ? <>{amberLine} That is how contribution-graph generators work. Moving or rebuilding your own repository can do it honestly too, so this is a question for the candidate, not proof.</> : s.level === 'red'
     ? <>Each one pins a package version that was published after the date the commit carries. Git cannot record that honestly unless the computer's clock was wrong. The proof for each is below.</>
     : s.level === 'grey' ? <>It has no package lock files or tool versions to check against. That is common for small projects and says nothing bad about the author.</>
-    : <>{n(s.datable)} of {n(s.commits)} commits were checked against {n(s.pins_dated + s.toolchain_facts)} public publish dates. None was recorded before its contents existed.</>
+    : <>{n(s.datable)} of {n(s.commits)} commits were checked against public publish dates{s.partial ? ' (a quick check: a sample of file versions and the packages reachable within a minute)' : ''}. None was recorded before its contents existed. This says the dates are possible, not that the work is the candidate's own.</>
   const link = location.origin + '/r/' + rep.repo + '?view=candidate'
   return (
     <div className="wrap page">
@@ -88,12 +88,13 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
         {bad.length > 12 && !showAll && <button className="more" onClick={() => setShowAll(true)}>Show all {n(bad.length)}</button>}
       </section>}
       <section className="notes">
-        <h2>Honest explanations we already ruled in or out</h2>
+        <h2>{s.level === 'green' || s.level === 'grey' ? 'What this does and does not tell you' : 'What could explain this honestly'}</h2>
         <ul>
-          {s.rebased_notes > 0 && <li><b>{plural(s.rebased_notes, 'commit has', 'commits have')} an older author date than {s.rebased_notes === 1 ? 'its' : 'their'} contents</b> but a commit date that fits. That is what rebasing or cherry-picking does, so {s.rebased_notes === 1 ? 'it is' : 'they are'} not counted.</li>}
-          {s.one_sitting && <li><b>{n(s.one_sitting.commits)} commits spanning {n(s.one_sitting.author_span_days)} days were all recorded between {s.one_sitting.committed_from.slice(0, 10)} {s.one_sitting.committed_from.slice(11, 16)} and {s.one_sitting.committed_to.slice(11, 16)} UTC.</b> History tools and imports from other hosts do this honestly; contribution-graph generators do it too. This is context, not a finding.</li>}
-          {s.commits - s.datable > 0 && <li><b>{n(s.commits - s.datable)} commits could not be dated</b> because they contain no lock files or tool versions. Nothing is inferred about them.</li>}
-          <li>A computer with a wrong clock can produce an impossible date honestly. If a finding comes from one machine on one day, ask.</li>
+          {s.level === 'red' && <li>A computer with a wrong clock records impossible dates honestly. If all findings come from one machine on one day, ask about it.</li>}
+          {s.level === 'amber' && <li>Moving a repository from another host, squashing or rebuilding your own history, or restoring old code from a backup also records many dated commits at once. Ask which it was.</li>}
+          {s.rebased_notes > 0 && <li><b>{plural(s.rebased_notes, 'commit has', 'commits have')} an old author date but a later commit date that fits the contents.</b> That is what rebasing or cherry-picking does, so {s.rebased_notes === 1 ? 'it is' : 'they are'} not counted.</li>}
+          {s.commits - s.datable > 0 && <li><b>{n(s.commits - s.datable)} of {n(s.commits)} commits contain no package lock files or tool versions</b>, so package publish dates cannot date them. That is common and says nothing bad about the author.</li>}
+          {(s.level === 'green' || s.level === 'grey') && <li>Carbon Date checks whether dates are possible. It does not check whether the person in your interview wrote this code.</li>}
         </ul>
       </section>
       {!candidate && <section className="share">
@@ -103,7 +104,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
           <button onClick={() => { navigator.clipboard?.writeText(link).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1800) }) }}>{copied ? 'Copied' : 'Copy link'}</button></div>
       </section>}
       {s.partial && <p className="small muted">This is a quick check: to answer within a minute it looked at a sample of the config file versions and the packages it could reach in time. Skipped files can only hide findings, never create one.</p>}
-      <p className="small muted">Checked {n(s.commits)} commits{s.commits >= rep.max_commits ? ` (the newest ${n(rep.max_commits)})` : ''} on the default branch in {s.seconds} s. {n(s.npm_hash_verified)} npm package versions matched the registry's own file hash. <a href="/method">How this works and its measured error rates</a>.</p>
+      <p className="small muted">Checked {n(s.commits)} commits{s.commits >= rep.max_commits ? ` (the newest ${n(rep.max_commits)})` : ''} on the default branch in {s.seconds} s. {s.npm_hash_verified > 0 ? `${n(s.npm_hash_verified)} npm package versions matched the registry's own file hash. ` : ''}<a href="/method">How this works and its measured error rates</a>.</p>
     </div>
   )
 }

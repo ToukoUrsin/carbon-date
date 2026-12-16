@@ -153,6 +153,8 @@ class H(http.server.BaseHTTPRequestHandler):
         if p.startswith('/api/'):
             return self.send(404, {'error': 'not found'})
         return self.static(p)
+    def do_HEAD(self):
+        self.send_response(200); self.send_header('Content-Type', 'text/html'); self.end_headers()
     def do_POST(self):
         p = urllib.parse.urlparse(self.path).path
         if p != '/api/check': return self.send(404, {'error': 'not found'})

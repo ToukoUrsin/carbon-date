@@ -146,3 +146,7 @@ table.receipts{width:100%;border-collapse:collapse;font-size:15px}
 }
 .lbl{display:none}
 @media (max-width:640px){.lbl{display:inline;font-family:var(--sans);color:var(--mute)} .prose .receipts td:nth-child(2)::before,.prose .receipts td:nth-child(4)::before{content:none}}
+
+.pill{display:inline-block;font:600 13px var(--sans);padding:3px 10px;border-radius:99px;background:#EEF2F8;color:var(--note)}
+.pill.red{background:#FCE3DE;color:var(--red-ink)} .pill.amber{background:#FBEBD2;color:#8A520C} .pill.green{background:#E3F5E7;color:#1E6B34} .pill.grey{background:#EEF0F3;color:#5E6878}
+.profile td{vertical-align:middle}

@@ -34,7 +34,7 @@ What failed first: on the first test set the first version wrongly flagged 5 of 
 
 ## For a five-person hiring team
 
-Paste a repository URL, or change `github.com` to `hk-hackthehalls.fly.dev/github.com` in the address bar of any repository page. No account, no install, no setup.
+Paste a candidate's GitHub account (it checks their 8 most recently updated repositories of their own) or one repository URL. On any GitHub page you can also put `hk-hackthehalls.fly.dev/` in front of `github.com` in the address bar. No account, no install, no setup.
 
 ## A real case
 
@@ -60,7 +60,7 @@ Paste a repository URL, or change `github.com` to `hk-hackthehalls.fly.dev/githu
 - Repositories without lock files or tool versions cannot be dated by the proof check.
 - Someone who knows about the check can pin old package versions or remove lock files.
 - A computer with a wrong clock can produce an impossible date honestly.
-- The demo checks the newest 1,500 commits of the default branch.
+- The live demo runs a quick check: the newest 800 commits of the default branch, a sample of each config file's versions, and the package lookups it can finish within about a minute (the report says when it is partial; skipped files can only hide findings). The evaluation ran the full check.
 
 ## Disclosure
 

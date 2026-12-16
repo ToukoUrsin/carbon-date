@@ -16,13 +16,14 @@ export async function getJSON<T>(url: string, init?: RequestInit): Promise<T> {
   return j as T
 }
 
-export function parseRepo(raw: string): { repo?: string; error?: string } {
+export function parseRepo(raw: string): { repo?: string; user?: string; error?: string } {
   const s = raw.trim().replace(/^[<"']+|[>"']+$/g, '')
   const low = s.toLowerCase()
   if (!s) return { error: 'Paste a public GitHub repository, like github.com/owner/name.' }
   if (low.includes('gist.github.com')) return { error: 'Gists cannot be checked. Paste a repository, like github.com/owner/name.' }
   if (/(gitlab\.com|bitbucket\.org|codeberg\.org)/.test(low)) return { error: 'Only GitHub repositories can be checked for now. Paste one like github.com/owner/name.' }
-  if (/^(?:https?:\/\/)?(?:www\.)?github\.com\/[A-Za-z0-9-]+\/?(?:[#?].*)?$/i.test(s)) return { error: 'That is a GitHub profile. Open one of their repositories and paste its address, like github.com/owner/name.' }
+  const pm = s.match(/^(?:https?:\/\/)?(?:www\.)?github\.com\/([A-Za-z0-9-]+)\/?(?:[#?].*)?$/i) || s.match(/^@?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))$/)
+  if (pm) return { user: pm[1] }
   const m = s.match(/^(?:(?:https?|git|ssh):\/\/)?(?:git@)?(?:www\.)?(?:github\.com[/:])?([A-Za-z0-9][A-Za-z0-9-]{0,38})\/([A-Za-z0-9._-]{1,100}?)(?:\.git)?(?:\/.*)?\/?(?:[#?].*)?$/i)
   const looks = /^(?:https?:\/\/)?(?:www\.)?github\.com\//i.test(s) || low.startsWith('git@github.com:') || /^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+\/?$/.test(s)
   if (m && looks) return { repo: m[1] + '/' + m[2] }
