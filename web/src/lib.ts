@@ -37,5 +37,5 @@ export function allowed(c: Commit) { return c.k === 'impossible' && c.f ? c.f : 
 export function movedKind(c: Commit): 'red' | 'late' | null { return c.k === 'impossible' ? 'red' : (c.c - c.a > 86400 ? 'late' : null) }
 
 export function sourceName(kd?: string) {
-  return kd === 'npm' ? 'npm registry' : kd === 'pypi' ? 'PyPI' : kd === 'crates' ? 'crates.io' : kd === 'go' ? 'Go module proxy' : kd === 'toolchain' ? 'release history' : 'source'
+  return kd === 'npm' ? 'npm registry' : kd === 'pypi' ? 'PyPI' : kd === 'crates' ? 'crates.io' : kd === 'go' ? 'Go module proxy' : kd === 'toolchain' ? 'release history' : kd === 'licence' ? 'the file itself' : 'source'
 }

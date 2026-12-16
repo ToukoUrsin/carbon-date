@@ -82,7 +82,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
       {bad.length > 0 && <section>
         <h2>The proof, commit by commit</h2>
         <div className="tbl-wrap"><table className="receipts">
-          <thead><tr><th>Commit</th><th>Date it carries</th><th>It contains</th><th>First published</th><th>Public record</th></tr></thead>
+          <thead><tr><th>Commit</th><th>Date it carries</th><th>It contains</th><th>First existed</th><th>Public record</th></tr></thead>
           <tbody>{(showAll ? bad : bad.slice(0, 12)).map(c => <Row key={c.s} c={c} repo={rep.repo} />)}</tbody>
         </table></div>
         {bad.length > 12 && !showAll && <button className="more" onClick={() => setShowAll(true)}>Show all {n(bad.length)}</button>}
@@ -115,7 +115,7 @@ function Row({ c, repo }: { c: Commit; repo: string }) {
     <td><a className="mono" href={`https://github.com/${repo}/commit/${c.s}`} rel="noopener">{c.s.slice(0, 7)}</a><div className="msg">{c.m}</div></td>
     <td className="mono">{day(c.c)}{c.a !== c.c && Math.abs(c.a - c.c) > 86400 ? <div className="msg">written {day(c.a)}</div> : null}</td>
     <td><span className="mono">{c.w}</span><div className="msg">in {c.fi}</div></td>
-    <td className="mono red-t">{day(c.f!)}<div className="msg">{gapDays} days later</div></td>
-    <td><a href={c.src} rel="noopener">{sourceName(c.kd)}</a>{c.v ? <div className="msg">file hash matches</div> : null}</td>
+    <td className="mono red-t">{c.kd === 'licence' ? <>year {(c.w || '').match(/\d{4}/)?.[0]}</> : day(c.f!)}<div className="msg">{c.kd === 'licence' ? 'named in the licence' : gapDays + ' days later'}</div></td>
+    <td><a href={c.kd === 'licence' ? `https://github.com/${repo}/blob/${c.s}/${c.fi}` : c.src} rel="noopener">{sourceName(c.kd)}</a>{c.v ? <div className="msg">file hash matches</div> : null}</td>
   </tr>
 }

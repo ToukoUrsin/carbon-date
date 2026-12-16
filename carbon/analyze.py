@@ -213,6 +213,8 @@ def relevant(p):
     b = p.rsplit('/', 1)[-1]
     if b in LOCKS or b in TOOLFILES:
         return True
+    if '/' not in p and re.match(r'(LICEN[CS]E|COPYING)(\.(md|txt))?$', b, re.I):
+        return True
     if re.match(r'requirements.*\.txt$', b):
         return True
     if b.startswith('Dockerfile') or b.endswith('.dockerfile'):
@@ -312,6 +314,17 @@ def parse(path, text):
                 mod, ver = mm.group(1), mm.group(2)
                 if mod in ('go', 'toolchain') or '+incompatible' in ver and False: pass
                 pins.append(('go', mod, ver, None))
+        elif re.match(r'(LICEN[CS]E|COPYING)(\.(md|txt))?$', b, re.I):
+            # "Copyright (c) 2019-2024 Name": a licence cannot name a year that has not started yet
+            yrs = []
+            for m in re.finditer(r'copyright\s*(?:\(c\)|©)?\s*((?:\d{4}\s*(?:[-–,]\s*)?)+)', text[:4000], re.I):
+                yrs += [int(y) for y in re.findall(r'(\d{4})', m.group(1))]
+            yrs = [y for y in yrs if 1990 <= y <= datetime.datetime.now(datetime.timezone.utc).year]
+            if yrs:
+                y = max(yrs)
+                # 31 days of slack: some people write next year's date in December
+                facts.append({'kind': 'licence', 'what': 'Copyright %d in %s' % (y, b), 'date': datetime.datetime(y, 1, 1, tzinfo=datetime.timezone.utc).timestamp() - 31 * 86400,
+                              'src': 'the %s file in this commit' % b})
         elif b == 'package.json':
             d = json.loads(text)
             if isinstance(d.get('name'), str): facts.append({'kind': 'own_name', 'eco': 'npm', 'name': d['name']})

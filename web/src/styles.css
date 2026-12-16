@@ -140,7 +140,7 @@ table.receipts{width:100%;border-collapse:collapse;font-size:15px}
   .receipts tr{padding:12px 0;border-bottom:1px solid var(--line)}
   .receipts td{border:0;padding:2px 0}
   .receipts td:nth-child(2)::before{content:'Dated ';color:var(--mute);font-family:var(--sans)}
-  .receipts td:nth-child(4)::before{content:'First published ';color:var(--mute);font-family:var(--sans)}
+  .receipts td:nth-child(4)::before{content:'First existed ';color:var(--mute);font-family:var(--sans)}
   .receipts .msg{white-space:normal}
   .hero-fig{padding:14px}
 }
