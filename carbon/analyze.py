@@ -247,7 +247,7 @@ def parse(path, text):
     pins, facts = [], []
     try:
         if b in ('package-lock.json', 'npm-shrinkwrap.json'):
-            d = json.loads(text)
+            d = _loads(text)
             if 'packages' in d:
                 for p, i in d['packages'].items():
                     if not p or 'node_modules/' not in p or i.get('link') or 'version' not in i: continue
@@ -498,21 +498,31 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         try: prefetch(repo, list(blobs.keys()))
         except Exception: pass
     if progress: progress('reading %d config files' % len(blobs))
-    texts = {}
+    parsed = {}
     if blobs:
-        # one batch read (partial clones fetch missing blobs on demand)
-        inp = '\n'.join(blobs.keys()) + '\n'
-        out = subprocess.run(['git', '-C', repo, 'cat-file', '--batch'], input=inp.encode(), capture_output=True, env={**os.environ, 'GIT_NO_LAZY_FETCH': '1'}).stdout
-        i = 0
-        while i < len(out):
-            j = out.index(b'\n', i)
-            hdr = out[i:j].decode(errors='replace').split()
+        # stream: read one file at a time and keep only its parsed pins (a lock file can be megabytes)
+        pr = subprocess.Popen(['git', '-C', repo, 'cat-file', '--batch'], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                              env={**os.environ, 'GIT_NO_LAZY_FETCH': '1'})
+        def feed():
+            try:
+                pr.stdin.write(('\n'.join(blobs.keys()) + '\n').encode()); pr.stdin.close()
+            except Exception: pass
+        threading.Thread(target=feed, daemon=True).start()
+        for _ in range(len(blobs)):
+            hdr = pr.stdout.readline().decode(errors='replace').split()
+            if not hdr: break
             if len(hdr) < 3 or hdr[1] == 'missing':
-                i = j + 1; continue
-            size = int(hdr[2]); body = out[j + 1:j + 1 + size]
-            texts[hdr[0]] = body.decode(errors='replace')
-            i = j + 1 + size + 1
-    parsed = {bl: parse(p, texts.get(bl, '')) for bl, p in blobs.items()}
+                continue
+            size = int(hdr[2]); body = pr.stdout.read(size); pr.stdout.read(1)
+            bl = hdr[0]
+            if bl in blobs:
+                pins, facts = parse(blobs[bl], body.decode(errors='replace'))
+                parsed[bl] = (list({(e, sys.intern(n), sys.intern(v), i) for (e, n, v, i) in pins}), facts)
+            body = None
+        pr.wait()
+    for bl in blobs:
+        parsed.setdefault(bl, ([], []))
+
     names = set(); npm_want = {}
     for pins, _ in parsed.values():
         for e, n, v, i in pins:

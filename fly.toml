@@ -7,7 +7,7 @@ primary_region = "arn"
   CARBON_WORKERS = "2"
   CARBON_NPM_PARALLEL = "3"
   CARBON_BUDGET = "60"
-  CARBON_MAX_BLOBS = "160"
+  CARBON_MAX_BLOBS = "120"
 
 [http_service]
   internal_port = 8080
