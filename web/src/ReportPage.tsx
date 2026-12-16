@@ -15,9 +15,15 @@ export default function ReportPage({ owner, name, candidate }: { owner: string; 
     ;(async () => {
       try { const r = await getJSON<Report>(`/api/report/${owner}/${name}`); if (!stop) setRep(r); return } catch {}
       try {
-        const { id } = await getJSON<{ id: string }>('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ repo: owner + '/' + name }) })
+        const start = () => getJSON<{ id: string }>('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ repo: owner + '/' + name }) })
+        let { id } = await start(); let restarts = 0
         while (!stop) {
-          const j = await getJSON<Job>('/api/check/' + id)
+          let j: Job
+          try { j = await getJSON<Job>('/api/check/' + id) }
+          catch (e: any) {
+            if (restarts < 2) { restarts++; setJob({ state: 'queued', progress: 'the check was interrupted, starting it again' }); ({ id } = await start()); await new Promise(r => setTimeout(r, 1500)); continue }
+            throw e
+          }
           if (stop) return
           setJob(j)
           if (j.state === 'done' && j.report) { setRep(j.report); return }
@@ -96,6 +102,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
         <div className="copy"><input readOnly value={link} aria-label="Link for the candidate" onFocus={e => e.currentTarget.select()} />
           <button onClick={() => { navigator.clipboard?.writeText(link).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1800) }) }}>{copied ? 'Copied' : 'Copy link'}</button></div>
       </section>}
+      {s.partial && <p className="small muted">This is a quick check: to answer within a minute it looked at a sample of the config file versions and the packages it could reach in time. Skipped files can only hide findings, never create one.</p>}
       <p className="small muted">Checked {n(s.commits)} commits{s.commits >= rep.max_commits ? ` (the newest ${n(rep.max_commits)})` : ''} on the default branch in {s.seconds} s. {n(s.npm_hash_verified)} npm package versions matched the registry's own file hash. <a href="/method">How this works and its measured error rates</a>.</p>
     </div>
   )

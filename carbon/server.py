@@ -13,13 +13,21 @@ os.makedirs(CACHE, exist_ok=True); os.makedirs(REPOS, exist_ok=True)
 MAX_COMMITS = int(os.environ.get('CARBON_MAX_COMMITS', '1500'))
 JOBS = {}
 Q = queue.Queue()
-RE_REPO = re.compile(r'^(?:https?://)?(?:www\.)?(?:github\.com/)?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100}?)(?:\.git)?/?(?:[#?].*)?$')
+RE_REPO = re.compile(r'^(?:(?:https?|git|ssh)://)?(?:git@)?(?:www\.)?(?:github\.com[/:])?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100}?)(?:\.git)?(?:/.*)?/?(?:[#?].*)?$', re.I)
 
 def norm(s):
-    s = (s or '').strip()
-    m = RE_REPO.match(s)
-    if not m: return None
-    return m.group(1), m.group(2)
+    s = (s or '').strip().strip('<>"\'')
+    low = s.lower()
+    if 'gist.github.com' in low: return 'gist'
+    if re.search(r'(gitlab\.com|bitbucket\.org|codeberg\.org)', low): return 'otherhost'
+    if re.match(r'^(?:https?://)?(?:www\.)?github\.com/[A-Za-z0-9-]+/?(?:[#?].*)?$', s, re.I): return 'profile'
+    if re.match(r'^(?:https?://)?(?:www\.)?github\.com/', s, re.I) or s.lower().startswith('git@github.com:') or re.match(r'^[A-Za-z0-9-]+/[A-Za-z0-9._-]+/?$', s):
+        m = RE_REPO.match(re.sub(r'^(https?://)(www\.)?github\.com', lambda m: 'https://github.com', s, flags=re.I))
+        if m and m.group(2).lower() not in ('settings', 'orgs'): return m.group(1), m.group(2)
+    return None
+MSG = {'gist': 'Gists cannot be checked. Paste a repository, like github.com/owner/name.',
+       'otherhost': 'Only GitHub repositories can be checked for now. Paste one like github.com/owner/name.',
+       'profile': 'That is a GitHub profile. Open one of their repositories and paste its address, like github.com/owner/name.'}
 
 def key(o, n): return ('%s__%s' % (o, n)).lower()
 
@@ -56,17 +64,17 @@ def run(job):
         d = os.path.join(REPOS, key(owner, name))
         shutil.rmtree(d, ignore_errors=True)
         prog('copying the history (not the files)')
-        cl = subprocess.run(['git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '--single-branch', 'https://github.com/%s/%s' % (owner, name), d],
-                            capture_output=True, text=True, timeout=180, env=env)
+        cl = subprocess.run(['git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '--single-branch', '--depth', str(MAX_COMMITS), 'https://github.com/%s/%s' % (owner, name), d],
+                            capture_output=True, text=True, timeout=150, env=env)
         if cl.returncode != 0:
-            raise ValueError('GitHub did not let us copy this repository (it may be very large or private).')
+            raise ValueError('We could not copy this repository from GitHub. Try again in a minute.')
         prog('dating the commits')
-        rep = analyze.analyze(d, MAX_COMMITS, progress=prog, ref='HEAD')
+        rep = analyze.analyze(d, MAX_COMMITS, progress=prog, ref='HEAD', budget=int(os.environ.get('CARBON_BUDGET', '90')), max_blobs=int(os.environ.get('CARBON_MAX_BLOBS', '160')))
         out = compact(owner, name, head, rep)
         json.dump(out, open(cp, 'w'))
         job.update(state='done', report=out)
     except subprocess.TimeoutExpired:
-        job.update(state='error', error='This repository took too long to copy. Very large repositories are not supported in the demo.')
+        job.update(state='error', error='This repository is too large to copy in time for the demo. Try one of the candidate\'s own, smaller repositories.')
     except ValueError as e:
         job.update(state='error', error=str(e))
     except Exception as e:
@@ -81,7 +89,8 @@ def worker():
         job['state'] = 'running'
         run(job)
 
-threading.Thread(target=worker, daemon=True).start()
+for _ in range(int(os.environ.get('CARBON_WORKERS', '2'))):
+    threading.Thread(target=worker, daemon=True).start()
 
 def stored(owner, name):
     for base in (SEED, CACHE):
@@ -132,6 +141,7 @@ class H(http.server.BaseHTTPRequestHandler):
         try: body = json.loads(self.rfile.read(n) or b'{}')
         except Exception: return self.send(400, {'error': 'Send JSON like {"repo": "owner/name"}.'})
         r = norm(body.get('repo'))
+        if isinstance(r, str): return self.send(400, {'error': MSG[r]})
         if not r: return self.send(400, {'error': 'Paste a GitHub repository, like github.com/owner/name.'})
         owner, name = r
         for j in JOBS.values():

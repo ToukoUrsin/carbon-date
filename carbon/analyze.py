@@ -56,22 +56,34 @@ def http_json(url, headers=None):
     return None
 
 # ---------- registries: name -> {version: [publish_ts, sha512_integrity, sha1hex]} ----------
-def npm(name):
+_npm_sem = threading.Semaphore(int(os.environ.get('CARBON_NPM_PARALLEL', '24')))
+def npm(name, want=None):
+    """version -> [publish_ts, sha512 integrity, sha1]. With want (a set of versions), only those are kept in memory."""
     k = 'npm:' + name
-    if k in CACHE: return CACHE[k]
-    d = http_json('https://registry.npmjs.org/' + name.replace('/', '%2f'))
-    out = {}
+    if k in CACHE:
+        c = CACHE[k]
+        if want is None or all(v in c or ('-' + v) in c for v in want): return c
+    if DEADLINE and time.time() > DEADLINE: return CACHE.get(k, {})
+    with _npm_sem:
+        d = http_json('https://registry.npmjs.org/' + name.replace('/', '%2f'))
+    out = dict(CACHE.get(k, {}))
     if d and 'time' in d:
-        for v, info in (d.get('versions') or {}).items():
-            if v in d['time']:
-                dist = info.get('dist', {})
-                out[v] = [ts(d['time'][v]), dist.get('integrity'), dist.get('shasum')]
+        times = d['time']; vers = d.get('versions') or {}
+        for v in (want if want is not None else vers.keys()):
+            if v in vers and v in times:
+                dist = vers[v].get('dist', {})
+                out[v] = [ts(times[v]), dist.get('integrity'), dist.get('shasum')]
+            elif want is not None:
+                out['-' + v] = None
+    d = None
     with _lock: CACHE[k] = out
     return out
+DEADLINE = None
 
 def pypi(name):
     k = 'pypi:' + name.lower().replace('_', '-')
     if k in CACHE: return CACHE[k]
+    if DEADLINE and time.time() > DEADLINE: return {}
     d = http_json('https://pypi.org/pypi/%s/json' % name)
     out = {}
     if d:
@@ -93,6 +105,7 @@ _crates_lock = threading.Lock()
 def crates(name):
     k = 'crates:' + name
     if k in CACHE: return CACHE[k]
+    if DEADLINE and time.time() > DEADLINE: return {}
     with _crates_lock:   # crates.io asks for at most 1 request per second
         time.sleep(1.0)
         d = http_json('https://crates.io/api/v1/crates/%s/versions' % name)
@@ -106,6 +119,7 @@ def crates(name):
 def gomod(mod, ver):
     k = 'go:%s@%s' % (mod, ver)
     if k in CACHE: return CACHE[k]
+    if DEADLINE and time.time() > DEADLINE: return None
     esc = re.sub(r'[A-Z]', lambda m: '!' + m.group(0).lower(), mod)
     d = http_json('https://proxy.golang.org/%s/@v/%s.info' % (esc, ver))
     out = ts(d['Time']) if d and d.get('Time') else None
@@ -114,6 +128,8 @@ def gomod(mod, ver):
 
 def save_cache():
     with _lock:
+        if len(CACHE) > 40000:
+            CACHE.clear()
         tmp = CACHE_PATH + '.tmp'
         json.dump(CACHE, open(tmp, 'w'))
         os.replace(tmp, CACHE_PATH)
@@ -298,7 +314,7 @@ def git(repo, *a):
 
 def pin_fact(e, n, v, integ):
     if e == 'npm':
-        rec = npm(n).get(v)
+        rec = CACHE.get('npm:' + n, {}).get(v)
         if not rec: return None, 'unknown'
         m = same_tarball(integ, rec[1], rec[2])
         if m is False: return None, 'mismatch'
@@ -327,8 +343,18 @@ def pin_fact(e, n, v, integ):
         return {'kind': 'go', 'what': '%s %s' % (n, v), 'date': t, 'src': 'https://proxy.golang.org/%s/@v/%s.info' % (n, v)}, 'ok'
     return None, 'unknown'
 
-def analyze(repo, max_commits=4000, progress=None, ref=None):
+def prefetch(repo, oids):
+    """Partial clones fetch missing blobs one at a time; ask for them in a few batched fetches instead."""
+    missing = subprocess.run(['git', '-C', repo, 'cat-file', '--batch-check'], input=('\n'.join(oids) + '\n').encode(), capture_output=True).stdout.decode()
+    need = [l.split()[0] for l in missing.split('\n') if l.endswith(' missing')]
+    for i in range(0, len(need), 250):
+        subprocess.run(['git', '-C', repo, '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head',
+                        '--filter=blob:none', 'origin', *need[i:i + 250]], capture_output=True, timeout=180)
+
+def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_blobs=None):
+    global DEADLINE
     t0 = time.time()
+    DEADLINE = (t0 + budget) if budget else None
     scope = [ref] if ref else ['--all']
     raw = git(repo, 'log', *scope, '--date-order', '--format=%H\x1f%P\x1f%at\x1f%ct\x1f%s', '-n', str(max_commits))
     commits = []
@@ -350,6 +376,27 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
     blobs = {}
     for fs in trees.values():
         for p, bl in fs.items(): blobs.setdefault(bl, p)
+    sampled = False
+    if max_blobs and len(blobs) > max_blobs:
+        # keep an even spread of versions per file (dates come only from files a commit really contains, so fewer files
+        # can only mean fewer findings, never a wrong one)
+        by_path = {}
+        for c in reversed(commits):
+            for p, bl in trees[c['sha']].items():
+                lst = by_path.setdefault(p, [])
+                if bl not in lst: lst.append(bl)
+        per = max(2, max_blobs // max(1, len(by_path)))
+        keep = set()
+        for p, lst in by_path.items():
+            if len(lst) <= per: keep.update(lst)
+            else: keep.update(lst[int(i * (len(lst) - 1) / (per - 1))] for i in range(per))
+        blobs = {b: p for b, p in blobs.items() if b in keep}
+        trees = {h: {p: b for p, b in fs.items() if b in keep} for h, fs in trees.items()}
+        sampled = True
+    if blobs:
+        if progress: progress('copying %d config files' % len(blobs))
+        try: prefetch(repo, list(blobs.keys()))
+        except Exception: pass
     if progress: progress('reading %d config files' % len(blobs))
     texts = {}
     if blobs:
@@ -366,13 +413,14 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
             texts[hdr[0]] = body.decode(errors='replace')
             i = j + 1 + size + 1
     parsed = {bl: parse(p, texts.get(bl, '')) for bl, p in blobs.items()}
-    names = set()
+    names = set(); npm_want = {}
     for pins, _ in parsed.values():
         for e, n, v, i in pins:
             names.add((e, n) if e != 'go' else (e, n, v))
+            if e == 'npm': npm_want.setdefault(n, set()).add(v)
     if progress: progress('looking up %d packages' % len(names))
     def fetch(x):
-        if x[0] == 'npm': npm(x[1])
+        if x[0] == 'npm': npm(x[1], npm_want.get(x[1]))
         elif x[0] == 'pypi': pypi(x[1])
         elif x[0] == 'crates': crates(x[1])
         elif x[0] == 'go': gomod(x[1], x[2])
@@ -496,7 +544,9 @@ def analyze(repo, max_commits=4000, progress=None, ref=None):
         'first_author_date': iso(min(c['at'] for c in commits)) if commits else None,
         'last_author_date': iso(max(c['at'] for c in commits)) if commits else None,
         'seconds': round(time.time() - t0, 1), **stats,
+        'partial': bool(DEADLINE and time.time() > DEADLINE) or sampled,
     }
+    DEADLINE = None
     if summary['impossible']:
         level = 'red'
     elif sitting or shift or tool or machine:

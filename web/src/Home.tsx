@@ -17,8 +17,8 @@ export default function Home() {
   const submit = (e: React.FormEvent) => {
     e.preventDefault()
     const r = parseRepo(v)
-    if (!r) { setErr('Paste a public GitHub repository, like github.com/owner/name.'); return }
-    go('/r/' + r)
+    if (!r.repo) { setErr(r.error || 'Paste a public GitHub repository, like github.com/owner/name.'); return }
+    go('/r/' + r.repo)
   }
   const bad = feat?.commits.filter(c => c.k === 'impossible') || []
   const amber = feat?.summary.level === 'amber'
@@ -38,7 +38,7 @@ export default function Home() {
             <button type="submit">Check dates</button>
           </form>
           {err && <p className="form-err" id="repo-err" role="alert">{err}</p>}
-          <p className="hint">Tip: on any repository page, change <span className="mono">github.com</span> in the address to <span className="mono">{location.host || 'this site'}/github.com</span>.</p>
+          <p className="hint">Tip: on any repository page, put <span className="mono">{location.host}/</span> in front of <span className="mono">github.com</span> in the address bar.</p>
           {ex.length > 0 && <div className="examples" aria-label="Examples">
             {ex.map(e => <button key={e.repo} type="button" className="ex" onClick={() => go('/r/' + e.repo)}>
               <span className="ex-title">{e.title}</span><span className="ex-note">{e.note}</span></button>)}
