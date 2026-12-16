@@ -1,0 +1,1182 @@
+{
+ "cases": [
+  {
+   "id": "S01",
+   "bundle": "bundles/S01.bundle",
+   "sha": "43d696a4405a19a511474e170526229a12735f20",
+   "bundle_bytes": 145499,
+   "bundle_sha256": "ac3672d1a04471c3304bf22dbc9d4a1dffacf61f0870877434c2c69baf84f5c0",
+   "build_start": 1797404001,
+   "built_at": 1797404005,
+   "stats": {
+    "n_commits": 215,
+    "earliest_author": "2013-07-23T01:46:42Z",
+    "earliest_committer": "2013-07-23T01:46:42Z",
+    "latest_author": "2026-05-18T00:52:27Z",
+    "latest_committer": "2026-05-18T00:52:27Z",
+    "n_author_before_build": 215,
+    "n_committer_before_build": 215,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 4894.2,
+    "head": "43d696a4405a19a511474e170526229a12735f20"
+   },
+   "kind": "constructed-shift",
+   "source": "godotenv",
+   "shift_days": 7,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "git filter-branch --env-filter: whole real history moved back 7 days (author and committer dates); identities kept"
+  },
+  {
+   "id": "S02",
+   "bundle": "bundles/S02.bundle",
+   "sha": "27e3d2073e94db3b92b11adc0463dcc14ab61d51",
+   "bundle_bytes": 177676,
+   "bundle_sha256": "ea8562937f96266344f8440e136db31c59b9a42c82158be636abe77baaddbc2c",
+   "build_start": 1797404001,
+   "built_at": 1797404007,
+   "stats": {
+    "n_commits": 166,
+    "earliest_author": "2011-07-09T18:45:10Z",
+    "earliest_committer": "2011-08-08T18:45:10Z",
+    "latest_author": "2024-10-15T17:04:50Z",
+    "latest_committer": "2024-11-14T17:04:50Z",
+    "n_author_before_build": 166,
+    "n_committer_before_build": 166,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5638.5,
+    "head": "27e3d2073e94db3b92b11adc0463dcc14ab61d51"
+   },
+   "kind": "constructed-shift",
+   "source": "uuid",
+   "shift_days": 30,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "git filter-branch --env-filter: author dates moved back 30 days, committer dates kept as they were"
+  },
+  {
+   "id": "S03",
+   "bundle": "bundles/S03.bundle",
+   "sha": "acc61e8820acb254386370c93d1ecf041b164a2c",
+   "bundle_bytes": 1229156,
+   "bundle_sha256": "60b0896e7f8f8e3a69a433bae4840fd12edfb5c422824437f1fde3890ccf5d04",
+   "build_start": 1797404001,
+   "built_at": 1797404008,
+   "stats": {
+    "n_commits": 172,
+    "earliest_author": "2012-07-18T17:56:54Z",
+    "earliest_committer": "2012-07-18T17:56:54Z",
+    "latest_author": "2026-06-17T11:24:18Z",
+    "latest_committer": "2026-06-17T11:24:18Z",
+    "n_author_before_build": 172,
+    "n_committer_before_build": 172,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5263.5,
+    "head": "acc61e8820acb254386370c93d1ecf041b164a2c"
+   },
+   "kind": "constructed-shift",
+   "source": "parson",
+   "shift_days": 90,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "git fast-export | date rewrite | git fast-import into a new repo: every author and committer date moved back 90 days"
+  },
+  {
+   "id": "S04",
+   "bundle": "bundles/S04.bundle",
+   "sha": "05c674b99fff916244daa4e27147e9da0ec6756c",
+   "bundle_bytes": 177373,
+   "bundle_sha256": "024f59de08f6316d8c4480adf3dc5902f46265431b1d5a2f1698692c71edbbf1",
+   "build_start": 1797404001,
+   "built_at": 1797404009,
+   "stats": {
+    "n_commits": 179,
+    "earliest_author": "2008-07-10T09:48:46Z",
+    "earliest_committer": "2008-07-10T09:48:46Z",
+    "latest_author": "2025-12-11T19:11:15Z",
+    "latest_committer": "2025-12-11T19:11:41Z",
+    "n_author_before_build": 179,
+    "n_committer_before_build": 179,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 6732.9,
+    "head": "05c674b99fff916244daa4e27147e9da0ec6756c"
+   },
+   "kind": "constructed-shift",
+   "source": "inih",
+   "shift_days": 365,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "git filter-repo --commit-callback: author and committer dates moved back 365 days"
+  },
+  {
+   "id": "S05",
+   "bundle": "bundles/S05.bundle",
+   "sha": "e1acb0f6f6a07b6160b9f9811fccf3e4a5e7258a",
+   "bundle_bytes": 796568,
+   "bundle_sha256": "46452d8fcc8a7f5478945021942315cbd52335fe565e58a869bc9c8dd01bd936",
+   "build_start": 1797404001,
+   "built_at": 1797404009,
+   "stats": {
+    "n_commits": 825,
+    "earliest_author": "2013-01-15T08:31:55Z",
+    "earliest_committer": "2015-01-15T08:32:45Z",
+    "latest_author": "2024-10-17T23:10:52Z",
+    "latest_committer": "2026-10-17T23:10:52Z",
+    "n_author_before_build": 825,
+    "n_committer_before_build": 825,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5082.9,
+    "head": "e1acb0f6f6a07b6160b9f9811fccf3e4a5e7258a"
+   },
+   "kind": "constructed-shift",
+   "source": "bitflags",
+   "shift_days": 730,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "git filter-repo --commit-callback: only author dates moved back 730 days; committer dates untouched"
+  },
+  {
+   "id": "S06",
+   "bundle": "bundles/S06.bundle",
+   "sha": "1efd0bd41057232712bcc0d394c0ba223a31be16",
+   "bundle_bytes": 906173,
+   "bundle_sha256": "56e45c92850e46dcd7f8d1da0fedb85979431a6a1f0c74e95f598f1b5b7972ba",
+   "build_start": 1797404001,
+   "built_at": 1797404010,
+   "stats": {
+    "n_commits": 1133,
+    "earliest_author": "2010-10-07T23:49:53Z",
+    "earliest_committer": "2010-10-07T23:49:53Z",
+    "latest_author": "2025-12-13T20:21:32Z",
+    "latest_committer": "2025-12-13T20:21:32Z",
+    "n_author_before_build": 1133,
+    "n_committer_before_build": 1133,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5913.3,
+    "head": "1efd0bd41057232712bcc0d394c0ba223a31be16"
+   },
+   "kind": "constructed-shift",
+   "source": "humanize",
+   "shift_days": 365,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "git filter-repo: both dates moved back 365 days and every author/committer replaced by one persona (history stolen and aged)"
+  },
+  {
+   "id": "S07",
+   "bundle": "bundles/S07.bundle",
+   "sha": "192027fa7c16f757a8207613675fd50a68e97da8",
+   "bundle_bytes": 365583,
+   "bundle_sha256": "7454e10bd0d9131983692473bb5d32b0ad3c095acf2fdbd480d3ff720206dbb1",
+   "build_start": 1797404001,
+   "built_at": 1797404011,
+   "stats": {
+    "n_commits": 314,
+    "earliest_author": "1979-06-19T11:47:17Z",
+    "earliest_committer": "1979-06-19T11:47:17Z",
+    "latest_author": "2025-06-14T20:37:05Z",
+    "latest_committer": "2025-06-14T20:37:05Z",
+    "n_author_before_build": 314,
+    "n_committer_before_build": 314,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 17346.8,
+    "head": "192027fa7c16f757a8207613675fd50a68e97da8"
+   },
+   "kind": "constructed-shift",
+   "source": "blinker",
+   "shift_days": 11198,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "timeline stretch x3 anchored at the newest commit (git filter-repo): each commit's age multiplied by 3, author and committer; newest commit keeps its true date"
+  },
+  {
+   "id": "S08",
+   "bundle": "bundles/S08.bundle",
+   "sha": "4170b1021db354ed2121dab0a094dbb8f0489725",
+   "bundle_bytes": 124352,
+   "bundle_sha256": "7d81adb8cb9f110548fb11154cc5d42a1afe5ccadd7f748ff99712e5437ed1dd",
+   "build_start": 1797404001,
+   "built_at": 1797404011,
+   "stats": {
+    "n_commits": 161,
+    "earliest_author": "2005-09-27T09:01:16Z",
+    "earliest_committer": "2015-12-27T12:05:38Z",
+    "latest_author": "2026-03-27T15:10:00Z",
+    "latest_committer": "2026-03-27T15:10:00Z",
+    "n_author_before_build": 161,
+    "n_committer_before_build": 161,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 7749.9,
+    "head": "4170b1021db354ed2121dab0a094dbb8f0489725"
+   },
+   "kind": "constructed-shift",
+   "source": "errors",
+   "shift_days": 3743,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "timeline stretch x2 anchored at the newest commit (git filter-repo), author dates only; committer dates untouched"
+  },
+  {
+   "id": "S09",
+   "bundle": "bundles/S09.bundle",
+   "sha": "07d882874ef9d9be2c93a5f33321b4e9966f3bcd",
+   "bundle_bytes": 37564,
+   "bundle_sha256": "12618863b28e00f5f49876bd36b009c2b0f6e7a48bc7b6afa8ef8f539df1887e",
+   "build_start": 1797404001,
+   "built_at": 1797404012,
+   "stats": {
+    "n_commits": 58,
+    "earliest_author": "2016-03-07T20:43:39Z",
+    "earliest_committer": "2016-03-07T20:43:39Z",
+    "latest_author": "2021-11-07T21:59:58Z",
+    "latest_committer": "2021-11-07T21:59:58Z",
+    "n_author_before_build": 58,
+    "n_committer_before_build": 58,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 3935.4,
+    "head": "07d882874ef9d9be2c93a5f33321b4e9966f3bcd"
+   },
+   "kind": "constructed-shift",
+   "source": "dequal",
+   "shift_days": 1095,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "git filter-branch: whole history moved back 1095 days, all timezones set to +0100, every identity replaced by one persona"
+  },
+  {
+   "id": "S10",
+   "bundle": "bundles/S10.bundle",
+   "sha": "ccfb28824bbe4576c12ed6e2371d33bf676d552b",
+   "bundle_bytes": 93600,
+   "bundle_sha256": "ca0f363f3cdcddfde3b2739ac500f21550de5504cda6bde57a0ecdcf95731ec6",
+   "build_start": 1797404001,
+   "built_at": 1797404013,
+   "stats": {
+    "n_commits": 70,
+    "earliest_author": "2012-07-24T00:18:04Z",
+    "earliest_committer": "2012-07-24T01:03:06Z",
+    "latest_author": "2024-11-29T21:07:26Z",
+    "latest_committer": "2024-11-29T21:07:26Z",
+    "n_author_before_build": 70,
+    "n_committer_before_build": 70,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5258.3,
+    "head": "ccfb28824bbe4576c12ed6e2371d33bf676d552b"
+   },
+   "kind": "constructed-shift",
+   "source": "groupcache",
+   "shift_days": 365,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "partial shift (git filter-repo): the older ~80% of commits moved back 365 days (both dates); the newest ~20% keep their true dates, leaving a one-year gap"
+  },
+  {
+   "id": "B01",
+   "bundle": "bundles/B01.bundle",
+   "sha": "b931df0a4122692603517cc98f75fa0ba3ccf11f",
+   "bundle_bytes": 20820,
+   "bundle_sha256": "9c7d956a0fcffa9b1d2e2052211ab0b104e09dc808895350b563e57af6cf431d",
+   "build_start": 1797404001,
+   "built_at": 1797404014,
+   "stats": {
+    "n_commits": 34,
+    "earliest_author": "2021-02-04T10:25:18Z",
+    "earliest_committer": "2021-02-04T10:25:18Z",
+    "latest_author": "2023-10-05T12:16:29Z",
+    "latest_committer": "2023-10-05T12:16:29Z",
+    "n_author_before_build": 34,
+    "n_committer_before_build": 34,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 2140.9,
+    "head": "b931df0a4122692603517cc98f75fa0ba3ccf11f"
+   },
+   "kind": "constructed-rebase",
+   "source": "escape-string-regexp",
+   "shift_days": 2141,
+   "dates_faked": "both",
+   "seed": 201,
+   "method": "git rebase --root --exec \"git commit --amend --reset-author --date=D\" with GIT_COMMITTER_DATE=D: real commits re-authored by a persona and spread over 2021-02..2023-11 work hours (both dates)"
+  },
+  {
+   "id": "B02",
+   "bundle": "bundles/B02.bundle",
+   "sha": "a6a790e2a90ddc73c8f157189e27f8aa291b211f",
+   "bundle_bytes": 62936,
+   "bundle_sha256": "6b644eb6a25317367156602ad537b53e5f33b06076bf463a8d7dbea3c3b91af3",
+   "build_start": 1797404001,
+   "built_at": 1797404015,
+   "stats": {
+    "n_commits": 84,
+    "earliest_author": "2019-06-24T18:29:47Z",
+    "earliest_committer": "2026-12-16T06:53:34Z",
+    "latest_author": "2022-03-19T18:45:04Z",
+    "latest_committer": "2026-12-16T06:53:35Z",
+    "n_author_before_build": 84,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 2731.5,
+    "head": "a6a790e2a90ddc73c8f157189e27f8aa291b211f"
+   },
+   "kind": "constructed-rebase",
+   "source": "p-limit",
+   "shift_days": 2732,
+   "dates_faked": "author-only",
+   "seed": 202,
+   "method": "git rebase --root --exec \"git commit --amend --reset-author --date=D\": persona takes over the real commits, author dates spread over 2019-06..2022-06 evenings; committer dates = rewrite time"
+  },
+  {
+   "id": "A01",
+   "bundle": "bundles/A01.bundle",
+   "sha": "d68ea3a9f9343d9815fdd134496e8ddaa70729b1",
+   "bundle_bytes": 323440,
+   "bundle_sha256": "fc5ef3f646d3694934e1b9387b8d5ad7b009a46c47185abc32287c81ccafd7fb",
+   "build_start": 1797404001,
+   "built_at": 1797404019,
+   "stats": {
+    "n_commits": 200,
+    "earliest_author": "2012-04-17T20:30:37Z",
+    "earliest_committer": "2012-04-17T20:30:37Z",
+    "latest_author": "2024-05-13T18:21:46Z",
+    "latest_committer": "2024-05-13T18:21:46Z",
+    "n_author_before_build": 200,
+    "n_committer_before_build": 200,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5355.4,
+    "head": "d68ea3a9f9343d9815fdd134496e8ddaa70729b1"
+   },
+   "kind": "constructed-am-replay",
+   "source": "colorama",
+   "shift_days": 730,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "first-parent history exported as mbox patches with From: set to a persona and Date: moved back 730 days, applied with git am --committer-date-is-author-date into a fresh repo"
+  },
+  {
+   "id": "A02",
+   "bundle": "bundles/A02.bundle",
+   "sha": "77d17131ea5ecb869fbfe6c714e343a5a0b84467",
+   "bundle_bytes": 68648,
+   "bundle_sha256": "4f3a58f3a3057083cb7e994ae088a47a41b9d8e6183eceb30c3b54bd85e5d746",
+   "build_start": 1797404001,
+   "built_at": 1797404021,
+   "stats": {
+    "n_commits": 107,
+    "earliest_author": "2013-06-25T02:37:26Z",
+    "earliest_committer": "2026-12-16T06:53:40Z",
+    "latest_author": "2025-10-13T07:43:23Z",
+    "latest_committer": "2026-12-16T06:53:41Z",
+    "n_author_before_build": 107,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 4922.2,
+    "head": "77d17131ea5ecb869fbfe6c714e343a5a0b84467"
+   },
+   "kind": "constructed-am-replay",
+   "source": "go-colorable",
+   "shift_days": 400,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "first-parent history as mbox patches (persona as From:, Date: moved back 400 days) applied with plain git am: author dates old, committer dates = replay time"
+  },
+  {
+   "id": "A03",
+   "bundle": "bundles/A03.bundle",
+   "sha": "4f450cf2cecb5e2ae081dfa7fe047b0c2f356437",
+   "bundle_bytes": 662960,
+   "bundle_sha256": "f0933681c3b7590faa6a714b72b25dfb1d8684d19cccb49e64b32ba09b9bcce3",
+   "build_start": 1797404001,
+   "built_at": 1797404034,
+   "stats": {
+    "n_commits": 746,
+    "earliest_author": "2010-12-26T20:28:20Z",
+    "earliest_committer": "2010-12-26T20:28:20Z",
+    "latest_author": "2026-09-27T13:29:03Z",
+    "latest_committer": "2026-09-27T13:29:03Z",
+    "n_author_before_build": 746,
+    "n_committer_before_build": 746,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5833.4,
+    "head": "4f450cf2cecb5e2ae081dfa7fe047b0c2f356437"
+   },
+   "kind": "constructed-am-replay",
+   "source": "pyjwt",
+   "shift_days": 60,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "first-parent history as mbox patches keeping the real authors, Date: moved back 60 days, git am --committer-date-is-author-date; committer = persona"
+  },
+  {
+   "id": "T01",
+   "bundle": "bundles/T01.bundle",
+   "sha": "84538d3a746c4bc71cd4f6fcf10213f9f7d093f4",
+   "bundle_bytes": 127700,
+   "bundle_sha256": "8fa77399f4c40a713f80b968e8c769f0c31f19d367bdb4db75d99900d95075ac",
+   "build_start": 1797404001,
+   "built_at": 1797404035,
+   "stats": {
+    "n_commits": 25,
+    "earliest_author": "2020-02-10T10:20:41Z",
+    "earliest_committer": "2020-02-10T10:20:41Z",
+    "latest_author": "2020-12-11T15:49:30Z",
+    "latest_committer": "2020-12-11T15:49:30Z",
+    "n_author_before_build": 25,
+    "n_committer_before_build": 25,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 2500.9,
+    "head": "84538d3a746c4bc71cd4f6fcf10213f9f7d093f4"
+   },
+   "kind": "constructed-recommit",
+   "source": "javawriter",
+   "shift_days": 2501,
+   "dates_faked": "both",
+   "seed": 401,
+   "method": "current files of the real project re-committed as 25 commits growing file by file, each made under libfaketime with the system clock set to a 2020 work-hour time (no date variables)"
+  },
+  {
+   "id": "T02",
+   "bundle": "bundles/T02.bundle",
+   "sha": "1200748d8fb9cad1ddecae0ebe41691df5496a46",
+   "bundle_bytes": 831571,
+   "bundle_sha256": "7c3c1e16d2d65591c36af673a0de52fbff0cc10c4dd59830ae4e89a87445a88b",
+   "build_start": 1797404001,
+   "built_at": 1797404038,
+   "stats": {
+    "n_commits": 204,
+    "earliest_author": "2012-10-12T14:24:28Z",
+    "earliest_committer": "2012-10-12T14:24:28Z",
+    "latest_author": "2024-07-21T18:40:11Z",
+    "latest_committer": "2024-07-21T18:40:11Z",
+    "n_author_before_build": 204,
+    "n_committer_before_build": 204,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5177.7,
+    "head": "1200748d8fb9cad1ddecae0ebe41691df5496a46"
+   },
+   "kind": "constructed-recommit",
+   "source": "meow",
+   "shift_days": 730,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "each first-parent snapshot of the real project re-committed by a persona under libfaketime, clock = original author time minus 730 days"
+  },
+  {
+   "id": "T03",
+   "bundle": "bundles/T03.bundle",
+   "sha": "d3d94cc45adee907d989ad3ae3bfa6ea9ac91aff",
+   "bundle_bytes": 294154,
+   "bundle_sha256": "4d05df52d88780442849b1c34f22490bf9ab38c377bfb78d09216084b3bd4a93",
+   "build_start": 1797404001,
+   "built_at": 1797404040,
+   "stats": {
+    "n_commits": 132,
+    "earliest_author": "2016-05-27T06:47:59Z",
+    "earliest_committer": "2016-05-27T06:47:59Z",
+    "latest_author": "2026-09-16T00:00:32Z",
+    "latest_committer": "2026-09-16T00:00:32Z",
+    "n_author_before_build": 132,
+    "n_committer_before_build": 132,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 3855.0,
+    "head": "d3d94cc45adee907d989ad3ae3bfa6ea9ac91aff"
+   },
+   "kind": "constructed-recommit",
+   "source": "match-sorter",
+   "shift_days": 90,
+   "dates_faked": "both",
+   "seed": null,
+   "method": "first-parent snapshots re-committed by a persona under libfaketime, clock = original time minus 90 days (small backdate)"
+  },
+  {
+   "id": "T04",
+   "bundle": "bundles/T04.bundle",
+   "sha": "7110192f4a9ddd941cfcc879dc252b753e5f6777",
+   "bundle_bytes": 157743,
+   "bundle_sha256": "20e147587ed3efd1d7e43cb7c0d3e02d7dced46a9baa598ac2d7f10091884c23",
+   "build_start": 1797404001,
+   "built_at": 1797404043,
+   "stats": {
+    "n_commits": 15,
+    "earliest_author": "2016-03-10T13:19:19Z",
+    "earliest_committer": "2016-03-10T13:19:19Z",
+    "latest_author": "2016-11-03T16:44:49Z",
+    "latest_committer": "2016-11-03T16:44:49Z",
+    "n_author_before_build": 15,
+    "n_committer_before_build": 15,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 3932.7,
+    "head": "7110192f4a9ddd941cfcc879dc252b753e5f6777"
+   },
+   "kind": "constructed-recommit",
+   "source": "tomli",
+   "shift_days": 3933,
+   "dates_faked": "both",
+   "seed": 404,
+   "method": "anachronism: current files of a 2021+ project (TOML 1.0 parser, pyproject/modern tooling) re-committed as 15 commits under libfaketime in 2016, both dates"
+  },
+  {
+   "id": "M01",
+   "bundle": "bundles/M01.bundle",
+   "sha": "57002e1a266ba865405cf2eeb2e38d1ae5fe1eb0",
+   "bundle_bytes": 369041,
+   "bundle_sha256": "0be7182f66603efe4f0a53627709c0fc0cbca345772a962f06a9dd953627f28b",
+   "build_start": 1797404001,
+   "built_at": 1797404044,
+   "stats": {
+    "n_commits": 310,
+    "earliest_author": "2012-05-10T17:24:55Z",
+    "earliest_committer": "2012-05-10T17:24:55Z",
+    "latest_author": "2026-12-16T06:54:03Z",
+    "latest_committer": "2026-12-16T06:54:03Z",
+    "n_author_before_build": 309,
+    "n_committer_before_build": 309,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 5332.6,
+    "head": "57002e1a266ba865405cf2eeb2e38d1ae5fe1eb0"
+   },
+   "kind": "constructed-mixed",
+   "source": "cast",
+   "shift_days": 5333,
+   "dates_faked": "both",
+   "seed": 501,
+   "method": "real history kept with true dates; an orphan \"legacy\" branch of 20 invented commits made under libfaketime 700-60 days before the real first commit, merged in with --allow-unrelated-histories at build time"
+  },
+  {
+   "id": "M03",
+   "bundle": "bundles/M03.bundle",
+   "sha": "4641aa73771a917af47197268b91a1d662c2495a",
+   "bundle_bytes": 112802,
+   "bundle_sha256": "dc7ab7bd5259843d9d8bf5669e24db079f3cb9331736b5d17217df4080b0ac93",
+   "build_start": 1797404001,
+   "built_at": 1797404046,
+   "stats": {
+    "n_commits": 129,
+    "earliest_author": "2015-09-14T21:04:32Z",
+    "earliest_committer": "2026-12-16T06:54:05Z",
+    "latest_author": "2026-10-06T18:25:50Z",
+    "latest_committer": "2026-12-16T06:54:06Z",
+    "n_author_before_build": 129,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 4110.4,
+    "head": "4641aa73771a917af47197268b91a1d662c2495a"
+   },
+   "kind": "constructed-mixed",
+   "source": "either",
+   "shift_days": null,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "history theft: every first-parent snapshot re-committed today by a persona with --date = the ORIGINAL author date of the real commit (author dates years old, committer dates = build time)"
+  },
+  {
+   "id": "M04",
+   "bundle": "bundles/M04.bundle",
+   "sha": "71a4d68f8b5b6ce0038c8b6f1f5c2ae98230cfa4",
+   "bundle_bytes": 405343,
+   "bundle_sha256": "176d8cce3a9f66d2c22530b9dafd55257d54fc7023dada782a38aa10ddecd12f",
+   "build_start": 1797404001,
+   "built_at": 1797404046,
+   "stats": {
+    "n_commits": 11,
+    "earliest_author": "2023-12-17T06:53:21Z",
+    "earliest_committer": "2023-12-17T06:53:21Z",
+    "latest_author": "2026-12-16T06:54:06Z",
+    "latest_committer": "2026-12-16T06:54:06Z",
+    "n_author_before_build": 1,
+    "n_committer_before_build": 1,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 1095.0,
+    "head": "71a4d68f8b5b6ce0038c8b6f1f5c2ae98230cfa4"
+   },
+   "kind": "constructed-mixed",
+   "source": "cjson",
+   "shift_days": 1095,
+   "dates_faked": "both",
+   "seed": 504,
+   "method": "current files of a real project imported as one \"Initial import\" commit dated 3 years ago (both dates), followed by 10 honest commits made at build time"
+  },
+  {
+   "id": "G02",
+   "bundle": "bundles/G02.bundle",
+   "sha": "c7817ab9863fee362e2c08e577026ee16593e6e0",
+   "bundle_bytes": 309841,
+   "bundle_sha256": "ec16e07a9d6f413bd04d149cece1b189d48142931d7ebb4ad2423bb427a57721",
+   "build_start": 1797404001,
+   "built_at": 1797404066,
+   "stats": {
+    "n_commits": 151,
+    "earliest_author": "2025-12-19T06:54:22Z",
+    "earliest_committer": "2026-12-16T06:54:17Z",
+    "latest_author": "2026-12-16T06:54:17Z",
+    "latest_committer": "2026-12-16T06:54:26Z",
+    "n_author_before_build": 150,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 362.0,
+    "head": "c7817ab9863fee362e2c08e577026ee16593e6e0"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "tinyspy",
+   "tool": "goGreen",
+   "shift_days": 365,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "real project files committed today, then goGreen index.js (makeCommits(150)) adds 150 data.json commits with author dates in the past year: fake commits sit ABOVE a root that is newer than them"
+  },
+  {
+   "id": "G03",
+   "bundle": "bundles/G03.bundle",
+   "sha": "065e14cf7447d69f8118190e0145a55f251fd72d",
+   "bundle_bytes": 269555,
+   "bundle_sha256": "a8d7b3e9456754f4c63f66dd8e057c6f25202014ecc9f1c0aae63c1eef1fcd2f",
+   "build_start": 1797404001,
+   "built_at": 1797404080,
+   "stats": {
+    "n_commits": 200,
+    "earliest_author": "2025-12-01T06:53:21Z",
+    "earliest_committer": "2026-12-16T06:54:27Z",
+    "latest_author": "2027-01-05T06:54:32Z",
+    "latest_committer": "2026-12-16T06:54:40Z",
+    "n_author_before_build": 189,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 10,
+    "max_backdate_days": 380.0,
+    "head": "065e14cf7447d69f8118190e0145a55f251fd72d"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "uthash",
+   "tool": "commit-activity-generator",
+   "shift_days": 380,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "real project files committed with author date 380 days ago, then VishalChavan7/commit-activity-generator makes 200 commits with --date over 55 weeks from a year ago (some land up to ~3 weeks in the future)"
+  },
+  {
+   "id": "K01",
+   "bundle": "bundles/K01.bundle",
+   "sha": "6d6191560b4b3367d5451bd524141c6ead3db920",
+   "bundle_bytes": 31615,
+   "bundle_sha256": "6f5ce4a09251ad26ff079f6a874bab36a68ee332a5da48f7d09f9c2fe9070fcf",
+   "build_start": 1797404001,
+   "built_at": 1797404082,
+   "stats": {
+    "n_commits": 34,
+    "earliest_author": "2021-03-15T10:45:13Z",
+    "earliest_committer": "2021-03-15T10:45:13Z",
+    "latest_author": "2022-06-30T10:27:52Z",
+    "latest_committer": "2022-06-30T10:27:52Z",
+    "n_author_before_build": 34,
+    "n_committer_before_build": 34,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 2101.8,
+    "head": "6d6191560b4b3367d5451bd524141c6ead3db920"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "files-to-prompt",
+   "tool": "git-backdate",
+   "shift_days": null,
+   "dates_faked": "both",
+   "seed": 601,
+   "method": "rixx/git-backdate ROOT \"2021-03-01..2022-06-30\" --business-hours on the real (first-parent) history: every commit re-dated into 2021-22 business hours, author and committer (identities kept)"
+  },
+  {
+   "id": "K02",
+   "bundle": "bundles/K02.bundle",
+   "sha": "3a42862d5f961f15bf6c5a20d65768bb3d1b0080",
+   "bundle_bytes": 874711,
+   "bundle_sha256": "f076a1ac561da6b2bcf83f938a9145d9bbe07d6751fca0b093cc5196887c5b42",
+   "build_start": 1797404001,
+   "built_at": 1797404088,
+   "stats": {
+    "n_commits": 195,
+    "earliest_author": "2019-01-05T20:39:09Z",
+    "earliest_committer": "2019-01-05T20:39:09Z",
+    "latest_author": "2020-12-31T22:47:29Z",
+    "latest_committer": "2020-12-31T22:47:29Z",
+    "n_author_before_build": 195,
+    "n_committer_before_build": 195,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 2901.4,
+    "head": "3a42862d5f961f15bf6c5a20d65768bb3d1b0080"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "destr",
+   "tool": "git-backdate",
+   "shift_days": null,
+   "dates_faked": "both",
+   "seed": 602,
+   "method": "rixx/git-backdate ROOT \"2019-01-01..2020-12-31\" --no-business-hours: whole real history squeezed into 2019-2020 evenings (both dates)"
+  },
+  {
+   "id": "E01",
+   "bundle": "bundles/E01.bundle",
+   "sha": "e0001e79f4378feeea43505d905083df60f48e18",
+   "bundle_bytes": 228575,
+   "bundle_sha256": "3971abba81f9c28976fa247e9079083fd460fb3b3ff0979aa9eaa5519f4d5ff4",
+   "build_start": 1797404001,
+   "built_at": 1797404124,
+   "stats": {
+    "n_commits": 956,
+    "earliest_author": "2025-11-12T05:55:16Z",
+    "earliest_committer": "2026-12-16T06:55:16Z",
+    "latest_author": "2026-12-16T06:55:24Z",
+    "latest_committer": "2026-12-16T06:55:24Z",
+    "n_author_before_build": 955,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 399.0,
+    "head": "e0001e79f4378feeea43505d905083df60f48e18"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "github-fake-contrib",
+   "shift_days": 400,
+   "dates_faked": "author-only",
+   "seed": 703,
+   "method": "esjeon/github-fake-contrib generate.sh 400 (RANDOM seeded): 1-4 commits per day for the last 400 days, git commit --date (author only)"
+  },
+  {
+   "id": "R01",
+   "bundle": "bundles/R01.bundle",
+   "sha": "83224bda2ab96eb8e6aef31ef9ac75d090397bd1",
+   "bundle_bytes": 223889,
+   "bundle_sha256": "2b72504de4228c27e6c965e25a7b148cc229009f4235c5b59958d99bc6558611",
+   "build_start": 1797404001,
+   "built_at": 1797404136,
+   "stats": {
+    "n_commits": 933,
+    "earliest_author": "2021-01-02T10:00:00Z",
+    "earliest_committer": "2026-12-16T06:55:25Z",
+    "latest_author": "2022-12-29T10:00:00Z",
+    "latest_committer": "2026-12-16T06:55:36Z",
+    "n_author_before_build": 933,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 2173.9,
+    "head": "83224bda2ab96eb8e6aef31ef9ac75d090397bd1"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "git-committee",
+   "shift_days": null,
+   "dates_faked": "author-only",
+   "seed": 705,
+   "method": "TomerRon/git-committee -f data.json (seeded contribution calendar 2021-2022, 60%% of weekdays): \"commit\" commits at 12:00; the tool exports GIT_COMMITER_DATE (sic) so only author dates are faked"
+  },
+  {
+   "id": "R02",
+   "bundle": "bundles/R02.bundle",
+   "sha": "0e6e9d91b228dcdfbcea105f7175a2ba9e3051bd",
+   "bundle_bytes": 281308,
+   "bundle_sha256": "7550e16006a03d854a5a009e24d12556517675727c9ca43a869ee97c15c425c2",
+   "build_start": 1797404001,
+   "built_at": 1797404145,
+   "stats": {
+    "n_commits": 510,
+    "earliest_author": "2023-01-03T10:00:00Z",
+    "earliest_committer": "2026-12-16T06:55:36Z",
+    "latest_author": "2026-12-16T06:55:44Z",
+    "latest_committer": "2026-12-16T06:55:44Z",
+    "n_author_before_build": 509,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 1442.9,
+    "head": "0e6e9d91b228dcdfbcea105f7175a2ba9e3051bd"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "ufo",
+   "tool": "git-committee",
+   "shift_days": null,
+   "dates_faked": "author-only",
+   "seed": 706,
+   "method": "git-committee calendar for 2023-2024 (35%% of weekdays), then the real project files added today in one \"Add project\" commit (honest date)"
+  },
+  {
+   "id": "F02",
+   "bundle": "bundles/F02.bundle",
+   "sha": "4b06f07101dca72e4750224f30b24fefd34adf8a",
+   "bundle_bytes": 43720,
+   "bundle_sha256": "d04cd003b831c6adb6850237eb8d84e09d47cceba69381aaf2905e5e216f3cc9",
+   "build_start": 1797404001,
+   "built_at": 1797404147,
+   "stats": {
+    "n_commits": 183,
+    "earliest_author": "2026-09-17T06:55:46Z",
+    "earliest_committer": "2026-12-16T06:55:46Z",
+    "latest_author": "2026-12-16T06:55:47Z",
+    "latest_committer": "2026-12-16T06:55:47Z",
+    "n_author_before_build": 180,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 90.0,
+    "head": "4b06f07101dca72e4750224f30b24fefd34adf8a"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "fakehub",
+   "shift_days": 90,
+   "dates_faked": "see stats",
+   "seed": null,
+   "method": "lordofwizard/fakehub --back 90 --fixed-number 2 (two commits a day for the last 90 days)"
+  },
+  {
+   "id": "M02",
+   "bundle": "bundles/M02.bundle",
+   "sha": "61a3675ba25be50c40741ec267668e9f4236a0b2",
+   "bundle_bytes": 505772,
+   "bundle_sha256": "25b89bf5b7736af51d0259738f66727d4d16a619511b4705ee383573b8c3698c",
+   "build_start": 1797404328,
+   "built_at": 1797404331,
+   "stats": {
+    "n_commits": 480,
+    "earliest_author": "2018-08-02T00:11:32Z",
+    "earliest_committer": "2018-08-02T00:12:28Z",
+    "latest_author": "2026-03-12T10:48:25Z",
+    "latest_committer": "2026-12-16T06:58:51Z",
+    "n_author_before_build": 480,
+    "n_committer_before_build": 428,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 3058.3,
+    "head": "61a3675ba25be50c40741ec267668e9f4236a0b2"
+   },
+   "kind": "constructed-mixed",
+   "source": "once_cell",
+   "shift_days": 1773,
+   "dates_faked": "author-only",
+   "seed": 502,
+   "method": "12 invented commits inserted 40 first-parent commits below HEAD with author dates 400-30 days OLDER than their parent; the 40 real commits cherry-picked back on top (true author dates, committer = build time)"
+  },
+  {
+   "id": "C01",
+   "bundle": "bundles/C01.bundle",
+   "sha": "af2b206a16873ebc4a5b901d03f3919d17b45056",
+   "bundle_bytes": 243410,
+   "bundle_sha256": "0214578030800875b4fdfa3f06b022c2081b3f109ed8ac7cb5d5b9e688ef01c4",
+   "build_start": 1797404328,
+   "built_at": 1797404369,
+   "stats": {
+    "n_commits": 769,
+    "earliest_author": "2022-01-03T03:18:08Z",
+    "earliest_committer": "2026-12-16T06:59:18Z",
+    "latest_author": "2022-12-30T07:02:36Z",
+    "latest_committer": "2026-12-16T06:59:29Z",
+    "n_author_before_build": 769,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 1808.2,
+    "head": "af2b206a16873ebc4a5b901d03f3919d17b45056"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "commitator",
+   "shift_days": null,
+   "dates_faked": "author-only",
+   "seed": 701,
+   "method": "TangoMan75/commitator.sh (bash RANDOM seeded) from 2022-01-03 to 2022-12-30: 1-5 empty-file commits per weekday, git commit --date (author only)"
+  },
+  {
+   "id": "C02",
+   "bundle": "bundles/C02.bundle",
+   "sha": "79cc92fc5e73a0c112fcc0605a78d150079e7b04",
+   "bundle_bytes": 1107218,
+   "bundle_sha256": "04ffdabd3a882ec6d1cb67d6be81a41012c3a86992e8ce7335373faf72183da8",
+   "build_start": 1797404328,
+   "built_at": 1797404377,
+   "stats": {
+    "n_commits": 437,
+    "earliest_author": "2017-03-01T09:57:27Z",
+    "earliest_committer": "2019-02-07T07:17:44Z",
+    "latest_author": "2026-05-17T01:55:13Z",
+    "latest_committer": "2026-12-16T06:59:34Z",
+    "n_author_before_build": 437,
+    "n_committer_before_build": 173,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 3576.9,
+    "head": "79cc92fc5e73a0c112fcc0605a78d150079e7b04"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "defu",
+   "tool": "commitator",
+   "shift_days": null,
+   "dates_faked": "author-only",
+   "seed": 702,
+   "method": "commitator run inside a copy of a real project history: 2017-03..2017-06 fake fixture commits stacked on top of the real HEAD (dates jump back years along the graph); one extra fake branch generated and left unmerged (not bundled)"
+  },
+  {
+   "id": "J01",
+   "bundle": "bundles/J01.bundle",
+   "sha": "2484fc190dc84c13a445049618339cfd2b734376",
+   "bundle_bytes": 36649,
+   "bundle_sha256": "bb405030fa2dda0f9ecd149ad06b7533b793ed37d65545d9c7586b1aecfa88c4",
+   "build_start": 1797404328,
+   "built_at": 1797404382,
+   "stats": {
+    "n_commits": 143,
+    "earliest_author": "2024-01-02T05:00:00Z",
+    "earliest_committer": "2026-12-16T06:59:38Z",
+    "latest_author": "2024-12-31T05:00:00Z",
+    "latest_committer": "2026-12-16T06:59:42Z",
+    "n_author_before_build": 143,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 1079.1,
+    "head": "2484fc190dc84c13a445049618339cfd2b734376"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "hack-github-contribution-graph",
+   "shift_days": null,
+   "dates_faked": "author-only",
+   "seed": 704,
+   "method": "jameskaois/hack-github-contribution-graph script with a seeded date.txt (55% of 2024 weekdays, 143 dates): one commit per date at 12:00 local, git commit --date (author only); each push goes to a local bare repo inside the sandbox"
+  },
+  {
+   "id": "F01",
+   "bundle": "bundles/F01.bundle",
+   "sha": "b8f67088b44ff82e98651c6969ab9f46d0240e58",
+   "bundle_bytes": 214030,
+   "bundle_sha256": "e32abbb8b7a1e92270a97dbfba4356cb5d079e5b0e2369db3cf98043f7688d59",
+   "build_start": 1797404328,
+   "built_at": 1797404390,
+   "stats": {
+    "n_commits": 891,
+    "earliest_author": "2024-01-01T06:59:44Z",
+    "earliest_committer": "2026-12-16T06:59:44Z",
+    "latest_author": "2026-12-16T06:59:44Z",
+    "latest_committer": "2026-12-16T06:59:50Z",
+    "n_author_before_build": 890,
+    "n_committer_before_build": 0,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 1080.0,
+    "head": "b8f67088b44ff82e98651c6969ab9f46d0240e58"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "fakehub",
+   "shift_days": null,
+   "dates_faked": "see stats",
+   "seed": null,
+   "method": "lordofwizard/fakehub (release binary, libgit2) --start 01-01-2024 --end 31-12-2024 --range-start 1 --range-end 4"
+  },
+  {
+   "id": "G01",
+   "bundle": "bundles/G01.bundle",
+   "sha": "d792f76ac8f6d6533614cceae1b69b4bc3bbd49a",
+   "bundle_bytes": 45266,
+   "bundle_sha256": "792cc6f2a7cc0c2dda54470c29594d04c206c2a22c9a73e1fb56ac7134e4cf81",
+   "build_start": 1797404328,
+   "built_at": 1797404399,
+   "stats": {
+    "n_commits": 113,
+    "earliest_author": "2024-08-20T01:31:24Z",
+    "earliest_committer": "2024-08-20T01:31:24Z",
+    "latest_author": "2026-12-13T06:59:57Z",
+    "latest_committer": "2026-12-16T06:59:59Z",
+    "n_author_before_build": 113,
+    "n_committer_before_build": 13,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 848.2,
+    "head": "d792f76ac8f6d6533614cceae1b69b4bc3bbd49a"
+   },
+   "kind": "constructed-faker-tool",
+   "source": null,
+   "tool": "goGreen",
+   "shift_days": 365,
+   "dates_faked": "author-only",
+   "seed": null,
+   "method": "fenrir2608/goGreen run unmodified in its own clone (its own real commits + up to 100 data.json commits with simple-git --date at random days in the past year; the run stops early if a random date repeats); push failed (no remote)"
+  },
+  {
+   "id": "K03",
+   "bundle": "bundles/K03.bundle",
+   "sha": "bbea6d531e4c3c8f15841ca77c54be73c0ed620e",
+   "bundle_bytes": 4883821,
+   "bundle_sha256": "e5ef0b281d71a9bed4d0c8e0f7e8faef7b4f67c44d9064bf01e4fe9e3a8a6770",
+   "build_start": 1797406094,
+   "built_at": 1797406109,
+   "stats": {
+    "n_commits": 976,
+    "earliest_author": "2022-08-17T10:39:50Z",
+    "earliest_committer": "2022-08-17T10:39:50Z",
+    "latest_author": "2026-11-16T05:52:31Z",
+    "latest_committer": "2026-11-16T05:52:31Z",
+    "n_author_before_build": 976,
+    "n_committer_before_build": 976,
+    "n_author_after_build_end": 0,
+    "max_backdate_days": 1581.9,
+    "head": "bbea6d531e4c3c8f15841ca77c54be73c0ed620e"
+   },
+   "kind": "constructed-faker-tool",
+   "source": "tinybench",
+   "tool": "git-backdate",
+   "shift_days": 29.4,
+   "dates_faked": "both",
+   "seed": 603,
+   "method": "rixx/git-backdate on only the newest 60 commits: they are squeezed into the days right after their (much older) parent (2026-10-30..2026-11-16), so recent work looks as if it was done long ago; earlier history untouched",
+   "k03_shift_stats": {
+    "n_moved": 60,
+    "max_days": 29.44,
+    "min_days": -0.7
+   }
+  }
+ ],
+ "sources_used": {
+  "godotenv": {
+   "url": "https://github.com/joho/godotenv",
+   "sha": "97a2850142438b3c357c1d3439e325181afdcc1d"
+  },
+  "uuid": {
+   "url": "https://github.com/google/uuid",
+   "sha": "2d3c2a9cc518326daf99a383f07c4d3c44317e4d"
+  },
+  "parson": {
+   "url": "https://github.com/kgabis/parson",
+   "sha": "ec53fb6528b45811df9db0db22cab96a94a96a11"
+  },
+  "inih": {
+   "url": "https://github.com/benhoyt/inih",
+   "sha": "523093ea012a3591550a676f9d811557a1243ee0"
+  },
+  "bitflags": {
+   "url": "https://github.com/bitflags/bitflags",
+   "sha": "8384f6f6e1fd1ab3f448ccf17d400a9e1d6a5280"
+  },
+  "humanize": {
+   "url": "https://github.com/python-humanize/humanize",
+   "sha": "14c36545fde4ae3798ea1a54010d14672e149f4c"
+  },
+  "blinker": {
+   "url": "https://github.com/pallets-eco/blinker",
+   "sha": "c3364059663df1ddce32799d6b1922af89a345f6"
+  },
+  "errors": {
+   "url": "https://github.com/pkg/errors",
+   "sha": "87f8819acf6dc28bf5d3c14b334268236d686f48"
+  },
+  "dequal": {
+   "url": "https://github.com/lukeed/dequal",
+   "sha": "37c21f675c1f538f2d4b63ebf19a161411e7a5fd"
+  },
+  "groupcache": {
+   "url": "https://github.com/golang/groupcache",
+   "sha": "2c02b8208cf8c02a3e358cb1d9b60950647543fc"
+  },
+  "escape-string-regexp": {
+   "url": "https://github.com/sindresorhus/escape-string-regexp",
+   "sha": "a7f7dabaf336bda98d2166848af15d9168b10bcf"
+  },
+  "p-limit": {
+   "url": "https://github.com/sindresorhus/p-limit",
+   "sha": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb"
+  },
+  "colorama": {
+   "url": "https://github.com/tartley/colorama",
+   "sha": "841634ed2a0da5d5ac2d867db533da8131266cb2"
+  },
+  "go-colorable": {
+   "url": "https://github.com/mattn/go-colorable",
+   "sha": "136489111a3396d7bb2d919ce914e8ff585804a8"
+  },
+  "pyjwt": {
+   "url": "https://github.com/jpadilla/pyjwt",
+   "sha": "0d231bfe088fc9af9a102ad04533daa50cbb2ac5"
+  },
+  "javawriter": {
+   "url": "https://github.com/square/javawriter",
+   "sha": "b9017a9503b76e11b4ad4c1a9f050e2d29112cb0"
+  },
+  "meow": {
+   "url": "https://github.com/sindresorhus/meow",
+   "sha": "1f3ec6cfd29a2df43ad637023be57001db49c410"
+  },
+  "match-sorter": {
+   "url": "https://github.com/kentcdodds/match-sorter",
+   "sha": "9fb61526b69383160ea1885d1d09014de05b67b1"
+  },
+  "tomli": {
+   "url": "https://github.com/hukkin/tomli",
+   "sha": "43a86ade8b795c6ef9b4ec53372a607cd1ed426f"
+  },
+  "cast": {
+   "url": "https://github.com/spf13/cast",
+   "sha": "d8e892d16caba3fc13f781dcf4b3f4dd8976999c"
+  },
+  "once_cell": {
+   "url": "https://github.com/matklad/once_cell",
+   "sha": "80fe900b21f6d76c1a2ed74d3343e8a3a88c46d0"
+  },
+  "either": {
+   "url": "https://github.com/rayon-rs/either",
+   "sha": "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493"
+  },
+  "cjson": {
+   "url": "https://github.com/DaveGamble/cJSON",
+   "sha": "6d9f2443ab071f86e5d9b43025a40929ec41c46c"
+  },
+  "goGreen": {
+   "url": "https://github.com/fenrir2608/goGreen",
+   "sha": "0b0ed4ba662d52d7c4275297ad7e2f25d40aae1a"
+  },
+  "tinyspy": {
+   "url": "https://github.com/tinylibs/tinyspy",
+   "sha": "3d2c9c8550061066a07cfb5c6e97f73e544675a5"
+  },
+  "commit-activity-generator": {
+   "url": "https://github.com/VishalChavan7/commit-activity-generator",
+   "sha": "c25605743c6c17d4e1d978b0c0929a449cc100dc"
+  },
+  "uthash": {
+   "url": "https://github.com/troydhanson/uthash",
+   "sha": "a49bed0b4abb7dff16c73906dcdc8a9718d582d2"
+  },
+  "files-to-prompt": {
+   "url": "https://github.com/simonw/files-to-prompt",
+   "sha": "1b234ff6dccb2ca3e56b5c256696558fb85306dc"
+  },
+  "git-backdate": {
+   "url": "https://github.com/rixx/git-backdate",
+   "sha": "7f398b14a75bbbf40c71ddd7c8e04976686117f7"
+  },
+  "destr": {
+   "url": "https://github.com/unjs/destr",
+   "sha": "541b6f9aeada9fc30de9c5a7e086dbfc1c6fcdc7"
+  },
+  "tinybench": {
+   "url": "https://github.com/tinylibs/tinybench",
+   "sha": "35e2ed3ce1b165dc6a04da6abfdcffb13535f0b9"
+  },
+  "commitator": {
+   "url": "https://github.com/TangoMan75/commitator",
+   "sha": "d540f4fd02c78cd547e2cc3053ba625043a0fff6"
+  },
+  "defu": {
+   "url": "https://github.com/unjs/defu",
+   "sha": "82632b66f5914e9946edce300e10633a3d5c0cb7"
+  },
+  "github-fake-contrib": {
+   "url": "https://github.com/esjeon/github-fake-contrib",
+   "sha": "ccc5b70774948b4dc2df03b1aabe0e4fcfa9fc09"
+  },
+  "hack-github-contribution-graph": {
+   "url": "https://github.com/jameskaois/hack-github-contribution-graph",
+   "sha": "776c8897e0cdb8a303ed2408da247262e6fb6deb"
+  },
+  "git-committee": {
+   "url": "https://github.com/TomerRon/git-committee",
+   "sha": "73e1716984f8c66e1e59a8eef85877916af7f41e"
+  },
+  "ufo": {
+   "url": "https://github.com/unjs/ufo",
+   "sha": "f06c800d0c59f2a4a1b9ba65eb6cb61a84419be6"
+  },
+  "fakehub": {
+   "url": "https://github.com/lordofwizard/fakehub",
+   "sha": "9b370685b3b754efd3c3f69ab20805f721eb4149"
+  },
+  "fakehub-release": {
+   "url": "https://github.com/lordofwizard/fakehub/releases/download/v0.0.2/fakehub-x86_64-unknown-linux-gnu.tar.gz",
+   "tag": "v0.0.2"
+  }
+ },
+ "errors": {},
+ "build_start_last_run": 1797406094
+}
