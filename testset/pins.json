@@ -1,0 +1,610 @@
+{
+ "fake_now": "2026-12-16T10:00:00Z",
+ "honest": [
+  {
+   "repo": "antirez/kilo",
+   "kind": "random-public",
+   "sha": "323d93b29bd89a2cb446de90c4ed4fea1764176e",
+   "licence": "BSD-2-Clause",
+   "size_kb": 24
+  },
+  {
+   "repo": "antirez/smallchat",
+   "kind": "random-public",
+   "sha": "8fc6d387ceb9e1dab83182e7b89885e0f1b43f5a",
+   "licence": "none",
+   "size_kb": 19
+  },
+  {
+   "repo": "rsc/2fa",
+   "kind": "random-public",
+   "sha": "3b314a29f85f448059c2facbc9c77cada5e6f806",
+   "licence": "BSD-3-Clause",
+   "size_kb": 8
+  },
+  {
+   "repo": "rxi/microui",
+   "kind": "random-public",
+   "sha": "0850aba860959c3e75fb3e97120ca92957f9d057",
+   "licence": "MIT",
+   "size_kb": 54
+  },
+  {
+   "repo": "rxi/json.lua",
+   "kind": "random-public",
+   "sha": "dbf4b2dd2eb7c23be2773c89eb059dadd6436f94",
+   "licence": "MIT",
+   "size_kb": 29
+  },
+  {
+   "repo": "NotAShelf/licenseit",
+   "kind": "random-public",
+   "sha": "31275f90e06bf586baba74613d2e636d6cb15102",
+   "licence": "MPL-2.0",
+   "size_kb": 48
+  },
+  {
+   "repo": "adam-mcdaniel/clover",
+   "kind": "random-public",
+   "sha": "e7cecad608da14f4c89bdf616ed3bc18371ab66c",
+   "licence": "MIT",
+   "size_kb": 187
+  },
+  {
+   "repo": "8beeeaaat/react-tauri-store",
+   "kind": "random-public",
+   "sha": "3e44042368fe7e8819402651cda3b8c4c50feda1",
+   "licence": "MIT",
+   "size_kb": 418
+  },
+  {
+   "repo": "hzrd149/blob-drop",
+   "kind": "random-public",
+   "sha": "92a0191ab8e75cf52b1cf919720c0c09101affc9",
+   "licence": "none",
+   "size_kb": 60
+  },
+  {
+   "repo": "OHDSI/searchpubmed",
+   "kind": "random-public",
+   "sha": "b57ef14cf6afb58e95a9c98d663ed1fd8ad3ae69",
+   "licence": "Apache-2.0",
+   "size_kb": 75
+  },
+  {
+   "repo": "GroupMountain/libnbt",
+   "kind": "random-public",
+   "sha": "48004725d243ebcbbee32d218ea46020d89066dd",
+   "licence": "MIT",
+   "size_kb": 115
+  },
+  {
+   "repo": "Draca-D/xmsg",
+   "kind": "random-public",
+   "sha": "0532f3a91bb348f4c208521c411182aed904a09d",
+   "licence": "MIT",
+   "size_kb": 46
+  },
+  {
+   "repo": "joonaskuisma/robotframework-dependencysolver",
+   "kind": "random-public",
+   "sha": "a50c194d93b0bfaeeefb5b7274ff2e02d11b64d5",
+   "licence": "Apache-2.0",
+   "size_kb": 147
+  },
+  {
+   "repo": "SKalt/pathlib.go",
+   "kind": "random-public",
+   "sha": "888c55adbc6431bf417cfb7d95c10c4f8225ee48",
+   "licence": "MIT",
+   "size_kb": 262
+  },
+  {
+   "repo": "burdockcascade/bytevm",
+   "kind": "random-public",
+   "sha": "18c32d8b470fe3aa69cbd188683f833779ff48c4",
+   "licence": "MIT",
+   "size_kb": 203
+  },
+  {
+   "repo": "gilmore606/yegg",
+   "kind": "random-public",
+   "sha": "d324e1426b85f8c318c77261c698202fe13e0d03",
+   "licence": "Unlicense",
+   "size_kb": 837
+  },
+  {
+   "repo": "karpathy/nanoGPT",
+   "kind": "random-public",
+   "sha": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+   "licence": "MIT",
+   "size_kb": 981
+  },
+  {
+   "repo": "kelseyhightower/envconfig",
+   "kind": "random-public",
+   "sha": "7834011875d613aec60c606b52c2b0fe8949fe91",
+   "licence": "MIT",
+   "size_kb": 101
+  },
+  {
+   "repo": "lukeed/kleur",
+   "kind": "random-public",
+   "sha": "fa3454483899ddab550d08c18c028e6db1aab0e5",
+   "licence": "MIT",
+   "size_kb": 129
+  },
+  {
+   "repo": "sindresorhus/p-map",
+   "kind": "random-public",
+   "sha": "0efc93a561d6b6953153eca1b610d3cf3488a95d",
+   "licence": "MIT",
+   "size_kb": 341
+  },
+  {
+   "repo": "benhoyt/goawk",
+   "kind": "random-public",
+   "sha": "f3aff1b449c5cdd071d070b8adb2e37791bb3838",
+   "licence": "MIT",
+   "size_kb": 2900
+  },
+  {
+   "repo": "dtolnay/anyhow",
+   "kind": "random-public",
+   "sha": "d31ea48146d747359f550c4df79914b9c75aeefe",
+   "licence": "Apache-2.0",
+   "size_kb": 1127
+  },
+  {
+   "repo": "BurntSushi/walkdir",
+   "kind": "random-public",
+   "sha": "b060d3a17dc1cae51281120a711aa24c55487899",
+   "licence": "Unlicense",
+   "size_kb": 420
+  },
+  {
+   "repo": "sharkdp/hexyl",
+   "kind": "random-public",
+   "sha": "6ecc29b9c8c84d08a7e860f7f69c22b113b480ea",
+   "licence": "Apache-2.0",
+   "size_kb": 601
+  },
+  {
+   "repo": "JakeWharton/timber",
+   "kind": "random-public",
+   "sha": "b807eea5461cc411998fcc0452cbc4b111a301ea",
+   "licence": "Apache-2.0",
+   "size_kb": 3001
+  },
+  {
+   "repo": "jhy/jsoup",
+   "kind": "random-public",
+   "sha": "d90d57521d931db7bf7ee464a4c0a1a9293db088",
+   "licence": "MIT",
+   "size_kb": 7753
+  },
+  {
+   "repo": "square/javapoet",
+   "kind": "random-public",
+   "sha": "b9017a9503b76e11b4ad4c1a9f050e2d29112cb0",
+   "licence": "Apache-2.0",
+   "size_kb": 1954
+  },
+  {
+   "repo": "pallets/click",
+   "kind": "random-public",
+   "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+   "licence": "BSD-3-Clause",
+   "size_kb": 5795
+  },
+  {
+   "repo": "weavejester/compojure",
+   "kind": "random-public",
+   "sha": "8a4758d28e8fcd28fa7610dca6e2908d039e6a4f",
+   "licence": "EPL-1.0",
+   "size_kb": 5866
+  },
+  {
+   "repo": "guzzle/guzzle",
+   "kind": "random-public",
+   "sha": "e36dbec8b6ba03509000a76fbc4752a6a06feb19",
+   "licence": "MIT",
+   "size_kb": 16366
+  },
+  {
+   "repo": "tj/commander.js",
+   "kind": "random-public",
+   "sha": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+   "licence": "MIT",
+   "size_kb": 4192
+  },
+  {
+   "repo": "google/gson",
+   "kind": "migrated-history",
+   "sha": "e44a74aa314719656369f5f6773fe0d358f8a8cd",
+   "licence": "Apache-2.0",
+   "size_kb": 23756
+  },
+  {
+   "repo": "lua/lua",
+   "kind": "migrated-history",
+   "sha": "bd1578bdc53afd234e4ad8dd59bc0e99ea3ddc1f",
+   "licence": "none",
+   "size_kb": 12412
+  },
+  {
+   "repo": "tmux/tmux",
+   "kind": "migrated-history",
+   "sha": "61b92c7ce77c37fc5ef8bb5717cbcf3b72ac783c",
+   "licence": "ISC",
+   "size_kb": 27720
+  },
+  {
+   "repo": "curl/curl",
+   "kind": "migrated-history",
+   "sha": "88ce45a1a0ee016f8e236ce3a408f842b0056ab7",
+   "licence": "NOASSERTION",
+   "size_kb": 154970
+  },
+  {
+   "repo": "libexpat/libexpat",
+   "kind": "migrated-history",
+   "sha": "ac250c8aae34e0028b9c49405ca2828177573610",
+   "licence": "MIT",
+   "size_kb": 18761
+  },
+  {
+   "repo": "yaml/libyaml",
+   "kind": "migrated-history",
+   "sha": "1ebd83d894d4fc476a23977e85a2164c28aadf6b",
+   "licence": "MIT",
+   "size_kb": 1553
+  },
+  {
+   "repo": "openssh/openssh-portable",
+   "kind": "migrated-history",
+   "sha": "e21022f52f9e91a459747de25f15d90a6c68d0a5",
+   "licence": "NOASSERTION",
+   "size_kb": 35967
+  },
+  {
+   "repo": "jquery/jquery",
+   "kind": "migrated-history",
+   "sha": "1bb74a971d615351d3b9af62ef8a0f0e4b1a6286",
+   "licence": "MIT",
+   "size_kb": 36857
+  },
+  {
+   "repo": "apache/commons-cli",
+   "kind": "migrated-history",
+   "sha": "620582c3e8a5d8545651f283cdbde49bd75176d8",
+   "licence": "Apache-2.0",
+   "size_kb": 4546
+  },
+  {
+   "repo": "pygments/pygments",
+   "kind": "migrated-history",
+   "sha": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "licence": "BSD-2-Clause",
+   "size_kb": 28635
+  },
+  {
+   "repo": "PyCQA/pyflakes",
+   "kind": "migrated-history",
+   "sha": "5324946c5d8602697f5df6d98ad162920b3e5d61",
+   "licence": "MIT",
+   "size_kb": 1201
+  },
+  {
+   "repo": "sinatra/sinatra",
+   "kind": "migrated-history",
+   "sha": "2e3f79139154b8bfdaad7ad516f35dcb0e70446a",
+   "licence": "MIT",
+   "size_kb": 7916
+  },
+  {
+   "repo": "golang/go",
+   "kind": "migrated-history",
+   "sha": "8b823515adb77988f3555525efe586b7b7ba5ab8",
+   "licence": "BSD-3-Clause",
+   "size_kb": 485260
+  },
+  {
+   "repo": "pypa/distutils",
+   "kind": "monorepo-import",
+   "sha": "6d865e3dac9bf0a16dc89fd2bd82a830c4a60246",
+   "licence": "none",
+   "size_kb": 7066
+  },
+  {
+   "repo": "pypa/setuptools",
+   "kind": "monorepo-import",
+   "sha": "049ae8e3083514378aedb352a2017fbc306bd126",
+   "licence": "MIT",
+   "size_kb": 49694
+  },
+  {
+   "repo": "psf/requests",
+   "kind": "renamed-transferred",
+   "sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+   "licence": "Apache-2.0",
+   "size_kb": 13504
+  },
+  {
+   "repo": "pallets/flask",
+   "kind": "renamed-transferred",
+   "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+   "licence": "BSD-3-Clause",
+   "size_kb": 12227
+  },
+  {
+   "repo": "python-poetry/poetry",
+   "kind": "renamed-transferred",
+   "sha": "3e3f1827b91d1c9b11be8fe6a8bcdb59732d2bfe",
+   "licence": "MIT",
+   "size_kb": 26455
+  },
+  {
+   "repo": "nvm-sh/nvm",
+   "kind": "renamed-transferred",
+   "sha": "2c3c81460220c3164d991cfcd68f130dc85e25e2",
+   "licence": "MIT",
+   "size_kb": 6349
+  },
+  {
+   "repo": "jqlang/jq",
+   "kind": "renamed-transferred",
+   "sha": "0ae0618cff9e563f53e8f8da7e8a0faddd82e2bf",
+   "licence": "NOASSERTION",
+   "size_kb": 8351
+  },
+  {
+   "repo": "yt-dlp/yt-dlp",
+   "kind": "fork",
+   "sha": "484e9d210aa1133f5dd59c27276526089cdf71c2",
+   "licence": "Unlicense",
+   "size_kb": 65700
+  },
+  {
+   "repo": "troglobit/kg",
+   "kind": "fork",
+   "sha": "449fac2d54cd3a423d5d9c3d251ce716d00469aa",
+   "licence": "BSD-2-Clause",
+   "size_kb": 483
+  },
+  {
+   "repo": "ghaerr/microui",
+   "kind": "fork",
+   "sha": "7b8cde920473a70b8d8a75899358d5b5388a8657",
+   "licence": "MIT",
+   "size_kb": 650
+  },
+  {
+   "repo": "danielfalbo/tino",
+   "kind": "fork",
+   "sha": "1e61d8661b6b5a039ebb6c608459df75ccbef6bc",
+   "licence": "BSD-2-Clause",
+   "size_kb": 4050
+  },
+  {
+   "repo": "antonio-foti/ekilo",
+   "kind": "fork",
+   "sha": "a2b5c3061691d3cf3689fe41744ee1fdbbfcafcf",
+   "licence": "BSD-2-Clause",
+   "size_kb": 434
+  },
+  {
+   "repo": "junegunn/fzf",
+   "kind": "rebased-amended",
+   "sha": "96b2a98076a60bfd837fff21ffa57ca4c671c3ef",
+   "licence": "MIT",
+   "size_kb": 8808
+  },
+  {
+   "repo": "BurntSushi/ripgrep",
+   "kind": "rebased-amended",
+   "sha": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+   "licence": "Unlicense",
+   "size_kb": 6007
+  },
+  {
+   "repo": "madler/zlib",
+   "kind": "rebased-amended",
+   "sha": "3a4e51569cbdf19726935cd308e69d395d051935",
+   "licence": "NOASSERTION",
+   "size_kb": 5616
+  },
+  {
+   "repo": "bafetk/final-quest-2",
+   "kind": "reconstructed-history",
+   "sha": "f13407efe23e20851d275fa4574963331733dfee",
+   "licence": "MIT",
+   "size_kb": 463
+  },
+  {
+   "repo": "Eskinder185/secure-task-manager-java",
+   "kind": "recreated",
+   "sha": "b8fe75d617ef5d323c02a28ea3800c6b84744ba3",
+   "licence": "none",
+   "size_kb": 34
+  }
+ ],
+ "real_faker": [
+  {
+   "repo": "AlazarG19/test_repo",
+   "sha": "daa47d910be7b9f31e81662a7c8a4b1ece3c1686",
+   "licence": "Apache-2.0",
+   "size_kb": 39
+  },
+  {
+   "repo": "fiftythent/stablecoin-mock",
+   "sha": "df6b42693ca21f6b4254a3e9168bb08cda0062aa",
+   "licence": "Apache-2.0",
+   "size_kb": 86
+  },
+  {
+   "repo": "shrekaeljackson/algo-trading-bot",
+   "sha": "defa895783c74623adf03d2d3a26fc8428d3a79f",
+   "licence": "Apache-2.0",
+   "size_kb": 84
+  },
+  {
+   "repo": "drycoderun/React-Django-Rest-Framework",
+   "sha": "fb2142b86314e4a9a5486b6ad89c5a07d68b52eb",
+   "licence": "Apache-2.0",
+   "size_kb": 55
+  },
+  {
+   "repo": "mdev000/market.karobar.io",
+   "sha": "65c9672f6d63be4eef11613833738fb9f7846c66",
+   "licence": "Apache-2.0",
+   "size_kb": 31
+  },
+  {
+   "repo": "mdev000/123",
+   "sha": "df7b9f064a67640f90f131242904f078e3e25f93",
+   "licence": "Apache-2.0",
+   "size_kb": 87
+  },
+  {
+   "repo": "zeitgeist404G/empty",
+   "sha": "532f757b56e24fa1e7f667115d593fbc096b4484",
+   "licence": "Apache-2.0",
+   "size_kb": 123
+  },
+  {
+   "repo": "SkillUnion9491/Django-House-rental-site",
+   "sha": "b0c0b97a4859b4b8e08c83f75c63a2f704bc474f",
+   "licence": "Apache-2.0",
+   "size_kb": 36
+  },
+  {
+   "repo": "KirtiPandeyGitHub/Yup",
+   "sha": "c1baf8232bacc20565b92ae6a61b9257ae3e1fc2",
+   "licence": "Apache-2.0",
+   "size_kb": 12
+  },
+  {
+   "repo": "mohin-sheikh/activity",
+   "sha": "1d8d957aad953d43f439e394a7af417609350d02",
+   "licence": "Apache-2.0",
+   "size_kb": 7
+  },
+  {
+   "repo": "erwpretza321/jannes",
+   "sha": "2a652a0d53b88af2fcfe086dab7ddaca25d4c52c",
+   "licence": "Apache-2.0",
+   "size_kb": 1958
+  },
+  {
+   "repo": "KirtiPandeyGitHub/hiiiii",
+   "sha": "8120af4b204637a0a397a27152091bb76b01b7e3",
+   "licence": "Apache-2.0",
+   "size_kb": 5137
+  },
+  {
+   "repo": "misnoyh511/history",
+   "sha": "a86cca72442cfd93fc7062c8f6392acfc0c2de75",
+   "licence": "none",
+   "size_kb": 5232
+  },
+  {
+   "repo": "ElvinSamuel/getpear_ideas",
+   "sha": "5f546e154827f6656d421d3efef8e60b88ede5c3",
+   "licence": "MIT",
+   "size_kb": 4308
+  }
+ ],
+ "sources": {
+  "karpathy/micrograd": {
+   "sha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+   "licence": "MIT"
+  },
+  "rxi/log.c": {
+   "sha": "f9ea34994bd58ed342d2245cd4110bb5c6790153",
+   "licence": "MIT"
+  },
+  "rxi/lume": {
+   "sha": "98847e7812cf28d3d64b289b03fad71dc704547d",
+   "licence": "MIT"
+  },
+  "sindresorhus/slugify": {
+   "sha": "99b35c2b0d6ccfad2b96ba9ce6997c6365b9a4b7",
+   "licence": "MIT"
+  },
+  "lukeed/clsx": {
+   "sha": "925494cf31bcd97d3337aacd34e659e80cae7fe2",
+   "licence": "MIT"
+  },
+  "dtolnay/itoa": {
+   "sha": "9339ca99a43c550b5ee36e2afe524d1c90413461",
+   "licence": "MIT OR Apache-2.0"
+  },
+  "BurntSushi/toml": {
+   "sha": "d733fc535e4a9f3c454e421a87b90ade5d49bf31",
+   "licence": "MIT"
+  },
+  "pallets/itsdangerous": {
+   "sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+   "licence": "BSD-3-Clause"
+  },
+  "mafintosh/pump": {
+   "sha": "714c0a70a8199104bf65a57582009d42f81d8d94",
+   "licence": "MIT"
+  },
+  "fatih/color": {
+   "sha": "820c6ebc21b06a3a5328297d556a87f91556e577",
+   "licence": "MIT"
+  },
+  "seanmonstar/num_cpus": {
+   "sha": "474977ee4ae9d05a6bf7d997f422782997c1f4b4",
+   "licence": "MIT OR Apache-2.0"
+  },
+  "JakeWharton/DiskLruCache": {
+   "sha": "3e016356cfc7e5f9644a7a732fe0223e9742e024",
+   "licence": "Apache-2.0"
+  },
+  "antirez/linenoise": {
+   "sha": "a473823d74b93eab2ba83480df16ed37617493f2",
+   "licence": "BSD-2-Clause"
+  },
+  "tj/co": {
+   "sha": "249bbdc72da24ae44076afd716349d2089b31c4c",
+   "licence": "MIT"
+  },
+  "jonschlinkert/is-number": {
+   "sha": "98e8ff1da1a89f93d1397a24d7413ed15421c139",
+   "licence": "MIT"
+  },
+  "sindresorhus/is": {
+   "sha": "e9c026c611c1160eaad50da00be4e676b626018f",
+   "licence": "MIT"
+  },
+  "rxi/classic": {
+   "sha": "e5610756c98ac2f8facd7ab90c94e1a097ecd2c6",
+   "licence": "MIT"
+  }
+ },
+ "tools": {
+  "artiebits/fake-git-history": {
+   "sha": "3a2fee44f1e121c6853a633d15a835be03325266",
+   "licence": "MIT"
+  },
+  "Shpota/github-activity-generator": {
+   "sha": "1d195079df2d43dabaab38c72ce316ea55a04e07",
+   "licence": "Apache-2.0"
+  },
+  "aliifam/github-activity-generator": {
+   "sha": "5d5d098e399e3d5e6aacfaa3ad15c4192d158ccf",
+   "licence": "Apache-2.0"
+  },
+  "gelstudios/gitfiti": {
+   "sha": "2437272939af339246f7f1330b4c016f1c8cb1f1",
+   "licence": "MIT"
+  },
+  "Almas-Ali/fake-git-history": {
+   "sha": "3c4dace9bb57b19719be73febd84efc389de2778",
+   "licence": "MIT"
+  }
+ }
+}
