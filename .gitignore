@@ -9,3 +9,8 @@ carbon/data/registry_cache.json
 carbon/data/*.tmp
 carbon/dev/work/
 carbon/realcase/clones/
+film/shots/
+film/out/
+film/capture/out/
+film/audio/*.wav
+film/capture/node_modules/
