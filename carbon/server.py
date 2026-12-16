@@ -10,7 +10,7 @@ SEED = os.path.join(HERE, 'reports')
 CACHE = os.environ.get('CARBON_REPORTS', '/tmp/carbon-reports')
 REPOS = '/tmp/carbon-repos'
 os.makedirs(CACHE, exist_ok=True); os.makedirs(REPOS, exist_ok=True)
-MAX_COMMITS = int(os.environ.get('CARBON_MAX_COMMITS', '1500'))
+MAX_COMMITS = int(os.environ.get('CARBON_MAX_COMMITS', '800'))
 JOBS = {}
 Q = queue.Queue()
 RE_REPO = re.compile(r'^(?:(?:https?|git|ssh)://)?(?:git@)?(?:www\.)?(?:github\.com[/:])?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100}?)(?:\.git)?(?:/.*)?/?(?:[#?].*)?$', re.I)
@@ -48,7 +48,10 @@ def compact(owner, name, head, rep):
 
 def run(job):
     owner, name = job['owner'], job['name']
-    def prog(m): job['progress'] = m
+    t0 = time.time()
+    def prog(m):
+        job['progress'] = m
+        print('job %s/%s %.1fs %s' % (owner, name, time.time() - t0, m), flush=True)
     try:
         env = {**os.environ, 'GIT_TERMINAL_PROMPT': '0'}
         prog('finding the repository')
@@ -65,13 +68,14 @@ def run(job):
         shutil.rmtree(d, ignore_errors=True)
         prog('copying the history (not the files)')
         cl = subprocess.run(['git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '--single-branch', '--depth', str(MAX_COMMITS), 'https://github.com/%s/%s' % (owner, name), d],
-                            capture_output=True, text=True, timeout=150, env=env)
+                            capture_output=True, text=True, timeout=90, env=env)
         if cl.returncode != 0:
             raise ValueError('We could not copy this repository from GitHub. Try again in a minute.')
         prog('dating the commits')
         rep = analyze.analyze(d, MAX_COMMITS, progress=prog, ref='HEAD', budget=int(os.environ.get('CARBON_BUDGET', '90')), max_blobs=int(os.environ.get('CARBON_MAX_BLOBS', '160')))
         out = compact(owner, name, head, rep)
         json.dump(out, open(cp, 'w'))
+        print('job %s/%s done %.1fs level=%s' % (owner, name, time.time() - t0, out['summary']['level']), flush=True)
         job.update(state='done', report=out)
     except subprocess.TimeoutExpired:
         job.update(state='error', error='This repository is too large to copy in time for the demo. Try one of the candidate\'s own, smaller repositories.')

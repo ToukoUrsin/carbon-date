@@ -16,6 +16,11 @@ Findings (never a verdict about a person):
 Usage: analyze.py REPO_DIR [--out report.json] [--max-commits N]
 """
 import subprocess, json, sys, os, re, base64, urllib.request, urllib.error, datetime, threading, time, tomllib
+try:
+    import orjson
+    def _loads(b): return orjson.loads(b)
+except Exception:
+    def _loads(b): return json.loads(b)
 from concurrent.futures import ThreadPoolExecutor
 
 SLACK = 48 * 3600
@@ -46,7 +51,7 @@ def http_json(url, headers=None):
     for i in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60) as r:
-                return json.load(r)
+                return _loads(r.read())
         except urllib.error.HTTPError as e:
             if e.code in (404, 410):
                 return None
