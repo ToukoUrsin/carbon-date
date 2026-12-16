@@ -47,7 +47,7 @@ export default function Home() {
         <figure className="hero-fig">
           {feat ? <>
             <div className="fig-head">
-              <YearGlyph from={fromY} to={toY} cell={12} tone={bad.length ? 'red' : 'amber'} />
+              <YearGlyph from={fromY} to={toY} cell={16} tone={bad.length ? 'red' : 'amber'} />
               <figcaption><span className="mono">{feat.repo}</span>{feat.label ? <span className="tag">{feat.label}</span> : null}<br />
                 {bad.length ? <>Commits dated <b className="mono">{fromY}</b> contain packages first published in <b className="mono red-t">{toY}</b>.</>
                   : amber && sit ? <>{sit.commits} commits dated <b className="mono">{fromY}</b> to {year(Date.parse(sit.author_to) / 1000)} were all recorded within {Math.max(1, Math.round((Date.parse(sit.committed_to) - Date.parse(sit.committed_from)) / 60000))} minutes on <b className="mono amber-t">{day(Date.parse(sit.committed_from) / 1000)}</b>.</>

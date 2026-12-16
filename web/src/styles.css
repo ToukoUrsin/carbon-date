@@ -111,3 +111,38 @@ table.receipts{width:100%;border-collapse:collapse;font-size:15px}
   .hero-fig{padding:14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.arc{fill:none;stroke-width:1;opacity:.28;animation:arcin 1.2s ease-out both}
+.arc-red{stroke:var(--red)} .arc-amber{stroke:#D98A1F}
+@keyframes arcin{from{opacity:0}to{opacity:.28}}
+.callout line{stroke:currentColor;stroke-width:1}
+.callout{color:var(--red-ink)} .callout.amber{color:#A9650F}
+.callout text{font-size:13px}
+/* home: one column, figure full width */
+.home .hero{grid-template-columns:minmax(0,1fr);gap:28px;padding:56px 0 8px}
+.home .hero-copy{max-width:760px}
+.home h1{font-size:clamp(40px,6vw,76px)}
+.examples{flex-direction:row;flex-wrap:wrap;gap:10px;border-top:0;margin-top:22px}
+.ex{border:1px solid var(--grid2);border-radius:99px;padding:8px 14px;flex-direction:row;gap:8px;align-items:baseline;background:#fff}
+.ex:hover{border-color:var(--ink)}
+.ex-note{display:none}
+.hero-fig{padding:28px}
+.fig-head figcaption{font-size:17px;max-width:46ch}
+/* report: glyph as badge */
+.verdict-row{flex-direction:column-reverse;align-items:flex-start;gap:20px}
+.badge{display:flex;gap:14px;align-items:center}
+.badge span{font:500 13px var(--sans);color:var(--mute)}
+.cand{max-width:none}
+@media (max-width:640px){
+  .check input{flex:none;height:54px;font-size:16px}
+  table.receipts thead{display:none}
+  table.receipts, .receipts tbody, .receipts tr, .receipts td{display:block;width:100%}
+  .receipts tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .receipts td{border:0;padding:2px 0}
+  .receipts td:nth-child(2)::before{content:'Dated ';color:var(--mute);font-family:var(--sans)}
+  .receipts td:nth-child(4)::before{content:'First published ';color:var(--mute);font-family:var(--sans)}
+  .receipts .msg{white-space:normal}
+  .hero-fig{padding:14px}
+}
+.lbl{display:none}
+@media (max-width:640px){.lbl{display:inline;font-family:var(--sans);color:var(--mute)} .prose .receipts td:nth-child(2)::before,.prose .receipts td:nth-child(4)::before{content:none}}

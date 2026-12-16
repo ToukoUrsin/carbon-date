@@ -67,7 +67,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
           <h1 className="verdict">{verdict}</h1>
           <p className="lede">{sub}</p>
         </div>
-        {toY ? <YearGlyph from={fromY} to={toY} cell={11} tone={bad.length ? 'red' : 'amber'} label={`commits dated ${fromY}, contents from ${toY}`} /> : null}
+        {toY ? <div className="badge"><YearGlyph from={fromY} to={toY} cell={9} tone={bad.length ? 'red' : 'amber'} label={`commits dated ${fromY}, contents from ${toY}`} /><span>{bad.length ? 'Contents from' : 'Recorded in'} {toY}</span></div> : null}
       </div>
       <section className="fig">
         <Graph commits={rep.commits} amber={s.level === 'amber'} />

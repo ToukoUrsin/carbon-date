@@ -29,6 +29,6 @@ export default function Method() {
 }
 function Eval({ e }: { e: Num }) {
   return <div className="tbl-wrap"><table className="receipts"><thead><tr><th>Method</th><th>Faked histories caught</th><th>Honest histories wrongly flagged</th></tr></thead>
-    <tbody>{(e.rows || []).map((r: Num) => <tr key={r.name}><td>{r.name}</td><td className="mono">{r.caught}</td><td className="mono">{r.false_flags}</td></tr>)}</tbody></table>
+    <tbody>{(e.rows || []).map((r: Num) => <tr key={r.name}><td>{r.name}</td><td className="mono"><span className="lbl">Caught </span>{r.caught}</td><td className="mono"><span className="lbl">Wrongly flagged </span>{r.false_flags}</td></tr>)}</tbody></table>
     {e.note && <p className="small muted">{e.note}</p>}</div>
 }
