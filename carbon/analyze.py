@@ -107,6 +107,7 @@ def crates(name):
     if k in CACHE: return CACHE[k]
     if DEADLINE and time.time() > DEADLINE: return {}
     with _crates_lock:   # crates.io asks for at most 1 request per second
+        if DEADLINE and time.time() > DEADLINE: return {}
         time.sleep(1.0)
         d = http_json('https://crates.io/api/v1/crates/%s/versions' % name)
     out = {}
@@ -364,15 +365,44 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         commits.append({'sha': h, 'parents': parents.split(), 'at': int(at), 'ct': int(ct), 'subject': subj[:120]})
     paths = sorted({p for p in git(repo, 'log', *scope, '--name-only', '--format=', '-n', str(max_commits)).split('\n') if p and relevant(p)})
     trees = {}
-    for c in commits:
-        files = {}
-        if paths:
-            for l in git(repo, 'ls-tree', '-r', c['sha'], '--', *paths).split('\n'):
-                if not l or '\t' not in l: continue
+    if paths:
+        # one git call: each commit's changes to the relevant files (against its first parent), then replay oldest first
+        raw = git(repo, 'log', *scope, '-m', '--full-history', '--topo-order', '--raw', '--no-abbrev', '--no-renames',
+                  '--format=%x01%H %P', '-n', str(max_commits), '--', *paths)
+        changes = {}
+        cur = None
+        for l in raw.split('\n'):
+            if l.startswith('\x01'):
+                parts = l[1:].split(); h = parts[0]
+                cur = h if h not in changes else None   # with -m, keep only the diff against the first parent
+                if cur: changes[cur] = {}
+            elif l.startswith(':') and cur:
                 meta, p = l.split('\t', 1)
-                parts = meta.split()
-                if len(parts) >= 3 and parts[1] == 'blob' and relevant(p): files[p] = parts[2]
-        trees[c['sha']] = files
+                f = meta.split()
+                if relevant(p): changes[cur][p] = None if f[4].startswith('D') else f[3]
+        byh = {c['sha']: c for c in commits}
+        order = git(repo, 'rev-list', '--topo-order', '--reverse', *scope, '-n', str(max_commits)).split()
+        def ls(h):
+            out = {}
+            for l in git(repo, 'ls-tree', '-r', h, '--', *paths).split('\n'):
+                if not l or '\t' not in l: continue
+                meta, p = l.split('\t', 1); parts = meta.split()
+                if len(parts) >= 3 and parts[1] == 'blob' and relevant(p): out[p] = parts[2]
+            return out
+        for h in order:
+            c = byh.get(h)
+            if c is None: continue
+            par = c['parents'][0] if c['parents'] else None
+            if par is None or par not in trees:
+                trees[h] = ls(h)     # root or shallow boundary
+                continue
+            st = dict(trees[par])
+            for p, b in changes.get(h, {}).items():
+                if b is None: st.pop(p, None)
+                else: st[p] = b
+            trees[h] = st
+    for c in commits:
+        trees.setdefault(c['sha'], {})
     blobs = {}
     for fs in trees.values():
         for p, bl in fs.items(): blobs.setdefault(bl, p)

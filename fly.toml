@@ -3,6 +3,12 @@ primary_region = "arn"
 
 [build]
 
+[env]
+  CARBON_WORKERS = "3"
+  CARBON_NPM_PARALLEL = "6"
+  CARBON_BUDGET = "60"
+  CARBON_MAX_BLOBS = "160"
+
 [http_service]
   internal_port = 8080
   force_https = true
