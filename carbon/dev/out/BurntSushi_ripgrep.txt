@@ -1,0 +1,74 @@
+{
+ "summary": {
+  "commits": 2421,
+  "datable": 2338,
+  "impossible": 0,
+  "own_change": 20,
+  "rebased_notes": 137,
+  "one_sitting": {
+   "commits": 65,
+   "author_span_days": 621,
+   "committed_from": "2025-09-20T01:08Z",
+   "committed_to": "2025-09-20T01:08Z",
+   "author_from": "2024-01-08T08:10Z",
+   "author_to": "2025-09-19T21:17Z"
+  },
+  "first_author_date": "2016-02-27T16:07Z",
+  "last_author_date": "2026-11-24T14:57Z",
+  "seconds": 534.3,
+  "pins": 25862,
+  "pins_dated": 25862,
+  "unknown_version": 0,
+  "hash_mismatch_dropped": 0,
+  "npm_hash_verified": 0,
+  "toolchain_facts": 601,
+  "level": "red"
+ },
+ "examples": [
+  {
+   "sha": "53279db4143f4307c2b1b27f2cd32a43b0496205",
+   "author": "2024-09-12T14:27Z",
+   "committer": "2025-09-20T01:08Z",
+   "floor": {
+    "kind": "crates",
+    "what": "cc 1.2.28",
+    "date": "2025-07-04T12:07Z",
+    "verified": true,
+    "src": "https://crates.io/crates/cc/1.2.28",
+    "file": "Cargo.lock"
+   },
+   "impossible": false,
+   "own_change": true
+  },
+  {
+   "sha": "52115ab633cf04a60a43f2d3727cec729cda5c13",
+   "author": "2024-01-24T16:15Z",
+   "committer": "2025-09-20T01:08Z",
+   "floor": {
+    "kind": "crates",
+    "what": "cc 1.2.28",
+    "date": "2025-07-04T12:07Z",
+    "verified": true,
+    "src": "https://crates.io/crates/cc/1.2.28",
+    "file": "Cargo.lock"
+   },
+   "impossible": false,
+   "own_change": true
+  },
+  {
+   "sha": "082245dadb3854238e62b91aa95a46018cf16ef1",
+   "author": "2023-10-16T22:05Z",
+   "committer": "2023-11-21T04:51Z",
+   "floor": {
+    "kind": "crates",
+    "what": "termcolor 1.4.0",
+    "date": "2023-11-14T03:29Z",
+    "verified": true,
+    "src": "https://crates.io/crates/termcolor/1.4.0",
+    "file": "Cargo.lock"
+   },
+   "impossible": false,
+   "own_change": true
+  }
+ ]
+}

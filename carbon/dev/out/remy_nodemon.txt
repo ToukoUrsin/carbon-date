@@ -1,0 +1,28 @@
+{
+ "summary": {
+  "commits": 1624,
+  "datable": 1070,
+  "impossible": 0,
+  "own_change": 0,
+  "rebased_notes": 4,
+  "one_sitting": {
+   "commits": 29,
+   "author_span_days": 137,
+   "committed_from": "2014-12-05T09:26Z",
+   "committed_to": "2014-12-05T15:24Z",
+   "author_from": "2014-07-21T21:28Z",
+   "author_to": "2014-12-05T15:24Z"
+  },
+  "first_author_date": "2010-10-03T13:34Z",
+  "last_author_date": "2026-11-02T09:53Z",
+  "seconds": 88.2,
+  "pins": 46473,
+  "pins_dated": 46472,
+  "unknown_version": 1,
+  "hash_mismatch_dropped": 0,
+  "npm_hash_verified": 38824,
+  "toolchain_facts": 174,
+  "level": "amber"
+ },
+ "examples": []
+}

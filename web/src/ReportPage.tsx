@@ -1,0 +1,109 @@
+import { useEffect, useMemo, useState } from 'react'
+import { Report, Commit, getJSON, day, year, n, plural, allowed, sourceName } from './lib'
+import YearGlyph from './YearGlyph'
+import Graph from './Graph'
+
+type Job = { state: string; progress?: string; error?: string; report?: Report; position?: number | null }
+
+export default function ReportPage({ owner, name, candidate }: { owner: string; name: string; candidate: boolean }) {
+  const [rep, setRep] = useState<Report | null>(null)
+  const [job, setJob] = useState<Job | null>(null)
+  const [err, setErr] = useState('')
+  useEffect(() => {
+    let stop = false
+    setRep(null); setErr(''); setJob(null)
+    ;(async () => {
+      try { const r = await getJSON<Report>(`/api/report/${owner}/${name}`); if (!stop) setRep(r); return } catch {}
+      try {
+        const { id } = await getJSON<{ id: string }>('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ repo: owner + '/' + name }) })
+        while (!stop) {
+          const j = await getJSON<Job>('/api/check/' + id)
+          if (stop) return
+          setJob(j)
+          if (j.state === 'done' && j.report) { setRep(j.report); return }
+          if (j.state === 'error') { setErr(j.error || 'Something went wrong.'); return }
+          await new Promise(r => setTimeout(r, 1200))
+        }
+      } catch (e: any) { if (!stop) setErr(e.message || 'Something went wrong.') }
+    })()
+    return () => { stop = true }
+  }, [owner, name])
+
+  if (err) return <div className="wrap page"><p className="crumb mono">{owner}/{name}</p><h1 className="verdict">We could not check this repository.</h1><p className="lede">{err}</p><p><a href="/">Check another repository</a></p></div>
+  if (!rep) return <div className="wrap page"><p className="crumb mono">{owner}/{name}</p><h1 className="verdict">Dating the commits…</h1>
+    <p className="lede" aria-live="polite">{job?.state === 'queued' && job.position ? `Waiting for a free slot (${job.position} ahead).` : (job?.progress ? cap(job.progress) + '.' : 'Starting.')} Small repositories take under a minute; large ones a few minutes.</p>
+    <div className="building" aria-hidden="true"><YearGlyph from={new Date().getUTCFullYear()} cell={10} play={false} /></div></div>
+  return <Body rep={rep} candidate={candidate} />
+}
+function cap(s: string) { return s.charAt(0).toUpperCase() + s.slice(1) }
+
+function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
+  const s = rep.summary
+  const bad = useMemo(() => rep.commits.filter(c => c.k === 'impossible').sort((a, b) => (b.f! - b.c) - (a.f! - a.c)), [rep])
+  const [showAll, setShowAll] = useState(false)
+  const [copied, setCopied] = useState(false)
+  const fromY = bad.length ? year(Math.min(...bad.map(c => c.a))) : (rep.commits.length ? year(Math.min(...rep.commits.map(c => c.a))) : new Date().getUTCFullYear())
+  const toY = bad.length ? year(Math.min(...bad.map(allowed))) : undefined
+  const verdict = s.level === 'red'
+    ? <>{plural(s.impossible, 'commit was', 'commits were')} recorded before something inside {s.impossible === 1 ? 'it' : 'them'} existed.</>
+    : s.level === 'grey' ? <>Nothing in this repository can be dated.</>
+    : <>Every datable commit is consistent with its contents.</>
+  const sub = s.level === 'red'
+    ? <>Each one pins a package version that was published after the date the commit carries. Git cannot record that honestly unless the computer's clock was wrong. The proof for each is below.</>
+    : s.level === 'grey' ? <>It has no package lock files or tool versions to check against. That is common for small projects and says nothing bad about the author.</>
+    : <>{n(s.datable)} of {n(s.commits)} commits were checked against {n(s.pins_dated + s.toolchain_facts)} public publish dates. None was recorded before its contents existed.</>
+  const link = location.origin + '/r/' + rep.repo + '?view=candidate'
+  return (
+    <div className="wrap page">
+      {candidate && <div className="cand" role="note"><b>For the candidate.</b> This is exactly what the hiring team sees about this repository. If a finding has an honest cause (a wrong computer clock, a rebuilt history, a repository moved from another host), tell them which commits and why: the commit list below makes that easy.</div>}
+      <p className="crumb"><a className="mono" href={rep.url} rel="noopener">{rep.repo}</a>{rep.label && <span className="tag">{rep.label}</span>}<span className="muted"> · checked {day(rep.analyzed_at)} at commit <span className="mono">{rep.head.slice(0, 7)}</span></span></p>
+      {rep.note && <p className="note-line">{rep.note}</p>}
+      <div className={'verdict-row lvl-' + s.level}>
+        <div>
+          <h1 className="verdict">{verdict}</h1>
+          <p className="lede">{sub}</p>
+        </div>
+        {toY ? <YearGlyph from={fromY} to={toY} cell={11} label={`commits dated ${fromY}, contents from ${toY}`} /> : null}
+      </div>
+      <section className="fig">
+        <Graph commits={rep.commits} />
+        <div className="legend"><span><i className="sw g" />Where the commit dates put the work</span>{bad.length > 0 && <span><i className="sw r" />Moved to the earliest date its contents allow</span>}<span><i className="sw k" />Contents consistent with the date</span></div>
+      </section>
+      {bad.length > 0 && <section>
+        <h2>The proof, commit by commit</h2>
+        <div className="tbl-wrap"><table className="receipts">
+          <thead><tr><th>Commit</th><th>Date it carries</th><th>It contains</th><th>First published</th><th>Public record</th></tr></thead>
+          <tbody>{(showAll ? bad : bad.slice(0, 12)).map(c => <Row key={c.s} c={c} repo={rep.repo} />)}</tbody>
+        </table></div>
+        {bad.length > 12 && !showAll && <button className="more" onClick={() => setShowAll(true)}>Show all {n(bad.length)}</button>}
+      </section>}
+      <section className="notes">
+        <h2>Honest explanations we already ruled in or out</h2>
+        <ul>
+          {s.rebased_notes > 0 && <li><b>{plural(s.rebased_notes, 'commit has', 'commits have')} an older author date than {s.rebased_notes === 1 ? 'its' : 'their'} contents</b> but a commit date that fits. That is what rebasing or cherry-picking does, so {s.rebased_notes === 1 ? 'it is' : 'they are'} not counted.</li>}
+          {s.one_sitting && <li><b>{n(s.one_sitting.commits)} commits spanning {n(s.one_sitting.author_span_days)} days were all recorded between {s.one_sitting.committed_from.slice(0, 10)} {s.one_sitting.committed_from.slice(11, 16)} and {s.one_sitting.committed_to.slice(11, 16)} UTC.</b> History tools and imports from other hosts do this honestly; contribution-graph generators do it too. This is context, not a finding.</li>}
+          {s.commits - s.datable > 0 && <li><b>{n(s.commits - s.datable)} commits could not be dated</b> because they contain no lock files or tool versions. Nothing is inferred about them.</li>}
+          <li>A computer with a wrong clock can produce an impossible date honestly. If a finding comes from one machine on one day, ask.</li>
+        </ul>
+      </section>
+      {!candidate && <section className="share">
+        <h2>Ask the candidate</h2>
+        <p>Send them the same report. They see exactly what you see and can explain any commit.</p>
+        <div className="copy"><input readOnly value={link} aria-label="Link for the candidate" onFocus={e => e.currentTarget.select()} />
+          <button onClick={() => { navigator.clipboard?.writeText(link).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1800) }) }}>{copied ? 'Copied' : 'Copy link'}</button></div>
+      </section>}
+      <p className="small muted">Checked {n(s.commits)} commits{s.commits >= rep.max_commits ? ` (the newest ${n(rep.max_commits)})` : ''} on the default branch in {s.seconds} s. {n(s.npm_hash_verified)} npm package versions matched the registry's own file hash. <a href="/method">How this works and its measured error rates</a>.</p>
+    </div>
+  )
+}
+
+function Row({ c, repo }: { c: Commit; repo: string }) {
+  const gapDays = Math.round((c.f! - c.c) / 86400)
+  return <tr>
+    <td><a className="mono" href={`https://github.com/${repo}/commit/${c.s}`} rel="noopener">{c.s.slice(0, 7)}</a><div className="msg">{c.m}</div></td>
+    <td className="mono">{day(c.c)}{c.a !== c.c && Math.abs(c.a - c.c) > 86400 ? <div className="msg">written {day(c.a)}</div> : null}</td>
+    <td><span className="mono">{c.w}</span><div className="msg">in {c.fi}</div></td>
+    <td className="mono red-t">{day(c.f!)}<div className="msg">{gapDays} days later</div></td>
+    <td><a href={c.src} rel="noopener">{sourceName(c.kd)}</a>{c.v ? <div className="msg">file hash matches</div> : null}</td>
+  </tr>
+}

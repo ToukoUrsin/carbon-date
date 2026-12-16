@@ -1,0 +1,43 @@
+{
+ "summary": {
+  "commits": 1119,
+  "datable": 475,
+  "impossible": 0,
+  "own_change": 1,
+  "rebased_notes": 62,
+  "one_sitting": {
+   "commits": 61,
+   "author_span_days": 464,
+   "committed_from": "2019-06-07T14:09Z",
+   "committed_to": "2019-06-07T14:48Z",
+   "author_from": "2018-02-24T16:53Z",
+   "author_to": "2019-06-04T04:25Z"
+  },
+  "first_author_date": "2013-09-03T20:40Z",
+  "last_author_date": "2026-12-12T16:32Z",
+  "seconds": 25.6,
+  "pins": 152,
+  "pins_dated": 151,
+  "unknown_version": 1,
+  "hash_mismatch_dropped": 0,
+  "npm_hash_verified": 0,
+  "toolchain_facts": 330,
+  "level": "red"
+ },
+ "examples": [
+  {
+   "sha": "8eaca5f0f49ad747a0722d39dca7a75c34abd21a",
+   "author": "2019-06-07T19:48Z",
+   "committer": "2021-06-30T18:08Z",
+   "floor": {
+    "kind": "go",
+    "what": "github.com/spf13/viper v1.8.0",
+    "date": "2021-06-16T01:06Z",
+    "src": "https://proxy.golang.org/github.com/spf13/viper/@v/v1.8.0.info",
+    "file": "go.mod"
+   },
+   "impossible": false,
+   "own_change": true
+  }
+ ]
+}

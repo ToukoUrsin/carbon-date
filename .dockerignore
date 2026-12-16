@@ -1,0 +1,8 @@
+**/node_modules
+web/dist
+carbon/dev
+carbon/realcase
+carbon/eval
+testset
+.git
+**/__pycache__

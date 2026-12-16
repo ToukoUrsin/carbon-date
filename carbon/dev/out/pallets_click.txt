@@ -1,0 +1,71 @@
+{
+ "summary": {
+  "commits": 3448,
+  "datable": 2418,
+  "impossible": 56,
+  "own_change": 2,
+  "rebased_notes": 48,
+  "one_sitting": {
+   "commits": 40,
+   "author_span_days": 948,
+   "committed_from": "2018-05-15T13:39Z",
+   "committed_to": "2018-05-15T19:15Z",
+   "author_from": "2015-10-10T18:38Z",
+   "author_to": "2018-05-15T19:15Z"
+  },
+  "first_author_date": "2014-04-24T09:51Z",
+  "last_author_date": "2026-12-10T00:37Z",
+  "seconds": 113.5,
+  "pins": 2306,
+  "pins_dated": 2291,
+  "unknown_version": 15,
+  "hash_mismatch_dropped": 0,
+  "npm_hash_verified": 0,
+  "toolchain_facts": 229,
+  "level": "red"
+ },
+ "examples": [
+  {
+   "sha": "8b19813f2bfca99f1018a587a8cf54fc959f2e5d",
+   "author": "2026-08-22T04:31Z",
+   "committer": "2026-08-22T04:31Z",
+   "floor": {
+    "kind": "pypi",
+    "what": "click==8.5.0",
+    "date": "2026-08-26T13:33Z",
+    "src": "https://pypi.org/project/click/8.5.0/",
+    "file": "uv.lock"
+   },
+   "impossible": true,
+   "own_change": false
+  },
+  {
+   "sha": "c06d2d0a6aee6bcc50bd8257be2a4a592f4e75d0",
+   "author": "2026-04-17T22:00Z",
+   "committer": "2026-04-17T22:00Z",
+   "floor": {
+    "kind": "pypi",
+    "what": "click==8.3.3",
+    "date": "2026-04-22T15:11Z",
+    "src": "https://pypi.org/project/click/8.3.3/",
+    "file": "uv.lock"
+   },
+   "impossible": true,
+   "own_change": false
+  },
+  {
+   "sha": "c9e60ee1b3565ccf6ef206c69dcda75d96bd5772",
+   "author": "2026-03-02T05:43Z",
+   "committer": "2026-04-11T10:11Z",
+   "floor": {
+    "kind": "pypi",
+    "what": "click==8.3.2",
+    "date": "2026-04-03T19:14Z",
+    "src": "https://pypi.org/project/click/8.3.2/",
+    "file": "uv.lock"
+   },
+   "impossible": false,
+   "own_change": true
+  }
+ ]
+}

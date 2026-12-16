@@ -1,0 +1,18 @@
+[
+ {
+  "repo": "example/backdated-portfolio",
+  "title": "A backdated portfolio (synthetic)",
+  "note": "48 commits dated 2019 to 2021, packages installed in December 2026",
+  "synthetic": true
+ },
+ {
+  "repo": "typicode/json-server",
+  "title": "typicode/json-server",
+  "note": "A popular real project: consistent"
+ },
+ {
+  "repo": "remy/nodemon",
+  "title": "remy/nodemon",
+  "note": "A real project with old rebased commits: consistent"
+ }
+]

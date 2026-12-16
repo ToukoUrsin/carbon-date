@@ -5,3 +5,7 @@ dist/
 .venv/
 __pycache__/
 *.mp4
+carbon/data/registry_cache.json
+carbon/data/*.tmp
+carbon/dev/work/
+carbon/realcase/clones/

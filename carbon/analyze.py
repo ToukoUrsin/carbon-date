@@ -1,0 +1,470 @@
+#!/usr/bin/env python3
+"""Carbon Date analyzer.
+
+Dates every commit of a git history against clocks its author cannot set:
+  * registries: the publish time of every package version a commit pins (npm with tarball hash check, PyPI, crates.io, Go module proxy)
+  * toolchains: the earliest public date of the Node/Python/Go/Rust/GitHub Actions/runner version a config file names (data/toolchain.json)
+and reports, per commit, the newest such fact (its "floor": the commit cannot be older than this).
+
+Findings (never a verdict about a person):
+  impossible       the commit's COMMIT date is before its floor - SLACK. Git cannot produce this honestly except with a wrong
+                   system clock: the commit was recorded before something it contains existed.
+  own_change       the commit's AUTHOR date is before the floor of a fact its own change introduced (not inherited from a parent).
+  rebased_note     the author date is before an inherited floor only: what rebases and cherry-picks do. Shown as a note.
+  one_sitting      many commits whose author dates span months or years were all committed within one short window.
+                   Honest history rewrites (filter-branch, imports) do this too, so it is context, not a finding.
+Usage: analyze.py REPO_DIR [--out report.json] [--max-commits N]
+"""
+import subprocess, json, sys, os, re, base64, urllib.request, urllib.error, datetime, threading, time, tomllib
+from concurrent.futures import ThreadPoolExecutor
+
+SLACK = 48 * 3600
+HERE = os.path.dirname(os.path.abspath(__file__))
+CACHE_PATH = os.environ.get('CARBON_CACHE', os.path.join(HERE, 'data', 'registry_cache.json'))
+UA = {'User-Agent': 'carbon-date/1.0 (+https://github.com/ToukoUrsin)'}
+TOOL = json.load(open(os.path.join(HERE, 'data', 'toolchain.json')))
+_lock = threading.Lock()
+try:
+    CACHE = json.load(open(CACHE_PATH))
+except Exception:
+    CACHE = {}
+
+def ts(s):
+    s = s.strip().replace('Z', '+00:00')
+    if len(s) == 10:
+        s += 'T00:00:00+00:00'
+    d = datetime.datetime.fromisoformat(s)
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=datetime.timezone.utc)
+    return d.timestamp()
+
+def iso(t):
+    return datetime.datetime.fromtimestamp(t, datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
+
+def http_json(url, headers=None):
+    h = dict(UA); h.update(headers or {})
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return None
+            time.sleep(1 + 2 * i)
+        except Exception:
+            time.sleep(1 + 2 * i)
+    return None
+
+# ---------- registries: name -> {version: [publish_ts, sha512_integrity, sha1hex]} ----------
+def npm(name):
+    k = 'npm:' + name
+    if k in CACHE: return CACHE[k]
+    d = http_json('https://registry.npmjs.org/' + name.replace('/', '%2f'))
+    out = {}
+    if d and 'time' in d:
+        for v, info in (d.get('versions') or {}).items():
+            if v in d['time']:
+                dist = info.get('dist', {})
+                out[v] = [ts(d['time'][v]), dist.get('integrity'), dist.get('shasum')]
+    with _lock: CACHE[k] = out
+    return out
+
+def pypi(name):
+    k = 'pypi:' + name.lower().replace('_', '-')
+    if k in CACHE: return CACHE[k]
+    d = http_json('https://pypi.org/pypi/%s/json' % name)
+    out = {}
+    if d:
+        for v, files in (d.get('releases') or {}).items():
+            t = [ts(f['upload_time_iso_8601']) for f in files if f.get('upload_time_iso_8601')]
+            if t: out[v] = [min(t), None, None]
+    with _lock: CACHE[k] = out
+    return out
+
+_crates_lock = threading.Lock()
+def crates(name):
+    k = 'crates:' + name
+    if k in CACHE: return CACHE[k]
+    with _crates_lock:   # crates.io asks for at most 1 request per second
+        time.sleep(1.0)
+        d = http_json('https://crates.io/api/v1/crates/%s/versions' % name)
+    out = {}
+    for v in (d or {}).get('versions') or []:
+        if v.get('num') and v.get('created_at'):
+            out[v['num']] = [ts(v['created_at']), None, v.get('checksum')]
+    with _lock: CACHE[k] = out
+    return out
+
+def gomod(mod, ver):
+    k = 'go:%s@%s' % (mod, ver)
+    if k in CACHE: return CACHE[k]
+    esc = re.sub(r'[A-Z]', lambda m: '!' + m.group(0).lower(), mod)
+    d = http_json('https://proxy.golang.org/%s/@v/%s.info' % (esc, ver))
+    out = ts(d['Time']) if d and d.get('Time') else None
+    with _lock: CACHE[k] = out
+    return out
+
+def save_cache():
+    with _lock:
+        tmp = CACHE_PATH + '.tmp'
+        json.dump(CACHE, open(tmp, 'w'))
+        os.replace(tmp, CACHE_PATH)
+
+# ---------- which files can carry a date ----------
+LOCKS = ('package-lock.json', 'npm-shrinkwrap.json', 'yarn.lock', 'pnpm-lock.yaml', 'poetry.lock', 'Pipfile.lock', 'uv.lock', 'Cargo.lock', 'go.mod', 'constraints.txt')
+TOOLFILES = ('package.json', '.nvmrc', '.node-version', '.python-version', 'runtime.txt', 'pyproject.toml', 'setup.py', 'setup.cfg', 'Cargo.toml', 'rust-toolchain', 'rust-toolchain.toml')
+def relevant(p):
+    if '/node_modules/' in '/' + p or '/vendor/' in '/' + p or '/third_party/' in '/' + p:
+        return False
+    b = p.rsplit('/', 1)[-1]
+    if b in LOCKS or b in TOOLFILES:
+        return True
+    if re.match(r'requirements.*\.txt$', b):
+        return True
+    if b.startswith('Dockerfile') or b.endswith('.dockerfile'):
+        return True
+    if p.startswith('.github/workflows/') and b.endswith(('.yml', '.yaml')):
+        return True
+    return False
+
+PUB_NPM = ('https://registry.npmjs.org/', 'https://registry.yarnpkg.com/')
+
+def tool_fact(group, key, where):
+    """earliest date of a toolchain version, conservative; returns fact or None"""
+    if group == 'actions':
+        # GitHub Actions major tags existed before their first listed release (measured: setup-python v2 used months
+        # before its first listed v2 release), so action versions are not used as a clock.
+        return None
+        tbl = TOOL['actions'].get(where[0])
+        if not tbl or key not in tbl['v']: return None
+        return {'kind': 'toolchain', 'what': '%s@%s' % (where[0], key), 'date': ts(tbl['v'][key]), 'src': tbl['src']}
+    tbl = TOOL.get(group)
+    if not tbl or key not in tbl['v']: return None
+    label = {'node': 'Node.js %s', 'python': 'Python %s', 'go': 'Go %s', 'rust_edition': 'Rust edition %s', 'runner': 'runner %s'}[group] % key
+    return {'kind': 'toolchain', 'what': label, 'date': ts(tbl['v'][key]), 'src': tbl['src']}
+
+def minor(v):
+    m = re.match(r'(\d+)\.(\d+)', v)
+    return '%s.%s' % (m.group(1), m.group(2)) if m else None
+
+def parse(path, text):
+    """-> (pins, facts). pins: (eco, name, version, integrity). facts: toolchain facts (already dated)."""
+    b = path.rsplit('/', 1)[-1]
+    pins, facts = [], []
+    try:
+        if b in ('package-lock.json', 'npm-shrinkwrap.json'):
+            d = json.loads(text)
+            if 'packages' in d:
+                for p, i in d['packages'].items():
+                    if not p or 'node_modules/' not in p or i.get('link') or 'version' not in i: continue
+                    r = i.get('resolved', '')
+                    if r and not r.startswith(PUB_NPM): continue
+                    pins.append(('npm', i.get('name') or p.split('node_modules/')[-1], i['version'], i.get('integrity')))
+            else:
+                def walk(deps):
+                    for n, i in (deps or {}).items():
+                        r = i.get('resolved', '')
+                        v = i.get('version', '')
+                        if v and (not r or r.startswith(PUB_NPM)) and not v.startswith(('file:', 'git', 'http', 'npm:')):
+                            pins.append(('npm', n, v, i.get('integrity')))
+                        walk(i.get('dependencies'))
+                walk(d.get('dependencies'))
+        elif b == 'yarn.lock':
+            for blk in re.split(r'\n\s*\n', text):
+                lines = blk.strip('\n').split('\n')
+                if not lines or lines[0].startswith('#') or not lines[0].rstrip().endswith(':'): continue
+                spec = lines[0].rstrip().rstrip(':').split(',')[0].strip().strip('"')
+                name = spec.rsplit('@', 1)[0] if spec.rfind('@') > 0 else spec
+                name = name.replace('@npm:', '@') if name.count('@') > 1 else name
+                f = {}
+                for l in lines[1:]:
+                    m = re.match(r'\s+"?(version|resolved|integrity|checksum)"?:?\s+"?([^"\n]+)"?', l)
+                    if m: f[m.group(1)] = m.group(2)
+                r = f.get('resolved', '')
+                if 'version' in f and (not r or r.startswith(PUB_NPM)) and '@workspace:' not in spec and '@patch:' not in spec:
+                    integ = f.get('integrity') or ('sha1hex:' + r.split('#')[1] if '#' in r else None)
+                    pins.append(('npm', name, f['version'], integ))
+        elif b == 'pnpm-lock.yaml':
+            for m in re.finditer(r"^\s{2}'?/?((?:@[^/@\s]+/)?[^@\s/']+)[@/](\d+\.\d+\.\d+[^:'(\s]*)", text, re.M):
+                pins.append(('npm', m.group(1), m.group(2), None))
+        elif re.match(r'requirements.*\.txt$', b) or b == 'constraints.txt':
+            for l in text.split('\n'):
+                m = re.match(r'^\s*([A-Za-z0-9_.\-]+)(\[[^\]]*\])?\s*==\s*([A-Za-z0-9_.!+\-]+)', l)
+                if m: pins.append(('pypi', m.group(1), m.group(3), None))
+        elif b in ('poetry.lock', 'uv.lock'):
+            d = tomllib.loads(text)
+            for p in d.get('package', []):
+                src = p.get('source') or {}
+                if isinstance(src, dict) and (src.get('type') in ('git', 'directory', 'file', 'url', 'editable', 'virtual') or any(k in src for k in ('editable', 'virtual', 'directory', 'path', 'git', 'url'))): continue
+                if isinstance(src, dict) and src.get('registry') and 'pypi.org' not in src.get('registry'): continue
+                if p.get('name') and p.get('version'): pins.append(('pypi', p['name'], p['version'], None))
+        elif b == 'Pipfile.lock':
+            d = json.loads(text)
+            for sec in ('default', 'develop'):
+                for n, i in (d.get(sec) or {}).items():
+                    v = (i.get('version') or '')
+                    if v.startswith('=='): pins.append(('pypi', n, v[2:], None))
+        elif b == 'Cargo.lock':
+            d = tomllib.loads(text)
+            for p in d.get('package', []):
+                if 'registry+https://github.com/rust-lang/crates.io-index' == p.get('source'):
+                    pins.append(('crates', p['name'], p['version'], p.get('checksum')))
+        elif b == 'go.mod':
+            m = re.search(r'^go (\d+\.\d+)', text, re.M)
+            if m:
+                f = tool_fact('go', m.group(1), None)
+                if f: facts.append(f)
+            for mm in re.finditer(r'^\s*(?:require\s+)?([\w.\-]+\.[\w.\-/~]+)\s+(v[\w.\-+]+)', text, re.M):
+                mod, ver = mm.group(1), mm.group(2)
+                if mod in ('go', 'toolchain') or '+incompatible' in ver and False: pass
+                pins.append(('go', mod, ver, None))
+        elif b == 'package.json':
+            d = json.loads(text)
+            if isinstance(d.get('name'), str): facts.append({'kind': 'own_name', 'eco': 'npm', 'name': d['name']})
+            eng = ((d.get('engines') or {}).get('node') or '')
+            m = re.match(r'\s*(?:>=|\^|~)?\s*v?(\d+)', eng)
+            if m and not eng.strip().startswith(('<', '*')):
+                f = tool_fact('node', m.group(1), None)
+                if f: facts.append(f)
+        elif b in ('.nvmrc', '.node-version'):
+            m = re.match(r'\s*v?(\d+)', text)
+            if m:
+                f = tool_fact('node', m.group(1), None)
+                if f: facts.append(f)
+        elif b in ('.python-version', 'runtime.txt'):
+            m = re.search(r'(\d+\.\d+)', text)
+            if m:
+                f = tool_fact('python', m.group(1), None)
+                if f: facts.append(f)
+        elif b in ('pyproject.toml', 'setup.cfg', 'setup.py'):
+            mn = re.search(r'^\s*name\s*=\s*["\']([A-Za-z0-9_.\-]+)["\']', text, re.M)
+            if mn: facts.append({'kind': 'own_name', 'eco': 'pypi', 'name': mn.group(1)})
+            m = re.search(r'(?:requires-python|python_requires)\s*[=:]\s*["\']?\s*(?:>=|~=|==)\s*(\d+\.\d+)', text)
+            if m:
+                f = tool_fact('python', m.group(1), None)
+                if f: facts.append(f)
+        elif b == 'Cargo.toml':
+            mn = re.search(r'^\s*name\s*=\s*"([A-Za-z0-9_\-]+)"', text, re.M)
+            if mn: facts.append({'kind': 'own_name', 'eco': 'crates', 'name': mn.group(1)})
+            m = re.search(r'^\s*edition\s*=\s*"(\d{4})"', text, re.M)
+            if m:
+                f = tool_fact('rust_edition', m.group(1), None)
+                if f: facts.append(f)
+        elif b.startswith('Dockerfile') or b.endswith('.dockerfile'):
+            for m in re.finditer(r'^\s*FROM\s+(?:--platform=\S+\s+)?(?:docker\.io/)?(?:library/)?(node|python|golang):v?(\d+(?:\.\d+)?)', text, re.M | re.I):
+                img, v = m.group(1).lower(), m.group(2)
+                if img == 'node': f = tool_fact('node', v.split('.')[0], None)
+                elif img == 'python': f = tool_fact('python', minor(v) or v, None) if '.' in v else None
+                else: f = tool_fact('go', minor(v) or v, None) if '.' in v else None
+                if f: facts.append(f)
+        elif path.startswith('.github/workflows/'):
+            for m in re.finditer(r'uses:\s*["\']?(actions/[\w\-]+)@(v\d+)\b', text):
+                f = tool_fact('actions', m.group(2), (m.group(1),))
+                if f: facts.append(f)
+            for m in re.finditer(r'runs-on:\s*["\']?([a-z]+-\d+(?:\.\d+)?)', text):
+                f = tool_fact('runner', m.group(1), None)
+                if f: facts.append(f)
+            for m in re.finditer(r'node-version:\s*["\']?(\d+)(?:\.x)?["\']?\s*$', text, re.M):
+                f = tool_fact('node', m.group(1), None)
+                if f: facts.append(f)
+            for m in re.finditer(r'python-version:\s*["\']?(\d+\.\d+)["\']?\s*$', text, re.M):
+                f = tool_fact('python', m.group(1), None)
+                if f: facts.append(f)
+    except Exception:
+        pass
+    return pins, facts
+
+def same_tarball(lockint, sha512, sha1hex):
+    if not lockint: return None
+    if lockint.startswith('sha1hex:'): return (lockint[8:] == sha1hex) if sha1hex else None
+    for part in lockint.split():
+        if part.startswith('sha512-') and sha512:
+            return part == sha512 or part in sha512.split()
+        if part.startswith('sha1-') and sha1hex:
+            try: return base64.b64decode(part[5:]).hex() == sha1hex
+            except Exception: return None
+    return None
+
+def git(repo, *a):
+    return subprocess.run(['git', '-C', repo, *a], capture_output=True, text=True, errors='replace').stdout
+
+def pin_fact(e, n, v, integ):
+    if e == 'npm':
+        rec = npm(n).get(v)
+        if not rec: return None, 'unknown'
+        m = same_tarball(integ, rec[1], rec[2])
+        if m is False: return None, 'mismatch'
+        return {'kind': 'npm', 'what': '%s@%s' % (n, v), 'date': rec[0], 'verified': bool(m),
+                'src': 'https://registry.npmjs.org/%s' % n.replace('/', '%2f')}, 'ok'
+    if e == 'pypi':
+        rec = pypi(n).get(v)
+        if not rec: return None, 'unknown'
+        return {'kind': 'pypi', 'what': '%s==%s' % (n, v), 'date': rec[0], 'src': 'https://pypi.org/project/%s/%s/' % (n, v)}, 'ok'
+    if e == 'crates':
+        rec = crates(n).get(v)
+        if not rec: return None, 'unknown'
+        if integ and rec[2] and integ != rec[2]: return None, 'mismatch'
+        return {'kind': 'crates', 'what': '%s %s' % (n, v), 'date': rec[0], 'verified': bool(integ and rec[2]),
+                'src': 'https://crates.io/crates/%s/%s' % (n, v)}, 'ok'
+    if e == 'go':
+        m = re.search(r'-(\d{14})-[0-9a-f]{12}$', v)    # pseudo-version: carries the dependency commit's own time
+        t = None
+        if m:
+            t = datetime.datetime.strptime(m.group(1), '%Y%m%d%H%M%S').replace(tzinfo=datetime.timezone.utc).timestamp()
+            t2 = gomod(n, v)
+            t = t2 if t2 else t
+        else:
+            t = gomod(n, v)
+        if not t: return None, 'unknown'
+        return {'kind': 'go', 'what': '%s %s' % (n, v), 'date': t, 'src': 'https://proxy.golang.org/%s/@v/%s.info' % (n, v)}, 'ok'
+    return None, 'unknown'
+
+def analyze(repo, max_commits=4000, progress=None, ref=None):
+    t0 = time.time()
+    scope = [ref] if ref else ['--all']
+    raw = git(repo, 'log', *scope, '--date-order', '--format=%H\x1f%P\x1f%at\x1f%ct\x1f%s', '-n', str(max_commits))
+    commits = []
+    for l in raw.split('\n'):
+        if not l.strip(): continue
+        h, parents, at, ct, subj = (l.split('\x1f') + [''] * 5)[:5]
+        commits.append({'sha': h, 'parents': parents.split(), 'at': int(at), 'ct': int(ct), 'subject': subj[:120]})
+    paths = sorted({p for p in git(repo, 'log', *scope, '--name-only', '--format=', '-n', str(max_commits)).split('\n') if p and relevant(p)})
+    trees = {}
+    for c in commits:
+        files = {}
+        if paths:
+            for l in git(repo, 'ls-tree', '-r', c['sha'], '--', *paths).split('\n'):
+                if not l or '\t' not in l: continue
+                meta, p = l.split('\t', 1)
+                parts = meta.split()
+                if len(parts) >= 3 and parts[1] == 'blob' and relevant(p): files[p] = parts[2]
+        trees[c['sha']] = files
+    blobs = {}
+    for fs in trees.values():
+        for p, bl in fs.items(): blobs.setdefault(bl, p)
+    if progress: progress('reading %d config files' % len(blobs))
+    texts = {}
+    if blobs:
+        # one batch read (partial clones fetch missing blobs on demand)
+        inp = '\n'.join(blobs.keys()) + '\n'
+        out = subprocess.run(['git', '-C', repo, 'cat-file', '--batch'], input=inp.encode(), capture_output=True).stdout
+        i = 0
+        while i < len(out):
+            j = out.index(b'\n', i)
+            hdr = out[i:j].decode(errors='replace').split()
+            if len(hdr) < 3 or hdr[1] == 'missing':
+                i = j + 1; continue
+            size = int(hdr[2]); body = out[j + 1:j + 1 + size]
+            texts[hdr[0]] = body.decode(errors='replace')
+            i = j + 1 + size + 1
+    parsed = {bl: parse(p, texts.get(bl, '')) for bl, p in blobs.items()}
+    names = set()
+    for pins, _ in parsed.values():
+        for e, n, v, i in pins:
+            names.add((e, n) if e != 'go' else (e, n, v))
+    if progress: progress('looking up %d packages' % len(names))
+    def fetch(x):
+        if x[0] == 'npm': npm(x[1])
+        elif x[0] == 'pypi': pypi(x[1])
+        elif x[0] == 'crates': crates(x[1])
+        elif x[0] == 'go': gomod(x[1], x[2])
+    with ThreadPoolExecutor(24) as ex:
+        list(ex.map(fetch, names))
+    own_names = set()
+    for pins, facts in parsed.values():
+        for f in facts:
+            if f.get('kind') == 'own_name': own_names.add((f['eco'], f['name'].lower().replace('_', '-')))
+    stats = {'own_package_pins_skipped': 0, 'pins': 0, 'pins_dated': 0, 'unknown_version': 0, 'hash_mismatch_dropped': 0, 'npm_hash_verified': 0, 'toolchain_facts': 0}
+    blobfloor = {}
+    for bl, (pins, facts) in parsed.items():
+        best = None
+        for e, n, v, integ in pins:
+            if (e, n.lower().replace('_', '-')) in own_names:
+                stats['own_package_pins_skipped'] += 1; continue
+            stats['pins'] += 1
+            f, st = pin_fact(e, n, v, integ)
+            if st == 'unknown': stats['unknown_version'] += 1
+            if st == 'mismatch': stats['hash_mismatch_dropped'] += 1
+            if not f: continue
+            stats['pins_dated'] += 1
+            if f.get('verified') and f['kind'] == 'npm': stats['npm_hash_verified'] += 1
+            if best is None or f['date'] > best['date']: best = f
+        for f in facts:
+            if f.get('kind') == 'own_name': continue
+            stats['toolchain_facts'] += 1
+            if best is None or f['date'] > best['date']: best = f
+        if best:
+            best = dict(best); best['file'] = blobs[bl]
+        blobfloor[bl] = best
+    rows = []
+    for c in commits:
+        files = trees[c['sha']]
+        parent_files = {}
+        for ph in c['parents'][:1]:
+            parent_files = trees.get(ph) or {}
+        floor, own = None, None
+        for p, bl in files.items():
+            f = blobfloor.get(bl)
+            if not f: continue
+            if floor is None or f['date'] > floor['date']: floor = f
+            if parent_files.get(p) != bl and c['parents'] or (not c['parents']):
+                if own is None or f['date'] > own['date']: own = f
+        r = {'sha': c['sha'], 'author': iso(c['at']), 'committer': iso(c['ct']), 'at': c['at'], 'ct': c['ct'], 'subject': c['subject'], 'datable': floor is not None}
+        if floor:
+            r['floor'] = {k: (iso(v) if k == 'date' else v) for k, v in floor.items()}
+            r['floor_ts'] = floor['date']
+            r['impossible'] = c['ct'] < floor['date'] - SLACK
+            r['own_change'] = (not r['impossible']) and own is not None and c['at'] < own['date'] - SLACK
+            if r['own_change']:
+                r['own_floor'] = {k: (iso(v) if k == 'date' else v) for k, v in own.items()}
+            r['rebased_note'] = (not r['impossible']) and (not r['own_change']) and c['at'] < floor['date'] - SLACK
+            r['gap_days'] = round((c['ct'] - floor['date']) / 86400, 1)
+        rows.append(r)
+    # one sitting: commits committed within one window whose author dates span a long time
+    sitting = None
+    if len(commits) >= 10:
+        cts = sorted(commits, key=lambda c: c['ct'])
+        best = None
+        j = 0
+        for i in range(len(cts)):
+            while cts[i]['ct'] - cts[j]['ct'] > 6 * 3600: j += 1
+            win = cts[j:i + 1]
+            if len(win) >= 20 and len(win) >= 0.6 * len(commits):
+                span = (max(c['at'] for c in win) - min(c['at'] for c in win)) / 86400
+                if span >= 180 and (best is None or len(win) > best[0]):
+                    best = (len(win), span, win[0]['ct'], win[-1]['ct'], min(c['at'] for c in win), max(c['at'] for c in win))
+        if best:
+            sitting = {'commits': best[0], 'author_span_days': round(best[1]), 'committed_from': iso(best[2]), 'committed_to': iso(best[3]),
+                       'author_from': iso(best[4]), 'author_to': iso(best[5])}
+    dat = [r for r in rows if r['datable']]
+    summary = {
+        'commits': len(rows), 'datable': len(dat),
+        'impossible': sum(1 for r in dat if r['impossible']),
+        'own_change': sum(1 for r in dat if r.get('own_change')),
+        'rebased_notes': sum(1 for r in dat if r.get('rebased_note')),
+        'one_sitting': sitting,
+        'first_author_date': iso(min(c['at'] for c in commits)) if commits else None,
+        'last_author_date': iso(max(c['at'] for c in commits)) if commits else None,
+        'seconds': round(time.time() - t0, 1), **stats,
+    }
+    if summary['impossible']:
+        level = 'red'
+    elif sitting:
+        level = 'amber'
+    elif dat:
+        level = 'green'
+    else:
+        level = 'grey'
+    summary['level'] = level
+    save_cache()
+    return {'summary': summary, 'rows': rows}
+
+if __name__ == '__main__':
+    repo = sys.argv[1]
+    mx = int(sys.argv[sys.argv.index('--max-commits') + 1]) if '--max-commits' in sys.argv else 4000
+    rep = analyze(repo, mx, progress=lambda m: print(m, file=sys.stderr))
+    if '--out' in sys.argv:
+        json.dump(rep, open(sys.argv[sys.argv.index('--out') + 1], 'w'))
+    s = rep['summary']
+    ex = [r for r in rep['rows'] if r.get('impossible') or r.get('own_change')][:3]
+    print(json.dumps({'summary': s, 'examples': [{k: r[k] for k in ('sha', 'author', 'committer', 'floor', 'impossible', 'own_change') if k in r} for r in ex]}, indent=1))
