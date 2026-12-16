@@ -88,6 +88,35 @@ _tl = threading.local()
 def _dl():
     return getattr(_tl, 'deadline', None)
 
+def pypi_v(name, ver):
+    """upload time of one version (small request; the full project JSON can be tens of MB)"""
+    k = 'pypi:' + name.lower().replace('_', '-')
+    c = CACHE.get(k)
+    if c is not None and (ver in c or ('-' + ver) in c): return c
+    if _dl() and time.time() > _dl(): return c or {}
+    d = http_json('https://pypi.org/pypi/%s/%s/json' % (name, ver))
+    out = dict(c or {})
+    t = [ts(f['upload_time_iso_8601']) for f in ((d or {}).get('urls') or []) if f.get('upload_time_iso_8601')]
+    if t: out[ver] = [min(t), None, None]
+    else: out['-' + ver] = None
+    with _lock: CACHE[k] = out
+    return out
+
+_full = {}
+def pypi_full(name):
+    k = name.lower().replace('_', '-')
+    if k in _full: return _full[k]
+    saved = CACHE.pop('pypi:' + k, None)
+    dl = _dl(); _tl.deadline = None
+    try:
+        out = pypi(name)
+    finally:
+        _tl.deadline = dl
+        CACHE.pop('pypi:' + k, None)
+        if saved is not None: CACHE['pypi:' + k] = saved
+    _full[k] = out
+    return out
+
 def pypi(name):
     k = 'pypi:' + name.lower().replace('_', '-')
     if k in CACHE: return CACHE[k]
@@ -330,7 +359,7 @@ def pin_fact(e, n, v, integ):
         return {'kind': 'npm', 'what': '%s@%s' % (n, v), 'date': rec[0], 'verified': bool(m),
                 'src': 'https://registry.npmjs.org/%s' % n.replace('/', '%2f')}, 'ok'
     if e == 'pypi':
-        rec = pypi(n).get(v)
+        rec = CACHE.get('pypi:' + n.lower().replace('_', '-'), {}).get(v)
         if not rec: return None, 'unknown'
         return {'kind': 'pypi', 'what': '%s==%s' % (n, v), 'date': rec[0], 'src': 'https://pypi.org/project/%s/%s/' % (n, v)}, 'ok'
     if e == 'crates':
@@ -455,13 +484,13 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     names = set(); npm_want = {}
     for pins, _ in parsed.values():
         for e, n, v, i in pins:
-            names.add((e, n) if e != 'go' else (e, n, v))
+            names.add((e, n) if e not in ('go', 'pypi') else (e, n, v))
             if e == 'npm': npm_want.setdefault(n, set()).add(v)
     if progress: progress('looking up %d packages' % len(names))
     def fetch(x):
         _tl.deadline = deadline
         if x[0] == 'npm': npm(x[1], npm_want.get(x[1]))
-        elif x[0] == 'pypi': pypi(x[1])
+        elif x[0] == 'pypi': pypi_v(x[1], x[2])
         elif x[0] == 'crates': crates(x[1])
         elif x[0] == 'go': gomod(x[1], x[2])
     with ThreadPoolExecutor(24) as ex:
@@ -518,6 +547,13 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
             r['floor'] = {k: (iso(v) if k == 'date' else v) for k, v in floor.items()}
             r['floor_ts'] = floor['date']
             r['impossible'] = c['ct'] < floor['date'] - SLACK
+            if r['impossible'] and floor.get('kind') == 'pypi':
+                # check the full release list before using a PyPI date as proof (files re-uploaded later move dates)
+                nm, vv = floor['what'].split('==', 1)
+                full = pypi_full(nm)
+                ok = vv in full and abs(full[vv][0] - floor['date']) < 86400
+                if not ok:
+                    r['impossible'] = False; r['unverified_note'] = True
             # a commit recorded before its own parent was rebased with its old dates kept
             # (git rebase --committer-date-is-author-date); its tree comes from the newer base, so it is not a finding
             if r['impossible'] and maxanc.get(c['sha'], 0) > c['ct'] + SLACK:
