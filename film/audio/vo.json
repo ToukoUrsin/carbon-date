@@ -17,7 +17,7 @@
  {
   "id": "v4",
   "at": 24.1,
-  "text": "Carbon Date checks every commit against dates nobody can change: the day each package inside it was published."
+  "text": "Carbon Date checks every commit against things nobody can backdate: the day each package inside it was published, and the moment it was really recorded."
  },
  {
   "id": "v5",
@@ -37,7 +37,7 @@
  {
   "id": "v8",
   "at": 71.2,
-  "text": "On 124 histories labelled by someone else, it caught 34 of 59 fakes, and flagged none of 65 honest developers."
+  "text": "On 58 real repositories labelled by someone else, it caught 13 of 15 fakes, and flagged none of 43 honest developers."
  },
  {
   "id": "v8b",
