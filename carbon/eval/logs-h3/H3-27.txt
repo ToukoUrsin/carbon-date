@@ -1,0 +1,286 @@
+b96106b | author 2022-02-21T22:01:24+01:00 | commit 2022-02-21T22:01:30+01:00 | pam: always print pam_conv messages to stderr
+6266763 | author 2022-01-17T00:09:56-06:00 | commit 2022-01-19T16:46:09+01:00 | Fix: improve formatting and add Wikipedia reference.
+9a25a6d | author 2021-02-03T20:55:44+01:00 | commit 2021-02-03T20:55:44+01:00 | fix some wording in README.md
+adeb56b | author 2021-02-03T01:49:20+01:00 | commit 2021-02-03T20:54:52+01:00 | fixed typo in README.md
+9474e41 | author 2021-01-29T00:28:46+01:00 | commit 2021-01-29T00:34:09+01:00 | Replace build/installation instructions with discouragements
+cfa9f0d | author 2021-01-29T00:00:23+01:00 | commit 2021-01-29T00:03:49+01:00 | remove pam.d configuration files
+24b1a95 | author 2021-01-28T20:12:48+01:00 | commit 2021-01-28T20:40:52+01:00 | apply missing man page changes
+454489f | author 2015-12-04T09:41:49+00:00 | commit 2021-01-28T20:40:51+01:00 | espie reminds me that EOF can happen for errors as well, so check for that happening and print a message.
+2d7431c | author 2021-01-27T17:02:50+00:00 | commit 2021-01-28T20:40:51+01:00 | Promote nrules/maxrules to size_t and make sure they can't overflow. reallocarray(3) will fail if nmemb * size would overflow. OK tb@ martijn@
+e8e8713 | author 2021-01-16T09:18:41+00:00 | commit 2021-01-28T20:40:51+01:00 | s/authorization/authentication/g
+6e3c6ba | author 2021-01-15T08:32:55+00:00 | commit 2021-01-28T20:40:51+01:00 | Be more explicit by stating that the -n flag is linked to the nopass option in doas.conf instead of a generic "would prompt for password", which could lead people into believing that persist could work with this option.
+d5acd52 | author 2021-01-28T17:58:34+01:00 | commit 2021-01-28T20:40:32+01:00 | correctly reset path for rules without specific command
+01ac841 | author 2015-11-27T21:10:17+00:00 | commit 2021-01-28T19:56:02+01:00 | after reading a too long line, restart at the beginning of the buffer so we don't keep writing past the end. (the perils of trying to recover from parse errors.) noticed by Jan Schreiber
+36cc28e | author 2015-09-01T16:20:55+00:00 | commit 2021-01-28T19:56:02+01:00 | increment the line number after the line continuation; ok tedu
+31abd37 | author 2020-11-14T16:30:28+01:00 | commit 2020-11-14T16:44:04+01:00 | remove unused pam.d file
+a1ab056 | author 2020-11-14T16:28:27+01:00 | commit 2020-11-14T16:44:02+01:00 | pam: use PAM_REINITIALIZE_CRED
+b3e966b | author 2020-11-14T16:27:07+01:00 | commit 2020-11-14T16:32:41+01:00 | configure: respect environment and make CFLAGS
+dc56c2f | author 2020-11-14T16:19:31+01:00 | commit 2020-11-14T16:31:44+01:00 | pam.d: include system-auth for auth, account and session
+d67caab | author 2020-11-14T16:13:16+01:00 | commit 2020-11-14T16:14:08+01:00 | configure: use LDLIBS instead of setting LDFLAGS
+29123f7 | author 2020-11-14T16:02:10+01:00 | commit 2020-11-14T16:02:10+01:00 | configure: fix verrc check
+17629b9 | author 2020-11-12T21:26:04+01:00 | commit 2020-11-12T22:29:10+01:00 | configure: add setresgid, setreuid and setregid checks
+46d2543 | author 2020-11-12T21:19:55+01:00 | commit 2020-11-12T22:29:10+01:00 | configure: add freebsd support
+790aab4 | author 2020-11-12T18:29:08+01:00 | commit 2020-11-12T22:29:09+01:00 | add pam.d file for MacOSX
+378157c | author 2020-11-12T18:20:34+01:00 | commit 2020-11-12T22:29:09+01:00 | use wheel group on MacOSX
+049eedb | author 2020-11-12T18:02:11+01:00 | commit 2020-11-12T22:29:09+01:00 | configure: don't set --no-as-needed on MacOSX while running checks
+b324c30 | author 2020-11-12T18:01:09+01:00 | commit 2020-11-12T22:29:09+01:00 | libopenbsd/closefrom.h: include path.h for _PATH_DEV on MacOSX
+5310da9 | author 2020-11-12T17:48:28+01:00 | commit 2020-11-12T22:29:09+01:00 | add back execvpe fallback
+b82ffa6 | author 2020-11-12T17:22:54+01:00 | commit 2020-11-12T22:29:09+01:00 | simplify makefile
+9bfe647 | author 2020-11-12T17:11:09+01:00 | commit 2020-11-12T22:29:09+01:00 | configure: define CURDIR for all targets
+af676f5 | author 2020-11-12T17:02:05+01:00 | commit 2020-11-12T22:29:09+01:00 | fix portability issues with configure script
+ea3dfc9 | author 2020-11-12T16:55:16+01:00 | commit 2020-11-12T22:29:08+01:00 | link libutil for setusercontext on NetBSD
+13660d7 | author 2020-11-12T16:49:13+01:00 | commit 2020-11-12T22:29:08+01:00 | set _OPENBSD_SOURCE on NetBSD
+46db70a | author 2020-11-12T16:22:16+01:00 | commit 2020-11-12T22:29:08+01:00 | pam.c: free rsp in case of failure
+b38cfb8 | author 2020-11-12T16:21:04+01:00 | commit 2020-11-12T22:29:08+01:00 | pam.c: remove dead assignment
+0a42dd6 | author 2020-11-12T16:17:42+01:00 | commit 2020-11-12T22:29:08+01:00 | remove includes.h and move the prototypes to doas.h
+22b6897 | author 2020-11-12T16:15:04+01:00 | commit 2020-11-12T22:27:57+01:00 | libopenbsd: clean up readpassphrase compat and fix ifdefs
+a3264b9 | author 2020-11-12T16:11:40+01:00 | commit 2020-11-12T17:23:46+01:00 | use config.h and link objects instead of libopenbsd.a
+4daae4a | author 2020-11-12T18:02:47+05:30 | commit 2020-11-12T14:44:27+01:00 | opendoas: Fallback for setresuid(2).
+46a5abc | author 2020-11-12T14:11:05+01:00 | commit 2020-11-12T14:11:05+01:00 | move HOST_NAME_MAX to the top and add it to shadow.c
+fd03103 | author 2020-11-05T21:00:16+01:00 | commit 2020-11-12T14:09:21+01:00 | check for login_cap.h and use setusercontext if available
+bfea01b | author 2020-10-09T10:24:33+00:00 | commit 2020-11-05T20:51:47+01:00 | fix SEE ALSO;
+1530e7a | author 2020-10-09T07:43:38+00:00 | commit 2020-11-05T20:51:47+01:00 | Add nolog option to avoid syslog(3)
+7441dfc | author 2020-10-09T00:04:05+00:00 | commit 2020-11-05T20:50:02+01:00 | Improve error message on missing permission
+1ae5587 | author 2020-05-16T16:58:11+00:00 | commit 2020-11-05T20:50:02+01:00 | list example files in FILES with a short description: generally, "Example configuration file.", but occasionally something else fit better; at the same time, try to make the format for FILES more consistent;
+25b1f36 | author 2020-02-10T13:18:20+00:00 | commit 2020-11-05T20:49:36+01:00 | briefly mention /etc/examples/ in the FILES section of all the manual pages that document the corresponding configuration files; OK jmc@, and general direction discussed with many
+b1ae418 | author 2020-11-05T12:33:09+05:30 | commit 2020-11-05T15:23:08+01:00 | Fallback definition for HOST_NAME_MAX.
+84ccfe0 | author 2020-11-02T11:54:29+05:30 | commit 2020-11-02T14:01:52+01:00 | Honor --sysconfdir option for doas.conf path.
+50a47d3 | author 2020-02-03T22:26:55+01:00 | commit 2020-02-03T22:41:31+01:00 | timestamp.c: remove warning for normal case
+31d95b9 | author 2020-02-03T22:19:45+01:00 | commit 2020-02-03T22:41:30+01:00 | timestamp.c: check fstat(2) instead of separate stat(2)
+5debef0 | author 2020-02-03T22:17:43+01:00 | commit 2020-02-03T22:41:30+01:00 | timestamp.c: correctly NUL terminate buffer read from /proc/pid/stat
+05f9777 | author 2020-02-03T22:11:34+01:00 | commit 2020-02-03T22:41:30+01:00 | timestamp.c: add some more error/warning messages
+78c1c0f | author 2019-12-06T02:45:22+01:00 | commit 2020-02-03T22:41:30+01:00 | timestamp.c: already return on 22th field of /proc/ppid/stat
+22370cb | author 2019-12-06T02:44:46+01:00 | commit 2020-02-03T22:41:30+01:00 | doas.c: initialize mygetpwuid_r result
+5dc1cde | author 2019-12-06T02:43:57+01:00 | commit 2020-02-03T22:41:30+01:00 | libopenbsd: define __dead as noreturn
+1fae30e | author 2020-01-08T11:33:51-06:00 | commit 2020-01-08T18:52:25+01:00 | Change binary permissions to 4755. Closes #26
+84ce5c7 | author 2019-11-23T16:21:04+01:00 | commit 2019-11-23T16:21:04+01:00 | configure: remove version
+74449f0 | author 2019-11-23T15:18:44+01:00 | commit 2019-11-23T16:20:02+01:00 | doas.c: remove dead ifdefs to unclutter code
+9be2d26 | author 2019-11-21T18:01:36+01:00 | commit 2019-11-23T16:20:02+01:00 | timestamp: simplify
+ea76157 | author 2019-11-21T17:14:43+01:00 | commit 2019-11-21T17:23:12+01:00 | configure: make {UID,GID}_MAX configurable
+3dac6fb | author 2019-10-18T17:15:45+00:00 | commit 2019-10-19T15:03:04+02:00 | add some checks to avoid UID_MAX (-1) here. this is not problematic with the current code, but it's probably safer this way. ok deraadt
+96d7807 | author 2019-09-14T17:47:00+00:00 | commit 2019-10-19T15:03:04+02:00 | correct some unveil(2) violations due to "login.conf.db" access (the .db version of "login.conf"), and stat(2) on _PATH_MASTERPASSWD_LOCK (via pw_mkdb(3)).
+3916903 | author 2019-10-19T15:02:58+02:00 | commit 2019-10-19T15:02:58+02:00 | fixup unveil
+4356cb6 | author 2019-07-07T19:21:28+00:00 | commit 2019-10-19T15:01:52+02:00 | fix one last edge case regarding PATH, allows simpler config.
+ae7c4ba | author 2019-07-04T19:04:17+00:00 | commit 2019-10-19T15:01:52+02:00 | note that authentication is required, unless otherwise configured. ok sthen
+f94cf30 | author 2019-07-03T03:24:02+00:00 | commit 2019-10-19T15:01:52+02:00 | snprintf/vsnprintf return < 0 on error, rather than -1.
+6d8f0e6 | author 2019-06-29T22:35:37+00:00 | commit 2019-10-19T15:00:30+02:00 | fix some more fallout from setting path in setusercontext. restore previous behavior of using user PATH if no cmd restriction in the rule. run into by espie
+3f08ab4 | author 2019-06-24T14:45:52+00:00 | commit 2019-10-19T14:59:03+02:00 | add an example hint that shows how original path can be retained
+45b802a | author 2019-06-21T17:02:27+00:00 | commit 2019-10-19T14:57:30+02:00 | tweak wording a bit. always talk about creating a new environment. also document DOAS_USER. ok deraadt jmc
+025db69 | author 2019-06-19T09:55:55+00:00 | commit 2019-10-19T14:57:30+02:00 | more precisely describe what happens to the environment without keepenv; OK tedu@
+2da129d | author 2019-06-19T09:50:13+00:00 | commit 2019-10-19T14:57:30+02:00 | mention that doas(1) resets the umask(2); OK tedu@
+2103dd5 | author 2019-06-17T19:51:23+00:00 | commit 2019-10-19T14:57:30+02:00 | setusercontext resets PATH (which we want). but then it becomes impossible to access the old PATH. save a copy in case we need it later. bug report from espie.
+78ab134 | author 2019-06-17T18:44:44+00:00 | commit 2019-10-19T14:53:50+02:00 | mention environment resetting here as well. ok millert
+55adb00 | author 2019-06-17T16:01:26+00:00 | commit 2019-10-19T14:53:27+02:00 | always reset the "su" variables, which is more consistent and predictable. ok martijn millert
+01c658f | author 2019-06-16T18:16:34+00:00 | commit 2019-10-19T14:52:39+02:00 | redo the environment inheritance to not inherit. it was intended to make life easier, but it can be surprising or even unsafe. instead, reset just about everything to the target user's values. ok deraadt martijn Thanks to Sander Bos in particular for pointing out some nasty edge cases.
+dbc7d06 | author 2019-06-12T02:50:29+00:00 | commit 2019-10-19T14:44:41+02:00 | a few cleanups and simplifications possible now that static pw is gone. noted by martijn. ok martijn.
+dd13658 | author 2019-06-10T18:11:27+00:00 | commit 2019-10-19T14:40:03+02:00 | use getpwuid_r to avoid problems with hidden static storage. ok deraadt lteo martijn
+9a9495d | author 2019-07-26T17:46:17+02:00 | commit 2019-07-26T17:46:17+02:00 | libopenbsd/closefrom.c: remove config.h include
+a1d5a98 | author 2019-07-26T17:39:27+02:00 | commit 2019-07-26T17:39:31+02:00 | README.md: update the readme to match the current state
+346e58e | author 2019-07-26T17:13:55+02:00 | commit 2019-07-26T17:15:21+02:00 | libopenbsd: remove MacOSX compat functions, its not supported anyways
+8cba47c | author 2019-07-26T17:01:54+02:00 | commit 2019-07-26T17:15:20+02:00 | libopenbsd/closefrom.c: sync with sudo
+fe5ec57 | author 2019-07-26T16:39:36+02:00 | commit 2019-07-26T16:39:36+02:00 | timestamp: error out if fstat and lstat st_ino and st_dev are not the same
+8b2a776 | author 2019-01-30T23:43:12+01:00 | commit 2019-01-30T23:43:12+01:00 | pam: close timestamp fd in both both processes
+38e072b | author 2019-01-30T23:35:25+01:00 | commit 2019-01-30T23:35:25+01:00 | shadow: clear phassphrase earlier
+55c5e6b | author 2019-01-30T13:39:50-06:00 | commit 2019-01-30T23:29:32+01:00 | Add generated file parse.c to .gitignore and 'make clean'
+8872767 | author 2019-01-30T13:35:14-06:00 | commit 2019-01-30T23:29:32+01:00 | configure: list --with-timestamp in help, since without is default
+a283d2f | author 2019-01-30T23:17:49+01:00 | commit 2019-01-30T23:29:32+01:00 | shadow: clear the password even after a mismatch
+37bd661 | author 2019-01-17T05:35:35+00:00 | commit 2019-01-30T23:19:17+01:00 | clear the password even after a mismatch
+39c5d01 | author 2018-07-11T07:39:22+00:00 | commit 2019-01-30T23:19:17+01:00 | Do for most running out of memory err() what was done for most running out of memory log_warn(). i.e. ("%s", __func__) instead of manual function names and redundant verbiage about which wrapper detected the out of memory condition.
+ed7fb0a | author 2019-01-30T23:07:19+01:00 | commit 2019-01-30T23:19:17+01:00 | pam: add timestamp support
+331dda0 | author 2019-01-30T22:31:47+01:00 | commit 2019-01-30T23:19:17+01:00 | timestamp: rename and simplify
+bf8b7be | author 2019-01-30T22:29:11+01:00 | commit 2019-01-30T23:19:17+01:00 | libopenbsd: minor cleanup
+3df7947 | author 2019-01-30T22:28:22+01:00 | commit 2019-01-30T23:19:17+01:00 | doas: remove unnecessary configure checks, move shadow to its own file
+77e474f | author 2019-01-30T21:19:37+01:00 | commit 2019-01-30T21:21:59+01:00 | doas: remove v flag, not neccessary, upstream doesn't have it and __DATE__ is bad for reproducible builds
+365f922 | author 2019-01-30T21:06:15+01:00 | commit 2019-01-30T21:06:15+01:00 | libopenbsd/closefrom: correctly handle snprintf truncation
+6123150 | author 2019-01-30T20:59:40+01:00 | commit 2019-01-30T20:59:40+01:00 | libopenbsd/readpassphrase: update to latest version from openssh-portable
+dbac3f3 | author 2019-01-30T20:49:19+01:00 | commit 2019-01-30T20:50:23+01:00 | adjust yyerror() to precede with "progname: " the error message string OK tedu@ phessler@
+9d63eb3 | author 2019-01-30T13:23:40-06:00 | commit 2019-01-30T20:43:13+01:00 | doas.c: put login_style in ifdef to compile on Linux
+3f3c502 | author 2018-02-07T05:13:57+00:00 | commit 2018-05-30T14:22:49+02:00 | lowercase doas ee cummings style
+badba30 | author 2018-02-07T05:05:46+00:00 | commit 2018-05-30T14:22:49+02:00 | not necessarily the same name, but the indicated name
+4b1b24b | author 2018-04-06T18:16:30+02:00 | commit 2018-04-06T18:16:30+02:00 | pam: check watch child pid
+3018a66 | author 2018-04-06T18:10:26+02:00 | commit 2018-04-06T18:10:26+02:00 | persist_timestamp: add start time and document implementation details
+c04c64a | author 2017-12-12T17:14:45+01:00 | commit 2017-12-12T17:14:45+01:00 | persist_timestamp: move timespec macros to libopenbsd
+6cf64c2 | author 2017-12-12T16:42:11+01:00 | commit 2017-12-12T16:44:48+01:00 | persist_timestamp: create timestamp file with O_NOFOLLOW and don't leak the name
+5054c7a | author 2017-12-12T16:38:08+01:00 | commit 2017-12-12T16:44:48+01:00 | persist_timestamp: remove goto from persist_open
+89c2c8e | author 2017-12-12T16:36:35+01:00 | commit 2017-12-12T16:36:45+01:00 | persist_timestamp: persist_check was only used internally, make it static
+7694068 | author 2017-12-12T16:25:33+01:00 | commit 2017-12-12T16:25:33+01:00 | persist_timestamp: use open directory fd to check and work with timestamp files
+619c319 | author 2017-12-12T15:29:03+01:00 | commit 2017-12-12T15:29:03+01:00 | persist_timestamp: add session id to timestamps
+c745626 | author 2017-12-12T14:57:50+01:00 | commit 2017-12-12T14:58:01+01:00 | persist_timestamp: make tmpfs requirement optional and only available on linux
+492b5e3 | author 2017-12-12T03:07:52+01:00 | commit 2017-12-12T03:07:52+01:00 | persist_timestamp: use CLOCK_MONOTONIC_RAW
+ef627e6 | author 2017-12-12T02:17:09+01:00 | commit 2017-12-12T02:17:22+01:00 | persist_timestamp: don't allow og+rwx permission for timestamp directory
+7c364fd | author 2017-12-12T02:13:29+01:00 | commit 2017-12-12T02:13:29+01:00 | persist_timestamp: cleanup
+ec70ae5 | author 2017-12-12T02:08:30+01:00 | commit 2017-12-12T02:12:59+01:00 | persist_timestamp: use /proc/self/stat to get tty_nr
+1899c37 | author 2017-12-11T20:20:57+01:00 | commit 2017-12-11T20:23:31+01:00 | add initial timestamp file support, disabled by default and only with shadow auth
+4dc52eb | author 2017-12-11T15:45:05+01:00 | commit 2017-12-11T16:30:33+01:00 | configure: update version
+d823683 | author 2017-12-11T15:44:52+01:00 | commit 2017-12-11T16:30:33+01:00 | configure: fix usage
+1aa26de | author 2017-07-13T19:16:33+00:00 | commit 2017-12-11T16:30:33+01:00 | man pages with pseudo synopses which list filenames end up creating very ugly output in man -k; after some discussion with ingo, we feel the simplest fix is to remove such SYNOPSIS sections: the info is hardly helpful at page top, is contained already in FILES, and there are sufficiently few that just zapping them is simple;
+6d25808 | author 2017-07-03T22:21:47+00:00 | commit 2017-12-11T16:30:33+01:00 | no need to generate y.tab.h if nothing uses it, set YFLAGS to nothing instead of CLEANFILES += y.tab.h
+d8c2180 | author 2017-05-27T09:51:07+00:00 | commit 2017-12-11T16:30:31+01:00 | for password failure, print Authorization failed instead of EPERM. will make things less confusing with commands rejected by config file.
+f0fa08c | author 2017-04-06T21:14:12+00:00 | commit 2017-12-11T16:28:56+01:00 | a little const here and there to prevent rules from changing
+7413704 | author 2017-04-06T21:12:06+00:00 | commit 2017-12-11T16:28:56+01:00 | prepenv can take a const rule
+998d490 | author 2017-03-20T14:35:06+00:00 | commit 2017-12-11T16:28:56+01:00 | simplify example. list of ports variables was non-exahustive, which means what exactly? there should be a better place for such lists.
+97d12a5 | author 2017-01-14T18:51:24+00:00 | commit 2017-12-11T16:28:56+01:00 | add a geteuid check to make sure we're root before plowing into setauth. spare some debugging effort in case doas is not installed setuid.
+ed8c643 | author 2017-01-02T01:40:20+00:00 | commit 2017-12-11T16:28:56+01:00 | envlist and arglist are both string lists; simplify ok benno
+75ec7b4 | author 2016-12-29T19:12:42+00:00 | commit 2017-12-11T16:28:56+01:00 | it has been six months and two days... remove keepenv { obsolete } syntax
+8150cd4 | author 2016-12-05T10:58:07+00:00 | commit 2017-12-11T16:28:56+01:00 | Be more explicit about the "args" syntax. In part from a patch from Anton dot Lindqvist at gmail dot com. OK tedu@
+293637b | author 2016-11-10T16:00:40+00:00 | commit 2017-12-11T16:28:56+01:00 | missing semicolon at end of rule. yacc doesn't seem to mind, though. from Edakawa
+25cd404 | author 2016-10-05T23:28:28+00:00 | commit 2017-12-11T16:28:56+01:00 | Add back the call to yyparse() that was accidentally dropped in the previous commit. Fortunately, doas fails closed...
+a6f4fdf | author 2016-10-05T17:40:25+00:00 | commit 2017-12-11T16:28:56+01:00 | move yyparse decl next to yyfp
+be66392 | author 2016-10-05T17:36:53+00:00 | commit 2017-12-11T16:28:56+01:00 | as a result of the env rework, arraylen() is only used in parse.y. move it there and make it static.
+b7e6671 | author 2016-09-15T00:58:23+00:00 | commit 2017-12-11T16:28:56+01:00 | use static in the right places to seperate modules better ok tedu
+380865b | author 2016-09-04T15:20:37+00:00 | commit 2017-12-11T16:28:56+01:00 | -L means no command
+f5f27a8 | author 2016-09-04T15:11:13+00:00 | commit 2017-12-11T16:28:56+01:00 | don't allow combining nopass and persist in a single rule
+30bd833 | author 2016-09-03T11:03:18+00:00 | commit 2017-12-11T16:28:56+01:00 | the sudo timeout was 5 minutes i believe, so we'll match that.
+f9b39a6 | author 2016-09-02T20:38:05+00:00 | commit 2017-12-11T16:28:56+01:00 | clarify that -L will exit without running a command.
+27235dd | author 2016-09-02T18:12:30+00:00 | commit 2017-12-11T16:28:56+01:00 | add support for the verified auth ioctls using 'persist' rules. ok deraadt henning
+3d4da2d | author 2016-09-01T17:30:52+00:00 | commit 2017-12-11T16:28:56+01:00 | unconst these parameters; i won't be changing bsd auth today.
+33d4bf7 | author 2016-09-01T13:16:38+00:00 | commit 2017-12-11T16:28:56+01:00 | move the authentication code to a function
+5a7014d | author 2016-09-06T02:58:42+02:00 | commit 2016-09-06T02:58:42+02:00 | bump version to v6.0
+01a8fd6 | author 2016-09-06T02:56:34+02:00 | commit 2016-09-06T02:57:10+02:00 | Add closefrom(2) from openssh-portable
+fc4df78 | author 2016-09-05T18:26:24+02:00 | commit 2016-09-06T02:57:10+02:00 | Print -a flag in usage() only if HAVE_BSD_AUTH_H
+3611050 | author 2016-09-03T23:02:49+02:00 | commit 2016-09-06T02:57:10+02:00 | minor configure tweaks
+b3a6a29 | author 2016-09-02T20:41:37+02:00 | commit 2016-09-02T21:12:08+02:00 | configure: error out if no authentication found and fix default CC
+24c9841 | author 2016-07-18T16:46:30+00:00 | commit 2016-09-01T19:28:43+02:00 | The string with path to shell could be taken directly from struct passwd. At some point later the data it points to is overridden by getpwuid() call, resulting in garbage. The problem could be easily demonstreated by double doas call:
+6ec218c | author 2016-07-12T12:10:42+00:00 | commit 2016-09-01T19:28:43+02:00 | add "recvfd" to doas(1) for use with skey.
+6ed45e5 | author 2016-06-30T01:33:08+02:00 | commit 2016-06-30T01:33:08+02:00 | use posix correct optstring
+03b7619 | author 2016-06-27T21:45:26+02:00 | commit 2016-06-27T21:46:31+02:00 | minor tweaks
+7bdae50 | author 2016-06-27T17:36:33+00:00 | commit 2016-06-27T21:46:31+02:00 | minor tweaks; ok tedu
+3460a3c | author 2016-06-27T15:47:38+00:00 | commit 2016-06-27T21:46:31+02:00 | somehow nopass snuck onto the :wheel example. i think it's better without.
+5e9d768 | author 2016-06-27T15:41:17+00:00 | commit 2016-06-27T21:46:31+02:00 | revise environment handling. Add a setenv keyword for manipulating the environment. keepenv now means only retain everything. (for one release, the old use of keepenv will still work.) Allow setting variables to new or existing values, and also removing vars when keepenv is used. ok djm martijn tb
+555da71 | author 2016-06-24T20:49:56+00:00 | commit 2016-06-27T21:46:31+02:00 | move a space to the correct spot
+33a5cf1 | author 2016-06-27T21:46:10+02:00 | commit 2016-06-27T21:46:10+02:00 | Merge pull request #8 from frgm/master
+7c37e22 | author 2016-06-27T22:33:32+03:00 | commit 2016-06-27T22:33:32+03:00 | fix make install
+154b849 | author 2016-06-27T22:05:56+03:00 | commit 2016-06-27T22:05:56+03:00 | configure: fix usage() formatting
+c88a56c | author 2016-06-27T18:50:34+02:00 | commit 2016-06-27T18:50:34+02:00 | bump to version v0.3.2
+45d57da | author 2016-06-27T18:47:24+02:00 | commit 2016-06-27T18:47:24+02:00 | fix --with(out)-pam configure option
+c05e559 | author 2016-06-27T18:19:31+02:00 | commit 2016-06-27T18:20:03+02:00 | fix pamcleanup
+aedbe76 | author 2016-06-27T18:18:42+02:00 | commit 2016-06-27T18:18:42+02:00 | fix sys/tree.h test
+f30e68c | author 2016-06-26T23:23:30+02:00 | commit 2016-06-26T23:23:30+02:00 | bump version 0.3.1
+1606730 | author 2016-06-26T23:22:52+02:00 | commit 2016-06-26T23:22:52+02:00 | remove pam_timestamp from pam config
+e0c0b37 | author 2016-06-26T23:22:27+02:00 | commit 2016-06-26T23:22:27+02:00 | remove unnecessary warning output
+3f6bcba | author 2016-06-08T13:42:17+02:00 | commit 2016-06-26T23:11:07+02:00 | bump version 0.3
+e88a009 | author 2016-06-26T23:10:37+02:00 | commit 2016-06-26T23:11:07+02:00 | add --without-pam configure option to allow passwd/shadow auth
+788dd4b | author 2016-06-25T17:41:04+02:00 | commit 2016-06-26T23:11:07+02:00 | fix err messages
+f4a7d36 | author 2016-06-25T17:37:49+02:00 | commit 2016-06-26T23:11:07+02:00 | some more cleanup and refactoring of pam code
+0473a9b | author 2016-06-24T16:50:17+02:00 | commit 2016-06-24T16:55:50+02:00 | rename doas_pam.c to pam.c
+03b3cb7 | author 2016-06-24T16:33:42+02:00 | commit 2016-06-24T16:47:41+02:00 | import sys-tree.h from openssh-portable
+a3ceebb | author 2016-06-19T19:29:43+00:00 | commit 2016-06-24T16:47:41+02:00 | Move the RB_ code from doas.h to env.c, and limit the environment interface to a simple prepenv function.
+1a0ed98 | author 2016-06-16T17:40:30+00:00 | commit 2016-06-24T16:47:41+02:00 | the environment handling code was showing its age. just because environ is a char** array doesn't mean we must exclusively operate on such. convert to a red-black tree, manipulate as desired, then flatten to array. potentially overkill for the current operations, but reading the tea leaves i see that more manipulations are desired. ok tb (and some thought provoking disagreement from martijn)
+9278ac5 | author 2016-06-11T17:17:10+00:00 | commit 2016-06-24T16:47:41+02:00 | don't use specified twice in a sentence, noticed by jmc
+268a284 | author 2016-06-11T05:04:03+00:00 | commit 2016-06-24T16:47:41+02:00 | clarify some wording
+2a5702a | author 2016-06-11T04:56:16+00:00 | commit 2016-06-24T16:47:41+02:00 | specify that default is deny if no rule matches
+f577047 | author 2016-06-08T18:01:25+02:00 | commit 2016-06-08T18:03:48+02:00 | remove pledge seccomp shim
+4f7ed38 | author 2016-06-08T17:50:28+02:00 | commit 2016-06-08T18:03:37+02:00 | open pam sessions with right user and remove setusercontext shim
+21c6e42 | author 2016-06-08T13:41:25+02:00 | commit 2016-06-08T13:41:25+02:00 | Revert "sync with upstream (setenv)"
+63a642e | author 2016-06-05T14:01:31+02:00 | commit 2016-06-05T14:04:15+02:00 | bump version to 0.2
+5c50281 | author 2016-06-05T13:58:30+02:00 | commit 2016-06-05T14:00:53+02:00 | add more restrictive permissions and root:root as owner for binary
+e939687 | author 2016-06-05T13:42:30+02:00 | commit 2016-06-05T14:00:53+02:00 | fix ld and cflags
+7f11114 | author 2016-06-05T13:33:36+02:00 | commit 2016-06-05T14:00:53+02:00 | sync with upstream (setenv)
+a55cefe | author 2016-06-05T13:29:58+02:00 | commit 2016-06-05T14:00:31+02:00 | remove version.h and define VERSION in configure script
+e4bf599 | author 2016-06-02T16:29:01+02:00 | commit 2016-06-02T16:29:01+02:00 | check return value of setresuid
+e60457f | author 2016-06-02T16:27:31+02:00 | commit 2016-06-02T16:27:31+02:00 | remove nonstandard sys/cdefs.h
+c05b37b | author 2016-05-09T21:12:31+02:00 | commit 2016-05-09T21:12:31+02:00 | Merge pull request #7 from frgm/master
+0f13894 | author 2016-05-09T12:32:20+03:00 | commit 2016-05-09T12:32:20+03:00 | fix configure script
+82fa799 | author 2016-05-09T12:23:55+03:00 | commit 2016-05-09T12:23:55+03:00 | bsd.prog.mk: add "uninstall" target
+1200408 | author 2016-05-08T22:55:52+02:00 | commit 2016-05-08T22:55:52+02:00 | Add doas style prompt for pam authentication
+cbae406 | author 2016-05-08T22:23:26+02:00 | commit 2016-05-08T22:23:26+02:00 | Make pam session handling more failsafe
+eb33da1 | author 2016-05-08T21:32:55+02:00 | commit 2016-05-08T21:43:14+02:00 | More configure and make cleanup
+e18b632 | author 2016-05-08T21:24:28+02:00 | commit 2016-05-08T21:24:28+02:00 | Merge pull request #4 from frgm/master
+ba41f89 | author 2016-05-08T22:10:01+03:00 | commit 2016-05-08T22:10:01+03:00 | fix make install
+9972a8e | author 2016-05-08T20:03:04+02:00 | commit 2016-05-08T20:12:06+02:00 | Fix horrible mistake
+09843fc | author 2016-05-08T20:01:25+02:00 | commit 2016-05-08T20:11:27+02:00 | Simply install and move version to configure script
+c387f2c | author 2016-05-08T19:38:18+02:00 | commit 2016-05-08T19:38:18+02:00 | set PAM_USER, PAM_RUSER and PAM_TTY if available
+e246f9e | author 2016-05-08T11:26:32+03:00 | commit 2016-05-08T16:17:28+02:00 | configure: tune up a little bit
+33e3630 | author 2016-05-08T16:15:58+02:00 | commit 2016-05-08T16:15:58+02:00 | Add proper pam session handling
+5af624a | author 2016-05-07T19:02:55+02:00 | commit 2016-05-07T19:08:48+02:00 | Enable style option only if bsd_auth.h is available
+673f187 | author 2016-05-07T19:00:42+02:00 | commit 2016-05-07T19:06:43+02:00 | Fix typos and configure pledge detection
+8558e5d | author 2016-05-06T03:41:13+02:00 | commit 2016-05-06T05:27:03+02:00 | Testing only seccomp pledge
+2d34633 | author 2016-05-06T03:40:33+02:00 | commit 2016-05-06T05:27:03+02:00 | Add more compatibility functions for linux support
+e0dd9ee | author 2016-05-06T03:37:58+02:00 | commit 2016-05-06T05:27:03+02:00 | Actually open pam sessions
+a424761 | author 2016-05-06T03:35:18+02:00 | commit 2016-05-06T05:27:03+02:00 | Sync doas.c
+861d30f | author 2016-05-06T03:00:16+02:00 | commit 2016-05-06T05:26:58+02:00 | Add configure script
+610e741 | author 2015-08-09T22:05:34-04:00 | commit 2015-08-09T22:18:37-04:00 | Generate automatic header dependencies.
+45b991b | author 2015-08-09T21:27:47-04:00 | commit 2015-08-09T22:18:37-04:00 | Add version information to doas executable.
+fc03807 | author 2015-08-09T17:52:39-04:00 | commit 2015-08-09T22:18:37-04:00 | Generate a version header file from Git.
+24c8d75 | author 2015-08-07T00:31:30-04:00 | commit 2015-08-07T00:31:30-04:00 | Change formating of comic in README.
+6e21223 | author 2015-08-07T00:28:04-04:00 | commit 2015-08-07T00:28:04-04:00 | Add the XKCD comic to README.
+c0e3a9f | author 2015-08-06T01:16:35-04:00 | commit 2015-08-06T01:16:35-04:00 | Add PAM service definition for doas.
+b785ec9 | author 2015-08-06T01:07:33-04:00 | commit 2015-08-06T01:07:33-04:00 | Add IO error checking to auth_userokay().
+9aa8538 | author 2015-08-06T00:47:52-04:00 | commit 2015-08-06T00:47:52-04:00 | Update README to match status of PAM integration.
+67372a7 | author 2015-08-06T00:40:10-04:00 | commit 2015-08-06T00:40:10-04:00 | Implement PAM authentication.
+5c60366 | author 2015-08-05T11:01:36-04:00 | commit 2015-08-05T12:38:09-04:00 | Merge doas.c 1.34 from OpenBSD CVS.
+60a2fcc | author 2015-08-05T10:58:19-04:00 | commit 2015-08-05T10:58:19-04:00 | Switch an unsigned for a size_t.
+968c988 | author 2015-08-05T09:53:11-04:00 | commit 2015-08-05T10:53:26-04:00 | Break out make functionality into utility makefile.
+cb88845 | author 2015-08-05T09:53:11-04:00 | commit 2015-08-05T10:51:24-04:00 | Add installation rules for man files.
+4c108fe | author 2015-08-05T09:45:05-04:00 | commit 2015-08-05T09:45:05-04:00 | Add license file.
+ac64599 | author 2015-08-05T03:11:15-04:00 | commit 2015-08-05T08:58:17-04:00 | Add a make rule to create ${BINDIR}.
+e38b848 | author 2015-08-05T03:00:56-04:00 | commit 2015-08-05T08:58:17-04:00 | Being integration of PAM into auth_userokay().
+cbbdf2e | author 2015-08-05T02:52:21-04:00 | commit 2015-08-05T08:58:17-04:00 | Add README.md.
+d20bb2e | author 2015-08-05T02:33:00-04:00 | commit 2015-08-05T08:58:17-04:00 | Add copyright clauses to new code.
+9dfca43 | author 2015-08-05T00:38:16-04:00 | commit 2015-08-05T08:58:17-04:00 | Fix memory corruption bug in rules parsing.
+fed10b5 | author 2015-08-03T18:28:22-04:00 | commit 2015-08-05T08:58:17-04:00 | Import explicit_bzero() from OpenBSD.
+815f167 | author 2015-08-02T15:52:15-04:00 | commit 2015-08-05T08:58:17-04:00 | Implement the semantics of setusercontext().
+5747d4f | author 2015-08-02T14:54:11-04:00 | commit 2015-08-05T08:58:17-04:00 | Warn when doas.conf doesn't exist.
+0c99b3a | author 2015-08-02T14:53:48-04:00 | commit 2015-08-05T08:57:10-04:00 | Restrict read permissions of doas binary.
+4272fe4 | author 2015-08-02T13:30:58-04:00 | commit 2015-08-05T08:50:46-04:00 | Add compatibility functions from OpenBSD.
+ad270e2 | author 2015-08-02T12:19:15-04:00 | commit 2015-08-05T08:50:20-04:00 | Fix a group of sign comparison warnings.
+18b4161 | author 2015-08-02T12:13:47-04:00 | commit 2015-08-05T08:50:06-04:00 | Fix a sign comparison warning.
+e1f8982 | author 2015-08-02T12:12:34-04:00 | commit 2015-08-05T08:49:21-04:00 | Header file revamp to build on MacOSX.
+5dd49ec | author 2015-08-02T12:11:40-04:00 | commit 2015-08-05T08:49:07-04:00 | Makefile for gmake on MacOSX.
+70cfef5 | author 2015-08-02T11:29:48-04:00 | commit 2015-08-05T08:48:47-04:00 | Add a simple .gitignore.
+1555bf4 | author 2015-08-02T11:27:34-04:00 | commit 2015-08-05T08:48:22-04:00 | Add git-cvsimport author conversion file.
+b45246e | author 2015-08-03T15:31:05+00:00 | commit 2015-08-03T15:31:05+00:00 | remove an extra getuid call, reported by Martijn van Duren
+82ed450 | author 2015-07-30T17:04:33+00:00 | commit 2015-07-30T17:04:33+00:00 | make gid parsing look like uid parsing. from Martijn van Duren ack deraadt
+f9adeee | author 2015-07-30T14:02:04+00:00 | commit 2015-07-30T14:02:04+00:00 | Fix usage examples.
+7a56f05 | author 2015-07-29T00:00:31+00:00 | commit 2015-07-29T00:00:31+00:00 | refine a comment
+fcb9341 | author 2015-07-28T21:36:03+00:00 | commit 2015-07-28T21:36:03+00:00 | wrap some exceedingly long lines
+d8e4190 | author 2015-07-28T19:49:04+00:00 | commit 2015-07-28T19:49:04+00:00 | Rename some variables and add few comments in keepenv handling code. Makes the code more readable.
+73e0aef | author 2015-07-28T14:08:52+00:00 | commit 2015-07-28T14:08:52+00:00 | Fix keepenv handling. Initially reported by Ze Loff on misc@.
+e8c9956 | author 2015-07-27T21:44:11+00:00 | commit 2015-07-27T21:44:11+00:00 | default permitted target is all users, not root.
+7cebe8e | author 2015-07-27T17:57:06+00:00 | commit 2015-07-27T17:57:06+00:00 | some improvements from michael reed;
+0f16f6c | author 2015-07-27T15:38:11+00:00 | commit 2015-07-27T15:38:11+00:00 | Add -n to usage. As noticed by Theo Buehler.
+a01460e | author 2015-07-26T23:00:15+00:00 | commit 2015-07-26T23:00:15+00:00 | small clarifications
+0743020 | author 2015-07-26T22:44:33+00:00 | commit 2015-07-26T22:44:33+00:00 | checkconfig doesn't return anymore, noted by zhuk
+0697c3f | author 2015-07-26T20:47:01+00:00 | commit 2015-07-26T20:47:01+00:00 | nflag (as in sudo, force non-interactive mode) as discussed with ted@
+3511e77 | author 2015-07-26T19:49:11+00:00 | commit 2015-07-26T19:49:11+00:00 | Oops, CVS mismerged changes, resulting in compilable and mostly working, but somewhat wrong code. Well, the CVS mismerged but I just missed.
+8457259 | author 2015-07-26T19:14:46+00:00 | commit 2015-07-26T19:14:46+00:00 | tweak config checking slightly
+0233920 | author 2015-07-26T19:08:17+00:00 | commit 2015-07-26T19:08:17+00:00 | Stop exiting on cmdline overflow: it's used only for logging, so aborting the whole process is stupid, and actually breaks things.
+26edde8 | author 2015-07-26T17:24:02+00:00 | commit 2015-07-26T17:24:02+00:00 | Implement command matching without execution. This just extends functionality of the -C flag, so we are not introducing more garbage.
+edf4632 | author 2015-07-24T06:36:42+00:00 | commit 2015-07-24T06:36:42+00:00 | Further improve syntax error reporting in doas:
+f45bae9 | author 2015-07-23T15:26:37+00:00 | commit 2015-07-23T15:26:37+00:00 | tweak previous;
+2b0167b | author 2015-07-22T20:15:24+00:00 | commit 2015-07-22T20:15:24+00:00 | Implement quoting support in doas.conf. Now you can pass environment variables and arguments with almost any values.
+a2614eb | author 2015-07-22T16:35:03+00:00 | commit 2015-07-22T16:35:03+00:00 | Small tweaks:
+fec01c1 | author 2015-07-22T06:30:12+00:00 | commit 2015-07-22T06:30:12+00:00 | tweak previous; ok zhuk
+3d4a67e | author 2015-07-22T05:37:23+00:00 | commit 2015-07-22T05:37:23+00:00 | one whitespace out of place
+563f8b1 | author 2015-07-21T17:49:33+00:00 | commit 2015-07-21T17:49:33+00:00 | options w/o args go first in SYNOPSIS, and add -C to usage();
+84b171f | author 2015-07-21T16:15:20+00:00 | commit 2015-07-21T16:15:20+00:00 | oops, previous commit regarding cases should have just been for parse.y.
+8a932c1 | author 2015-07-21T16:12:04+00:00 | commit 2015-07-21T16:12:04+00:00 | cases should line up with switch, from Dimitris Papastamos
+e355b1d | author 2015-07-21T11:04:06+00:00 | commit 2015-07-21T11:04:06+00:00 | Add argument matching support to doas.
+cdc72f2 | author 2015-07-20T20:18:45+00:00 | commit 2015-07-20T20:18:45+00:00 | SHELL is out, from Michael Reed
+525d19e | author 2015-07-20T07:43:27+00:00 | commit 2015-07-20T07:43:27+00:00 | whitespace;
+8fcb0f4 | author 2015-07-20T01:04:37+00:00 | commit 2015-07-20T01:04:37+00:00 | sf points out sudo doesn't allow SHELL in children
+e634f2b | author 2015-07-20T01:00:48+00:00 | commit 2015-07-20T01:00:48+00:00 | check that badlisted env has = after the name
+cfaba1b | author 2015-07-20T00:57:53+00:00 | commit 2015-07-20T00:57:53+00:00 | rescope and rename some variables to reduce pressure on the alphabet
+8cd9e5e | author 2015-07-20T00:54:01+00:00 | commit 2015-07-20T00:54:01+00:00 | introduce a minimal badset ($ENV) for environment stripping so that root shells read the right .kshrc
+f5e3a41 | author 2015-07-19T22:11:41+00:00 | commit 2015-07-19T22:11:41+00:00 | wrap long lines and kill some whitespace
+d205de4 | author 2015-07-19T22:09:08+00:00 | commit 2015-07-19T22:09:08+00:00 | In the config file allow line continuations with backslashes. Document this, and comments and environment variables. ok tedu@
+cf96828 | author 2015-07-19T17:00:22+00:00 | commit 2015-07-19T17:00:22+00:00 | whitespace;
+f4a64f5 | author 2015-07-19T16:42:31+00:00 | commit 2015-07-19T16:42:31+00:00 | spell out complete path to config file, okay tedu@
+86e95de | author 2015-07-19T01:19:22+00:00 | commit 2015-07-19T01:19:22+00:00 | sudo emulation: if execvpe fails with ENOENT, print "command not found" requested by krw
+4d4f6fa | author 2015-07-18T18:44:26+00:00 | commit 2015-07-18T18:44:26+00:00 | rearrange variable decls a little
+5f718aa | author 2015-07-18T07:49:16+00:00 | commit 2015-07-18T07:49:16+00:00 | Add RCS ID. ok deraadt@
+990757b | author 2015-07-18T07:03:48+00:00 | commit 2015-07-18T07:03:48+00:00 | identity isn't optional.
+c70ee87 | author 2015-07-18T06:33:23+00:00 | commit 2015-07-18T06:33:23+00:00 | Add doas -s as a shorthand for doas $SHELL. ok tedu
+dba0eda | author 2015-07-18T00:19:38+00:00 | commit 2015-07-18T00:19:38+00:00 | Add more error checking and use named constants when useful.
+c6b63a4 | author 2015-07-17T20:50:31+00:00 | commit 2015-07-17T20:50:31+00:00 | add some missing content and markup and optimize some indentation ok tedu@
+6ec6fe9 | author 2015-07-17T20:24:41+00:00 | commit 2015-07-17T20:24:41+00:00 | tweak wording
+bfdc346 | author 2015-07-17T17:11:18+00:00 | commit 2015-07-17T17:11:18+00:00 | improve wording, from Thanos Tsouanas
+a589c5b | author 2015-07-16T23:22:08+00:00 | commit 2015-07-16T23:22:08+00:00 | Fail if /etc/doas.conf is g+w or o+w or is not owned by root. ok tedu
+5fe1231 | author 2015-07-16T23:02:56+00:00 | commit 2015-07-16T23:02:56+00:00 | Prototype yy* functions, and use verrx in yyerror(). ok tedu
+135b26b | author 2015-07-16T22:33:01+00:00 | commit 2015-07-16T22:33:01+00:00 | Allow (almost) any non-space character to be a part of "word" in doas.conf. This allows weird commands like /bin/echo to be used for real. No command arguments handling yet, though, as well as quoting.
+d22ea3d | author 2015-07-16T22:11:01+00:00 | commit 2015-07-16T22:11:01+00:00 | Missing reallocarray check in doas.c (ok tedu) and a calloc in parse.y as well.
+f91b339 | author 2015-07-16T21:57:54+00:00 | commit 2015-07-16T21:57:54+00:00 | wrap long lines
+42e4d37 | author 2015-07-16T21:55:03+00:00 | commit 2015-07-16T21:55:03+00:00 | doas grows up. no insults.
+dd284ca | author 2015-07-16T21:24:07+00:00 | commit 2015-07-16T21:24:07+00:00 | Typo: exeucte -> execute
+92f869c | author 2015-07-16T21:00:59+00:00 | commit 2015-07-16T21:00:59+00:00 | combine fprintfs and use a constant format string. hint from reyk
+6391647 | author 2015-07-16T20:44:21+00:00 | commit 2015-07-16T20:44:21+00:00 | import doas. still subject to changes, large and small.

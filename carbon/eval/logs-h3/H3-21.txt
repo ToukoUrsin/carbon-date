@@ -1,0 +1,300 @@
+a5c48d4 | author 2024-04-09T16:24:59+08:00 | commit 2026-02-27T14:20:00+11:00 | Update API documetation for read_all
+2d7610a | author 2025-11-10T21:22:02-06:00 | commit 2026-02-27T13:51:54+11:00 | Migrate internal usage off deprecated interfaces
+26370dd | author 2025-12-14T06:09:52-06:00 | commit 2026-02-27T11:38:21+11:00 | Thoroughly test the `Timeout` class
+b18f5a5 | author 2025-12-13T08:24:26-06:00 | commit 2026-02-27T11:12:41+11:00 | Recursively include Python test files in `MANIFEST.in`
+767a70b | author 2025-12-13T07:29:31-06:00 | commit 2026-02-27T11:04:46+11:00 | Run `test_threaded.py` through linters
+97b2139 | author 2025-12-13T07:10:18-06:00 | commit 2026-02-27T11:04:46+11:00 | Remove `time.sleep()` calls from `test_threaded.py`
+edda2a7 | author 2026-01-08T06:32:35+00:00 | commit 2026-02-27T11:00:17+11:00 | Bump urllib3 from 2.6.0 to 2.6.3 in /requirements/docs
+5ad811d | author 2026-02-12T18:04:50+01:00 | commit 2026-02-12T18:04:50+01:00 | do not hide any subsystems by default
+2f54df8 | author 2026-02-12T18:04:10+01:00 | commit 2026-02-12T18:04:10+01:00 | optionally hide subsystems
+84cab1c | author 2026-02-12T14:03:41+01:00 | commit 2026-02-12T14:03:41+01:00 | find *ALL* serial ports
+911a0b8 | author 2018-09-09T20:08:40+02:00 | commit 2025-12-08T10:48:51+11:00 | serial/rfc2217: add timeout.setter for rfc2217
+2b4ad20 | author 2020-12-28T13:17:39+01:00 | commit 2025-12-08T00:14:53+11:00 | Fix raw spy formating on python3 #467 (tested on both py2 and py3)
+9d4d7b1 | author 2025-12-02T21:35:48+11:00 | commit 2025-12-07T23:17:45+11:00 | Skip tcdrain() for PTY devices on macOS
+aeb2dfd | author 2025-12-02T21:35:43+11:00 | commit 2025-12-07T23:17:45+11:00 | Enable macOS in CI
+38f0328 | author 2025-12-06T05:19:34+00:00 | commit 2025-12-07T15:55:17+11:00 | Bump urllib3 from 2.5.0 to 2.6.0 in /requirements/docs
+d4c684d | author 2025-12-02T04:15:43-06:00 | commit 2025-12-03T03:51:11+01:00 | Catch termios error 25 (ENOTTY) for Cygwin PTYs
+aaa48ee | author 2025-12-02T03:51:42-06:00 | commit 2025-12-03T03:51:11+01:00 | Test the project on Cygwin
+fff0387 | author 2025-11-24T13:01:06-05:00 | commit 2025-12-03T03:49:28+01:00 | Modernize `serial/tools/list_ports_common.py`
+1b45b5b | author 2025-11-24T11:00:26-05:00 | commit 2025-12-03T03:49:28+01:00 | Test `serial.tools.list_ports_common` to 100%
+70d1886 | author 2025-08-24T20:17:51-05:00 | commit 2025-12-03T09:13:20+11:00 | serial_posix: Fix custom baud rates for glibc >=2.42; solves #805
+73db659 | author 2025-11-19T07:23:56-06:00 | commit 2025-12-03T09:10:33+11:00 | Update URLs to match current redirects
+5fe2f9c | author 2025-11-24T13:12:33-05:00 | commit 2025-11-25T21:09:55+11:00 | Fix a build warning due to `documentation/Makefile` missing
+710ecea | author 2017-10-29T00:24:37-07:00 | commit 2025-11-25T11:39:26+11:00 | Retry `termios.tcdrain()` on EINTR
+6b0e206 | author 2025-11-21T12:38:07-06:00 | commit 2025-11-24T09:02:46-05:00 | Rephrase the `read_until()` method's documentation
+d0e4673 | author 2017-07-26T21:35:01-07:00 | commit 2025-11-22T15:38:53+11:00 | Don't reset input buffer on open
+410a023 | author 2025-11-09T17:02:23-06:00 | commit 2025-11-21T08:26:10-06:00 | Update `serial/tools/list_ports.py` syntax
+ce79742 | author 2025-11-09T16:03:21-06:00 | commit 2025-11-21T08:24:55-06:00 | Test `serial/tools/list_ports.py` to 100%
+efc152b | author 2025-11-14T14:23:46-06:00 | commit 2025-11-20T11:54:14+11:00 | Remove `requirements.txt`, which is not in use
+cad2432 | author 2025-11-11T08:16:48-06:00 | commit 2025-11-20T11:50:20+11:00 | Always store `OSError.errno` if available
+1c760ef | author 2025-11-13T09:03:34-06:00 | commit 2025-11-15T00:35:10+01:00 | Add the CHANGELOG to the documentation
+a4e9bff | author 2025-11-13T09:03:19-06:00 | commit 2025-11-15T00:35:10+01:00 | Manually address some formatting/typos in the CHANGELOG
+d336200 | author 2025-11-13T08:58:52-06:00 | commit 2025-11-15T00:35:10+01:00 | Sort CHANGELOG entries in descending order
+17f8cc3 | author 2024-01-30T13:42:40+01:00 | commit 2025-11-14T11:00:16+11:00 | treewide: fix remaining uses of threading camel case methods
+5eb1eaf | author 2025-04-21T19:02:53-05:00 | commit 2025-11-14T10:56:56+11:00 | Fix setting custom baudrates on linux/ppc{64,64le} machines
+b0b93cb | author 2025-11-10T20:02:53-06:00 | commit 2025-11-13T11:51:00+11:00 | Feedback from #618: Move `fd` reads into `for` loop
+991383a | author 2021-10-29T16:56:28-04:00 | commit 2025-11-13T11:51:00+11:00 | Fix UnboundLocalError on timeout
+9c7b6af | author 2017-07-27T15:42:51-07:00 | commit 2025-11-13T09:04:17+11:00 | Add missing flush routines
+5707605 | author 2025-11-11T09:10:35-06:00 | commit 2025-11-13T08:56:23+11:00 | Remove testing of `asyncio`, which was removed from pyserial
+a829792 | author 2024-09-17T15:35:17+02:00 | commit 2025-11-11T11:11:55+11:00 | list_ports_windows: Adjusted serial number regex to include `-`
+3d394ea | author 2025-11-10T13:38:41+02:00 | commit 2025-11-11T10:42:16+11:00 | SerialBase: set logger = None in base class constructor and nowhere else
+5fb3bc6 | author 2025-11-10T02:26:44+01:00 | commit 2025-11-10T02:28:18+01:00 | feat(serialposix): update mips detection
+2aea0ba | author 2023-11-19T00:36:32+08:00 | commit 2025-11-10T02:28:18+01:00 | Adjust architectures detection for compatibility with MIPS/MIPS64
+b63d94f | author 2024-07-24T16:35:04+03:00 | commit 2025-11-10T01:56:07+01:00 | rfc2217: do not set logger = None inside open()
+cf76f95 | author 2024-11-15T15:22:29+03:00 | commit 2025-11-10T01:54:31+01:00 | RS485.write returns the length of the transferred data
+cd2c982 | author 2025-02-06T18:18:27+01:00 | commit 2025-11-10T01:53:22+01:00 | posix: Catch errno from termios.error
+1790f2d | author 2024-03-02T10:17:28+00:00 | commit 2025-11-10T01:51:47+01:00 | fix flow control doc wording
+0575fc3 | author 2025-11-07T06:06:38-06:00 | commit 2025-11-09T03:35:26+01:00 | Test doc builds and resolve all errors and warnings
+e07b19c | author 2025-11-07T05:28:32-06:00 | commit 2025-11-09T03:25:46+01:00 | Simplify `serial/tools/hexlify_codec.py`
+6cd13de | author 2025-11-07T04:26:08-06:00 | commit 2025-11-09T03:25:46+01:00 | Test `serial/tools/hexlify_codec.py` to 100%
+0a611ea | author 2024-06-07T16:45:15+02:00 | commit 2025-11-08T22:51:22+11:00 | Replace deprecated unittest.findTestCases function
+e2d1ec0 | author 2024-03-19T21:57:34+01:00 | commit 2025-11-06T05:06:57+01:00 | Update shortintro.rst
+052ff87 | author 2025-11-05T08:32:13-06:00 | commit 2025-11-06T03:56:33+01:00 | Remove support for Jython and IronPython
+a26d803 | author 2025-10-30T19:29:44-05:00 | commit 2025-11-06T03:46:43+01:00 | Add a tox config, and run test suite in CI
+b8e4390 | author 2022-08-25T11:32:14+00:00 | commit 2025-11-05T14:04:47+01:00 | Add detection for Haiku's serial ports
+48b368e | author 2025-07-13T00:11:56-07:00 | commit 2025-11-05T05:07:50+01:00 | Ensure the Windows USB interface number is reset and doesn't persist from previous loop iterations
+388c8b5 | author 2025-10-30T18:15:24-05:00 | commit 2025-11-05T03:21:14+01:00 | Migrate to a `pyproject.toml` file for package metadata
+8e1f07e | author 2020-12-28T17:56:50+11:00 | commit 2025-11-05T03:12:23+01:00 | docs: fix simple typo, paritiy -> parity
+8ec5f07 | author 2017-10-21T00:47:24-07:00 | commit 2025-11-05T03:11:03+01:00 | Rename _reconfigurePort to _reconfigure_port
+94f8c76 | author 2025-10-31T16:52:02+01:00 | commit 2025-10-31T16:52:02+01:00 | Merge pull request #791 from egnor/master
+e6957d8 | author 2025-10-31T16:48:04+01:00 | commit 2025-10-31T16:48:04+01:00 | Merge pull request #812 from kurtmckee/fix-read-the-docs-builds
+95c2940 | author 2025-10-30T19:06:31-05:00 | commit 2025-10-30T19:06:31-05:00 | Fix Read the Docs builds
+08886c4 | author 2025-10-30T00:50:46+01:00 | commit 2025-10-30T00:50:46+01:00 | Merge pull request #793 from partev/patch-1
+e1b953a | author 2025-04-12T12:59:38-04:00 | commit 2025-04-12T12:59:38-04:00 | rename OSX -> macOS
+0e1ab9e | author 2025-03-26T09:50:52-07:00 | commit 2025-03-26T09:50:52-07:00 | add --only-one option
+7aeea35 | author 2023-08-17T05:25:11+02:00 | commit 2023-08-17T05:25:11+02:00 | Merge pull request #646 from waveform80/patch-1
+52c73fc | author 2023-08-17T05:21:58+02:00 | commit 2023-08-17T05:21:58+02:00 | Merge pull request #643 from tirkarthi/fix-threading
+c3ecedf | author 2023-08-17T05:18:28+02:00 | commit 2023-08-17T05:18:28+02:00 | Merge pull request #649 from clvz/master
+3d95cab | author 2023-08-17T05:14:20+02:00 | commit 2023-08-17T05:14:20+02:00 | Merge pull request #659 from jelledevleeschouwer/master
+1c75eda | author 2023-08-17T05:12:13+02:00 | commit 2023-08-17T05:12:13+02:00 | Merge pull request #663 from enCHineer/master
+0cdab80 | author 2023-08-17T05:09:15+02:00 | commit 2023-08-17T05:09:15+02:00 | Merge pull request #693 from JonathonReinhart/670-serial-close
+be58670 | author 2023-03-23T13:25:13-04:00 | commit 2023-03-23T13:34:39-04:00 | Override RawIOBase.close() and .closed
+b0732c7 | author 2022-08-04T10:13:52+02:00 | commit 2022-08-04T10:13:52+02:00 | Allow for longer location Strings.
+9ff8f33 | author 2022-07-12T15:57:03+02:00 | commit 2022-07-12T15:58:00+02:00 | Allow passing default end-of-line (eol) terminator to miniterm.main()
+a67ca17 | author 2022-04-28T16:02:07+02:00 | commit 2022-04-28T16:02:07+02:00 | Add '--data' and '--stop' options to miniterm
+5052da8 | author 2022-04-13T19:18:06+01:00 | commit 2022-04-13T19:18:06+01:00 | Fix a couple of documentation links
+3c88952 | author 2022-03-27T16:15:03+00:00 | commit 2022-03-27T16:15:03+00:00 | Fix threading module related DeprecationWarning.
+31fa480 | author 2021-12-05T19:39:29+01:00 | commit 2021-12-05T19:39:29+01:00 | Merge pull request #627 from spmvg/rst-escaping-inline
+2e3ac97 | author 2021-12-05T00:27:03+01:00 | commit 2021-12-05T00:27:03+01:00 | \n was not in inline mode, causing the backslash to be escaped
+f7e39f0 | author 2021-10-02T04:58:22+02:00 | commit 2021-10-02T04:58:22+02:00 | feat(miniterm): handle SIGINT on POSIX
+babdfdc | author 2021-10-02T02:08:32+02:00 | commit 2021-10-02T02:08:32+02:00 | Merge pull request #584 from luzpaz/typos
+d5bfd55 | author 2021-10-02T01:59:09+02:00 | commit 2021-10-02T01:59:09+02:00 | feat(list_ports): add gadget serial ports ttyGS*
+baa7c78 | author 2021-10-02T01:43:32+02:00 | commit 2021-10-02T01:43:32+02:00 | Merge pull request #496 from ckielstra/master
+aa68609 | author 2021-10-01T03:56:19+02:00 | commit 2021-10-01T03:56:19+02:00 | docs: elaborate more on readline(s)
+adf9209 | author 2021-10-01T03:27:12+02:00 | commit 2021-10-01T03:27:12+02:00 | Merge pull request #587 from Finwood/master
+685770d | author 2021-10-01T02:05:41+02:00 | commit 2021-10-01T02:05:41+02:00 | Merge pull request #602 from erikbgithub/patch-1
+a7929e0 | author 2021-10-01T01:35:23+02:00 | commit 2021-10-01T01:35:23+02:00 | Merge pull request #606 from madislutter/remove_duplicate_comports
+b5c0a99 | author 2021-09-03T00:11:29+03:00 | commit 2021-09-03T00:11:29+03:00 | Fix duplicate comports listed with list_ports(include_links=True)
+2d8db38 | author 2021-08-18T15:48:55+02:00 | commit 2021-08-18T15:48:55+02:00 | Spellcheck
+56b0a65 | author 2021-06-10T21:12:51+00:00 | commit 2021-06-10T21:12:51+00:00 | Redirect Minicom's Port Prompt to stderr
+9e3b4f3 | author 2021-05-23T00:02:32+02:00 | commit 2021-05-23T00:02:32+02:00 | spy: option to write to log instead of file/stdout
+f411ba3 | author 2021-05-14T08:22:24-04:00 | commit 2021-05-14T08:22:24-04:00 | Fix misc. documentation and source comment typos
+bce4193 | author 2021-05-14T00:44:29+02:00 | commit 2021-05-14T00:44:29+02:00 | miniterm: make integration easier, add serial_instance argument
+8813fb5 | author 2021-05-14T00:38:24+02:00 | commit 2021-05-14T00:38:24+02:00 | miniterm: fix escapes, F'keys on win32
+05e437e | author 2021-05-14T00:36:46+02:00 | commit 2021-05-14T00:36:46+02:00 | docs: remove backslash in docs
+62949cd | author 2021-05-13T22:44:07+02:00 | commit 2021-05-13T22:44:07+02:00 | Merge pull request #581 from jonathangjertsen/jonathan/read-until-doc-fix
+748f61a | author 2021-05-13T22:35:36+02:00 | commit 2021-05-13T22:35:36+02:00 | Merge pull request #580 from akiomik/patch-1
+bba1360 | author 2021-05-13T22:34:12+02:00 | commit 2021-05-13T22:34:12+02:00 | Merge pull request #576 from pgrimaud/master
+16b5a8b | author 2021-05-08T15:45:38+02:00 | commit 2021-05-08T15:45:38+02:00 | Add a note that the first argument to read_util was called `terminator` in previous versions
+c75a0e0 | author 2021-05-04T02:20:57+09:00 | commit 2021-05-04T02:20:57+09:00 | Fix invalid link in docs
+14259d6 | author 2021-04-19T21:37:33+02:00 | commit 2021-04-19T21:37:33+02:00 | docs: fix typos
+5ce1773 | author 2020-04-13T21:29:02+02:00 | commit 2021-02-25T14:18:59+01:00 | Add support for setting a custom baudrate on the MIPS platform
+0e76347 | author 2020-11-23T04:53:27+01:00 | commit 2020-11-23T04:53:27+01:00 | chore: release 3.5
+bc88b92 | author 2020-11-23T04:52:03+01:00 | commit 2020-11-23T04:52:03+01:00 | spy: ensure bytes in write()
+54a6b00 | author 2020-11-19T03:07:52+01:00 | commit 2020-11-19T03:07:52+01:00 | Merge pull request #540 from henzef/patch-1
+fecd931 | author 2020-11-19T03:02:46+01:00 | commit 2020-11-19T03:02:46+01:00 | Merge pull request #546 from chairman888/545-osx-use-iousbhostdevice-instead
+a376fae | author 2020-11-19T03:00:23+01:00 | commit 2020-11-19T03:00:23+01:00 | Merge pull request #542 from chairman888/509-osx-missing-kiomasterportdefault-on-bigsur
+70a6b99 | author 2020-11-17T16:57:57-08:00 | commit 2020-11-17T16:57:57-08:00 | implement patch from oskay 	added call to get IOUSBHostDevice before falling back to 	IOUSBDevice (which has been removed on Big Sur on Apple Silicon
+096982d | author 2020-11-13T00:26:13-08:00 | commit 2020-11-13T00:26:13-08:00 | fix issue 509 - kIOMasterPortDefault no longer exported on Big Sur, but can hardcode 0 instead
+f28543b | author 2020-11-04T11:16:42+01:00 | commit 2020-11-04T11:30:21+00:00 | serialposix: Fix inconstent state after exception in open()
+78ee0c2 | author 2020-10-01T13:11:46+02:00 | commit 2020-10-01T13:11:46+02:00 | Merge pull request #530 from jrowberg/windows-serialnum-stability
+b3c01bf | author 2020-09-30T16:19:27-04:00 | commit 2020-09-30T16:19:27-04:00 | Fix exception for composite serial number search on Windows
+d867871 | author 2020-09-21T03:10:01+02:00 | commit 2020-09-21T03:10:01+02:00 | chore: beta release 3.5b0
+6ae64c1 | author 2020-09-21T02:38:31+02:00 | commit 2020-09-21T02:38:31+02:00 | setup: change entry points, update classifiers
+4e66114 | author 2020-09-21T01:07:37+02:00 | commit 2020-09-21T01:07:37+02:00 | docs: add note on raspi UARTs
+3e7e896 | author 2020-09-21T00:59:08+02:00 | commit 2020-09-21T00:59:08+02:00 | Merge pull request #495 from johannesacco/master
+8905abb | author 2020-09-21T00:47:01+02:00 | commit 2020-09-21T00:47:01+02:00 | list_ports_linux: change debug code in main
+6fa82e1 | author 2020-09-21T00:44:45+02:00 | commit 2020-09-21T00:44:45+02:00 | docs: update copyright, notes, changelog
+aebbb38 | author 2020-09-16T14:02:11+02:00 | commit 2020-09-16T14:02:11+02:00 | miniterm: add CTRL+T Q as alternative to exit
+19ec51c | author 2020-09-16T11:16:11+02:00 | commit 2020-09-16T11:16:11+02:00 | list_ports: use hardcoded path to library on osx
+690a8d0 | author 2020-09-15T04:40:47+02:00 | commit 2020-09-15T04:40:47+02:00 | docs: update CHANGES
+9da0f0f | author 2020-09-15T01:23:11+02:00 | commit 2020-09-15T01:23:11+02:00 | examples: refactor wx example, use Bind to avoid deprecated warnings, IsChecked, unichr
+c1cd16e | author 2020-09-14T22:53:50+02:00 | commit 2020-09-14T22:53:50+02:00 | loop: add out_waiting
+fd09519 | author 2020-09-14T20:55:59+02:00 | commit 2020-09-14T20:55:59+02:00 | win32: extend RS485 error messages
+0dbc2e5 | author 2020-09-14T06:51:11+02:00 | commit 2020-09-14T06:51:11+02:00 | miniterm: fix double use of CTRL-T + s
+1a9f0c9 | author 2020-09-14T05:39:36+02:00 | commit 2020-09-14T05:39:36+02:00 | Merge pull request #351 from cefn/master
+e43a771 | author 2020-09-14T05:26:23+02:00 | commit 2020-09-14T05:26:23+02:00 | Merge pull request #519 from tim-nordell-nimbelink/master
+f47bb60 | author 2020-09-14T05:08:20+02:00 | commit 2020-09-14T05:08:20+02:00 | Merge pull request #510 from SConaway/patch-1
+9e9bceb | author 2020-09-14T04:07:55+02:00 | commit 2020-09-14T04:07:55+02:00 | Merge pull request #494 from kalvdans/dont-catch-our-own-exception
+e99bda3 | author 2020-09-14T03:59:52+02:00 | commit 2020-09-14T03:59:52+02:00 | refactor: raise new instances for PortNotOpenError and SerialTimeoutException
+4573c31 | author 2020-09-14T00:47:38+02:00 | commit 2020-09-14T00:47:38+02:00 | Merge pull request #500 from WisdomPill/dropping_older_python
+0085e1e | author 2020-08-21T15:20:44-05:00 | commit 2020-08-21T15:35:49-05:00 | linux: Fix custom baud rate to not temporarily set 38400 baud rates
+5d2c109 | author 2020-06-27T15:47:32-07:00 | commit 2020-06-27T15:47:32-07:00 | Fix tiny typo in docs
+9b2ad1f | author 2020-04-17T10:45:18+03:00 | commit 2020-04-17T10:45:18+03:00 | Added .idea to .gitignore and dropped python 3.2 and 3.3
+ca42ff2 | author 2020-03-30T13:58:04+02:00 | commit 2020-03-30T13:59:51+02:00 | Correct "interface" property on Linux hosts
+b92365a | author 2020-03-30T13:42:15+02:00 | commit 2020-03-30T13:42:15+02:00 | Don't catch the SerialException we just raised
+3a6ae5a | author 2019-08-13T14:02:43+02:00 | commit 2019-08-13T14:02:43+02:00 | Merge pull request #411 from Flameeyes/master
+e20b773 | author 2019-08-13T13:56:59+02:00 | commit 2019-08-13T13:56:59+02:00 | Merge pull request #371 from keelung-yang/master
+4f6666b | author 2019-08-13T13:51:09+02:00 | commit 2019-08-13T13:51:09+02:00 | Merge pull request #367 from klanmiko/mac_break_ioctl
+3835ccb | author 2019-08-13T13:36:43+02:00 | commit 2019-08-13T13:36:43+02:00 | Merge pull request #364 from torque/macos-usb-product-descriptor-fix
+14d613d | author 2019-08-13T13:29:50+02:00 | commit 2019-08-13T13:29:50+02:00 | Merge pull request #386 from jfleschExtFlowbird/master
+c9e2462 | author 2019-08-13T13:27:39+02:00 | commit 2019-08-13T13:27:39+02:00 | Merge pull request #389 from lowell80/master
+7bb1dcc | author 2019-08-13T13:26:41+02:00 | commit 2019-08-13T13:26:41+02:00 | Merge pull request #433 from keith-packard/master
+47e4a11 | author 2019-08-13T13:16:40+02:00 | commit 2019-08-13T13:16:40+02:00 | Merge pull request #414 from ryan-summers/rsummers/windows-usb-composite-device-support
+f620b47 | author 2019-06-21T15:11:18+02:00 | commit 2019-06-21T15:11:18+02:00 | Merge pull request #441 from NJDFan/master
+53d2273 | author 2019-06-20T16:28:46-07:00 | commit 2019-06-20T16:28:46-07:00 | Fixed flush_input_buffer() for situations where the remote end has closed the socket.
+3215eb3 | author 2019-06-20T16:04:55-07:00 | commit 2019-06-20T16:04:55-07:00 | Merge pull request #1 from pyserial/master
+f649229 | author 2019-05-19T16:37:36-07:00 | commit 2019-05-19T16:37:36-07:00 | tools/list_ports_windows: Scan both 'Ports' and 'Modem' device classes
+acab9d2 | author 2019-05-14T01:34:03+02:00 | commit 2019-05-14T01:34:03+02:00 | Merge pull request #430 from ARF1/master
+688e9b3 | author 2019-05-13T15:26:39+02:00 | commit 2019-05-13T15:26:39+02:00 | Add WaitCommEvent function to win32
+1ab9710 | author 2019-02-13T07:57:51+01:00 | commit 2019-02-13T07:57:51+01:00 | Removing dependency on winerror
+f7f32d8 | author 2019-02-12T17:47:50+01:00 | commit 2019-02-12T17:47:50+01:00 | Delinting changes
+579e3bb | author 2019-02-12T17:44:33+01:00 | commit 2019-02-12T17:44:33+01:00 | Updated parent traversal to check for root device
+cd2248d | author 2019-02-12T17:23:41+01:00 | commit 2019-02-12T17:23:41+01:00 | Added recursive search for device USB serial number to support composite devices
+24b02e6 | author 2019-02-11T09:45:35+08:00 | commit 2019-02-11T09:45:35+08:00 | Use self._port to determine port instance
+8b24cbb | author 2019-02-08T12:02:34+00:00 | commit 2019-02-08T12:18:53+00:00 | Add a backend for Silicon Labs CP2110/4 HID-to-UART bridge.
+a4d8f27 | author 2019-02-08T03:13:18+01:00 | commit 2019-02-08T03:13:18+01:00 | threaded: "write" returns byte count
+ba3f6e7 | author 2019-02-08T01:22:50+01:00 | commit 2019-02-08T01:22:50+01:00 | docs: mention "seconds" in "send_break" and "__init__" docs
+86ae7f9 | author 2019-02-08T01:17:49+01:00 | commit 2019-02-08T01:17:49+01:00 | Merge pull request #400 from smeng9/master
+029b111 | author 2018-12-28T15:17:35-06:00 | commit 2018-12-28T15:17:35-06:00 | fix stopbits typo
+226f19f | author 2018-12-21T14:20:03-06:00 | commit 2018-12-21T14:20:03-06:00 | add bytesize and stopbits argument to parser
+2e27646 | author 2018-10-24T10:25:23-04:00 | commit 2018-10-24T10:25:23-04:00 | Fixed transposed RFC 2217 (was 2271)
+c83599a | author 2018-10-03T16:04:37+02:00 | commit 2018-10-03T16:04:37+02:00 | rfc2217/close(): fix race-condition: when stopping the read loop, do not set self._thread = None inside the thread itself as there may be a race-condition with the method close(). The method close() closes the socket, which stops the read loop. When the read loop stops, it set self._thread to None, but if it set to None while close() is right between between the execution of "if self._thread:" and "self._thread.join()", close() will raise an AttributeError.
+2a77846 | author 2018-07-26T15:27:26+08:00 | commit 2018-07-26T15:27:26+08:00 | Don't open port if self.port is not set while entering context manager
+d82d0e1 | author 2018-07-16T11:15:30-07:00 | commit 2018-07-16T11:15:30-07:00 | move _update_break_state to platform specific base
+fca918d | author 2018-07-14T23:21:33-07:00 | commit 2018-07-14T23:21:33-07:00 | change break syscall number for bsd as well
+98c6a83 | author 2018-07-13T16:57:19-07:00 | commit 2018-07-13T16:57:19-07:00 | redefine TIOCXBRK to the correct syscall numbers for mac
+568362c | author 2018-07-12T23:35:55-07:00 | commit 2018-07-12T23:59:32-07:00 | macOS: rework list_ports to support unicode product descriptors.
+a27715f | author 2018-07-02T21:58:26+02:00 | commit 2018-07-02T21:58:26+02:00 | Merge pull request #342 from mghicho/buffer_size_fixed
+2d879b2 | author 2018-06-22T01:55:03+02:00 | commit 2018-06-22T01:55:03+02:00 | Merge pull request #358 from jdpatt/documenation-fix
+997ea88 | author 2018-06-20T17:56:26-04:00 | commit 2018-06-20T17:56:26-04:00 | Properly escape backslash.
+826533f | author 2018-06-19T01:24:33+02:00 | commit 2018-06-19T01:24:33+02:00 | Merge pull request #356 from jdpatt/master
+daaf33e | author 2018-06-16T21:13:15-04:00 | commit 2018-06-16T21:13:15-04:00 | Documented read_until and updated parameter name to reflect functionality beyond just line terminators.
+d7ae8f6 | author 2018-06-15T01:47:30+02:00 | commit 2018-06-15T01:47:30+02:00 | Merge pull request #354 from vlovich/patch-3
+791fa85 | author 2018-06-13T12:06:46-07:00 | commit 2018-06-13T12:06:46-07:00 | Make ListPortInfo hashable
+035053d | author 2018-06-08T10:45:18+01:00 | commit 2018-06-08T10:45:18+01:00 | Manually wrap comment. Add note of Windows 10 compatibility.
+d46bab8 | author 2018-06-08T10:31:34+01:00 | commit 2018-06-08T10:31:34+01:00 | Remove spurious newline
+2d36b21 | author 2018-06-08T10:29:50+01:00 | commit 2018-06-08T10:29:50+01:00 | Added extra codes from miniterm_mpy.py and finalised setconsolemode shenanigans.
+d64fb60 | author 2018-06-08T09:46:28+01:00 | commit 2018-06-08T09:46:28+01:00 | First proven version with minimal nav keys
+98b8c1a | author 2018-05-15T10:21:35-07:00 | commit 2018-05-15T10:21:35-07:00 | Fixed the docstring for the set_buffer_size function. It should be called after the port is opened otherwise it will be overwritten
+22d3900 | author 2018-05-08T03:39:20+02:00 | commit 2018-05-08T03:39:20+02:00 | docs: add notes for readline, readlines, writelines, IOBase
+8e45873 | author 2018-05-08T03:08:24+02:00 | commit 2018-05-08T03:08:24+02:00 | fix: compare only of the same type in list_ports_common.ListPortInfo
+27b7c8b | author 2018-05-08T02:04:10+02:00 | commit 2018-05-08T02:04:10+02:00 | Merge pull request #290 from jabdoa2/low_latency_mode
+1b2658a | author 2018-05-07T21:17:37+02:00 | commit 2018-05-07T21:17:37+02:00 | option for low latency mode on linux
+bafd196 | author 2018-05-07T20:24:54+02:00 | commit 2018-05-07T20:24:54+02:00 | Merge pull request #335 from dhoomakethu/master
+e5068a8 | author 2018-05-07T20:18:26+02:00 | commit 2018-05-07T20:18:26+02:00 | Merge pull request #333 from cweeks12/patch-1
+4f87ba6 | author 2018-05-07T20:17:31+02:00 | commit 2018-05-07T20:17:31+02:00 | Merge pull request #327 from silbe/326-miniterm.py-exclusive-access
+b178d12 | author 2018-05-07T20:12:59+02:00 | commit 2018-05-07T20:12:59+02:00 | Merge branch 'master' into 326-miniterm.py-exclusive-access
+5d5bf26 | author 2018-05-07T20:05:47+02:00 | commit 2018-05-07T20:05:47+02:00 | Merge pull request #324 from carlosperate/fix_miniterm_menu_exit
+2b155a3 | author 2018-05-07T19:58:52+02:00 | commit 2018-05-07T19:58:52+02:00 | Merge pull request #320 from pletnes/patch-1
+e74c67a | author 2018-05-07T19:51:03+02:00 | commit 2018-05-07T19:51:03+02:00 | Merge pull request #315 from kurtmckee/use-absolute-imports
+4a32be2 | author 2018-05-07T19:46:57+02:00 | commit 2018-05-07T19:46:57+02:00 | Merge pull request #305 from Mispel/master
+2f57d7d | author 2018-05-07T19:41:00+02:00 | commit 2018-05-07T19:41:00+02:00 | win32: do not check for links in serial.tools.list_ports
+49f1993 | author 2017-08-30T17:55:39+02:00 | commit 2018-05-07T19:36:22+02:00 | style: quotes
+f0cde5f | author 2017-08-29T00:42:14+02:00 | commit 2018-05-07T19:36:22+02:00 | fix: remove default parameter now that os.path.basename is called
+3b7f062 | author 2018-05-07T19:28:05+02:00 | commit 2018-05-07T19:28:05+02:00 | Merge pull request #296 from Renha/patch-1
+99cd372 | author 2018-04-18T15:08:17+05:30 | commit 2018-04-18T15:08:17+05:30 | Merge pull request #1 from dhoomakethu/dhoomakethu-xr-usb-serial
+24691e7 | author 2018-04-18T15:06:39+05:30 | commit 2018-04-18T15:06:39+05:30 | Add support exar usb-serial ports
+c9661f7 | author 2018-04-06T09:49:15-06:00 | commit 2018-04-06T09:49:15-06:00 | Fixed 'uppon' typos
+9c05535 | author 2018-03-19T20:10:26+01:00 | commit 2018-03-19T20:16:27+01:00 | miniterm.py: use exclusive access for native serial ports by default
+52bfe35 | author 2018-03-16T13:27:19+00:00 | commit 2018-03-16T13:27:19+00:00 | Fix miniterm constructor exit_character and menu_character
+e5bba52 | author 2018-03-08T21:26:09+01:00 | commit 2018-03-08T21:26:09+01:00 | Update pyserial.rst
+057387c | author 2018-02-07T22:10:38-06:00 | commit 2018-02-07T22:10:38-06:00 | Use absolute import everywhere
+ee70f44 | author 2018-01-16T08:58:02+01:00 | commit 2018-01-16T08:58:02+01:00 | return b'' when connection closes on rfc2217 connection
+a44935c | author 2017-12-13T17:25:00+03:00 | commit 2017-12-13T17:25:00+03:00 | Typo fixed
+92d1016 | author 2017-08-28T23:54:20+02:00 | commit 2017-08-28T23:54:20+02:00 | Merge pull request #263 from BrendanSimon/list_port_name
+fac1c13 | author 2017-08-27T23:35:55+02:00 | commit 2017-08-27T23:35:55+02:00 | miniterm: use !r format instead of repr()
+92b6a43 | author 2017-08-25T21:13:37+02:00 | commit 2017-08-25T21:13:37+02:00 | examples: port_publisher python 3 fixes
+a572638 | author 2017-08-24T23:43:23+02:00 | commit 2017-08-24T23:43:23+02:00 | posix: fix PosixPollSerial with timeout=None and add cancel support
+48504f7 | author 2017-08-20T16:15:55+10:00 | commit 2017-08-20T16:15:55+10:00 | list_ports: set default `name` attribute
+797018b | author 2017-08-16T00:45:25+02:00 | commit 2017-08-16T00:45:25+02:00 | Merge pull request #261 from madphysicist/patch-1
+01e40db | author 2017-08-15T17:00:03-04:00 | commit 2017-08-15T17:00:03-04:00 | Added reference to main page.
+3fc18ee | author 2017-08-03T23:14:41+02:00 | commit 2017-08-03T23:14:41+02:00 | Merge pull request #259 from shaunwbell/patch-2
+6bab3ca | author 2017-08-03T09:19:21-07:00 | commit 2017-08-03T09:19:21-07:00 | Update pyserial.rst
+429b79b | author 2017-08-02T23:41:39+02:00 | commit 2017-08-02T23:41:39+02:00 | Merge pull request #257 from shaunwbell/patch-1
+4e6d6ec | author 2017-08-02T06:12:10-07:00 | commit 2017-08-02T06:12:10-07:00 | Update README.rst
+c54c81d | author 2017-07-22T22:50:21+02:00 | commit 2017-07-22T22:50:21+02:00 | chore: release 3.4
+82d568c | author 2017-07-21T00:17:40+02:00 | commit 2017-07-21T00:17:40+02:00 | docs: update CHANGES.rst
+fd70a55 | author 2017-07-20T23:46:34+02:00 | commit 2017-07-20T23:46:34+02:00 | docs: changed __enter__ to open automatically
+8b0eaf2 | author 2017-07-19T22:59:57+02:00 | commit 2017-07-19T22:59:57+02:00 | miniterm: workaround for non ASCII port descriptions
+d2bf42e | author 2017-07-18T01:54:40+02:00 | commit 2017-07-18T01:54:40+02:00 | docs: miniterm suspend function extensions
+45c6f22 | author 2017-07-17T23:56:24+02:00 | commit 2017-07-17T23:56:24+02:00 | miniterm: refactor key handler and extend suspend function
+591c451 | author 2017-07-16T22:05:04+02:00 | commit 2017-07-16T22:05:04+02:00 | docs: miniterm suspend function
+9c32628 | author 2017-07-15T01:58:56+02:00 | commit 2017-07-15T01:58:56+02:00 | posix: allow calling cancel functions w/o error if port is closed
+ae59fd0 | author 2017-07-14T23:51:45+02:00 | commit 2017-07-14T23:51:45+02:00 | miniterm: reconnect in a loop handling errors, exit key
+a73b96b | author 2017-07-13T23:32:24+02:00 | commit 2017-07-13T23:32:24+02:00 | miniterm: add suspend function (quickly close/reopen ports)
+bcbfcdd | author 2017-07-01T23:26:06+02:00 | commit 2017-07-01T23:26:06+02:00 | Merge pull request #240 from AmberAussie/master
+48a5ce1 | author 2017-06-28T16:21:46+02:00 | commit 2017-06-28T16:27:43+02:00 | serial: SerialBase with is idempotent
+13c8f6d | author 2017-05-25T22:29:03+02:00 | commit 2017-05-25T22:29:03+02:00 | feat(list_ports): add interface num to location on win32
+cfea7d0 | author 2017-05-24T02:57:59+02:00 | commit 2017-05-24T02:57:59+02:00 | Merge pull request #141 from eliotb/list_ports_interfaces
+b8dc572 | author 2017-05-23T23:24:35+02:00 | commit 2017-05-23T23:24:35+02:00 | Merge pull request #230 from ciorceri/master
+6c353f0 | author 2017-05-18T12:30:11+03:00 | commit 2017-05-18T12:30:11+03:00 | Added query also for &MI_xx parameter from HardwareID string Some USB Composite Devices will have a MI ('multiple interfaces') parameter which indicates what is the interface number of that USB device.
+055f31c | author 2017-05-08T23:17:23+02:00 | commit 2017-05-08T23:17:23+02:00 | fix: port_publisher typo
+fc1bf5a | author 2017-05-06T23:39:05+02:00 | commit 2017-05-06T23:39:05+02:00 | socket: sync error handling with posix version
+1c8dbee | author 2017-05-05T03:26:51+02:00 | commit 2017-05-05T03:26:51+02:00 | posix: fix syntax errror
+fc70fd7 | author 2017-05-05T02:59:06+02:00 | commit 2017-05-05T02:59:06+02:00 | posix: timeout only applies to blocking I/O
+10d79d9 | author 2017-05-05T00:05:23+02:00 | commit 2017-05-05T00:05:23+02:00 | posix: ignore more blocking errors and EINTR in write just as in read
+17660ee | author 2017-05-04T23:39:05+02:00 | commit 2017-05-04T23:39:05+02:00 | posix: ignore more blocking errors and EINTR also for python 2.7
+c795c4d | author 2017-05-03T18:52:39+02:00 | commit 2017-05-03T18:52:39+02:00 | fix(socket): alternate impl for #225, extend on read
+dc6faeb | author 2017-05-03T18:22:43+02:00 | commit 2017-05-03T18:22:43+02:00 | Merge pull request #225 from mawesi/blocking-io-error
+23d36bf | author 2017-04-24T16:31:25+02:00 | commit 2017-04-24T16:31:25+02:00 | protocol_socket: Retry if BlockingIOError occurs in reset_input_buffer.
+66df3d6 | author 2017-04-08T21:52:37+02:00 | commit 2017-04-08T21:52:37+02:00 | Merge pull request #222 from jwilk/stray-backtick
+bbe6d83 | author 2017-04-08T15:43:36+02:00 | commit 2017-04-08T15:43:36+02:00 | docs: remove stray backtick
+6d6f806 | author 2017-03-24T22:30:03+01:00 | commit 2017-03-24T22:30:03+01:00 | Merge pull request #213 from gesorthy/rfc2217_settergetter
+b5766f2 | author 2017-03-23T08:35:14+01:00 | commit 2017-03-23T08:35:14+01:00 | Changed modem line status methods to setters and getters.
+bc6031c | author 2017-03-21T01:54:03+01:00 | commit 2017-03-21T01:54:03+01:00 | docs: improvements
+4f988d4 | author 2017-03-20T23:59:40+01:00 | commit 2017-03-20T23:59:40+01:00 | docs: typos, trove classifier
+bdf21a1 | author 2017-03-19T21:55:18+01:00 | commit 2017-03-19T21:55:18+01:00 | doc: updates
+cc4f5b4 | author 2017-03-18T23:51:42+01:00 | commit 2017-03-18T23:51:42+01:00 | docs: mention include_links parameter for serial.tools.list_ports.comports
+1ef8648 | author 2017-03-17T01:37:29+01:00 | commit 2017-03-17T01:37:29+01:00 | list_ports: support (at least ignore) include_links parameter
+1c19c42 | author 2017-03-16T23:55:45+01:00 | commit 2017-03-16T23:55:45+01:00 | list_ports: option to include symlinked devices
+b5fd2d7 | author 2017-03-15T18:16:41+01:00 | commit 2017-03-15T18:16:41+01:00 | Merge pull request #210 from NJDFan/master
+5c021d4 | author 2017-03-13T11:30:54-07:00 | commit 2017-03-13T11:30:54-07:00 | Added Advantech multi-port serial controllers to list_ports_linux glob list.
+7bd4270 | author 2017-03-10T20:04:32+01:00 | commit 2017-03-10T20:04:32+01:00 | test: fix missing definition in test_pty
+508d842 | author 2017-03-10T02:06:36+01:00 | commit 2017-03-10T02:06:36+01:00 | test: extend test_pty
+88e1064 | author 2017-03-09T23:56:19+01:00 | commit 2017-03-09T23:56:19+01:00 | test: extend test_pty
+1c4bc81 | author 2017-03-08T02:44:04+01:00 | commit 2017-03-08T02:44:04+01:00 | chore: release 3.3
+23fe2ec | author 2017-03-07T23:31:19+01:00 | commit 2017-03-07T23:31:19+01:00 | chore: update Python versions in .travis.yml
+b92c3f8 | author 2017-03-06T23:49:04+01:00 | commit 2017-03-06T23:49:04+01:00 | test: improve and extend tests for "exclusive"
+d579018 | author 2017-03-05T23:53:40+01:00 | commit 2017-03-05T23:53:40+01:00 | win32: improve error for out_waiting, save exclusive changes
+700a238 | author 2017-03-04T23:58:28+01:00 | commit 2017-03-04T23:58:28+01:00 | win32: raise error if "exclusive" is set to False
+d26ec4c | author 2017-03-03T23:43:39+01:00 | commit 2017-03-03T23:43:39+01:00 | test: add simple test for exclusive flag
+a18a2af | author 2017-03-02T23:35:46+01:00 | commit 2017-03-02T23:35:46+01:00 | Merge pull request #206 from NJDFan/master
+4535203 | author 2017-02-24T11:57:25-08:00 | commit 2017-02-24T11:57:25-08:00 | Reverted the change of version number for the master branch.
+06db381 | author 2017-02-24T11:51:37-08:00 | commit 2017-02-24T11:51:37-08:00 | Merge branch 'master' into v3.2.1-rg
+fd59ad4 | author 2017-02-24T11:50:35-08:00 | commit 2017-02-24T11:50:35-08:00 | Revised version identifier for PEP440 compliance.
+b1e3e32 | author 2017-02-24T11:40:06-08:00 | commit 2017-02-24T11:40:06-08:00 | Clarified meaning of exclusive access lock.
+636cc64 | author 2017-02-24T11:39:46-08:00 | commit 2017-02-24T11:39:46-08:00 | Added exclusive locking for POSIX serial ports.
+f956057 | author 2017-02-15T02:47:54+01:00 | commit 2017-02-15T02:48:34+01:00 | win32: include error message from system in ClearCommError exception
+dc56ac9 | author 2017-01-10T22:22:44+01:00 | commit 2017-01-10T22:22:44+01:00 | win32: spurious write fails with ERROR_SUCCESS, fixes #194
+6f03c0b | author 2016-12-22T23:51:34+01:00 | commit 2016-12-22T23:51:34+01:00 | serialutil: add overall timeout for read_until
+129aca6 | author 2016-12-21T03:19:30+01:00 | commit 2016-12-21T03:19:30+01:00 | rfc2217: improve read timeout implementation
+3d95ff6 | author 2016-12-20T22:44:26+01:00 | commit 2016-12-20T22:44:26+01:00 | Merge pull request #190 from jwilk/spelling
+772a6fa | author 2016-12-20T21:59:27+01:00 | commit 2016-12-20T21:59:27+01:00 | fix typos in documentation
+64d5992 | author 2016-12-19T03:12:05+01:00 | commit 2016-12-19T03:12:05+01:00 | socket: implement a functional a reset_input_buffer
+eb16326 | author 2016-12-18T22:40:22+01:00 | commit 2016-12-18T22:40:22+01:00 | socket: use non-blocking socket and new Timeout class
+e0063f1 | author 2016-12-17T23:44:18+01:00 | commit 2016-12-17T23:44:18+01:00 | posix: fix return value of write, fixes #189
+cc715f0 | author 2016-12-16T23:13:34+01:00 | commit 2016-12-16T23:13:34+01:00 | Merge pull request #183 from topnotcher/python3-bytes-bugs
+8903261 | author 2016-12-14T19:05:49+01:00 | commit 2016-12-14T19:05:49+01:00 | rfc2217: fix auto-open use case when port is given as parameter, fixes #188
+5f52b6a | author 2016-12-13T23:52:41+01:00 | commit 2016-12-13T23:52:41+01:00 | docs: FAQ about Python 2.6
+c739807 | author 2016-12-09T20:59:48+01:00 | commit 2016-12-09T20:59:48+01:00 | fix: some socket constants not available on Windows
+d8af918 | author 2016-12-08T18:23:03+01:00 | commit 2016-12-08T18:23:03+01:00 | docs: add an other example for spy://
+cab3dab | author 2016-12-07T01:27:41+01:00 | commit 2016-12-07T01:27:41+01:00 | miniterm: change cancel impl. for console, fixes #174
+d005842 | author 2016-11-22T13:38:24-05:00 | commit 2016-11-22T13:38:24-05:00 | examples: Fix calls to `rfc2217.filter` in example server.
+77ca290 | author 2016-11-22T13:04:16-05:00 | commit 2016-11-22T13:37:53-05:00 | rfc2217: Fix broken calls to to_bytes on Python3.
+0c7077a | author 2016-11-09T15:03:57+01:00 | commit 2016-11-09T15:03:57+01:00 | posix: in read, count length of converted data, fixes #178
+9e20574 | author 2016-10-31T22:37:13+01:00 | commit 2016-10-31T22:37:13+01:00 | docs: fix example, fixes #173
+141ca00 | author 2016-10-28T21:36:25+02:00 | commit 2016-10-28T21:36:25+02:00 | Merge pull request #172 from rabryan/master
+7ec5369 | author 2016-10-28T10:36:09-04:00 | commit 2016-10-28T10:36:09-04:00 | list_ports with 'manufacturer' info property on windows
+ffb44d6 | author 2016-10-14T22:47:01+02:00 | commit 2016-10-14T22:47:01+02:00 | chore: release 3.2.1
+c00102d | author 2016-10-14T22:33:24+02:00 | commit 2016-10-14T22:33:24+02:00 | Merge branch 'master' of github.com:pyserial/pyserial
+ade9ea9 | author 2016-10-14T22:01:04+02:00 | commit 2016-10-14T22:01:04+02:00 | chore: release 3.2.0
+8768655 | author 2016-10-11T23:23:03+02:00 | commit 2016-10-11T23:23:03+02:00 | Merge pull request #136 from rob-smallshire/regular_package
+9526088 | author 2016-10-11T22:48:13+02:00 | commit 2016-10-11T22:48:13+02:00 | remove unused import
+d1fb227 | author 2016-10-10T02:51:02+02:00 | commit 2016-10-10T02:51:02+02:00 | docs: update CHANGES.rst
+21a306b | author 2016-10-09T23:41:26+02:00 | commit 2016-10-09T23:41:26+02:00 | posix: support for arbitrary baudrates on BSD family, see #169
+73ff15c | author 2016-10-08T21:06:58+02:00 | commit 2016-10-08T21:06:58+02:00 | test: remove traces of port numbers
+8880264 | author 2016-10-07T01:17:27+02:00 | commit 2016-10-07T01:17:27+02:00 | test_advanced: cleanup test
+7fabc9c | author 2016-10-06T20:23:52+02:00 | commit 2016-10-06T20:23:52+02:00 | test: fix sys.path patch to run local tests
+d361d68 | author 2016-10-05T03:37:47+02:00 | commit 2016-10-05T03:37:47+02:00 | test_util: compatibility with Python 3.x < 3.4
+8c05ebf | author 2016-10-05T03:32:36+02:00 | commit 2016-10-05T03:32:36+02:00 | test_cancel: make tests a little less timing sensitive

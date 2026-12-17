@@ -1,0 +1,300 @@
+8a87d9b | author 2009-11-15T17:58:29+00:00 | commit 2009-11-15T17:58:29+00:00 | Load Imaging-1.1.7 into pil.
+7fdf1a9 | author 2009-11-15T17:57:43+00:00 | commit 2009-11-15T17:57:43+00:00 | Tag pil as tags/pil-1.1.7.
+4ebf8e7 | author 2009-11-15T17:54:07+00:00 | commit 2009-11-15T17:54:07+00:00 | Load Imaging-1.1.7 into pil.
+d6d7233 | author 2009-04-14T21:26:47+00:00 | commit 2009-04-14T21:26:47+00:00 | PIL 1.1.7b2 subversion snapshot.
+27cab47 | author 2009-03-28T13:28:52+00:00 | commit 2009-03-28T13:28:52+00:00 | PIL 1.1.7 alpha 2
+e14660d | author 2009-03-18T10:31:09+00:00 | commit 2009-03-18T10:31:09+00:00 | Removed HG stuff.
+55bc7d6 | author 2009-03-17T21:05:14+00:00 | commit 2009-03-17T21:05:14+00:00 | Proper alpha name.
+d8796de | author 2009-03-17T21:01:39+00:00 | commit 2009-03-17T21:01:39+00:00 | PIL 1.1.7 snapshot (aka alpha 1)
+90388ae | author 2009-01-10T17:45:07+00:00 | commit 2009-01-10T17:45:07+00:00 | fixed the CHANGES file
+5d1676d | author 2009-01-10T16:25:09+00:00 | commit 2009-01-10T16:25:09+00:00 | added new 1.0.6 preview
+e8f33f1 | author 2008-07-24T20:35:15+00:00 | commit 2008-07-24T20:35:15+00:00 | fixed properties
+5d3c771 | author 2008-07-21T22:06:25+00:00 | commit 2008-07-21T22:06:25+00:00 | fixed URI
+95e3323 | author 2008-07-15T20:56:06+00:00 | commit 2008-07-15T20:56:06+00:00 | fixed type (thanks, Arn!)
+cf7bd59 | author 2008-07-14T15:05:44+00:00 | commit 2008-07-14T15:05:44+00:00 | TDOP samples
+d1f9fd6 | author 2008-07-14T11:38:21+00:00 | commit 2008-07-14T11:38:21+00:00 | placeholder
+c18919e | author 2008-07-14T00:50:21+00:00 | commit 2008-07-14T00:50:21+00:00 | added a few TODO entries
+5ba46ba | author 2008-07-14T00:48:48+00:00 | commit 2008-07-14T00:48:48+00:00 | tweaks (and instructions) to be able to build this on Windows
+5dfa256 | author 2008-07-14T00:05:04+00:00 | commit 2008-07-14T00:05:04+00:00 | simple tokenizer interface (work in progress)
+1f6a317 | author 2008-07-14T00:03:59+00:00 | commit 2008-07-14T00:03:59+00:00 | simple python tokenizer
+5d39a82 | author 2008-06-28T16:23:22+00:00 | commit 2008-06-28T16:23:22+00:00 | tagged drop
+f332232 | author 2008-04-07T06:04:33+00:00 | commit 2008-04-07T06:04:33+00:00 | command tweaks
+8b24057 | author 2008-04-06T21:51:38+00:00 | commit 2008-04-06T21:51:38+00:00 | tweaks
+047db92 | author 2008-04-06T21:48:10+00:00 | commit 2008-04-06T21:48:10+00:00 | tested on Unix; somewhat refactored
+37100db | author 2008-04-06T21:06:07+00:00 | commit 2008-04-06T21:06:07+00:00 | draft version
+de3faf6 | author 2008-03-09T11:17:34+00:00 | commit 2008-03-09T11:17:34+00:00 | set text flag
+bc7ebaa | author 2008-03-09T10:46:28+00:00 | commit 2008-03-09T10:46:28+00:00 | added tkList helper
+b1bae23 | author 2007-11-07T17:09:03+00:00 | commit 2007-11-07T17:09:03+00:00 | automatically calculate suitable chunk size in wf-6
+fd18779 | author 2007-10-08T09:40:55+00:00 | commit 2007-10-08T09:40:55+00:00 | tweaks
+4e09cbe | author 2007-10-07T20:34:41+00:00 | commit 2007-10-07T20:34:41+00:00 | mention that the code requires Python 2.5
+dd43b80 | author 2007-10-07T20:17:50+00:00 | commit 2007-10-07T20:17:50+00:00 | open file in binary mode
+ea917c5 | author 2007-10-07T20:17:15+00:00 | commit 2007-10-07T20:17:15+00:00 | open files in binary mode, to avoid potential line translation errors on windows
+6549c07 | author 2007-10-07T10:08:27+00:00 | commit 2007-10-07T10:08:27+00:00 | oops
+a1ea58e | author 2007-10-07T10:06:53+00:00 | commit 2007-10-07T10:06:53+00:00 | one more
+ad8f60f | author 2007-10-07T10:05:50+00:00 | commit 2007-10-07T10:05:50+00:00 | report both walltime and process time
+5d43597 | author 2007-10-07T09:13:30+00:00 | commit 2007-10-07T09:13:30+00:00 | fixed timer
+0dbfc59 | author 2007-10-07T09:03:34+00:00 | commit 2007-10-07T09:03:34+00:00 | fixed timer to use wall-time also on Unixoid platforms
+fc61296 | author 2007-10-07T08:55:00+00:00 | commit 2007-10-07T08:55:00+00:00 | added missing flush call in putobject
+4837d85 | author 2007-10-07T05:37:22+00:00 | commit 2007-10-07T05:37:22+00:00 | added some more annotations
+166eaeb | author 2007-10-06T21:23:36+00:00 | commit 2007-10-06T21:23:36+00:00 | mention thread count
+5ae02ef | author 2007-10-06T20:56:55+00:00 | commit 2007-10-06T20:56:55+00:00 | sync w. article
+b8ca393 | author 2007-10-06T20:14:32+00:00 | commit 2007-10-06T20:14:32+00:00 | added memory mapped process version
+2526ea4 | author 2007-10-06T12:13:53+00:00 | commit 2007-10-06T12:13:53+00:00 | sample code for http://effbot.org/zone/wide-finder.htm
+23eda34 | author 2007-09-23T15:37:21+00:00 | commit 2007-09-23T15:37:21+00:00 | whitespace normalization
+b1df61e | author 2007-09-23T15:36:50+00:00 | commit 2007-09-23T15:36:50+00:00 | added tooltips handler
+2eadb94 | author 2007-09-23T11:00:44+00:00 | commit 2007-09-23T11:00:44+00:00 | tweaks
+27abe3a | author 2007-09-23T10:45:29+00:00 | commit 2007-09-23T10:45:29+00:00 | Added calendar widget
+8a22ef1 | author 2007-09-12T23:20:51+00:00 | commit 2007-09-12T23:20:51+00:00 | remove outdated preview
+9bcb003 | author 2007-09-12T08:13:25+00:00 | commit 2007-09-12T08:13:25+00:00 | Tag elementtree-1.3 as tags/elementtree-1.3a3-20070912.
+22f74de | author 2007-09-12T08:13:23+00:00 | commit 2007-09-12T08:13:23+00:00 | Load elementtree-1.3a3-20070912-preview into elementtree-1.3.
+e68af4d | author 2007-09-02T16:48:36+00:00 | commit 2007-09-02T16:48:36+00:00 | fixed compiler nits
+798f5b2 | author 2007-09-01T06:32:02+00:00 | commit 2007-09-01T06:32:02+00:00 | vendor drop
+6559f78 | author 2007-09-01T06:31:31+00:00 | commit 2007-09-01T06:31:31+00:00 | elementtree 1.3 baseline
+6827780 | author 2007-08-31T18:08:43+00:00 | commit 2007-08-31T18:08:43+00:00 | Tag celementtree as tags/celementtree-1.0.6-20070831-preview.
+5442030 | author 2007-08-31T18:08:41+00:00 | commit 2007-08-31T18:08:41+00:00 | Load cElementTree-1.0.6-preview into celementtree.
+768483d | author 2007-08-31T18:07:29+00:00 | commit 2007-08-31T18:07:29+00:00 | removed incomplete drop
+cdda320 | author 2007-08-31T18:06:10+00:00 | commit 2007-08-31T18:06:10+00:00 | Tag celementtree as tags/celementtree-1.0.6-20070831-preview.
+3a8efc0 | author 2007-08-31T18:06:05+00:00 | commit 2007-08-31T18:06:05+00:00 | Load cElementTree-1.0.6-preview into celementtree.
+5fcbd62 | author 2007-08-30T17:49:38+00:00 | commit 2007-08-30T17:49:38+00:00 | bogus preview
+1c1f473 | author 2007-08-30T17:49:13+00:00 | commit 2007-08-30T17:49:13+00:00 | Tag elementtree as tags/elementtree-1.2.7-20070827-preview.
+49d2b4e | author 2007-08-30T17:49:11+00:00 | commit 2007-08-30T17:49:11+00:00 | Load elementtree-1.2.7-20070827-preview into elementtree.
+5abc635 | author 2007-08-30T17:48:08+00:00 | commit 2007-08-30T17:48:08+00:00 | bogus preview
+b77565a | author 2007-08-30T17:46:20+00:00 | commit 2007-08-30T17:46:20+00:00 | Tag elementtree as tags/elementtree-1.2.7-20061119-preview.
+5906e7c | author 2007-08-30T17:46:18+00:00 | commit 2007-08-30T17:46:18+00:00 | Load elementtree-1.2.7-20061119-preview into elementtree.
+345e03d | author 2007-08-30T17:43:39+00:00 | commit 2007-08-30T17:43:39+00:00 | removed test release
+02e8da9 | author 2007-08-30T17:43:16+00:00 | commit 2007-08-30T17:43:16+00:00 | removed beta tag
+836f89a | author 2007-08-30T17:43:09+00:00 | commit 2007-08-30T17:43:09+00:00 | removed beta tag
+d6ef4f6 | author 2007-08-30T17:42:55+00:00 | commit 2007-08-30T17:42:55+00:00 | removed alpha tag
+1a0b619 | author 2007-08-30T17:42:42+00:00 | commit 2007-08-30T17:42:42+00:00 | removed alpha tag
+82fc45d | author 2007-08-30T17:42:14+00:00 | commit 2007-08-30T17:42:14+00:00 | Tag pil as tags/pil-1.1.6.
+2cad249 | author 2007-08-30T17:42:12+00:00 | commit 2007-08-30T17:42:12+00:00 | Load Imaging-1.1.6 into pil.
+8363985 | author 2007-08-30T17:39:24+00:00 | commit 2007-08-30T17:39:24+00:00 | Tag elementtree as tags/elementtree-1.3a2-20070827-preview.
+50cec8e | author 2007-08-30T17:39:22+00:00 | commit 2007-08-30T17:39:22+00:00 | Load elementtree-1.3a2-20070827-preview into elementtree.
+9cd989d | author 2007-08-30T17:39:03+00:00 | commit 2007-08-30T17:39:03+00:00 | subversion test
+fc8b4c4 | author 2007-08-02T19:27:17+00:00 | commit 2007-08-02T19:27:17+00:00 | only maximize if the platform supports that
+7342707 | author 2007-08-02T16:35:08+00:00 | commit 2007-08-02T16:35:08+00:00 | vroom 0.2: improved encoding support
+d88729e | author 2007-08-02T14:23:01+00:00 | commit 2007-08-02T14:23:01+00:00 | always save as UTF-8, for the moment
+a31d6f5 | author 2007-07-28T23:23:45+00:00 | commit 2007-07-28T23:23:45+00:00 | added exemaker loader
+69d04e5 | author 2007-07-28T23:21:28+00:00 | commit 2007-07-28T23:21:28+00:00 | added vroom release 0.1
+d1f653c | author 2006-12-20T15:36:26+00:00 | commit 2006-12-20T15:36:26+00:00 | fixed 2.4 compatibility
+fd50e04 | author 2006-12-06T20:54:11+00:00 | commit 2006-12-06T20:54:11+00:00 | ignore declarations and processing instructions
+669b35b | author 2006-11-29T18:06:17+00:00 | commit 2006-11-29T18:06:17+00:00 | simple w3c validator wrapper
+dfe479c | author 2006-11-21T07:59:10+00:00 | commit 2006-11-21T07:59:10+00:00 | added autologin
+4fb50c1 | author 2006-11-20T15:28:11+00:00 | commit 2006-11-20T15:28:11+00:00 | documentation tweaks
+f782126 | author 2006-11-20T09:55:19+00:00 | commit 2006-11-20T09:55:19+00:00 | pythondoc tweaks
+94448ac | author 2006-11-20T09:47:54+00:00 | commit 2006-11-20T09:47:54+00:00 | refactoring: added stream encoding layer
+50b2331 | author 2006-11-19T20:54:53+00:00 | commit 2006-11-19T20:54:53+00:00 | added writer testbench code
+b5a89ae | author 2006-11-19T08:15:49+00:00 | commit 2006-11-19T08:15:49+00:00 | moved preview library to "stuff"
+a52032d | author 2006-11-19T08:09:19+00:00 | commit 2006-11-19T08:09:19+00:00 | added elementtree 1.2.7 preview
+14350a7 | author 2006-11-18T18:47:34+00:00 | commit 2006-11-18T18:47:34+00:00 | refactored to use new (but still experimental) parser_api interface
+da130c3 | author 2006-11-18T00:03:38+00:00 | commit 2006-11-18T00:03:38+00:00 | added support for start-ns and end-ns events
+69dca03 | author 2006-11-17T23:31:34+00:00 | commit 2006-11-17T23:31:34+00:00 | ET parse/iterparse/XML implementation for IronPython
+64ff872 | author 2006-11-17T17:28:44+00:00 | commit 2006-11-17T17:28:44+00:00 | added term caching
+6a3c7ad | author 2006-11-13T22:07:51+00:00 | commit 2006-11-13T22:07:51+00:00 | generate minimal HTML pages; leave templating and link generation to separate rendering steps
+02346bf | author 2006-11-13T19:21:35+00:00 | commit 2006-11-13T19:21:35+00:00 | use published version of the _E element maker
+6f01ec4 | author 2006-11-12T23:42:17+00:00 | commit 2006-11-12T23:42:17+00:00 | added attribute handling (reserved words only)
+f0630da | author 2006-11-12T23:30:15+00:00 | commit 2006-11-12T23:30:15+00:00 | renamed html generator
+86701c9 | author 2006-11-12T23:29:49+00:00 | commit 2006-11-12T23:29:49+00:00 | HTML tags
+c39f02a | author 2006-11-12T22:18:12+00:00 | commit 2006-11-12T22:18:12+00:00 | use table driven dispatcher, with support for custom dispatchers
+ac994c5 | author 2006-11-12T14:11:51+00:00 | commit 2006-11-12T14:11:51+00:00 | set svn:eol-style etc
+8af25ec | author 2006-11-12T14:11:26+00:00 | commit 2006-11-12T14:11:26+00:00 | fixed 2.2 compatibility
+fa553ac | author 2006-11-12T11:52:27+00:00 | commit 2006-11-12T11:52:27+00:00 | added the E helper
+e9af13b | author 2006-11-12T09:55:53+00:00 | commit 2006-11-12T09:55:53+00:00 | added E builder demo
+f2d9711 | author 2006-11-09T20:29:09+00:00 | commit 2006-11-09T20:29:09+00:00 | whitespace normalization
+20f3d43 | author 2006-11-04T18:42:09+00:00 | commit 2006-11-04T18:42:09+00:00 | repaired post
+d907a60 | author 2006-11-04T07:41:42+00:00 | commit 2006-11-04T07:41:42+00:00 | added zone helper stuff
+0b7a283 | author 2006-11-02T18:17:59+00:00 | commit 2006-11-02T18:17:59+00:00 | added inbound links api
+c489108 | author 2006-11-02T09:22:39+00:00 | commit 2006-11-02T09:22:39+00:00 | added portable ElementTree loader added ElementSoup added yahoo term extraction client
+23ecab6 | author 2006-11-01T09:46:16+00:00 | commit 2006-11-01T09:46:16+00:00 | added a short readme blurb
+b603ed6 | author 2006-11-01T09:38:58+00:00 | commit 2006-11-01T09:38:58+00:00 | added some external utility libraries
+fe9c1ab | author 2006-10-31T09:38:52+00:00 | commit 2006-10-31T09:38:52+00:00 | added http support code
+3d747e1 | author 2006-10-31T09:33:23+00:00 | commit 2006-10-31T09:33:23+00:00 | added effbotlib support library
+bec7d4c | author 2006-10-25T06:34:12+00:00 | commit 2006-10-25T06:34:12+00:00 | final pyref.infogami.com backup
+c297ff6 | author 2006-10-24T17:52:20+00:00 | commit 2006-10-24T17:52:20+00:00 | added controller class
+fa43b7a | author 2006-10-23T10:08:18+00:00 | commit 2006-10-23T10:08:18+00:00 | tweaks
+014fe36 | author 2006-10-21T16:40:30+00:00 | commit 2006-10-21T16:40:30+00:00 | pyfaq backup
+53cf849 | author 2006-10-21T16:30:01+00:00 | commit 2006-10-21T16:30:01+00:00 | pyref backup
+7227a66 | author 2006-10-21T16:25:51+00:00 | commit 2006-10-21T16:25:51+00:00 | infogamibot tweaks: proper setting of login flag, etc.
+0232c0a | author 2006-10-21T16:24:55+00:00 | commit 2006-10-21T16:24:55+00:00 | whitespace normalization
+52d11d6 | author 2006-10-16T06:02:27+00:00 | commit 2006-10-16T06:02:27+00:00 | added a simple wrapper for web archive files (MHT files)
+fb25ac3 | author 2006-10-11T21:28:29+00:00 | commit 2006-10-11T21:28:29+00:00 | added TypeError to list of known indexing errors
+41f3cc0 | author 2006-10-11T21:25:30+00:00 | commit 2006-10-11T21:25:30+00:00 | added "simple template" source code
+e7211ea | author 2006-10-11T21:10:06+00:00 | commit 2006-10-11T21:10:06+00:00 | bugfixes from the zone.effbot.org project: - support Python 2.2 - handle whitespace in PRE statements correctly
+6333e4e | author 2006-10-11T21:07:43+00:00 | commit 2006-10-11T21:07:43+00:00 | add support for Python 2.2
+b0c7e3b | author 2006-10-09T11:49:06+00:00 | commit 2006-10-09T11:49:06+00:00 | only output CGI header if running as a CGI script
+efabb90 | author 2006-10-08T18:49:56+00:00 | commit 2006-10-08T18:49:56+00:00 | added brief description
+64bbe1f | author 2006-10-08T18:40:17+00:00 | commit 2006-10-08T18:40:17+00:00 | added listmodules CGI script
+2ad875b | author 2006-10-08T13:54:15+00:00 | commit 2006-10-08T13:54:15+00:00 | fixed function name whitespace normalization
+58f9d4a | author 2006-10-08T13:53:21+00:00 | commit 2006-10-08T13:53:21+00:00 | interface overhaul; customizable rendering, etc
+653ae45 | author 2006-10-08T08:40:33+00:00 | commit 2006-10-08T08:40:33+00:00 | whitespace normalization
+b09e119 | author 2006-10-07T16:19:59+00:00 | commit 2006-10-07T16:19:59+00:00 | Tag pil as tags/pil-1.1.6b2.
+3356eea | author 2006-10-07T16:19:44+00:00 | commit 2006-10-07T16:19:44+00:00 | Load Imaging-1.1.6b2 into pil.
+bd0e6b0 | author 2006-10-04T06:28:12+00:00 | commit 2006-10-04T06:28:12+00:00 | whitespace normalization
+53e64b2 | author 2006-10-03T21:31:39+00:00 | commit 2006-10-03T21:31:39+00:00 | reverted to using individual consumers for each command
+c2ffdd1 | author 2006-10-02T21:38:05+00:00 | commit 2006-10-02T21:38:05+00:00 | added more commands
+7c39a19 | author 2006-10-02T21:23:17+00:00 | commit 2006-10-02T21:23:17+00:00 | use a shared consumer
+cb8d855 | author 2006-10-02T21:04:01+00:00 | commit 2006-10-02T21:04:01+00:00 | more async_memcache tweaks
+57e4707 | author 2006-10-02T20:49:03+00:00 | commit 2006-10-02T20:49:03+00:00 | whitespace normalization
+e386313 | author 2006-10-02T20:41:27+00:00 | commit 2006-10-02T20:41:27+00:00 | added experimental asynchronous memcached interface
+d454a4e | author 2006-09-03T12:34:34+00:00 | commit 2006-09-03T12:34:34+00:00 | added usage message
+ca2f800 | author 2006-09-03T11:47:26+00:00 | commit 2006-09-03T11:47:26+00:00 | simple color illusion generator
+3a58717 | author 2006-08-23T21:53:04+00:00 | commit 2006-08-23T21:53:04+00:00 | added ElementHTML serializer (work in progress)
+56edc42 | author 2006-08-23T16:38:15+00:00 | commit 2006-08-23T16:38:15+00:00 | fixed handling of non-ascii entities
+97d89b7 | author 2006-08-23T16:15:24+00:00 | commit 2006-08-23T16:15:24+00:00 | skip comments
+7fb4fec | author 2006-08-23T11:12:24+00:00 | commit 2006-08-23T11:12:24+00:00 | fixed test0 benchmark
+d3cc808 | author 2006-08-23T11:03:24+00:00 | commit 2006-08-23T11:03:24+00:00 | added copy of BeautifulSoup to repository fixed svn:eol-style on new files
+4f36667 | author 2006-08-23T11:00:57+00:00 | commit 2006-08-23T11:00:57+00:00 | added ElementSoup parser
+fc6d208 | author 2006-08-22T14:12:16+00:00 | commit 2006-08-22T14:12:16+00:00 | added a few FIXME notes
+36a9eba | author 2006-08-21T15:56:34+00:00 | commit 2006-08-21T15:56:34+00:00 | fixed contents page
+cff3acf | author 2006-08-21T15:10:41+00:00 | commit 2006-08-21T15:10:41+00:00 | added anthony tarlano's java parser
+59823b0 | author 2006-08-21T07:36:29+00:00 | commit 2006-08-21T07:36:29+00:00 | added docsite formatter (work in progress)
+2aa8dd4 | author 2006-08-18T12:14:04+00:00 | commit 2006-08-18T12:14:04+00:00 | added some comments
+9120d0c | author 2006-08-18T10:45:34+00:00 | commit 2006-08-18T10:45:34+00:00 | removed purge method, etc
+e9099c4 | author 2006-08-17T21:58:22+00:00 | commit 2006-08-17T21:58:22+00:00 | added random example
+8fdbc94 | author 2006-08-17T21:44:30+00:00 | commit 2006-08-17T21:44:30+00:00 | fixed numbering
+26f6eee | author 2006-08-17T18:13:21+00:00 | commit 2006-08-17T18:13:21+00:00 | added Evan Prodromou's cache implementation
+b24896d | author 2006-08-17T17:19:43+00:00 | commit 2006-08-17T17:19:43+00:00 | adjusted pareto calculation
+547982c | author 2006-08-17T15:07:32+00:00 | commit 2006-08-17T15:07:32+00:00 | added JC's O(1) LRU implementation
+a2f09d8 | author 2006-08-17T14:31:14+00:00 | commit 2006-08-17T14:31:14+00:00 | return item in cache-3 implementation skip too large items in the "pareto" distribution example
+4bcf06f | author 2006-08-17T12:47:22+00:00 | commit 2006-08-17T12:47:22+00:00 | api tweaks; added simple benchmark script
+1a2a7b6 | author 2006-08-17T11:56:35+00:00 | commit 2006-08-17T11:56:35+00:00 | fixed script numbering
+a4b74d2 | author 2006-08-17T11:11:02+00:00 | commit 2006-08-17T11:11:02+00:00 | cache demo
+cf5d732 | author 2006-08-04T13:47:05+00:00 | commit 2006-08-04T13:47:05+00:00 | updated to handle current sourceforge layout, etc
+c125d33 | author 2006-08-03T21:35:21+00:00 | commit 2006-08-03T21:35:21+00:00 | moved BS interface to htmlload module
+f6dfdc8 | author 2006-08-03T18:14:08+00:00 | commit 2006-08-03T18:14:08+00:00 | towards compatibility with the current SF layout
+701bf65 | author 2006-08-03T18:01:47+00:00 | commit 2006-08-03T18:01:47+00:00 | tagged the 200604-compatible code base
+9384c88 | author 2006-08-03T17:44:29+00:00 | commit 2006-08-03T17:44:29+00:00 | use BeautifulSoup instead of tidy (in progress)
+b79ff98 | author 2006-08-03T16:35:41+00:00 | commit 2006-08-03T16:35:41+00:00 | robustification
+6ad68d2 | author 2006-07-16T13:54:03+00:00 | commit 2006-07-16T13:54:03+00:00 | removed moved directories
+d97e352 | author 2006-07-16T13:51:01+00:00 | commit 2006-07-16T13:51:01+00:00 | moved pytut/pyfaq backup directories away from sandbox/infogami
+6ef3ded | author 2006-07-16T07:49:53+00:00 | commit 2006-07-16T07:49:53+00:00 | work around broken advertising code on sourceforge
+ba908c1 | author 2006-07-15T17:39:41+00:00 | commit 2006-07-15T17:39:41+00:00 | move pyref backup directory away from sandbox/infogami
+3a17974 | author 2006-07-14T22:01:01+00:00 | commit 2006-07-14T22:01:01+00:00 | added a copy of aaron swartz' html->markdown converter
+5a3e43e | author 2006-07-13T04:33:40+00:00 | commit 2006-07-13T04:33:40+00:00 | reverted getfiles changes; they were not part of Erik's patch, and shouldn't have been applied as is...
+bab9c53 | author 2006-07-12T22:02:07+00:00 | commit 2006-07-12T22:02:07+00:00 | added autowidth list helper
+2fc8697 | author 2006-07-12T21:56:57+00:00 | commit 2006-07-12T21:56:57+00:00 | added titleframe helper
+b663238 | author 2006-07-12T21:48:27+00:00 | commit 2006-07-12T21:48:27+00:00 | fixed getstate handling in test code
+a90b417 | author 2006-07-12T21:45:28+00:00 | commit 2006-07-12T21:45:28+00:00 | added old tkMenu helper
+fe43a98 | author 2006-07-12T21:35:08+00:00 | commit 2006-07-12T21:35:08+00:00 | set properties
+4a3351f | author 2006-07-12T21:34:50+00:00 | commit 2006-07-12T21:34:50+00:00 | added tkComboChooser module
+b5a2179 | author 2006-07-12T17:58:13+00:00 | commit 2006-07-12T17:58:13+00:00 | tweaks from Erik Forslund: - fix date for comments that contain a line beginning with Date - add Changes section to result structure
+1738931 | author 2006-07-12T17:24:59+00:00 | commit 2006-07-12T17:24:59+00:00 | robustificaton (from xml-export)
+f4b0e56 | author 2006-07-12T17:23:36+00:00 | commit 2006-07-12T17:23:36+00:00 | robustification: - strip off trailing separator from directory name (from Humberto Diógenes) - skip files that cannot be opened/read
+c44c037 | author 2006-07-05T21:36:54+00:00 | commit 2006-07-05T21:36:54+00:00 | Tag pil as tags/pil-1.1.6b1.
+5034396 | author 2006-07-05T21:36:11+00:00 | commit 2006-07-05T21:36:11+00:00 | Load Imaging-1.1.6b1 into pil.
+91ac442 | author 2006-07-05T21:29:53+00:00 | commit 2006-07-05T21:29:53+00:00 | Tag elementtree as tags/elementtree-1.3a0-20060705.
+acb8c98 | author 2006-07-05T21:29:38+00:00 | commit 2006-07-05T21:29:38+00:00 | Load elementtree-1.3a1-20060705 into elementtree.
+5e1dea6 | author 2006-06-07T22:09:01+00:00 | commit 2006-06-07T22:09:01+00:00 | basic windows font renderer (work in progress)
+224a6cf | author 2006-06-06T21:43:42+00:00 | commit 2006-06-06T21:43:42+00:00 | added experimental fontmask code
+867613d | author 2006-06-03T14:13:34+00:00 | commit 2006-06-03T14:13:34+00:00 | added support for RGBA images
+ffbd061 | author 2006-06-03T08:09:12+00:00 | commit 2006-06-03T08:09:12+00:00 | simple imageqt interface module
+63f12bd | author 2006-05-16T04:30:14+00:00 | commit 2006-05-16T04:30:14+00:00 | page names can now start with __
+57b6036 | author 2006-05-09T20:22:41+00:00 | commit 2006-05-09T20:22:41+00:00 | added image support
+c4b7dcd | author 2006-05-09T12:34:17+00:00 | commit 2006-05-09T12:34:17+00:00 | merged in exemaker changes
+1a14723 | author 2006-05-09T11:16:19+00:00 | commit 2006-05-09T11:16:19+00:00 | tweaks
+5b3e3d8 | author 2006-05-07T20:32:57+00:00 | commit 2006-05-07T20:32:57+00:00 | backup
+0641290 | author 2006-05-04T20:33:20+00:00 | commit 2006-05-04T20:33:20+00:00 | added testclock test script
+eaad5ba | author 2006-05-03T21:34:39+00:00 | commit 2006-05-03T21:34:39+00:00 | robustifications
+e69099b | author 2006-05-03T21:27:39+00:00 | commit 2006-05-03T21:27:39+00:00 | whitespace normalization; hacked to support character entities in headers
+fc3bf32 | author 2006-05-01T23:07:11+00:00 | commit 2006-05-01T23:07:11+00:00 | pyref update
+725970d | author 2006-05-01T19:23:36+00:00 | commit 2006-05-01T19:23:36+00:00 | pyref updates
+8bad0b6 | author 2006-04-30T16:25:35+00:00 | commit 2006-04-30T16:25:35+00:00 | added push/pull utilities for bulk uploads/downloads
+25daa6b | author 2006-04-30T16:19:55+00:00 | commit 2006-04-30T16:19:55+00:00 | added pyfaq.infogami.com snapshot
+c154848 | author 2006-04-30T12:13:11+00:00 | commit 2006-04-30T12:13:11+00:00 | robustification: skip comments and special pages, look for rendered pages before source (to avoid downloading deleted pages), etc.
+e6e5400 | author 2006-04-30T08:50:45+00:00 | commit 2006-04-30T08:50:45+00:00 | added pyref.infogami.com snapshot
+4a41e47 | author 2006-04-29T22:37:56+00:00 | commit 2006-04-29T22:37:56+00:00 | robustification
+4308d0a | author 2006-04-29T16:21:58+00:00 | commit 2006-04-29T16:21:58+00:00 | robustification
+51129e5 | author 2006-04-29T16:01:08+00:00 | commit 2006-04-29T16:01:08+00:00 | added heading
+906ec9d | author 2006-04-29T07:09:09+00:00 | commit 2006-04-29T07:09:09+00:00 | make all handlers optional
+c5c6f7c | author 2006-04-29T06:47:48+00:00 | commit 2006-04-29T06:47:48+00:00 | fixed clear handling
+e7d8443 | author 2006-04-29T06:47:07+00:00 | commit 2006-04-29T06:47:07+00:00 | support color tuples even if no getrgb function is registered
+0ff1c5c | author 2006-04-29T06:21:21+00:00 | commit 2006-04-29T06:21:21+00:00 | refactoring; move base widget implementation to MiniWCK
+a9240d5 | author 2006-04-29T05:37:01+00:00 | commit 2006-04-29T05:37:01+00:00 | added timer support (after, after_cancel)
+b48d8a4 | author 2006-04-28T22:23:29+00:00 | commit 2006-04-28T22:23:29+00:00 | added image_draw constructor
+7e51986 | author 2006-04-28T22:09:03+00:00 | commit 2006-04-28T22:09:03+00:00 | added opacity keyword argument to GDI pen/brush/font factories
+3173cf1 | author 2006-04-28T21:40:07+00:00 | commit 2006-04-28T21:40:07+00:00 | fixed dateline parsing
+474b575 | author 2006-04-28T21:11:01+00:00 | commit 2006-04-28T21:11:01+00:00 | test tweaks
+025544e | author 2006-04-28T20:58:32+00:00 | commit 2006-04-28T20:58:32+00:00 | added tostring method to the Image class
+64c78a6 | author 2006-04-28T20:10:32+00:00 | commit 2006-04-28T20:10:32+00:00 | added basic image support (in progress)
+04e11c1 | author 2006-04-28T19:41:59+00:00 | commit 2006-04-28T19:41:59+00:00 | renamed wckdraw api entry points
+6906adb | author 2006-04-28T17:13:14+00:00 | commit 2006-04-28T17:13:14+00:00 | added support for non-client hit testing
+8a075fd | author 2006-04-28T16:57:47+00:00 | commit 2006-04-28T16:57:47+00:00 | added support for layered windows
+f98e55e | author 2006-04-28T16:00:50+00:00 | commit 2006-04-28T16:00:50+00:00 | pass client rectangle to handle_clear/handle_repair
+37d64cd | author 2006-04-28T15:56:05+00:00 | commit 2006-04-28T15:56:05+00:00 | added GDI+ driver
+70cfcf6 | author 2006-04-28T13:33:19+00:00 | commit 2006-04-28T13:33:19+00:00 | added minimal readme
+1cea8e3 | author 2006-04-28T11:58:41+00:00 | commit 2006-04-28T11:58:41+00:00 | added MOUSEWHEEL support
+2ecd693 | author 2006-04-28T09:48:50+00:00 | commit 2006-04-28T09:48:50+00:00 | unicode support: fixed WM_UNICHAR handling
+0a86eeb | author 2006-04-28T07:51:20+00:00 | commit 2006-04-28T07:51:20+00:00 | unicode support (in progress)
+2cfda42 | author 2006-04-28T07:45:44+00:00 | commit 2006-04-28T07:45:44+00:00 | unicode support (in progress)
+affcfc3 | author 2006-04-27T21:48:09+00:00 | commit 2006-04-27T21:48:09+00:00 | added focus events
+e3723b9 | author 2006-04-27T21:44:57+00:00 | commit 2006-04-27T21:44:57+00:00 | added keyboard support (work in progress)
+16504ca | author 2006-04-27T21:38:27+00:00 | commit 2006-04-27T21:38:27+00:00 | added basic event handling (mouse events)
+48a8c4c | author 2006-04-27T20:58:00+00:00 | commit 2006-04-27T20:58:00+00:00 | implemented ui_damage (etc)
+134d4be | author 2006-04-27T19:40:03+00:00 | commit 2006-04-27T19:40:03+00:00 | pytut sync
+4b9c6fc | author 2006-04-27T18:41:48+00:00 | commit 2006-04-27T18:41:48+00:00 | added miniwck hack (in progress)
+281886c | author 2006-04-27T06:36:12+00:00 | commit 2006-04-27T06:36:12+00:00 | pytut sync
+dc9776b | author 2006-04-24T11:01:41+00:00 | commit 2006-04-24T11:01:41+00:00 | automatically update source comment; added secret "k" (keep current) option
+02f7b6a | author 2006-04-23T18:59:25+00:00 | commit 2006-04-23T18:59:25+00:00 | simple powerpoint converter
+8f5f987 | author 2006-04-23T18:23:02+00:00 | commit 2006-04-23T18:23:02+00:00 | ignore 'none' and main categories when generating the slug; added more detailed usage description.
+2da9a4e | author 2006-04-23T18:13:51+00:00 | commit 2006-04-23T18:13:51+00:00 | tweaks; display comment replacement link
+2a69df5 | author 2006-04-23T18:06:15+00:00 | commit 2006-04-23T18:06:15+00:00 | added faq post utility; use somewhat stricter update check in infogamibot.update
+877fa4c | author 2006-04-22T15:00:15+00:00 | commit 2006-04-22T15:00:15+00:00 | added missing text
+8f19409 | author 2006-04-22T14:43:19+00:00 | commit 2006-04-22T14:43:19+00:00 | tutorial -> tutor
+f3cbc61 | author 2006-04-22T14:29:18+00:00 | commit 2006-04-22T14:29:18+00:00 | added support for setting the title and footer sections
+10c39dc | author 2006-04-22T06:50:02+00:00 | commit 2006-04-22T06:50:02+00:00 | added readme
+05cd282 | author 2006-04-21T16:45:33+00:00 | commit 2006-04-21T16:45:33+00:00 | added code example
+6138c85 | author 2006-04-21T16:35:51+00:00 | commit 2006-04-21T16:35:51+00:00 | use xml.etree under 2.5
+ae47cd6 | author 2006-04-21T15:32:49+00:00 | commit 2006-04-21T15:32:49+00:00 | handle "incremental" list style
+29a4dff | author 2006-04-21T15:26:10+00:00 | commit 2006-04-21T15:26:10+00:00 | renamed the driver script
+8062859 | author 2006-04-21T14:37:00+00:00 | commit 2006-04-21T14:37:00+00:00 | added todo entries
+d65c10e | author 2006-04-21T14:31:59+00:00 | commit 2006-04-21T14:31:59+00:00 | renamed main class to SlideShow
+ed57f87 | author 2006-04-21T13:07:13+00:00 | commit 2006-04-21T13:07:13+00:00 | (incomplete) support for themes
+fffd604 | author 2006-04-21T10:25:29+00:00 | commit 2006-04-21T10:25:29+00:00 | added readme files
+0c1e538 | author 2006-04-21T10:18:29+00:00 | commit 2006-04-21T10:18:29+00:00 | presentation hack (work in progress)
+566d6b7 | author 2006-04-21T08:47:38+00:00 | commit 2006-04-21T08:47:38+00:00 | presentation hack (in progress)
+280f034 | author 2006-04-19T20:59:29+00:00 | commit 2006-04-19T20:59:29+00:00 | include text from most recent comment in update notification
+75a8333 | author 2006-04-19T20:18:31+00:00 | commit 2006-04-19T20:18:31+00:00 | added tutorial FAQ to the list of known FAQs
+7fdc7e7 | author 2006-04-19T16:58:45+00:00 | commit 2006-04-19T16:58:45+00:00 | added timing code
+6d08a1a | author 2006-04-19T16:46:33+00:00 | commit 2006-04-19T16:46:33+00:00 | experimental code -> element colorizer
+f491d3f | author 2006-04-19T15:44:52+00:00 | commit 2006-04-19T15:44:52+00:00 | fixed handling of multiline tokens (based on input from Jochen Kupperschmidt)
+947fb55 | author 2006-04-19T09:15:54+00:00 | commit 2006-04-19T09:15:54+00:00 | added hacked up html2text version
+490cbc2 | author 2006-04-18T19:15:05+00:00 | commit 2006-04-18T19:15:05+00:00 | wtf?
+492e3bd | author 2006-04-18T16:09:52+00:00 | commit 2006-04-18T16:09:52+00:00 | normalize line endings
+d878181 | author 2006-04-18T15:50:33+00:00 | commit 2006-04-18T15:50:33+00:00 | fixed c/c++ slug conflict
+0fd018b | author 2006-04-18T15:41:36+00:00 | commit 2006-04-18T15:41:36+00:00 | fixed intra-faq links
+2a17ab9 | author 2006-04-17T23:27:28+00:00 | commit 2006-04-17T23:27:28+00:00 | fixed * escaping
+317494e | author 2006-04-17T21:20:53+00:00 | commit 2006-04-17T21:20:53+00:00 | generate a full index
+cd321e4 | author 2006-04-17T21:07:34+00:00 | commit 2006-04-17T21:07:34+00:00 | display comment summary for any number of recent comments from the last few days
+4c299ee | author 2006-04-17T20:35:15+00:00 | commit 2006-04-17T20:35:15+00:00 | stupid subversion
+ad68f51 | author 2006-04-17T20:34:14+00:00 | commit 2006-04-17T20:34:14+00:00 | set eol-style
+2355b5d | author 2006-04-17T10:49:31+00:00 | commit 2006-04-17T10:49:31+00:00 | pytut sync
+9d4813e | author 2006-04-17T08:56:02+00:00 | commit 2006-04-17T08:56:02+00:00 | add category name to "other" listing
+a93c2a6 | author 2006-04-16T21:40:39+00:00 | commit 2006-04-16T21:40:39+00:00 | robustification
+868fc5a | author 2006-04-16T21:10:15+00:00 | commit 2006-04-16T21:10:15+00:00 | fixed title parser; set eol-style property (etc)
+3bad16c | author 2006-04-16T15:00:16+00:00 | commit 2006-04-16T15:00:16+00:00 | added infogami backup script
+a4fd1d1 | author 2006-04-16T10:08:15+00:00 | commit 2006-04-16T10:08:15+00:00 | removed status messages; don't treat 404 as an error
+a372cf7 | author 2006-04-15T23:14:09+00:00 | commit 2006-04-15T23:14:09+00:00 | removed html2text dependency ignore whitespace in update test
+5b68aef | author 2006-04-15T22:46:24+00:00 | commit 2006-04-15T22:46:24+00:00 | removed html2text dependency
+b92dbd9 | author 2006-04-15T14:39:57+00:00 | commit 2006-04-15T14:39:57+00:00 | fixed parsing of author name
+490e8ea | author 2006-04-15T14:23:05+00:00 | commit 2006-04-15T14:23:05+00:00 | support multiple categories
+423f21c | author 2006-04-15T14:10:28+00:00 | commit 2006-04-15T14:10:28+00:00 | include comment excerpt in the first few comments
+9777867 | author 2006-04-15T14:09:56+00:00 | commit 2006-04-15T14:09:56+00:00 | added cachedir option
+e57f3c5 | author 2006-04-15T13:46:37+00:00 | commit 2006-04-15T13:46:37+00:00 | preserve existing order
+7a47909 | author 2006-04-15T10:46:08+00:00 | commit 2006-04-15T10:46:08+00:00 | added faqupdate maintenance script
+0522ad1 | author 2006-04-14T23:44:23+00:00 | commit 2006-04-14T23:44:23+00:00 | pytut sync
+2402c92 | author 2006-04-14T23:36:38+00:00 | commit 2006-04-14T23:36:38+00:00 | process items in descending comment id order
+8959cfe | author 2006-04-14T22:59:43+00:00 | commit 2006-04-14T22:59:43+00:00 | added status summary and comments generator scripts
+3fc3925 | author 2006-04-14T22:54:17+00:00 | commit 2006-04-14T22:54:17+00:00 | added support for local caching (including fake "if-modified-since" emulation)
+1954925 | author 2006-04-14T22:53:27+00:00 | commit 2006-04-14T22:53:27+00:00 | added utf-8 support
+f3f0db9 | author 2006-04-14T19:25:31+00:00 | commit 2006-04-14T19:25:31+00:00 | pytut sync
+8382bec | author 2006-04-14T14:20:27+00:00 | commit 2006-04-14T14:20:27+00:00 | fix internal links
+f794706 | author 2006-04-14T12:37:25+00:00 | commit 2006-04-14T12:37:25+00:00 | only update if the page has actually changed
+5c78c7c | author 2006-04-14T12:31:03+00:00 | commit 2006-04-14T12:31:03+00:00 | added infogami uploader
+c52b848 | author 2006-04-14T10:54:12+00:00 | commit 2006-04-14T10:54:12+00:00 | pytut sync
+16259d5 | author 2006-04-14T06:40:51+00:00 | commit 2006-04-14T06:40:51+00:00 | pytut sync
+1bd7c38 | author 2006-04-13T22:31:18+00:00 | commit 2006-04-13T22:31:18+00:00 | pytut sync
+1f87c32 | author 2006-04-13T16:16:53+00:00 | commit 2006-04-13T16:16:53+00:00 | pytut sync
+92894f4 | author 2006-04-12T16:14:26+00:00 | commit 2006-04-12T16:14:26+00:00 | pytut sync
+5fc058e | author 2006-04-12T06:16:25+00:00 | commit 2006-04-12T06:16:25+00:00 | pytut sync
+370c663 | author 2006-04-11T17:52:46+00:00 | commit 2006-04-11T17:52:46+00:00 | performance tweaks; added encoding support to the parser (everything is now returned as unicode)
+15c74ea | author 2006-04-11T15:24:35+00:00 | commit 2006-04-11T15:24:35+00:00 | handle hexadecimal character references (so we can parse canonical XML)

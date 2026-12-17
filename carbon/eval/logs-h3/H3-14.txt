@@ -1,0 +1,300 @@
+43f1727e | author 2026-01-27T08:02:34+00:00 | commit 2026-01-27T08:02:34+00:00 | Merge pull request #1611 from horgh/horgh/muon-meson-fmt-workflow
+54bb34e1 | author 2026-01-26T20:42:05-08:00 | commit 2026-01-26T21:02:10-08:00 | Add muon fmt GitHub Actions workflow
+7ca9fd5a | author 2026-01-26T20:58:37-08:00 | commit 2026-01-26T21:02:10-08:00 | Format root meson.build
+221d520c | author 2026-01-25T22:07:44+01:00 | commit 2026-01-25T22:07:44+01:00 | run meson formatter
+80b8875f | author 2026-01-25T18:22:20+00:00 | commit 2026-01-25T18:22:20+00:00 | Merge pull request #1607 from ailin-nemui/gio-resolver-fixes
+88afc78a | author 2026-01-25T00:25:14+01:00 | commit 2026-01-25T00:25:44+01:00 | GResolver fixes
+00466fe5 | author 2026-01-24T20:04:17+00:00 | commit 2026-01-24T20:04:17+00:00 | Merge pull request #1605 from ailin-nemui/gio-resolver-old
+64db7abc | author 2026-01-24T20:03:33+00:00 | commit 2026-01-24T20:03:33+00:00 | Merge pull request #1606 from ailin-nemui/comment-warning
+0157a442 | author 2026-01-24T20:53:29+01:00 | commit 2026-01-24T20:53:29+01:00 | fix clang-format-xs boot code
+00146211 | author 2026-01-24T18:06:21+01:00 | commit 2026-01-24T18:06:21+01:00 | fix space in end comment
+e9281b2f | author 2026-01-24T18:05:05+01:00 | commit 2026-01-24T18:05:05+01:00 | add compatibility code for older GResolver
+3629a122 | author 2026-01-24T15:28:52+00:00 | commit 2026-01-24T15:28:52+00:00 | Merge pull request #1604 from ailin-nemui/perl-irc-dcc
+45d3013f | author 2026-01-24T14:11:42+01:00 | commit 2026-01-24T14:27:18+01:00 | up abi
+a54677ce | author 2026-01-24T14:08:28+01:00 | commit 2026-01-24T14:27:16+01:00 | up perl api
+2012668b | author 2026-01-24T13:54:57+01:00 | commit 2026-01-24T14:27:16+01:00 | make Irssi::Irc usable without dcc
+51322d6a | author 2026-01-24T13:53:23+01:00 | commit 2026-01-24T13:53:23+01:00 | restore ip4_any
+3c656846 | author 2026-01-23T21:18:17+00:00 | commit 2026-01-23T21:18:17+00:00 | Merge pull request #1568 from nikolas/patch-2
+c6d15ee4 | author 2025-06-12T20:53:18-04:00 | commit 2026-01-23T22:17:39+01:00 | Add a few more compile dependencies to INSTALL document
+62031f5b | author 2026-01-23T20:42:55+00:00 | commit 2026-01-23T20:42:55+00:00 | Merge pull request #1580 from ailin-nemui/gio-resolver
+e64ed836 | author 2025-07-27T21:16:06+02:00 | commit 2026-01-23T21:21:10+01:00 | up glib wrap
+51f2a4f7 | author 2025-07-27T20:06:10+02:00 | commit 2026-01-23T21:21:10+01:00 | use GIO resolver
+d5be7d77 | author 2026-01-23T20:20:43+00:00 | commit 2026-01-23T20:20:43+00:00 | Merge pull request #1578 from ailin-nemui/cygwin
+81887a62 | author 2025-12-27T21:46:58+00:00 | commit 2025-12-27T21:46:58+00:00 | Merge pull request #1599 from ailin-nemui/docs
+97304bb7 | author 2025-12-27T21:46:19+00:00 | commit 2025-12-27T21:46:19+00:00 | Merge pull request #1600 from ailin-nemui/github
+d30cdafc | author 2025-12-27T22:41:02+01:00 | commit 2025-12-27T22:41:02+01:00 | github actions: update package lists
+82b253f6 | author 2025-12-27T22:27:11+01:00 | commit 2025-12-27T22:35:23+01:00 | run syncdocs.sh
+ebdf8639 | author 2025-12-27T19:42:18+00:00 | commit 2025-12-27T19:42:18+00:00 | Merge pull request #1597 from ailin-nemui/scripts
+d145f24c | author 2025-12-27T20:41:26+01:00 | commit 2025-12-27T20:41:26+01:00 | run syncscripts.sh
+6c72dc14 | author 2025-11-27T11:16:35+00:00 | commit 2025-11-27T11:16:35+00:00 | Merge pull request #1594 from soulseller/fix/hide-text-style-colors
+3811b1ff | author 2025-11-26T23:49:58+02:00 | commit 2025-11-27T00:59:18+02:00 | formats: fix hide_text_style and hide_colors to mitigate color bleed
+89dc74cb | author 2025-11-25T13:19:12+00:00 | commit 2025-11-25T13:19:12+00:00 | Merge pull request #1591 from soulseller/fix/netsplit-nickname-truncation
+bab97b4c | author 2025-11-25T12:23:40+00:00 | commit 2025-11-25T12:23:40+00:00 | Merge pull request #1588 from arza-zara/patch-1
+5416843d | author 2025-11-22T22:30:38+02:00 | commit 2025-11-23T15:15:24+02:00 | fe-netsplit: fix nickname truncation to avoid trailing comma-space
+f4a4bcb4 | author 2025-11-22T15:08:00+00:00 | commit 2025-11-22T15:08:00+00:00 | Merge pull request #1590 from jremes-foss/lusers-in-typo-fix
+3316202c | author 2025-11-22T14:27:53+00:00 | commit 2025-11-22T14:27:53+00:00 | Typo fix in docs/help/in/lusers.in
+f2932777 | author 2025-09-23T00:01:54+03:00 | commit 2025-09-23T00:01:54+03:00 | Increase default scrollback_lines
+e70993c4 | author 2025-07-26T17:32:43+00:00 | commit 2025-07-26T17:32:43+00:00 | Merge pull request #1577 from ailin-nemui/glib276
+989ddd84 | author 2025-07-25T19:49:53+02:00 | commit 2025-07-25T19:49:53+02:00 | replace shared_module with shared_library
+df8aa427 | author 2025-07-25T16:15:05+01:00 | commit 2025-07-25T16:20:28+01:00 | make compilation work on cygwin
+cc24b2c5 | author 2025-07-25T14:48:09+00:00 | commit 2025-07-25T14:48:09+00:00 | Merge pull request #1579 from ailin-nemui/ghvoid
+d21ff2e6 | author 2025-07-25T16:22:00+02:00 | commit 2025-07-25T16:24:11+02:00 | fix xbps
+8eee36d1 | author 2025-07-22T11:40:04+02:00 | commit 2025-07-22T12:03:49+02:00 | replace str->str & g_string_free with g_string_free_and_steal
+995e77c3 | author 2025-07-21T16:51:55+00:00 | commit 2025-07-21T16:51:55+00:00 | Merge pull request #1575 from irssi/hilight_syntax_update
+216715bc | author 2025-07-21T16:51:40+00:00 | commit 2025-07-21T16:51:40+00:00 | Merge pull request #1576 from ailin-nemui/solaris
+9f0b2bc5 | author 2025-07-21T00:23:01+02:00 | commit 2025-07-21T18:35:09+02:00 | detect third argument type of puts
+6276fe1a | author 2025-07-20T23:03:52+02:00 | commit 2025-07-20T23:03:52+02:00 | debug logging solarisvm prepare
+7681cb75 | author 2025-07-20T22:40:59+02:00 | commit 2025-07-20T22:40:59+02:00 | Add -priority to hilight syntax line
+aa285d45 | author 2025-07-13T17:57:31+00:00 | commit 2025-07-13T17:57:31+00:00 | Merge pull request #1572 from ailin-nemui/perl-redefined
+838f8d17 | author 2025-07-13T19:33:52+02:00 | commit 2025-07-13T19:33:52+02:00 | fix _GNU_SOURCE redefined warning due to perl ccflags
+599448af | author 2025-05-02T05:56:26+00:00 | commit 2025-05-02T05:56:26+00:00 | Merge pull request #1566 from ar-an-ribe/fix-for-issue-1513
+f12ed4ff | author 2025-05-02T00:02:46-04:00 | commit 2025-05-02T00:02:46-04:00 | Resolve issue #1513.
+4ec9d109 | author 2025-04-29T20:34:42+00:00 | commit 2025-04-29T20:34:42+00:00 | Merge pull request #1560 from ailin-nemui/wchar
+9fd6df2a | author 2025-04-27T12:09:17+02:00 | commit 2025-04-29T22:27:14+02:00 | add missing include for wcwidth thread test
+4b338242 | author 2025-04-29T20:26:31+00:00 | commit 2025-04-29T20:26:31+00:00 | Merge pull request #1565 from ailin-nemui/void
+8eea7bef | author 2025-04-29T22:19:02+02:00 | commit 2025-04-29T22:19:02+02:00 | curl render
+af4fa60d | author 2025-04-29T22:14:52+02:00 | commit 2025-04-29T22:14:52+02:00 | s/gsed/sed
+824c1aa3 | author 2025-04-29T20:08:05+00:00 | commit 2025-04-29T20:08:05+00:00 | Merge pull request #1563 from ailin-nemui/void
+5c53f2a3 | author 2025-04-29T20:59:17+02:00 | commit 2025-04-29T22:03:33+02:00 | test the void
+f857f29e | author 2025-04-29T20:02:49+00:00 | commit 2025-04-29T20:02:49+00:00 | Merge pull request #1564 from ailin-nemui/pep440
+48575865 | author 2025-04-29T20:52:56+02:00 | commit 2025-04-29T20:52:56+02:00 | adapt pep440 dev version in make-dist.sh
+b14bc4a2 | author 2025-04-27T12:41:57+00:00 | commit 2025-04-27T12:41:57+00:00 | Merge pull request #1559 from ailin-nemui/bitwarnings
+c7c8d074 | author 2025-04-27T12:04:34+02:00 | commit 2025-04-27T14:31:53+02:00 | up abi
+8acda3f9 | author 2025-04-14T18:43:18+02:00 | commit 2025-04-27T14:31:01+02:00 | make bitfields unsigned
+39d15558 | author 2025-04-27T10:35:46+00:00 | commit 2025-04-27T10:35:46+00:00 | Merge pull request #1561 from ailin-nemui/ghactions
+b9511a9b | author 2025-04-27T12:23:54+02:00 | commit 2025-04-27T12:23:54+02:00 | update to ubuntu 22.04 in github actions
+44494551 | author 2025-04-14T17:23:36+00:00 | commit 2025-04-14T17:23:36+00:00 | Merge pull request #1558 from ailin-nemui/darwin-warning
+32adf7c1 | author 2023-08-14T11:53:34+02:00 | commit 2025-04-14T18:16:04+02:00 | fe-text: remove const for better Darwin support
+a5441f62 | author 2025-04-14T13:36:51+00:00 | commit 2025-04-14T13:36:51+00:00 | Merge pull request #1542 from sortie/HOST_NOT_FOUND
+a1c8edfa | author 2025-04-14T13:36:44+00:00 | commit 2025-04-14T13:36:44+00:00 | Merge pull request #1541 from sortie/inet_aton
+efd8f9b3 | author 2025-04-14T13:36:35+00:00 | commit 2025-04-14T13:36:35+00:00 | Merge pull request #1540 from sortie/select
+f24d859c | author 2024-11-01T22:23:46+01:00 | commit 2025-04-14T15:09:27+02:00 | Fix using HOST_NOT_FOUND instead of EAI_NONAME.
+38440cf3 | author 2024-11-01T22:10:33+01:00 | commit 2025-04-14T15:08:55+02:00 | Replace obsolescent inet_addr(3)/inet_aton(3) with inet_pton(3).
+4b2951c8 | author 2024-11-01T21:56:21+01:00 | commit 2025-04-14T15:08:02+02:00 | Include <sys/select.h> to get select(3).
+5a9a9aba | author 2025-04-14T13:07:23+00:00 | commit 2025-04-14T13:07:23+00:00 | Merge pull request #1557 from ailin-nemui/solarisvm
+6dce0a09 | author 2025-04-07T19:01:13+02:00 | commit 2025-04-08T09:03:10+02:00 | test solaris build with vmactions
+382bde9a | author 2025-04-08T08:04:21+02:00 | commit 2025-04-08T09:03:00+02:00 | namespace TERM_REC functions (conflict with curses.h)
+7bac5eb7 | author 2025-04-08T07:42:10+02:00 | commit 2025-04-08T09:03:00+02:00 | include curses.h when needed
+fca3e83e | author 2025-04-08T06:05:42+00:00 | commit 2025-04-08T06:05:42+00:00 | Merge pull request #1543 from Steering7253/master
+23ec63ae | author 2025-04-07T20:37:18+00:00 | commit 2025-04-07T20:37:18+00:00 | Merge pull request #1556 from Steering7253/fix_sasl_multi_cap
+99c37387 | author 2025-04-07T14:36:10-06:00 | commit 2025-04-07T14:36:10-06:00 | bump ABI_VERSION
+85bb6ef0 | author 2025-04-07T20:33:53+00:00 | commit 2025-04-07T20:33:53+00:00 | Merge pull request #1552 from ailin-nemui/tv2
+49d7302e | author 2025-04-07T13:53:39-06:00 | commit 2025-04-07T13:53:39-06:00 | fix irssi SASL negotiation with multiple CAP ACK
+26fd0585 | author 2024-11-02T17:08:32-06:00 | commit 2025-04-07T13:51:49-06:00 | add ipaddr and family to connrec and perl SERVER_REC
+d6c146a1 | author 2025-03-24T08:54:01+01:00 | commit 2025-03-24T08:54:01+01:00 | initialise memory in ctcp ping reply
+ee4471a1 | author 2024-12-16T20:00:54+00:00 | commit 2024-12-16T20:00:54+00:00 | Merge pull request #1546 from ailin-nemui/setuptools
+e8e5bf5d | author 2024-12-16T20:43:48+01:00 | commit 2024-12-16T20:57:44+01:00 | patch old setuptools for python 3.12 for github workflow
+a7bb40f5 | author 2024-12-16T20:11:24+01:00 | commit 2024-12-16T20:57:27+01:00 | pin setuptools and meson ver for make dist in workflow
+a775f505 | author 2024-12-16T19:57:30+01:00 | commit 2024-12-16T20:57:27+01:00 | add glib dependency to github workflows
+ca1cd7a2 | author 2024-12-16T19:42:12+01:00 | commit 2024-12-16T20:57:27+01:00 | new setuptools broken in github workflow
+344dd0fb | author 2024-12-16T19:56:05+00:00 | commit 2024-12-16T19:56:05+00:00 | Merge pull request #1545 from plundra/plundra/actions-upload-fix
+ae094ba3 | author 2024-11-17T23:42:00+01:00 | commit 2024-11-18T22:43:57+01:00 | Bump actions/upload-artifact from deprecated (defunct) v1 to v4.
+0697e3ea | author 2024-05-13T20:11:09+00:00 | commit 2024-05-13T20:11:09+00:00 | Merge pull request #1527 from ardovm/capsicumdoc
+2dce2732 | author 2024-04-27T21:38:21+02:00 | commit 2024-04-27T21:38:21+02:00 | Mention the section of the capsicum settings.
+5c159375 | author 2024-04-12T21:18:39+00:00 | commit 2024-04-12T21:18:39+00:00 | Merge pull request #1525 from ailin-nemui/bans
+19e7d3f6 | author 2024-04-12T23:00:52+02:00 | commit 2024-04-12T23:00:52+02:00 | up abi
+822fd501 | author 2024-04-12T22:55:20+02:00 | commit 2024-04-12T22:55:20+02:00 | fix /ban command
+4b48cdce | author 2024-04-02T06:29:49+00:00 | commit 2024-04-02T06:29:49+00:00 | Merge pull request #1523 from irssi/from-codeberg
+c906b769 | author 2024-04-02T06:27:24+00:00 | commit 2024-04-02T06:27:24+00:00 | Merge pull request #1522 from dwfreed/fix-missing-nl
+9d0787fc | author 2024-04-02T05:23:10+00:00 | commit 2024-04-02T05:23:10+00:00 | Ensure all files have newlines at the end
+89f3e1ac | author 2024-04-01T20:36:00+00:00 | commit 2024-04-01T20:36:00+00:00 | Merge pull request #1519 from ailin-nemui/openssl3
+7b56ffdc | author 2024-04-01T20:35:05+00:00 | commit 2024-04-01T20:35:05+00:00 | Merge pull request #1518 from ailin-nemui/dylib
+bb4ed2b1 | author 2024-04-01T20:33:21+00:00 | commit 2024-04-01T20:33:21+00:00 | Merge pull request #1521 from ailin-nemui/nodejs
+455dcb18 | author 2024-04-01T22:03:33+02:00 | commit 2024-04-01T22:31:53+02:00 | deprecated openssl3 function
+111e9160 | author 2024-04-01T22:28:17+02:00 | commit 2024-04-01T22:28:17+02:00 | github actions nodejs churn
+d30653f7 | author 2024-04-01T20:11:15+00:00 | commit 2024-04-01T20:11:15+00:00 | Merge pull request #1520 from irssi/readme-perl-ver
+c4835430 | author 2024-04-01T22:10:35+02:00 | commit 2024-04-01T22:10:35+02:00 | Update minimum required Perl version in readme
+e13df83d | author 2023-08-09T22:47:53+02:00 | commit 2024-04-01T17:38:30+02:00 | new code for g_module_open which might work with apple dylibs given new enough glib
+b18832bf | author 2024-04-01T15:17:16+00:00 | commit 2024-04-01T15:17:16+00:00 | Merge pull request #1500 from patrick-irc/scram
+2f2fa029 | author 2024-04-01T16:37:35+02:00 | commit 2024-04-01T16:37:35+02:00 | up abi
+08bb6488 | author 2024-04-01T16:33:57+02:00 | commit 2024-04-01T16:33:57+02:00 | proper sasl mechanism variable initialisation
+98b391f6 | author 2024-04-01T16:33:36+02:00 | commit 2024-04-01T16:33:36+02:00 | minor cleanup
+f2b97631 | author 2023-10-11T21:43:34+02:00 | commit 2024-04-01T15:12:01+02:00 | Added support for SCRAM-SHA-1, SCRAM-SHA-256 and SCRAM-SHA-512
+215be290 | author 2024-04-01T08:42:17+00:00 | commit 2024-04-01T08:42:17+00:00 | Merge pull request 'Fix github issue #1504 - irssi switches to af_unix if network name contains /' (!6) from ticho/irssi:gh1504 into master
+e295caa8 | author 2024-04-01T01:44:08+02:00 | commit 2024-04-01T08:42:17+00:00 | Fix github issue #1504 - irssi switches to af_unix if network name contains /
+91dac0e5 | author 2024-03-31T16:53:57+00:00 | commit 2024-03-31T16:53:57+00:00 | Merge pull request #1512 from ailin-nemui/shquote
+aebc0667 | author 2024-03-31T16:53:44+00:00 | commit 2024-03-31T16:53:44+00:00 | Merge pull request #1515 from maflcko/patch-1
+cf6615a7 | author 2024-03-28T19:33:24+01:00 | commit 2024-03-28T19:33:24+01:00 | Update server.c: Add missing include
+4dd57cf2 | author 2024-02-23T17:04:41+01:00 | commit 2024-02-23T17:04:41+01:00 | missing shell quotes
+b3f6ed0b | author 2024-02-01T21:24:30+00:00 | commit 2024-02-01T21:24:30+00:00 | Merge pull request #1511 from soliton-/patch-1
+41f8213f | author 2024-02-01T21:56:20+01:00 | commit 2024-02-01T21:56:20+01:00 | typo fixes
+504fd7bc | author 2024-01-27T17:42:42+00:00 | commit 2024-01-27T17:42:42+00:00 | Merge pull request #1510 from ailin-nemui/perl-again
+a0caf5e5 | author 2023-12-22T13:03:24+01:00 | commit 2023-12-22T15:06:23+01:00 | restore locale if perl breaks it
+514f1cdc | author 2023-12-22T13:03:28+01:00 | commit 2023-12-22T15:06:23+01:00 | Revert "Merge pull request #1498 from ailin-nemui/perl5380locale"
+2f16b554 | author 2023-12-19T12:53:20+00:00 | commit 2023-12-19T12:53:20+00:00 | Merge pull request #1509 from ailin-nemui/compile-deps
+a11df816 | author 2023-12-19T13:51:46+01:00 | commit 2023-12-19T13:51:46+01:00 | explicitly list pkg-config as build dependency, since meson needs it to find glib
+89adcc4e | author 2023-11-11T13:55:37+00:00 | commit 2023-11-11T13:55:37+00:00 | Merge pull request #1505 from irssi/vague666-patch-1
+ed2825f2 | author 2023-11-11T02:13:34+01:00 | commit 2023-11-11T02:13:34+01:00 | Update bind.in
+363fbf04 | author 2023-10-31T10:00:46+00:00 | commit 2023-10-31T10:00:46+00:00 | Merge pull request #1502 from irssi/ailin-nemui/window-default-help
+ea434591 | author 2023-10-31T10:58:14+01:00 | commit 2023-10-31T10:58:14+01:00 | Add SET window_default_ to See also in window help
+465d3188 | author 2023-10-01T19:19:33+02:00 | commit 2023-10-01T19:19:33+02:00 | Merge tag '1.4.5' into integrate/1.4.5
+bcf07a25 | author 2023-10-01T15:46:01+02:00 | commit 2023-10-01T15:46:01+02:00 | tag as 1.4.5
+ce4dd911 | author 2023-09-14T13:32:44+00:00 | commit 2023-10-01T14:25:50+02:00 | Merge pull request #1497 from ailin-nemui/github-workflow-error
+6438fcfe | author 2023-10-01T11:31:07+00:00 | commit 2023-10-01T14:03:11+02:00 | Merge pull request #1498 from ailin-nemui/perl5380locale
+91593cfe | author 2023-09-13T20:55:21+00:00 | commit 2023-10-01T14:01:47+02:00 | Merge pull request #1495 from ailin-nemui/terminclude
+7145e1ef | author 2023-09-09T11:00:37+00:00 | commit 2023-10-01T14:01:21+02:00 | Merge pull request #1494 from RealKindOne/master
+db4dad3d | author 2023-09-12T11:27:03+00:00 | commit 2023-10-01T14:01:11+02:00 | Merge pull request #1493 from ailin-nemui/macsuffix
+1226a587 | author 2023-09-06T14:04:20+00:00 | commit 2023-10-01T13:57:17+02:00 | Merge pull request #1492 from ailin-nemui/meson-apple
+5a0dc0db | author 2023-09-12T14:53:59+00:00 | commit 2023-10-01T13:55:52+02:00 | Merge pull request #1488 from emilengler/remove-unused-var
+590ca4db | author 2023-08-09T18:52:16+00:00 | commit 2023-10-01T13:54:39+02:00 | Merge pull request #1484 from ailin-nemui/realposix
+edfbc1f2 | author 2023-07-19T18:26:45+00:00 | commit 2023-10-01T13:53:35+02:00 | Merge pull request #1478 from ailin-nemui/buildperl
+7f32ed01 | author 2023-07-18T22:05:28+00:00 | commit 2023-10-01T13:51:11+02:00 | Merge pull request #1474 from ailin-nemui/perl5380
+7f67b5de | author 2023-05-25T11:00:40+00:00 | commit 2023-10-01T13:50:19+02:00 | Merge pull request #1471 from irssi/from-codeberg
+8afbd651 | author 2023-04-15T14:08:31+00:00 | commit 2023-10-01T13:48:49+02:00 | Merge pull request #1467 from ScoreUnder/perl_warning_to_stderr
+6b65492b | author 2023-04-04T13:12:50+00:00 | commit 2023-10-01T13:47:36+02:00 | Merge pull request #1462 from mauke/upgrade-tilde-expand
+160c2401 | author 2023-03-31T12:43:36+00:00 | commit 2023-10-01T13:46:28+02:00 | Merge pull request #1458 from ailin-nemui/help-toglev
+48bc90eb | author 2023-10-01T11:31:07+00:00 | commit 2023-10-01T11:31:07+00:00 | Merge pull request #1498 from ailin-nemui/perl5380locale
+dfca0a9f | author 2023-09-22T12:53:57+02:00 | commit 2023-09-22T14:59:22+02:00 | Restore locale after loading Perl
+2a1291f2 | author 2023-09-14T13:32:44+00:00 | commit 2023-09-14T13:32:44+00:00 | Merge pull request #1497 from ailin-nemui/github-workflow-error
+7c5b2db2 | author 2023-09-14T15:21:55+02:00 | commit 2023-09-14T15:24:19+02:00 | add separate annotation-warnings step
+db32744e | author 2023-09-13T20:55:21+00:00 | commit 2023-09-13T20:55:21+00:00 | Merge pull request #1495 from ailin-nemui/terminclude
+4bc354d5 | author 2023-09-13T22:54:46+02:00 | commit 2023-09-13T22:54:46+02:00 | load all modules in the right order during check
+8c2fa068 | author 2023-09-13T21:31:11+02:00 | commit 2023-09-13T22:51:29+02:00 | silence clang perl warning on affected version
+4ceafbee | author 2023-08-14T11:56:39+02:00 | commit 2023-09-12T17:20:21+02:00 | fe-text: include the real tputs(3) from term.h
+f0437566 | author 2023-09-12T14:53:59+00:00 | commit 2023-09-12T14:53:59+00:00 | Merge pull request #1488 from emilengler/remove-unused-var
+fe6013be | author 2023-09-12T13:51:36+02:00 | commit 2023-09-12T13:51:36+02:00 | improve code formatting
+f1c9fb42 | author 2023-09-12T11:27:03+00:00 | commit 2023-09-12T11:27:03+00:00 | Merge pull request #1493 from ailin-nemui/macsuffix
+e7f12684 | author 2023-09-09T11:00:37+00:00 | commit 2023-09-09T11:00:37+00:00 | Merge pull request #1494 from RealKindOne/master
+9ab78d01 | author 2023-09-09T05:25:30-04:00 | commit 2023-09-09T05:25:30-04:00 | Add -notls and -notls_verify into help file and src/core/chat-commands.c
+8c8e4e34 | author 2023-09-06T14:04:20+00:00 | commit 2023-09-06T14:04:20+00:00 | Merge pull request #1492 from ailin-nemui/meson-apple
+523a42e6 | author 2023-09-04T21:42:18+02:00 | commit 2023-09-04T21:42:18+02:00 | document meson apple workaround
+58ca3af3 | author 2023-08-26T17:11:38+00:00 | commit 2023-08-26T17:11:38+00:00 | Merge pull request #1491 from ailin-nemui/serveradd-crash
+a037f68f | author 2023-08-22T22:28:36+02:00 | commit 2023-08-22T22:28:36+02:00 | stop crash on server add
+07b971cf | author 2023-08-18T13:57:14+00:00 | commit 2023-08-18T13:57:14+00:00 | Merge pull request #1486 from vague666/edit_command_history
+3aa9734c | author 2023-08-14T12:01:31+02:00 | commit 2023-08-14T12:01:31+02:00 | core: remove unused len variable
+96dbcef1 | author 2023-08-14T11:35:06+02:00 | commit 2023-08-14T11:35:06+02:00 | patch by petteri_ to enable bash-like editing of window history
+c0db0b8c | author 2023-08-10T10:19:01+02:00 | commit 2023-08-10T10:19:01+02:00 | add explicit name_suffix to shared modules
+f9c9485d | author 2023-08-09T18:52:16+00:00 | commit 2023-08-09T18:52:16+00:00 | Merge pull request #1484 from ailin-nemui/realposix
+1131a881 | author 2023-08-08T07:59:31+02:00 | commit 2023-08-08T07:59:31+02:00 | change realpath to use syntax based on _POSIX_VERSION
+3f203dc3 | author 2023-07-19T18:26:45+00:00 | commit 2023-07-19T18:26:45+00:00 | Merge pull request #1478 from ailin-nemui/buildperl
+c93c61bf | author 2023-07-19T20:04:25+02:00 | commit 2023-07-19T20:04:25+02:00 | update perl requirement in install file
+da49ec62 | author 2023-07-18T22:05:28+00:00 | commit 2023-07-18T22:05:28+00:00 | Merge pull request #1474 from ailin-nemui/perl5380
+3ec05851 | author 2023-07-04T10:27:09+02:00 | commit 2023-07-04T12:33:01+02:00 | fix usage of $type in ExtUtils::ParseXS 3.50
+274977a5 | author 2023-05-25T11:00:40+00:00 | commit 2023-05-25T11:00:40+00:00 | Merge pull request #1471 from irssi/from-codeberg
+83ebc0a0 | author 2023-05-25T11:00:32+00:00 | commit 2023-05-25T11:00:32+00:00 | Merge pull request #1457 from examknow/listmode-timestamps
+685816e9 | author 2023-05-25T11:48:31+02:00 | commit 2023-05-25T11:48:31+02:00 | up abi
+0355ed0b | author 2023-05-25T11:42:15+02:00 | commit 2023-05-25T11:42:15+02:00 | format
+0bcff291 | author 2023-05-25T11:36:25+02:00 | commit 2023-05-25T11:36:25+02:00 | order
+ffe4dbac | author 2023-05-05T11:33:59+00:00 | commit 2023-05-05T11:33:59+00:00 | Merge pull request 'Fix logic in how own actions are printed for other protocols' (!5) from ticho/irssi:nonirc-own-action-print-fix into master
+9e985863 | author 2023-05-04T23:04:28+02:00 | commit 2023-05-04T23:10:27+02:00 | Fix logic in how own actions are printed for other protocols
+e732b601 | author 2023-04-15T14:08:31+00:00 | commit 2023-04-15T14:08:31+00:00 | Merge pull request #1467 from ScoreUnder/perl_warning_to_stderr
+c5df1c01 | author 2023-04-15T00:39:38+01:00 | commit 2023-04-15T00:39:38+01:00 | Print perl import warning to STDERR
+a8a24605 | author 2023-04-04T13:29:32+00:00 | commit 2023-04-04T13:29:32+00:00 | Merge pull request #1463 from ailin-nemui/github-ubuntu
+a93c5179 | author 2023-04-04T15:18:54+02:00 | commit 2023-04-04T15:18:54+02:00 | update github workflows ubuntu
+5c42345e | author 2023-04-04T13:12:50+00:00 | commit 2023-04-04T13:12:50+00:00 | Merge pull request #1462 from mauke/upgrade-tilde-expand
+ca148a01 | author 2023-04-04T11:14:19+02:00 | commit 2023-04-04T11:24:18+02:00 | expand ~ to $HOME in /upgrade
+c6ad171f | author 2023-03-31T12:43:36+00:00 | commit 2023-03-31T12:43:36+00:00 | Merge pull request #1458 from ailin-nemui/help-toglev
+960d185b | author 2023-03-31T14:42:50+02:00 | commit 2023-03-31T14:42:50+02:00 | update level toggle help
+152468ef | author 2023-03-31T04:24:56+08:00 | commit 2023-03-31T04:24:56+08:00 | Merge tag '1.4.4' into integrate/1.4.4
+a09fcb90 | author 2023-03-28T14:12:28+02:00 | commit 2023-03-28T14:12:28+02:00 | tag as 1.4.4
+ee121348 | author 2023-03-27T19:37:48-05:00 | commit 2023-03-27T19:37:48-05:00 | clean up `time_ago()`
+201296a0 | author 2023-03-27T18:21:36-05:00 | commit 2023-03-27T18:21:36-05:00 | add `time_ago()` in addition to timestamps; deduplicate qlist logic
+78d00b99 | author 2023-03-27T20:46:56+00:00 | commit 2023-03-27T23:21:04+02:00 | Merge pull request #1456 from ailin-nemui/collector
+9948a18f | author 2023-03-21T08:49:09+00:00 | commit 2023-03-27T23:21:00+02:00 | Merge pull request #1455 from irssi/vague666-typo-fix
+6d3284f7 | author 2023-03-21T07:05:33+00:00 | commit 2023-03-27T23:20:56+02:00 | Merge pull request #1454 from irssi/from-codeberg
+38a80b21 | author 2023-03-20T19:31:40+00:00 | commit 2023-03-27T23:20:43+02:00 | Merge pull request #1453 from irssi/vague666-ignore-in-update
+d1319b42 | author 2023-03-20T19:31:56+00:00 | commit 2023-03-27T23:20:30+02:00 | Merge pull request #1452 from irssi/vague666-levels-in-update
+75fd5960 | author 2023-02-13T08:51:33+00:00 | commit 2023-03-27T23:19:50+02:00 | Merge pull request #1447 from ailin-nemui/signalsfile-fix
+82618ce2 | author 2023-02-12T13:51:44+00:00 | commit 2023-03-27T23:19:43+02:00 | Merge pull request #1446 from ailin-nemui/signalsfile-fix
+377824ae | author 2023-02-02T17:03:53+01:00 | commit 2023-03-27T23:19:16+02:00 | Merge pull request #1442 from lheckemann/master
+2f0a1655 | author 2023-01-21T16:48:36+01:00 | commit 2023-03-27T23:18:15+02:00 | Merge pull request #1439 from irssi/from-codeberg
+0438c7f0 | author 2022-12-25T17:51:32+01:00 | commit 2023-03-27T23:18:00+02:00 | Merge pull request #1438 from qoreQyaS/master
+af8e40b7 | author 2022-12-18T21:53:34+01:00 | commit 2023-03-27T23:17:36+02:00 | Merge pull request #1434 from irssi/ailin-nemui/statusbar-help
+473cf8ca | author 2022-12-23T10:34:56+01:00 | commit 2023-03-27T23:17:12+02:00 | Merge pull request #1432 from horgh/horgh/win-logfile
+f422b986 | author 2022-12-18T12:27:29+01:00 | commit 2023-03-27T23:15:41+02:00 | Merge pull request #1431 from ailin-nemui/missing-news
+8a8fb774 | author 2022-12-18T12:14:22+01:00 | commit 2023-03-27T23:14:58+02:00 | Merge pull request #1429 from ailin-nemui/docs-revamp
+8f794577 | author 2022-11-29T20:05:52+01:00 | commit 2023-03-27T23:14:28+02:00 | Merge pull request #1428 from ailin-nemui/flip-level
+1426ae87 | author 2022-11-26T15:09:50+01:00 | commit 2023-03-27T23:13:48+02:00 | Merge pull request #1424 from ailin-nemui/lastlog
+f32701b9 | author 2022-12-18T12:18:13+01:00 | commit 2023-03-27T23:00:46+02:00 | Merge pull request #1421 from j1mmie/patch-1
+f21df708 | author 2023-03-27T22:59:49+02:00 | commit 2023-03-27T22:59:49+02:00 | up version
+c03057f3 | author 2023-03-27T20:46:56+00:00 | commit 2023-03-27T20:46:56+00:00 | Merge pull request #1456 from ailin-nemui/collector
+d627e560 | author 2023-03-27T20:46:41+00:00 | commit 2023-03-27T20:46:41+00:00 | Merge pull request #1450 from ailin-nemui/fix-1449
+9324ff9f | author 2023-03-27T11:04:53-05:00 | commit 2023-03-27T11:05:40-05:00 | this should work for everyone
+556f580f | author 2023-03-26T19:27:48-05:00 | commit 2023-03-26T19:27:48-05:00 | add support for ircd-hybrid quiet lists
+c554a457 | author 2023-03-26T23:36:41+02:00 | commit 2023-03-26T23:37:12+02:00 | fix stale special collector use after free
+2db9dfbb | author 2023-03-26T16:34:24-05:00 | commit 2023-03-26T16:36:27-05:00 | properly format listmodes and their timestamps
+6671fec9 | author 2023-03-21T08:49:09+00:00 | commit 2023-03-21T08:49:09+00:00 | Merge pull request #1455 from irssi/vague666-typo-fix
+5153bb3f | author 2023-03-21T09:44:01+01:00 | commit 2023-03-21T09:44:01+01:00 | Update ignore.in
+2b91c45f | author 2023-03-21T07:05:33+00:00 | commit 2023-03-21T07:05:33+00:00 | Merge pull request #1454 from irssi/from-codeberg
+bdec87e2 | author 2023-03-21T06:25:57+00:00 | commit 2023-03-21T06:25:57+00:00 | Merge pull request 'Fix logic in how actions are printed for other protocols' (!3) from ticho/irssi:nonirc-action-print-fix into master
+3057c9e9 | author 2023-03-07T20:42:59+01:00 | commit 2023-03-21T06:25:57+00:00 | Fix logic in how actions are printed for other protocols
+1c9990ac | author 2023-03-20T19:31:56+00:00 | commit 2023-03-20T19:31:56+00:00 | Merge pull request #1452 from irssi/vague666-levels-in-update
+706b6fff | author 2023-03-20T19:31:40+00:00 | commit 2023-03-20T19:31:40+00:00 | Merge pull request #1453 from irssi/vague666-ignore-in-update
+82bfd3ab | author 2023-03-20T11:04:39+01:00 | commit 2023-03-20T11:04:39+01:00 | Update ignore.in
+0334de0a | author 2023-03-20T11:00:37+01:00 | commit 2023-03-20T11:00:37+01:00 | Update levels.in
+7d3640ce | author 2023-02-25T20:44:12+01:00 | commit 2023-02-25T20:44:12+01:00 | fix crash on connect in startup
+c1fd4b17 | author 2023-02-13T08:51:33+00:00 | commit 2023-02-13T08:51:33+00:00 | Merge pull request #1447 from ailin-nemui/signalsfile-fix
+25273898 | author 2023-02-12T16:31:23+01:00 | commit 2023-02-12T16:31:23+01:00 | still didn't work
+2ac1f01b | author 2023-02-12T13:51:44+00:00 | commit 2023-02-12T13:51:44+00:00 | Merge pull request #1446 from ailin-nemui/signalsfile-fix
+fcbe19eb | author 2023-02-12T10:35:12+01:00 | commit 2023-02-12T10:35:12+01:00 | fix signals file
+72df6652 | author 2023-02-09T17:41:11+00:00 | commit 2023-02-09T17:41:11+00:00 | Merge pull request #1445 from jesopo/ipv6-default
+9a29bf10 | author 2023-02-09T17:18:52+00:00 | commit 2023-02-09T17:18:52+00:00 | switch to prefering ipv6 by default
+c06be88d | author 2023-02-02T17:03:53+01:00 | commit 2023-02-02T17:03:53+01:00 | Merge pull request #1442 from lheckemann/master
+b91a56c2 | author 2023-01-28T19:31:10+01:00 | commit 2023-01-28T19:31:14+01:00 | Support receiving monospace
+3fb147ec | author 2023-01-22T16:49:20+01:00 | commit 2023-01-22T16:49:20+01:00 | Merge pull request #1441 from ailin-nemui/gh-actions
+274868d5 | author 2023-01-22T16:33:40+01:00 | commit 2023-01-22T16:39:05+01:00 | chores: update for github workflows deprecations
+de43e9e0 | author 2023-01-21T16:48:36+01:00 | commit 2023-01-21T16:48:36+01:00 | Merge pull request #1439 from irssi/from-codeberg
+fe8f2a5d | author 2023-01-21T16:44:18+01:00 | commit 2023-01-21T16:44:18+01:00 | Merge pull request #1440 from ailin-nemui/termux-git
+6bab6e2c | author 2023-01-21T16:38:40+01:00 | commit 2023-01-21T16:38:40+01:00 | update termux package to git+
+25152268 | author 2023-01-19T21:50:41+00:00 | commit 2023-01-19T21:50:41+00:00 | Merge pull request 'Expose location of signals.txt via pkg-config' (!1) from ticho/irssi:signalsfile into master
+c65bf689 | author 2023-01-19T22:41:19+01:00 | commit 2023-01-19T22:41:51+01:00 | Expose location of signals.txt via pkg-config
+162dc256 | author 2022-12-25T17:51:32+01:00 | commit 2022-12-25T17:51:32+01:00 | Merge pull request #1438 from qoreQyaS/master
+f852cc4e | author 2022-12-25T16:09:27+01:00 | commit 2022-12-25T16:09:27+01:00 | Lang-Fix: Use more general messages
+6f5026fd | author 2022-12-23T10:34:56+01:00 | commit 2022-12-23T10:34:56+01:00 | Merge pull request #1432 from horgh/horgh/win-logfile
+3415718e | author 2022-12-18T10:19:13-08:00 | commit 2022-12-23T10:01:51+01:00 | Check a logfile parameter is given
+6dfcde5a | author 2022-12-18T10:01:32-08:00 | commit 2022-12-23T10:01:51+01:00 | Fix indentation issues in fe-log.c
+8eca391b | author 2022-12-23T09:59:51+01:00 | commit 2022-12-23T09:59:51+01:00 | Merge pull request #1430 from ailin-nemui/config-lol
+7445ad1f | author 2022-12-18T21:53:34+01:00 | commit 2022-12-18T21:53:34+01:00 | Merge pull request #1434 from irssi/ailin-nemui/statusbar-help
+a83f9448 | author 2022-12-18T21:53:27+01:00 | commit 2022-12-18T21:53:27+01:00 | correct statusbar help text
+19be3304 | author 2022-12-18T21:11:54+01:00 | commit 2022-12-18T21:11:54+01:00 | up abi
+e7fb82db | author 2022-12-18T17:05:35+01:00 | commit 2022-12-18T20:00:29+01:00 | update glib version to fix timezone assertion bug
+1453f46f | author 2022-12-18T16:34:15+01:00 | commit 2022-12-18T16:34:15+01:00 | add timezone to g_date_time_new_from_iso8601 call
+f8500320 | author 2022-12-18T12:27:29+01:00 | commit 2022-12-18T12:27:29+01:00 | Merge pull request #1431 from ailin-nemui/missing-news
+7f4bf738 | author 2022-07-24T19:30:19+02:00 | commit 2022-12-18T12:27:00+01:00 | add missing news reference
+8d7449d2 | author 2021-01-04T09:15:01+01:00 | commit 2022-12-18T12:20:07+01:00 | add list_of_lists to config and more error messages
+b988b292 | author 2022-12-18T12:18:13+01:00 | commit 2022-12-18T12:18:13+01:00 | Merge pull request #1421 from j1mmie/patch-1
+41071247 | author 2022-10-26T14:30:11-07:00 | commit 2022-12-18T12:17:26+01:00 | Add parameter LIST to STATUSBAR documentation
+42f83fc1 | author 2022-12-18T12:14:22+01:00 | commit 2022-12-18T12:14:22+01:00 | Merge pull request #1429 from ailin-nemui/docs-revamp
+119d3203 | author 2022-05-18T09:28:46+02:00 | commit 2022-12-18T12:13:38+01:00 | remove ported sections from manual and add links
+88cc4865 | author 2022-11-29T20:05:52+01:00 | commit 2022-11-29T20:05:52+01:00 | Merge pull request #1428 from ailin-nemui/flip-level
+261a7ce7 | author 2022-11-27T17:14:19+01:00 | commit 2022-11-27T17:14:19+01:00 | add (hide)level flip command
+6e3745f4 | author 2022-11-26T15:09:50+01:00 | commit 2022-11-26T15:09:50+01:00 | Merge pull request #1424 from ailin-nemui/lastlog
+7d20ea92 | author 2022-11-13T11:35:41+01:00 | commit 2022-11-13T11:35:41+01:00 | fix lastlog -window
+684094aa | author 2022-10-29T12:22:58+02:00 | commit 2022-10-29T12:22:58+02:00 | Merge tag '1.4.3' into integrate/1.4.3
+c99c8b44 | author 2022-10-29T12:13:46+02:00 | commit 2022-10-29T12:13:46+02:00 | tag as 1.4.3
+f9f6341c | author 2022-10-15T08:52:40+02:00 | commit 2022-10-29T12:07:34+02:00 | Merge pull request #1420 from ailin-nemui/starttls-config
+9a95edc6 | author 2022-10-15T08:52:32+02:00 | commit 2022-10-29T12:07:23+02:00 | Merge pull request #1419 from ailin-nemui/init-irc-funcs
+93a94308 | author 2022-10-15T08:52:20+02:00 | commit 2022-10-29T12:07:05+02:00 | Merge pull request #1417 from ailin-nemui/loop
+afba1480 | author 2022-10-15T08:52:40+02:00 | commit 2022-10-15T08:52:40+02:00 | Merge pull request #1420 from ailin-nemui/starttls-config
+a661e2fb | author 2022-10-15T08:52:32+02:00 | commit 2022-10-15T08:52:32+02:00 | Merge pull request #1419 from ailin-nemui/init-irc-funcs
+0c97433c | author 2022-10-15T08:52:20+02:00 | commit 2022-10-15T08:52:20+02:00 | Merge pull request #1417 from ailin-nemui/loop
+26f9750a | author 2022-09-14T09:24:35+02:00 | commit 2022-10-14T22:41:21+02:00 | Merge pull request #1414 from irssi/vague666-patch-4
+277923aa | author 2022-09-13T09:52:30+02:00 | commit 2022-10-14T22:41:21+02:00 | Merge pull request #1413 from irssi/vague666-patch-3
+23419e58 | author 2022-09-13T09:51:57+02:00 | commit 2022-10-14T22:41:21+02:00 | Merge pull request #1415 from irssi/vague666-patch-5
+2c18da3c | author 2022-09-13T09:51:43+02:00 | commit 2022-10-14T22:41:21+02:00 | Merge pull request #1411 from irssi/vague666-patch-1
+c01b35b0 | author 2022-08-19T10:42:05+02:00 | commit 2022-10-14T22:41:21+02:00 | Merge pull request #1407 from madpilot78/Fix_libnv_detection
+f51bc424 | author 2022-06-12T18:11:05+02:00 | commit 2022-10-14T21:46:50+02:00 | Merge pull request #1380 from ailin-nemui/scriptassist
+be5f917f | author 2022-06-30T23:25:35+02:00 | commit 2022-10-14T21:46:30+02:00 | Merge pull request #1393 from ailin-nemui/eval-help
+833f4117 | author 2022-10-14T21:37:09+02:00 | commit 2022-10-14T21:37:09+02:00 | enable saving of -disallow_starttls
+c2457c7d | author 2022-10-14T20:59:45+02:00 | commit 2022-10-14T21:06:51+02:00 | move irc server functions to object creation time
+093dcd42 | author 2022-09-22T22:25:02+02:00 | commit 2022-09-22T22:25:02+02:00 | no infinite loops please
+55913ade | author 2022-09-14T09:24:35+02:00 | commit 2022-09-14T09:24:35+02:00 | Merge pull request #1414 from irssi/vague666-patch-4
+de2bf670 | author 2022-09-13T09:55:02+02:00 | commit 2022-09-14T09:19:18+02:00 | fix clang-format
+238d7cfd | author 2022-09-13T09:52:30+02:00 | commit 2022-09-13T09:52:30+02:00 | Merge pull request #1413 from irssi/vague666-patch-3
+f76d4195 | author 2022-09-13T09:51:57+02:00 | commit 2022-09-13T09:51:57+02:00 | Merge pull request #1415 from irssi/vague666-patch-5
+38b18bd8 | author 2022-09-13T09:51:43+02:00 | commit 2022-09-13T09:51:43+02:00 | Merge pull request #1411 from irssi/vague666-patch-1
+d448ca33 | author 2022-09-12T14:17:34+02:00 | commit 2022-09-12T14:17:34+02:00 | /server: Add help for -cap/-nocap
+07041c37 | author 2022-09-12T14:15:11+02:00 | commit 2022-09-12T14:15:11+02:00 | Add -nocap to /connect and /server connect syntax
+fe77b7e0 | author 2022-09-12T14:07:05+02:00 | commit 2022-09-12T14:07:05+02:00 | Update /server syntax line
+03edebd5 | author 2022-09-12T14:03:21+02:00 | commit 2022-09-12T14:03:21+02:00 | /connect: Add help for -nocap
+f32d0ab5 | author 2022-08-19T10:42:05+02:00 | commit 2022-08-19T10:42:05+02:00 | Merge pull request #1407 from madpilot78/Fix_libnv_detection
+7baefc33 | author 2022-08-19T10:32:47+02:00 | commit 2022-08-19T10:32:47+02:00 | Fix libnv detection on recent FreeBSD
+58109aee | author 2022-08-12T12:17:49+02:00 | commit 2022-08-12T12:17:49+02:00 | Merge pull request #1403 from lnde/fetext-sigterm
+a237321b | author 2022-07-19T16:29:03+02:00 | commit 2022-08-11T20:09:59+00:00 | re-write SIGTERM handling
+555030a2 | author 2022-08-08T22:20:19+02:00 | commit 2022-08-08T22:20:19+02:00 | Merge pull request #1405 from ailin-nemui/no-chatnet-crash
+252656ca | author 2022-07-24T19:31:52+02:00 | commit 2022-07-24T19:32:47+02:00 | fix crash when loading server without chatnet
+722d3c4c | author 2022-07-13T20:33:59+02:00 | commit 2022-07-13T20:33:59+02:00 | Merge tag '1.4.2' into integrate/1.4.2
+bc805f9b | author 2022-07-13T20:08:52+02:00 | commit 2022-07-13T20:08:52+02:00 | tag as 1.4.2
+47677466 | author 2022-07-13T19:10:50+02:00 | commit 2022-07-13T19:12:01+02:00 | Merge pull request #1398 from ailin-nemui/lastlog-crash
+a57cc1c5 | author 2022-07-13T19:10:50+02:00 | commit 2022-07-13T19:10:50+02:00 | Merge pull request #1398 from ailin-nemui/lastlog-crash
+7fe7de3c | author 2022-07-12T20:48:53+02:00 | commit 2022-07-12T20:50:01+02:00 | get line texts before printing lastlog

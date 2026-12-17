@@ -1,0 +1,93 @@
+df79822 | author 2007-12-29T06:25:56+00:00 | commit 2007-12-29T06:25:56+00:00 | Committed code
+d722819 | author 2007-12-17T20:11:14+00:00 | commit 2007-12-17T20:11:14+00:00 | Committed code
+dcdd8fa | author 2007-12-17T20:08:32+00:00 | commit 2007-12-17T20:08:32+00:00 | Fixed
+c1b0d6b | author 2007-12-17T20:08:13+00:00 | commit 2007-12-17T20:08:13+00:00 | Fixed
+de201e7 | author 2007-12-15T17:14:57+00:00 | commit 2007-12-15T17:14:57+00:00 | Committed code
+9a7839c | author 2007-11-18T10:12:22+00:00 | commit 2007-11-18T10:12:22+00:00 | Added some core for message delivery
+67e3e8d | author 2007-11-18T10:11:28+00:00 | commit 2007-11-18T10:11:28+00:00 | Added some core for message delivery
+f3e144a | author 2007-09-30T00:38:16+00:00 | commit 2007-09-30T00:38:16+00:00 | Fixed
+a4ebcb7 | author 2007-09-30T00:38:07+00:00 | commit 2007-09-30T00:38:07+00:00 | Fixed
+8d271c2 | author 2007-09-30T00:37:17+00:00 | commit 2007-09-30T00:37:17+00:00 | Fixed
+d44797e | author 2007-09-23T14:58:38+00:00 | commit 2007-09-23T14:58:38+00:00 | Added new files
+8f6bb50 | author 2007-09-22T22:41:29+00:00 | commit 2007-09-22T22:41:29+00:00 | Added new files
+60db256 | author 2007-09-22T22:40:08+00:00 | commit 2007-09-22T22:40:08+00:00 | COmmitted
+be72a3e | author 2007-09-22T22:38:07+00:00 | commit 2007-09-22T22:38:07+00:00 | Added new files
+516e7e2 | author 2007-09-22T22:37:28+00:00 | commit 2007-09-22T22:37:28+00:00 | Added new files
+1656211 | author 2007-09-20T20:35:59+00:00 | commit 2007-09-20T20:35:59+00:00 | Added invite
+bbe5490 | author 2007-09-20T20:34:56+00:00 | commit 2007-09-20T20:34:56+00:00 | Added code
+7413c71 | author 2007-09-20T20:34:24+00:00 | commit 2007-09-20T20:34:24+00:00 | Added invite
+f16d4bc | author 2007-09-20T20:00:34+00:00 | commit 2007-09-20T20:00:34+00:00 | Added new files
+452ce71 | author 2007-09-18T17:40:15+00:00 | commit 2007-09-18T17:40:15+00:00 | Committed
+d83c3c0 | author 2007-09-18T17:39:10+00:00 | commit 2007-09-18T17:39:10+00:00 | Committed
+269e62f | author 2007-09-16T11:26:06+00:00 | commit 2007-09-16T11:26:06+00:00 | Committed
+596e359 | author 2007-09-16T11:25:21+00:00 | commit 2007-09-16T11:25:21+00:00 | Committed
+4fc854b | author 2007-09-16T11:24:57+00:00 | commit 2007-09-16T11:24:57+00:00 | Committed
+757ed8f | author 2007-09-15T22:22:33+00:00 | commit 2007-09-15T22:22:33+00:00 | Fixed user preferences
+5474a28 | author 2007-09-15T22:08:05+00:00 | commit 2007-09-15T22:08:05+00:00 | Fixed user preferences
+bcad807 | author 2007-09-15T22:07:37+00:00 | commit 2007-09-15T22:07:37+00:00 | Fixed user preferences
+50bafc2 | author 2007-09-15T22:07:01+00:00 | commit 2007-09-15T22:07:01+00:00 | Fixed user preferences
+af2b2dd | author 2007-09-15T22:06:12+00:00 | commit 2007-09-15T22:06:12+00:00 | Fixed user preferences
+5dc4f29 | author 2007-09-14T20:34:17+00:00 | commit 2007-09-14T20:34:17+00:00 | Added some more panels
+9779569 | author 2007-09-14T20:33:10+00:00 | commit 2007-09-14T20:33:10+00:00 | Fixed
+6f2a653 | author 2007-09-14T13:17:14+00:00 | commit 2007-09-14T13:17:14+00:00 | Fixed
+63a0fe9 | author 2007-09-12T19:34:46+00:00 | commit 2007-09-12T19:34:46+00:00 | Removed useless images
+9586976 | author 2007-09-12T19:33:38+00:00 | commit 2007-09-12T19:33:38+00:00 | Removed useless images
+5e1be6c | author 2007-09-12T16:58:12+00:00 | commit 2007-09-12T16:58:12+00:00 | Removed useless images
+63b0688 | author 2007-09-11T20:34:04+00:00 | commit 2007-09-11T20:34:04+00:00 | Fixed
+9a6f2f0 | author 2007-09-11T20:26:30+00:00 | commit 2007-09-11T20:26:30+00:00 | Added twitter and such things
+f42a338 | author 2007-09-10T18:16:18+00:00 | commit 2007-09-10T18:16:18+00:00 | Fixed small bug in network summary
+31859c1 | author 2007-09-10T18:13:55+00:00 | commit 2007-09-10T18:13:55+00:00 | Committed
+61dc69d | author 2007-09-09T17:39:49+00:00 | commit 2007-09-09T17:39:49+00:00 | Committed
+8d23bce | author 2007-09-09T17:37:49+00:00 | commit 2007-09-09T17:37:49+00:00 | Fixed small bug in network summary
+90e043b | author 2007-09-09T07:01:07+00:00 | commit 2007-09-09T07:01:07+00:00 | Added network summary
+455cc3c | author 2007-09-09T04:59:33+00:00 | commit 2007-09-09T04:59:33+00:00 | Added network summary
+4be521f | author 2007-09-08T21:55:50+00:00 | commit 2007-09-08T21:55:50+00:00 | Fixed soem issues
+64a865f | author 2007-09-08T21:55:21+00:00 | commit 2007-09-08T21:55:21+00:00 | Added and removed files
+2b93796 | author 2007-09-08T21:51:41+00:00 | commit 2007-09-08T21:51:41+00:00 | Added network summary
+71819fe | author 2007-09-02T20:58:02+00:00 | commit 2007-09-02T20:58:02+00:00 | Added and removed files
+774bee3 | author 2007-09-02T20:27:46+00:00 | commit 2007-09-02T20:27:46+00:00 | Added and removed files
+4c043cc | author 2007-09-02T20:27:37+00:00 | commit 2007-09-02T20:27:37+00:00 | Added and removed files
+5a11375 | author 2007-09-02T20:27:08+00:00 | commit 2007-09-02T20:27:08+00:00 | Added and removed files
+e172f02 | author 2007-09-02T20:26:28+00:00 | commit 2007-09-02T20:26:28+00:00 | Added and removed files
+73d0073 | author 2007-08-30T18:43:02+00:00 | commit 2007-08-30T18:43:02+00:00 | Fixed
+6825a38 | author 2007-08-30T18:42:40+00:00 | commit 2007-08-30T18:42:40+00:00 | Custom items
+6b5daa6 | author 2007-08-29T16:50:55+00:00 | commit 2007-08-29T16:50:55+00:00 | Custom items
+b3ba87a | author 2007-08-28T18:17:46+00:00 | commit 2007-08-28T18:17:46+00:00 | Fixed
+478e95d | author 2007-08-28T18:17:19+00:00 | commit 2007-08-28T18:17:19+00:00 | Fixed
+e8ef104 | author 2007-08-28T17:53:35+00:00 | commit 2007-08-28T17:53:35+00:00 | Committed
+b8e472c | author 2007-08-28T17:04:44+00:00 | commit 2007-08-28T17:04:44+00:00 | Fixed XurmoUser definition
+1685de7 | author 2007-08-25T14:27:59+00:00 | commit 2007-08-25T14:27:59+00:00 | git-svn-id: file:///home/vavasthi/web/svn/xurmo@35 86810559-af23-0410-8aff-8d2cc78d7198
+15083dd | author 2007-08-25T14:27:21+00:00 | commit 2007-08-25T14:27:21+00:00 | git-svn-id: file:///home/vavasthi/web/svn/xurmo@34 86810559-af23-0410-8aff-8d2cc78d7198
+0199a4e | author 2007-08-25T14:25:29+00:00 | commit 2007-08-25T14:25:29+00:00 | git-svn-id: file:///home/vavasthi/web/svn/xurmo@33 86810559-af23-0410-8aff-8d2cc78d7198
+093961c | author 2007-08-04T19:47:37+00:00 | commit 2007-08-04T19:47:37+00:00 | Modified the presentation
+ecdd888 | author 2007-08-04T19:45:15+00:00 | commit 2007-08-04T19:45:15+00:00 | Modified the model
+e5d6b96 | author 2007-07-28T16:22:41+00:00 | commit 2007-07-28T16:22:41+00:00 | Added application to repository
+ef19a87 | author 2007-05-04T16:46:41+00:00 | commit 2007-05-04T16:46:41+00:00 | Fixed
+c33d018 | author 2007-05-04T14:31:40+00:00 | commit 2007-05-04T14:31:40+00:00 | Fixed
+f0a6bc1 | author 2007-05-04T14:31:12+00:00 | commit 2007-05-04T14:31:12+00:00 | Fixed
+6271fb8 | author 2007-05-04T14:30:33+00:00 | commit 2007-05-04T14:30:33+00:00 | Fixed
+15ddaef | author 2007-05-04T14:29:34+00:00 | commit 2007-05-04T14:29:34+00:00 | Fixed
+1b5dea5 | author 2007-05-04T14:27:19+00:00 | commit 2007-05-04T14:27:19+00:00 | Fixed
+ab0e532 | author 2007-05-04T14:26:44+00:00 | commit 2007-05-04T14:26:44+00:00 | Fixed
+1603ab3 | author 2007-05-02T16:15:27+00:00 | commit 2007-05-02T16:15:27+00:00 | Fixed
+c61c303 | author 2007-04-27T16:58:56+00:00 | commit 2007-04-27T16:58:56+00:00 | Fixed
+6d80cfb | author 2007-04-27T16:58:26+00:00 | commit 2007-04-27T16:58:26+00:00 | Fixed
+be4bd20 | author 2007-04-27T16:57:58+00:00 | commit 2007-04-27T16:57:58+00:00 | Fixed
+a0e95c3 | author 2007-04-01T06:53:32+00:00 | commit 2007-04-01T06:53:32+00:00 | Added enqueue messages for locational message
+51b935c | author 2007-03-31T19:37:08+00:00 | commit 2007-03-31T19:37:08+00:00 | Added enqueue messages for locational message
+96c1b02 | author 2007-03-31T19:32:54+00:00 | commit 2007-03-31T19:32:54+00:00 | Added enqueue messages for locational message
+7d4ca05 | author 2007-03-31T15:47:25+00:00 | commit 2007-03-31T15:47:25+00:00 | Added enqueue messages for locational message
+5570783 | author 2007-03-30T19:19:48+00:00 | commit 2007-03-30T19:19:48+00:00 | Added and fixed invitation. Still to test
+da002f8 | author 2007-03-30T19:19:07+00:00 | commit 2007-03-30T19:19:07+00:00 | Added and fixed invitation. Still to test
+dc9e97f | author 2007-03-30T19:11:58+00:00 | commit 2007-03-30T19:11:58+00:00 | Added and fixed invitation. Still to test
+d6237f1 | author 2007-03-30T16:59:16+00:00 | commit 2007-03-30T16:59:16+00:00 | Added new files
+2b5c19d | author 2007-03-29T16:52:33+00:00 | commit 2007-03-29T16:52:33+00:00 | Committed
+cf0125d | author 2007-03-29T16:05:38+00:00 | commit 2007-03-29T16:05:38+00:00 | Renamed files
+3c784b4 | author 2007-03-29T16:05:09+00:00 | commit 2007-03-29T16:05:09+00:00 | Renamed file
+221dd53 | author 2007-03-29T16:03:14+00:00 | commit 2007-03-29T16:03:14+00:00 | Renamed file
+2884dba | author 2007-03-29T16:01:29+00:00 | commit 2007-03-29T16:01:29+00:00 | Committed
+5116cae | author 2007-03-28T18:41:27+00:00 | commit 2007-03-28T18:41:27+00:00 | Added more files
+4652e52 | author 2007-03-28T18:40:31+00:00 | commit 2007-03-28T18:40:31+00:00 | Added initial upload of address book, still to test
+ac7b363 | author 2007-03-28T18:39:25+00:00 | commit 2007-03-28T18:39:25+00:00 | Added initial upload of address book, still to test
+9939822 | author 2007-03-27T16:39:46+00:00 | commit 2007-03-27T16:39:46+00:00 | Added more files
+0c8128f | author 2007-03-26T18:15:01+00:00 | commit 2007-03-26T18:15:01+00:00 | Iniitial Code

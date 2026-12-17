@@ -1,0 +1,93 @@
+a1c70c4 | author 2010-04-15T03:05:11+08:00 | commit 2010-05-06T20:47:25+08:00 | fix: cannot set priority to 0 if status message is omitted or $show is set to "available"
+a248b91 | author 2010-04-15T01:35:05+08:00 | commit 2010-05-06T20:47:25+08:00 | fix: $priority is not set if $show is "available" or $status is omitted
+154da99 | author 2010-03-01T00:21:07+08:00 | commit 2010-05-06T20:41:54+08:00 | move examples into own directory
+a812ffd | author 2010-02-28T23:20:09+08:00 | commit 2010-05-06T20:41:54+08:00 | update readme
+047e419 | author 2010-02-28T21:32:56+08:00 | commit 2010-05-06T20:41:53+08:00 | fix issue #2: tls does not work anymore with 4k fix. the magic solution is to set the stream non-blocking after the first part of the packet has been received, and setting it back afterwards
+e453286 | author 2010-02-28T03:42:05+08:00 | commit 2010-05-06T20:41:53+08:00 | fix - can not set priority 0
+d0275c8 | author 2010-02-28T03:37:55+08:00 | commit 2010-05-06T20:41:53+08:00 | fix notice when no have resourse (from icq for example)
+d95843f | author 2010-02-26T14:20:31+08:00 | commit 2010-05-06T20:41:53+08:00 | change Stephans jabber address per his request by mail
+7255dae | author 2010-02-26T03:02:27+08:00 | commit 2010-05-06T20:41:53+08:00 | also detect end of <stream:features>
+d7accc2 | author 2010-02-26T02:50:00+08:00 | commit 2010-05-06T20:41:52+08:00 | Fix http://code.google.com/p/xmpphp/issues/detail?id=62 - memory leak
+dd56f14 | author 2010-02-26T01:47:44+08:00 | commit 2010-05-06T20:41:52+08:00 | fix timeout in processUntil() and docblock for __process
+427cab6 | author 2010-05-06T13:39:48+01:00 | commit 2010-05-06T13:39:48+01:00 | Line endings
+fe80cd6 | author 2010-02-25T15:51:04+00:00 | commit 2010-02-25T15:51:04+00:00 | Replace usage of deprecated split() function with explode().
+b9a9fb8 | author 2010-02-25T02:53:13+08:00 | commit 2010-02-25T20:25:02+08:00 | we can receive messages of any length now, even > 4096 bytes
+582b0a0 | author 2010-02-24T06:01:22+08:00 | commit 2010-02-25T20:25:01+08:00 | Fix that damn cpu-hogging bug
+911cd4b | author 2010-02-11T12:33:11+00:00 | commit 2010-02-11T12:33:11+00:00 | Suppress a notice when the body element is not passed.
+1e76ca7 | author 2009-07-26T17:09:57+00:00 | commit 2009-07-26T17:09:57+00:00 | * htmlspecialchars doesn't take care of apostrophes, so attributes should be quoted.
+b576ef9 | author 2009-03-16T14:04:15+00:00 | commit 2009-03-16T14:04:15+00:00 | Set reasonable select timeout
+b968882 | author 2009-01-30T09:28:35+00:00 | commit 2009-01-30T09:28:35+00:00 | fixed include paths
+626db60 | author 2008-12-17T17:50:35+00:00 | commit 2008-12-17T17:50:35+00:00 | * added the subscribe function
+7309d4f | author 2008-11-28T20:37:52+00:00 | commit 2008-11-28T20:37:52+00:00 | * presence and message events now include xml object in payload * you can now set the priority in your presence
+27b3729 | author 2008-11-28T20:15:36+00:00 | commit 2008-11-28T20:15:36+00:00 | * fixed cli vcard example
+eaf949d | author 2008-11-28T19:43:05+00:00 | commit 2008-11-28T19:43:05+00:00 | * added vcard support
+b13761e | author 2008-11-26T10:56:47+00:00 | commit 2008-11-26T10:56:47+00:00 | * Fixed PHP notice
+6cd2e28 | author 2008-11-26T10:49:47+00:00 | commit 2008-11-26T10:49:47+00:00 | * applied Evan's XMLStream select() patches * made roster presence tracking optional
+1a3c6cf | author 2008-11-26T10:20:47+00:00 | commit 2008-11-26T10:20:47+00:00 | * fixed tests
+fa46343 | author 2008-11-26T10:16:33+00:00 | commit 2008-11-26T10:16:33+00:00 | * fixed small bugs
+f2bfbe2 | author 2008-11-21T09:21:05+00:00 | commit 2008-11-21T09:21:05+00:00 | Removed unneeded addIqHandler made roster_iq_handler reply to type='set' queries
+e9d36af | author 2008-11-21T08:11:59+00:00 | commit 2008-11-21T08:11:59+00:00 | * Why is logging recording all of the logs forever?  Fixed memory leak.
+0434419 | author 2008-11-12T00:35:06+00:00 | commit 2008-11-12T00:35:06+00:00 | added myself as author to headers and readme
+b5e2612 | author 2008-11-12T00:29:00+00:00 | commit 2008-11-12T00:29:00+00:00 | added Roster and Presence support to XMPP.php new Roster class handles roster and presence XMPP now uses XPath handlers exclusively
+f1088f8 | author 2008-11-11T23:06:00+00:00 | commit 2008-11-11T23:06:00+00:00 | fixed xpath parsing to allow for / character in namespace (for instance: '{http://etherx.jabber.org/streams}features' )
+6860070 | author 2008-11-11T09:56:16+00:00 | commit 2008-11-11T09:56:16+00:00 | added namespace awareness to xmlobj->hasSub and ->sub added addXPathHandler to XMLStream fixed a few typos in comments added myself to @author
+4ee8bc3 | author 2008-10-15T18:08:35+00:00 | commit 2008-10-15T18:08:35+00:00 | * modified license to have exceptions for certain packages * updated readme to inform users on how to get exceptions and commercial license
+454b0e0 | author 2008-09-22T00:12:13+00:00 | commit 2008-09-22T00:12:13+00:00 | * added support for SASL-ANONYMOUS * changed BOSH session serialization
+756afc4 | author 2008-09-21T23:23:19+00:00 | commit 2008-09-21T23:23:19+00:00 | * store auth as a boolean
+02a3f3d | author 2008-09-21T21:30:00+00:00 | commit 2008-09-21T21:30:00+00:00 | * BOSH and Stream Handling Fixes
+f1b4f5b | author 2008-09-19T12:03:29+00:00 | commit 2008-09-19T12:03:29+00:00 | * BOSH fixes
+3404895 | author 2008-09-19T10:35:37+00:00 | commit 2008-09-19T10:35:37+00:00 | * added BOSH support
+2744fa4 | author 2008-09-01T21:36:46+00:00 | commit 2008-09-01T21:36:46+00:00 | fallback for type == null added
+d65c7b9 | author 2008-08-28T23:07:45+00:00 | commit 2008-08-28T23:07:45+00:00 | changed message recipient
+1c9fe12 | author 2008-08-26T20:20:43+00:00 | commit 2008-08-26T20:20:43+00:00 | * fixed bug #29
+f7bb8d8 | author 2008-07-25T21:39:09+00:00 | commit 2008-07-25T21:39:09+00:00 | * added SSL and fixed XMPP_Old
+1b39cfe | author 2008-07-18T17:54:50+00:00 | commit 2008-07-18T17:54:50+00:00 | * bug fixes noticed after releasing r49 on google code
+4b303e2 | author 2008-07-16T23:07:01+00:00 | commit 2008-07-16T23:07:01+00:00 | * added comments to examples
+513a274 | author 2008-07-16T19:53:24+00:00 | commit 2008-07-16T19:53:24+00:00 | * updated send to deal with large data and lots of sends
+8950211 | author 2008-07-11T23:25:36+00:00 | commit 2008-07-11T23:25:36+00:00 | * added payload option to messages
+d2b4550 | author 2008-07-07T06:56:15+00:00 | commit 2008-07-07T06:56:15+00:00 | * added XMPP_Old
+9bfd715 | author 2008-07-07T02:33:57+00:00 | commit 2008-07-07T02:33:57+00:00 | * changed indents back to tabs (ung) * fixed several bugs in the issue list
+9793c80 | author 2008-06-03T21:00:38+00:00 | commit 2008-06-03T21:00:38+00:00 | * added auto subscribe to cli example
+4208a1a | author 2008-05-16T21:43:57+00:00 | commit 2008-05-16T21:43:57+00:00 | * subscribe fix
+1f50a94 | author 2008-05-16T18:22:49+00:00 | commit 2008-05-16T18:22:49+00:00 | * typeo fix
+8988f88 | author 2008-05-16T17:27:41+00:00 | commit 2008-05-16T17:27:41+00:00 | * added roster retrieval (doesn't do anything with it)
+4a4e27e | author 2008-05-05T21:15:32+00:00 | commit 2008-05-05T21:15:32+00:00 | added first test cases (phpunit)
+b5aa1b7 | author 2008-05-05T21:14:43+00:00 | commit 2008-05-05T21:14:43+00:00 | space fixes, added timeout to connect(), general fixes
+1a4d175 | author 2008-05-05T20:08:45+00:00 | commit 2008-05-05T20:08:45+00:00 | phpdocs fixes
+74848c2 | author 2008-05-05T20:05:57+00:00 | commit 2008-05-05T20:05:57+00:00 | added missing exception
+3e41565 | author 2008-05-05T20:05:23+00:00 | commit 2008-05-05T20:05:23+00:00 | phpdocs fixes
+6a22b7b | author 2008-05-05T20:00:25+00:00 | commit 2008-05-05T20:00:25+00:00 | phpdocs fixes
+b440b4d | author 2008-05-05T19:50:02+00:00 | commit 2008-05-05T19:50:02+00:00 | added proper phpdoc, added exceptions, added useEncryption() method
+6383d9b | author 2008-05-05T18:35:48+00:00 | commit 2008-05-05T18:35:48+00:00 | fixed changed log constants in examples
+521d21d | author 2008-05-05T18:34:23+00:00 | commit 2008-05-05T18:34:23+00:00 | fixed changed log constants in examples
+99f91b0 | author 2008-05-03T17:56:35+00:00 | commit 2008-05-03T17:56:35+00:00 | * added auto-authorize
+a0f0173 | author 2008-05-01T14:29:48+00:00 | commit 2008-05-01T14:29:48+00:00 | added a class prefix, refactored log-class, finished scopes for methods in xmlstream and xmpp
+6dae72d | author 2008-05-01T14:29:33+00:00 | commit 2008-05-01T14:29:33+00:00 | added a class prefix, refactored log-class, finished scopes for methods in xmlstream and xmpp
+798d473 | author 2008-04-28T22:14:46+00:00 | commit 2008-04-28T22:14:46+00:00 | missing empty check
+b326a53 | author 2008-04-28T22:10:50+00:00 | commit 2008-04-28T22:10:50+00:00 | * added presence to example * fixed typeo
+c395c71 | author 2008-04-28T22:08:02+00:00 | commit 2008-04-28T22:08:02+00:00 | switched to loglevel constants in examples.
+6a45a12 | author 2008-04-28T22:07:02+00:00 | commit 2008-04-28T22:07:02+00:00 | removed unnesessary php closing tags
+ac78c82 | author 2008-04-28T22:05:31+00:00 | commit 2008-04-28T22:05:31+00:00 | migrated classes to php5, fixed issues #12 and #14, added full error_reporting to examples
+ef5ed5d | author 2008-04-28T21:50:56+00:00 | commit 2008-04-28T21:50:56+00:00 | added co-author stephan wentz
+966185a | author 2008-04-17T00:30:27+00:00 | commit 2008-04-17T00:30:27+00:00 | * type-o
+a85c4ae | author 2008-04-16T22:46:38+00:00 | commit 2008-04-16T22:46:38+00:00 | * encryption now optional * fixed presence type bugs * fixed more undesirable notice/warnings
+2183aed | author 2008-04-16T22:28:50+00:00 | commit 2008-04-16T22:28:50+00:00 | * fixed issue #6
+40dd338 | author 2008-04-16T21:55:30+00:00 | commit 2008-04-16T21:55:30+00:00 | * added "authed" * fixed issue #8
+e36fc08 | author 2008-04-07T04:06:03+00:00 | commit 2008-04-07T04:06:03+00:00 | * don't hang if connection isn't made
+912a17a | author 2008-04-06T22:50:29+00:00 | commit 2008-04-06T22:50:29+00:00 | * use htmlspecialchars instead of htmlentities
+d4876b1 | author 2008-04-05T00:07:35+00:00 | commit 2008-04-05T00:07:35+00:00 | * auth now disconnects if failed
+f5848fd | author 2008-04-04T17:24:44+00:00 | commit 2008-04-04T17:24:44+00:00 | * processUntil can now be called from a handler invoked from processUntil
+aba0b3f | author 2008-04-04T07:19:17+00:00 | commit 2008-04-04T07:19:17+00:00 | * fixes
+8478473 | author 2008-04-02T20:19:55+00:00 | commit 2008-04-02T20:19:55+00:00 | * printing option should now work if set to False * ignore read errors
+7548c9f | author 2008-04-02T20:12:15+00:00 | commit 2008-04-02T20:12:15+00:00 | * disconnect fixes * set blocking explicitely
+9bcf030 | author 2008-04-02T19:48:52+00:00 | commit 2008-04-02T19:48:52+00:00 | * disconnect fixes
+98234cd | author 2008-04-02T07:27:31+00:00 | commit 2008-04-02T07:27:31+00:00 | * added TODO to README
+8957684 | author 2008-04-02T07:24:37+00:00 | commit 2008-04-02T07:24:37+00:00 | * added webclient example file
+2b8b5d7 | author 2008-04-02T07:23:24+00:00 | commit 2008-04-02T07:23:24+00:00 | * GPLified
+962226c | author 2008-04-02T07:09:28+00:00 | commit 2008-04-02T07:09:28+00:00 | * everything working
+ce6cae7 | author 2008-04-02T04:50:27+00:00 | commit 2008-04-02T04:50:27+00:00 | * shuffle
+a344e8e | author 2008-04-02T00:48:31+00:00 | commit 2008-04-02T00:48:31+00:00 | * processTime added
+9405521 | author 2008-03-31T18:05:03+00:00 | commit 2008-03-31T18:05:03+00:00 | * added example
+ef41660 | author 2008-03-30T09:55:59+00:00 | commit 2008-03-30T09:55:59+00:00 | TLS works
+76b5d69 | author 2008-03-30T09:06:46+00:00 | commit 2008-03-30T09:06:46+00:00 | auth works, session starts
+8476539 | author 2008-03-29T18:45:29+00:00 | commit 2008-03-29T18:45:29+00:00 | * initial checkin

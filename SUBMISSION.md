@@ -12,7 +12,7 @@ Carbon Date (https://hk-hackthehalls.fly.dev) reads a candidate's public GitHub 
 - Proof: a commit recorded before something inside it existed: a package version first published later (npm, PyPI, crates.io, Go proxy), a tool version not yet released, a licence naming a year that had not started.
 - Questions: hundreds of commits spread over years but recorded in one sitting, typed timestamps, messages from contribution-graph generators. Honest imports and rebuilds can look like this, so the report asks the candidate instead of judging.
 
-On a held-out set of 124 git histories written and labelled by a separate agent from this brief, it caught 34 of 59 faked histories and wrongly flagged 0 of 65 honest ones (projects moved from CVS and SVN, renamed, forked, rebased). A strong AI model reading the same logs caught 35 and flagged 1; Carbon Date gets there without sending anyone's data to a model, and every finding has a reason you can check.
+On a held-out set of 58 real public repositories chosen and labelled by a separate agent from this brief, it caught 13 of 15 faked histories and wrongly flagged 0 of 43 honest developers, including junior portfolios, histories imported from SVN and Bitbucket, cherry-picked forks and restored archives. A strong AI model reading the same git logs caught 15 and wrongly flagged 1. Carbon Date sends nobody's data to a model, and every finding has a reason anyone can check. Larger test sets with constructed fakes are in the repository.
 
 A real case: a GitHub account listed in The Raven File's report on North Korean IT workers has 976 commits dated 2017 to 2023, all recorded in 15 minutes on 1 May 2023.
 

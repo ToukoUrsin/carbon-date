@@ -14,13 +14,13 @@ Live: **https://hk-hackthehalls.fly.dev** · Challenge area: **Resume and profil
 
 Two labelled test sets were written by separate agents from the challenge brief alone and committed before the method ran on them ([testset/](testset/), [testset2/](testset2/)). The second one is a held-out set run once, with the method frozen in the commit before.
 
-| Method (held-out set, 124 histories) | Faked histories caught | Honest histories wrongly flagged |
+| Method (real-world held-out set, 58 repositories) | Faked histories caught | Honest histories wrongly flagged |
 |---|---|---|
-| Carbon Date | 34 of 59 | 0 of 65 |
-| A strong AI model reading the same git log (claude-sonnet-4-6) | 35 of 59 | 1 of 65 |
-| Rule of thumb: author and commit dates 7+ days apart | 28 of 59 | 11 of 65 |
+| Carbon Date | 13 of 15 | 0 of 43 |
+| A strong AI model reading the same git log (claude-sonnet-4-6) | 15 of 15 | 1 of 43 |
+| Rule of thumb: author and commit dates 7+ days apart | 9 of 15 | 4 of 43 |
 
-Held-out test set of 124 git histories written and labelled by a separate agent from the challenge brief alone (testset2/ in the repository), run once with the method frozen beforehand. Honest histories include repositories moved from CVS, SVN and Mercurial, renamed and forked projects, and rebased histories. Faked histories include 22 real public repositories made with contribution-graph tools. Clocks and the model reading together caught 43 of 59 with 1 of 65 flagged; the deployed demo has no model access, so it runs the clocks only.
+Held-out set of 58 real public repositories chosen and labelled by a separate agent from the challenge brief alone (testset3/ in the repository), run once with the method frozen in the commit before. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 38 of 59, with 1 of 61 and 1 of 65 honest histories flagged.
 
 Reproduce: `python3 carbon/eval/run_eval.py testset2-dir out.json` (needs the bundles from `testset2/build_*.py`), then `python3 carbon/eval/score.py out.json llm.json` and `python3 carbon/eval/make_numbers.py`. Every number in the app, this README, the film and the submission text comes from [numbers.json](numbers.json).
 
