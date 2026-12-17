@@ -6,13 +6,17 @@ NUM = json.load(open(os.path.join(H, '..', 'numbers.json')))
 PERS = json.load(open(os.path.join(H, '..', 'carbon', 'reports', 'githubrealfan__ninja-trader-8.json')))
 PORT = json.load(open(os.path.join(H, '..', 'carbon', 'reports', 'example__backdated-portfolio.json')))
 vo = json.load(open(os.path.join(H, 'audio', 'vo.json'))); tim = json.load(open(os.path.join(H, 'audio', 'vo-timing.json')))
-at = {'v1': 0.3, 'v2': 9.5, 'v3': 16.4, 'v4': 23.6, 'v5': 34.4, 'v6': 51.6, 'v7': 57.0, 'v8': 71.2, 'v8b': 82.0, 'v9a': 88.4, 'v9b': 92.9, 'v10': 97.2}
+at = {'v1': 0.3, 'v2': 9.6, 'v3': 16.4, 'v4': 23.4, 'v5': 34.0, 'v6': 44.4, 'v7': 52.4, 'v8': 70.4, 'v8b': 81.0, 'v9a': 85.6, 'v9b': 90.4, 'v10': 96.4}
 h = NUM['holdout']['carbon_date']; sit = PERS['summary']['one_sitting']
 mins = round((datetime.datetime.fromisoformat(sit['committed_to'].replace('Z', '+00:00')) - datetime.datetime.fromisoformat(sit['committed_from'].replace('Z', '+00:00'))).total_seconds() / 60)
 nbad = PORT['summary']['impossible']
-segs = [('scenes/shots_out/s1.mp4', 0, 8), ('scenes/shots_out/s2.mp4', 0, 8), ('scenes/shots_out/s3.mp4', 0, 8), ('capture/out/home.mp4', 0.8, 8), ('scenes/shots_out/s5.mp4', 0, 8), ('scenes/shots_out/s6.mp4', 0, 16),
-        ('scenes/shots_out/s7.mp4', 0, 15), ('scenes/shots_out/s9.mp4', 0, 9), ('capture/out/portfolio.mp4', 3.2, 8), ('scenes/shots_out/s8.mp4', 0, 5), ('capture/out/candidate.mp4', 1.0, 3), ('scenes/shots_out/s11.mp4', 0, 8)]
-E = {'total': 104.0, 'music': 'audio/music.wav', 'out': 'out/carbon-date-film.mp4', 'segments': [{'src': s, 'from': f, 'dur': d} for s, f, d in segs], 'vo': [], 'overlays': []}
+S = 'scenes/v2/'
+segs = [(S + 'a1.mp4', 0, 5), (S + 'a2.mp4', 0, 4), (S + 'a3.mp4', 0, 6), (S + 'b1.mp4', 0, 4), (S + 'b2.mp4', 0, 4),
+        ('capture/out/home.mp4', 1.2, 4, [360, 90, 1000, 562]), (S + 'c1.mp4', 0, 5), (S + 'c2.mp4', 0, 4), (S + 'd1.mp4', 0, 7), (S + 'd2.mp4', 0, 5),
+        ('capture/out/portfolio.mp4', 3.4, 3, [360, 150, 1200, 675]), (S + 'e1.mp4', 0, 5), (S + 'e2.mp4', 0, 8), (S + 'e3.mp4', 0, 5),
+        (S + 'f1.mp4', 0, 7), ('capture/out/portfolio.mp4', 7.0, 4, [360, 150, 1200, 675]), ('capture/out/npm.mp4', 1.0, 4, [200, 90, 1400, 787]),
+        (S + 'g1.mp4', 0, 5.01), ('capture/out/candidate.mp4', 1.0, 5, [360, 60, 1200, 675]), (S + 'h1.mp4', 0, 6.99)]
+E = {'total': 102.0, 'music': 'audio/music.wav', 'out': 'out/carbon-date-film.mp4', 'segments': [dict({'src': x[0], 'from': x[1], 'dur': x[2]}, **({'crop': x[3]} if len(x) > 3 else {})) for x in segs], 'vo': [], 'overlays': []}
 for v in vo:
     E['vo'].append({'file': 'audio/vo-%s.wav' % v['id'], 'at': at[v['id']]})
     words = tim[v['id']]['words']; chunk = []
@@ -39,11 +43,8 @@ for a, b in zip(caps, caps[1:]):
     if a['to'] > b['from']: a['to'] = b['from']
 E['overlays'] += [
     {'kind': 'source', 'lines': ['Source: KnowBe4 blog, 23 July 2024'], 'from': 0.5, 'to': 15.8},
-    {'kind': 'headline', 'lines': ['%d commits.' % nbad, '!One day.'], 'from': 51.6, 'to': 55.9},
-    {'kind': 'source', 'lines': ['Source: The Raven File, 28 Aug 2025'], 'from': 56.8, 'to': 70.8},
-    {'kind': 'headline', 'lines': ['%d commits.' % sit['commits'], '!%d minutes.' % mins], 'from': 66.4, 'to': 70.9},
-    {'kind': 'headline', 'lines': ['%d of %d fakes caught' % (h['caught'], h['faked']), '%d of %d honest flagged' % (h['false_flags'], h['honest'])], 'from': 73.6, 'to': 79.9},
-    {'kind': 'end', 'lines': ['Is this history as old as it looks?', 'hk-hackthehalls.fly.dev'], 'from': 99.0, 'to': 104.0},
+    {'kind': 'source', 'lines': ['Source: The Raven File, 28 Aug 2025'], 'from': 52.6, 'to': 69.8},
+    {'kind': 'source', 'lines': ['Held-out set: testset3/ in the repository'], 'from': 70.4, 'to': 76.8},
 ]
 heads = [o for o in E['overlays'] if o['kind'] in ('headline', 'end')]
 def covered(o): return any(not (o['to'] <= hd['from'] or o['from'] >= hd['to']) for hd in heads)

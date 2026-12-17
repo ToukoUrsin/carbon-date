@@ -42,6 +42,11 @@ segs = []
 for i, s in enumerate(E['segments']):
     out = '/tmp/seg_%02d.mp4' % i
     vf = 'scale=%d:%d:flags=lanczos,fps=%d,setsar=1' % (W, H, FPS)
+    if s.get('crop'):
+        cx, cy, cw, ch = s['crop']
+        n = max(1, int(s['dur'] * FPS))
+        vf = ('crop=%d:%d:%d:%d,scale=%d:%d:flags=lanczos,fps=%d,' % (cw, ch, cx, cy, W * 2, H * 2, FPS) +
+              "zoompan=z='1+0.06*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=%dx%d:fps=%d,setsar=1" % (n, W, H, FPS))
     if s.get('zoom'):
         z = s['zoom']; vf = 'scale=%d:%d:flags=lanczos,zoompan=z=\'min(1+%f*on/(%d),%f)\':x=\'iw/2-(iw/zoom/2)\':y=\'ih/2-(ih/zoom/2)\':d=1:s=%dx%d:fps=%d,setsar=1' % (W * 2, H * 2, z - 1, int(s['dur'] * FPS), z, W, H, FPS)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(s.get('from', 0)), '-i', s['src'], '-t', str(s['dur']), '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '15', '-pix_fmt', 'yuv420p', out], check=True)

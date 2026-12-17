@@ -1,67 +1,137 @@
 {
- "total": 104.0,
+ "total": 102.0,
  "music": "audio/music.wav",
  "out": "out/carbon-date-film.mp4",
  "segments": [
   {
-   "src": "scenes/shots_out/s1.mp4",
-   "from": 0,
-   "dur": 8
-  },
-  {
-   "src": "scenes/shots_out/s2.mp4",
-   "from": 0,
-   "dur": 8
-  },
-  {
-   "src": "scenes/shots_out/s3.mp4",
-   "from": 0,
-   "dur": 8
-  },
-  {
-   "src": "capture/out/home.mp4",
-   "from": 0.8,
-   "dur": 8
-  },
-  {
-   "src": "scenes/shots_out/s5.mp4",
-   "from": 0,
-   "dur": 8
-  },
-  {
-   "src": "scenes/shots_out/s6.mp4",
-   "from": 0,
-   "dur": 16
-  },
-  {
-   "src": "scenes/shots_out/s7.mp4",
-   "from": 0,
-   "dur": 15
-  },
-  {
-   "src": "scenes/shots_out/s9.mp4",
-   "from": 0,
-   "dur": 9
-  },
-  {
-   "src": "capture/out/portfolio.mp4",
-   "from": 3.2,
-   "dur": 8
-  },
-  {
-   "src": "scenes/shots_out/s8.mp4",
+   "src": "scenes/v2/a1.mp4",
    "from": 0,
    "dur": 5
   },
   {
-   "src": "capture/out/candidate.mp4",
-   "from": 1.0,
-   "dur": 3
+   "src": "scenes/v2/a2.mp4",
+   "from": 0,
+   "dur": 4
   },
   {
-   "src": "scenes/shots_out/s11.mp4",
+   "src": "scenes/v2/a3.mp4",
+   "from": 0,
+   "dur": 6
+  },
+  {
+   "src": "scenes/v2/b1.mp4",
+   "from": 0,
+   "dur": 4
+  },
+  {
+   "src": "scenes/v2/b2.mp4",
+   "from": 0,
+   "dur": 4
+  },
+  {
+   "src": "capture/out/home.mp4",
+   "from": 1.2,
+   "dur": 4,
+   "crop": [
+    360,
+    90,
+    1000,
+    562
+   ]
+  },
+  {
+   "src": "scenes/v2/c1.mp4",
+   "from": 0,
+   "dur": 5
+  },
+  {
+   "src": "scenes/v2/c2.mp4",
+   "from": 0,
+   "dur": 4
+  },
+  {
+   "src": "scenes/v2/d1.mp4",
+   "from": 0,
+   "dur": 7
+  },
+  {
+   "src": "scenes/v2/d2.mp4",
+   "from": 0,
+   "dur": 5
+  },
+  {
+   "src": "capture/out/portfolio.mp4",
+   "from": 3.4,
+   "dur": 3,
+   "crop": [
+    360,
+    150,
+    1200,
+    675
+   ]
+  },
+  {
+   "src": "scenes/v2/e1.mp4",
+   "from": 0,
+   "dur": 5
+  },
+  {
+   "src": "scenes/v2/e2.mp4",
    "from": 0,
    "dur": 8
+  },
+  {
+   "src": "scenes/v2/e3.mp4",
+   "from": 0,
+   "dur": 5
+  },
+  {
+   "src": "scenes/v2/f1.mp4",
+   "from": 0,
+   "dur": 7
+  },
+  {
+   "src": "capture/out/portfolio.mp4",
+   "from": 7.0,
+   "dur": 4,
+   "crop": [
+    360,
+    150,
+    1200,
+    675
+   ]
+  },
+  {
+   "src": "capture/out/npm.mp4",
+   "from": 1.0,
+   "dur": 4,
+   "crop": [
+    200,
+    90,
+    1400,
+    787
+   ]
+  },
+  {
+   "src": "scenes/v2/g1.mp4",
+   "from": 0,
+   "dur": 5.01
+  },
+  {
+   "src": "capture/out/candidate.mp4",
+   "from": 1.0,
+   "dur": 5,
+   "crop": [
+    360,
+    60,
+    1200,
+    675
+   ]
+  },
+  {
+   "src": "scenes/v2/h1.mp4",
+   "from": 0,
+   "dur": 6.99
   }
  ],
  "vo": [
@@ -71,7 +141,7 @@
   },
   {
    "file": "audio/vo-v2.wav",
-   "at": 9.5
+   "at": 9.6
   },
   {
    "file": "audio/vo-v3.wav",
@@ -79,39 +149,39 @@
   },
   {
    "file": "audio/vo-v4.wav",
-   "at": 23.6
+   "at": 23.4
   },
   {
    "file": "audio/vo-v5.wav",
-   "at": 34.4
+   "at": 34.0
   },
   {
    "file": "audio/vo-v6.wav",
-   "at": 51.6
+   "at": 44.4
   },
   {
    "file": "audio/vo-v7.wav",
-   "at": 57.0
+   "at": 52.4
   },
   {
    "file": "audio/vo-v8.wav",
-   "at": 71.2
+   "at": 70.4
   },
   {
    "file": "audio/vo-v8b.wav",
-   "at": 82.0
+   "at": 81.0
   },
   {
    "file": "audio/vo-v9a.wav",
-   "at": 88.4
+   "at": 85.6
   },
   {
    "file": "audio/vo-v9b.wav",
-   "at": 92.9
+   "at": 90.4
   },
   {
    "file": "audio/vo-v10.wav",
-   "at": 97.2
+   "at": 96.4
   }
  ],
  "overlays": [
@@ -146,16 +216,16 @@
     "The day his laptop arrives, it",
     "starts loading malware."
    ],
-   "from": 9.85,
-   "to": 13.57
+   "from": 9.95,
+   "to": 13.68
   },
   {
    "kind": "caption",
    "lines": [
     "He was a North Korean operative."
    ],
-   "from": 13.57,
-   "to": 16.05
+   "from": 13.68,
+   "to": 16.15
   },
   {
    "kind": "caption",
@@ -181,8 +251,8 @@
     "against things nobody can",
     "backdate:"
    ],
-   "from": 23.95,
-   "to": 28.26
+   "from": 23.75,
+   "to": 28.06
   },
   {
    "kind": "caption",
@@ -190,8 +260,8 @@
     "the day each package inside it was",
     "published,"
    ],
-   "from": 28.26,
-   "to": 31.35
+   "from": 28.06,
+   "to": 31.15
   },
   {
    "kind": "caption",
@@ -199,24 +269,33 @@
     "and the moment it was really",
     "recorded."
    ],
-   "from": 31.35,
-   "to": 34.03
+   "from": 31.15,
+   "to": 33.83
   },
   {
    "kind": "caption",
    "lines": [
     "This portfolio says 2019."
    ],
-   "from": 34.75,
-   "to": 37.27
+   "from": 34.35,
+   "to": 36.88
   },
   {
    "kind": "caption",
    "lines": [
     "Its packages say December 2026."
    ],
-   "from": 37.27,
-   "to": 40.62
+   "from": 36.88,
+   "to": 40.23
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "48 commits, recorded before their",
+    "contents existed."
+   ],
+   "from": 44.77,
+   "to": 49.1
   },
   {
    "kind": "caption",
@@ -224,16 +303,58 @@
     "And a real account, named in a",
     "threat report on North"
    ],
-   "from": 57.35,
-   "to": 60.64
+   "from": 52.75,
+   "to": 56.04
   },
   {
    "kind": "caption",
    "lines": [
     "Korean IT workers:"
    ],
-   "from": 60.64,
-   "to": 62.73
+   "from": 56.04,
+   "to": 58.12
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "976 commits dated 2017 to 2023,"
+   ],
+   "from": 58.12,
+   "to": 62.89
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "all recorded in 15 minutes."
+   ],
+   "from": 62.89,
+   "to": 65.62
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "On 58 real repositories labelled",
+    "by someone else,"
+   ],
+   "from": 70.75,
+   "to": 74.64
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "it caught 13 of 15 fakes,"
+   ],
+   "from": 74.64,
+   "to": 77.2
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "and flagged none of 43 honest",
+    "developers."
+   ],
+   "from": 77.2,
+   "to": 80.88
   },
   {
    "kind": "caption",
@@ -241,16 +362,16 @@
     "Every finding links to the public",
     "record that proves it."
    ],
-   "from": 82.35,
-   "to": 86.12
+   "from": 81.35,
+   "to": 85.12
   },
   {
    "kind": "caption",
    "lines": [
     "An honest history does not move."
    ],
-   "from": 88.75,
-   "to": 91.38
+   "from": 85.95,
+   "to": 88.57
   },
   {
    "kind": "caption",
@@ -258,16 +379,16 @@
     "And the candidate sees exactly",
     "what you see."
    ],
-   "from": 93.23,
-   "to": 96.2
+   "from": 90.73,
+   "to": 93.7
   },
   {
    "kind": "caption",
    "lines": [
     "Carbon Date."
    ],
-   "from": 97.55,
-   "to": 98.95
+   "from": 96.75,
+   "to": 98.15
   },
   {
    "kind": "source",
@@ -278,48 +399,20 @@
    "to": 15.8
   },
   {
-   "kind": "headline",
-   "lines": [
-    "48 commits.",
-    "!One day."
-   ],
-   "from": 51.6,
-   "to": 55.9
-  },
-  {
    "kind": "source",
    "lines": [
     "Source: The Raven File, 28 Aug 2025"
    ],
-   "from": 56.8,
-   "to": 70.8
+   "from": 52.6,
+   "to": 69.8
   },
   {
-   "kind": "headline",
+   "kind": "source",
    "lines": [
-    "976 commits.",
-    "!15 minutes."
+    "Held-out set: testset3/ in the repository"
    ],
-   "from": 66.4,
-   "to": 70.9
-  },
-  {
-   "kind": "headline",
-   "lines": [
-    "13 of 15 fakes caught",
-    "0 of 43 honest flagged"
-   ],
-   "from": 73.6,
-   "to": 79.9
-  },
-  {
-   "kind": "end",
-   "lines": [
-    "Is this history as old as it looks?",
-    "hk-hackthehalls.fly.dev"
-   ],
-   "from": 99.0,
-   "to": 104.0
+   "from": 70.4,
+   "to": 76.8
   }
  ]
 }
