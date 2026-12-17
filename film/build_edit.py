@@ -10,8 +10,8 @@ at = {'v1': 0.3, 'v2': 9.5, 'v3': 16.4, 'v4': 24.1, 'v5': 32.6, 'v6': 52.2, 'v7'
 h = NUM['holdout']['carbon_date']; sit = PERS['summary']['one_sitting']
 mins = round((datetime.datetime.fromisoformat(sit['committed_to'].replace('Z', '+00:00')) - datetime.datetime.fromisoformat(sit['committed_from'].replace('Z', '+00:00'))).total_seconds() / 60)
 nbad = PORT['summary']['impossible']
-segs = [('shots/s1.mp4', 0, 8), ('shots/s2.mp4', 0, 8), ('shots/s3.mp4', 0, 8), ('capture/out/home.mp4', 0.8, 8), ('shots/s5.mp4', 0, 8), ('shots/s6.mp4', 0, 16),
-        ('shots/s7.mp4', 0, 15), ('shots/s9.mp4', 0, 9), ('capture/out/portfolio.mp4', 3.2, 8), ('shots/s8.mp4', 0, 5), ('capture/out/candidate.mp4', 1.0, 3), ('shots/s11.mp4', 0, 8)]
+segs = [('scenes/shots_out/s1.mp4', 0, 8), ('scenes/shots_out/s2.mp4', 0, 8), ('scenes/shots_out/s3.mp4', 0, 8), ('capture/out/home.mp4', 0.8, 8), ('scenes/shots_out/s5.mp4', 0, 8), ('scenes/shots_out/s6.mp4', 0, 16),
+        ('scenes/shots_out/s7.mp4', 0, 15), ('scenes/shots_out/s9.mp4', 0, 9), ('capture/out/portfolio.mp4', 3.2, 8), ('scenes/shots_out/s8.mp4', 0, 5), ('capture/out/candidate.mp4', 1.0, 3), ('scenes/shots_out/s11.mp4', 0, 8)]
 E = {'total': 104.0, 'music': 'audio/music.wav', 'out': 'out/carbon-date-film.mp4', 'segments': [{'src': s, 'from': f, 'dur': d} for s, f, d in segs], 'vo': [], 'overlays': []}
 for v in vo:
     E['vo'].append({'file': 'audio/vo-%s.wav' % v['id'], 'at': at[v['id']]})
