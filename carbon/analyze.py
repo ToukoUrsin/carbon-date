@@ -432,8 +432,14 @@ def prefetch(repo, oids):
     missing = subprocess.run(['git', '-C', repo, 'cat-file', '--batch-check'], input=('\n'.join(oids) + '\n').encode(), capture_output=True, env=env).stdout.decode()
     need = [l.split()[0] for l in missing.split('\n') if l.endswith(' missing')]
     for i in range(0, len(need), 250):
-        subprocess.run(['git', '-C', repo, '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head',
-                        '--filter=blob:none', 'origin', *need[i:i + 250]], capture_output=True, timeout=180)
+        r = subprocess.run(['git', '-C', repo, '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head',
+                            '--filter=blob:none', 'origin', *need[i:i + 250]], capture_output=True, timeout=180)
+        if r.returncode != 0:
+            # one unreachable object fails the whole batch: split it
+            part = need[i:i + 250]
+            for j in range(0, len(part), 25):
+                subprocess.run(['git', '-C', repo, '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head',
+                                '--filter=blob:none', 'origin', *part[j:j + 25]], capture_output=True, timeout=120)
 
 def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_blobs=None):
     t0 = time.time()
@@ -514,8 +520,8 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     parsed = {}
     if blobs:
         # stream: read one file at a time and keep only its parsed pins (a lock file can be megabytes)
-        pr = subprocess.Popen(['git', '-C', repo, 'cat-file', '--batch'], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                              env={**os.environ, 'GIT_NO_LAZY_FETCH': '1'})
+        # blobs the batched prefetch missed are fetched lazily here (slower, never silently skipped)
+        pr = subprocess.Popen(['git', '-C', repo, 'cat-file', '--batch'], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
         def feed():
             try:
                 pr.stdin.write(('\n'.join(blobs.keys()) + '\n').encode()); pr.stdin.close()
