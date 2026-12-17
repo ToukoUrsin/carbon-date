@@ -9,8 +9,8 @@
 In July 2024 KnowBe4 hired a software engineer after four video interviews and a clean background check. The day his laptop arrived it started loading malware; he was a North Korean operative. Fake engineers need a past, and git lets anyone write any date on their work.
 
 Carbon Date (https://hk-hackthehalls.fly.dev) reads a candidate's public GitHub repositories and gives two kinds of evidence, each with its source:
-- Proof: a commit recorded before something inside it existed: a package version first published later (npm, PyPI, crates.io, Go proxy), a tool version not yet released, a licence naming a year that had not started.
-- Questions: hundreds of commits spread over years but recorded in one sitting, typed timestamps, messages from contribution-graph generators. Honest imports and rebuilds can look like this, so the report asks the candidate instead of judging.
+- Questions: hundreds of commits spread over years but recorded in one sitting, timestamps typed by a script, messages from contribution-graph generators. These catch most fakes. Honest imports and rebuilds can look like this, so the report asks the candidate instead of judging.
+- Proof: a commit recorded before something inside it existed: a package version first published later (npm with its file hash checked, PyPI, crates.io, Go proxy), a tool version not yet released. Rarer, but final, and it catches the careful faker whose git log looks normal.
 
 On a held-out set of 58 real public repositories chosen and labelled by a separate agent from this brief, it caught 13 of 15 faked histories and wrongly flagged 0 of 43 honest developers, including junior portfolios, histories imported from SVN and Bitbucket, cherry-picked forks and restored archives. A strong AI model reading the same git logs caught 15 and wrongly flagged 1. Carbon Date sends nobody's data to a model, and every finding has a reason anyone can check. Larger test sets with constructed fakes are in the repository.
 

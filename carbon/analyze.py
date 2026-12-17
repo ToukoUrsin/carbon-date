@@ -686,6 +686,13 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
             for c in commits: au[c['ae']] = au.get(c['ae'], 0) + 1
             if n >= 20 and near >= 0.8 * n and max(au.values()) >= 0.9 * n:
                 shift = {'commits': near, 'days': round(med)}
+        if not shift and not sitting:
+            # rewritten by hand: one author, and most commits recorded half a year or more after the date they show
+            au2 = {}
+            for c in commits: au2[c['ae']] = au2.get(c['ae'], 0) + 1
+            late = sum(1 for o in offs if o >= 180)
+            if late >= 0.8 * n and max(au2.values()) >= 0.9 * n:
+                shift = {'commits': late, 'days': round(sorted(o for o in offs if o >= 180)[late // 2])}
     dat = [r for r in rows if r['datable']]
     summary = {
         'commits': len(rows), 'datable': len(dat),

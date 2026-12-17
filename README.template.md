@@ -6,17 +6,19 @@ Live: **https://hk-hackthehalls.fly.dev** · Challenge area: **Resume and profil
 
 ## What it finds
 
-- **Dated before its contents existed (proof).** A lock file pins exact package versions. npm, PyPI, crates.io and the Go module proxy record when each version was first published (for npm the lock file's tarball hash must match the registry's). A commit whose *commit date* is more than 48 hours before the publication of something it pins was recorded before its contents existed. Config files that name Node.js, Python, Go or Rust versions are dated the same way from official release histories (earliest preview, to stay on the safe side).
-- **History written after the work (context, not proof).** Many commits showing dates spread over weeks or years that were all recorded within one hour; a whole history shifted by the same number of days; the same time of day to the second on 14+ days; commit messages that match public contribution-graph tools. Honest history tools can do some of this, so the report says so and asks the candidate.
-- **Never a finding:** commits with no lock files or tool versions (most commits); rebased or cherry-picked commits (old author date, new commit date); commits rebased with their old dates kept (recorded before their own parents).
+Two kinds of evidence, each with its source, never a verdict about a person:
+
+- **Questions: a history written after the work.** Most fake portfolios are generated: hundreds of commits that show dates spread over years but were all recorded in one sitting, timestamps typed by a script (the same second on every day), whole histories shifted by a fixed number of days, messages in the format of public contribution-graph tools. These catch most fakes. Honest people move and rebuild repositories too, so the report shows the pattern and asks the candidate instead of judging.
+- **Proof: a commit recorded before something inside it existed.** A lock file pins exact package versions, and npm (with its file hash checked), PyPI, crates.io and the Go proxy record when each version was first published; config files name tool versions with public release dates; a licence names a copyright year. A commit dated before any of these is impossible, whatever its message says. This is rarer but final, and it catches the careful faker whose git log looks normal.
+- **Never a finding:** commits with nothing to date (most commits); rebased or cherry-picked commits; npm packages whose file hash cannot be checked (a local package can share a public name).
 
 ## Measured error rates
 
-Two labelled test sets were written by separate agents from the challenge brief alone and committed before the method ran on them ([testset/](testset/), [testset2/](testset2/)). The second one is a held-out set run once, with the method frozen in the commit before.
+Three labelled test sets were written by separate agents from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: run once, with the method frozen in the commit before.
 
 {{EVAL_TABLE}}
 
-Reproduce: `python3 carbon/eval/run_eval.py testset2-dir out.json` (needs the bundles from `testset2/build_*.py`), then `python3 carbon/eval/score.py out.json llm.json` and `python3 carbon/eval/make_numbers.py`. Every number in the app, this README, the film and the submission text comes from [numbers.json](numbers.json).
+Reproduce the held-out numbers: `cd carbon && python3 eval/run_eval.py ../testset3 eval/final-s3.json` (clones the pinned repositories), then `python3 eval/score.py eval/final-s3.json eval/llm-h3.json` and `python3 eval/make_numbers.py`. Development sets: build their bundles with the scripts in testset*/ first. Every number in the app, this README, the film and the submission text comes from [numbers.json](numbers.json).
 
 What failed first: on the first test set the first version wrongly flagged 5 of 61 honest histories. The causes were PyPI files re-uploaded years after release, Node.js 0.x releases missing from the release index, the Go source tree naming its next version months early, and maintainers rebasing old commits with their original dates kept. Each fix is in the code with a comment; the held-out set was run only after that.
 

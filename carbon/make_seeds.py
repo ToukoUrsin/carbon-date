@@ -53,7 +53,7 @@ sit = out['summary'].get('one_sitting') or {}
 examples.insert(0, {'repo': o + '/' + n, 'title': 'A real account named in a threat report', 'note': '%d commits dated %s to %s, recorded in one sitting' % (sit.get('commits', 0), (sit.get('author_from') or '')[:4], (sit.get('author_to') or '')[:4])})
 print('persona', out['summary']['level'], json.dumps(out['summary'].get('one_sitting')), flush=True)
 # --- real honest repositories
-for repo, title, note in [('typicode/json-server', 'typicode/json-server', 'A popular real project: consistent'), ('remy/nodemon', 'remy/nodemon', 'A real project with old rebased commits: consistent')]:
+for repo, title, note in [('typicode/json-server', 'typicode/json-server', 'A popular real project: consistent'), ('remy/nodemon', 'remy/nodemon', 'Another popular real project: consistent')]:
     o, n = repo.split('/')
     dd = os.path.join(W, n)
     sh('git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '--single-branch', 'https://github.com/' + repo, dd)
