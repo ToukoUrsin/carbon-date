@@ -277,7 +277,7 @@ def parse(path, text):
                     m = re.match(r'\s+"?(version|resolved|integrity|checksum)"?:?\s+"?([^"\n]+)"?', l)
                     if m: f[m.group(1)] = m.group(2)
                 r = f.get('resolved', '')
-                if 'version' in f and (not r or r.startswith(PUB_NPM)) and '@workspace:' not in spec and '@patch:' not in spec:
+                if 'version' in f and (r.startswith(PUB_NPM) or '@npm:' in lines[0]) and '@workspace:' not in spec and '@patch:' not in spec and '@file:' not in spec and '@link:' not in spec:
                     integ = f.get('integrity') or ('sha1hex:' + r.split('#')[1] if '#' in r else None)
                     pins.append(('npm', name, f['version'], integ))
         elif b == 'pnpm-lock.yaml':
@@ -401,7 +401,7 @@ def pin_fact(e, n, v, integ):
         if not rec: return None, 'unknown'
         m = same_tarball(integ, rec[1], rec[2])
         if m is False: return None, 'mismatch'
-        return {'kind': 'npm', 'what': '%s@%s' % (n, v), 'date': rec[0], 'verified': bool(m),
+        return {'kind': 'npm', 'what': '%s@%s' % (n, v), 'date': rec[0], 'verified': bool(m), 'weak': m is not True,
                 'src': 'https://registry.npmjs.org/%s' % n.replace('/', '%2f')}, 'ok'
     if e == 'pypi':
         rec = CACHE.get('pypi:' + n.lower().replace('_', '-'), {}).get(v)
@@ -573,6 +573,8 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
             if st == 'mismatch': stats['hash_mismatch_dropped'] += 1
             if not f: continue
             stats['pins_dated'] += 1
+            if f.get('weak'):
+                stats['unverified_npm_skipped'] = stats.get('unverified_npm_skipped', 0) + 1; continue
             if f.get('verified') and f['kind'] == 'npm': stats['npm_hash_verified'] += 1
             if best is None or f['date'] > best['date']: best = f
         for f in facts:
@@ -629,7 +631,7 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     sitting, shift = None, None
     n = len(commits)
     tool = None
-    TOOLS = [('gitfiti', r'^gitfiti$'), ('fake-git-history', r'^fake commit$'), ('github-activity-generator', r'^Contribution: \d{4}-\d{2}-\d{2} \d{2}:\d{2}$'), ('github-activity-generator (aliifam)', r'^commit ke \d+$')]
+    TOOLS = [('gitfiti', r'^gitfiti$'), ('fake-git-history', r'^fake commit$'), ('github-activity-generator', r'^Contribution: \d{4}-\d{2}-\d{2} \d{2}:\d{2}$'), ('github-activity-generator (aliifam)', r'^commit ke \d+$'), ('a contribution-graph generator', r'^contributions?( on|:| for)? \d{4}-\d{2}-\d{2}'), ('github-spray', r'^github-spray$')]
     if n >= 5:
         for tname, pat in TOOLS:
             hits = sum(1 for c in commits if re.match(pat, c['subject'].strip().strip('"\''), re.I))
@@ -682,7 +684,7 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
             near = sum(1 for o in offs if abs(o - med) <= 1)
             au = {}
             for c in commits: au[c['ae']] = au.get(c['ae'], 0) + 1
-            if near >= 0.8 * n and max(au.values()) >= 0.9 * n:
+            if n >= 20 and near >= 0.8 * n and max(au.values()) >= 0.9 * n:
                 shift = {'commits': near, 'days': round(med)}
     dat = [r for r in rows if r['datable']]
     summary = {

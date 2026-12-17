@@ -8,9 +8,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 WEB = os.environ.get('CARBON_WEB', os.path.join(HERE, '..', 'web', 'dist'))
 SEED = os.path.join(HERE, 'reports')
 CACHE = os.environ.get('CARBON_REPORTS', '/tmp/carbon-reports')
+JOBDIR = os.environ.get('CARBON_JOBS', '/tmp/carbon-jobs')
 REPOS = '/tmp/carbon-repos'
-os.makedirs(CACHE, exist_ok=True); os.makedirs(REPOS, exist_ok=True)
-MAX_COMMITS = int(os.environ.get('CARBON_MAX_COMMITS', '800'))
+os.makedirs(CACHE, exist_ok=True); os.makedirs(REPOS, exist_ok=True); os.makedirs(JOBDIR, exist_ok=True)
+MAX_COMMITS = int(os.environ.get('CARBON_MAX_COMMITS', '1500'))
 JOBS = {}
 Q = queue.Queue()
 RE_REPO = re.compile(r'^(?:(?:https?|git|ssh)://)?(?:git@)?(?:www\.)?(?:github\.com[/:])?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100}?)(?:\.git)?(?:/.*)?/?(?:[#?].*)?$', re.I)
@@ -66,6 +67,7 @@ def run(job):
                 job.update(state='done', report=old); return
         try:
             meta = json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/%s/%s' % (owner, name), headers={'User-Agent': 'carbon-date'}), timeout=10))
+            job['repo_created'] = meta.get('created_at')
             if meta.get('size', 0) > 600 * 1024:
                 raise ValueError('This repository is too large for the demo (%d MB on GitHub). Carbon Date is made for the candidate\'s own repositories; try one of those.' % (meta['size'] // 1024))
         except ValueError:
@@ -76,7 +78,7 @@ def run(job):
         shutil.rmtree(d, ignore_errors=True)
         prog('copying the history (not the files)')
         cl = subprocess.run(['git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '--single-branch', '--depth', str(MAX_COMMITS), 'https://github.com/%s/%s' % (owner, name), d],
-                            capture_output=True, text=True, timeout=90, env=env)
+                            capture_output=True, text=True, timeout=240, env=env)
         if cl.returncode != 0:
             raise ValueError('We could not copy this repository from GitHub. Try again in a minute.')
         n_files = 0
@@ -90,11 +92,12 @@ def run(job):
         prog('dating the commits')
         rep = analyze.analyze(d, MAX_COMMITS, progress=prog, ref='HEAD', budget=int(os.environ.get('CARBON_BUDGET', '90')), max_blobs=int(os.environ.get('CARBON_MAX_BLOBS', '160')))
         out = compact(owner, name, head, rep)
+        out['repo_created'] = job.get('repo_created')
         json.dump(out, open(cp, 'w'))
         print('job %s/%s done %.1fs level=%s' % (owner, name, time.time() - t0, out['summary']['level']), flush=True)
         job.update(state='done', report=out)
     except subprocess.TimeoutExpired:
-        job.update(state='error', error='This repository is too large to copy in time for the demo. Try one of the candidate\'s own, smaller repositories.')
+        job.update(state='error', error='Copying this repository from GitHub took too long. Try again in a minute.')
     except ValueError as e:
         job.update(state='error', error=str(e))
     except Exception as e:
@@ -103,12 +106,37 @@ def run(job):
     finally:
         shutil.rmtree(os.path.join(REPOS, key(owner, name)), ignore_errors=True)
 
+def save_job(job):
+    try:
+        tmp = os.path.join(JOBDIR, job['id'] + '.tmp')
+        json.dump({k: v for k, v in job.items() if k != 'report'}, open(tmp, 'w')); os.replace(tmp, os.path.join(JOBDIR, job['id'] + '.json'))
+    except Exception: pass
+
+def load_job(jid):
+    p = os.path.join(JOBDIR, jid + '.json')
+    if not os.path.exists(p): return None
+    j = json.load(open(p))
+    if j.get('state') == 'done':
+        j['report'] = stored(j['owner'], j['name'])
+    return j
+
 def worker():
     while True:
         job = Q.get()
-        job['state'] = 'running'
+        job['state'] = 'running'; save_job(job)
         run(job)
+        save_job(job)
 
+# jobs that were waiting or running when the machine stopped are started again
+for f in sorted(os.listdir(JOBDIR)):
+    if f.endswith('.json'):
+        try:
+            j = json.load(open(os.path.join(JOBDIR, f)))
+            if j.get('state') in ('queued', 'running'):
+                j['state'] = 'queued'; JOBS[j['id']] = j; Q.put(j)
+            elif time.time() - j.get('t', 0) > 7 * 86400:
+                os.remove(os.path.join(JOBDIR, f))
+        except Exception: pass
 for _ in range(int(os.environ.get('CARBON_WORKERS', '2'))):
     threading.Thread(target=worker, daemon=True).start()
 
@@ -138,7 +166,7 @@ class H(http.server.BaseHTTPRequestHandler):
         if p == '/healthz': return self.send(200, {'ok': True})
         m = re.match(r'^/api/check/([a-f0-9]{32})$', p)
         if m:
-            j = JOBS.get(m.group(1))
+            j = JOBS.get(m.group(1)) or load_job(m.group(1))
             if not j: return self.send(404, {'error': 'unknown job'})
             pos = None
             if j['state'] == 'queued': pos = sum(1 for x in list(Q.queue) if x is not j) + 1
@@ -169,12 +197,12 @@ class H(http.server.BaseHTTPRequestHandler):
         for j in JOBS.values():
             if j['owner'].lower() == owner.lower() and j['name'].lower() == name.lower() and j['state'] in ('queued', 'running'):
                 return self.send(200, {'id': j['id']})
-        if Q.qsize() >= 8: return self.send(503, {'error': 'Many checks are running right now. Try again in a minute.'})
+        if Q.qsize() >= 60: return self.send(503, {'error': 'Many checks are running right now. Try again in a minute.'})
         jid = uuid.uuid4().hex
         JOBS[jid] = {'id': jid, 'owner': owner, 'name': name, 'repo': '%s/%s' % (owner, name), 'state': 'queued', 'progress': 'waiting for a free slot', 't': time.time()}
         if len(JOBS) > 500:
             for k in sorted(JOBS, key=lambda k: JOBS[k]['t'])[:100]: JOBS.pop(k, None)
-        Q.put(JOBS[jid])
+        save_job(JOBS[jid]); Q.put(JOBS[jid])
         return self.send(200, {'id': jid})
     def static(self, p):
         p = urllib.parse.unquote(p)

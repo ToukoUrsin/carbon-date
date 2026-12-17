@@ -4,6 +4,9 @@ primary_region = "arn"
 [build]
 
 [env]
+  CARBON_REPORTS = "/data/reports"
+  CARBON_JOBS = "/data/jobs"
+  CARBON_CACHE = "/data/registry_cache.json"
   CARBON_WORKERS = "2"
   CARBON_NPM_PARALLEL = "3"
   CARBON_BUDGET = "60"
@@ -31,3 +34,7 @@ primary_region = "arn"
 [[vm]]
   size = "shared-cpu-1x"
   memory = "512mb"
+
+[mounts]
+  source = "carbon_data"
+  destination = "/data"

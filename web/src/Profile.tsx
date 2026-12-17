@@ -13,12 +13,12 @@ export default function Profile({ user }: { user: string }) {
     ;(async () => {
       let repos: any[]
       try {
-        const r = await fetch(`https://api.github.com/users/${user}/repos?sort=pushed&per_page=30&type=owner`)
+        const r = await fetch(`https://api.github.com/users/${user}/repos?sort=pushed&per_page=100&type=owner`)
         if (r.status === 404) { setErr(`There is no GitHub account called ${user}.`); return }
         if (!r.ok) { setErr('GitHub did not answer right now (it limits how often one browser can ask). Try again in a few minutes, or paste one repository.'); return }
         repos = await r.json()
       } catch { setErr('GitHub did not answer. Try again, or paste one repository.'); return }
-      const own = repos.filter(x => !x.fork && !x.archived && x.size > 0 && x.size < 600 * 1024).slice(0, 8)
+      const own = repos.filter(x => !x.fork && x.size > 0 && x.size < 600 * 1024).sort((a, b) => b.size - a.size).slice(0, 10)
       if (!own.length) { setErr(`${user} has no public repositories of their own to check (forks are skipped).`); return }
       const list: Row[] = own.map(x => ({ repo: x.full_name, pushed: x.pushed_at, state: 'waiting' }))
       setRows([...list])
@@ -27,8 +27,14 @@ export default function Profile({ user }: { user: string }) {
         upd(i, { state: 'checking' })
         try {
           const stored = await fetch('/api/report/' + list[i].repo).then(r => r.ok ? r.json() : null).catch(() => null)
-          if (stored) { upd(i, { state: 'done', report: stored }); return }
-          const { id } = await getJSON<{ id: string }>('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ repo: list[i].repo }) })
+          if (stored && stored.analyzed_at * 1000 >= Date.parse(list[i].pushed)) { upd(i, { state: 'done', report: stored }); return }
+          let id = ''
+          for (let k = 0; k < 30 && !stop && !id; k++) {
+            const r = await fetch('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ repo: list[i].repo }) })
+            if (r.status === 503) { await new Promise(res => setTimeout(res, 5000)); continue }
+            const j = await r.json(); if (!r.ok) throw new Error(j.error || 'failed'); id = j.id
+          }
+          if (!id) throw new Error('The checker is busy. Reload this page in a minute.')
           for (let k = 0; k < 120 && !stop; k++) {
             await new Promise(r => setTimeout(r, 2000))
             const j: any = await getJSON('/api/check/' + id).catch(() => null)
@@ -51,7 +57,7 @@ export default function Profile({ user }: { user: string }) {
       <h1 className="verdict">{err ? 'We could not check this account.' : !rows ? 'Finding their repositories…' : rows.every(r => r.state === 'done' || r.state === 'error')
         ? (flagged.length ? `${flagged.length} of ${done.length} repositories have dates worth asking about.` : `All ${done.length} repositories have possible dates.`)
         : `Checking ${rows.length} of their own repositories…`}</h1>
-      {err ? <p className="lede">{err}</p> : <p className="lede">The {rows ? rows.length : ''} most recently updated repositories they own (forks skipped), each checked the same way as a single repository. Open one to see its receipts.</p>}
+      {err ? <p className="lede">{err}</p> : <p className="lede">Their {rows ? rows.length : ''} largest repositories of their own (forks skipped), each checked the same way as a single repository. Open one to see its receipts.</p>}
       {rows && <div className="tbl-wrap"><table className="receipts profile">
         <thead><tr><th>Repository</th><th>Result</th><th>Commits checked</th></tr></thead>
         <tbody>{rows.map(r => <tr key={r.repo} className={r.report ? 'lvl-' + r.report.summary.level : ''}>

@@ -37,7 +37,7 @@ export default function ReportPage({ owner, name, candidate }: { owner: string; 
 
   if (err) return <div className="wrap page"><p className="crumb mono">{owner}/{name}</p><h1 className="verdict">We could not check this repository.</h1><p className="lede">{err}</p><p><a href="/">Check another repository</a></p></div>
   if (!rep) return <div className="wrap page"><p className="crumb mono">{owner}/{name}</p><h1 className="verdict">Dating the commits…</h1>
-    <p className="lede" aria-live="polite">{job?.state === 'queued' && job.position ? `Waiting for a free slot (${job.position} ahead).` : (job?.progress ? cap(job.progress) + '.' : 'Starting.')} Small repositories take under a minute; large ones a few minutes.</p>
+    <p className="lede" aria-live="polite">{job?.state === 'queued' && job.position ? `Waiting for a free slot (${job.position} ahead).` : (job?.progress ? cap(job.progress) + '.' : 'Starting.')} This usually takes one to two minutes.</p>
     <div className="building" aria-hidden="true"><YearGlyph from={new Date().getUTCFullYear()} cell={10} play={false} /></div></div>
   return <Body rep={rep} candidate={candidate} />
 }
