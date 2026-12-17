@@ -1,10 +1,10 @@
 [
  {
   "id": "candidate",
-  "duration": 8.402,
+  "duration": 8.401,
   "clock": "real",
-  "motion_fps": 53,
-  "captured_at": "2026-12-16T09:22:41.575Z",
+  "motion_fps": 48,
+  "captured_at": "2026-12-17T01:02:59.920Z",
   "url": "https://hk-hackthehalls.fly.dev/r/GithubRealFan/ninja-trader-8?view=candidate",
   "page_errors": 0
  }

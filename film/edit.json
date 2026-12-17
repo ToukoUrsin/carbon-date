@@ -79,19 +79,19 @@
   },
   {
    "file": "audio/vo-v4.wav",
-   "at": 24.1
+   "at": 23.6
   },
   {
    "file": "audio/vo-v5.wav",
-   "at": 32.6
+   "at": 34.4
   },
   {
    "file": "audio/vo-v6.wav",
-   "at": 52.2
+   "at": 51.6
   },
   {
    "file": "audio/vo-v7.wav",
-   "at": 56.6
+   "at": 57.0
   },
   {
    "file": "audio/vo-v8.wav",
@@ -178,35 +178,45 @@
    "kind": "caption",
    "lines": [
     "Carbon Date checks every commit",
-    "against dates nobody can change:"
+    "against things nobody can",
+    "backdate:"
    ],
-   "from": 24.43,
-   "to": 28.41
+   "from": 23.95,
+   "to": 28.26
   },
   {
    "kind": "caption",
    "lines": [
     "the day each package inside it was",
-    "published."
+    "published,"
    ],
-   "from": 28.41,
-   "to": 31.83
+   "from": 28.26,
+   "to": 31.35
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "and the moment it was really",
+    "recorded."
+   ],
+   "from": 31.35,
+   "to": 34.03
   },
   {
    "kind": "caption",
    "lines": [
     "This portfolio says 2019."
    ],
-   "from": 32.95,
-   "to": 35.48
+   "from": 34.75,
+   "to": 37.27
   },
   {
    "kind": "caption",
    "lines": [
     "Its packages say December 2026."
    ],
-   "from": 35.48,
-   "to": 38.83
+   "from": 37.27,
+   "to": 40.62
   },
   {
    "kind": "caption",
@@ -214,16 +224,16 @@
     "And a real account, named in a",
     "threat report on North"
    ],
-   "from": 56.95,
-   "to": 60.24
+   "from": 57.35,
+   "to": 60.64
   },
   {
    "kind": "caption",
    "lines": [
     "Korean IT workers:"
    ],
-   "from": 60.24,
-   "to": 62.33
+   "from": 60.64,
+   "to": 62.73
   },
   {
    "kind": "caption",
@@ -296,8 +306,8 @@
   {
    "kind": "headline",
    "lines": [
-    "34 of 59 fakes caught",
-    "0 of 65 honest flagged"
+    "13 of 15 fakes caught",
+    "0 of 43 honest flagged"
    ],
    "from": 73.6,
    "to": 79.9

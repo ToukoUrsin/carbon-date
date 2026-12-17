@@ -6,7 +6,7 @@ NUM = json.load(open(os.path.join(H, '..', 'numbers.json')))
 PERS = json.load(open(os.path.join(H, '..', 'carbon', 'reports', 'githubrealfan__ninja-trader-8.json')))
 PORT = json.load(open(os.path.join(H, '..', 'carbon', 'reports', 'example__backdated-portfolio.json')))
 vo = json.load(open(os.path.join(H, 'audio', 'vo.json'))); tim = json.load(open(os.path.join(H, 'audio', 'vo-timing.json')))
-at = {'v1': 0.3, 'v2': 9.5, 'v3': 16.4, 'v4': 24.1, 'v5': 32.6, 'v6': 52.2, 'v7': 56.6, 'v8': 71.2, 'v8b': 82.0, 'v9a': 88.4, 'v9b': 92.9, 'v10': 97.2}
+at = {'v1': 0.3, 'v2': 9.5, 'v3': 16.4, 'v4': 23.6, 'v5': 34.4, 'v6': 51.6, 'v7': 57.0, 'v8': 71.2, 'v8b': 82.0, 'v9a': 88.4, 'v9b': 92.9, 'v10': 97.2}
 h = NUM['holdout']['carbon_date']; sit = PERS['summary']['one_sitting']
 mins = round((datetime.datetime.fromisoformat(sit['committed_to'].replace('Z', '+00:00')) - datetime.datetime.fromisoformat(sit['committed_from'].replace('Z', '+00:00'))).total_seconds() / 60)
 nbad = PORT['summary']['impossible']
