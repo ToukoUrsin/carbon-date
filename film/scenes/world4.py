@@ -101,7 +101,7 @@ tgt = bpy.data.objects.new('tgt', None); bpy.context.collection.objects.link(tgt
 cam.constraints.new('TRACK_TO').target = tgt; cam.data.dof.focus_object = tgt
 def ck(f, loc, look):
     cam.location = loc; cam.keyframe_insert('location', frame=f); tgt.location = look; tgt.keyframe_insert('location', frame=f)
-def laptop(at=(0, 0, 0), screen_img=None, open_angle=105):
+def laptop(at=(0, 0, 0), screen_img=None, open_angle=105, movie=None, movie_offset=0, frames=200):
     # simple aluminium laptop: base, keyboard well, hinged lid with an emissive screen
     bx, by = 13.0, 9.0
     bpy.ops.mesh.primitive_cube_add(size=1, location=(at[0], at[1], at[2] + 0.25)); base = bpy.context.object; base.scale = (bx, by, 0.5)
@@ -111,11 +111,20 @@ def laptop(at=(0, 0, 0), screen_img=None, open_angle=105):
     piv = bpy.data.objects.new('hinge', None); bpy.context.collection.objects.link(piv); piv.location = (at[0], at[1] + by / 2, at[2] + 0.5)
     bpy.ops.mesh.primitive_cube_add(size=1); lid = bpy.context.object; lid.scale = (bx, 0.3, by); lid.location = (0, 0, by / 2); lid.parent = piv
     lb = lid.modifiers.new('b', 'BEVEL'); lb.width = 0.3; lb.segments = 4; lid.data.materials.append(M_ALU)
-    bpy.ops.mesh.primitive_plane_add(size=1); scr = bpy.context.object; scr.scale = (bx * 0.86, by * 0.82, 1); scr.rotation_euler = (math.radians(90), 0, 0)
-    scr.location = (0, -0.16, by / 2); scr.parent = piv
+    bpy.ops.mesh.primitive_plane_add(size=1); bz = bpy.context.object; bz.scale = (bx * 0.97, by * 0.95, 1); bz.rotation_euler = (math.radians(90), 0, 0); bz.location = (0, -0.155, by / 2); bz.parent = piv
+    bzm, _ = mat('bezel', srgb('#050607'), 0.2); bz.data.materials.append(bzm)
+    bpy.ops.mesh.primitive_plane_add(size=1); scr = bpy.context.object; scr.scale = (bx * 0.9, bx * 0.9 * 9 / 16, 1); scr.rotation_euler = (math.radians(90), 0, 0)
+    scr.location = (0, -0.165, by / 2); scr.parent = piv
+    for ob in (base, lid):
+        sm_ = ob.modifiers.new('s', 'SUBSURF'); sm_.levels = 1; sm_.render_levels = 2
     sm = bpy.data.materials.new('screen'); sm.use_nodes = True; n = sm.node_tree
-    em = n.nodes.new('ShaderNodeEmission'); em.inputs['Strength'].default_value = 22.0
-    if screen_img is not None:
+    em = n.nodes.new('ShaderNodeEmission'); em.inputs['Strength'].default_value = 1.0 if movie is not None else 22.0
+    if movie is not None:
+        im = bpy.data.images.load(movie); im.source = 'MOVIE'
+        it = n.nodes.new('ShaderNodeTexImage'); it.image = im
+        it.image_user.frame_duration = frames; it.image_user.frame_start = 1; it.image_user.frame_offset = movie_offset; it.image_user.use_auto_refresh = True
+        n.links.new(it.outputs['Color'], em.inputs['Color'])
+    elif screen_img is not None:
         it = n.nodes.new('ShaderNodeTexImage'); it.image = screen_img; n.links.new(it.outputs['Color'], em.inputs['Color'])
     n.links.new(em.outputs['Emission'], n.nodes['Material Output'].inputs['Surface']); scr.data.materials.append(sm)
     piv.rotation_euler = (math.radians(open_angle - 90), 0, 0)
@@ -141,7 +150,31 @@ def graph_image(commits, w=1400, h=900):
 rnd = random.Random(11); N = 96
 port = PORT['commits']; bad = [c for c in port if c.get('k') == 'impossible']
 pers = PERS['commits']; sit = PERS['summary']['one_sitting']
-if SHOT in ('a1', 'a2', 'a3'):
+if SHOT == 'd1':   # compact: the 2019 graph on the left, the publish day on the right, the commits fly across
+    N = 168; ordered = sorted(port, key=lambda c: c['a']); lst = []
+    t0 = min(c['a'] for c in port)
+    for i, c in enumerate(ordered):
+        wk_ = int((c['a'] - t0) // WEEK); x = -26 + wk_ * 0.12; y = 3 - (utc(c['a']).weekday() + 1) % 7
+        o = tile((x, y, 0.22), G[1]); lst.append((o, x, y))
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(22, 0, 0.02)); pl = bpy.context.object; pl.scale = (3, 3, 0.04); pl.data.materials.append(M_TYPE_R)
+    text('2019', (-24, 8, 0.0), 4.0, (math.radians(90), 0, 0))
+    text(utc(bad[0]['f']).strftime('%-d %b %Y'), (10.0, 8, 0.0), 3.0, (math.radians(90), 0, 0), m=M_TYPE_R)
+    for i, (o, x, y) in enumerate(lst):
+        f0 = 14 + int(rnd.random() * 26)
+        key(o, f0, (x, y, 0.22), G[1]); key(o, f0 + 10, (x, y, 1.3), RED)
+        f1 = 46 + int(i * 1.3)
+        key(o, f1, (x, y, 1.3)); key(o, f1 + 36, ((x + 22) / 2, 0, 9 + rnd.random() * 2)); key(o, f1 + 70, (22, 0, 0.22 + i * 0.44))
+    cam.data.lens = 30; cam.data.dof.aperture_fstop = 16
+    ck(1, (-6, -46, 12), (-4, 0, 4)); ck(N, (2, -50, 16), (2, 0, 7))
+elif SHOT in ('l0', 'l1', 'l2', 'l3'):
+    mv = {'l0': ('github.mp4', 0, 168), 'l1': ('home.mp4', 60, 168), 'l2': ('portfolio.mp4', 84, 96), 'l3': ('candidate.mp4', 24, 120)}[SHOT]
+    N = mv[2]
+    piv, em = laptop((0, 0, 0), movie=os.path.join(HERE, 'caps', mv[0]), movie_offset=mv[1], frames=N + mv[1] + 10)
+    cam.data.lens = 50; cam.data.dof.aperture_fstop = 4
+    sc_c = (0, 4.4, 4.6)
+    cam.data.dof.aperture_fstop = 9
+    ck(1, (-11, -16, 7.5), sc_c); ck(int(N * 0.5), (-5, -15, 6.5), sc_c); ck(N, (-2, -14.5, 6), sc_c)
+elif SHOT in ('a1', 'a2', 'a3'):
     img = graph_image(port)
     piv, em = laptop((0, 0, 0), img)
     if SHOT == 'a1':   # dark desk; the screen wakes; slow push past the lid edge (parallax)
@@ -167,6 +200,7 @@ elif SHOT in ('b1', 'b2', 'c1', 'c2', 'd1', 'd2'):
     g = Graph(port, extra=[c['f'] for c in bad]); cend = max(g.xy(c['a'])[0] for c in port)
     g.lattice(0, None if SHOT in ('d1', 'd2') else cend + 25); g.years()
     T = tiles_for(g, port); first = g.xy(min(c['a'] for c in port))
+    M_GRID.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = (*srgb('#2E4A6B'), 1); M_GRID.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 0.6
     if SHOT == 'b1':   # low and close along the rows, moving
         N = 96; cam.data.lens = 50; cam.data.dof.aperture_fstop = 1.8
         ck(1, (first[0] - 2, -2.4, 0.9), (first[0] + 8, 1, 0.3)); ck(N, (first[0] + 20, -2.6, 1.1), (first[0] + 30, 1, 0.3))
@@ -201,16 +235,21 @@ elif SHOT in ('b1', 'b2', 'c1', 'c2', 'd1', 'd2'):
             key(o, f0 + 70, mid); key(o, f0 + 140, (d[0], d[1], 0.22 + s * 0.44 + 0.5)); key(o, f0 + 150, (d[0], d[1], 0.22 + s * 0.44))
         d = list(dests)[0]; H = dests[d] * 0.44
         lbl = text(utc(bad[0]['f']).strftime('%-d %b %Y'), (d[0] + 1.4, d[1] - 2.4, 0.01), 1.4, font=MONO, m=M_TYPE_R)
-        if SHOT == 'd1':   # fly with the swarm over the empty years
-            N = 168; cam.data.lens = 24; cam.data.dof.aperture_fstop = 11
-            ck(1, (cend + 2, -10, 9), (cend + 25, 0, 8)); ck(84, ((cend + d[0]) / 2, -9, 11), ((cend + d[0]) / 2 + 25, 0, 9)); ck(N, (d[0] - 18, -14, 8), (d[0], 0, 6))
+        if SHOT == 'd1':   # the swarm leaves 2019 and lands on the day the packages were published
+            N = 168; cam.data.lens = 28; cam.data.dof.aperture_fstop = 11
+            y0 = text('2019', (first[0] - 1, 6, 0.0), 6.0, (math.radians(90), 0, 0))
+            y1 = text(utc(bad[0]['f']).strftime('%-d %b %Y'), (d[0] - 6, 6, 0.0), 4.0, (math.radians(90), 0, 0), m=M_TYPE_R)
+            ck(1, (first[0] + 14, -26, 8), (first[0] + 10, 0, 4)); ck(40, (first[0] + 30, -30, 12), (first[0] + 40, 0, 8))
+            ck(110, (d[0] - 60, -34, 14), (d[0] - 20, 0, 9)); ck(N, (d[0] - 22, -30, 9), (d[0], 2, 7))
         else:   # the tower lands; the headline sits in the world
             N = 120
             h1 = text(str(len(bad)) + ' commits.', (d[0] - 14, d[1] + 6, H * 0.62), 2.6, (math.radians(90), 0, 0))
             h2 = text('One day.', (d[0] - 14, d[1] + 6, H * 0.62 - 3.4), 2.6, (math.radians(90), 0, 0), m=M_TYPE_R)
             for t in (h1, h2): key(t, 1, hide=True); key(t, 40, hide=False)
             cam.data.lens = 32; cam.data.dof.aperture_fstop = 8
-            ck(1, (d[0] - 20, -20, H * 0.3), (d[0] - 4, d[1], H * 0.5)); ck(N, (d[0] - 26, -26, H * 0.5), (d[0] - 6, d[1], H * 0.55))
+            ck(150, (d[0] - 20, -20, H * 0.3), (d[0] - 4, d[1], H * 0.5)); ck(150 + N, (d[0] - 26, -26, H * 0.5), (d[0] - 6, d[1], H * 0.55))
+            for t in (h1, h2): t.animation_data_clear(); key(t, 150, hide=True); key(t, 175, hide=False)
+            D2_START = 150
 elif SHOT in ('e1', 'e2', 'e3'):
     g = Graph(pers, extra=[c['c'] for c in pers]); g.lattice(); g.years()
     T = tiles_for(g, pers); late = [t for t in T if t[1]['c'] - t[1]['a'] > DAY]
@@ -249,7 +288,7 @@ elif SHOT == 'f1':   # the held-out test: one tile per repository
         if i in hit: f0 = 30 + int(rnd.random() * 70); x, y, z = o.location; key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
     for i in (rnd.sample(range(honest), ff) if ff else []):
         o = HT[i]; x, y, z = o.location; key(o, 90, (x, y, z), G[1]); key(o, 100, (x, y, z + 1.0), RED)
-    text('%d honest developers' % honest, (-14, -2.6, 0.01), 1.0, font=MONO); text('%d faked histories' % faked, (4, -2.6, 0.01), 1.0, font=MONO)
+    text('%d honest developers' % honest, (-14, -3.0, 0.01), 1.3); text('%d faked histories' % faked, (4, -3.0, 0.01), 1.3)
     t1 = text('%d of %d honest flagged' % (ff, honest), (-14, 8, 3.5), 1.5, (math.radians(90), 0, 0))
     t2 = text('%d of %d fakes caught' % (caught, faked), (4, 8, 3.5), 1.5, (math.radians(90), 0, 0), m=M_TYPE_R)
     for t in (t1, t2): key(t, 1, hide=True); key(t, 110, hide=False)
@@ -264,7 +303,7 @@ elif SHOT == 'f2':   # careful fakes: what a reader of the log sees vs what the 
         if i < llm: x, y, z = o.location; f0 = 40 + i * 6; key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
     for i in range(ours):
         o = B[i]; x, y, z = o.location; f0 = 70 + int(i * 1.6); key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
-    text('%d portfolios made %s years older' % (n, '3 to 5'), (-14, -2.6, 0.01), 0.8, font=MONO)
+    text('30 real portfolios, re-dated', (-14, -3.0, 0.01), 1.3); text('the same 30, re-dated', (3, -3.0, 0.01), 1.3)
     t1 = text('AI reading the log: %d of %d' % (llm, n), (-14, 6, 3.2), 1.25, (math.radians(90), 0, 0))
     t2 = text('Carbon Date: %d of %d' % (ours, n), (3, 6, 3.2), 1.25, (math.radians(90), 0, 0), m=M_TYPE_R)
     key(t1, 1, hide=True); key(t1, 30, hide=False); key(t2, 1, hide=True); key(t2, 66, hide=False)
@@ -292,12 +331,12 @@ elif SHOT == 'h1':   # the name built from tiles, the last one red
     N = 168; cam.data.lens = 45; cam.data.dof.aperture_fstop = 11
     cam.data.lens = 35
     ck(1, (W_ / 2 - 8, -62, 30), (W_ / 2, 1, 0)); ck(N, (W_ / 2, -56, 34), (W_ / 2, 1, 0))
-sc.frame_start, sc.frame_end = 1, N
+sc.frame_start, sc.frame_end = (D2_START, D2_START + N) if 'D2_START' in globals() else (1, N)
 os.makedirs(OUT, exist_ok=True)
 if STILL:
     for f in [int(v) for v in STILL.split(',')]:
         sc.frame_set(f); sc.render.filepath = os.path.join(OUT, '%s_%04d.png' % (SHOT, f)); bpy.ops.render.render(write_still=True)
 else:
     tmp = '/tmp/fr_' + SHOT; os.makedirs(tmp, exist_ok=True); sc.render.filepath = os.path.join(tmp, 'f_'); bpy.ops.render.render(animation=True)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', os.path.join(tmp, 'f_%04d.png'), '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', os.path.join(OUT, SHOT + '.mp4')], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-start_number', str(sc.frame_start), '-i', os.path.join(tmp, 'f_%04d.png'), '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', os.path.join(OUT, SHOT + '.mp4')], check=True)
 print('SHOT', SHOT, 'frames', N)

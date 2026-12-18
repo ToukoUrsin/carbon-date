@@ -128,6 +128,39 @@
      "ms": 3000
     }
    ]
+  },
+  {
+   "id": "github",
+   "url": "https://github.com/GithubRealFan/ninja-trader-8/commits/master/",
+   "steps": [
+    {
+     "do": "wait",
+     "ms": 7000
+    },
+    {
+     "do": "record"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "dy": 500
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "dy": 600
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    }
+   ]
   }
  ]
 }

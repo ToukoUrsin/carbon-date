@@ -1,5 +1,5 @@
 {
- "total": 102.0,
+ "total": 104.0,
  "music": "audio/music.wav",
  "out": "out/carbon-date-film.mp4",
  "segments": [
@@ -29,15 +29,9 @@
    "dur": 4
   },
   {
-   "src": "capture/out/home.mp4",
-   "from": 1.2,
-   "dur": 4,
-   "crop": [
-    360,
-    90,
-    1000,
-    562
-   ]
+   "src": "scenes/v2/l1.mp4",
+   "from": 0,
+   "dur": 7
   },
   {
    "src": "scenes/v2/c1.mp4",
@@ -60,30 +54,29 @@
    "dur": 5
   },
   {
-   "src": "capture/out/portfolio.mp4",
-   "from": 3.4,
-   "dur": 3,
-   "crop": [
-    360,
-    150,
-    1200,
-    675
-   ]
+   "src": "scenes/v2/l2.mp4",
+   "from": 0,
+   "dur": 4
   },
   {
    "src": "scenes/v2/e1.mp4",
+   "from": 0,
+   "dur": 4
+  },
+  {
+   "src": "scenes/v2/l0.mp4",
    "from": 0,
    "dur": 5
   },
   {
    "src": "scenes/v2/e2.mp4",
    "from": 0,
-   "dur": 8
+   "dur": 6
   },
   {
    "src": "scenes/v2/e3.mp4",
    "from": 0,
-   "dur": 5
+   "dur": 4
   },
   {
    "src": "scenes/v2/f1.mp4",
@@ -101,20 +94,14 @@
    "dur": 5
   },
   {
-   "src": "capture/out/candidate.mp4",
-   "from": 1.0,
-   "dur": 5,
-   "crop": [
-    360,
-    60,
-    1200,
-    675
-   ]
+   "src": "scenes/v2/l3.mp4",
+   "from": 0,
+   "dur": 5
   },
   {
    "src": "scenes/v2/h1.mp4",
    "from": 0,
-   "dur": 7
+   "dur": 5
   }
  ],
  "vo": [
@@ -136,31 +123,31 @@
   },
   {
    "file": "audio/vo-v5.wav",
-   "at": 34.0
+   "at": 32.0
   },
   {
    "file": "audio/vo-v6.wav",
-   "at": 44.4
+   "at": 46.5
   },
   {
    "file": "audio/vo-v7.wav",
-   "at": 52.4
+   "at": 55.5
   },
   {
    "file": "audio/vo-v8.wav",
-   "at": 69.4
+   "at": 74.4
   },
   {
    "file": "audio/vo-v9a.wav",
-   "at": 84.6
-  },
-  {
-   "file": "audio/vo-v9b.wav",
    "at": 89.4
   },
   {
+   "file": "audio/vo-v9b.wav",
+   "at": 94.4
+  },
+  {
    "file": "audio/vo-v10.wav",
-   "at": 95.4
+   "at": 99.6
   }
  ],
  "overlays": [
@@ -246,25 +233,16 @@
    "lines": [
     "This portfolio says 2019."
    ],
-   "from": 34.35,
-   "to": 36.88
+   "from": 32.35,
+   "to": 34.88
   },
   {
    "kind": "caption",
    "lines": [
     "Its packages say December 2026."
    ],
-   "from": 36.88,
-   "to": 40.23
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "48 commits, recorded before their",
-    "contents existed."
-   ],
-   "from": 44.77,
-   "to": 49.1
+   "from": 34.88,
+   "to": 38.23
   },
   {
    "kind": "caption",
@@ -272,8 +250,8 @@
     "A real account, named in a threat",
     "report on North Korean"
    ],
-   "from": 52.77,
-   "to": 56.44
+   "from": 55.88,
+   "to": 59.54
   },
   {
    "kind": "caption",
@@ -281,59 +259,24 @@
     "IT workers: 976 commits dated 2017",
     "to 2023,"
    ],
-   "from": 56.44,
-   "to": 62.84
+   "from": 59.54,
+   "to": 65.94
   },
   {
    "kind": "caption",
    "lines": [
     "all recorded in 15 minutes."
    ],
-   "from": 62.84,
-   "to": 65.58
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "On 58 real repositories labelled",
-    "by someone else,"
-   ],
-   "from": 69.75,
-   "to": 73.49
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "it flagged none of 43 honest",
-    "developers."
-   ],
-   "from": 73.49,
-   "to": 76.95
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "On 30 careful fakes, an AI reading",
-    "the log caught 4."
-   ],
-   "from": 76.95,
-   "to": 81.54
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "Carbon Date caught 30."
-   ],
-   "from": 81.54,
-   "to": 83.7
+   "from": 65.94,
+   "to": 68.67
   },
   {
    "kind": "caption",
    "lines": [
     "An honest history does not move."
    ],
-   "from": 84.95,
-   "to": 87.57
+   "from": 89.75,
+   "to": 92.38
   },
   {
    "kind": "caption",
@@ -341,16 +284,16 @@
     "And the candidate sees exactly",
     "what you see."
    ],
-   "from": 89.73,
-   "to": 92.7
+   "from": 94.73,
+   "to": 97.7
   },
   {
    "kind": "caption",
    "lines": [
     "Carbon Date."
    ],
-   "from": 95.75,
-   "to": 97.15
+   "from": 99.95,
+   "to": 101.35
   },
   {
    "kind": "source",
@@ -363,18 +306,18 @@
   {
    "kind": "source",
    "lines": [
-    "Source: The Raven File, 28 Aug 2025"
+    "Source: The Raven File, 28 Aug 2025; github.com"
    ],
-   "from": 52.6,
-   "to": 69.8
+   "from": 55.5,
+   "to": 70.0
   },
   {
    "kind": "source",
    "lines": [
     "Test sets: testset3/ and testset4/ in the repository"
    ],
-   "from": 70.4,
-   "to": 84.0
+   "from": 74.0,
+   "to": 89.0
   }
  ]
 }
