@@ -18,7 +18,7 @@ export default function Home() {
     e.preventDefault()
     const r = parseRepo(v)
     if (r.user) { go('/u/' + r.user); return }
-    if (!r.repo) { setErr(r.error || 'Paste a public GitHub repository, like github.com/owner/name.'); return }
+    if (!r.repo) { setErr(r.error || 'Paste a GitHub account or a public repository, like github.com/owner/name.'); return }
     go('/r/' + r.repo)
   }
   const bad = feat?.commits.filter(c => c.k === 'impossible') || []

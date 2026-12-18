@@ -57,6 +57,7 @@ export default function Profile({ user }: { user: string }) {
       <h1 className="verdict">{err ? 'We could not check this account.' : !rows ? 'Finding their repositories…' : rows.every(r => r.state === 'done' || r.state === 'error')
         ? (flagged.length ? `${flagged.length} of ${done.length} repositories have dates worth asking about.` : `All ${done.length} repositories have possible dates.`)
         : `Checking ${rows.length} of their own repositories…`}</h1>
+      {!err && rows && rows.every(r => r.state === 'done' || r.state === 'error') && done.length > 0 && <p className="tally">{(['red', 'amber', 'green', 'grey'] as const).map(l => [l, done.filter(r => r.report?.summary.level === l).length] as const).filter(([, c]) => c > 0).map(([l, c]) => `${c} ${({ red: 'proven recorded later', amber: 'with a question', green: 'consistent', grey: 'with nothing to date' } as any)[l]}`).join(' · ')}</p>}
       {err ? <p className="lede">{err}</p> : <p className="lede">Their {rows ? rows.length : ''} largest repositories of their own (forks skipped), each checked the same way as a single repository. Open one to see its receipts.</p>}
       {rows && <div className="tbl-wrap"><table className="receipts profile">
         <thead><tr><th>Repository</th><th>Result</th><th>Commits checked</th></tr></thead>

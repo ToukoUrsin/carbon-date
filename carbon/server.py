@@ -66,7 +66,7 @@ def run(job):
         if os.path.exists(cp) and not expired(cp):
             old = regrade(json.load(open(cp)))
             if old.get('head') == head:
-                job.update(state='done', report=old); return
+                job.update(state='done', report=old, progress='done'); return
         try:
             meta = json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/%s/%s' % (owner, name), headers={'User-Agent': 'carbon-date'}), timeout=10))
             job['repo_created'] = meta.get('created_at')
@@ -93,11 +93,13 @@ def run(job):
             raise ValueError('This repository is too large for the demo (over 60,000 files). Carbon Date is made for the candidate\'s own repositories; try one of those.')
         prog('dating the commits')
         rep = analyze.analyze(d, MAX_COMMITS, progress=prog, ref='HEAD', budget=int(os.environ.get('CARBON_BUDGET', '90')), max_blobs=int(os.environ.get('CARBON_MAX_BLOBS', '160')))
+        if rep['summary']['commits'] >= MAX_COMMITS:
+            rep['summary']['partial'] = True; rep['summary']['capped'] = MAX_COMMITS
         out = compact(owner, name, head, rep)
         out['repo_created'] = job.get('repo_created')
         json.dump(out, open(cp, 'w'))
         print('job %s/%s done %.1fs level=%s' % (owner, name, time.time() - t0, out['summary']['level']), flush=True)
-        job.update(state='done', report=out)
+        job.update(state='done', report=out, progress='done')
     except subprocess.TimeoutExpired:
         job.update(state='error', error='Copying this repository from GitHub took too long. Try again in a minute.')
     except ValueError as e:
@@ -155,6 +157,8 @@ def regrade(rep):
     """Reports stored before the three-commit rule: apply the current grading (see analyze.RED_MIN)."""
     s = rep.get('summary', {})
     if s.get('level') == 'red' and s.get('impossible', 0) < analyze.RED_MIN: s['level'] = 'amber'
+    if s.get('commits', 0) >= rep.get('max_commits', 10 ** 9) and not s.get('capped'):
+        s['partial'] = True; s['capped'] = rep['max_commits']
     if 'pre_1980' not in s:
         early = [c['a'] for c in rep.get('commits', []) if c.get('a') is not None and c['a'] < 315532800]
         s['pre_1980'] = {'commits': len(early), 'earliest': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(min(early)))} if early else None
@@ -164,7 +168,11 @@ def regrade(rep):
 def stored(owner, name):
     for base in (SEED, CACHE):
         p = os.path.join(base, key(owner, name) + '.json')
-        if os.path.exists(p) and not (base == CACHE and expired(p)): return regrade(json.load(open(p)))
+        if os.path.exists(p) and not (base == CACHE and expired(p)):
+            r = regrade(json.load(open(p)))
+            if base == SEED: r['seed'] = True
+            else: r['expires_at'] = int(os.path.getmtime(p) + KEEP_DAYS * 86400)
+            return r
     return None
 
 class H(http.server.BaseHTTPRequestHandler):
@@ -179,6 +187,7 @@ class H(http.server.BaseHTTPRequestHandler):
         self.send_header('Content-Type', ctype)
         self.send_header('Content-Length', str(len(body)))
         self.send_header('Cache-Control', cache)
+        if not re.match(r'^/(method)?$|^/assets/', urllib.parse.urlparse(self.path).path): self.send_header('X-Robots-Tag', 'noindex')
         if gz: self.send_header('Content-Encoding', 'gzip')
         self.end_headers()
         self.wfile.write(body)
@@ -190,7 +199,9 @@ class H(http.server.BaseHTTPRequestHandler):
             j = JOBS.get(m.group(1)) or load_job(m.group(1))
             if not j: return self.send(404, {'error': 'unknown job'})
             pos = None
-            if j['state'] == 'queued': pos = sum(1 for x in list(Q.queue) if x is not j) + 1
+            if j['state'] == 'queued':
+                ids = [x['id'] for x in list(Q.queue)]
+                pos = ids.index(j['id']) + 1 if j['id'] in ids else None
             return self.send(200, {k: j.get(k) for k in ('state', 'progress', 'error', 'report', 'repo')} | {'position': pos})
         m = re.match(r'^/api/report/([^/]+)/([^/]+)$', p)
         if m:
@@ -213,8 +224,13 @@ class H(http.server.BaseHTTPRequestHandler):
         except Exception: return self.send(400, {'error': 'Send JSON like {"repo": "owner/name"}.'})
         r = norm(body.get('repo'))
         if isinstance(r, str): return self.send(400, {'error': MSG[r]})
-        if not r: return self.send(400, {'error': 'Paste a GitHub repository, like github.com/owner/name.'})
+        if not r: return self.send(400, {'error': 'Paste a GitHub repository, like github.com/owner/name. (The web page also takes an account.)'})
         owner, name = r
+        old = stored(owner, name)
+        if old and (old.get('seed') or time.time() - old.get('analyzed_at', 0) < 3600):
+            jid = uuid.uuid4().hex   # checked within the hour: the same answer, no new run
+            JOBS[jid] = {'id': jid, 'owner': owner, 'name': name, 'repo': '%s/%s' % (owner, name), 'state': 'done', 'progress': 'done', 'report': old, 't': time.time()}
+            save_job(JOBS[jid]); return self.send(200, {'id': jid})
         for j in JOBS.values():
             if j['owner'].lower() == owner.lower() and j['name'].lower() == name.lower() and j['state'] in ('queued', 'running'):
                 return self.send(200, {'id': j['id']})
@@ -228,7 +244,9 @@ class H(http.server.BaseHTTPRequestHandler):
     def static(self, p):
         p = urllib.parse.unquote(p)
         fp = os.path.normpath(os.path.join(WEB, p.lstrip('/')))
+        code = 200
         if not fp.startswith(os.path.normpath(WEB)) or not os.path.isfile(fp):
+            if not re.match(r'^/(|method/?|r/[^/]+/[^/]+/?|u/[^/]+/?|[^/]+/[^/]+/?|github\.com/.*|https?:/.*|www\.github\.com/.*)$', p): code = 404
             fp = os.path.join(WEB, 'index.html')
             if not os.path.isfile(fp): return self.send(404, 'no app build', 'text/plain')
         ct = mimetypes.guess_type(fp)[0] or 'application/octet-stream'
@@ -236,7 +254,7 @@ class H(http.server.BaseHTTPRequestHandler):
         if fp.endswith('.woff2'): ct = 'font/woff2'
         cache = 'public, max-age=31536000, immutable' if '/assets/' in fp else 'no-cache'
         if ct.startswith('text/') and 'charset' not in ct: ct += '; charset=utf-8'
-        return self.send(200, open(fp, 'rb').read(), ct, cache)
+        return self.send(code, open(fp, 'rb').read(), ct, cache)
 
 class S(socketserver.ThreadingMixIn, http.server.HTTPServer):
     daemon_threads = True; allow_reuse_address = True

@@ -151,3 +151,4 @@ table.receipts{width:100%;border-collapse:collapse;font-size:15px}
 .pill.red{background:#FCE3DE;color:var(--red-ink)} .pill.amber{background:#FBEBD2;color:#8A520C} .pill.green{background:#E3F5E7;color:#1E6B34} .pill.grey{background:#EEF0F3;color:#5E6878}
 .profile td{vertical-align:middle}
 .prose h3{font-size:17px;margin:28px 0 10px;font-weight:650}
+.tally { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.95rem; margin: 0.25rem 0 0.75rem; }

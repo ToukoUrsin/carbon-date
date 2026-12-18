@@ -71,7 +71,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
   return (
     <div className="wrap page">
       {candidate && <div className="cand" role="note"><b>For the candidate.</b> This is exactly what the hiring team sees about this repository. If a finding has an honest cause (a wrong computer clock, a rebuilt history, a repository moved from another host), tell them which commits and why: the commit list below makes that easy.</div>}
-      <p className="crumb"><a className="mono" href={rep.url} rel="noopener">{rep.repo}</a>{rep.label && <span className="tag">{rep.label}</span>}<span className="muted"> · checked {day(rep.analyzed_at)} at commit <span className="mono">{rep.head.slice(0, 7)}</span></span></p>
+      <p className="crumb"><a className="mono" href={rep.url} rel="noopener">{rep.repo}</a>{rep.label && <span className="tag">{rep.label}</span>}<span className="muted"> · checked {day(rep.analyzed_at)} at commit <span className="mono">{rep.head.slice(0, 7)}</span>{rep.expires_at ? <> · this report is deleted on {day(rep.expires_at)}</> : null}</span></p>
       {rep.note && <p className="note-line">{rep.note}</p>}
       <div className={'verdict-row lvl-' + s.level}>
         <div>
@@ -98,6 +98,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
           {(s.level === 'red' || fewBad) && <li>Two honest causes exist: a computer with a wrong clock, or a history the owner rewrote later (squashed or reordered) while keeping the old dates. In our tests that happened to 2 of 30 real projects, with one and two such commits; every faked history had three or more. Ask which it was.</li>}
           {s.level === 'amber' && !fewBad && <li>Moving a repository from another host, squashing or rebuilding your own history, or restoring old code from a backup also records many dated commits at once. Ask which it was.</li>}
           {s.rebased_notes > 0 && <li><b>{plural(s.rebased_notes, 'commit has', 'commits have')} an old author date but a later commit date that fits the contents.</b> That is what rebasing or cherry-picking does, so {s.rebased_notes === 1 ? 'it is' : 'they are'} not counted.</li>}
+          {s.capped && <li><b>Only the newest {n(s.capped)} commits were checked.</b> Older commits in this history were not, so a finding there would not show here.</li>}
           {s.commits - s.datable > 0 && <li><b>{n(s.commits - s.datable)} of {n(s.commits)} commits contain no package lock files or tool versions</b>, so package publish dates cannot date them. That is common and says nothing bad about the author.</li>}
           {(s.level === 'green' || s.level === 'grey') && <li>Carbon Date checks whether dates are possible. It does not check whether the person in your interview wrote this code.</li>}
         </ul>

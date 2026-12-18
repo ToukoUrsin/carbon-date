@@ -14,7 +14,7 @@ Two kinds of evidence, each with its source, never a verdict about a person:
 
 ## Measured error rates
 
-Three labelled test sets were written by separate agents from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: first run with the method frozen in the commit before, re-run once after fixing a bug that skipped files (same numbers). [testset4/](testset4/) (careful backdated portfolios) came last. After it, one rule changed: red needs three impossible commits (two honest projects there had one and two). All four sets were regraded with that rule; only those two changed, from red to amber.
+Three labelled test sets were written by separate AI agents (not the one that built the method; no human labelled them) from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: first run with the method frozen in the commit before, then re-run after each later change to the method (a fix for skipped files, the second round of rules, the three-commit grading). It gave 13 of 15 caught and 0 of 43 flagged every time (carbon/eval/holdout3.json, final-s3.json, v8-s3.json, v9-s3.json). [testset4/](testset4/) (careful backdated portfolios) came last. After it, one rule changed: red needs three impossible commits (two honest projects there had one and two). All four sets were regraded with that rule; only those two changed, from red to amber.
 
 {{EVAL_TABLE}}
 
@@ -22,15 +22,11 @@ Reproduce the held-out numbers: `cd carbon && python3 eval/run_eval.py ../testse
 
 What failed first: on the first test set the first version wrongly flagged 5 of 61 honest histories. The causes were PyPI files re-uploaded years after release, Node.js 0.x releases missing from the release index, the Go source tree naming its next version months early, and maintainers rebasing old commits with their original dates kept. Each fix is in the code with a comment; the held-out set was run only after that.
 
-## In the wild
-
-{{WILD}}
-
 ## Privacy and consent
 
 - Reads public repositories and public package registries only. No camera, voice, ID, IP address or biometric data.
 - Stores the report (commit hashes, dates, package names) for 30 days so the same link shows the same result, then deletes it; nothing about the person. The demo examples stay.
-- The candidate gets the same report through a link ("Ask the candidate"), so they can answer the hiring team about any commit before anyone decides anything. The tool never says "fake" or "fraud".
+- The candidate gets the same report through a link ("Ask the candidate"), so they see exactly what the hiring team sees and can explain it to them before anyone decides anything (the explanation happens between them, not inside the tool). The tool never says "fake" or "fraud".
 
 ## For a five-person hiring team
 
