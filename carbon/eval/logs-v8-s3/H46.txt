@@ -1,0 +1,300 @@
+049ae8e3 | author 2026-10-29T10:38:12-04:00 | commit 2026-10-29T10:38:12-04:00 | Merge branch 'main' of https://github.com/jaraco/tidelift
+da8b5c68 | author 2026-10-29T10:14:16-04:00 | commit 2026-10-29T10:14:16-04:00 | Direct users to file directly to GitHub security advisories.
+5d7ecb2c | author 2026-10-29T09:26:03+00:00 | commit 2026-10-29T09:26:03+00:00 | Bump mypy to 2.4 (#5365)
+5a902d3e | author 2026-10-27T16:52:17+00:00 | commit 2026-10-27T16:52:17+00:00 | Revert "Install maturin and Rust toolchain on Cygwin"
+b66bb6f0 | author 2026-10-22T15:57:43+01:00 | commit 2026-10-22T19:20:22+01:00 | Install maturin and Rust toolchain on Cygwin
+0d286d11 | author 2026-10-22T13:01:10+01:00 | commit 2026-10-22T19:18:18+01:00 | Skip mypy tests on Cygwin
+51928acf | author 2026-10-20T11:53:51+01:00 | commit 2026-10-22T14:42:43+01:00 | Bump mypy to 2.4
+52fb1ffd | author 2026-10-20T15:21:56-07:00 | commit 2026-10-20T15:21:56-07:00 | Merge pull request #5364 from pypa/distutils-6af719e20
+f18f77cf | author 2026-10-20T14:50:04-07:00 | commit 2026-10-20T14:50:04-07:00 | Merge pull request #3050 from abravalheri/improve-coverage-config
+05893edc | author 2026-10-20T14:41:27-07:00 | commit 2026-10-20T14:41:27-07:00 | Merge branch 'main' into improve-coverage-config
+87420bc4 | author 2026-10-19T13:45:12-07:00 | commit 2026-10-20T14:40:49-07:00 | Merge branch 'main' into improve-coverage-config
+adf26695 | author 2026-10-20T14:37:29-07:00 | commit 2026-10-20T14:37:29-07:00 | Add news fragment.
+8a7fca5e | author 2026-10-20T14:35:27-07:00 | commit 2026-10-20T14:35:27-07:00 | Merge branch 'main' of https://github.com/pypa/distutils into distutils-6af719e20
+6af719e2 | author 2026-10-20T14:33:01-07:00 | commit 2026-10-20T14:33:01-07:00 | Merge pull request pypa/distutils#436 from pypa/bugfix/export-symbols-idempotent
+91d8cdc9 | author 2026-10-20T14:30:59-07:00 | commit 2026-10-20T14:30:59-07:00 | Address review feedback.
+ad86f98c | author 2026-10-20T12:43:30-07:00 | commit 2026-10-20T13:04:19-07:00 | Restore get_export_symbols idempotency.
+a89bdb14 | author 2026-10-20T12:32:18-07:00 | commit 2026-10-20T13:04:18-07:00 | Add xfail regression test for get_export_symbols idempotency.
+21e2baac | author 2026-10-20T12:00:59-07:00 | commit 2026-10-20T12:00:59-07:00 | Merge https://github.com/pypa/distutils into distutils-a9a5338d8
+3895f982 | author 2026-10-20T11:25:53-07:00 | commit 2026-10-20T11:25:53-07:00 | Bump version: 84.2.0 → 84.2.1
+7c5cb7a1 | author 2026-10-20T14:25:00-04:00 | commit 2026-10-20T14:25:00-04:00 | Merge pull request #5362 from jameshilliard/fix/abi3t-target-config
+00595bf7 | author 2026-10-19T14:50:28-06:00 | commit 2026-10-20T11:52:06-06:00 | Use sysconfig data for wheel tags and stable-ABI validation
+a9a5338d | author 2026-10-20T13:27:05-04:00 | commit 2026-10-20T13:27:05-04:00 | Merge pull request pypa/distutils#395 from encukou/noexport
+93fd2cd0 | author 2026-10-20T10:25:07-07:00 | commit 2026-10-20T10:25:07-07:00 | Make implied_symbols a generator.
+3e82e04a | author 2026-10-20T10:22:06-07:00 | commit 2026-10-20T10:22:06-07:00 | Extract implied symbol generation into compat.py314.
+873b29c0 | author 2026-10-20T13:08:09-04:00 | commit 2026-10-20T13:08:09-04:00 | Merge pull request #5363 from ngoldbaum/fix-3.14t
+d8bc01b2 | author 2026-10-20T12:17:12-04:00 | commit 2026-10-20T12:17:12-04:00 | Merge pull request #5330 from Topgearfanboy/main
+e27271e1 | author 2026-10-19T16:35:14-07:00 | commit 2026-10-19T16:35:14-07:00 | Apply review comments from @jameshillard
+aa98f859 | author 2026-10-19T15:19:49-07:00 | commit 2026-10-19T15:19:49-07:00 | add newsfragment
+3301fa65 | author 2026-10-19T15:14:40-07:00 | commit 2026-10-19T15:14:40-07:00 | Avoid .abi3t extension suffixes on Python 3.13t and 3.14t
+301e27a4 | author 2026-10-19T13:17:19-07:00 | commit 2026-10-19T13:19:02-07:00 | Bump version: 84.1.0 → 84.2.0
+39a7c2ec | author 2026-10-19T16:07:44-04:00 | commit 2026-10-19T16:07:44-04:00 | Merge pull request #5193 from ngoldbaum/abi3.abi3t
+7b5dea7c | author 2026-10-19T13:00:02-07:00 | commit 2026-10-19T13:00:02-07:00 | Merge branch 'main' into abi3.abi3t
+b3985b6d | author 2026-10-19T15:57:08-04:00 | commit 2026-10-19T15:57:08-04:00 | Merge pull request #5352 from jameshilliard/fix/abi3-target-platform
+0c3f3c44 | author 2026-10-19T15:50:00-04:00 | commit 2026-10-19T15:50:00-04:00 | Merge pull request #5361 from pypa/feature/vendor-packaging-26.3
+77b7ace0 | author 2026-10-19T12:41:01-07:00 | commit 2026-10-19T12:41:01-07:00 | Bump version: 84.0.0 → 84.1.0
+97b75e6e | author 2026-10-16T11:06:36-06:00 | commit 2026-10-19T13:23:15-06:00 | Use target sysconfig for platform-qualified stable-ABI suffixes
+4b029398 | author 2026-10-19T11:49:23-07:00 | commit 2026-10-19T11:49:23-07:00 | Add news fragment.
+56bc40e3 | author 2026-10-19T11:46:31-07:00 | commit 2026-10-19T11:47:17-07:00 | Update vendored packaging version to 26.3
+e66004c6 | author 2026-10-19T14:31:55-04:00 | commit 2026-10-19T14:31:55-04:00 | Merge pull request #5329 from pypa/fix/wheel-namespace-path-escape
+54b5dcad | author 2026-10-19T11:16:13-07:00 | commit 2026-10-19T11:16:14-07:00 | Cover the containment check with a symlink escape test
+6d07b8d1 | author 2026-09-10T16:20:26-04:00 | commit 2026-10-19T11:16:14-07:00 | Validate namespace package names during legacy wheel installation
+8419f006 | author 2026-10-19T13:29:42-04:00 | commit 2026-10-19T13:29:42-04:00 | Merge pull request #5356 from pypa/skeleton-ruff-0.16
+6dadc86a | author 2026-10-17T10:13:41-04:00 | commit 2026-10-19T10:20:38-07:00 | Remove DTZ011 suppressions that Ruff 0.17 reports as unused.
+a0f02bd0 | author 2026-10-17T12:15:46-04:00 | commit 2026-10-17T12:15:51-04:00 | Merge https://github.com/jaraco/skeleton
+c44e4ad8 | author 2026-10-17T11:11:49-04:00 | commit 2026-10-17T11:11:49-04:00 | Install libxml2/libxslt headers for PyPy jobs too.
+715ec38b | author 2026-10-17T10:13:20-04:00 | commit 2026-10-17T10:13:31-04:00 | Merge https://github.com/jaraco/skeleton
+9695460e | author 2026-10-02T10:01:51-04:00 | commit 2026-10-02T10:01:51-04:00 | Pass secrets through to the reusable test-suite workflow. (jaraco/skeleton#219)
+9e081297 | author 2026-10-01T16:43:13-04:00 | commit 2026-10-01T16:43:13-04:00 | Ignore PLC0414 (useless-import-alias). (jaraco/skeleton#216)
+f1020d43 | author 2026-09-11T09:40:45-04:00 | commit 2026-09-11T09:40:45-04:00 | Fix broken link to Python Eggs documentation
+4e612f9e | author 2026-09-08T11:03:04-04:00 | commit 2026-09-08T11:16:07-04:00 | Ignore PyPy's deprecated check_home warning in tests
+2707b4e4 | author 2026-09-08T10:58:20-04:00 | commit 2026-09-08T10:58:20-04:00 | Merge pull request #5325 from pypa/fix/archive-util-backslash-traversal
+2289f49e | author 2026-09-07T18:55:35-04:00 | commit 2026-09-07T18:55:35-04:00 | Classify the raising behavior as a feature, not a removal
+bebbe6b8 | author 2026-09-07T18:49:28-04:00 | commit 2026-09-07T18:49:28-04:00 | Raise UnsafeMember instead of silently skipping unsafe members
+3e735d55 | author 2026-09-07T10:13:55-04:00 | commit 2026-09-07T10:13:55-04:00 | Avoid an unreachable branch in the containment check
+72974110 | author 2026-09-07T09:45:21-04:00 | commit 2026-09-07T09:45:21-04:00 | Reject archive members that escape the extraction directory
+2c43cdf7 | author 2026-08-28T10:57:31-04:00 | commit 2026-08-28T10:57:31-04:00 | Ignore B008 (function-call-in-default-argument). (jaraco/skeleton#215)
+8aa3460f | author 2026-08-16T15:21:29-04:00 | commit 2026-08-16T15:21:29-04:00 | Ignore N999 (invalid-module-name) (jaraco/skeleton#212)
+e935e3e6 | author 2026-08-13T10:33:21-06:00 | commit 2026-08-13T10:33:21-06:00 | Fix ruff
+220cd1ce | author 2026-08-13T10:21:59-06:00 | commit 2026-08-13T10:25:19-06:00 | Merge branch 'main' into abi3.abi3t
+c5eb83be | author 2026-08-10T14:28:13+02:00 | commit 2026-08-10T14:28:13+02:00 | Merge branch 'main' into noexport
+7d531288 | author 2026-08-09T09:06:57-04:00 | commit 2026-08-09T09:06:57-04:00 | Merge pull request #5283 from TheGreatApollyon/fix/typo
+72e919a8 | author 2026-08-08T14:04:59-04:00 | commit 2026-08-08T14:04:59-04:00 | Merge pull request #5293 from pypa/bugfix/integration-pip-flit-backend
+1b297011 | author 2026-08-08T13:57:37-04:00 | commit 2026-08-08T13:57:37-04:00 | Select the top-level pyproject.toml when reading build requirements
+bb1b3818 | author 2026-08-06T20:33:34-04:00 | commit 2026-08-06T20:33:34-04:00 | Bump version: 83.0.0 → 84.0.0
+ee6fdd71 | author 2026-08-06T17:47:27-04:00 | commit 2026-08-06T17:47:27-04:00 | Sync with distutils @ e8eb87855 (#5292)
+2a4a9e4e | author 2026-08-06T17:19:32-04:00 | commit 2026-08-06T17:19:32-04:00 | Merge remote-tracking branch 'origin/main' into distutils-e8eb87855
+cbd11956 | author 2026-08-06T17:12:39-04:00 | commit 2026-08-06T17:15:29-04:00 | Merge https://github.com/jaraco/skeleton
+bd3594eb | author 2026-08-06T17:10:32-04:00 | commit 2026-08-06T17:10:32-04:00 | Merge pull request #5287 from Avasam/Configuring-lint.flake8-comprehensions.allow-dict-calls-with-keyword-arguments-instead-of-disabling-C408
+f02e90a8 | author 2026-08-06T17:01:01-04:00 | commit 2026-08-06T17:01:01-04:00 | Configure C408 to allow dict(a=1) rather than disabling it
+3ed42426 | author 2026-08-06T16:47:26-04:00 | commit 2026-08-06T16:47:26-04:00 | Address Avasam's review of the delint commit
+c55f52bd | author 2026-08-03T18:10:17-04:00 | commit 2026-08-03T18:10:17-04:00 | Configuring lint.flake8-comprehensions.allow-dict-calls-with-keyword-arguments instead of disabling C408
+e9904b0c | author 2026-08-02T14:53:05-04:00 | commit 2026-08-02T14:53:05-04:00 | Match the distutils sdist base type for the user_options override
+8fc2c849 | author 2026-08-02T11:54:50-04:00 | commit 2026-08-02T13:06:07-04:00 | Merge https://github.com/jaraco/skeleton
+d3c51897 | author 2026-08-01T10:43:09-04:00 | commit 2026-08-02T11:38:28-04:00 | Address Ruff 0.16 findings from the expanded default rule set
+f2c32067 | author 2026-08-01T14:40:39-04:00 | commit 2026-08-02T10:50:56-04:00 | Disable C408 (unnecessary-collection-call)
+cb3f8d25 | author 2026-08-01T14:21:31-04:00 | commit 2026-08-01T14:28:16-04:00 | Remove orphaned script-with-bom.py test fixture
+71934290 | author 2026-07-31T15:36:19-04:00 | commit 2026-07-31T15:36:19-04:00 | Merge https://github.com/pypa/distutils into distutils-e8eb87855
+e8eb8785 | author 2026-07-31T15:11:20-04:00 | commit 2026-07-31T15:11:20-04:00 | Compiler registry via get_compilers; decouple compiler tests from distutils (pypa/distutils#423)
+3a7e1774 | author 2026-07-31T13:24:08-04:00 | commit 2026-07-31T13:24:08-04:00 | Decouple the compilers tests from distutils
+8104cbdf | author 2026-07-31T13:18:58-04:00 | commit 2026-07-31T13:18:58-04:00 | Discover compilers via get_compilers; move show_compilers to distutils
+1395af8b | author 2026-07-31T12:54:33-04:00 | commit 2026-07-31T12:54:33-04:00 | Decouple the compilers from distutils.sysconfig (configure_system) (pypa/distutils#422)
+ef35bcb2 | author 2026-07-31T11:10:43-04:00 | commit 2026-07-31T11:10:43-04:00 | Decouple the compilers from distutils.sysconfig
+b5c8f4d7 | author 2026-07-31T10:31:01-04:00 | commit 2026-07-31T10:31:01-04:00 | Decouple the compilers from distutils version/platform helpers (pypa/distutils#421)
+6449f76a | author 2026-07-31T10:19:57-04:00 | commit 2026-07-31T10:19:57-04:00 | Retire the consolidate_linker_args transition shim (pypa/distutils#246)
+b61ae3ea | author 2026-07-31T10:12:20-04:00 | commit 2026-07-31T10:12:20-04:00 | Address review: de-duplicate helpers; distutils re-exports from compilers
+ac592f61 | author 2026-07-31T09:32:22-04:00 | commit 2026-07-31T09:32:22-04:00 | Vendor platform detection into compilers.platform.detect
+757b88da | author 2026-07-31T09:30:46-04:00 | commit 2026-07-31T09:30:46-04:00 | Vendor macOS compiler support into compilers.platform.macos
+b930a552 | author 2026-07-31T09:25:38-04:00 | commit 2026-07-31T09:25:38-04:00 | Vendor consolidate_linker_args into compilers._util
+0161cff5 | author 2026-07-31T09:25:02-04:00 | commit 2026-07-31T09:25:02-04:00 | Return a packaging.version.Version from CygwinCCompiler.gcc_version
+ff535b2b | author 2026-07-31T09:21:07-04:00 | commit 2026-07-31T09:21:07-04:00 | Give the compilers a native exception hierarchy (compilers.errors) (pypa/distutils#420)
+0f412142 | author 2026-07-31T09:20:36-04:00 | commit 2026-07-31T09:20:36-04:00 | Reclassify the compilers-errors newsfragment as a removal
+a14baa36 | author 2026-07-31T09:14:34-04:00 | commit 2026-07-31T09:14:34-04:00 | Give the compilers a native exception hierarchy
+ef9ddf7f | author 2026-07-31T11:36:25+05:30 | commit 2026-07-31T11:36:25+05:30 | fix: correct typo in changelog
+7f67e1c8 | author 2026-07-29T21:30:29-04:00 | commit 2026-07-29T21:30:29-04:00 | Decouple the C compilers from distutils build/filesystem helpers (pypa/distutils#417)
+aba86b64 | author 2026-07-29T20:40:52-04:00 | commit 2026-07-29T20:40:52-04:00 | Fix ruff and mypy failures surfaced after merging main
+3ba989ad | author 2026-07-27T16:26:28-04:00 | commit 2026-07-27T16:26:28-04:00 | Merge branch 'main' into feature/5267-vendor-build-helpers
+1c66bcd3 | author 2026-07-26T10:46:59-04:00 | commit 2026-07-27T16:01:51-04:00 | 👹 Feed the hobgoblins (delint).
+bf94fabd | author 2026-07-26T10:29:10-04:00 | commit 2026-07-26T10:29:10-04:00 | Address review: import macos module; share error-translation CM
+e0892da8 | author 2026-07-26T10:10:46-04:00 | commit 2026-07-26T10:10:46-04:00 | Add Compiler.call and deprecate Compiler.spawn
+3f09fab3 | author 2026-07-26T10:10:35-04:00 | commit 2026-07-26T10:10:35-04:00 | Reduce distutils.spawn.spawn to a thin subprocess wrapper
+c50466e4 | author 2026-07-26T09:27:06-04:00 | commit 2026-07-26T09:27:06-04:00 | Drop the MSVC spawn monkeypatch-compatibility shim
+56307e1a | author 2026-07-20T08:36:28-04:00 | commit 2026-07-20T08:36:28-04:00 | Adopt the vendored primitives and modernize compiler method bodies
+0b11dfd3 | author 2026-07-20T08:36:28-04:00 | commit 2026-07-20T08:36:28-04:00 | Vendor spawn, mtime, and split_quoted primitives into compilers
+ecda79a8 | author 2026-07-19T11:57:43-04:00 | commit 2026-07-19T11:57:43-04:00 | Use module-level named loggers in the C compiler modules (pypa/distutils#416)
+b3b512d5 | author 2026-07-19T11:56:13-04:00 | commit 2026-07-19T11:56:13-04:00 | Normalize compiler logger names via a compilers.get_logger helper
+ca9993ce | author 2026-07-19T11:51:22-04:00 | commit 2026-07-19T11:51:22-04:00 | Use stable compilers.C.* logger names instead of __name__
+bf2ee279 | author 2026-07-19T11:39:33-04:00 | commit 2026-07-19T11:39:33-04:00 | Use module-level named loggers in the C compiler modules
+88cb39ab | author 2026-07-19T11:36:06-04:00 | commit 2026-07-19T11:36:06-04:00 | Emit -O1 instead of bare -O in the Cygwin and MinGW compilers (pypa/distutils#415)
+db4bef48 | author 2026-07-19T11:32:51-04:00 | commit 2026-07-19T11:32:51-04:00 | Address review: drop redundant comment, move rationale to test docstring
+b66940cf | author 2026-07-19T11:24:53-04:00 | commit 2026-07-19T11:24:53-04:00 | Merge mingw -O fix from #5277 (credit @dchaudhari7177)
+288564e6 | author 2026-07-19T09:28:19+05:30 | commit 2026-07-19T11:22:50-04:00 | Fix mingw bare -O optimization flag under -m32
+fa1cf4ee | author 2026-07-19T11:21:53-04:00 | commit 2026-07-19T11:21:53-04:00 | Emit -O1 instead of bare -O in the Cygwin and MinGW compilers
+d5a4253b | author 2026-07-15T09:01:43+02:00 | commit 2026-07-15T09:01:43+02:00 | Merge branch 'main' into abi3.abi3t
+1f8c1f07 | author 2026-07-14T19:22:15-04:00 | commit 2026-07-14T19:32:01-04:00 | Move continue-on-error into the reusable workflow's run job. (jaraco/skeleton#209)
+f7aefdf1 | author 2026-07-12T15:25:18-04:00 | commit 2026-07-12T15:25:18-04:00 | Instruct agents to fetch and read the skeleton document as a required first step
+384acd94 | author 2026-07-12T13:10:29-04:00 | commit 2026-07-12T13:10:29-04:00 | Use reusable workflow to eliminate setup duplication between test and collateral (jaraco/skeleton#199)
+d9a367c8 | author 2026-07-12T13:04:17-04:00 | commit 2026-07-12T13:04:17-04:00 | Expect modern ruff and simplify configs (jaraco/skeleton#185)
+b5c8ef5a | author 2026-07-12T12:59:45-04:00 | commit 2026-07-12T12:59:45-04:00 | Remove free-threaded 3.13 (3.13t) from CI matrix
+317be02b | author 2026-07-12T18:52:12+02:00 | commit 2026-07-12T12:52:12-04:00 | TOML proper indentation (jaraco/skeleton#202)
+a4f728c8 | author 2026-07-12T12:51:43-04:00 | commit 2026-07-12T12:51:43-04:00 | Bump CI matrix from PyPy 3.10 to PyPy 3.11
+3a4fd917 | author 2026-07-12T10:22:59-04:00 | commit 2026-07-12T10:22:59-04:00 | Suppress os.path.commonprefix DeprecationWarning from pyproject_hooks on Python 3.15.
+d636f5f8 | author 2026-07-10T22:02:10-04:00 | commit 2026-07-10T22:02:10-04:00 | Use float value of ST_MTIME in copy_file function (pypa/distutils#379)
+cf03addc | author 2026-07-10T21:47:52-04:00 | commit 2026-07-10T21:52:20-04:00 | Fix indentation, prune unused stat imports, and add test and news for mtime fix
+96dfa132 | author 2026-07-10T21:10:59-04:00 | commit 2026-07-10T21:10:59-04:00 | Fix documentation grammar, typos, and formatting (pypa/distutils#397)
+ebfb2eb6 | author 2026-07-10T21:09:36-04:00 | commit 2026-07-10T21:09:36-04:00 | Use dataclass to add type annotations to `Extension` so that it can easily be extended in `setuptools`. (pypa/distutils#373)
+2566ee3d | author 2026-07-10T21:03:06-04:00 | commit 2026-07-10T21:03:06-04:00 | Disable mypy color output in type inference check
+d8af4d9e | author 2026-07-10T16:54:01-04:00 | commit 2026-07-10T16:54:01-04:00 | Skip type inference check when mypy is unavailable
+16185d55 | author 2026-07-10T15:17:08-04:00 | commit 2026-07-10T15:17:08-04:00 | Add news fragment
+f5db907e | author 2026-07-10T15:17:08-04:00 | commit 2026-07-10T15:17:08-04:00 | Reword lenient_dataclass docstring in imperative voice
+3288b88f | author 2026-07-10T15:17:07-04:00 | commit 2026-07-10T15:17:07-04:00 | Use an attribute docstring for _safe
+aac8beda | author 2026-07-10T15:10:53-04:00 | commit 2026-07-10T15:10:53-04:00 | Fix lint/type issues surfaced by merging current main
+9d04235f | author 2026-07-10T14:53:22-04:00 | commit 2026-07-10T14:53:22-04:00 | Merge branch 'main' into type-extension
+b8672ad6 | author 2026-07-10T14:40:43-04:00 | commit 2026-07-10T14:40:43-04:00 | Enforce ruff/refurb rules (FURB) (pypa/distutils#403)
+01934af9 | author 2026-07-10T14:33:39-04:00 | commit 2026-07-10T14:33:39-04:00 | Remove Python 3.9 compatibility (pypa/distutils#402)
+02430c54 | author 2026-07-10T14:23:24-04:00 | commit 2026-07-10T14:23:24-04:00 | Address ruff issues (pypa/distutils#371)
+4b078db1 | author 2026-07-10T14:18:37-04:00 | commit 2026-07-10T14:18:37-04:00 | Handle free-threaded builds in build_ext.get_libraries (pypa/distutils#389)
+69a8c937 | author 2026-07-10T13:47:56-04:00 | commit 2026-07-10T13:47:56-04:00 | Remove unused C901 exception, no longer needed.
+a872a06e | author 2026-07-10T13:42:58-04:00 | commit 2026-07-10T13:42:58-04:00 | Simplify pythonlib construction into a single expression.
+2310e5d3 | author 2026-07-10T11:23:21-04:00 | commit 2026-07-10T11:23:21-04:00 | mypy: fix all assignment (pypa/distutils#368)
+b609c5c6 | author 2026-07-10T11:18:04-04:00 | commit 2026-07-10T11:18:04-04:00 | 👹 Feed the hobgoblins (delint).
+4ffd8943 | author 2026-07-10T11:15:07-04:00 | commit 2026-07-10T11:15:07-04:00 | Narrow build_ext.compiler with a concise assert isinstance
+13340941 | author 2026-07-10T11:11:37-04:00 | commit 2026-07-10T11:11:37-04:00 | Fix post-merge non-conflict failure
+3758bf61 | author 2026-07-10T11:03:58-04:00 | commit 2026-07-10T11:03:58-04:00 | More direct link
+948950ee | author 2026-07-10T11:03:05-04:00 | commit 2026-07-10T11:03:05-04:00 | Merge branch 'mypy--fix-all-assignment' of https://github.com/Avasam/distutils into mypy--fix-all-assignment
+af6ff767 | author 2026-07-10T11:01:25-04:00 | commit 2026-07-10T11:01:25-04:00 | Improve non-class buid_ext.compiler error
+b92e674b | author 2026-07-10T11:00:32-04:00 | commit 2026-07-10T11:00:32-04:00 | 👹 Feed the hobgoblins (delint).
+4b89a486 | author 2026-07-10T10:51:27-04:00 | commit 2026-07-10T10:51:27-04:00 | Type build_ext.compiler through its three lifecycle phases
+a769e586 | author 2026-07-10T10:50:22-04:00 | commit 2026-07-10T10:50:22-04:00 | Don't annotate build_ext.force as bool
+aacbb3d0 | author 2026-07-10T10:45:42-04:00 | commit 2026-07-10T10:45:42-04:00 | Use mypy 2's allow_redefinition
+77b9581c | author 2026-07-10T10:41:42-04:00 | commit 2026-07-10T10:41:42-04:00 | Prefer contextlib.suppress for conditional imports
+509f2e67 | author 2026-07-09T20:03:26-04:00 | commit 2026-07-09T20:25:50-04:00 | Fix new assignment issues revealed by https://github.com/pypa/distutils/pull/382/changes/73400e105ff23ffe2972a1335f54fd016ceef3a0
+1766dc5b | author 2026-07-07T17:33:37-04:00 | commit 2026-07-09T19:33:00-04:00 | mypy: fix all assignment
+5d4dcbd8 | author 2026-07-09T17:35:31-04:00 | commit 2026-07-09T17:35:31-04:00 | mypy: fix all misc (pypa/distutils#364)
+1aca3181 | author 2026-07-09T17:22:26-04:00 | commit 2026-07-09T17:22:26-04:00 | Merge remote-tracking branch 'origin/main' into mypy--fix-all-misc
+b0805982 | author 2026-07-09T17:19:04-04:00 | commit 2026-07-09T17:19:04-04:00 | mypy: Fix all union-attr (pypa/distutils#366)
+8f0649c8 | author 2026-07-07T17:29:07-04:00 | commit 2026-07-08T16:51:56-04:00 | mypy: Fix all union-attr
+06c88638 | author 2026-07-08T15:49:14-04:00 | commit 2026-07-08T15:49:14-04:00 | type `Command.force` (pypa/distutils#382)
+c99283ad | author 2026-07-07T17:32:15-04:00 | commit 2026-07-08T15:30:04-04:00 | mypy: fix all misc
+3e65570d | author 2026-07-08T11:40:54-06:00 | commit 2026-07-08T11:40:54-06:00 | Fix diffcov and 3.14t CI
+9f9fcfb4 | author 2026-07-08T10:39:11-06:00 | commit 2026-07-08T10:39:11-06:00 | Update test_limited_api for changes in Python 3.15b1
+73400e10 | author 2026-07-08T12:23:19-04:00 | commit 2026-07-08T12:23:19-04:00 | Also override build_lib, plat_name, and build_temp.
+b90852e6 | author 2025-11-02T14:20:08-05:00 | commit 2026-07-08T12:06:21-04:00 | type Command.force
+76fe6dac | author 2026-07-08T09:52:14-06:00 | commit 2026-07-08T09:52:14-06:00 | fix ruff
+0e730e6d | author 2026-07-08T09:45:59-06:00 | commit 2026-07-08T09:45:59-06:00 | Skip the limited API test on free-threaded builds before 3.15
+4a80c90e | author 2026-07-08T11:40:33-04:00 | commit 2026-07-08T11:40:33-04:00 | mypy: fix all call-overload (pypa/distutils#367)
+f14d695d | author 2026-07-08T11:38:28-04:00 | commit 2026-07-08T11:38:28-04:00 | Merge remote-tracking branch 'origin/main' into pr-367
+60ff3320 | author 2026-07-08T11:37:39-04:00 | commit 2026-07-08T11:38:01-04:00 | 👹 Feed the hobgoblins (delint).
+68dbd206 | author 2026-04-27T15:56:13-06:00 | commit 2026-07-08T09:30:06-06:00 | fix generator exhaustion issue
+85623053 | author 2026-04-22T13:22:28-06:00 | commit 2026-07-08T09:30:06-06:00 | fix sphinx warning
+f00f210e | author 2026-04-22T13:15:53-06:00 | commit 2026-07-08T09:30:06-06:00 | remove packaging pin
+96fd20b6 | author 2026-04-22T13:14:46-06:00 | commit 2026-07-08T09:30:06-06:00 | add newsfragment
+50a0611f | author 2026-04-22T12:59:06-06:00 | commit 2026-07-08T09:30:06-06:00 | refactor to use tags.parse_tags
+0f687760 | author 2026-04-22T12:58:43-06:00 | commit 2026-07-08T09:30:06-06:00 | fix windows tests
+66dcaff0 | author 2026-04-22T09:50:49-06:00 | commit 2026-07-08T09:30:06-06:00 | apply suggestions from Ralf
+d938a9ce | author 2026-04-08T19:20:29+02:00 | commit 2026-07-08T09:30:05-06:00 | fix asserting for abi3.abi3t tag being supported
+9d3f16c0 | author 2026-04-02T16:23:05-06:00 | commit 2026-07-08T09:30:05-06:00 | expand tests and improve coverage
+5110a255 | author 2026-03-16T10:03:13-06:00 | commit 2026-07-08T09:30:05-06:00 | add assertion for pyright
+1c2812ea | author 2026-03-16T09:51:57-06:00 | commit 2026-07-08T09:30:05-06:00 | refactor to satisfy linter
+5e0709f6 | author 2026-03-05T12:15:40-07:00 | commit 2026-07-08T09:30:05-06:00 | support compressed ABI tags
+811ac8fb | author 2026-03-03T11:14:49-07:00 | commit 2026-07-08T09:30:05-06:00 | revert error message change
+a7017277 | author 2026-03-03T11:13:06-07:00 | commit 2026-07-08T09:30:05-06:00 | fix typo
+99ac2fd2 | author 2026-02-24T11:45:14-07:00 | commit 2026-07-08T09:30:05-06:00 | Add initial support for abi3.abi3t tag from PEP 803
+a8670369 | author 2026-07-08T11:29:58-04:00 | commit 2026-07-08T11:29:58-04:00 | Merge remote-tracking branch 'origin/main' into pr-367
+1d201566 | author 2026-07-08T11:27:13-04:00 | commit 2026-07-08T11:27:51-04:00 | Declare compiler_type as annotation-only ClassVar in the base class
+62171912 | author 2026-07-08T10:54:39-04:00 | commit 2026-07-08T10:54:39-04:00 | mypy: Fix all index (pypa/distutils#363)
+9eead7cf | author 2026-07-08T10:53:28-04:00 | commit 2026-07-08T10:53:28-04:00 | Add news fragment for customize_compiler config-var assertion
+ba538b6e | author 2026-07-08T10:35:31-04:00 | commit 2026-07-08T10:45:57-04:00 | Extract _get_str_config_vars helper for string-valued config vars
+94832667 | author 2026-07-07T17:42:49-04:00 | commit 2026-07-07T17:42:49-04:00 | mypy: Fix all index
+519a68f6 | author 2026-07-07T17:27:25-04:00 | commit 2026-07-07T17:27:25-04:00 | mypy: fix all call-overload
+56f0a5b4 | author 2026-07-07T17:00:17-04:00 | commit 2026-07-07T17:00:17-04:00 | mypy: Fix all str-bytes-safe (pypa/distutils#365)
+2186e2cc | author 2026-07-07T16:58:22-04:00 | commit 2026-07-07T16:58:22-04:00 | Merge remote-tracking branch 'origin/main' into mypy--Fix-all-str-bytes-safe
+12a5390a | author 2026-07-07T16:52:45-04:00 | commit 2026-07-07T16:52:45-04:00 | mypy: Remove all-fixed `func-returns-value` and `has-type` from exclusions (pypa/distutils#362)
+76337674 | author 2026-07-07T16:51:52-04:00 | commit 2026-07-07T16:51:52-04:00 | Improve distutils.dist.Distribution from typeshed's setuptools.setup (pypa/distutils#372)
+0e2786bc | author 2026-07-07T16:49:40-04:00 | commit 2026-07-07T16:49:40-04:00 | fix msvc linker bug for huge command line arguments (pypa/distutils#406)
+ecb44138 | author 2026-07-07T16:38:00-04:00 | commit 2026-07-07T16:38:00-04:00 | Let the temporary response file delete itself
+2793aa85 | author 2026-07-07T16:33:54-04:00 | commit 2026-07-07T16:33:54-04:00 | Accept linker command as varargs; show filename in doctest
+f2e5d8f5 | author 2026-07-07T16:28:25-04:00 | commit 2026-07-07T16:28:25-04:00 | Decouple response file from build_temp; use attribute docstring
+fc35425c | author 2026-07-07T16:18:23-04:00 | commit 2026-07-07T16:18:23-04:00 | Encapsulate response-file handling in a documented helper
+8f341ca8 | author 2026-07-07T15:44:47-04:00 | commit 2026-07-07T15:44:47-04:00 | Fixed build_ext assumption that cross-compilation on Windows always uses MSVCCompiler (pypa/distutils#399)
+522a2f3c | author 2026-03-15T09:59:48+01:00 | commit 2026-07-06T20:19:54+02:00 | Apply ruff:refurb rule FURB188
+46ec2bc4 | author 2026-03-15T09:59:20+01:00 | commit 2026-07-06T20:19:54+02:00 | Apply ruff/refurb rule FURB122
+e14e9a61 | author 2026-03-15T09:57:52+01:00 | commit 2026-07-06T20:19:54+02:00 | Apply ruff/pylint rule PLW0120
+504b4a74 | author 2026-03-15T09:57:05+01:00 | commit 2026-07-06T20:19:53+02:00 | Apply ruff/Pylint rule PLC0206
+4bf89584 | author 2026-03-15T09:54:42+01:00 | commit 2026-07-06T20:19:53+02:00 | Apply ruff/flake8-simplify rule SIM905
+9902b531 | author 2026-03-15T09:53:20+01:00 | commit 2026-07-06T20:19:53+02:00 | Apply ruff/flake8-simplify rule SIM113
+0a228367 | author 2026-03-15T09:50:53+01:00 | commit 2026-07-06T20:19:53+02:00 | Apply ruff/flake8-logging rule LOG009
+688589fc | author 2026-03-15T09:50:05+01:00 | commit 2026-07-06T20:19:52+02:00 | Apply ruff/flake8-comprehensions rule C400
+f46b23d9 | author 2025-05-25T11:00:54+02:00 | commit 2026-07-06T20:19:48+02:00 | Use f-strings
+d5d8b63d | author 2026-02-09T23:14:41+01:00 | commit 2026-07-06T20:13:34+02:00 | Fix documentation grammar, typos, and formatting
+6b061e43 | author 2026-03-17T23:01:02+01:00 | commit 2026-07-06T20:13:16+02:00 | Enforce ruff/refurb rules (FURB)
+e28c1375 | author 2026-03-17T22:59:03+01:00 | commit 2026-07-06T20:13:15+02:00 | Apply ruff/refurb rule FURB188
+88e7fd0d | author 2026-03-17T22:58:42+01:00 | commit 2026-07-06T20:13:15+02:00 | Apply ruff/refurb rule FURB171
+f4f7ab63 | author 2026-03-17T22:57:24+01:00 | commit 2026-07-06T20:13:15+02:00 | Apply ruff/refurb rule FURB122
+5d76fd7a | author 2026-05-05T17:22:17+02:00 | commit 2026-07-06T20:08:21+02:00 | Apply ruff/pyupgrade rule UP036
+7109ff74 | author 2026-03-17T22:39:19+01:00 | commit 2026-07-06T20:01:07+02:00 | Update legacy hook
+85fc968c | author 2026-07-05T15:15:30-04:00 | commit 2026-07-05T15:31:55-04:00 | Provide a degenerate Compiler.initialize() so cross-compiling works for non-MSVC compilers
+56d23a35 | author 2026-07-05T11:50:43-04:00 | commit 2026-07-05T11:50:43-04:00 | Honor but deprecate newlines when processing keywords/platforms (pypa/distutils#347)
+578b9fc4 | author 2026-07-05T11:36:38-04:00 | commit 2026-07-05T11:36:38-04:00 | Merge pull request pypa/distutils#409 from pypa/feature/util-anystr-typevar
+495a0d8e | author 2026-07-05T11:33:26-04:00 | commit 2026-07-05T11:33:26-04:00 | Merge remote-tracking branch 'origin/main' into pr-347
+2326db94 | author 2026-07-05T11:21:21-04:00 | commit 2026-07-05T11:21:21-04:00 | Use jaraco.text.SeparatedValues for keyword/platform splitting
+9e21d0f1 | author 2026-07-05T11:05:26-04:00 | commit 2026-07-05T11:05:26-04:00 | Address review: visible warning, drop empty items, reframe as forgiving
+ce29b821 | author 2026-07-05T10:54:55-04:00 | commit 2026-07-05T10:54:55-04:00 | Repair newline-separated keywords/platforms and deprecate the behavior
+94b8e14c | author 2026-07-05T09:45:10-04:00 | commit 2026-07-05T09:45:10-04:00 | Merge pull request pypa/distutils#392 from Avasam/ci_setuptools--Skip-tests-that-distutils-has-no-effect-on
+14cc4452 | author 2026-07-05T09:28:00-04:00 | commit 2026-07-05T09:28:00-04:00 | Use constrained TypeVars in glob and bdist_egg to fix mypy regression.
+65d17a2f | author 2026-07-04T21:06:51-04:00 | commit 2026-07-04T21:06:51-04:00 | Replace deprecated typing.AnyStr with a constrained TypeVar in util.change_root
+bafaf62c | author 2026-07-04T21:04:54-04:00 | commit 2026-07-04T21:04:54-04:00 | Merge pull request #5249 from muhamedfazalps/docs/license-migration-guide
+21dfb864 | author 2026-07-04T21:04:49-04:00 | commit 2026-07-04T21:04:49-04:00 | Revise PEP 639 migration guide for accuracy and fix index.rst regressions.
+72376722 | author 2026-07-04T20:05:24-04:00 | commit 2026-07-04T20:05:24-04:00 | Merge pull request #5232 from sobolevn/remove-AnyStr
+7ba40d56 | author 2026-07-04T20:05:09-04:00 | commit 2026-07-04T20:05:09-04:00 | Restore _distutils/util.py; that change belongs upstream in pypa/distutils.
+cf286313 | author 2026-07-04T19:56:55-04:00 | commit 2026-07-04T19:56:55-04:00 | Merge pull request #5226 from dukartbr/patch-1
+03d9652b | author 2026-07-04T19:56:52-04:00 | commit 2026-07-04T19:56:52-04:00 | Merge pull request #5241 from Himanshuagrawal4/PRO/setuptools-py-limited-api-docs
+1bccdf75 | author 2026-07-04T19:56:50-04:00 | commit 2026-07-04T19:56:50-04:00 | Merge pull request #5229 from SAY-5/docs-clarify-package-discovery
+d9f9ee27 | author 2026-07-04T19:56:47-04:00 | commit 2026-07-04T19:56:47-04:00 | Merge pull request #5246 from itscloud0/fix-5212-exclude-tests-from-wheel
+626d8c83 | author 2026-07-04T15:42:36-04:00 | commit 2026-07-04T15:42:36-04:00 | Merge pull request #5253 from pypa/copilot/fix-flaky-editable-tests
+e8a02b91 | author 2025-05-04T12:14:56-04:00 | commit 2026-07-04T15:09:09-04:00 | mypy: Fix all str-bytes-safe
+0e0a8763 | author 2025-05-04T11:48:10-04:00 | commit 2026-07-04T15:09:09-04:00 | Re-organize mypy errors
+e96399ae | author 2025-05-31T18:02:30-04:00 | commit 2026-07-04T15:09:04-04:00 | Improve distutils.dist.Distribution from typeshed's setuptools.setup
+04db78da | author 2026-02-19T19:23:49-05:00 | commit 2026-07-04T15:08:55-04:00 | Fixed build_ext assumption that cross-compilation on Windows always uses MSVCCompiler
+b9a5ed27 | author 2025-05-04T11:50:00-04:00 | commit 2026-07-04T15:08:42-04:00 | mypy: Fix all func-returns-value
+b4838e45 | author 2025-05-04T11:48:10-04:00 | commit 2026-07-04T15:08:42-04:00 | Re-organize mypy errors
+52b18ca2 | author 2026-07-04T13:21:30-04:00 | commit 2026-07-04T13:21:30-04:00 | Merge pull request #5254 from pypa/bugfix/ci-freethreaded
+4e3aa5fa | author 2026-07-04T13:15:36-04:00 | commit 2026-07-04T13:15:36-04:00 | Disentangle Windows and Freethreading concerns in a generator.
+c7a659bf | author 2026-07-04T17:02:59+00:00 | commit 2026-07-04T13:07:16-04:00 | Skip abi3extension example on free-threaded Python
+c1057d4a | author 2025-12-20T12:09:26-05:00 | commit 2026-07-04T12:46:43-04:00 | ci_setuptools: Skip tests that distutils has no effect on
+45c53bae | author 2026-07-04T12:40:00-04:00 | commit 2026-07-04T12:40:00-04:00 | 👹 Feed the hobgoblins (delint).
+3d861083 | author 2026-07-04T16:21:14+00:00 | commit 2026-07-04T16:21:14+00:00 | Remove redundant inline comment; docstring covers the context
+c0454617 | author 2026-07-04T16:11:18+00:00 | commit 2026-07-04T16:11:18+00:00 | Fix flaky editable tests: bump mtime after source writes to avoid stale pyc
+c095eec7 | author 2026-07-04T16:05:08+00:00 | commit 2026-07-04T16:05:08+00:00 | Initial plan
+58d58ef9 | author 2026-07-04T11:34:36-04:00 | commit 2026-07-04T11:34:36-04:00 | Merge pull request #5252 from pypa/copilot/fix-github-actions-job-test-3-13t
+f2971b66 | author 2026-07-04T15:33:56+00:00 | commit 2026-07-04T15:33:56+00:00 | Remove stale re-enable hint from 3.13t comment
+07c5f19f | author 2026-07-04T15:32:35+00:00 | commit 2026-07-04T15:32:35+00:00 | Disable 3.13t CI job: cffi doesn't support free-threaded CPython 3.13
+0582d60c | author 2026-07-04T15:31:18+00:00 | commit 2026-07-04T15:31:18+00:00 | Initial plan
+558de0ee | author 2026-07-04T11:25:57-04:00 | commit 2026-07-04T11:25:57-04:00 | Merge https://github.com/jaraco/skeleton
+6519f728 | author 2026-07-04T11:10:10-04:00 | commit 2026-07-04T11:10:10-04:00 | Bump version: 82.0.1 → 83.0.0
+d1151b12 | author 2026-07-04T11:09:34-04:00 | commit 2026-07-04T11:09:34-04:00 | Merge pull request #5250 from pypa/feature/distutils-d7633fbed
+a2df31e6 | author 2026-07-04T11:06:12-04:00 | commit 2026-07-04T11:06:12-04:00 | Capture removal of dry_run parameter in changelog.
+00144dc3 | author 2026-07-04T10:33:27-04:00 | commit 2026-07-04T10:33:27-04:00 | Moved newsfragment to the release where it occurred.
+12dc775f | author 2026-07-04T10:29:34-04:00 | commit 2026-07-04T10:29:34-04:00 | Remove news fragments; merged downstream.
+a4a5a2b1 | author 2026-07-04T10:13:44-04:00 | commit 2026-07-04T10:22:59-04:00 | Add news fragment.
+77470c23 | author 2026-07-04T10:12:59-04:00 | commit 2026-07-04T10:22:55-04:00 | Merge https://github.com/pypa/distutils into feature/distutils-d7633fbed
+a9ac9441 | author 2026-07-04T15:23:54+05:30 | commit 2026-07-04T15:23:54+05:30 | docs: add PEP 639 license migration guide
+3c438974 | author 2026-07-03T17:24:25-04:00 | commit 2026-07-03T17:24:25-04:00 | Merge pull request #5247 from pypa/copilot/fix-pypy-version-issue
+bb6ea66b | author 2026-07-03T21:14:34+00:00 | commit 2026-07-03T21:14:34+00:00 | Bump PyPy from 3.10 to 3.11 in CI workflow
+a2bc3aca | author 2026-07-03T17:04:00-04:00 | commit 2026-07-03T17:04:00-04:00 | Fix broken intersphinx reference to build's installation docs
+2d6a739c | author 2026-07-03T15:35:27-04:00 | commit 2026-07-03T15:38:15-04:00 | Use stacked parametrize decorators instead of itertools.product
+917c2db7 | author 2026-07-03T15:19:28-04:00 | commit 2026-07-03T15:19:28-04:00 | Materialize product() passed to parametrize (pytest 9.1 compat) (#5244)
+81d90b95 | author 2026-07-02T08:32:29+03:00 | commit 2026-07-02T08:32:29+03:00 | Exclude setuptools tests from wheel
+ee528716 | author 2026-06-28T16:17:21-04:00 | commit 2026-06-28T16:17:21-04:00 | Restore compose(list, product) with linked type: ignores
+c5f158ac | author 2026-06-28T15:54:55-04:00 | commit 2026-06-28T15:54:55-04:00 | Make greedy_product a typed function
+a6bbbb9a | author 2026-06-28T15:41:18-04:00 | commit 2026-06-28T15:41:18-04:00 | Encapsulate eager product as greedy_product helper
+cad2e714 | author 2026-06-27T17:19:44-04:00 | commit 2026-06-28T15:24:11-04:00 | Materialize product() for parametrize
+d7633fbe | author 2026-06-27T19:32:43-04:00 | commit 2026-06-27T19:32:43-04:00 | Merge pull request pypa/distutils#398 from lazka/fix-ci-somewhat
+0b49b65c | author 2026-06-27T19:27:29-04:00 | commit 2026-06-27T19:27:29-04:00 | Try disabling mypy on cygwin.
+6870a759 | author 2026-04-17T22:22:11+02:00 | commit 2026-06-27T17:42:53-04:00 | tests: fix test_get_host_platform with Python 3.15+
+9930df5f | author 2026-04-17T22:17:26+02:00 | commit 2026-06-27T17:42:53-04:00 | CI: work around git permission warnings with cygwin
+5f96a645 | author 2026-04-17T22:09:04+02:00 | commit 2026-06-27T17:42:53-04:00 | CI: use Python 3.12 for Cygwin
+1233b530 | author 2026-02-10T19:30:43+01:00 | commit 2026-06-27T17:42:52-04:00 | tests: skip test_get_host_platform with mingw Python
+9a58c2a3 | author 2026-06-27T17:31:11-04:00 | commit 2026-06-27T17:31:11-04:00 | 👹 Feed the hobgoblins (delint).
+98b66edb | author 2026-06-27T17:29:51-04:00 | commit 2026-06-27T17:29:51-04:00 | Merge pull request pypa/distutils#383 from Avasam/Fix-regex-tests-on-Python-3.14
+c9d27a9c | author 2026-06-27T17:23:59-04:00 | commit 2026-06-27T17:23:59-04:00 | Simpler escaping
+725b3e7f | author 2026-06-27T17:11:47-04:00 | commit 2026-06-27T17:11:47-04:00 | Merge commit from fork
+dd9f436a | author 2026-06-27T10:46:34-04:00 | commit 2026-06-27T10:46:34-04:00 | Normalize Unicode form when matching MANIFEST.in patterns
+ae28dd2e | author 2026-06-12T02:03:50+05:30 | commit 2026-06-12T02:03:50+05:30 | docs: document py-limited-api wheel tagging
+e0eb9ce8 | author 2026-05-21T18:45:17+03:00 | commit 2026-05-21T19:26:05+03:00 | Remove `typing.AnyStr` usage
+dde4ccfc | author 2026-05-20T23:44:29-07:00 | commit 2026-05-20T23:44:29-07:00 | docs: clarify 'directory structure' wording in package discovery
+b8f10303 | author 2026-05-05T19:57:49-04:00 | commit 2026-05-05T19:57:49-04:00 | More aggressively direct Agents not to add generated artifacts.
+342f9e3f | author 2026-05-01T19:58:15-05:00 | commit 2026-05-01T19:58:15-05:00 | Update quickstart.rst
+11eb104f | author 2026-04-29T17:15:12-04:00 | commit 2026-04-29T17:19:43-04:00 | changes per review
+fb8483bd | author 2026-04-27T12:18:58-04:00 | commit 2026-04-27T12:18:58-04:00 | Use Python 3.14 as the latest stable.
+91aed9a9 | author 2026-04-27T12:14:36-04:00 | commit 2026-04-27T12:14:36-04:00 | Add free-threaded Python builds to CI matrix (jaraco/skeleton#198)
+225b2afa | author 2026-04-27T11:58:22-04:00 | commit 2026-04-27T11:58:22-04:00 | Add agent guidance pointing to skeleton documentation.
+28f777d2 | author 2026-02-10T19:14:12+01:00 | commit 2026-04-17T21:51:40+02:00 | CI: update MSYS2 packages before running tests
+06da572c | author 2026-04-13T19:34:50-04:00 | commit 2026-04-13T19:34:50-04:00 | Merge https://github.com/jaraco/skeleton
+84ed5913 | author 2026-04-13T05:04:56-04:00 | commit 2026-04-13T05:04:56-04:00 | Refresh project structure (skeleton) (#5220)
+7e9b5330 | author 2026-04-13T04:44:59-04:00 | commit 2026-04-13T04:54:28-04:00 | Try cygwin on Python 3.12
+54f06a67 | author 2026-04-13T04:48:15-04:00 | commit 2026-04-13T04:50:37-04:00 | Bump python versions in pyright.
+19797238 | author 2026-04-13T04:36:15-04:00 | commit 2026-04-13T04:36:15-04:00 | Add news fragment.
+be983de4 | author 2026-04-13T04:35:41-04:00 | commit 2026-04-13T04:35:41-04:00 | 👹 Feed the hobgoblins (delint).
+4fe925c6 | author 2026-04-13T04:33:48-04:00 | commit 2026-04-13T04:33:48-04:00 | Merge https://github.com/jaraco/skeleton into maint/skeleton
+684a3157 | author 2026-04-13T04:21:33-04:00 | commit 2026-04-13T04:21:33-04:00 | Bump badge for 2026.

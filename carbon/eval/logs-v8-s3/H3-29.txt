@@ -1,0 +1,300 @@
+6acf6f23 | author 2026-12-07T15:37:25+00:00 | commit 2026-12-10T21:50:56+01:00 | portable: build openbsd-compat as a static library
+f8af870c | author 2026-12-06T18:20:20+00:00 | commit 2026-12-07T09:41:51+01:00 | ci: run the regress suite
+5c1873a0 | author 2026-12-06T15:38:43+00:00 | commit 2026-12-07T09:41:51+01:00 | portable: add a "make regress" target
+687bab69 | author 2026-12-06T15:34:54+00:00 | commit 2026-12-07T09:41:51+01:00 | import initial smtpd regress suite
+2983e6cf | author 2026-12-06T20:58:56+00:00 | commit 2026-12-07T08:16:40+00:00 | remove IMSG_RES_QUERY; dead code
+dd0a72f2 | author 2026-12-06T15:20:45+00:00 | commit 2026-12-06T15:20:45+00:00 | remove prototypes with no matching function and externs with no var partly checked by millert@
+a9539919 | author 2026-12-06T15:19:07+00:00 | commit 2026-12-06T15:19:07+00:00 | ctime(3) and ctime_r(3) can fail when timestamps are way off. Add missing error checks to all calls under libexec/
+fa10b364 | author 2026-12-06T15:18:40+00:00 | commit 2026-12-06T15:18:40+00:00 | Deprecate tls_peer_cert_chain_pem
+ecbfab67 | author 2026-12-06T15:17:05+00:00 | commit 2026-12-06T15:17:05+00:00 | Provide both the peer's unverified bundle, and the verified chain.
+e2b2d82b | author 2026-12-06T15:05:49+00:00 | commit 2026-12-06T15:05:49+00:00 | libtls: insert empty line after #include <tls.h>
+7483204a | author 2026-12-06T15:05:07+00:00 | commit 2026-12-06T15:05:07+00:00 | libtls: fix includes for tls_util.c
+2d49e568 | author 2026-12-06T15:04:54+00:00 | commit 2026-12-06T15:04:54+00:00 | libtls: fix includes for tls_signer.c
+19e0c38d | author 2026-12-06T15:04:28+00:00 | commit 2026-12-06T15:04:28+00:00 | libtls: fix includes for tls_server.c
+badce043 | author 2026-12-06T15:04:00+00:00 | commit 2026-12-06T15:04:00+00:00 | libtls: fix includes for tls_peer.c
+6022ceae | author 2026-12-06T15:03:46+00:00 | commit 2026-12-06T15:03:46+00:00 | libtls: fix includes for tls_keypair.c
+3c45f101 | author 2026-12-06T15:03:28+00:00 | commit 2026-12-06T15:03:28+00:00 | libtls: fix includes in tls_conninfo.c
+f137982d | author 2026-12-06T15:03:05+00:00 | commit 2026-12-06T15:03:05+00:00 | libtls: fix includes in tls_config.c
+cbe9d469 | author 2026-12-06T15:02:25+00:00 | commit 2026-12-06T15:02:25+00:00 | libtls: fix includes in tls_client.c
+06e9b9e2 | author 2026-12-06T15:02:08+00:00 | commit 2026-12-06T15:02:08+00:00 | libtls: fix includes in tls_bio_cb.c
+2a081e4d | author 2026-12-06T15:01:34+00:00 | commit 2026-12-06T15:01:34+00:00 | libtls: fix includes in tls.c
+1dffd16e | author 2026-12-06T15:00:59+00:00 | commit 2026-12-06T15:00:59+00:00 | libtls: fix OCSP responder authorization bypass
+af97cac7 | author 2026-12-06T15:00:04+00:00 | commit 2026-12-06T15:00:04+00:00 | Keep our own copy of the certificates sent by the peer.
+7e855c2d | author 2026-12-06T14:58:38+00:00 | commit 2026-12-06T14:58:38+00:00 | tls_verify: add empty line I forgot to add before commit
+3e8c410a | author 2026-12-06T14:58:02+00:00 | commit 2026-12-06T14:58:02+00:00 | tls_verify: do not assume ASN1_STRINGs are strings
+620f20ac | author 2026-12-06T14:55:52+00:00 | commit 2026-12-06T14:55:52+00:00 | plug leak in res_query()
+7417ada4 | author 2026-12-06T14:55:16+00:00 | commit 2026-12-06T14:55:16+00:00 | portable: drop HOST_NAME_MAX compat
+3f28bdff | author 2026-12-06T14:54:01+00:00 | commit 2026-12-06T14:54:01+00:00 | two more s/HOST_NAME_MAX/_POSIX_& that i've forgot in previous commit
+4e5fdee3 | author 2026-12-06T14:52:51+00:00 | commit 2026-12-06T14:52:51+00:00 | mark m_error() as __dead
+4375212d | author 2026-11-22T20:31:31+00:00 | commit 2026-11-22T20:31:31+00:00 | Remove OpenBSD RCS Id in the middle of an libc asr file. OK florian@
+ad7c1c91 | author 2026-11-22T20:30:54+00:00 | commit 2026-11-22T20:30:54+00:00 | off-by-one in unpack_dname can smash 1 extra byte. from Acts1631 ok otto florian millert
+3dec00e2 | author 2026-11-22T20:30:23+00:00 | commit 2026-11-22T20:30:23+00:00 | when getnetby*(3) family were refactored by schwarze in 2018 as a wrapper on gethostby*(3), the ip address in the structure was mistakenly considered a pointer to an ip address, and a dereference was attempted.  The long survival of this bug tells us that getnetby*(3) is used extremely rarely.  In fact it was noticed by afresh1@ on a strict-alignment architecture which inspected a HOST with an odd ip address (byte order can also matter) ok millert
+b2b625d1 | author 2026-11-22T20:29:13+00:00 | commit 2026-11-22T20:29:13+00:00 | DNS names are not proper C strings, they can contain NUL octets.
+6aa9d53d | author 2026-11-22T20:27:32+00:00 | commit 2026-11-22T20:27:32+00:00 | Use decimal encoding for special characters in DNS labels.
+e7d5dc2f | author 2026-11-22T20:26:36+00:00 | commit 2026-11-22T20:26:36+00:00 | Revert rev 1.68 as it breaks resolution of literal IP addresses
+d0331ace | author 2026-11-22T19:51:29+00:00 | commit 2026-11-22T19:51:29+00:00 | Return statically built addresses when hostname == NULL  It always returns IPv4 and IPv6 addresses when hostname == NULL; previously, it returned only the address of the selected address family defined by "family" in resolv.conf.
+42a97f9e | author 2026-11-22T19:46:19+00:00 | commit 2026-11-22T19:46:19+00:00 | Make getaddrinfo(3) check hnok_lenient() earlier.
+17d99cb2 | author 2026-11-22T19:44:00+00:00 | commit 2026-11-22T19:44:00+00:00 | Do not silently truncate result of dname_expand.
+3b493b87 | author 2026-11-22T19:40:49+00:00 | commit 2026-11-22T19:40:49+00:00 | Reset ar_datalen and ar_data after free(3) like everywhere else.
+04283e74 | author 2026-11-22T19:34:50+00:00 | commit 2026-11-22T19:34:50+00:00 | _asr_make_fqdn() indicates error by returning 0; from Andrew Griffiths
+8db29ab9 | author 2026-11-22T19:34:22+00:00 | commit 2026-11-22T19:34:22+00:00 | ttl is u_int32_t; from Andrew Griffiths
+269bb48e | author 2026-11-22T19:20:02+00:00 | commit 2026-11-22T19:20:02+00:00 | Avoid a bunch of useless checks, free(NULL) is valid.
+28626754 | author 2026-11-22T19:18:46+00:00 | commit 2026-11-22T19:18:46+00:00 | Check for IPv6 scope truncation in getnameinfo(3); from Andrew Griffiths
+7f41193b | author 2026-11-22T19:18:14+00:00 | commit 2026-11-22T19:18:14+00:00 | Nothing to do if we get a zero length buffer; from Andrew Griffiths
+50b41a84 | author 2026-11-22T19:17:37+00:00 | commit 2026-11-22T19:17:37+00:00 | Check for errors returned by _asr_unpack_{header,query,rr}
+4f188dc2 | author 2026-11-22T19:16:07+00:00 | commit 2026-11-22T19:16:07+00:00 | Reject empty CNAMEs in gethostbyname(3) / getaddrinfo(3).
+766966d2 | author 2026-11-22T19:15:30+00:00 | commit 2026-11-22T19:15:30+00:00 | Skip aliases that are not valid hostnames in gethostbyname(3).
+85aa052b | author 2026-11-22T19:14:06+00:00 | commit 2026-11-22T19:14:06+00:00 | Ensure asr's sockets are close-on-exec to avoid a potential leak into children.
+9bc20ad1 | author 2026-11-22T19:12:45+00:00 | commit 2026-11-22T19:12:45+00:00 | Avoid recursive cleanup in getrrsetbyname()
+6af5876b | author 2026-11-22T19:11:40+00:00 | commit 2026-11-22T19:11:40+00:00 | Use __pledge_open(2) for files that libc urgently needs even in lower promise levels.  You must be running a kernel at least 4 days old. Soon, another commit will happen that breaks compatibility even further, and you'll need new static binaries and new libc.so, along with a new kernel.  This removes an old pledge design decision which is weak. Long discussions with david leadbeater and beck
+0bb81cd4 | author 2026-11-22T19:10:45+00:00 | commit 2026-11-22T19:10:45+00:00 | portable: add __pledge_open compat
+0bfbbd53 | author 2026-11-22T19:09:18+00:00 | commit 2026-11-22T19:09:18+00:00 | Do not limit numeric host address conversion by family in resolv.conf
+234c951d | author 2026-11-22T19:08:09+00:00 | commit 2026-11-22T19:08:09+00:00 | Periodic re-check of /etc/resolv.conf was done with stat(), then open(), then parse.  This is not a TOCTOU because there is no data dependency problem. However, this is intricately tied into an undocumented secret contract between libc and kernel for pledge("dns"), where a pledge_namei() callback checks which path & system call is doing the operation.  I had to add a SYS_stat check rather than relying on just the SYS_open check. I prefer to be reduce the sneakiness. In a year after statically-linked binaries have been replaced everywhere, I can tighten the pledge_namei() check by removing the SYS_stat check. ok dlg guenther florian
+362575b1 | author 2026-11-22T19:03:42+00:00 | commit 2026-11-22T19:03:42+00:00 | Make sure ai_canonname is set when AI_CANONNAME was requested.
+1df67945 | author 2026-11-22T18:55:31+00:00 | commit 2026-11-22T18:55:31+00:00 | avoid memcpy(malloc(0), ..., 0), which is not portable. ok florian@
+d1b34f4e | author 2026-11-22T19:34:50+01:00 | commit 2026-11-22T19:34:50+01:00 | portable: sync asr.h
+97326395 | author 2026-11-22T19:11:57+01:00 | commit 2026-11-22T19:17:44+01:00 | portable: sync RCS ID with upstream; forgotten previously
+0f31238e | author 2026-11-22T18:11:14+00:00 | commit 2026-11-22T19:17:44+01:00 | Add missing OpenBSD RCS Ids in smtpd and fix their spacing. OK op@
+2ff25761 | author 2026-11-22T18:10:06+00:00 | commit 2026-11-22T19:17:44+01:00 | simplify m_error; all caller are passing a fixed string
+659c96d3 | author 2026-11-22T18:09:48+00:00 | commit 2026-11-22T19:17:44+01:00 | fail on usernames that are too long
+1f0beb57 | author 2026-11-22T18:08:22+00:00 | commit 2026-11-22T19:17:44+01:00 | fill socket length
+6363739a | author 2026-11-22T18:07:10+00:00 | commit 2026-11-22T19:17:44+01:00 | portable: check for sockaddr_un.sun_len
+91655917 | author 2026-11-22T18:05:51+00:00 | commit 2026-11-22T19:17:44+01:00 | add addresses to log lines
+a8d18294 | author 2026-11-22T18:05:23+00:00 | commit 2026-11-22T19:17:44+01:00 | off-by-one-in unpack_dname can smash 1 extra byte
+2ccc526a | author 2026-11-22T18:02:03+00:00 | commit 2026-11-22T19:17:44+01:00 | spell HOST_NAME_MAX with some _POSIX_ vibes
+2858a967 | author 2026-11-22T17:59:14+00:00 | commit 2026-11-22T19:17:44+01:00 | simplify casting around lka_addrname usage; suggested by tb@
+70333865 | author 2026-11-22T17:58:50+00:00 | commit 2026-11-22T19:17:44+01:00 | simplify casting around m_get_sockaddr
+01e29a4e | author 2026-11-22T17:58:01+00:00 | commit 2026-11-22T19:17:44+01:00 | bit less sure about all of the SOCK_NONBLOCK, need to re-check
+e330021e | author 2026-11-22T17:57:13+00:00 | commit 2026-11-22T19:17:44+01:00 | use SOCK_NONBLOCK where suitable
+673fd1c7 | author 2026-11-22T17:54:23+00:00 | commit 2026-11-22T19:17:44+01:00 | portable: drop UID_MAX and GID_MAX compat
+d07f320a | author 2026-11-22T17:36:45+00:00 | commit 2026-11-22T19:17:44+01:00 | Stop using non-standard UID_MAX and GID_MAX because a variety of code uses inclusive comparisons such that the UINT_MAX value aliases on top of -1 and causes issues.  First instance of this reported by Acts1631. joint work with millert
+028f5b58 | author 2026-11-03T17:59:30+00:00 | commit 2026-11-03T17:59:30+00:00 | man pages: add missing commas between subordinate and main clauses
+e6ae21f4 | author 2026-11-03T17:55:04+00:00 | commit 2026-11-03T17:55:04+00:00 | Remove support for world-writable mail spools. They won't work any more due to pledge restrictions so just print an error and exit if the spool is world-writable.  OK beck@
+f073a73f | author 2026-09-14T14:26:13+02:00 | commit 2026-09-14T14:26:13+02:00 | add a TLS flag to envelopes
+adb0517f | author 2026-09-14T14:25:11+02:00 | commit 2026-09-14T14:25:11+02:00 | smptd: extend mask-src to suppress session details
+fa6db13c | author 2026-09-14T14:21:57+02:00 | commit 2026-09-14T14:22:52+02:00 | indent
+769f6467 | author 2026-09-13T13:11:52+02:00 | commit 2026-09-13T22:50:49+02:00 | bump version to 7.9.0p0
+ac7fc771 | author 2026-09-13T13:11:41+02:00 | commit 2026-09-13T13:11:41+02:00 | CHANGES for 7.9.0p0
+67e1f573 | author 2026-09-13T13:10:54+02:00 | commit 2026-09-13T13:10:54+02:00 | smtpd: bump version to 7.9
+4441936b | author 2026-09-12T21:46:26+00:00 | commit 2026-09-13T13:08:18+02:00 | portable: libtls: skip unknown curves in the default ECDHE list
+11d789f6 | author 2026-09-12T21:46:09+00:00 | commit 2026-09-13T13:08:18+02:00 | add X25519MLKEM768 to the start of the default ECDHE curves list, allowing libtls clients to connect to servers which don't offer any other curves (this has been seen in the wild with got, reported by stsp).  ok tb@
+ae354c4f | author 2026-09-12T21:32:27+00:00 | commit 2026-09-13T13:08:18+02:00 | Disallow wildcard matching of a TLD specified as a FQDN.
+9ba0a5a7 | author 2026-09-12T21:31:27+00:00 | commit 2026-09-13T13:08:18+02:00 | tls_keypair: add missing <limits.h>
+0876452c | author 2026-09-12T21:30:48+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: consistently handle allocation failures
+fb46b8f9 | author 2026-09-12T21:30:46+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: use TLS_ERROR_OUT_OF_MEMORY after malloc failure
+967b7080 | author 2026-09-12T21:30:43+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: use tls_error_setx() after BIO_new_mem_buf()
+bd9264b9 | author 2026-09-12T21:30:22+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: prefer x version of error setting
+8b148814 | author 2026-09-12T21:29:17+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: add missing length checks before BIO_new_mem_buf()
+df0f61e8 | author 2026-09-12T21:23:40+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: const workarounds for X509_NAME in OCSP for OpenSSL 4
+be74cb42 | author 2026-09-12T21:20:51+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: simple cases of const for X509_NAME *
+d12df0a1 | author 2026-09-12T21:19:30+00:00 | commit 2026-09-13T13:08:18+02:00 | use O_CLOEXEC; ok tb
+0d43a4d1 | author 2026-09-12T21:13:20+00:00 | commit 2026-09-13T13:08:18+02:00 | libtls: abort handshake on no ALPN protcol overlap
+a57a26af | author 2026-09-12T21:11:00+00:00 | commit 2026-09-13T13:08:18+02:00 | Provide tls_peer_cert_common_name()
+389e6fca | author 2026-09-12T21:07:35+00:00 | commit 2026-09-13T13:08:18+02:00 | The subject of a certificate is not optional
+77ba8a10 | author 2026-09-12T17:17:55+02:00 | commit 2026-09-13T13:08:18+02:00 | github: rename fedora-gcc10 to fedora-db
+4a568979 | author 2026-09-12T17:09:25+02:00 | commit 2026-09-13T13:08:18+02:00 | github: bump ubuntu-gcc10 to ubuntu-gcc16
+91c09f35 | author 2026-09-12T14:43:10+00:00 | commit 2026-09-13T13:08:18+02:00 | when expanding variables with the raw modifier, apply a filtering in both environment and mda to restrict the characters that are allowed to pass through.
+bb2bbcc3 | author 2026-09-12T14:38:59+00:00 | commit 2026-09-13T13:08:18+02:00 | execvp(3) against a constant absolute path is not needed, use execv(3) instead.
+b0d1d95e | author 2026-09-12T14:36:55+00:00 | commit 2026-09-13T13:08:18+02:00 | reponse -> response
+83599b51 | author 2026-09-12T14:25:53+00:00 | commit 2026-09-13T13:08:18+02:00 | MAIL.MDA -> MAIL.MBOXFILE
+6e1400ec | author 2026-09-12T14:22:33+00:00 | commit 2026-09-13T13:08:18+02:00 | Switch smtpd over to imsgbuf_get
+b5e1cb45 | author 2026-09-12T14:18:07+00:00 | commit 2026-09-13T13:08:18+02:00 | portable: update bundled imsg
+bc647680 | author 2026-09-12T14:13:24+00:00 | commit 2026-09-13T13:08:18+02:00 | remove unused ca_X509_verify()
+e457e688 | author 2026-09-12T14:11:10+00:00 | commit 2026-09-13T13:08:18+02:00 | free dispatcher in mda_envelope_free() to avoid a leak found by Frank Denis, ok op@
+625053cb | author 2026-09-12T14:07:29+00:00 | commit 2026-09-13T13:08:18+02:00 | unlink the transformed temporary file on every commit failure
+4d4a37e9 | author 2026-09-12T14:05:45+00:00 | commit 2026-09-13T13:08:18+02:00 | reject empty or slash-bearing usernames before building the mbox path
+8da66d98 | author 2026-09-12T14:03:49+00:00 | commit 2026-09-13T13:08:18+02:00 | reject CR and LF in argv-derived fields before starting the SMTP dialogue
+2c3f4620 | author 2026-09-12T14:00:46+00:00 | commit 2026-09-13T13:08:18+02:00 | free the copied envelope on the smarthost lookup failure path
+22420c57 | author 2026-09-12T13:51:49+00:00 | commit 2026-09-13T13:08:18+02:00 | free mda_subaddress in mda_envelope_free()
+ea61fd3e | author 2026-09-12T13:50:05+00:00 | commit 2026-09-13T13:08:18+02:00 | use inflateEnd() to tear down the inflate stream in uncompress_gzip_chunk()
+33a287ce | author 2026-09-12T13:47:24+00:00 | commit 2026-09-13T13:08:18+02:00 | stop parsing DNS answers once unpack_rr() reports failure
+0140b127 | author 2026-09-12T13:33:39+00:00 | commit 2026-09-13T13:08:18+02:00 | clear userinfo before sending over imsg. This is not an issue by itself but it weakens compartmentalization and may assist lateral movement inside the privsep environment after another bug.
+33237e8c | author 2026-09-12T13:29:27+00:00 | commit 2026-09-13T13:08:18+02:00 | Reject oversized sockaddr payloads received over privsep IPC. This is not an issue on its own but may permit lateral movement or memory corruption inside the privsep environment after another bug.
+2553d803 | author 2026-09-12T13:22:11+00:00 | commit 2026-09-13T13:08:18+02:00 | Zero the temporary envelope parsing buffers before use.
+42b8f9d2 | author 2026-09-12T13:19:21+00:00 | commit 2026-09-13T13:08:18+02:00 | Ensure pending asynchronous lookups do not retain dangling smtp_session references after teardown.
+eace56d6 | author 2026-09-12T13:16:29+00:00 | commit 2026-09-13T13:08:18+02:00 | validate encrypted queue buffer sizes before processing auth tag and IV data: current callers already treat malformed input as a decrypt failure but rejecting truncated buffers earlier makes boundary conditions more explicit.
+d60bc131 | author 2026-09-12T13:09:13+00:00 | commit 2026-09-13T13:08:18+02:00 | don't lowercase K_AUTH lookups
+c8785a50 | author 2026-09-12T13:03:00+00:00 | commit 2026-09-13T13:08:18+02:00 | EHLO must reset the transaction
+d6eee24d | author 2026-09-12T12:57:23+00:00 | commit 2026-09-13T13:08:18+02:00 | fix previous bound check in dname_expand()
+fde0a32d | author 2026-09-12T12:55:41+00:00 | commit 2026-09-13T13:08:18+02:00 | smtpd: fix using modifiers with partial expansion in format specifiers
+7ebd4ed3 | author 2026-09-12T12:51:29+00:00 | commit 2026-09-13T13:08:18+02:00 | fix possible out of bound in text_to_netaddr
+381feba0 | author 2026-09-12T12:47:10+00:00 | commit 2026-09-13T13:08:18+02:00 | fix possible out of bound access in dname_expand()
+7959e3cd | author 2026-09-12T12:40:22+00:00 | commit 2026-09-13T13:08:18+02:00 | use memcpy() in xmemdup() instead of memmove()
+e6922125 | author 2026-09-12T12:35:17+00:00 | commit 2026-09-13T13:08:18+02:00 | RFC5321 specifies max-rcpt to be >= 100 as a MUST.
+3d6fc960 | author 2026-09-12T12:20:25+00:00 | commit 2026-09-13T13:08:18+02:00 | replace pledge "tmppath" with unveil "/tmp" "rwc" and "rpath wpath cpath". ok ok
+826fcf41 | author 2026-09-12T12:14:20+00:00 | commit 2026-09-13T13:08:18+02:00 | portable: add unveil(2) compat stub
+bda97f6d | author 2026-09-12T12:11:24+00:00 | commit 2026-09-13T13:08:18+02:00 | These programs are using pledge "tmppath" with "rpath wpath cpath". The "tmppath" is not needed. ok semarie and others
+e4626ea0 | author 2026-09-12T12:03:40+00:00 | commit 2026-09-13T13:08:18+02:00 | Slightly iprove a confusing wording in the parse.y manuals: The things that need quoting are not necessarily "argument names", and not even necessarily "names" at all, so just talk about "arguments".
+b93f5dba | author 2026-09-12T12:01:36+00:00 | commit 2026-09-13T13:08:18+02:00 | Remove "support" for the WIZ command. This used to be a command to execute commands on the smtp server in old sendmail implementations.
+f5e1f7d2 | author 2026-09-12T11:51:54+00:00 | commit 2026-09-13T13:08:18+02:00 | According to RFC5321 section 4.5.3.1.10 the correct return code for too many recipients is 452, not 451.
+3153385b | author 2026-03-26T18:38:28+00:00 | commit 2026-03-26T18:38:28+00:00 | bump version to 7.8.0p1
+9afd18a2 | author 2026-03-26T18:37:50+00:00 | commit 2026-03-26T18:37:50+00:00 | CHANGES for 7.8.0p1
+4dd940fe | author 2026-03-26T18:35:37+00:00 | commit 2026-03-26T18:35:37+00:00 | table_proc: ensure the request does not contain newlines
+c1ab227c | author 2026-03-26T18:35:07+00:00 | commit 2026-03-26T18:35:07+00:00 | reject usernames (or passwords) with line feeds in it
+6b362d30 | author 2025-11-11T01:00:37+01:00 | commit 2025-11-11T01:00:37+01:00 | Merge pull request #1294 from LukeShu/lukeshu/makemap-err
+bf03565b | author 2025-11-11T00:00:07+00:00 | commit 2025-11-11T00:00:07+00:00 | fmt
+d583a449 | author 2025-11-11T00:55:13+01:00 | commit 2025-11-11T00:55:13+01:00 | Merge pull request #1297 from sudomibo/master
+949d3441 | author 2025-11-10T13:30:14+00:00 | commit 2025-11-10T13:30:14+00:00 | OpenSMTPD has been succesfully packaged for Tumbleweed.
+6582e2d4 | author 2025-10-30T18:07:40+00:00 | commit 2025-10-31T08:32:16+00:00 | bump version to 7.8.0p0
+4a44acf1 | author 2025-10-30T18:06:31+00:00 | commit 2025-10-31T08:32:06+00:00 | CHANGES for 7.8.0p0
+2245b971 | author 2025-10-30T17:56:06+00:00 | commit 2025-10-30T17:56:06+00:00 | smtpd: bump version to 7.8
+653abf00 | author 2025-10-30T17:01:56+00:00 | commit 2025-10-30T17:46:52+00:00 | smtpd(8) can die if a malformed imsg is sent on the local socket. CVE-2025-62875
+b724454c | author 2025-10-30T16:50:10+00:00 | commit 2025-10-30T17:46:52+00:00 | typo fix from Christian Schulte, ok schwarze@
+0550ff46 | author 2025-10-30T17:43:50+00:00 | commit 2025-10-30T18:46:08+01:00 | docker: bump to alpine 3.22
+3ce4f9a1 | author 2025-10-30T17:43:41+00:00 | commit 2025-10-30T18:46:08+01:00 | docker: fix copying of libexecs in the official docker image
+cfe816d6 | author 2025-10-29T16:01:17-06:00 | commit 2025-10-29T16:15:10-06:00 | makemap: Print an error instead of exiting silently if not --with-table-db
+fc1c10a5 | author 2025-09-30T22:45:18+02:00 | commit 2025-09-30T22:45:18+02:00 | Remove support for world-writable mail spools. They won't work any more due to pledge restrictions so just print an error and exit if the spool is world-writable.  OK beck@
+6a794ff0 | author 2025-09-30T22:43:21+02:00 | commit 2025-09-30T22:43:21+02:00 | Delete obsolete /* ARGSUSED */ lint comments.
+4d4f5ca3 | author 2025-09-30T22:42:28+02:00 | commit 2025-09-30T22:42:28+02:00 | Change the error reporting pattern throughout the tree when unveil fails to report the path that the failure occured on. Suggested by deraadt@ after some tech discussion.
+91be9774 | author 2025-09-30T22:39:56+02:00 | commit 2025-09-30T22:39:56+02:00 | Remove support for world-writable mail spools. They won't work any more due to pledge restrictions so just print an error and exit if the spool is world-writable.  OK beck@ wq
+446630cd | author 2025-08-02T16:56:25+00:00 | commit 2025-08-02T16:56:25+00:00 | replace _smtpd with the actual name user
+d4aefed7 | author 2025-07-31T08:12:50+00:00 | commit 2025-07-31T08:12:50+00:00 | ensure some strings are actually sent to the parent process
+2bf0c1dc | author 2025-07-30T20:53:29+00:00 | commit 2025-07-30T20:53:29+00:00 | In the manual pages for configuration files based on parse.y, describe the syntax of both defining and using macros, rather than exclusively relying on examples, which some of the pages do not even provide. In those pages containing tables of content, also clarify that the "Macros" section contains *definitions* of variables. Both changes were already committed to vm.conf(5) earlier.
+c7e80c36 | author 2025-07-30T20:52:23+00:00 | commit 2025-07-30T20:52:23+00:00 | smtpd.conf: highlight that the action has to be pre-declared in match
+d6c4c1b1 | author 2025-07-30T20:49:03+00:00 | commit 2025-07-30T20:49:03+00:00 | Document 'smtps verify' in smtpd.conf(5)
+f8b97449 | author 2025-07-30T20:47:40+00:00 | commit 2025-07-30T20:47:40+00:00 | simplify purge_task
+4d397dd2 | author 2025-05-13T17:25:46+00:00 | commit 2025-05-13T17:25:46+00:00 | the regex keyword must be used iff the argument to an option is a regular expression or a list of regular expressions, it requires no special handling; improvements to the wording by jmc@ and op@
+a3879edf | author 2025-05-13T17:25:46+00:00 | commit 2025-05-13T17:25:46+00:00 | make "backup" an option to srs as it only changes the state of the key we are setting, a random string that will be used as secret key for the Sender Rewriting Scheme, from active to backup.
+55c525e7 | author 2025-05-13T17:25:46+00:00 | commit 2025-05-13T17:25:46+00:00 | The IMSG_LKA_OPEN_FORWARD passes directory and user as fixed size strings. Ensure that those strings are '\0' terminated since parent_forward_open() depends on that. OK op@
+5c013c4c | author 2025-02-24T17:41:23-06:00 | commit 2025-05-13T19:14:06+02:00 | fix address family typo in table.c (PF_INET->PF_INET6)
+a4019bd1 | author 2025-05-13T14:54:59+00:00 | commit 2025-05-13T14:54:59+00:00 | fix overly strict AUTH PLAIN pass check
+8c07e2a4 | author 2025-05-13T13:39:25+00:00 | commit 2025-05-13T13:39:25+00:00 | bump version to 7.7.0p0
+bc11d836 | author 2025-05-06T13:45:05+01:00 | commit 2025-05-11T12:15:31+02:00 | Fixed Fedora CI
+c1ada590 | author 2025-05-06T13:19:19+01:00 | commit 2025-05-11T12:15:31+02:00 | Added CI for openSUSE Tumbleweed
+97d7a0bf | author 2025-05-10T09:45:56+00:00 | commit 2025-05-10T09:45:56+00:00 | CHANGES for 7.7.0p0
+5b56d907 | author 2025-05-10T09:42:45+00:00 | commit 2025-05-10T09:42:45+00:00 | bump version
+83661584 | author 2025-05-10T09:41:25+00:00 | commit 2025-05-10T09:41:25+00:00 | portable: comment out stravis due to gcc being smart
+3270e23a | author 2025-05-10T09:39:29+00:00 | commit 2025-05-10T09:39:29+00:00 | update bundled imsg
+301d061b | author 2025-05-10T09:29:58+00:00 | commit 2025-05-10T09:29:58+00:00 | mail.lmtp: return EX_TEMPFAIL only on 4.x.x
+56958740 | author 2025-05-10T09:28:28+00:00 | commit 2025-05-10T09:28:28+00:00 | fix connect filter request in smtpd-filters.7
+232a365a | author 2025-05-10T09:27:51+00:00 | commit 2025-05-10T09:27:51+00:00 | In smtpd enable fdpassing on all imsgbufs apart from the one in mproc.c that was specially handled before. On the control socket fdpassing needs to be enabled when a IMSG_CTL_SMTP_SESSION message is received.
+c6c503e7 | author 2025-05-10T09:25:52+00:00 | commit 2025-05-10T09:25:52+00:00 | Remove the imsgbuf_read_nofd() hack since the imsgbuf API rquires the caller to enable fdpassing.
+a9746f72 | author 2025-05-10T09:24:47+00:00 | commit 2025-05-10T09:24:47+00:00 | Unify error reporting in various control programs.
+06e5e487 | author 2025-05-10T09:23:47+00:00 | commit 2025-05-10T09:23:47+00:00 | bgpd and smtpd include their own imsgbuf_read_nofd() implementation.
+b886f334 | author 2025-05-10T09:21:36+00:00 | commit 2025-05-10T09:21:36+00:00 | Use imsgbuf_queuelen() instead of accessing the w.queue member.
+6c9a17b4 | author 2025-05-10T09:20:35+00:00 | commit 2025-05-10T09:20:35+00:00 | Rename imsg_init, imsg_clear, imsg_read, imsg_write and imsg_flush to imsgbuf_init, imsgbuf_clear, imsgbuf_read, imsgbuf_write and imsgbuf_flush.
+4bf36eb6 | author 2025-05-10T09:16:45+00:00 | commit 2025-05-10T09:16:45+00:00 | Convert imsg_write() callers to the new simplified return logic.
+daff0770 | author 2025-05-10T09:15:30+00:00 | commit 2025-05-10T09:15:30+00:00 | Introduce imsg_write() and use it instead of msgbuf_write().
+100d9848 | author 2025-05-10T09:14:23+00:00 | commit 2025-05-10T09:14:23+00:00 | Use imsg_flush() instead of implementing the same by hand.
+5cbc4353 | author 2025-05-10T09:12:06+00:00 | commit 2025-05-10T09:12:06+00:00 | mark up fix; from jesper wallin
+59723be4 | author 2024-10-20T09:44:54+00:00 | commit 2024-10-20T09:44:54+00:00 | bump version to 7.6.0p1
+d233e8b3 | author 2024-10-20T09:43:47+00:00 | commit 2024-10-20T09:43:47+00:00 | CHANGES for 7.6.0p1
+f79b7fb8 | author 2024-10-18T14:01:31+00:00 | commit 2024-10-18T14:01:31+00:00 | note that "|" and ":include:" are disallowed for root; prompted by mail from illya meyer
+f2a07cad | author 2024-10-18T14:00:52+00:00 | commit 2024-10-18T14:00:52+00:00 | remove note falsely claiming that :include: is disallowed (it is, but only for root, which i'll address in separate commit);
+972bdc28 | author 2024-10-16T13:09:55+02:00 | commit 2024-10-16T19:33:49+02:00 | added missing openbsd-compat/openssl/posix_time.h
+fd036c1c | author 2024-10-13T20:37:36+00:00 | commit 2024-10-13T20:37:36+00:00 | some 7.5 -> 7.6 forgotte in the README.md
+356daee6 | author 2024-10-13T20:33:45+00:00 | commit 2024-10-13T20:33:45+00:00 | bump version to 7.6.0p0
+670a5f95 | author 2024-10-13T20:33:34+00:00 | commit 2024-10-13T20:33:34+00:00 | CHANGES for 7.6.0p0
+ab9046e6 | author 2024-10-12T08:39:41+00:00 | commit 2024-10-12T08:39:41+00:00 | bump version
+708532cc | author 2024-09-22T10:20:57+00:00 | commit 2024-10-12T10:37:45+02:00 | Move compat/libtls inclusion in the Makefile.am
+bd65657e | author 2024-09-22T10:07:33+00:00 | commit 2024-09-22T10:07:33+00:00 | typo
+5303dc0b | author 2024-09-04T07:24:10+00:00 | commit 2024-09-04T07:24:10+00:00 | libtls: fix legacy protocol parsing
+dc301df0 | author 2024-09-04T07:22:13+00:00 | commit 2024-09-04T07:22:13+00:00 | sync includes in tls_signer.c
+ad3844d7 | author 2024-09-04T07:11:42+00:00 | commit 2024-09-04T09:12:30+02:00 | typos; courtesy of codespell(1)
+27ea9b23 | author 2024-09-04T07:11:42+00:00 | commit 2024-09-04T09:12:30+02:00 | fix some typos;  courtesy of codespell;  ok gilles@
+46658f97 | author 2024-09-04T07:11:42+00:00 | commit 2024-09-04T09:12:30+02:00 | typo in comment; Effectivly -> Effectively; ok gilles@
+199e0e52 | author 2024-09-04T07:11:42+00:00 | commit 2024-09-04T09:12:30+02:00 | typo in comment; saveguard -> safeguard; ok gilles@
+c6fc6f63 | author 2024-09-01T13:25:20+00:00 | commit 2024-09-03T08:42:03+02:00 | wrap CTASSERT behind an ifdef; discussed with tb@
+16a07970 | author 2024-09-01T13:18:11+00:00 | commit 2024-09-03T08:42:03+02:00 | OPENSSL_gmtime is in openssl too; guard for it
+fe3e7d2b | author 2024-09-01T09:43:10+00:00 | commit 2024-09-03T08:42:03+02:00 | check for OPENSSL_posix_to_tm
+6371e460 | author 2024-09-01T09:43:10+00:00 | commit 2024-09-03T08:42:03+02:00 | import posix_time from libressl
+659ebefc | author 2024-05-02T11:18:57+00:00 | commit 2024-09-03T08:42:03+02:00 | Remove spaces before tabs
+35085659 | author 2024-05-02T11:18:16+00:00 | commit 2024-09-03T08:42:03+02:00 | Use TLS_ERROR_INVALID_ARGUMENT for "too large" and "too small" errors
+62b1b10e | author 2024-05-02T11:17:21+00:00 | commit 2024-09-03T08:42:03+02:00 | Use TLS_ERROR_OUT_OF_MEMORY error code for calloc errors in libtls
+2e9c7f91 | author 2024-05-02T11:16:31+00:00 | commit 2024-09-03T08:42:03+02:00 | Add TLS_ERROR_INVALID_ARGUMENT error code to libtls
+883dea86 | author 2024-05-02T11:14:09+00:00 | commit 2024-09-03T08:42:03+02:00 | Add TLS_ERROR_INVALID_CONTEXT error code to libtls
+2848d27f | author 2024-05-02T11:12:24+00:00 | commit 2024-09-03T08:42:03+02:00 | Fix previous commit.
+e2ed0d31 | author 2024-05-02T11:11:49+00:00 | commit 2024-09-03T08:42:03+02:00 | Add error code support to libtls
+3f80fa63 | author 2024-05-02T11:08:51+00:00 | commit 2024-09-03T08:42:03+02:00 | Use errno_value instead of num for readability
+ca6ca23c | author 2024-05-02T11:08:12+00:00 | commit 2024-09-03T08:42:03+02:00 | Use errno_value instead of num for readability
+ac7b8cae | author 2024-05-02T10:56:16+00:00 | commit 2024-09-03T08:42:03+02:00 | remove our bundled asn.c file; no longer needed in libtls
+d86b10ea | author 2024-05-02T10:47:51+00:00 | commit 2024-09-03T08:42:03+02:00 | Convert libressl to use the BoringSSL style time conversions
+baef02ad | author 2024-08-12T09:53:20+00:00 | commit 2024-08-12T09:53:20+00:00 | - document "ca" in the action ... relay section from philipp plus openbsd at bureaucracy de
+815690df | author 2024-08-12T09:52:02+00:00 | commit 2024-08-12T09:52:02+00:00 | smtpd: fix indent
+60ddc29b | author 2024-08-12T09:50:28+00:00 | commit 2024-08-12T09:50:28+00:00 | introduce a new K_AUTH service to allow offloading the credentials to a table for non-crypt(3) authentication. tables configured with auth that support K_AUTH are asked to check if a user and passwd are valid rather than asked to provide the password for a user so smtpd does crypt(3) on its side. helps with cases like ldap or custom auth.
+1657aa1f | author 2024-08-12T09:47:27+00:00 | commit 2024-08-12T09:47:27+00:00 | remove prototypes with no matching function
+d9defbc8 | author 2024-08-12T09:46:10+00:00 | commit 2024-08-12T09:46:10+00:00 | actually honour the services supported by the proc tables
+0b1c010b | author 2024-08-12T09:35:39+00:00 | commit 2024-08-12T09:35:39+00:00 | implement the report response for proc-filters too
+d50dec05 | author 2024-06-09T08:33:18+00:00 | commit 2024-06-09T08:33:18+00:00 | add a comment to explain the strnvis mess
+e3feaf24 | author 2024-06-09T07:55:56+00:00 | commit 2024-06-09T07:55:56+00:00 | replace the only EAUTH with EINVAL
+a610053d | author 2024-05-24T13:47:40+00:00 | commit 2024-05-24T13:47:40+00:00 | require an error message on table_proc failure replies
+949d2732 | author 2024-05-24T13:47:08+00:00 | commit 2024-05-24T13:47:08+00:00 | catch EOFs during table_proc handshake
+da1ffc5e | author 2024-05-24T13:46:32+00:00 | commit 2024-05-24T13:46:32+00:00 | align table_proc id printing with the rest of smtpd
+927a2260 | author 2024-05-24T13:46:01+00:00 | commit 2024-05-24T13:46:01+00:00 | improve the documentation for fetch request
+278bc96c | author 2024-05-24T13:45:29+00:00 | commit 2024-05-24T13:45:29+00:00 | oops, fix previous.  wrong patch committed.  was lacking the final \n
+461475ea | author 2024-05-24T13:45:07+00:00 | commit 2024-05-24T13:45:07+00:00 | include the filter protocol version in the handshake
+e2bf0b66 | author 2024-05-24T13:44:32+00:00 | commit 2024-05-24T13:44:32+00:00 | sync smtpd and protocol version in smtpd-filters(7) examples; ok gilles@
+c6d43b18 | author 2024-05-24T13:42:22+00:00 | commit 2024-05-24T13:42:22+00:00 | remove no-op methods from table_getpwnam; ok gilles@
+57440a85 | author 2024-05-24T13:39:40+00:00 | commit 2024-05-24T13:39:40+00:00 | use C99 syntax for filling the table_backend structs; ok gilles@
+6d60d8dc | author 2024-05-24T13:38:12+00:00 | commit 2024-05-24T13:38:12+00:00 | fix some leaks; ok op@
+1e28cf48 | author 2024-05-09T08:17:03+00:00 | commit 2024-05-09T08:17:03+00:00 | remove headers erroneusly commented in previous
+a654b69b | author 2024-05-09T08:14:09+00:00 | commit 2024-05-09T08:14:09+00:00 | install smtpd-tables(7) too
+d667c795 | author 2024-05-09T08:10:46+00:00 | commit 2024-05-09T08:10:46+00:00 | change the smtpd table protocol
+d29e15c2 | author 2024-05-09T07:55:20+00:00 | commit 2024-05-09T07:55:20+00:00 | install smtpd-tables(7)
+9b9a387c | author 2024-05-02T18:19:02+00:00 | commit 2024-05-02T18:19:02+00:00 | unbreak parsing of IPv6 addresses in file-backed table(5)s
+8a48cb71 | author 2024-05-02T10:37:16+00:00 | commit 2024-05-02T10:37:16+00:00 | sync all the RCS IDs; in some cases I forgot to update them.
+1a142724 | author 2024-05-02T10:28:04+00:00 | commit 2024-05-02T10:28:04+00:00 | fix error return in fork_proc_backend(); ok gilles@
+ce2c407e | author 2024-05-02T10:24:44+00:00 | commit 2024-05-02T10:24:44+00:00 | correct indentation; no functional change ok tb@
+1b06c3c3 | author 2024-05-02T10:24:00+00:00 | commit 2024-05-02T10:24:00+00:00 | permament -> permanent
+4b207352 | author 2024-05-02T10:20:18+00:00 | commit 2024-05-02T10:20:18+00:00 | improve the MDA documentation
+b734b44f | author 2024-05-02T10:18:33+00:00 | commit 2024-05-02T10:18:33+00:00 | add some initial documentation regarding MDAs
+d1653097 | author 2024-05-02T10:16:12+00:00 | commit 2024-05-02T10:16:12+00:00 | set ORIGINAL_RECIPIENT in the environment of mda scripts
+d8fc5c5a | author 2024-04-10T08:31:50+00:00 | commit 2024-04-10T08:31:50+00:00 | bump version to 7.5.0p0
+9ba66f9a | author 2024-04-10T08:31:09+00:00 | commit 2024-04-10T08:31:09+00:00 | CHANGES for 7.5.0p0
+29ac7985 | author 2024-04-02T00:58:36+02:00 | commit 2024-04-02T00:58:36+02:00 | Update getdtablecount.c
+c4f7464b | author 2024-03-20T18:04:50+00:00 | commit 2024-03-20T18:04:50+00:00 | fix ORCPT handling
+f9e298ee | author 2024-03-09T17:38:24+00:00 | commit 2024-03-09T17:38:24+00:00 | readd the check for setreuid, lost inbetween 7.3 and 7.4
+34723692 | author 2024-03-08T09:41:54+00:00 | commit 2024-03-08T09:41:54+00:00 | bump version to 7.5.0rc1
+276e0647 | author 2024-03-06T09:54:36+00:00 | commit 2024-03-07T09:03:17+01:00 | add compat glue for EAI_OVERFLOW too
+9763306c | author 2024-03-06T21:17:17+00:00 | commit 2024-03-06T21:17:17+00:00 | include bootstrap too in the distribution tarball
+7dbe7902 | author 2024-03-06T21:16:04+00:00 | commit 2024-03-06T21:16:04+00:00 | readd the default -R handling for NetBSD
+a5ce9fb3 | author 2024-03-06T21:16:04+00:00 | commit 2024-03-06T21:16:04+00:00 | openbsd-compat/setresuid.c: fix error logging
+da635d21 | author 2024-03-03T16:14:50+00:00 | commit 2024-03-03T16:14:50+00:00 | bump version to 7.5.0-portable
+ee885dea | author 2024-02-21T00:24:17+01:00 | commit 2024-02-21T00:24:17+01:00 | Update clang.yml
+00e67eb3 | author 2024-02-20T17:22:31+00:00 | commit 2024-02-20T17:22:31+00:00 | Make sure to return a proper string in ai_canonname.
+8eb09fec | author 2024-02-20T17:20:05+00:00 | commit 2024-02-20T17:20:05+00:00 | no need to be as strict with table formats on various match constraints, this prevents the reuse of T_HASH tables in T_LIST contexts when the key column actually makes sense by itself.
+5270a72a | author 2024-02-11T09:24:31+00:00 | commit 2024-02-11T09:24:31+00:00 | unify smtpd and makemap table parser
+e2703a18 | author 2024-02-07T18:26:18+00:00 | commit 2024-02-07T18:26:18+00:00 | readd knob to prefer ipv6 over ipv4
+d48ebf08 | author 2024-02-04T22:56:16+00:00 | commit 2024-02-04T22:56:16+00:00 | missing "s" after apostrophe;
+c07babcf | author 2024-02-03T15:50:03+00:00 | commit 2024-02-03T15:50:03+00:00 | leave the command for mbox delivery unset
+81e81275 | author 2024-02-03T15:41:04+00:00 | commit 2024-02-03T15:41:04+00:00 | document that when an alternate delivery user is provided in a dispatcher, no .forward file except that of the alternate delivery user is processed.
+24455892 | author 2024-02-03T09:06:39+00:00 | commit 2024-02-03T09:06:39+00:00 | when an alternate delivery user is provided in a dispatcher, do not process any recipient .forward file except that of the alternate delivery user.
+8eb1a272 | author 2024-02-03T09:05:39+00:00 | commit 2024-02-03T09:05:39+00:00 | there's no good reason to allow smtpd to execute custom command set by root in a .forward file so disallow custom commands and file reading, only allow setting forward addresses and users.
+f682a707 | author 2024-02-03T09:01:29+00:00 | commit 2024-02-03T09:01:29+00:00 | Run lmtp deliveries as the recipient user, not SMTPD_USER (_smtpd). This is a backout of revision 1.278.  Delivery via lmtp is not limited to running mail.lmtp, it may also be modified by a user's .forward file (if any).  OK gilles@
+d34d6d10 | author 2024-01-28T17:23:16+00:00 | commit 2024-01-28T17:23:16+00:00 | allow escaping inside quotes
+62b3f8d1 | author 2024-01-20T14:58:24+00:00 | commit 2024-01-20T14:58:24+00:00 | Use imsg_get_fd() to access the fd passed via imsgs.
+ebde50e9 | author 2024-01-07T19:30:06+00:00 | commit 2024-01-07T19:30:06+00:00 | Extend imsg and ibuf API with useful getter methods
+01d90091 | author 2024-01-04T09:37:19+00:00 | commit 2024-01-04T09:37:19+00:00 | fix IPv6 addresses table lookups
+23bb908b | author 2024-01-04T09:30:13+00:00 | commit 2024-01-04T09:30:13+00:00 | set_localaddrs(): don't wrap IPv6s address with braces twice
+e7a525de | author 2024-01-03T08:11:52+00:00 | commit 2024-01-03T08:11:52+00:00 | relax ORCPT syntax validation
+a9ac4a39 | author 2023-12-27T16:05:48+00:00 | commit 2023-12-27T16:05:48+00:00 | sync table(5) with reality
+9a26932e | author 2023-12-23T10:29:20+00:00 | commit 2023-12-23T10:29:20+00:00 | remove trailing whitespaces
+f7d58c4f | author 2023-12-05T13:39:05+00:00 | commit 2023-12-05T13:39:05+00:00 | reject headers that start with a space or tab
+4085b9c6 | author 2023-12-03T11:55:15+00:00 | commit 2023-12-03T11:55:15+00:00 | add the `no-dsn' option to `listen on socket' too
+254a4df7 | author 2023-12-03T11:54:39+00:00 | commit 2023-12-03T11:54:39+00:00 | set the socket family too to mirror the LISTEN case; no-op in practice since AF_UNSPEC is zero.
+8541e64d | author 2023-12-03T11:53:57+00:00 | commit 2023-12-03T11:53:57+00:00 | enable DSN (Delivery Status Notification) for the implicit socket too
+c56784a2 | author 2023-12-01T09:28:16+00:00 | commit 2023-12-01T09:28:16+00:00 | allow tables and filter over multiple lines
+1e611a6b | author 2023-11-23T19:03:22+00:00 | commit 2023-11-23T19:03:22+00:00 | Rename internal function imsg_get_fd() to imsg_dequeue_fd(). OK tb@
+bf9a8f19 | author 2023-11-23T19:02:58+00:00 | commit 2023-11-23T19:02:58+00:00 | The term peerid originated from bgpd. It is time to generalize this and just call it id. This only targets the function arguments but not the struct imsg_hdr field since that is a major API break. OK tb@
+fecdf5cb | author 2023-11-23T19:02:17+00:00 | commit 2023-11-23T19:02:17+00:00 | rename struct imsgbuf *ibuf to *imsgbuf since ibuf is too close to struct ibuf and just causes confusion for little gain.
+a7a448c5 | author 2023-11-23T19:01:54+00:00 | commit 2023-11-23T19:01:54+00:00 | Require callers to use ibuf_fd_get() to extract the passed fd from an ibuf.
+6660f854 | author 2023-11-23T16:23:40+00:00 | commit 2023-11-23T16:23:40+00:00 | Set correct errno field in struct asr_result.
+7e3bc0e4 | author 2023-11-23T16:23:02+00:00 | commit 2023-11-23T16:23:02+00:00 | Do not short-circuit localhost resolution when AI_NUMERICHOST is set.
+819cb6af | author 2023-11-23T16:22:18+00:00 | commit 2023-11-23T16:22:18+00:00 | localhost is either 127.0.0.1 or ::1, nothing else.
+c7d79fb9 | author 2023-11-23T16:20:31+00:00 | commit 2023-11-23T16:20:31+00:00 | Add break to error out on weird characters in gethostbyname().
+8b287fdb | author 2023-11-22T18:53:31+00:00 | commit 2023-11-22T18:53:31+00:00 | typo: mutiple -> multiple
+011b51fd | author 2023-11-22T18:38:00+00:00 | commit 2023-11-22T18:38:00+00:00 | remove our copy of ASN1_time_parse()
+301c5e6f | author 2023-11-22T18:34:26+00:00 | commit 2023-11-22T18:34:26+00:00 | Remove last caller of ASN1_time_parse(3) in libtls
+70d35dcd | author 2023-11-22T18:33:20+00:00 | commit 2023-11-22T18:33:20+00:00 | Remove ASN1_time_parse() dependency in tls_conninfo.c
+6c9d150b | author 2023-11-16T15:43:10+00:00 | commit 2023-11-16T15:43:10+00:00 | typo: withval -> $withval
+99b8eb1f | author 2023-11-16T10:50:20+00:00 | commit 2023-11-16T10:50:20+00:00 | adjust the dependencies; add pkgconf
+be17ce4b | author 2023-11-16T10:50:07+00:00 | commit 2023-11-16T10:50:07+00:00 | libasr is no more
+a31df383 | author 2023-11-16T10:25:37+00:00 | commit 2023-11-16T10:25:37+00:00 | consider an MX of "localhost" as it were a "Null MX"
+19c91a01 | author 2023-11-16T10:23:48+00:00 | commit 2023-11-16T10:23:48+00:00 | RFC 7505 ("Null MX") handling
+dbd574af | author 2023-11-16T10:12:21+00:00 | commit 2023-11-16T10:12:21+00:00 | adjust release date
+d7129c78 | author 2023-11-16T09:58:02+00:00 | commit 2023-11-16T09:58:02+00:00 | bump version to 7.4.0p1
+6edf5ed3 | author 2023-11-16T09:57:41+00:00 | commit 2023-11-16T09:57:41+00:00 | CHANGES for 7.4.0p1
+061d840b | author 2023-11-08T09:52:01+00:00 | commit 2023-11-09T09:58:35+01:00 | fix res_hnok and b64_{pton,ntop} on macos
+f1a0e3fc | author 2023-11-08T09:23:22+00:00 | commit 2023-11-08T09:23:22+00:00 | remove an old, commented out, workaround
+0fc9e71d | author 2023-11-08T09:23:22+00:00 | commit 2023-11-08T09:23:22+00:00 | initialize `format' earlier
+b032c2b0 | author 2023-11-08T09:23:22+00:00 | commit 2023-11-08T09:23:22+00:00 | cast tv_usec to long for *printf

@@ -1,0 +1,300 @@
+329eb17 | author 2023-12-14T13:35:42-07:00 | commit 2023-12-14T13:35:42-07:00 | Merge branch 'stable'
+e8d600a | author 2023-12-14T13:07:37-07:00 | commit 2023-12-14T13:07:37-07:00 | remove slsa provenance (#408)
+2184be6 | author 2023-12-14T13:04:46-07:00 | commit 2023-12-14T13:04:46-07:00 | remove slsa provenance
+2ae581e | author 2023-12-12T13:57:28-07:00 | commit 2023-12-12T13:57:28-07:00 | Merge branch 'stable'
+ad64353 | author 2023-12-12T13:56:54-07:00 | commit 2023-12-12T13:56:54-07:00 | svg logo
+3631cd4 | author 2023-12-11T12:11:12-07:00 | commit 2023-12-11T12:11:12-07:00 | Merge branch 'stable'
+27c657e | author 2023-12-11T12:11:03-07:00 | commit 2023-12-11T12:11:03-07:00 | svg logo (#407)
+b2ecc96 | author 2023-12-11T12:09:16-07:00 | commit 2023-12-11T12:09:16-07:00 | svg logo
+358d8a6 | author 2023-11-27T14:03:54-07:00 | commit 2023-11-27T14:03:54-07:00 | remove previously deprecated code (#406)
+811a21c | author 2023-11-27T13:58:14-07:00 | commit 2023-11-27T14:02:46-07:00 | remove previously deprecated code
+58b6e87 | author 2023-11-27T13:57:10-07:00 | commit 2023-11-27T13:57:10-07:00 | drop end of life python versions (#405)
+5f46791 | author 2023-11-27T13:54:52-07:00 | commit 2023-11-27T13:55:38-07:00 | drop end of life python versions
+e456bba | author 2023-11-27T13:51:11-07:00 | commit 2023-11-27T13:51:55-07:00 | Merge branch 'stable'
+ff43e4e | author 2023-11-27T13:49:23-07:00 | commit 2023-11-27T13:49:23-07:00 | Update project to use uv for dependency management (#404)
+4562956 | author 2023-11-27T13:47:51-07:00 | commit 2023-11-27T13:47:57-07:00 | fix pyright findings
+4e922f2 | author 2023-11-19T21:53:37-04:00 | commit 2023-11-27T13:47:32-07:00 | use uv
+bbcf5c4 | author 2023-07-16T13:45:36-08:00 | commit 2023-07-16T13:45:36-08:00 | use global contributing guide (#401)
+fc50514 | author 2023-07-16T13:43:45-08:00 | commit 2023-07-16T13:43:45-08:00 | use global contributing guide
+b187406 | author 2023-04-25T12:51:27-07:00 | commit 2023-04-25T12:51:27-07:00 | update test workflow trigger
+dee028f | author 2023-04-25T12:51:23-07:00 | commit 2023-04-25T12:51:23-07:00 | Merge branch 'stable'
+b91c1d6 | author 2023-04-25T12:51:05-07:00 | commit 2023-04-25T12:51:05-07:00 | update test workflow trigger
+acf1993 | author 2023-04-25T12:14:01-07:00 | commit 2023-04-25T12:14:01-07:00 | Merge branch 'stable'
+d098357 | author 2023-04-25T12:13:52-07:00 | commit 2023-04-25T12:13:52-07:00 | update dev dependencies
+0ce54bd | author 2023-03-03T09:04:13-07:00 | commit 2023-03-03T09:04:13-07:00 | set up pre-commit lite workflow
+a98708b | author 2023-03-03T08:48:02-07:00 | commit 2023-03-03T08:48:02-07:00 | set up pre-commit lite workflow
+59d7da6 | author 2023-03-03T08:32:26-07:00 | commit 2023-03-03T08:32:26-07:00 | set up pre-commit lite workflow
+eea791a | author 2023-02-22T18:11:04-07:00 | commit 2023-02-22T18:11:04-07:00 | remove pre-commit.ci update
+047e541 | author 2023-02-22T17:37:46-07:00 | commit 2023-02-22T17:37:46-07:00 | Merge branch '2.2.x'
+463da2e | author 2023-02-22T17:36:49-07:00 | commit 2023-02-22T17:37:08-07:00 | update dev dependencies
+9da3787 | author 2023-02-22T17:33:32-07:00 | commit 2023-02-22T17:33:40-07:00 | add gha-update, remove dependabot
+7e7ff99 | author 2023-02-05T08:30:49-07:00 | commit 2023-02-05T08:30:49-07:00 | [pre-commit.ci] pre-commit autoupdate (#396)
+8402a67 | author 2023-02-04T23:09:23+00:00 | commit 2023-02-04T23:09:23+00:00 | [pre-commit.ci] pre-commit autoupdate
+09f0e66 | author 2023-02-02T07:28:42-07:00 | commit 2023-02-02T07:28:42-07:00 | Bump the github-actions group with 3 updates (#395)
+e92a5c6 | author 2023-01-31T14:54:12+00:00 | commit 2023-01-31T14:54:12+00:00 | Bump the github-actions group with 3 updates
+001e593 | author 2023-01-01T04:16:56-07:00 | commit 2023-01-01T04:16:56-07:00 | [pre-commit.ci] pre-commit autoupdate (#393)
+0f27383 | author 2023-01-01T00:15:34+00:00 | commit 2023-01-01T00:15:34+00:00 | [pre-commit.ci] pre-commit autoupdate
+6e5607b | author 2022-12-31T16:13:36-07:00 | commit 2022-12-31T16:13:36-07:00 | Bump the python-requirements group in /requirements with 4 updates (#391)
+7998098 | author 2022-12-31T12:55:55-07:00 | commit 2022-12-31T12:55:55-07:00 | Bump the github-actions group with 2 updates (#392)
+d6d4951 | author 2022-12-31T14:42:56+00:00 | commit 2022-12-31T14:42:56+00:00 | Bump the github-actions group with 2 updates
+95adf0b | author 2022-12-31T14:22:53+00:00 | commit 2022-12-31T14:22:53+00:00 | Bump the python-requirements group in /requirements with 4 updates
+d4e27cb | author 2022-12-03T15:25:39-07:00 | commit 2022-12-03T15:25:39-07:00 | [pre-commit.ci] pre-commit autoupdate (#390)
+f8a4ef6 | author 2022-12-03T22:10:49+00:00 | commit 2022-12-03T22:10:49+00:00 | [pre-commit.ci] pre-commit autoupdate
+497c678 | author 2022-12-01T07:19:45-07:00 | commit 2022-12-01T07:19:45-07:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group (#388)
+5fd32a4 | author 2022-12-01T14:15:33+00:00 | commit 2022-12-01T14:15:33+00:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group
+5cd3f41 | author 2022-12-01T07:14:26-07:00 | commit 2022-12-01T07:14:26-07:00 | Bump the python-requirements group in /requirements with 4 updates (#387)
+3150ce1 | author 2022-12-01T14:11:10+00:00 | commit 2022-12-01T14:11:10+00:00 | Bump the python-requirements group in /requirements with 4 updates
+044559b | author 2022-11-10T10:35:18-07:00 | commit 2022-11-10T10:35:18-07:00 | Merge branch '2.2.x'
+88a044e | author 2022-11-10T10:35:05-07:00 | commit 2022-11-10T10:35:05-07:00 | test with python 3.13 (#385)
+d98a80f | author 2022-11-10T10:27:03-07:00 | commit 2022-11-10T10:27:03-07:00 | test with python 3.13
+a16913c | author 2022-11-05T15:29:04-07:00 | commit 2022-11-05T15:29:04-07:00 | [pre-commit.ci] pre-commit autoupdate (#384)
+911c1d8 | author 2022-11-05T22:05:42+00:00 | commit 2022-11-05T22:05:42+00:00 | [pre-commit.ci] pre-commit autoupdate
+93dd074 | author 2022-10-31T07:55:11-07:00 | commit 2022-10-31T07:55:11-07:00 | Bump the github-actions group with 2 updates (#383)
+faadbc5 | author 2022-10-31T14:52:24+00:00 | commit 2022-10-31T14:52:24+00:00 | Bump the github-actions group with 2 updates
+f4bec0e | author 2022-10-31T07:51:06-07:00 | commit 2022-10-31T07:51:06-07:00 | Bump the python-requirements group in /requirements with 5 updates (#382)
+b3ced1b | author 2022-10-31T14:46:53+00:00 | commit 2022-10-31T14:46:53+00:00 | Bump the python-requirements group in /requirements with 5 updates
+d07ca42 | author 2022-10-23T16:44:09-07:00 | commit 2022-10-23T16:44:09-07:00 | Bump the python-requirements group in /requirements with 4 updates (#381)
+580df37 | author 2022-10-23T16:43:55-07:00 | commit 2022-10-23T16:43:55-07:00 | Bump the github-actions group with 4 updates (#380)
+6c36dfd | author 2022-10-23T23:35:13+00:00 | commit 2022-10-23T23:35:13+00:00 | Bump the python-requirements group in /requirements with 4 updates
+5c93a77 | author 2022-10-23T23:33:08+00:00 | commit 2022-10-23T23:33:08+00:00 | Bump the github-actions group with 4 updates
+69a6356 | author 2022-10-23T16:32:24-07:00 | commit 2022-10-23T16:32:24-07:00 | unignore upload/download-artifact
+696e62e | author 2022-10-16T14:34:36-07:00 | commit 2022-10-16T14:34:36-07:00 | Merge remote-tracking branch 'origin/2.1.x'
+f476c99 | author 2022-10-16T14:30:35-07:00 | commit 2022-10-16T14:30:35-07:00 | release 2.2.0 (#379)
+008b3d0 | author 2022-10-16T14:19:20-07:00 | commit 2022-10-16T14:19:20-07:00 | release version 2.2.0
+1b56cba | author 2022-10-16T13:09:22-07:00 | commit 2022-10-16T13:09:22-07:00 | support FIPS builds without SHA-1 (#378)
+51d0d38 | author 2022-10-16T13:05:56-07:00 | commit 2022-10-16T13:05:56-07:00 | access sha1 lazily
+f5072ed | author 2022-10-16T10:00:26-07:00 | commit 2022-10-16T10:00:26-07:00 | change entry for generic serializer
+73b368e | author 2022-10-16T09:48:22-07:00 | commit 2022-10-16T09:48:22-07:00 | Generic serializer (#377)
+80949c0 | author 2022-10-14T09:38:57+02:00 | commit 2022-10-16T09:43:15-07:00 | Improve generic typing further
+457f504 | author 2022-10-13T14:17:52-07:00 | commit 2022-10-13T14:21:29-07:00 | improve generic typing
+4bce987 | author 2022-10-13T13:55:28-07:00 | commit 2022-10-13T13:55:28-07:00 | type `Serializer` as generic (#374)
+80ec776 | author 2022-10-13T12:41:02-07:00 | commit 2022-10-13T13:28:31-07:00 | type Serializer as generic
+3f72e09 | author 2022-10-13T11:55:04-07:00 | commit 2022-10-13T11:55:04-07:00 | improve typing (#373)
+9895c02 | author 2022-10-13T11:53:08-07:00 | commit 2022-10-13T11:53:08-07:00 | improve typing
+a7acb14 | author 2022-10-13T10:55:22-07:00 | commit 2022-10-13T10:55:22-07:00 | fix pr link
+c248978 | author 2022-10-13T10:54:20-07:00 | commit 2022-10-13T10:54:20-07:00 | drop support for Python 3.7 (#372)
+284650d | author 2022-10-13T10:49:06-07:00 | commit 2022-10-13T10:49:06-07:00 | drop support for Python 3.7
+4fe1456 | author 2022-10-13T10:42:24-07:00 | commit 2022-10-13T10:42:24-07:00 | deprecate `__version__` (#371)
+81aee40 | author 2022-10-13T10:38:31-07:00 | commit 2022-10-13T10:40:05-07:00 | deprecate __version__
+062f833 | author 2022-10-12T15:25:01-07:00 | commit 2022-10-12T15:25:01-07:00 | update project files (#369)
+18ee4e8 | author 2022-10-12T15:15:20-07:00 | commit 2022-10-12T15:20:31-07:00 | update project files
+2001a7f | author 2022-09-27T21:40:12-07:00 | commit 2022-09-27T21:40:12-07:00 | update dev dependencies
+9182a73 | author 2022-06-04T14:27:03-08:00 | commit 2022-06-04T14:27:03-08:00 | [pre-commit.ci] pre-commit autoupdate (#363)
+c02e3ac | author 2022-06-04T20:29:29+00:00 | commit 2022-06-04T20:29:29+00:00 | [pre-commit.ci] pre-commit autoupdate
+942e4d9 | author 2022-03-07T09:00:46-07:00 | commit 2022-03-07T09:00:46-07:00 | Bump actions/checkout from 3.5.3 to 3.6.0 (#359)
+947ec54 | author 2022-03-07T09:00:34-07:00 | commit 2022-03-07T09:00:34-07:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0 (#358)
+60fc07b | author 2022-03-07T09:00:16-07:00 | commit 2022-03-07T09:00:16-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10 (#357)
+af3cd47 | author 2022-03-02T16:12:09+00:00 | commit 2022-03-02T16:12:09+00:00 | Bump actions/checkout from 3.5.3 to 3.6.0
+9d798a2 | author 2022-03-02T16:12:05+00:00 | commit 2022-03-02T16:12:05+00:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0
+6cf4711 | author 2022-03-02T16:12:00+00:00 | commit 2022-03-02T16:12:00+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10
+fd7ccb9 | author 2022-01-30T09:16:49-07:00 | commit 2022-01-30T09:16:49-07:00 | Bump actions/setup-python from 4.6.1 to 4.7.0 (#355)
+634c61e | author 2022-01-30T09:16:40-07:00 | commit 2022-01-30T09:16:40-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8 (#356)
+09f5d4d | author 2022-01-30T16:11:03+00:00 | commit 2022-01-30T16:11:03+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8
+0c3df41 | author 2022-01-30T16:10:59+00:00 | commit 2022-01-30T16:10:59+00:00 | Bump actions/setup-python from 4.6.1 to 4.7.0
+ea62cbd | author 2022-01-30T07:37:47-07:00 | commit 2022-01-30T07:37:47-07:00 | [pre-commit.ci] pre-commit autoupdate (#354)
+11cb7b6 | author 2022-01-30T08:45:45+00:00 | commit 2022-01-30T08:45:45+00:00 | [pre-commit.ci] pre-commit autoupdate
+5c01db4 | author 2022-01-02T06:18:16-07:00 | commit 2022-01-02T06:18:16-07:00 | [pre-commit.ci] pre-commit autoupdate (#353)
+ab03ef5 | author 2022-01-02T06:36:40+00:00 | commit 2022-01-02T06:36:40+00:00 | [pre-commit.ci] pre-commit autoupdate
+ee49e2b | author 2021-12-30T09:23:28-07:00 | commit 2021-12-30T09:23:28-07:00 | Bump actions/checkout from 3.5.2 to 3.5.3 (#352)
+c07224c | author 2021-12-30T09:23:19-07:00 | commit 2021-12-30T09:23:19-07:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0 (#351)
+4075fbe | author 2021-12-30T09:23:13-07:00 | commit 2021-12-30T09:23:13-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7 (#350)
+04b8c74 | author 2021-12-30T09:23:06-07:00 | commit 2021-12-30T09:23:06-07:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1 (#349)
+aff6b35 | author 2021-12-30T16:15:58+00:00 | commit 2021-12-30T16:15:58+00:00 | Bump actions/checkout from 3.5.2 to 3.5.3
+0596823 | author 2021-12-30T16:15:55+00:00 | commit 2021-12-30T16:15:55+00:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0
+3497b01 | author 2021-12-30T16:15:52+00:00 | commit 2021-12-30T16:15:52+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7
+fc1c7d6 | author 2021-12-30T16:15:48+00:00 | commit 2021-12-30T16:15:48+00:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1
+8d1d402 | author 2021-12-27T12:01:56-07:00 | commit 2021-12-27T12:01:56-07:00 | switch to flit build backend (#348)
+d4d8359 | author 2021-12-27T11:58:56-07:00 | commit 2021-12-27T11:58:56-07:00 | switch to flit build backend
+5624aa5 | author 2021-12-26T08:41:16-07:00 | commit 2021-12-26T08:41:16-07:00 | Merge branch '2.1.x'
+7e98c9b | author 2021-12-26T08:40:48-07:00 | commit 2021-12-26T08:40:48-07:00 | update dependencies
+28e018c | author 2021-12-05T09:30:54-07:00 | commit 2021-12-05T09:30:54-07:00 | [pre-commit.ci] pre-commit autoupdate (#346)
+dd7c136 | author 2021-12-05T04:21:43+00:00 | commit 2021-12-05T04:21:43+00:00 | [pre-commit.ci] pre-commit autoupdate
+94ea264 | author 2021-11-30T13:37:42-07:00 | commit 2021-11-30T13:39:00-07:00 | Merge branch '2.1.x'
+1ea614c | author 2021-11-30T13:36:37-07:00 | commit 2021-11-30T13:36:37-07:00 | update dependencies
+06742be | author 2021-11-30T13:23:30-07:00 | commit 2021-11-30T13:24:01-07:00 | remove unused links
+bc0410d | author 2021-11-30T13:23:47-07:00 | commit 2021-11-30T13:24:01-07:00 | update metadata
+0ebe9ec | author 2021-11-30T11:48:56-07:00 | commit 2021-11-30T11:48:56-07:00 | Bump actions/setup-python from 4.6.0 to 4.6.1 (#345)
+41720df | author 2021-11-30T11:47:24-07:00 | commit 2021-11-30T11:47:24-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.5 to 1.8.6 (#344)
+b3b8526 | author 2021-11-30T11:46:32-07:00 | commit 2021-11-30T11:46:32-07:00 | Bump slsa-framework/slsa-github-generator from 1.5.0 to 1.6.0 (#343)
+ed2e735 | author 2021-11-30T16:56:53+00:00 | commit 2021-11-30T16:56:53+00:00 | Bump actions/setup-python from 4.6.0 to 4.6.1
+95ed980 | author 2021-11-30T16:56:49+00:00 | commit 2021-11-30T16:56:49+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.5 to 1.8.6
+3c779f8 | author 2021-11-30T16:56:46+00:00 | commit 2021-11-30T16:56:46+00:00 | Bump slsa-framework/slsa-github-generator from 1.5.0 to 1.6.0
+6e7b2d7 | author 2021-10-31T05:54:55-07:00 | commit 2021-10-31T05:54:55-07:00 | [pre-commit.ci] pre-commit autoupdate (#341)
+73f2a8e | author 2021-10-31T04:33:24+00:00 | commit 2021-10-31T04:33:24+00:00 | [pre-commit.ci] pre-commit autoupdate
+e5aaf9b | author 2021-10-30T10:21:58-07:00 | commit 2021-10-30T10:21:58-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.4 to 1.8.5 (#340)
+2669c78 | author 2021-10-30T10:20:51-07:00 | commit 2021-10-30T10:20:51-07:00 | Bump actions/checkout from 3.5.0 to 3.5.2 (#338)
+45d618c | author 2021-10-30T17:18:12+00:00 | commit 2021-10-30T17:18:12+00:00 | Bump actions/checkout from 3.5.0 to 3.5.2
+dae23f8 | author 2021-10-30T10:17:20-07:00 | commit 2021-10-30T10:17:20-07:00 | Bump actions/setup-python from 4.5.0 to 4.6.0 (#339)
+10ee5b7 | author 2021-10-30T16:57:21+00:00 | commit 2021-10-30T16:57:21+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.4 to 1.8.5
+5a402c7 | author 2021-10-30T16:57:16+00:00 | commit 2021-10-30T16:57:16+00:00 | Bump actions/setup-python from 4.5.0 to 4.6.0
+3feecba | author 2021-10-03T05:14:24-07:00 | commit 2021-10-03T05:14:24-07:00 | [pre-commit.ci] pre-commit autoupdate (#337)
+a86c102 | author 2021-10-03T06:31:23+00:00 | commit 2021-10-03T06:31:23+00:00 | [pre-commit.ci] pre-commit autoupdate
+e17ceee | author 2021-10-02T06:16:37-07:00 | commit 2021-10-02T06:16:37-07:00 | Bump pypa/gh-action-pypi-publish from 1.6.4 to 1.8.4 (#335)
+8bb138f | author 2021-10-02T06:16:27-07:00 | commit 2021-10-02T06:16:27-07:00 | Bump actions/cache from 3.2.6 to 3.3.1 (#336)
+7fae04a | author 2021-10-02T06:16:19-07:00 | commit 2021-10-02T06:16:19-07:00 | Bump actions/checkout from 3.3.0 to 3.5.0 (#334)
+4be8703 | author 2021-09-30T16:57:15+00:00 | commit 2021-09-30T16:57:15+00:00 | Bump actions/cache from 3.2.6 to 3.3.1
+f49ab4f | author 2021-09-30T16:57:10+00:00 | commit 2021-09-30T16:57:10+00:00 | Bump pypa/gh-action-pypi-publish from 1.6.4 to 1.8.4
+c829f65 | author 2021-09-30T16:57:06+00:00 | commit 2021-09-30T16:57:06+00:00 | Bump actions/checkout from 3.3.0 to 3.5.0
+f93c1b6 | author 2021-09-05T06:52:02-08:00 | commit 2021-09-05T06:52:02-08:00 | [pre-commit.ci] pre-commit autoupdate (#333)
+bbf4fda | author 2021-09-05T03:52:15+00:00 | commit 2021-09-05T03:52:15+00:00 | [pre-commit.ci] pre-commit autoupdate
+7fab48b | author 2021-08-30T09:04:46-08:00 | commit 2021-08-30T09:04:46-08:00 | Bump slsa-framework/slsa-github-generator from 1.4.0 to 1.5.0 (#331)
+a9e4743 | author 2021-08-30T09:02:13-08:00 | commit 2021-08-30T09:02:13-08:00 | Bump actions/cache from 3.2.4 to 3.2.6 (#332)
+e6d94bf | author 2021-08-30T16:57:37+00:00 | commit 2021-08-30T16:57:37+00:00 | Bump actions/cache from 3.2.4 to 3.2.6
+75f9f55 | author 2021-08-30T16:57:34+00:00 | commit 2021-08-30T16:57:34+00:00 | Bump slsa-framework/slsa-github-generator from 1.4.0 to 1.5.0
+d244601 | author 2021-08-08T07:22:39-08:00 | commit 2021-08-08T07:22:39-08:00 | Merge branch '2.1.x'
+b1dd043 | author 2021-08-08T07:12:38-08:00 | commit 2021-08-08T07:12:38-08:00 | [pre-commit.ci] pre-commit autoupdate (#330)
+4a72741 | author 2021-08-08T04:43:13+00:00 | commit 2021-08-08T04:43:13+00:00 | [pre-commit.ci] pre-commit autoupdate
+a27794e | author 2021-08-02T08:58:35-08:00 | commit 2021-08-02T08:58:35-08:00 | Bump actions/cache from 3.2.3 to 3.2.4 (#329)
+cf72180 | author 2021-08-02T08:58:27-08:00 | commit 2021-08-02T08:58:27-08:00 | Bump actions/setup-python from 4.4.0 to 4.5.0 (#328)
+bf14365 | author 2021-08-02T16:01:39+00:00 | commit 2021-08-02T16:01:39+00:00 | Bump actions/cache from 3.2.3 to 3.2.4
+9dd8e87 | author 2021-08-02T16:01:33+00:00 | commit 2021-08-02T16:01:33+00:00 | Bump actions/setup-python from 4.4.0 to 4.5.0
+919a9bf | author 2021-07-21T08:46:31-08:00 | commit 2021-07-21T08:46:31-08:00 | Merge branch '2.1.x'
+5e9ec1e | author 2021-07-21T08:45:08-08:00 | commit 2021-07-21T08:45:08-08:00 | build, provenance, publish workflow (#327)
+bd5a971 | author 2021-07-21T08:22:07-08:00 | commit 2021-07-21T08:22:07-08:00 | build, provenance, publish workflow
+cea5f4d | author 2021-07-20T06:42:42-08:00 | commit 2021-07-20T06:42:42-08:00 | switch to pyproject.toml (#326)
+c699f67 | author 2021-07-20T06:36:29-08:00 | commit 2021-07-20T06:37:38-08:00 | fix mypy/flake8 findings
+f92d567 | author 2021-07-20T06:36:15-08:00 | commit 2021-07-20T06:37:38-08:00 | switch to pyproject.toml
+c4a7614 | author 2021-07-10T14:08:57-08:00 | commit 2021-07-10T14:08:57-08:00 | set workflow permissions
+ef7255d | author 2021-07-10T14:08:48-08:00 | commit 2021-07-10T14:08:48-08:00 | Merge branch '2.1.x'
+628e010 | author 2021-07-10T14:06:44-08:00 | commit 2021-07-10T14:06:44-08:00 | update tested python versions (#325)
+8b056cc | author 2021-07-10T13:57:49-08:00 | commit 2021-07-10T13:57:49-08:00 | update tested python versions
+589f5a6 | author 2021-07-04T08:24:09-07:00 | commit 2021-07-04T08:24:09-07:00 | Bump dessant/lock-threads from 3 to 4 (#324)
+9ef3912 | author 2021-07-04T08:23:59-07:00 | commit 2021-07-04T08:23:59-07:00 | Bump actions/cache from 3.0.11 to 3.2.2 (#323)
+2bd71dd | author 2021-07-02T16:01:05+00:00 | commit 2021-07-02T16:01:05+00:00 | Bump dessant/lock-threads from 3 to 4
+23905e3 | author 2021-07-02T16:01:03+00:00 | commit 2021-07-02T16:01:03+00:00 | Bump actions/cache from 3.0.11 to 3.2.2
+9d79215 | author 2021-06-29T14:46:28-08:00 | commit 2021-06-29T14:46:28-08:00 | Merge branch '2.1.x'
+83caf23 | author 2021-06-29T15:46:05-07:00 | commit 2021-06-29T15:46:05-07:00 | ignore flake8-bugbear B905 (#322)
+0a6f860 | author 2021-06-29T18:25:06+01:00 | commit 2021-06-29T14:43:15-08:00 | ignore flake8-bugbear B905
+0891b9d | author 2021-06-29T14:42:52-08:00 | commit 2021-06-29T14:42:52-08:00 | update dependencies
+d79b9bc | author 2021-05-08T20:38:48-08:00 | commit 2021-05-08T20:38:48-08:00 | [pre-commit.ci] pre-commit autoupdate (#320)
+28348c1 | author 2021-05-02T10:22:21-07:00 | commit 2021-05-02T10:22:21-07:00 | Bump actions/cache from 3.0.9 to 3.0.11 (#319)
+9263462 | author 2021-05-02T06:52:49-07:00 | commit 2021-05-02T06:52:49-07:00 | [pre-commit.ci] pre-commit autoupdate (#317)
+9f5649f | author 2021-04-02T07:04:00-07:00 | commit 2021-04-02T07:04:00-07:00 | Bump actions/cache from 3.0.8 to 3.0.9 (#316)
+6498626 | author 2021-04-02T07:03:50-07:00 | commit 2021-04-02T07:03:50-07:00 | [pre-commit.ci] pre-commit autoupdate (#315)
+9214579 | author 2021-03-02T09:09:01-07:00 | commit 2021-03-02T09:09:01-07:00 | Bump actions/cache from 3.0.5 to 3.0.8 (#314)
+02a8e29 | author 2021-01-30T16:22:11-07:00 | commit 2021-01-30T16:22:11-07:00 | Merge pull request #313 from pallets/pre-commit-ci-update-config
+62ecf36 | author 2021-01-30T23:18:17+00:00 | commit 2021-01-30T23:18:17+00:00 | [pre-commit.ci] pre-commit autoupdate
+984eb4c | author 2021-01-30T09:08:44-07:00 | commit 2021-01-30T09:08:44-07:00 | Merge pull request #312 from pallets/dependabot/github_actions/actions/cache-3.0.5
+84341d8 | author 2021-01-30T16:06:08+00:00 | commit 2021-01-30T16:06:08+00:00 | Bump actions/cache from 3.0.4 to 3.0.5
+d7abf86 | author 2021-01-02T15:58:44-07:00 | commit 2021-01-02T15:58:44-07:00 | Merge pull request #311 from pallets/dependabot/github_actions/actions/cache-3.0.4
+1b7b549 | author 2021-01-02T15:58:34-07:00 | commit 2021-01-02T15:58:34-07:00 | Merge pull request #310 from pallets/dependabot/github_actions/actions/setup-python-4
+77bd009 | author 2021-01-02T15:58:29-07:00 | commit 2021-01-02T15:58:29-07:00 | Merge pull request #308 from pallets/pre-commit-ci-update-config
+62ce672 | author 2021-01-02T22:37:06+00:00 | commit 2021-01-02T22:37:06+00:00 | [pre-commit.ci] pre-commit autoupdate
+5a84336 | author 2020-12-30T16:06:17+00:00 | commit 2020-12-30T16:06:17+00:00 | Bump actions/cache from 3.0.3 to 3.0.4
+615d069 | author 2020-12-30T16:06:14+00:00 | commit 2020-12-30T16:06:14+00:00 | Bump actions/setup-python from 3 to 4
+2892489 | author 2020-11-30T09:16:53-07:00 | commit 2020-11-30T09:16:53-07:00 | Merge pull request #307 from pallets/dependabot/github_actions/actions/cache-3.0.3
+1f5ddd7 | author 2020-11-30T16:06:37+00:00 | commit 2020-11-30T16:06:37+00:00 | Bump actions/cache from 3.0.2 to 3.0.3
+83edb91 | author 2020-10-30T10:13:08-06:00 | commit 2020-10-30T10:13:08-06:00 | Merge pull request #306 from pallets/dependabot/github_actions/actions/cache-3.0.2
+eb72c7f | author 2020-10-30T16:03:39+00:00 | commit 2020-10-30T16:03:39+00:00 | Bump actions/cache from 3.0.1 to 3.0.2
+6eab28b | author 2020-10-27T07:00:51-07:00 | commit 2020-10-27T07:00:51-07:00 | Merge branch '2.1.x'
+8d59b63 | author 2020-10-27T07:00:43-07:00 | commit 2020-10-27T07:00:43-07:00 | update requirements
+bce147a | author 2020-09-30T13:22:46-07:00 | commit 2020-09-30T13:22:46-07:00 | Merge branch '2.1.x'
+f48b49b | author 2020-09-30T13:22:28-07:00 | commit 2020-09-30T13:22:28-07:00 | Merge pull request #304 from pallets/update-requirements
+0523def | author 2020-09-30T13:18:45-07:00 | commit 2020-09-30T13:18:45-07:00 | update requirements
+9352611 | author 2020-09-30T09:08:33-07:00 | commit 2020-09-30T09:08:33-07:00 | Merge pull request #303 from pallets/dependabot/github_actions/actions/checkout-3
+7d3f6e4 | author 2020-09-30T09:07:24-07:00 | commit 2020-09-30T09:07:24-07:00 | Merge pull request #302 from pallets/dependabot/github_actions/actions/cache-3.0.1
+ee857ce | author 2020-09-30T16:04:22+00:00 | commit 2020-09-30T16:04:22+00:00 | Bump actions/checkout from 2 to 3
+d8dc952 | author 2020-09-30T16:04:20+00:00 | commit 2020-09-30T16:04:20+00:00 | Bump actions/cache from 2 to 3.0.1
+1c9f02d | author 2020-09-22T08:12:56-07:00 | commit 2020-09-22T08:12:56-07:00 | Merge branch '2.1.x'
+e8bdd6f | author 2020-09-22T08:10:02-07:00 | commit 2020-09-22T08:10:02-07:00 | Merge pull request #301 from pallets/release-2.1.2
+a3ced3d | author 2020-09-22T08:03:08-07:00 | commit 2020-09-22T08:03:08-07:00 | release version 2.1.2
+5d9c8ae | author 2020-09-22T08:02:05-07:00 | commit 2020-09-22T08:02:05-07:00 | Merge pull request #299 from dirkmueller/main
+1238b8c | author 2020-09-22T13:02:13+01:00 | commit 2020-09-22T07:57:51-07:00 | handle OverflowError in timed unsign on 32-bit systems
+cc6561e | author 2020-09-22T07:55:37-07:00 | commit 2020-09-22T07:55:37-07:00 | start version 2.2.0
+7766dec | author 2020-09-22T07:55:08-07:00 | commit 2020-09-22T07:55:08-07:00 | Merge branch '2.1.x'
+44c2c64 | author 2020-09-22T07:54:51-07:00 | commit 2020-09-22T07:54:51-07:00 | start version 2.1.2
+011a9a1 | author 2020-09-07T08:24:33-08:00 | commit 2020-09-07T08:24:33-08:00 | Merge branch '2.1.x'
+e86f03a | author 2020-09-07T08:21:48-08:00 | commit 2020-09-07T08:21:48-08:00 | Merge pull request #298 from pallets/release-2.1.1
+aae2e9f | author 2020-09-07T08:14:52-08:00 | commit 2020-09-07T08:18:36-08:00 | release version 2.1.1
+8c1cc0a | author 2020-09-07T08:17:11-08:00 | commit 2020-09-07T08:17:11-08:00 | Merge pull request #297 from pallets/release-2.1.1
+c02db08 | author 2020-09-07T08:14:52-08:00 | commit 2020-09-07T08:14:52-08:00 | release version 2.1.1
+4741d55 | author 2020-09-07T07:32:26-08:00 | commit 2020-09-07T07:32:26-08:00 | Merge remote-tracking branch 'origin/2.1.x'
+95752e8 | author 2020-09-07T07:29:52-08:00 | commit 2020-09-07T07:29:52-08:00 | Merge pull request #296 from alanhamlett/main
+34e92cf | author 2020-09-07T07:06:57-08:00 | commit 2020-09-07T07:12:30-08:00 | catch OSError on Windows
+e6b440a | author 2020-09-06T17:43:30-08:00 | commit 2020-09-07T06:17:28-08:00 | catching year overflow ValueError
+4bc0708 | author 2020-09-06T17:40:46-08:00 | commit 2020-09-07T06:17:23-08:00 | failing test for year overflow
+9b7c779 | author 2020-09-07T06:15:52-08:00 | commit 2020-09-07T06:15:52-08:00 | start version 2.1.1
+f9f11fb | author 2020-08-30T08:48:34-08:00 | commit 2020-08-30T08:48:34-08:00 | Merge pull request #295 from pallets/dependabot/github_actions/actions/setup-python-3
+11dee5c | author 2020-08-30T16:04:38+00:00 | commit 2020-08-30T16:04:38+00:00 | Bump actions/setup-python from 2 to 3
+afc6b92 | author 2020-08-18T19:42:34-08:00 | commit 2020-08-18T19:42:34-08:00 | updates go to 2.1.x
+bdd2aae | author 2020-08-18T19:28:40-08:00 | commit 2020-08-18T19:28:40-08:00 | Merge pull request #288 from pallets/release-2.1.0
+8303d1a | author 2020-08-18T19:25:02-08:00 | commit 2020-08-18T19:25:02-08:00 | release version 2.1.0
+cd447b9 | author 2020-08-17T10:57:50-08:00 | commit 2020-08-17T10:57:50-08:00 | unpin pytest
+4318110 | author 2020-08-17T10:56:49-08:00 | commit 2020-08-17T10:56:49-08:00 | Merge branch '2.0.x'
+2c27f7a | author 2020-08-17T10:56:04-08:00 | commit 2020-08-17T10:56:04-08:00 | remove unused 2.0.2 section
+2be8e68 | author 2020-08-17T10:47:51-08:00 | commit 2020-08-17T10:47:51-08:00 | Merge pull request #287 from pallets/update-requirements
+9f02f62 | author 2020-08-17T10:44:18-08:00 | commit 2020-08-17T10:44:32-08:00 | stop using dependabot for python, too noisy
+c621e1e | author 2020-08-17T10:44:02-08:00 | commit 2020-08-17T10:44:32-08:00 | cache pip with setup-python action
+8b4df66 | author 2020-08-17T10:41:33-08:00 | commit 2020-08-17T10:44:32-08:00 | use pip-compile-multi for requirements
+524b315 | author 2020-08-17T10:40:35-08:00 | commit 2020-08-17T10:44:32-08:00 | update pre-commit hooks
+ae29dc8 | author 2020-07-15T06:46:30-08:00 | commit 2020-07-15T06:46:30-08:00 | Merge pull request #282 from legoktm/patch-1
+12925a0 | author 2020-07-14T15:43:26-08:00 | commit 2020-07-14T22:37:02-08:00 | Fix Issue Tracker link in README
+b229772 | author 2020-07-14T14:54:33-08:00 | commit 2020-07-14T14:54:33-08:00 | Merge branch '2.0.x'
+ee54a03 | author 2020-07-14T14:54:01-08:00 | commit 2020-07-14T14:54:01-08:00 | update tool config
+6de7da0 | author 2020-07-14T12:16:12-08:00 | commit 2020-07-14T12:16:51-08:00 | Merge branch '2.0.x'
+d62eebd | author 2020-07-14T12:05:07-08:00 | commit 2020-07-14T12:05:07-08:00 | update tool config
+3b6b347 | author 2020-07-14T11:25:19-08:00 | commit 2020-07-14T11:25:19-08:00 | update requirements
+689e648 | author 2020-05-06T14:39:32-07:00 | commit 2020-05-06T14:39:32-07:00 | Merge pull request #273 from pallets/remove-deprecated-code
+2d80cad | author 2020-05-06T14:27:53-07:00 | commit 2020-05-06T14:27:53-07:00 | remove deprecated code
+4ba69ca | author 2020-05-06T10:40:01-07:00 | commit 2020-05-06T10:40:01-07:00 | Merge pull request #272 from pallets/drop-python-3.6
+2827a7d | author 2020-05-06T10:26:48-07:00 | commit 2020-05-06T10:30:01-07:00 | drop Python 3.6
+d20a175 | author 2020-05-06T07:28:45-07:00 | commit 2020-05-06T07:28:45-07:00 | Merge branch '2.0.x'
+e7c802e | author 2020-05-06T07:28:14-07:00 | commit 2020-05-06T07:28:14-07:00 | Merge pull request #271 from pallets/test-3.10
+18fc81d | author 2020-05-06T07:26:07-07:00 | commit 2020-05-06T07:26:07-07:00 | test Python 3.11
+496bb95 | author 2020-05-06T06:45:21-07:00 | commit 2020-05-06T06:46:06-07:00 | test Python 3.10
+7118f9e | author 2020-05-02T12:53:05-07:00 | commit 2020-05-02T12:53:05-07:00 | Merge branch '2.0.x'
+6ce351d | author 2020-05-02T12:52:50-07:00 | commit 2020-05-02T12:52:50-07:00 | Merge pull request #270 from pallets/update-requirements
+d794c17 | author 2020-05-02T12:49:50-07:00 | commit 2020-05-02T12:49:50-07:00 | update requirements
+59ac677 | author 2020-04-06T08:02:34-07:00 | commit 2020-04-06T08:02:34-07:00 | Merge branch '2.0.x'
+d013d36 | author 2020-04-06T08:02:02-07:00 | commit 2020-04-06T08:02:02-07:00 | Merge pull request #268 from pallets/update-requirements
+824a474 | author 2020-04-06T07:59:14-07:00 | commit 2020-04-06T07:59:14-07:00 | update requirements
+f35e6a9 | author 2020-04-06T07:55:55-07:00 | commit 2020-04-06T07:55:55-07:00 | Merge pull request #267 from pallets/except-chain
+04482a3 | author 2020-04-06T07:52:50-07:00 | commit 2020-04-06T07:52:50-07:00 | use exception chaining
+d2e193c | author 2020-03-09T08:18:18-07:00 | commit 2020-03-09T08:18:18-07:00 | Merge pull request #261 from pallets/pre-commit-ci-update-config
+ff04ae6 | author 2020-03-07T19:06:54+00:00 | commit 2020-03-07T19:06:54+00:00 | [pre-commit.ci] pre-commit autoupdate
+339cfb5 | author 2020-03-02T08:34:48-07:00 | commit 2020-03-02T08:34:48-07:00 | Merge pull request #259 from pallets/dependabot/pip/tox-3.24.3
+45e50c2 | author 2020-03-02T08:34:43-07:00 | commit 2020-03-02T08:34:43-07:00 | Merge pull request #260 from pallets/dependabot/pip/pre-commit-2.14.1
+667510d | author 2020-03-02T08:34:38-07:00 | commit 2020-03-02T08:34:38-07:00 | Merge pull request #258 from pallets/dependabot/pip/pytest-6.2.5
+bcf9c82 | author 2020-03-02T08:03:17+00:00 | commit 2020-03-02T08:03:17+00:00 | Bump pre-commit from 2.13.0 to 2.14.1
+dc195bc | author 2020-03-02T08:02:52+00:00 | commit 2020-03-02T08:02:52+00:00 | Bump tox from 3.24.1 to 3.24.3
+1fde628 | author 2020-03-02T08:02:28+00:00 | commit 2020-03-02T08:02:28+00:00 | Bump pytest from 6.2.4 to 6.2.5
+b8c97a7 | author 2020-02-09T06:36:29-07:00 | commit 2020-02-09T06:36:29-07:00 | Merge remote-tracking branch 'origin/2.0.x'
+31a330c | author 2020-02-09T06:18:59-07:00 | commit 2020-02-09T06:18:59-07:00 | Merge pull request #256 from esadek/pip_link
+6fe78f0 | author 2020-02-08T00:28:14-07:00 | commit 2020-02-09T06:17:28-07:00 | update pip link
+fff72f8 | author 2020-02-02T07:03:23-07:00 | commit 2020-02-02T07:03:23-07:00 | Merge pull request #251 from pallets/dependabot/pip/sphinx-4.1.2
+7fb400e | author 2020-02-02T06:59:51-07:00 | commit 2020-02-02T06:59:51-07:00 | Merge pull request #252 from pallets/dependabot/pip/tox-3.24.1
+8a79a7f | author 2020-02-02T06:12:23-07:00 | commit 2020-02-02T06:12:23-07:00 | Merge pull request #253 from pallets/pre-commit-ci-update-config
+3f48c62 | author 2020-02-01T18:51:18+00:00 | commit 2020-02-01T18:51:18+00:00 | [pre-commit.ci] pre-commit autoupdate
+61498a3 | author 2020-01-31T08:11:04+00:00 | commit 2020-01-31T08:11:04+00:00 | Bump tox from 3.23.1 to 3.24.1
+ad3a357 | author 2020-01-31T08:09:58+00:00 | commit 2020-01-31T08:09:58+00:00 | Bump sphinx from 4.0.2 to 4.1.2
+5f07487 | author 2020-01-05T06:34:52-07:00 | commit 2020-01-05T06:34:52-07:00 | Merge pull request #248 from pallets/pre-commit-ci-update-config
+dadf9e6 | author 2020-01-04T22:10:18+00:00 | commit 2020-01-04T22:10:18+00:00 | [pre-commit.ci] pre-commit autoupdate
+cbdc7cb | author 2019-12-31T05:57:23-07:00 | commit 2019-12-31T05:57:23-07:00 | Merge pull request #246 from pallets/dependabot/pip/pip-tools-6.2.0
+604b0c4 | author 2019-12-31T12:54:25+00:00 | commit 2019-12-31T12:54:25+00:00 | Bump pip-tools from 6.1.0 to 6.2.0
+af5b21c | author 2019-12-31T05:53:14-07:00 | commit 2019-12-31T05:53:14-07:00 | Merge pull request #247 from pallets/dependabot/pip/mypy-0.910
+bb12ced | author 2019-12-31T08:03:06+00:00 | commit 2019-12-31T08:03:06+00:00 | Bump mypy from 0.812 to 0.910
+3a913e0 | author 2019-12-01T06:33:57-07:00 | commit 2019-12-01T06:33:57-07:00 | Merge pull request #245 from pallets/dependabot/pip/pre-commit-2.13.0
+dba62e3 | author 2019-12-01T08:06:39+00:00 | commit 2019-12-01T08:06:39+00:00 | Bump pre-commit from 2.12.1 to 2.13.0
+85ffc0e | author 2019-11-24T06:43:52-07:00 | commit 2019-11-24T06:43:52-07:00 | Merge pull request #244 from greyli/improve-contributing-guide
+9b0d30e | author 2019-11-23T17:51:41+08:00 | commit 2019-11-24T08:49:27+08:00 | Improve the contributing guide
+a0507d4 | author 2019-11-19T20:28:07-07:00 | commit 2019-11-19T20:28:07-07:00 | Merge branch '2.0.x'
+df87787 | author 2019-11-19T20:27:30-07:00 | commit 2019-11-19T20:27:30-07:00 | Merge pull request #243 from pallets/update-theme
+f648e50 | author 2019-11-19T20:23:39-07:00 | commit 2019-11-19T20:23:39-07:00 | update pallets and sphinx requirements
+7da6e74 | author 2019-11-19T20:22:51-07:00 | commit 2019-11-19T20:22:51-07:00 | update pallets-sphinx-themes
+0c6b295 | author 2019-11-17T08:12:24-07:00 | commit 2019-11-17T08:12:24-07:00 | Merge branch '2.0.x'
+3886737 | author 2019-11-17T08:11:24-07:00 | commit 2019-11-17T08:11:24-07:00 | start version 2.0.2.dev0
+66cc385 | author 2019-11-17T08:08:27-07:00 | commit 2019-11-17T08:08:27-07:00 | Merge pull request #242 from pallets/release-2.0.1
+4479931 | author 2019-11-17T08:03:34-07:00 | commit 2019-11-17T08:03:34-07:00 | release version 2.0.1
+6ce4360 | author 2019-11-17T07:58:55-07:00 | commit 2019-11-17T07:58:55-07:00 | Merge pull request #241 from pallets/salt-default
+96f3a79 | author 2019-11-17T07:42:04-07:00 | commit 2019-11-17T07:42:04-07:00 | allow salt=None again
+a355876 | author 2019-11-17T07:18:45-07:00 | commit 2019-11-17T07:18:45-07:00 | Merge pull request #240 from pallets/update-typing
+fee109a | author 2019-11-17T07:09:30-07:00 | commit 2019-11-17T07:11:17-07:00 | mark top-level names as exported
+b2af84b | author 2019-11-10T16:05:36-07:00 | commit 2019-11-10T16:05:36-07:00 | Merge remote-tracking branch 'origin/2.0.x'
+d41354b | author 2019-11-10T16:04:48-07:00 | commit 2019-11-10T16:04:48-07:00 | Merge pull request #236 from pallets/default-branch
+3f74d46 | author 2019-11-10T15:55:18-07:00 | commit 2019-11-10T15:55:18-07:00 | rename default branch in files
+684b7df | author 2019-11-10T13:11:57-07:00 | commit 2019-11-10T13:11:57-07:00 | start version 2.1.0.dev0
+8e5a0b5 | author 2019-11-10T13:10:42-07:00 | commit 2019-11-10T13:10:42-07:00 | start version 2.0.1.dev0
+7cffadd | author 2019-11-10T13:04:16-07:00 | commit 2019-11-10T13:04:16-07:00 | Merge pull request #235 from pallets/release-2.0.0
+cf44455 | author 2019-11-10T13:00:39-07:00 | commit 2019-11-10T13:00:39-07:00 | release version 2.0.0
+7a039dc | author 2019-11-10T12:59:54-07:00 | commit 2019-11-10T12:59:54-07:00 | update requirements
+6d1161f | author 2019-11-10T07:10:01-07:00 | commit 2019-11-10T07:10:01-07:00 | Merge pull request #234 from pallets/pre-commit-ci-schedule

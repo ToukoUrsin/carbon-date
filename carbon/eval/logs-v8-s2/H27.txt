@@ -1,0 +1,300 @@
+b9017a9 | author 2024-10-10T14:04:58-07:00 | commit 2024-10-10T14:04:58-07:00 | Add ‘diff’ to the diff block
+a5ddb12 | author 2024-10-10T14:02:10-07:00 | commit 2024-10-10T14:02:10-07:00 | Merge pull request #1014 from square/squarejesse-patch-1
+cdb1f2d | author 2024-10-10T13:57:31-07:00 | commit 2024-10-10T13:57:31-07:00 | consistent syntax
+9d93c79 | author 2024-10-10T16:55:41-04:00 | commit 2024-10-10T16:55:41-04:00 | Deprecate JavaPoet
+e7429cb | author 2024-08-22T14:49:16-04:00 | commit 2024-08-22T14:49:16-04:00 | Merge pull request #1013 from square/renovate/org.apache.maven.plugins-maven-checkstyle-plugin-3.x
+4286e31 | author 2024-08-22T18:28:45+00:00 | commit 2024-08-22T18:28:45+00:00 | Update dependency org.apache.maven.plugins:maven-checkstyle-plugin to v3.5.0
+05bb87b | author 2024-07-12T19:41:39-04:00 | commit 2024-07-12T19:41:39-04:00 | Merge pull request #1009 from square/renovate/truth.version
+66953b8 | author 2024-07-12T22:38:28+00:00 | commit 2024-07-12T22:38:28+00:00 | Update dependency com.google.truth:truth to v1.4.4
+f27ad04 | author 2024-06-27T11:40:06-04:00 | commit 2024-06-27T11:40:06-04:00 | Merge pull request #1008 from square/renovate/truth.version
+8d60c62 | author 2024-06-27T15:08:20+00:00 | commit 2024-06-27T15:08:20+00:00 | Update dependency com.google.truth:truth to v1.4.3
+98bcd54 | author 2024-06-25T14:42:02-04:00 | commit 2024-06-25T14:42:02-04:00 | Merge pull request #1006 from square/renovate/org.apache.maven.plugins-maven-checkstyle-plugin-3.x
+b0ef58f | author 2024-06-20T00:36:55+00:00 | commit 2024-06-20T00:36:55+00:00 | Update dependency org.apache.maven.plugins:maven-checkstyle-plugin to v3.4.0
+146e7d2 | author 2024-06-19T20:36:24-04:00 | commit 2024-06-19T20:36:24-04:00 | Merge pull request #1007 from square/renovate/org.apache.maven.plugins-maven-jar-plugin-3.x
+91bdfde | author 2024-06-19T19:42:21+00:00 | commit 2024-06-19T19:42:21+00:00 | Update dependency org.apache.maven.plugins:maven-jar-plugin to v3.4.2
+63c473c | author 2024-04-20T07:52:05-04:00 | commit 2024-04-20T07:52:05-04:00 | Merge pull request #1005 from square/renovate/org.apache.maven.plugins-maven-jar-plugin-3.x
+58d629f | author 2024-04-20T07:53:43+00:00 | commit 2024-04-20T07:53:43+00:00 | Update dependency org.apache.maven.plugins:maven-jar-plugin to v3.4.1
+0909397 | author 2024-02-29T18:01:37-05:00 | commit 2024-02-29T18:01:37-05:00 | Merge pull request #1001 from square/renovate/truth.version
+c60b76b | author 2024-02-29T22:44:19+00:00 | commit 2024-02-29T22:44:19+00:00 | Update dependency com.google.truth:truth to v1.4.2
+47def3e | author 2024-02-16T14:11:46-05:00 | commit 2024-02-16T14:11:46-05:00 | Merge pull request #1000 from square/renovate/truth.version
+90bbceb | author 2024-02-16T19:10:40+00:00 | commit 2024-02-16T19:10:40+00:00 | Update dependency com.google.truth:truth to v1.4.1
+06bc599 | author 2024-02-02T14:36:50-05:00 | commit 2024-02-02T14:36:50-05:00 | Merge pull request #998 from square/renovate/truth.version
+9029849 | author 2024-02-02T19:36:01+00:00 | commit 2024-02-02T19:36:01+00:00 | Update dependency com.google.truth:truth to v1.4.0
+91e587c | author 2024-01-19T18:34:20-05:00 | commit 2024-01-19T18:34:20-05:00 | Merge pull request #995 from square/renovate/truth.version
+eb18289 | author 2024-01-19T22:38:52+00:00 | commit 2024-01-19T22:38:52+00:00 | Update dependency com.google.truth:truth to v1.3.0
+c9925e4 | author 2024-01-16T14:16:50-05:00 | commit 2024-01-16T14:16:50-05:00 | Merge pull request #994 from Tim203/fix/correct-long-interpretation
+fa579e1 | author 2024-01-13T14:12:08+01:00 | commit 2024-01-13T14:12:08+01:00 | Add L to long values to prevent them from being interpreted as int
+aaebc48 | author 2023-12-24T11:35:18-05:00 | commit 2023-12-24T11:35:18-05:00 | Merge pull request #992 from square/renovate/org.apache.maven.plugins-maven-compiler-plugin-3.x
+a24c125 | author 2023-12-24T15:42:04+00:00 | commit 2023-12-24T15:42:04+00:00 | Update dependency org.apache.maven.plugins:maven-compiler-plugin to v3.12.1
+62eb8d2 | author 2023-12-19T15:56:56-05:00 | commit 2023-12-19T15:56:56-05:00 | Merge pull request #991 from square/renovate/truth.version
+4f21543 | author 2023-12-19T19:30:40+00:00 | commit 2023-12-19T19:30:40+00:00 | Update dependency com.google.truth:truth to v1.2.0
+42c69cc | author 2023-12-18T18:08:39-05:00 | commit 2023-12-18T18:08:39-05:00 | Merge pull request #990 from square/renovate/org.apache.maven.plugins-maven-compiler-plugin-3.x
+cce32be | author 2023-12-18T22:49:37+00:00 | commit 2023-12-18T22:49:37+00:00 | Update dependency org.apache.maven.plugins:maven-compiler-plugin to v3.12.0
+cbf5587 | author 2023-11-29T11:01:03-05:00 | commit 2023-11-29T11:01:03-05:00 | Merge pull request #989 from square/renovate/actions-setup-java-4.x
+5dbdda8 | author 2023-11-29T15:41:49+00:00 | commit 2023-11-29T15:41:49+00:00 | Update actions/setup-java action to v4
+d682f20 | author 2023-10-30T18:49:13+00:00 | commit 2023-10-30T18:49:13+00:00 | Fix boxing and unboxing of annotated primitives
+0d55218 | author 2023-10-24T07:59:37-04:00 | commit 2023-10-24T07:59:37-04:00 | Merge pull request #987 from square/renovate/org.apache.maven.plugins-maven-checkstyle-plugin-3.x
+cadaa8a | author 2023-10-24T11:32:22+00:00 | commit 2023-10-24T11:32:22+00:00 | Update dependency org.apache.maven.plugins:maven-checkstyle-plugin to v3.3.1
+44afd48 | author 2023-09-23T11:48:47+00:00 | commit 2023-09-23T11:48:47+00:00 | Update actions/checkout digest to 8ade135 (#983)
+d2e4d28 | author 2023-09-04T10:08:00-04:00 | commit 2023-09-04T10:08:00-04:00 | Merge pull request #982 from square/renovate/actions-checkout-4.x
+f914783 | author 2023-09-04T13:00:06+00:00 | commit 2023-09-04T13:00:06+00:00 | Update actions/checkout action to v4
+ba4395e | author 2023-07-05T12:18:50-04:00 | commit 2023-07-05T12:18:50-04:00 | Merge pull request #977 from square/renovate/com.google.jimfs-jimfs-1.x
+3a053b7 | author 2023-07-05T16:17:50+00:00 | commit 2023-07-05T16:17:50+00:00 | Update dependency com.google.jimfs:jimfs to v1.3.0
+190aaed | author 2023-06-18T12:43:37-04:00 | commit 2023-06-18T12:43:37-04:00 | Merge pull request #975 from square/renovate/truth.version
+2be1e77 | author 2023-06-18T16:35:44+00:00 | commit 2023-06-18T16:35:44+00:00 | Update dependency com.google.truth:truth to v1.1.5
+361511a | author 2023-05-30T13:36:19-04:00 | commit 2023-05-30T13:36:19-04:00 | Merge pull request #973 from square/renovate/truth.version
+142b5ec | author 2023-05-30T17:32:14+00:00 | commit 2023-05-30T17:32:14+00:00 | Update dependency com.google.truth:truth to v1.1.4
+0e11ccf | author 2023-05-22T10:58:42-04:00 | commit 2023-05-22T10:58:42-04:00 | Merge pull request #969 from square/renovate/org.apache.maven.plugins-maven-checkstyle-plugin-3.x
+70d3466 | author 2023-05-22T14:57:45+00:00 | commit 2023-05-22T14:57:45+00:00 | Update dependency org.apache.maven.plugins:maven-checkstyle-plugin to v3.3.0
+e48d418 | author 2023-04-20T16:35:54-04:00 | commit 2023-04-20T16:35:54-04:00 | Merge pull request #966 from square/renovate/org.apache.maven.plugins-maven-checkstyle-plugin-3.x
+6a37b55 | author 2023-04-20T20:34:56+00:00 | commit 2023-04-20T20:34:56+00:00 | Update dependency org.apache.maven.plugins:maven-checkstyle-plugin to v3.2.2
+53a6c33 | author 2023-02-27T07:46:18-05:00 | commit 2023-02-27T07:46:18-05:00 | Merge pull request #960 from square/renovate/org.apache.maven.plugins-maven-compiler-plugin-3.x
+28ce6dc | author 2023-02-27T11:48:38+00:00 | commit 2023-02-27T11:48:38+00:00 | Update dependency org.apache.maven.plugins:maven-compiler-plugin to v3.11.0
+e4e3246 | author 2023-01-31T10:25:16-05:00 | commit 2023-01-31T10:25:16-05:00 | Merge pull request #952 from square/renovate/compile-testing.version
+2d33c77 | author 2023-01-31T15:24:11+00:00 | commit 2023-01-31T15:24:11+00:00 | Update dependency com.google.testing.compile:compile-testing to v0.21.0
+912952e | author 2023-01-31T10:23:39-05:00 | commit 2023-01-31T10:23:39-05:00 | Merge pull request #954 from square/renovate/org.apache.maven.plugins-maven-jar-plugin-3.x
+c492b99 | author 2023-01-31T15:22:28+00:00 | commit 2023-01-31T15:22:28+00:00 | Update dependency org.apache.maven.plugins:maven-jar-plugin to v3.3.0
+8e5b3af | author 2023-01-31T10:21:48-05:00 | commit 2023-01-31T10:21:48-05:00 | Merge pull request #956 from square/renovate/mockito-monorepo
+4e0fb13 | author 2023-01-31T15:19:58+00:00 | commit 2023-01-31T15:19:58+00:00 | Update dependency org.mockito:mockito-core to v4.11.0
+6d197e5 | author 2023-01-31T10:09:50-05:00 | commit 2023-01-31T10:09:50-05:00 | Merge pull request #958 from square/JakeWharton-patch-1
+4d20294 | author 2023-01-31T09:22:00-05:00 | commit 2023-01-31T09:22:00-05:00 | Only build on Java 8
+8f69989 | author 2023-01-30T15:24:51-05:00 | commit 2023-01-30T15:24:51-05:00 | Merge pull request #953 from square/renovate/org.apache.maven.plugins-maven-checkstyle-plugin-3.x
+cad985c | author 2023-01-30T19:12:36+00:00 | commit 2023-01-30T19:12:36+00:00 | Update dependency org.apache.maven.plugins:maven-checkstyle-plugin to v3.2.1
+e9ed3a8 | author 2023-01-30T09:53:35-05:00 | commit 2023-01-30T09:53:35-05:00 | Merge pull request #951 from square/JakeWharton-patch-1
+b7b10bf | author 2023-01-30T09:27:53-05:00 | commit 2023-01-30T09:27:53-05:00 | Delete dependabot.yml
+73ae3e7 | author 2023-01-30T09:25:17-05:00 | commit 2023-01-30T09:25:17-05:00 | Merge pull request #947 from square/renovate/configure
+956b4a9 | author 2023-01-30T14:23:56+00:00 | commit 2023-01-30T14:23:56+00:00 | Add renovate.json
+86d478b | author 2022-05-01T15:02:15-04:00 | commit 2022-05-01T15:02:15-04:00 | Merge pull request #898 from square/dependabot/maven/com.google.jimfs-jimfs-1.2
+5d416f3 | author 2022-05-01T12:06:04+00:00 | commit 2022-05-01T12:06:04+00:00 | Bump jimfs from 1.1 to 1.2
+3851641 | author 2022-05-01T08:04:31-04:00 | commit 2022-05-01T08:04:31-04:00 | Merge pull request #894 from square/dependabot/maven/junit-junit-4.13.2
+9495f33 | author 2022-05-01T08:04:22-04:00 | commit 2022-05-01T08:04:22-04:00 | Merge pull request #895 from square/dependabot/maven/org.mockito-mockito-core-4.5.1
+06a5ed1 | author 2022-05-01T10:00:33+00:00 | commit 2022-05-01T10:00:33+00:00 | Bump mockito-core from 4.4.0 to 4.5.1
+f0cfed9 | author 2022-05-01T10:00:28+00:00 | commit 2022-05-01T10:00:28+00:00 | Bump junit from 4.13.1 to 4.13.2
+17e79f6 | author 2022-04-30T10:01:59-04:00 | commit 2022-04-30T10:01:59-04:00 | Merge pull request #893 from square/dependabot/maven/org.apache.maven.plugins-maven-jar-plugin-3.2.2
+aa01701 | author 2022-04-30T04:22:17+00:00 | commit 2022-04-30T04:22:17+00:00 | Bump maven-jar-plugin from 3.0.2 to 3.2.2
+0f63832 | author 2022-04-30T00:17:14-04:00 | commit 2022-04-30T00:17:14-04:00 | Merge pull request #890 from square/dependabot/maven/org.apache.maven.plugins-maven-checkstyle-plugin-3.1.2
+b7d7f4b | author 2022-04-30T00:16:59-04:00 | commit 2022-04-30T00:16:59-04:00 | Merge pull request #892 from square/dependabot/maven/com.google.truth-truth-1.1.3
+a1d485a | author 2022-04-30T04:01:43+00:00 | commit 2022-04-30T04:01:43+00:00 | Bump truth from 0.39 to 1.1.3
+72989ae | author 2022-04-30T04:00:37+00:00 | commit 2022-04-30T04:00:37+00:00 | Bump maven-checkstyle-plugin from 2.17 to 3.1.2
+8f05fd7 | author 2022-04-30T00:00:10-04:00 | commit 2022-04-30T00:00:10-04:00 | Merge pull request #888 from sullis/enable-dependabot-ftw
+4c8817b | author 2022-04-29T20:31:57-07:00 | commit 2022-04-29T20:31:57-07:00 | enable Dependabot
+70ef9bd | author 2022-04-18T21:17:36-07:00 | commit 2022-04-19T00:17:36-04:00 | Add value constant in AnnotationSpec
+47e45db | author 2022-04-09T19:07:42-04:00 | commit 2022-04-09T19:07:42-04:00 | Merge pull request #871 from sullis/compiler-plugin-3-10-1
+6adea7a | author 2022-04-09T13:26:08-07:00 | commit 2022-04-09T13:26:08-07:00 | maven-compiler-plugin 3.10.1
+2555b62 | author 2022-03-19T18:42:19-04:00 | commit 2022-03-19T18:42:19-04:00 | Merge pull request #868 from sullis/mockito440
+5d2466a | author 2022-03-19T18:41:48-04:00 | commit 2022-03-19T18:41:48-04:00 | Merge pull request #867 from sullis/setup-java-v2
+1ea90aa | author 2022-03-19T18:41:20-04:00 | commit 2022-03-19T18:41:20-04:00 | Merge pull request #869 from sullis/compile-testing-0.19
+1bd1e63 | author 2022-02-26T16:22:22-08:00 | commit 2022-03-19T13:03:11-07:00 | upgrade to GitHub Actions setup-java v3
+2d0bfe5 | author 2022-03-13T10:32:41-07:00 | commit 2022-03-19T12:59:47-07:00 | mockito 4.4.0
+788256e | author 2022-03-13T10:35:42-07:00 | commit 2022-03-19T12:59:27-07:00 | compile-testing 0.19
+333d664 | author 2022-03-13T20:22:03-04:00 | commit 2022-03-13T20:22:03-04:00 | Merge pull request #870 from sullis/ci-java8
+c772d45 | author 2022-03-13T10:36:55-07:00 | commit 2022-03-13T10:36:55-07:00 | ci: Java 8
+8851788 | author 2021-05-09T09:34:27-04:00 | commit 2021-05-09T09:34:27-04:00 | Merge pull request #839 from sullis/gha-java-v2
+34bbe74 | author 2021-05-08T20:03:10-07:00 | commit 2021-05-08T20:03:10-07:00 | upgrade to GitHub Actions setup-java v2
+3956097 | author 2021-04-16T11:25:20-04:00 | commit 2021-04-16T11:25:20-04:00 | Merge pull request #833 from veselov/832
+ed181db | author 2021-04-15T17:42:30+02:00 | commit 2021-04-15T17:43:32+02:00 | Support enums without any enum constants
+742af18 | author 2021-03-18T21:50:21-04:00 | commit 2021-03-18T21:50:21-04:00 | Merge pull request #830 from square/jw/gh-actions/2021-03-18
+8d619f1 | author 2021-03-18T14:00:34-04:00 | commit 2021-03-18T14:05:50-04:00 | Use GitHub Actions for CI
+d59c752 | author 2021-03-18T14:04:16-04:00 | commit 2021-03-18T14:04:16-04:00 | Merge pull request #806 from Randgalt/allow-private-interface-methods
+6f3d36c | author 2020-09-28T14:49:04-05:00 | commit 2021-03-18T13:48:08-04:00 | Allow private interface methods from Java 9
+8d7a39b | author 2021-03-01T22:40:55-05:00 | commit 2021-03-01T22:40:55-05:00 | Merge pull request #828 from ronshapiro/string_split
+52c72c0 | author 2021-03-01T17:41:16+02:00 | commit 2021-03-01T17:41:16+02:00 | Precompile the pattern used for splitting at possible line-breaks
+8ebce31 | author 2020-12-15T16:55:58-05:00 | commit 2020-12-15T16:55:58-05:00 | Merge pull request #817 from square/dependabot/maven/junit-junit-4.13.1
+7c8595c | author 2020-12-15T17:07:14+00:00 | commit 2020-12-15T17:07:14+00:00 | Bump junit from 4.12 to 4.13.1
+0a6ee12 | author 2020-06-19T12:38:34-04:00 | commit 2020-06-19T12:38:34-04:00 | Merge pull request #792 from square/egorand/200618/releasing
+24bf1f0 | author 2020-06-18T12:08:15-04:00 | commit 2020-06-19T12:36:01-04:00 | Add RELEASING.md
+5e5a9c5 | author 2020-06-18T15:21:13-04:00 | commit 2020-06-18T15:21:13-04:00 | [maven-release-plugin] prepare for next development iteration
+ebb7d3c | author 2020-06-18T15:21:06-04:00 | commit 2020-06-18T15:21:06-04:00 | [maven-release-plugin] prepare release javapoet-1.13.0-2
+f5eb996 | author 2020-06-18T14:11:49-04:00 | commit 2020-06-18T14:11:49-04:00 | Revert version change to retry the release
+b190e63 | author 2020-06-18T11:43:20-04:00 | commit 2020-06-18T11:43:20-04:00 | [maven-release-plugin] prepare for next development iteration
+5ca6d5b | author 2020-06-18T11:43:13-04:00 | commit 2020-06-18T11:43:13-04:00 | [maven-release-plugin] prepare release javapoet-1.13.0-1
+d9fc2a8 | author 2020-06-18T11:42:01-04:00 | commit 2020-06-18T11:42:01-04:00 | Revert to previous SNAPSHOT version to retry release, update version in README
+8e02981 | author 2020-06-18T11:22:38-04:00 | commit 2020-06-18T11:22:38-04:00 | [maven-release-plugin] prepare release javapoet-1.13.0
+081d839 | author 2020-06-18T11:11:19-04:00 | commit 2020-06-18T11:11:19-04:00 | [maven-release-plugin] prepare for next development iteration
+714e05c | author 2020-06-18T11:11:11-04:00 | commit 2020-06-18T11:11:11-04:00 | [maven-release-plugin] prepare release javapoet-1.13.0
+8705e5c | author 2020-06-18T10:45:40-04:00 | commit 2020-06-18T10:45:40-04:00 | Update changelog for 1.13.0.
+e77793b | author 2020-06-04T20:51:43-04:00 | commit 2020-06-04T20:51:43-04:00 | Merge pull request #789 from jasonobrien/master
+a5f4f0f | author 2020-06-03T20:23:44-05:00 | commit 2020-06-03T20:23:44-05:00 | Add support for explicit receiver parameters
+304176e | author 2020-04-20T12:13:55-04:00 | commit 2020-04-20T12:13:55-04:00 | Merge pull request #772 from square/jakew/static-import/2020-04-20
+4135ccb | author 2020-04-20T11:56:24-04:00 | commit 2020-04-20T11:56:24-04:00 | Static import CompilationSubject.assertThat
+622e07e | author 2020-04-20T08:53:48-07:00 | commit 2020-04-20T11:53:48-04:00 | Don't copy parameter annotations when creating a ParameterSpec. (#770)
+4462270 | author 2020-01-20T08:58:04-06:00 | commit 2020-01-20T08:58:04-06:00 | Update changelog for 1.12.1
+2063666 | author 2020-01-20T08:53:53-06:00 | commit 2020-01-20T08:53:53-06:00 | [maven-release-plugin] prepare for next development iteration
+9451a36 | author 2020-01-20T08:53:47-06:00 | commit 2020-01-20T08:53:47-06:00 | [maven-release-plugin] prepare release javapoet-1.12.1
+2b7adc7 | author 2020-01-14T14:08:36-06:00 | commit 2020-01-14T14:08:36-06:00 | Merge pull request #756 from square/egorand/200114/overriding-note
+ecfcfca | author 2020-01-14T07:25:08-06:00 | commit 2020-01-14T07:25:08-06:00 | Add a comment about dropping parameter annotations in MethodSpec.overriding
+8ce7d75 | author 2020-01-13T11:30:30-06:00 | commit 2020-01-13T11:30:30-06:00 | Merge pull request #755 from square/egorand/200113/method-override-remove-param-annotations
+5a6c842 | author 2020-01-13T07:41:01-06:00 | commit 2020-01-13T07:46:02-06:00 | Remove parameter annotations in MethodSpec.overriding
+d3eef47 | author 2020-01-09T13:10:00-05:00 | commit 2020-01-09T13:10:00-05:00 | Fix changelog for 1.12.0
+0d25ea1 | author 2020-01-09T11:32:42-05:00 | commit 2020-01-09T11:32:42-05:00 | Changelog for 1.12.0
+1ef324c | author 2020-01-09T11:28:05-05:00 | commit 2020-01-09T11:28:05-05:00 | [maven-release-plugin] prepare for next development iteration
+8b5db1a | author 2020-01-09T11:27:58-05:00 | commit 2020-01-09T11:27:58-05:00 | [maven-release-plugin] prepare release javapoet-1.12.0
+aba9810 | author 2020-01-06T15:57:47-05:00 | commit 2020-01-06T15:57:47-05:00 | Merge pull request #753 from square/egorand/200106/write-to-path-test
+eff1ee4 | author 2020-01-06T14:42:40-05:00 | commit 2020-01-06T14:42:40-05:00 | Test for JavaFile.writeToPath
+74a0f27 | author 2020-01-06T14:29:28-05:00 | commit 2020-01-06T14:29:28-05:00 | Merge branch 'galderz-t_javafile_writeto_691'
+dc64ed1 | author 2019-01-29T08:44:01+01:00 | commit 2020-01-06T14:28:54-05:00 | Add writeTo methods returning Path/File written to #691
+80ddc99 | author 2020-01-06T14:01:52-05:00 | commit 2020-01-06T14:01:51-05:00 | Add alwaysQualify() API to avoid collisions with known colliding types (#734)
+25d1984 | author 2020-01-04T18:10:32+01:00 | commit 2020-01-04T12:10:32-05:00 | added convenience overloads for code blocks in control flow (#752)
+3d65852 | author 2020-01-02T15:18:32+02:00 | commit 2020-01-02T08:18:32-05:00 | Hardcoded line separator bug (#684)
+1225800 | author 2020-01-01T17:31:32-05:00 | commit 2020-01-01T17:31:32-05:00 | Copy originating elements in toBuilder() as well (#750)
+e2ed025 | author 2020-01-01T08:40:39-05:00 | commit 2020-01-01T08:40:39-05:00 | Ensure trailing newlines in javadocs and method bodies (#732)
+4272265 | author 2020-01-01T08:37:31-05:00 | commit 2020-01-01T08:37:31-05:00 | Mutable builder list fields (#650)
+3f53862 | author 2019-12-22T11:37:56-05:00 | commit 2019-12-22T11:37:56-05:00 | Merge pull request #748 from square/egorand/191222/travis-cleanup
+e19762a | author 2019-12-22T11:35:23-05:00 | commit 2019-12-22T11:35:23-05:00 | Merge pull request #747 from square/egorand/191222/fix-master
+2d6680b | author 2019-12-22T09:47:09-05:00 | commit 2019-12-22T09:47:09-05:00 | Remove non-LTS JDK versions from Travis config
+e6993cc | author 2019-12-22T09:45:11-05:00 | commit 2019-12-22T09:45:11-05:00 | Fix broken merge
+a0eadbb | author 2019-12-21T05:39:33-08:00 | commit 2019-12-21T08:39:33-05:00 | Add checks to ParameterSpec with VariableElement + copy over annotations (#681)
+e9460b8 | author 2019-08-11T13:29:49-04:00 | commit 2019-08-11T13:29:49-04:00 | Merge pull request #735 from ZacSweers/z/codeblockClear
+4e8f72f | author 2019-08-10T22:37:45-04:00 | commit 2019-08-10T22:37:45-04:00 | Add CodeBlock.Builder#clear() method
+d70a303 | author 2019-08-10T15:32:17-04:00 | commit 2019-08-10T15:32:17-04:00 | Merge pull request #733 from ZacSweers/z/openjdk8
+d13cf25 | author 2019-08-07T23:00:45-04:00 | commit 2019-08-07T23:00:45-04:00 | Switch to openjdk8 for CI
+a03c978 | author 2019-06-04T19:07:29+02:00 | commit 2019-06-04T13:07:29-04:00 | easier_way_provide_encoding (#712)
+c1f97f4 | author 2019-05-03T15:20:45-04:00 | commit 2019-05-03T15:20:45-04:00 | Merge pull request #724 from ronshapiro/codeblock_simple
+8bc9071 | author 2019-05-03T14:58:24-04:00 | commit 2019-05-03T14:58:24-04:00 | Nit: Simplify a CodeBlock
+3829f2c | author 2019-04-26T16:15:29-07:00 | commit 2019-05-01T15:32:05-04:00 | Fix an issue where ClassName could not handle classes in the default (empty) package
+0f93da9 | author 2019-04-16T16:03:09-04:00 | commit 2019-04-16T16:03:09-04:00 | Merge pull request #720 from ronshapiro/ClassName_simpleNames
+02ece26 | author 2019-04-16T15:30:11-04:00 | commit 2019-04-16T15:30:11-04:00 | Memoize ClassName.simpleNames()
+c4ac60e | author 2019-03-25T11:09:39-04:00 | commit 2019-03-25T11:09:39-04:00 | Merge pull request #719 from square/jakew/unused/2019-03-25
+e79bb2f | author 2019-03-25T11:03:39-04:00 | commit 2019-03-25T11:03:39-04:00 | Remove argument whose value isn't needed
+1676ff4 | author 2019-03-16T09:01:08-04:00 | commit 2019-03-16T09:01:08-04:00 | Merge pull request #714 from square/egorand/190313/checkstyle-8.18
+a481d9d | author 2019-03-14T12:40:44-04:00 | commit 2019-03-14T12:40:44-04:00 | Checkstyle 8.18
+218e4ad | author 2019-02-07T16:12:39-05:00 | commit 2019-02-07T16:12:39-05:00 | Merge pull request #705 from ronshapiro/CodeWriter_resolve
+d00c786 | author 2019-02-06T11:11:46-05:00 | commit 2019-02-06T11:11:46-05:00 | Merge pull request #703 from galderz/t_nextcontrolflow_693
+c054ce9 | author 2019-01-30T17:11:41+01:00 | commit 2019-02-06T16:28:46+01:00 | Add documentation on nextControlFlow to README #693
+dc30890 | author 2019-02-05T16:47:03-05:00 | commit 2019-02-05T16:49:26-05:00 | Remove n^2 algorithm in CodeWriter.resolve() by precomputing all of the nested simple names of a TypeSpec
+53cfc84 | author 2019-02-04T07:06:39-08:00 | commit 2019-02-04T10:06:39-05:00 | Allow setting method name on MethodSpec.Builder (#702)
+791cb96 | author 2018-11-27T23:19:51-05:00 | commit 2018-11-27T23:19:51-05:00 | Merge pull request #695 from shaishavgandhi05/sg/sudo-false
+274bb56 | author 2018-11-27T20:14:23-08:00 | commit 2018-11-27T20:14:23-08:00 | Remove sudo:false from travis config
+30a8bda | author 2018-11-12T07:32:46+03:00 | commit 2018-11-11T23:32:46-05:00 | Public getter for canonical name of ClassName (#687)
+ea7a02e | author 2018-10-03T19:59:30-07:00 | commit 2018-10-03T22:59:30-04:00 | Add Javadoc to ParameterSpec (#676)
+c93bfa8 | author 2018-10-03T19:57:36-07:00 | commit 2018-10-03T22:57:36-04:00 | Check parameter Modifiers (#678)
+527c397 | author 2018-08-21T21:13:24-04:00 | commit 2018-08-21T21:13:24-04:00 | Merge pull request #669 from danglotb/improve-name-allocator-test
+3bf548d | author 2018-08-21T21:13:05-04:00 | commit 2018-08-21T21:13:05-04:00 | Merge pull request #668 from danglotb/improve-test-on-parameter-spec
+c1b5aaf | author 2018-08-21T21:12:52-04:00 | commit 2018-08-21T21:12:52-04:00 | Merge pull request #667 from danglotb/improve-test-on-field-spec
+b879b58 | author 2018-08-21T21:12:33-04:00 | commit 2018-08-21T21:12:33-04:00 | Qualify types masked by type variables (#657)
+0cbc16d | author 2018-08-10T10:18:28+02:00 | commit 2018-08-20T09:48:56+02:00 | test: improve test by checking the toString() of FieldSpec implementation
+f1600e5 | author 2018-08-10T10:25:36+02:00 | commit 2018-08-20T09:48:12+02:00 | test: improve test by checking the toString() of ParameterSpec implementation
+077bd8c | author 2018-08-10T09:47:04+02:00 | commit 2018-08-20T09:46:59+02:00 | test: specify more toJavaIdentifier
+dfb5bc6 | author 2018-08-19T23:10:39+02:00 | commit 2018-08-19T17:10:39-04:00 | Switch back to Travis CI managed "jdk" installations (#672)
+37ccc0b | author 2018-08-01T16:37:33-04:00 | commit 2018-08-01T16:37:33-04:00 | Merge pull request #661 from ronshapiro/patch-2
+4a7857e | author 2018-08-01T16:21:44-04:00 | commit 2018-08-01T16:21:44-04:00 | `java.lang.List` has no `size()` method
+1469cfa | author 2018-07-11T03:35:51-04:00 | commit 2018-07-11T03:35:51-04:00 | Merge pull request #655 from realityforge/patch-1
+46a6a6e | author 2018-07-11T13:19:09+10:00 | commit 2018-07-11T13:19:09+10:00 | Replace incorrect usage of anonymousInnerClass
+564f37f | author 2018-05-16T11:19:49-04:00 | commit 2018-05-16T11:19:49-04:00 | [maven-release-plugin] prepare for next development iteration
+a5db06d | author 2018-05-16T11:19:28-04:00 | commit 2018-05-16T11:19:28-04:00 | [maven-release-plugin] prepare release javapoet-1.11.1
+5ff40a9 | author 2018-05-16T11:18:32-04:00 | commit 2018-05-16T11:18:32-04:00 | Update changelog for 1.11.1.
+5584016 | author 2018-05-16T11:14:47-04:00 | commit 2018-05-16T11:14:47-04:00 | Fix TypeName.get() on top-level error types (#646)
+3ddde8f | author 2018-04-29T17:10:29-04:00 | commit 2018-04-29T17:10:29-04:00 | [maven-release-plugin] prepare for next development iteration
+b09d944 | author 2018-04-29T17:10:21-04:00 | commit 2018-04-29T17:10:21-04:00 | [maven-release-plugin] prepare release javapoet-1.11.0
+5d6ff03 | author 2018-04-29T17:08:15-04:00 | commit 2018-04-29T17:08:15-04:00 | Update changelog for 1.11
+30ff8ce | author 2018-04-29T00:08:57-04:00 | commit 2018-04-29T00:08:57-04:00 | Merge pull request #644 from square/jwilson.0428.avoid_typeelement_getkind
+1c897e4 | author 2018-04-28T20:18:33-04:00 | commit 2018-04-28T20:18:33-04:00 | Avoid TypeElement.getKind() in ClassName.get().
+3f4d5c2 | author 2018-04-28T10:57:31-04:00 | commit 2018-04-28T10:57:31-04:00 | Merge pull request #642 from sormuras/upgrade-errorprone
+c8b9bc8 | author 2018-04-28T10:56:08-04:00 | commit 2018-04-28T10:56:08-04:00 | Merge pull request #629 from sormuras/load-install-jdk-on-the-fly
+371b82e | author 2018-04-28T10:30:05-04:00 | commit 2018-04-28T10:30:05-04:00 | Merge pull request #643 from square/jwilson.0428.type_annotations
+b1e1a08 | author 2018-04-28T01:20:21-04:00 | commit 2018-04-28T10:17:32-04:00 | Tighten up the code that handles emitting type annotations.
+491ff3c | author 2018-04-23T22:14:06+02:00 | commit 2018-04-23T22:14:06+02:00 | Upgrade errorprone to 2.3.1
+3c68a05 | author 2018-03-04T13:30:17+01:00 | commit 2018-04-23T22:02:19+02:00 | Load install-jdk.sh on-the-fly
+034f0b6 | author 2018-04-23T15:29:26-04:00 | commit 2018-04-23T15:29:26-04:00 | Merge pull request #640 from square/JakeWharton-patch-1
+8dea2cb | author 2018-04-23T15:28:08-04:00 | commit 2018-04-23T15:28:08-04:00 | Merge pull request #641 from square/JakeWharton-patch-2
+d6a0097 | author 2018-04-23T14:33:51-04:00 | commit 2018-04-23T14:33:51-04:00 | Merge pull request #627 from NightlyNexus/eric.nomockito
+bc7f6dc | author 2018-04-23T14:24:21-04:00 | commit 2018-04-23T14:24:21-04:00 | Remove unused list
+9ea843d | author 2018-04-23T14:22:09-04:00 | commit 2018-04-23T14:22:09-04:00 | Initialize multiplication result to 1.
+8e9b2ec | author 2018-04-11T11:28:44-07:00 | commit 2018-04-11T11:28:44-07:00 | Merge pull request #638 from sherter/sherter-patch-1
+24c88ec | author 2018-04-11T19:18:26+02:00 | commit 2018-04-11T19:18:26+02:00 | Fix type typo in README
+8ab7616 | author 2018-03-12T08:51:00-04:00 | commit 2018-03-12T08:51:00-04:00 | Merge pull request #631 from NightlyNexus/eric.annotationSpec
+f24801f | author 2018-03-12T00:42:35-07:00 | commit 2018-03-12T00:42:35-07:00 | Fail fast with null AnnotationSpec on type.
+d91f8e1 | author 2018-03-10T09:35:51-08:00 | commit 2018-03-10T12:35:51-05:00 | Add tests for Java 8 TYPE_USE annotations on arrays (#614). (#618)
+d108052 | author 2018-03-02T13:14:49-08:00 | commit 2018-03-04T14:11:40-08:00 | Add another test for direct generics usage.
+adced31 | author 2018-03-04T04:25:01-08:00 | commit 2018-03-04T07:25:01-05:00 | Use contextual type parameters for throws types. (#625)
+ee82208 | author 2018-03-04T04:22:03-08:00 | commit 2018-03-04T07:22:03-05:00 | Disable overriding methods in final classes. (#626)
+b314337 | author 2018-03-03T18:03:40+01:00 | commit 2018-03-03T12:03:40-05:00 | Update the codebase now that we require Java 8 (#617)
+82e20e0 | author 2018-02-25T22:36:34-05:00 | commit 2018-02-25T22:36:34-05:00 | Merge pull request #621 from square/jwilson.0225.https_links
+28fdcfb | author 2018-02-25T22:18:41-05:00 | commit 2018-02-25T22:18:41-05:00 | Use HTTPS links in documentation where possible.
+1e70bf3 | author 2018-02-23T18:52:47-08:00 | commit 2018-02-23T21:52:47-05:00 | Require valid annotation member names. (#620)
+62d7826 | author 2018-02-19T08:19:14-05:00 | commit 2018-02-19T08:19:14-05:00 | Merge pull request #616 from sormuras/patch-1
+0091cc5 | author 2018-02-19T10:19:04+01:00 | commit 2018-02-19T10:19:04+01:00 | Drop `-ea` as JDK 10 is now a release candidate
+e6bc3b1 | author 2018-02-18T21:41:04-05:00 | commit 2018-02-18T21:41:04-05:00 | Add a note about requiring Java 8 to the changelog.
+b7176d0 | author 2018-02-06T14:29:49-05:00 | commit 2018-02-06T14:29:49-05:00 | Merge pull request #611 from evonsdesigns/patch-1
+a4966ff | author 2018-02-06T13:09:17-06:00 | commit 2018-02-06T13:09:17-06:00 | Correct usage of toString()
+d509342 | author 2018-02-01T14:53:13+01:00 | commit 2018-02-01T08:53:13-05:00 | Introduce JDK build matrix on Travis CI (#606)
+abaa7f0 | author 2018-01-28T18:33:03-05:00 | commit 2018-01-28T18:33:03-05:00 | Fix checkState message in CodeWriter (#609)
+5dafdcb | author 2018-01-28T03:13:43-05:00 | commit 2018-01-28T03:13:43-05:00 | Fix "Do not submit" from https://github.com/square/javapoet/pull/598 😬😬😬 (#608)
+b68e867 | author 2018-01-27T04:11:23-05:00 | commit 2018-01-27T04:11:23-05:00 | Merge pull request #607 from sormuras/version-1.10.0
+1ea76b4 | author 2018-01-27T10:07:43+01:00 | commit 2018-01-27T10:07:43+01:00 | Update README.md to version 1.10.0
+29f38bf | author 2018-01-26T23:32:28-05:00 | commit 2018-01-26T23:32:28-05:00 | [maven-release-plugin] prepare for next development iteration
+a2f21df | author 2018-01-26T23:32:23-05:00 | commit 2018-01-26T23:32:23-05:00 | [maven-release-plugin] prepare release javapoet-1.10.0
+c6dd69c | author 2018-01-26T23:28:30-05:00 | commit 2018-01-26T23:28:30-05:00 | Use $Z in method parameter lists. (#605)
+9e62955 | author 2018-01-26T23:01:55-05:00 | commit 2018-01-26T23:01:55-05:00 | Update Changelog for 1.10.0.
+da2859b | author 2018-01-26T22:33:45-05:00 | commit 2018-01-26T22:33:45-05:00 | Merge branch 'zhurs-master'
+870ece8 | author 2017-12-27T22:49:44+03:00 | commit 2018-01-26T22:32:31-05:00 | Fix search of annotated type parameters in imports
+6865d07 | author 2018-01-26T22:20:51-05:00 | commit 2018-01-26T22:20:51-05:00 | Add isEmpty to CodeBlock.Builder. (#596)
+563cf74 | author 2018-01-26T22:20:23-05:00 | commit 2018-01-26T22:20:23-05:00 | Implement CodeBlock.join() and CodeBlock.joining() (#599)
+ca0e12e | author 2018-01-26T22:16:20-05:00 | commit 2018-01-26T22:16:20-05:00 | Adds `$B` as an optional newline if a line will exceed 100 chars (#598)
+6810608 | author 2018-01-21T22:15:02+01:00 | commit 2018-01-21T13:15:02-08:00 | Updated various versions of 3rd-party libraries and tools (#602)
+b5cc9f4 | author 2017-12-07T22:27:51-05:00 | commit 2017-12-07T22:27:51-05:00 | Merge pull request #590 from sormuras/patch-1
+03f3a27 | author 2017-12-07T20:47:48+01:00 | commit 2017-12-07T20:47:48+01:00 | Set com.squareup.javapoet as automatic module name
+f5b1b62 | author 2017-08-13T09:28:17-07:00 | commit 2017-08-13T09:28:17-07:00 | Include annotations when emitting type variables. (#574)
+384395d | author 2017-06-30T17:41:13-04:00 | commit 2017-07-01T07:41:13+10:00 | Switch from StringWriter to StringBuilder. (#568)
+a5694ac | author 2017-06-23T10:26:32-04:00 | commit 2017-06-23T10:26:32-04:00 | addStatement(CodeBlock) overloads for CodeBlock and MethodSpec (#567)
+08c7148 | author 2017-05-23T22:43:13+01:00 | commit 2017-05-23T17:43:13-04:00 | Fix ClassName regression for class names starting with a $ (#562)
+5f3b345 | author 2017-05-13T09:09:25-04:00 | commit 2017-05-13T09:09:25-04:00 | [maven-release-plugin] prepare for next development iteration
+dfba6d7 | author 2017-05-13T09:09:14-04:00 | commit 2017-05-13T09:09:14-04:00 | [maven-release-plugin] prepare release javapoet-1.9.0
+7931dbd | author 2017-05-13T09:08:22-04:00 | commit 2017-05-13T09:08:22-04:00 | Update changelog for 1.9.
+ca12c7b | author 2017-05-13T15:06:53+02:00 | commit 2017-05-13T09:06:53-04:00 | Support anonymous inner classes in ClassName#get (#526)
+4cd975b | author 2017-05-13T14:52:51+02:00 | commit 2017-05-13T08:52:51-04:00 | Fix conflicts with types with same name as type being declared  (#559)
+40dfa0c | author 2017-05-12T20:45:25-07:00 | commit 2017-05-12T23:45:25-04:00 | Add convenience anonymousClassBuilder(CodeBlock) (#560)
+48378f7 | author 2017-05-06T15:59:35-04:00 | commit 2017-05-06T15:59:35-04:00 | Upgrade to Checkstyle 7.7. (#556)
+e112795 | author 2017-03-21T13:10:55+01:00 | commit 2017-03-21T08:10:55-04:00 | Verify that null is not passed as vararg parameter (#551)
+647b93b | author 2017-03-15T23:02:14+00:00 | commit 2017-03-15T19:02:14-04:00 | Adds messaging to NPEs thrown in MethodSpec.methodBuilder() and MethodSpec.addModifiers() (#550)
+0d6bdeb | author 2017-02-14T22:54:29-05:00 | commit 2017-02-14T22:54:29-05:00 | Merge pull request #547 from square/jw/2017-02-14/error-prone
+89263f0 | author 2017-02-14T10:14:37-05:00 | commit 2017-02-14T22:41:48-05:00 | Add error-prone compiler.
+414da30 | author 2017-02-01T18:15:52+01:00 | commit 2017-02-01T12:15:52-05:00 | test: assert that TypeName are not null (#544)
+b66d3d5 | author 2017-01-21T20:08:59-08:00 | commit 2017-01-21T20:08:59-08:00 | Fix division by zero in CodeBlock arg formatting (#542)
+ff50d7b | author 2017-01-18T23:41:20+08:00 | commit 2017-01-18T07:41:20-08:00 | There is a missing symbol "?" in [$T for Types] - [Import static] (#537)
+73214de | author 2016-11-14T21:21:15-05:00 | commit 2016-11-14T21:21:15-05:00 | Merge pull request #530 from cconroy/methodspec-named
+c248d40 | author 2016-11-14T21:20:59-05:00 | commit 2016-11-14T21:20:59-05:00 | Merge pull request #529 from cconroy/named-faster
+fa5c190 | author 2016-11-10T18:49:52-05:00 | commit 2016-11-10T18:49:52-05:00 | Add MethodSpec.Builder addNamedCode convenience method
+01f7076 | author 2016-11-10T12:30:30-05:00 | commit 2016-11-10T14:17:48-05:00 | Only send the relevant characters into the matcher
+8ec1afa | author 2016-11-09T21:43:08-05:00 | commit 2016-11-09T21:43:08-05:00 | [maven-release-plugin] prepare for next development iteration
+46913cd | author 2016-11-09T21:43:04-05:00 | commit 2016-11-09T21:43:04-05:00 | [maven-release-plugin] prepare release javapoet-1.8.0
+70cbbc9 | author 2016-11-09T21:41:24-05:00 | commit 2016-11-09T21:41:24-05:00 | Update readme for 1.8.0.
+a1db459 | author 2016-11-09T21:37:05-05:00 | commit 2016-11-09T21:37:05-05:00 | Merge pull request #528 from square/jwilson.1109.nobody_wants_annotations
+19b9d73 | author 2016-11-09T21:33:37-05:00 | commit 2016-11-09T21:33:37-05:00 | Rollback support for retaining parameter annotations.
+8e35831 | author 2016-11-09T21:08:51-05:00 | commit 2016-11-09T21:08:51-05:00 | Merge pull request #527 from square/jwilson.1108.fix_nested_imports
+bc65a0b | author 2016-11-09T20:53:03-05:00 | commit 2016-11-09T20:53:03-05:00 | Fix imports of nested types.
+bd78680 | author 2016-11-09T19:24:00-05:00 | commit 2016-11-09T19:24:00-05:00 | Merge pull request #525 from square/jwilson.1109.wrapping_space
+61b0faf | author 2016-11-09T01:50:51-05:00 | commit 2016-11-09T19:20:57-05:00 | Implement line wrapping.
+3bef689 | author 2016-11-09T19:16:48-05:00 | commit 2016-11-09T19:16:48-05:00 | Merge branch 'cconroy-named-arguments'
+8685247 | author 2016-11-07T19:36:20-05:00 | commit 2016-11-09T19:16:37-05:00 | Add support for named arguments to CodeBlock
+4eda8d4 | author 2016-11-09T01:26:40-05:00 | commit 2016-11-09T01:26:40-05:00 | Merge pull request #524 from benjamin-bader/null-in-superinterface-list
+16cd72b | author 2016-11-08T22:20:16-08:00 | commit 2016-11-08T22:20:16-08:00 | Disallow nulls in TypeSpec#addSuperinterfaces
+89179ea | author 2016-11-08T22:43:11-05:00 | commit 2016-11-08T22:43:11-05:00 | Merge pull request #522 from square/jwilson.1108.force_utf8
+59ba433 | author 2016-11-08T22:31:19-05:00 | commit 2016-11-08T22:41:26-05:00 | Always write UTF-8.
+4cc7b23 | author 2016-11-08T21:24:19-05:00 | commit 2016-11-08T21:24:19-05:00 | Merge branch 'perezd-issue-499'
+e3baf6b | author 2016-08-29T18:09:16+00:00 | commit 2016-11-08T21:23:39-05:00 | Make MethodSpec.overriding include parameter annotations.
+dc40fbe | author 2016-10-28T18:39:16-04:00 | commit 2016-10-28T18:39:16-04:00 | Merge pull request #517 from benjamin-bader/no-null-superinterfaces
+d2f829f | author 2016-10-28T15:22:14-07:00 | commit 2016-10-28T15:22:14-07:00 | Guard for null in TypeSpec.Builder#addSuperinterface(TypeName)
+d84dcff | author 2016-10-27T14:13:40-07:00 | commit 2016-10-27T14:13:40-07:00 | Merge pull request #515 from ronshapiro/codeblock_jd
+84c0f15 | author 2016-10-27T16:07:48-04:00 | commit 2016-10-27T16:07:48-04:00 | Fix indentation directives in CodeBlock javadoc
+1e70284 | author 2016-09-20T12:56:14-04:00 | commit 2016-09-26T11:09:54-04:00 | `addJavadoc(CodeBlock)` overloads for TypeSpec, MethodSpec, and FieldSpec
+242beb3 | author 2016-09-02T21:36:42+02:00 | commit 2016-09-02T15:36:42-04:00 | Check kind state when adding super class.
+40e4c3a | author 2016-08-06T17:10:07-04:00 | commit 2016-08-06T17:10:07-04:00 | Merge branch 'gk5885-method-spec-overriding'
+9505ad0 | author 2016-08-05T12:42:09-07:00 | commit 2016-08-06T17:08:42-04:00 | Change MethodSpec.overriding to not copy annotations.
+a6c9a7d | author 2016-08-06T16:59:23-04:00 | commit 2016-08-06T16:59:23-04:00 | Merge pull request #472 from buckbaskin/master
+325ebb4 | author 2016-08-04T08:11:22-04:00 | commit 2016-08-04T08:11:22-04:00 | Merge pull request #486 from sormuras/master
+73c6bd3 | author 2016-08-04T12:03:55+02:00 | commit 2016-08-04T12:32:28+02:00 | ClassName.getReflectionName() added. #485
+7bbcb1f | author 2016-07-24T13:11:54-04:00 | commit 2016-07-24T13:11:54-04:00 | Merge pull request #481 from sormuras/master
+fdaefdb | author 2016-07-24T11:53:53+02:00 | commit 2016-07-24T13:17:49+02:00 | Remove DEFAULT modifier from overridden method. #480
+932695e | author 2016-07-06T14:39:08-04:00 | commit 2016-07-06T14:39:08-04:00 | Merge pull request #471 from christianbreynolds/bugfix/nameClash
+19e1b4e | author 2016-06-13T01:34:03-04:00 | commit 2016-06-13T01:34:03-04:00 | Add convenience method builder.addComment
+338abf7 | author 2016-06-07T23:50:15-05:00 | commit 2016-06-07T23:50:15-05:00 | Removed the unnecessary comments
+a136eaa | author 2016-06-07T13:37:09-05:00 | commit 2016-06-07T13:37:09-05:00 | Fixed the name clash when implementing/extending classes of the same name
+3d54bd9 | author 2016-05-30T10:17:12-04:00 | commit 2016-05-30T10:17:12-04:00 | Merge pull request #469 from benjamin-bader/bb/fields-in-annotations
+1efac98 | author 2016-05-29T21:57:27-04:00 | commit 2016-05-29T21:57:27-04:00 | Allow fields in annotations
+d06b2fe | author 2016-05-29T12:45:41-04:00 | commit 2016-05-29T12:45:41-04:00 | Merge pull request #468 from sormuras/master
+05f74da | author 2016-05-29T17:22:21+02:00 | commit 2016-05-29T17:22:21+02:00 | Added missing variable in import static example.
+93a496c | author 2016-05-06T22:32:41-04:00 | commit 2016-05-06T22:32:41-04:00 | Merge pull request #464 from caplan/master
+8613629 | author 2016-05-06T13:41:45-04:00 | commit 2016-05-06T13:41:45-04:00 | allow TypeName subclasses in withBounds() input list
+0e00d87 | author 2016-04-26T22:38:40-04:00 | commit 2016-04-26T22:38:40-04:00 | [maven-release-plugin] prepare for next development iteration
+79d83b2 | author 2016-04-26T22:38:37-04:00 | commit 2016-04-26T22:38:37-04:00 | [maven-release-plugin] prepare release javapoet-1.7.0

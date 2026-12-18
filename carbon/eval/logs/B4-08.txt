@@ -1,0 +1,39 @@
+9dd1a98 | author 2026-12-12T13:49:15-03:00 | commit 2026-12-12T13:51:47-03:00 | CI: add workflow
+8051ac2 | author 2026-12-12T13:04:47-03:00 | commit 2026-12-12T13:04:47-03:00 | Set up GitHub Actions
+63066fb | author 2026-12-12T12:41:00-03:00 | commit 2026-12-12T12:41:00-03:00 | Add CI workflow
+dd7583c | author 2026-11-17T16:12:23-03:00 | commit 2026-11-17T16:12:23-03:00 | Write docs for tool-test-helpers
+32a1cb3 | author 2026-11-04T14:43:03-03:00 | commit 2026-11-04T14:46:39-03:00 | Tests: cover tests
+cc48b68 | author 2026-11-04T14:25:52-03:00 | commit 2026-11-04T14:25:52-03:00 | More tests
+596a0c1 | author 2026-09-10T11:45:18-03:00 | commit 2026-09-10T11:45:18-03:00 | Add tests for sharepoint-site-resolver.test
+36af9aa | author 2026-09-10T11:07:37-03:00 | commit 2026-09-10T11:07:37-03:00 | Tests: cover tests
+e91d8d1 | author 2026-07-13T16:08:00-03:00 | commit 2026-07-13T16:08:00-03:00 | More tests
+e2f40bd | author 2026-07-13T15:07:52-03:00 | commit 2026-07-13T15:07:52-03:00 | Tests: cover microsoft-graph-auth.test
+ebf924f | author 2026-06-08T10:08:00-03:00 | commit 2026-06-08T10:08:00-03:00 | More tests
+1b79fd5 | author 2026-06-08T09:57:59-03:00 | commit 2026-06-08T09:57:59-03:00 | Tests: cover file-version-tags.test
+bf49c0e | author 2026-06-08T09:17:35-03:00 | commit 2026-06-08T09:17:35-03:00 | Add tests for tests
+07a16d1 | author 2025-12-08T12:20:22-03:00 | commit 2025-12-08T12:20:22-03:00 | Add scripts (wip)
+2f14ef3 | author 2025-12-08T10:57:57-03:00 | commit 2025-12-08T10:57:57-03:00 | Implement ods
+4ede951 | author 2025-11-20T11:42:52-03:00 | commit 2025-11-20T11:42:52-03:00 | WIP utils
+2d3aa89 | author 2025-08-18T15:56:35-03:00 | commit 2025-08-18T15:56:35-03:00 | Add parse-number (wip)
+cebe52f | author 2025-08-18T14:37:57-03:00 | commit 2025-08-18T14:37:57-03:00 | Continue utils
+de79abd | author 2025-08-18T13:26:23-03:00 | commit 2025-08-18T13:26:23-03:00 | Add cache-manager module
+cee64f8 | author 2025-08-18T12:28:06-03:00 | commit 2025-08-18T12:28:06-03:00 | Start utils
+2154f24 | author 2025-08-18T11:31:36-03:00 | commit 2025-08-18T11:31:36-03:00 | Add index module
+9924b23 | author 2025-07-03T10:49:36-03:00 | commit 2025-07-03T10:49:36-03:00 | Start files
+d860b81 | author 2025-07-03T10:25:46-03:00 | commit 2025-07-03T10:25:46-03:00 | Add sync
+ff89be2 | author 2025-06-05T16:48:32-03:00 | commit 2025-06-05T16:48:32-03:00 | WIP advanced
+be8acbe | author 2025-06-05T15:38:06-03:00 | commit 2025-06-05T15:38:06-03:00 | Continue advanced
+e0a7999 | author 2025-06-05T14:44:50-03:00 | commit 2025-06-05T14:44:55-03:00 | Implement analytics
+b38cd9b | author 2024-11-12T22:23:28-03:00 | commit 2024-11-12T22:23:28-03:00 | Start registry
+d69db68 | author 2024-11-12T21:45:37-03:00 | commit 2024-11-12T21:45:37-03:00 | Implement site-resolver
+ade2863 | author 2024-11-12T21:30:16-03:00 | commit 2024-11-12T21:30:16-03:00 | WIP graph
+a75ad86 | author 2024-11-12T21:18:42-03:00 | commit 2024-11-12T21:18:42-03:00 | Add graph
+8e78564 | author 2023-02-27T20:16:47-03:00 | commit 2023-02-27T20:16:47-03:00 | Implement config
+5dba9cf | author 2023-01-24T10:21:09-03:00 | commit 2023-01-24T10:21:09-03:00 | Add index
+476ca3f | author 2023-01-24T09:42:05-03:00 | commit 2023-01-24T09:42:05-03:00 | Implement endpoints
+42da16a | author 2022-10-28T22:44:37-03:00 | commit 2022-10-28T22:44:37-03:00 | Add cli (wip)
+e00e7a4 | author 2022-10-28T21:15:03-03:00 | commit 2022-10-28T21:15:03-03:00 | Start cli
+e374d3a | author 2022-07-26T15:34:18-03:00 | commit 2022-07-26T15:34:18-03:00 | Implement src
+5a20bac | author 2022-07-26T14:54:48-03:00 | commit 2022-07-26T14:54:48-03:00 | Add dependencies
+6b6f88a | author 2022-06-15T10:38:10-03:00 | commit 2022-06-15T10:38:10-03:00 | Update project config
+7ca1439 | author 2022-06-15T09:44:38-03:00 | commit 2022-06-15T09:44:38-03:00 | Initial commit

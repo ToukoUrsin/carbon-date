@@ -1,0 +1,300 @@
+9466064 | author 2026-10-23T10:56:31+01:00 | commit 2026-10-23T10:56:31+01:00 | Merge pull request #269 from jdymitarai/fix-literal-length-u32-overflow-266
+f28c420 | author 2026-10-04T10:01:09+09:00 | commit 2026-10-04T10:01:09+09:00 | decompress: use uint64_t for literal_length to prevent 32-bit overflow (fixes #266)
+9c28114 | author 2026-09-18T10:46:52+00:00 | commit 2026-09-18T10:47:46+00:00 | v1.3.1
+cd74318 | author 2026-09-18T11:46:34+01:00 | commit 2026-09-18T11:46:34+01:00 | Merge pull request #263 from rvandermeulen/explicit-compression-options
+e37cdf3 | author 2026-09-14T17:46:39-04:00 | commit 2026-09-14T17:46:39-04:00 | Mark the CompressionOptions(int) constructor explicit
+2a6c78c | author 2026-09-14T17:32:01+01:00 | commit 2026-09-14T17:32:01+01:00 | Merge pull request #260 from jdymitarai/feat-msvc-static-runtime-190
+1dbe12e | author 2026-09-14T15:54:12+01:00 | commit 2026-09-14T15:54:12+01:00 | Merge pull request #258 from Alb3e3/fix/export-installed-header-paths
+40053bb | author 2026-09-14T15:51:34+01:00 | commit 2026-09-14T15:51:34+01:00 | Merge pull request #262 from khuiqel/msvc-arch-readme
+5973530 | author 2026-09-13T21:24:14-07:00 | commit 2026-09-13T21:24:14-07:00 | Add note for building with MSVC
+5fc6f5d | author 2026-09-10T09:33:49+08:00 | commit 2026-09-10T09:33:49+08:00 | cmake: add SNAPPY_MSVC_STATIC_RUNTIME and enable CMP0091 (fixes #190)
+26aa88c | author 2026-09-09T11:59:05+00:00 | commit 2026-09-09T11:59:05+00:00 | Internal changes
+dadc02f | author 2026-09-08T08:43:41+00:00 | commit 2026-09-09T11:23:24+00:00 | Internal changes
+4ac4890 | author 2026-09-04T10:45:36+00:00 | commit 2026-09-09T11:23:14+00:00 | Mirror clang changes and add prefixes for RISC-V intrinsics.
+44ae20c | author 2026-09-09T11:23:01+00:00 | commit 2026-09-09T11:23:01+00:00 | Merge pull request #250 from WillemKauf:compression-context-static
+fe85cf2 | author 2026-09-08T01:38:06+04:00 | commit 2026-09-08T01:38:06+04:00 | Honor CMAKE_INSTALL_INCLUDEDIR in exported header paths
+5a11aa3 | author 2026-09-07T10:43:14+01:00 | commit 2026-09-07T10:43:14+01:00 | Merge pull request #257 from lenamonj/refuse-oversized-input
+1a09131 | author 2026-09-06T00:02:48-04:00 | commit 2026-09-06T05:14:23-04:00 | Refuse to compress an input the stream format cannot express
+747488a | author 2026-07-31T11:19:58+01:00 | commit 2026-07-31T11:19:58+01:00 | Fix initialization
+8fc5b8e | author 2026-07-31T11:10:10+01:00 | commit 2026-07-31T11:10:10+01:00 | Merge pull request #250 from WillemKauf/compression-context-static
+5b0152e | author 2026-07-29T08:37:56-04:00 | commit 2026-07-29T10:02:10-04:00 | Support caller-provided memory for CompressionContext
+402cfb7 | author 2026-07-29T09:43:01-04:00 | commit 2026-07-29T10:02:10-04:00 | Add CompressionContext for reusing compression working memory
+3e26b0e | author 2026-07-29T09:42:51-04:00 | commit 2026-07-29T09:46:57-04:00 | Refactor Compress to take its working memory as a parameter
+7406111 | author 2026-07-14T14:05:12+00:00 | commit 2026-07-14T14:12:17+00:00 | Reject streams with literal spans of 2^32 bytes.
+2daddff | author 2026-07-14T14:12:06+00:00 | commit 2026-07-14T14:12:06+00:00 | Merge pull request #242 from yusmer96-maker:yusmer96-maker-patch-1
+8625aae | author 2026-05-11T07:55:28+00:00 | commit 2026-07-14T14:11:51+00:00 | Internal changes
+3ac3722 | author 2026-06-23T12:22:37+01:00 | commit 2026-06-23T12:22:37+01:00 | Merge pull request #242 from yusmer96-maker/yusmer96-maker-patch-1
+9d0af7c | author 2026-06-04T02:20:44-05:00 | commit 2026-06-04T02:20:44-05:00 | Add limits header to snappy.cc
+5639685 | author 2026-06-04T02:11:18-05:00 | commit 2026-06-04T02:11:18-05:00 | Refactor MaxCompressedLength to use std::numeric_limits
+a9d2c4a | author 2026-06-04T01:46:43-05:00 | commit 2026-06-04T01:46:43-05:00 | Implement overflow check in MaxCompressedLength function
+27ab5f7 | author 2026-05-09T18:58:29+00:00 | commit 2026-05-09T18:58:29+00:00 | Fix benchmark C++11 code
+f6f6965 | author 2026-05-09T18:56:30+00:00 | commit 2026-05-09T18:56:30+00:00 | Fix minor changes
+f50b387 | author 2026-05-09T18:33:57+00:00 | commit 2026-05-09T18:53:48+00:00 | Import changes
+8fe84c0 | author 2026-03-18T08:46:09+00:00 | commit 2026-05-09T18:53:37+00:00 | Replace usage of ARCH_ARM with standard compiler macros.
+a1962a8 | author 2026-02-24T10:22:23+00:00 | commit 2026-05-09T18:53:28+00:00 | Export LICENSE in bazel
+368c77c | author 2025-10-21T08:32:58+00:00 | commit 2026-05-09T18:53:17+00:00 | Internal changes
+ec20182 | author 2025-03-27T07:59:41+00:00 | commit 2026-05-09T18:53:07+00:00 | zippy: Fix data corruption when compressed output is more than 4GB
+dca57a7 | author 2024-05-07T15:03:22+00:00 | commit 2026-05-09T18:52:56+00:00 | Internal changes
+aa5f5f8 | author 2024-04-22T09:06:42+00:00 | commit 2026-05-09T18:52:47+00:00 | Internal change
+2ac1356 | author 2024-04-19T19:33:53+00:00 | commit 2026-05-09T18:52:39+00:00 | Optimize ExtractOffset() by avoiding storing the mask.
+c6d8c58 | author 2024-04-09T07:18:20+00:00 | commit 2026-05-09T18:52:31+00:00 | Internal change
+da1ea96 | author 2024-04-08T11:29:59+00:00 | commit 2026-05-09T18:52:23+00:00 | Internal change
+e1e7329 | author 2024-04-04T17:48:40+00:00 | commit 2026-05-09T18:52:12+00:00 | Internal changes
+0212163 | author 2026-05-09T12:22:41+01:00 | commit 2026-05-09T12:22:41+01:00 | Merge pull request #234 from anthony-zy/rv_extractoffset
+0daaac5 | author 2026-05-09T12:17:15+01:00 | commit 2026-05-09T12:17:15+01:00 | Merge pull request #232 from anthony-zy/main
+70a0e1c | author 2026-05-09T12:12:15+01:00 | commit 2026-05-09T12:12:15+01:00 | Merge pull request #220 from yunfeizhou2025/upload
+2859042 | author 2026-04-17T09:56:23+08:00 | commit 2026-04-17T09:59:32+08:00 | RISC-V: Optimize Snappy decompression tag advance (AdvanceToNextTagRVOptimized) for +4% throughput
+7753427 | author 2026-04-15T10:33:35+08:00 | commit 2026-04-15T10:33:35+08:00 | refactor: Align RISC-V implementation with AArch64 branchless mask extraction
+6281a07 | author 2026-03-06T22:30:42+00:00 | commit 2026-03-06T22:30:42+00:00 | Merge pull request #229 from UebelAndre/config
+4cb9091 | author 2026-03-06T11:47:10-08:00 | commit 2026-03-06T11:47:10-08:00 | Move `//:config` to `implementation_deps` to prevent header collision
+051dc4d | author 2026-03-03T16:49:56+00:00 | commit 2026-03-03T16:49:56+00:00 | Merge pull request #228 from UebelAndre/bazel
+07614b8 | author 2026-02-28T09:13:11-08:00 | commit 2026-02-28T12:38:26-08:00 | Add Bazel 9 support
+da459b5 | author 2026-01-21T10:12:49+00:00 | commit 2026-01-21T10:12:49+00:00 | Create COPYING.notestdata
+6484508 | author 2025-12-12T14:01:42+08:00 | commit 2025-12-12T14:01:42+08:00 | limit RISC-V FindMatchLength optimizations to 64-bit
+25e52c5 | author 2025-11-20T12:13:53+00:00 | commit 2025-11-20T12:13:53+00:00 | Merge pull request #214 from anthony-zy/add_zbb_check_macro
+a862a74 | author 2025-11-10T18:40:59+08:00 | commit 2025-11-10T18:40:59+08:00 | fix confic
+992fb9f | author 2025-11-10T18:37:35+08:00 | commit 2025-11-10T18:39:54+08:00 | Resolve merge conflicts
+c633c6b | author 2025-11-10T18:37:35+08:00 | commit 2025-11-10T18:37:35+08:00 | Resolve merge conflicts
+30dbdc2 | author 2025-11-10T10:37:19+08:00 | commit 2025-11-10T18:31:13+08:00 | add zbb check macro
+727f5b3 | author 2025-11-10T10:37:19+08:00 | commit 2025-11-10T10:37:19+08:00 | add zbb check macro
+cbea40d | author 2025-10-20T13:34:53+00:00 | commit 2025-10-20T13:34:53+00:00 | Fix an unused var warning for RISC-V
+633cb9c | author 2025-10-20T08:50:42+01:00 | commit 2025-10-20T08:50:42+01:00 | Merge pull request #213 from anthony-zy/add_rvv_optmized_memcopy64
+e92cb6a | author 2025-10-20T10:20:21+08:00 | commit 2025-10-20T10:20:21+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+2d6c8f1 | author 2025-10-20T09:53:37+08:00 | commit 2025-10-20T10:19:39+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+b63569f | author 2025-10-20T09:53:37+08:00 | commit 2025-10-20T09:53:37+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+9cc1596 | author 2025-10-17T17:53:04+08:00 | commit 2025-10-20T09:53:27+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+c098f68 | author 2025-10-17T17:53:04+08:00 | commit 2025-10-17T17:53:04+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+6ab5882 | author 2025-10-17T10:29:45+08:00 | commit 2025-10-17T17:52:35+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+d457ac7 | author 2025-10-17T10:29:45+08:00 | commit 2025-10-17T10:29:45+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+9fd2b72 | author 2025-10-17T10:28:17+08:00 | commit 2025-10-17T10:28:17+08:00 | fix by some comments
+77a61a4 | author 2025-10-17T10:21:26+08:00 | commit 2025-10-17T10:21:26+08:00 | Merge branch 'add_rvv_optmized_memcopy64' of https://github.com/anthony-zy/snappy into add_rvv_optmized_memcopy64
+c19d705 | author 2025-09-12T11:01:21+08:00 | commit 2025-10-17T10:20:57+08:00 | Merge branch 'add_rvv_support' of https://github.com/anthony-zy/snappy into add_rvv_support
+2b81365 | author 2025-09-12T11:01:21+08:00 | commit 2025-09-12T11:07:09+08:00 | Merge branch 'add_rvv_support' of https://github.com/anthony-zy/snappy into add_rvv_support
+c860cab | author 2025-09-05T16:02:38+08:00 | commit 2025-09-12T10:59:56+08:00 | Merge branch 'google:main' into add_rvv_support
+4410326 | author 2025-09-05T16:02:38+08:00 | commit 2025-09-05T16:02:38+08:00 | Merge branch 'google:main' into add_rvv_support
+27d8915 | author 2025-09-05T16:00:09+08:00 | commit 2025-09-05T16:00:09+08:00 | Merge branch 'add_rvv_support' of https://github.com/anthony-zy/snappy into add_rvv_support
+eb8d19f | author 2025-08-28T20:42:49+08:00 | commit 2025-09-05T15:59:29+08:00 | Merge branch 'add_rvv_support' of https://github.com/anthony-zy/snappy into add_rvv_support
+0f989a2 | author 2025-08-28T20:42:49+08:00 | commit 2025-08-28T20:42:49+08:00 | Merge branch 'add_rvv_support' of https://github.com/anthony-zy/snappy into add_rvv_support
+802ef73 | author 2025-08-28T20:42:13+08:00 | commit 2025-08-28T20:42:13+08:00 | add RVV support and optmized uncompress speed
+1f6ba69 | author 2025-08-28T20:11:39+08:00 | commit 2025-08-28T20:11:39+08:00 | add RVV support and optimized uncompress speed
+758804a | author 2025-07-29T14:08:43+08:00 | commit 2025-08-26T20:51:45+08:00 | Use high-performance FindMatchLength to Optimize Snappy compression speed For RISC-V[skip ci]
+6f99459 | author 2025-07-29T09:45:06+01:00 | commit 2025-07-29T09:45:06+01:00 | Merge pull request #208 from wanghan-sanechips/riscv-benchmark-fix
+4793b4d | author 2025-07-29T09:44:35+01:00 | commit 2025-07-29T09:44:35+01:00 | Merge pull request #210 from anthony-zy/rv_findmatchlenght
+1d88de7 | author 2025-07-29T14:08:43+08:00 | commit 2025-07-29T14:08:43+08:00 | Use high-performance FindMatchLength to Optimize Snappy compression speed For RISC-V[skip ci]
+b68435f | author 2025-07-01T12:16:49+08:00 | commit 2025-07-28T18:23:35+08:00 | build: Update benchmark submodule for RISC-V - Pins to b20cea67 to fix illegal instruction - Verified on openEuler RISC-V
+6af9287 | author 2025-03-26T15:19:02+00:00 | commit 2025-03-26T15:19:22+00:00 | Release 1.2.2
+de19405 | author 2025-03-26T15:18:20+00:00 | commit 2025-03-26T15:18:20+00:00 | Merge pull request #203 from haney/msvc_shared
+4dd78f2 | author 2025-03-26T08:05:35-07:00 | commit 2025-03-26T08:10:25-07:00 | Export symbols from snappy_test_support when building shared
+b395cf7 | author 2025-03-26T14:58:01+00:00 | commit 2025-03-26T14:58:01+00:00 | Merge pull request #197 from rp42/main
+fa07e8a | author 2025-03-26T14:51:54+00:00 | commit 2025-03-26T14:51:54+00:00 | Fix data corruption when output of snappy compression is more than 4GB
+49087d4 | author 2025-03-21T15:43:01+00:00 | commit 2025-03-21T15:43:01+00:00 | Merge pull request #200 from gruenich/feature/cmake-3.10
+a688be4 | author 2025-03-21T16:23:19+01:00 | commit 2025-03-21T16:23:19+01:00 | [cmake] Require CMake version 3.10 or newer
+a6b9f87 | author 2025-01-31T12:58:54+00:00 | commit 2025-01-31T12:58:54+00:00 | Support clang-cl on Windows
+32ded45 | author 2024-08-17T19:03:10-07:00 | commit 2024-08-17T19:03:10-07:00 | Update CMakeLists NEON flag to reflect only AArch64 NEON optimizations
+fcf1982 | author 2024-08-17T19:01:52-07:00 | commit 2024-08-17T19:01:52-07:00 | Update bazel module
+58d911b | author 2024-08-17T19:00:38-07:00 | commit 2024-08-17T19:00:51-07:00 | Add missing functional include for std::less_equal
+b49982c | author 2024-08-17T18:49:28-07:00 | commit 2024-08-17T18:49:28-07:00 | Merge pull request #179 from mmorel-35/bzlmod
+07406b9 | author 2024-08-17T18:47:30-07:00 | commit 2024-08-17T18:47:30-07:00 | Merge pull request #181 from AtomicRobotMan0101/main
+2c94e11 | author 2024-05-21T19:36:39+00:00 | commit 2024-05-21T19:36:39+00:00 | Release version 1.2.1
+465b5b6 | author 2024-05-21T19:25:25+00:00 | commit 2024-05-21T19:25:53+00:00 | Restore old compression functions to preserve ABI
+dc3577f | author 2024-04-18T18:13:32+10:00 | commit 2024-04-18T18:13:32+10:00 | Update README.md
+09d30d3 | author 2024-04-13T11:01:40+02:00 | commit 2024-04-13T11:52:06+02:00 | chore(bazel): add MODULE.bazel files for bzlmod
+52820ea | author 2024-04-10T15:15:35+01:00 | commit 2024-04-10T15:15:35+01:00 | Merge pull request #178 from jjerphan/build/update-version-to-1.2.0
+ac6b63f | author 2024-04-08T14:14:45+02:00 | commit 2024-04-08T14:14:45+02:00 | Update version number to 1.2.0
+23b3286 | author 2024-04-04T20:04:38+01:00 | commit 2024-04-04T20:04:38+01:00 | Merge pull request #175 from Quuxplusone/suggest-override
+6b2eb70 | author 2024-04-04T19:00:14+00:00 | commit 2024-04-04T19:00:14+00:00 | Fix all compilation errors to be C++11 compliant
+ab38064 | author 2024-04-04T18:44:31+00:00 | commit 2024-04-04T18:44:31+00:00 | Fix compilation in the benchmark
+4e693db | author 2024-04-04T18:42:29+00:00 | commit 2024-04-04T18:42:29+00:00 | Use C++11 style instead of C++20
+a60fd60 | author 2024-04-04T18:36:37+00:00 | commit 2024-04-04T18:36:37+00:00 | Fix sync
+766d24c | author 2024-04-03T09:40:00+00:00 | commit 2024-04-04T18:27:00+00:00 | Zippy level 2 for denser compression and faster decompression
+4f5cf9a | author 2024-01-19T16:14:10+00:00 | commit 2024-04-04T18:26:53+00:00 | Internal changes
+8bf2640 | author 2024-01-17T14:15:50+00:00 | commit 2024-04-04T18:26:42+00:00 | Internal changes
+f0b0c9b | author 2024-01-13T00:33:31+00:00 | commit 2024-04-04T18:24:48+00:00 | Internal changes
+54d07d5 | author 2024-01-13T00:27:32+00:00 | commit 2024-04-04T18:21:10+00:00 | Restructure compression sampling for comparative analysis
+41a3ade | author 2017-12-18T15:09:02-05:00 | commit 2023-12-31T23:23:37-05:00 | Silence -Wdeprecated warning on clang
+8774875 | author 2023-12-29T13:43:26-05:00 | commit 2023-12-31T23:21:34-05:00 | Fix -Wsuggest-override warnings from Clang
+27f34a5 | author 2023-07-12T10:12:01-07:00 | commit 2023-07-12T11:12:48-07:00 | Fix -Wsign-compare warning
+c9f9edf | author 2023-04-14T16:49:56-07:00 | commit 2023-04-14T18:02:20-07:00 | Fixes for Windows bazel build.
+66a30b8 | author 2023-04-13T16:35:36-07:00 | commit 2023-04-13T17:10:32-07:00 | Add initial bazel build support for snappy.
+f725f67 | author 2023-04-12T16:24:31-07:00 | commit 2023-04-13T10:31:13-07:00 | Upgrade googletest to v1.13.0 release.
+8325392 | author 2023-04-13T10:03:01-07:00 | commit 2023-04-13T10:04:53-07:00 | Disable Wimplicit-int-float-conversion warning in googletest
+108139d | author 2023-04-11T12:56:14-07:00 | commit 2023-04-11T13:16:42-07:00 | Upgrade benchmark library to v1.7.1 release.
+00aa9ac | author 2023-04-11T11:39:51-07:00 | commit 2023-04-11T11:55:49-07:00 | Disable -Wsign-compare warning.
+cfc573e | author 2023-04-10T20:48:20-07:00 | commit 2023-04-11T10:38:23-07:00 | Define missing SNAPPY_PREFETCH macros.
+92f18e6 | author 2023-03-21T13:05:25-07:00 | commit 2023-03-29T17:31:17-07:00 | Add prefetch to zippy compress
+f603a02 | author 2023-03-16T13:35:07-07:00 | commit 2023-03-29T17:31:10-07:00 | Explicitly #include <utility> in snappy-internal.h
+9c42b71 | author 2023-03-16T09:20:43-07:00 | commit 2023-03-29T17:30:58-07:00 | Optimize check for uncommon decompression for ARM, saving two instructions and three cycles.
+dc05e02 | author 2023-03-08T15:39:47-08:00 | commit 2023-03-08T15:44:00-08:00 | Tag open source release 1.1.10.
+7b82423 | author 2023-01-23T09:50:52-08:00 | commit 2023-03-07T06:35:00-08:00 | The output buffer in DecompressBranchless is never read from and the source buffers are never written.  This allows us to defer any writes to the output buffer for an arbitrary amount of time as long as the writes all occur in the proper order.  When a MemCopy64 would have normally occurred we save away the source address and length.  Once we reach the location of the next write to the output buffer first perform the deferred copy.  This gives time for the source address calculation and length to finish before the deferred copy.
+30326e5 | author 2023-01-12T13:33:26+00:00 | commit 2023-01-12T13:33:26+00:00 | Merge pull request #150 from davemgreen:betterunalignedloads
+74960e8 | author 2022-11-22T09:59:27+00:00 | commit 2023-01-12T13:33:17+00:00 | Allow some buffer overwrite on literal emitting
+37f375d | author 2022-11-18T21:51:44+00:00 | commit 2023-01-12T13:33:10+00:00 | Add prefetch to zippy decompess,
+15e2a0e | author 2022-11-09T05:32:52+00:00 | commit 2023-01-12T13:33:01+00:00 | Add "cc" clobbers to inline asm that modifies flags.
+8881ba1 | author 2022-11-03T20:36:33+00:00 | commit 2023-01-12T13:32:54+00:00 | Improve the speed of hashing in zippy compression.
+a2d219a | author 2022-10-11T16:00:34+00:00 | commit 2023-01-12T13:32:43+00:00 | Modify MemCopy64 to use AVX 32 byte copies instead of SSE2 16 byte copies on capable x86 platforms.  This gives an average speedup of 6.87% on Milan and 1.90% on Skylake.
+984b191 | author 2022-10-08T21:41:20+02:00 | commit 2022-10-08T21:59:12+02:00 | Fix the remaining occurrence of non-const `std::string::data()`.
+974fcc4 | author 2022-10-08T03:11:32+02:00 | commit 2022-10-08T08:41:35+02:00 | Fix compilation errors under C++11.
+d644ca8 | author 2022-10-05T10:26:41+02:00 | commit 2022-10-05T10:38:16+02:00 | Fix warnings due to use of `__attribute__(always_inline)` without `inline`.
+9758c9d | author 2022-09-26T10:23:33-07:00 | commit 2022-09-29T09:32:28-07:00 | Add `snappy::CompressFromIOVec`.
+af720f9 | author 2022-07-27T15:28:16+00:00 | commit 2022-07-27T15:28:16+00:00 | Merge pull request #148 from pitrou:ubsan-ptr-add-overflow
+44caf79 | author 2022-06-09T14:28:22+00:00 | commit 2022-07-27T15:28:08+00:00 | Move the comment about non-overlap requirement from the implementation to the contract of `MemCopy64()`, and clarify that it applies to `size`, not to 64.
+d261d27 | author 2022-06-09T14:13:38+00:00 | commit 2022-07-27T15:27:58+00:00 | Optimize zippy MemCpy / MemMove during decompression
+6a2b78a | author 2022-04-27T15:16:35+00:00 | commit 2022-05-09T16:19:11+00:00 | Optimize Zippy compression for ARM by 5-10% by choosing csel instructions
+8dd58a5 | author 2022-01-24T09:05:38+00:00 | commit 2022-02-20T18:19:45+00:00 | Fix compilation for older GCC and Clang versions.
+6c6e890 | author 2022-01-17T11:41:53+00:00 | commit 2022-01-19T07:14:46+00:00 | Change LittleEndian loads/stores to use memcpy
+8b07ff1 | author 2022-01-12T16:58:28+00:00 | commit 2022-01-12T17:25:50+00:00 | Update contributing guidelines.
+64df9f2 | author 2021-11-30T19:46:18+01:00 | commit 2021-11-30T19:46:18+01:00 | Fix UBSan error (ptr + offset overflow)
+65dc7b3 | author 2021-10-28T04:39:14+00:00 | commit 2021-11-14T22:09:42+00:00 | Pass by reference the first argument of ExtractLowBytes to avoid UB of passing uninitialized argument by value.
+fe18b46 | author 2021-09-01T16:21:26+00:00 | commit 2021-09-01T16:57:31+00:00 | Switch CI to GitHub Actions.
+a7ddc14 | author 2021-08-31T19:47:38+00:00 | commit 2021-08-31T19:47:38+00:00 | Merge pull request #140 from JunHe77:adv
+aeb5de5 | author 2021-08-17T16:36:43+08:00 | commit 2021-08-30T09:51:37+08:00 | decompress: refine data depdency
+7062d7f | author 2021-08-30T01:36:24+00:00 | commit 2021-08-30T01:36:24+00:00 | Merge pull request #133 from JunHe77:simd
+cbb83a1 | author 2021-08-16T18:22:31+00:00 | commit 2021-08-16T18:26:33+00:00 | Migrate feature detection macro checks from #ifdef to #if.
+a8400f1 | author 2021-08-16T17:40:32+00:00 | commit 2021-08-16T17:42:27+00:00 | Add baseline CPU level to Travis CI.
+b9c9a98 | author 2021-08-14T08:15:44+00:00 | commit 2021-08-14T08:15:44+00:00 | Merge pull request #135 from JunHe77:remove_extra
+5c87bc6 | author 2021-08-13T23:24:49+00:00 | commit 2021-08-13T23:24:49+00:00 | Merge pull request #136 from JunHe77:ext_arm
+734b32b | author 2021-07-09T16:59:45+08:00 | commit 2021-08-12T15:45:46+08:00 | Add config and header file for NEON support
+ab9a572 | author 2021-07-09T16:49:06+08:00 | commit 2021-08-12T15:45:41+08:00 | Fix SSE3 and BMI2 compile error
+d643b9a | author 2021-08-03T15:36:20+08:00 | commit 2021-08-12T15:19:53+08:00 | decompress: add hint to remove extra AND
+f52721b | author 2021-08-06T14:46:53+08:00 | commit 2021-08-06T15:44:27+08:00 | decompression: optimize ExtractOffset for Arm
+f2db8f7 | author 2021-07-29T13:26:45+00:00 | commit 2021-08-02T14:50:16+00:00 | Move the extract masks variable out in zippy. I see a consistent 1.5-2% improvement for ARM. Probably because ARM has more relaxed address computation than x86 https://www.godbolt.org/z/bfM1ezx41. I don't think this is a compiler bug or it can do something about it
+c8f7641 | author 2021-07-28T15:32:22+00:00 | commit 2021-08-02T14:50:09+00:00 | Remove inline assembly as the bug in clang was fixed
+9cc3689 | author 2021-07-07T19:22:28+00:00 | commit 2021-08-02T14:49:57+00:00 | Optimize memset to pure SIMD because compilers generate consistently bad code. clang for ARM and gcc for x86 https://gcc.godbolt.org/z/oxeGG7aEx
+b4888f7 | author 2021-07-02T07:52:56+00:00 | commit 2021-07-05T01:05:54+00:00 | Optimize tag extraction for ARM with conditional increment instruction generation (csinc). For codegen see https://gcc.godbolt.org/z/a8z9j95Pv
+b3fb0b5 | author 2021-06-24T17:09:34+00:00 | commit 2021-07-05T01:05:44+00:00 | Enable vector byte shuffle optimizations on ARM NEON
+b638ebe | author 2021-05-25T02:17:44+00:00 | commit 2021-05-25T02:20:52+00:00 | Update Travis CI config.
+d8f5dd8 | author 2021-05-20T19:29:12+00:00 | commit 2021-05-25T02:20:42+00:00 | Clarify, in a comment, that offset/256 fits in 3 bits.  It has to in this context, because the other 5 bits in the byte are used for len-4 and the tag.
+2b63814 | author 2021-05-04T22:28:33+00:00 | commit 2021-05-04T22:53:34+00:00 | Tag open source release 1.1.9.
+9c1be17 | author 2021-04-19T00:59:10+00:00 | commit 2021-04-22T04:27:48+00:00 | 'size' remains unused if none of ZLIB, LZO and LZ4 are available.
+78650d1 | author 2021-03-11T23:09:04+00:00 | commit 2021-03-12T06:41:07+00:00 | Add project goals to CONTRIBUTING.md.
+5e7c14b | author 2021-03-08T17:24:08+00:00 | commit 2021-03-08T17:26:48+00:00 | Add stubs for abseil flags.
+80a2a10 | author 2021-03-08T17:21:22+00:00 | commit 2021-03-08T17:26:39+00:00 | Remove unused run_microbenchmarks flag.
+453942b | author 2021-02-16T22:35:17+00:00 | commit 2021-02-17T04:41:41+00:00 | Add absl::GetFlag and absl::SetFlag to uses of flags.
+ea368c2 | author 2020-12-16T19:27:39+00:00 | commit 2020-12-16T19:28:23+00:00 | Add AppVeyor status badge.
+d1d1f48 | author 2020-12-16T19:26:51+00:00 | commit 2020-12-16T19:28:12+00:00 | Remove unused include in snappy_benchmark.cc.
+4ebd8b2 | author 2020-12-16T19:07:59+00:00 | commit 2020-12-16T19:09:56+00:00 | Split benchmarks and test tools into separate targets.
+0793e2a | author 2020-12-16T03:02:51+00:00 | commit 2020-12-16T03:02:51+00:00 | Merge pull request #117 from cmumford:disable-osx-fuzzer
+ac55f84 | author 2020-12-16T02:56:14+00:00 | commit 2020-12-16T02:58:39+00:00 | Test stub improvements.
+6e9ae72 | author 2020-12-15T17:10:14-08:00 | commit 2020-12-15T17:10:14-08:00 | Disable fuzzing on OSX.
+402d888 | author 2020-12-15T12:01:28-08:00 | commit 2020-12-15T12:01:28-08:00 | Fixup for adding the third_party/{benchmark, googletest} submodules. (#115)
+6badb0a | author 2020-12-15T19:49:13+00:00 | commit 2020-12-15T19:49:13+00:00 | Merge pull request #114 from cmumford:werror-only-clang
+bc53daa | author 2020-12-15T11:19:53-08:00 | commit 2020-12-15T11:19:53-08:00 | Fixed endif clause.
+e9a6a08 | author 2020-12-15T11:17:28-08:00 | commit 2020-12-15T11:17:28-08:00 | Matching clang.
+955a5dd | author 2020-12-15T11:02:17-08:00 | commit 2020-12-15T11:02:17-08:00 | Building with `-Werror` only with clang.
+42d1dd7 | author 2020-12-15T09:13:57-08:00 | commit 2020-12-15T09:16:39-08:00 | Fix CHECK_EQ to call ok() instead of CheckSuccess().
+eaaa0ed | author 2020-12-15T08:49:01-08:00 | commit 2020-12-15T08:49:01-08:00 | Fixup for adding the third_party/{benchmark, googletest} submodules. (#111)
+e1e91ee | author 2020-12-15T06:20:22+00:00 | commit 2020-12-15T06:21:47+00:00 | Rework file:: stubs.
+6aa79cb | author 2020-12-15T06:17:23+00:00 | commit 2020-12-15T06:18:35+00:00 | Wrap snappy_unittest in an anonymous namespace and remove static from functions.
+bae9f9b | author 2020-12-14T20:27:33-08:00 | commit 2020-12-14T20:27:33-08:00 | Fixup for adding the third_party/{benchmark, googletest} submodules. (#110)
+5f913be | author 2020-12-15T04:14:06+00:00 | commit 2020-12-15T04:14:46+00:00 | Fix unused local variable warnings.
+549685a | author 2020-12-14T21:26:01+00:00 | commit 2020-12-14T21:27:31+00:00 | Remove custom testing and benchmarking code.
+11f9a77 | author 2020-12-14T09:35:37-08:00 | commit 2020-12-14T09:40:22-08:00 | Add Travis-CI build status badge to README.md.
+4954096 | author 2020-12-14T09:10:05-08:00 | commit 2020-12-14T09:11:46-08:00 | Update Travis CI config.
+8995ffa | author 2020-12-14T09:58:26+00:00 | commit 2020-12-14T09:59:34+00:00 | Replace #pragma nounroll with equivalent used elsewhere.
+d1daa83 | author 2020-12-14T09:38:48+00:00 | commit 2020-12-14T09:59:23+00:00 | Remove inline qualifier from static variables.
+3b57165 | author 2020-12-10T00:30:54+00:00 | commit 2020-12-14T02:48:03+00:00 | 1) Improve the lookup table data to require less instructions to extract the necessary data. We now store len - offset in a signed int16, this happens to remove masking offset in the calculations and the calculations that need to be done precisely give the flags that we need for testing correctness. 2) Replace offset extraction with a lookup mask. This is less uops and is needed because we need to special case type 3 to always return 0 as to properly trigger the fallback. 3) Unroll the loop twice, this removes some loop-condition checks AND it improves the generated assembly. The loop variables tend to end up in a different register requiring mov's having two consecutive copies allows the elision of the mov's.
+a9730ed | author 2020-12-09T02:27:22+00:00 | commit 2020-12-14T02:47:49+00:00 | Optimize zippy decompression by making IncrementalCopy faster.
+56c2c24 | author 2020-12-03T03:15:10+00:00 | commit 2020-12-03T22:52:52+00:00 | Internal change
+a94be58 | author 2020-12-03T00:50:04+00:00 | commit 2020-12-03T22:52:41+00:00 | Optimize zippy decompression by making IncrementalCopy faster.
+01a566f | author 2020-11-19T13:42:42+00:00 | commit 2020-11-19T17:06:26+00:00 | Fix opensource version
+616b822 | author 2020-11-18T21:10:24+00:00 | commit 2020-11-18T23:22:04+00:00 | Add LZ4 as a benchmark option. Snappy is starting to look really good compared to LZ4. LZ4 is considered the fastest solution by many on internet. We now see that Snappy is actually becoming very competitive with compression a little faster and decompression slower but certainly not terribly slower.
+e4a6e97 | author 2020-11-16T15:10:23+00:00 | commit 2020-11-18T23:21:55+00:00 | Extend validate benchmarks over all types and also add a medley for validation.
+719bed0 | author 2020-11-14T21:55:24+00:00 | commit 2020-11-18T23:21:47+00:00 | Bug fix. Error on 0 offset copies.
+289c8a3 | author 2020-11-14T15:27:36+00:00 | commit 2020-11-18T23:21:38+00:00 | Make zippy decompression branchless
+3bfa265 | author 2020-11-13T17:58:32+00:00 | commit 2020-11-18T23:21:30+00:00 | Revert zippy optimization that causes heap buffer overflows.
+4d2dc9d | author 2020-11-13T16:26:13+00:00 | commit 2020-11-18T23:21:21+00:00 | Optimize zippy unzipping by upto >10% by making IncrementalCopy faster.
+11e5165 | author 2020-11-13T13:12:41+00:00 | commit 2020-11-18T23:21:12+00:00 | Add a benchmark that decreased the branch prediction memorization by increasing the amount of independent branches executed per benchmark iteration.
+6835abd | author 2020-11-09T23:32:45+00:00 | commit 2020-11-18T23:20:58+00:00 | Change hash function for Compress.
+368b01c | author 2020-11-03T20:51:55+00:00 | commit 2020-11-03T20:51:55+00:00 | Merge pull request #107 from jsteemann:bug-fix/fix-compile-warning
+1ce58af | author 2020-11-02T17:46:36+00:00 | commit 2020-11-03T20:30:24+00:00 | Fix the use of op + len when op is nullptr and len is non-zero. See https://reviews.llvm.org/D67122 for some discussion of why this can matter. I don't think this should have any noticeable effect on performance.
+0b990db | author 2020-10-30T17:37:07+00:00 | commit 2020-11-03T20:30:11+00:00 | Run clang-format
+cb2b3c7 | author 2020-10-29T21:50:50+01:00 | commit 2020-10-29T21:50:50+01:00 | fix compile warnings due to missing override specifiers
+7ffaf77 | author 2020-07-15T17:34:03+00:00 | commit 2020-10-07T21:12:27+00:00 | Replace ARCH_K8 with __x86_64__.
+4dd277f | author 2020-07-10T22:21:23+00:00 | commit 2020-07-11T01:54:52+00:00 | Replace the division with a constant table in IncrementalCopy
+f16eda3 | author 2020-05-21T21:30:02+00:00 | commit 2020-06-01T23:46:44+00:00 | Correct uninitialized variable.
+837f38b | author 2020-05-06T15:55:59+00:00 | commit 2020-05-06T16:07:47+00:00 | Revise stubs for ARCH_{K8,PPC,ARM}.
+e1353b9 | author 2020-05-05T20:17:32+00:00 | commit 2020-05-05T20:18:12+00:00 | Remove ARCH_* guards around Bits::FindLSBSetNonZero64().
+c98344f | author 2020-05-05T16:13:04+00:00 | commit 2020-05-05T16:15:02+00:00 | Fix Clang/GCC compilation warnings.
+113cd97 | author 2020-05-04T12:31:03+00:00 | commit 2020-05-04T12:32:00+00:00 | Tighten types on a few for loops.
+abde3ab | author 2020-04-30T02:00:33+00:00 | commit 2020-04-30T02:09:07+00:00 | Fix Travis CI build.
+e650668 | author 2020-04-30T01:03:12+00:00 | commit 2020-04-30T01:19:26+00:00 | Fix accidental double std:: qualifiers.
+63620c0 | author 2020-04-29T22:31:17+00:00 | commit 2020-04-29T22:31:55+00:00 | Add some std:: qualifiers to types and functions.
+5417da6 | author 2020-04-29T19:32:47+00:00 | commit 2020-04-29T19:38:03+00:00 | Switch from C headers to C++ headers.
+251d935 | author 2020-04-14T15:48:25+00:00 | commit 2020-04-14T16:50:30+00:00 | Remove #include <string> from snappy-stubs-public.h.
+4f195ae | author 2020-04-14T00:37:10+00:00 | commit 2020-04-14T00:38:04+00:00 | Remove mismatched #endif.
+041c608 | author 2020-04-14T00:19:00+00:00 | commit 2020-04-14T00:22:20+00:00 | Remove platform-dependent code for unaligned loads/stores.
+27ff130 | author 2020-04-13T22:30:24+00:00 | commit 2020-04-13T22:30:59+00:00 | Remove platform-dependent code for little-endian loads and stores.
+a4cdb5d | author 2020-04-13T19:47:34+00:00 | commit 2020-04-13T19:51:05+00:00 | Introduce SNAPPY_ATTRIBUTE_ALWAYS_INLINE.
+231b8be | author 2020-04-12T20:03:50+00:00 | commit 2020-04-12T20:10:03+00:00 | Migrate to standard integral types.
+14bef66 | author 2020-04-12T00:01:01+00:00 | commit 2020-04-12T00:06:15+00:00 | Modernize memcpy() and memmove() usage.
+d674348 | author 2020-03-31T02:46:46+00:00 | commit 2020-04-11T04:41:15+00:00 | Improve zippy with 5-10%.
+4dfcad9 | author 2020-03-27T23:17:50+00:00 | commit 2020-04-11T04:41:07+00:00 | assertion failure on darwin_x86_64, have to investigage
+e191787 | author 2020-03-27T16:35:10+00:00 | commit 2020-04-11T04:40:57+00:00 | assertion failure on darwin_x86_64, have to investigage
+0faf563 | author 2020-03-27T14:57:37+00:00 | commit 2020-04-11T04:40:48+00:00 | This cl does two things 1) It shaves of a few cycles from the data dependency chain. By using "shrd" instead of a load. 2) The important loop is finding small copies (4-12) which are either "copy 1", or "copy 2" depending if the offset fits <2048. It turns out that this is a branch that is mispredicted often. Due to the long dependency chain the CPU is running with IPC~1 anyway so we can freely add instructions to instead emit copies branchfree. This reduces the branch misspredicts from 15% to 11% (for BM_ZFlat/6 txt1) and from 5.6% to 4% (for BM_ZFlat/10 or pb).
+0c7ed08 | author 2020-03-25T15:24:14+00:00 | commit 2020-04-11T04:40:39+00:00 | The result on protobuf benchmark is around 19%. Results vary by their propensity for compression. As the frequency of finding matches influences the amount of branch misspredicts and the amount of hashing.
+3c77e01 | author 2020-02-12T18:04:58+00:00 | commit 2020-04-11T04:40:29+00:00 | 1) Make the output pointer a local variable such it doesn't need a load add store on it's loop carried dependency chain. 2) Reduce the input pointer loop carried dependency chain from 7 cycles to 4 cycles by using pre-loading. This is a very subtle point. 3) Just brutally copy 64 bytes which removes a difficult to predict branch from the inner most loop. There is enough bandwidth to do so in the intrinsic cycles of the loop. 4) Implement limit pointers that include the slop region. This removes unnecessary instructions from the hot path. 5) It seems the removal of the difficult to predict branch has removed the code sensitivity to alignment, so remove the asm nop's.
+9eabb7b | author 2020-02-07T14:38:49+00:00 | commit 2020-04-11T04:40:20+00:00 | Cut a load from the critical dependency chain of the input pointer by speculating the uncommon case of COPY_4 is not happening.
+cddd9c0 | author 2020-01-31T09:44:03+00:00 | commit 2020-04-11T04:40:09+00:00 | Improve comments in IncrementalCopy, add an assert.
+537f4ad | author 2020-01-14T10:05:25-08:00 | commit 2020-01-14T10:58:53-08:00 | Tag open source release 1.1.8.
+b5477a8 | author 2020-01-10T07:41:30-08:00 | commit 2020-01-14T10:58:42-08:00 | Optimize IncrementalCopy: There are between 1 and 4 copy iterations. Allow FDO to work with full knowledge of the probabilities for each branch.
+f5acee9 | author 2019-11-11T11:58:12-08:00 | commit 2019-11-11T12:05:59-08:00 | Move CI to Visual Studio 2019.
+26410cc | author 2019-11-10T14:10:50-08:00 | commit 2019-11-10T14:10:50-08:00 | Merge pull request #85 from bitomaxsp:patch-1
+0eec45e | author 2019-11-07T21:38:01-08:00 | commit 2019-11-07T22:39:04-08:00 | Align CMake configuration with related projects.
+6617df5 | author 2019-11-05T15:13:05-08:00 | commit 2019-11-05T16:35:29-08:00 | Remove redundant PROJECT_SOURCE_DIR usage from CMake config.
+f48c38f | author 2019-11-04T00:06:23-08:00 | commit 2019-11-04T00:09:19-08:00 | Fix one forgotten instance of StringPrintf -> StrFormat.
+c921270 | author 2019-11-03T23:22:24-08:00 | commit 2019-11-03T23:24:02-08:00 | Fix build errors.
+eb2eb73 | author 2019-11-03T21:37:17-08:00 | commit 2019-11-03T21:51:20-08:00 | Test CMake installation on Travis.
+8f32e3f | author 2019-10-30T12:02:30-07:00 | commit 2019-11-03T21:51:08-08:00 | Internal changes
+3894597 | author 2019-10-17T14:17:49+02:00 | commit 2019-10-17T14:17:49+02:00 | Allow build with different standard if lib used as a subproject
+e9e11b8 | author 2019-09-29T20:32:50-07:00 | commit 2019-09-29T20:39:28-07:00 | Fix Travis CI build.
+9dabbca | author 2019-09-27T17:13:37-07:00 | commit 2019-09-28T09:04:06-07:00 | Remove snappy::string alias to std::string.
+62363d9 | author 2019-09-26T10:47:14-07:00 | commit 2019-09-26T10:57:29-07:00 | Fully qualify std::string.
+d837d5c | author 2019-08-21T09:11:03-07:00 | commit 2019-08-21T09:11:04-07:00 | Merge pull request #80 from tmm1:patch-2
+44d84ad | author 2019-08-20T17:08:45-07:00 | commit 2019-08-20T17:17:53-07:00 | Fix benchmarks.
+c6bf117 | author 2019-08-20T11:01:22-07:00 | commit 2019-08-20T13:16:53-07:00 | Fix benchmarks.
+6219c77 | author 2019-08-20T07:14:07-07:00 | commit 2019-08-20T13:16:41-07:00 | Fix unused variable warnings in fuzzers.
+5a57d32 | author 2019-08-19T23:23:23-07:00 | commit 2019-08-19T23:43:34-07:00 | Rename zippy_*_fuzzer.cc -> snappy_*_fuzzer.cc.
+fd79e6f | author 2019-08-19T14:30:12-07:00 | commit 2019-08-19T14:30:13-07:00 | Merge pull request #78 from bshastry:libfuzzer-harness
+4c7f2d5 | author 2019-07-10T17:38:22-07:00 | commit 2019-08-19T14:30:00-07:00 | Add BM_ZFlatAll, BM_ZFlatIncreasingTableSize benchmarks to see how good zippy performs when it is processing different data one after the other.
+a58d4b0 | author 2019-07-27T10:57:49+02:00 | commit 2019-07-27T10:57:49+02:00 | Update travis config for fuzzer builds
+d926a6b | author 2019-07-20T12:49:48-07:00 | commit 2019-07-20T12:49:48-07:00 | Updated to match .gitignore from google/leveldb
+6662dfb | author 2019-07-13T13:08:35-07:00 | commit 2019-07-13T13:08:35-07:00 | Create .gitignore
+d71375b | author 2019-06-28T20:49:35+02:00 | commit 2019-07-12T14:42:48+02:00 | Add libFuzzer harnesses, a cmake option to build them
+156cd89 | author 2019-06-13T16:24:20-07:00 | commit 2019-06-14T15:40:42-07:00 | Removed reference to deprecated autotools.
+fe702ad | author 2019-05-25T14:34:40-07:00 | commit 2019-05-25T14:37:17-07:00 | Use GCC 9 on Travis CI
+a3e012d | author 2019-05-16T11:07:39-07:00 | commit 2019-05-16T11:11:34-07:00 | The snappy landing page at http://google.github.io/snappy/ is served by [GitHub Pages](https://pages.github.com/) and lives in the gh-pages branch. This changes moves the page contents to a more easily accessed Markdown file.
+4312f49 | author 2019-05-16T11:11:20-07:00 | commit 2019-05-16T11:11:21-07:00 | Merge pull request #75 from Maikuolan:patch-1
+407712f | author 2019-05-14T14:27:56-07:00 | commit 2019-05-14T14:27:56-07:00 | Merge pull request #76 from abyss7:patch-1
+8c188a6 | author 2019-05-14T10:57:51-07:00 | commit 2019-05-14T11:05:38-07:00 | Minor typo fix in README.
+c76b053 | author 2019-05-13T09:30:17-07:00 | commit 2019-05-14T11:02:57-07:00 | Sync TODO and comment processing with external repo.
+54b6379 | author 2019-05-09T13:27:02-07:00 | commit 2019-05-13T10:11:19-07:00 | Changed CMake version from 3.4 to that in CMakeLists.txt in README.
+0af4349 | author 2019-04-29T15:10:15-07:00 | commit 2019-05-13T10:11:19-07:00 | Update Travis CI configuration.
+877cc86 | author 2019-04-22T11:16:39-07:00 | commit 2019-05-13T10:11:19-07:00 | Fixed formatted (bash/c++) sections of README.md.
+02cf187 | author 2019-04-04T08:17:45-07:00 | commit 2019-05-13T10:11:12-07:00 | Remove MSan exemption for _bzhi_u32, since LLVM now handles it correctly.
+be831dc | author 2019-04-25T18:44:08+03:00 | commit 2019-04-25T18:44:08+03:00 | Fix compilation
+d58cd61 | author 2019-02-15T09:00:14-08:00 | commit 2019-02-26T18:28:14-08:00 | Remove MSBuild section from AppVeyor configuration.
+c197d68 | author 2019-01-22T12:50:51-08:00 | commit 2019-02-26T18:27:31-08:00 | Optimize snappy compression by about 2.2%.
+3f194ac | author 2019-01-08T13:26:32-08:00 | commit 2019-01-08T13:49:15-08:00 | Convert DCHECK to assert.
+97a20b4 | author 2019-01-08T11:31:10-08:00 | commit 2019-01-08T13:48:30-08:00 | Reduce the LeftShiftOverflows() table size.
+4f0adca | author 2019-01-08T06:06:34-08:00 | commit 2019-01-08T06:44:11-08:00 | Wrap BMI2 instruction usage in support checks.
+46768e3 | author 2019-01-07T16:52:08-08:00 | commit 2019-01-08T06:35:12-08:00 | Optimize decompression by about 0.82%.
+fdba21f | author 2019-01-06T13:06:38-08:00 | commit 2019-01-06T13:49:33-08:00 | Fix typo in two argument names in stubs.
+81d444e | author 2019-01-06T11:48:31-08:00 | commit 2019-01-06T12:49:08-08:00 | Remove direct use of _builtin_clz.
+9a6fa91 | author 2019-01-06T11:47:58-08:00 | commit 2019-01-06T12:48:39-08:00 | Remove use of std::uniform_distribution<uint8_t>.
+3fcbc47 | author 2019-01-04T14:35:15-08:00 | commit 2019-01-04T19:09:39-08:00 | Use std random number generators in tests.
+925c309 | author 2019-01-03T20:39:15-08:00 | commit 2019-01-04T19:09:15-08:00 | Convert DCHECK to assert.
+02de4ff | author 2019-01-02T17:51:12-08:00 | commit 2019-01-04T19:09:07-08:00 | Update Travis CI configuration.
+f7aece1 | author 2018-12-15T01:23:22-08:00 | commit 2019-01-04T19:09:01-08:00 | Add comment explaining MSan false-positive workaround
+5913c5f | author 2018-12-13T17:20:06-08:00 | commit 2019-01-04T19:08:53-08:00 | Don't use _bzhi_u32 under MSan
+136b3eb | author 2018-12-12T07:14:02-08:00 | commit 2019-01-04T19:08:39-08:00 | If BMI instructions are available, use BZHI to extract low bytes.
+eb47f79 | author 2018-12-03T17:27:56-08:00 | commit 2019-01-04T19:08:30-08:00 | Optimize by about 0.5%.
+254966c | author 2018-11-06T13:12:05-08:00 | commit 2019-01-04T19:08:11-08:00 | Migrate to use absl::random
+53a38e5 | author 2018-10-16T12:28:52-07:00 | commit 2019-01-04T19:07:49-08:00 | Reduce number of allocations when compressing and simplify the code.
+df5548c | author 2018-10-15T13:26:59-07:00 | commit 2019-01-04T19:07:40-08:00 | Use sized deallocation when releasing Zippy's scratch buffers.
+1b7466e | author 2018-08-28T08:47:31-07:00 | commit 2019-01-04T19:07:28-08:00 | Compute the wordmask instead of looking it up in a table.
+a866f71 | author 2018-12-14T17:12:32+08:00 | commit 2018-12-14T17:12:32+08:00 | Update README to use HTTPS instead of HTTP.
+ea660b5 | author 2018-08-17T12:02:02-07:00 | commit 2018-08-17T14:31:23-07:00 | Fix unused private field warning in NDEBUG builds.
+7fefd23 | author 2018-08-16T10:44:34-07:00 | commit 2018-08-16T11:36:45-07:00 | C++11 guarantees <cstddef> and <cstdint>.
+db082d2 | author 2018-08-16T10:17:06-07:00 | commit 2018-08-16T11:36:19-07:00 | Remove GCC on OSX from the Travis CI matrix.
+ad82620 | author 2018-08-09T10:58:55-07:00 | commit 2018-08-09T12:08:12-07:00 | Move pshufb_fill_patterns from snappy-internal.h to snappy.cc.
+73c31e8 | author 2018-08-08T14:41:36-07:00 | commit 2018-08-08T22:25:14-07:00 | Fix Visual Studio build.

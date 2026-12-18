@@ -1,0 +1,33 @@
+af06845 | author 2019-01-26T20:21:35-08:00 | commit 2019-01-26T20:21:35-08:00 | Add a Reset function
+ae18d6b | author 2018-08-23T17:42:36-07:00 | commit 2018-08-23T17:42:36-07:00 | Add go.mod and release v1
+5804607 | author 2018-08-01T16:32:06-07:00 | commit 2018-08-01T16:32:06-07:00 | Fix formatting
+d26f376 | author 2018-08-01T16:31:34-07:00 | commit 2018-08-01T16:31:34-07:00 | Merge pull request #24 from mbrancato/master
+32e698a | author 2018-06-23T01:11:06-04:00 | commit 2018-06-23T01:11:06-04:00 | Shift up the preference of the USERPROFILE variable
+3864e76 | author 2018-05-23T11:45:22+02:00 | commit 2018-05-23T11:45:22+02:00 | On plan9, prefer lowercase "home" env var
+ddd64a0 | author 2018-05-23T02:39:47-07:00 | commit 2018-05-23T02:39:47-07:00 | Merge pull request #15 from knu/improve_getent_fallback
+83b4fcd | author 2016-08-02T13:05:20+09:00 | commit 2018-05-23T14:56:16+09:00 | Use dscl(1) on Darwin instead of getent(1)
+b8bc1bf | author 2016-12-03T11:45:07-08:00 | commit 2016-12-03T11:45:07-08:00 | Fix broken logic merged from #9
+756f7b1 | author 2016-06-21T10:42:43-07:00 | commit 2016-06-21T10:42:43-07:00 | Merge pull request #14 from leighmcculloch/windows-test-fix
+9440e2c | author 2016-06-21T00:02:50-07:00 | commit 2016-06-21T00:22:27-07:00 | Use path/filepath over hardcoded path separators.
+1111e45 | author 2016-06-05T20:01:22-07:00 | commit 2016-06-05T20:01:22-07:00 | Merge pull request #12 from rodcloutier/master
+f82c0a5 | author 2016-06-05T21:59:22-04:00 | commit 2016-06-05T21:59:22-04:00 | Acknowledge and prefer HOME environment variable on Windows
+981ab34 | author 2016-03-01T10:31:30-08:00 | commit 2016-03-01T10:31:30-08:00 | Merge pull request #9 from LC2010/master
+fc14d49 | author 2015-12-22T21:04:25+08:00 | commit 2015-12-22T21:04:25+08:00 | fixed getent missing check bug
+d682a8f | author 2015-10-24T22:24:27-07:00 | commit 2015-10-24T22:24:27-07:00 | Merge pull request #8 from tianon/env-resiliency
+c689559 | author 2015-10-06T09:47:39-07:00 | commit 2015-10-16T12:32:50-07:00 | Update "dirUnix" to use "getent" and only fallback to shell if that fails
+df55a15 | author 2015-08-31T12:03:04-07:00 | commit 2015-08-31T12:03:04-07:00 | Merge pull request #7 from sselph/master
+c76f73d | author 2015-08-31T14:56:22-04:00 | commit 2015-08-31T14:56:22-04:00 | Slight tweak to when to lock for writing.
+9232223 | author 2015-08-29T21:01:46-04:00 | commit 2015-08-29T21:01:46-04:00 | Switch from atomic.Value to sync.RWMutex for backward compatibility
+56f508a | author 2015-08-22T16:45:38-07:00 | commit 2015-08-22T16:45:38-07:00 | use sync/atomic.Value for concurrency safe caching
+79345c8 | author 2015-08-22T16:37:54-07:00 | commit 2015-08-22T16:37:54-07:00 | Merge pull request #1 from rubenv/master
+1f6da4a | author 2015-04-17T15:12:18-07:00 | commit 2015-04-17T15:12:18-07:00 | Merge pull request #6 from Matt3o12/master
+f47e1fe | author 2015-04-17T23:42:35+02:00 | commit 2015-04-17T23:42:35+02:00 | Fixed a bug which would expand string incorrectly under *NIX.
+7d2d8c8 | author 2014-09-13T09:59:50-07:00 | commit 2014-09-13T09:59:50-07:00 | Just make len 0 a special case
+214ec58 | author 2014-09-13T09:50:19-07:00 | commit 2014-09-13T09:50:19-07:00 | Merge pull request #2 from bredov/pull-request
+ec9ca95 | author 2014-09-13T08:17:03+04:00 | commit 2014-09-13T08:17:03+04:00 | Fix Expand for path of len <= 1.
+5b776f7 | author 2014-08-27T17:23:53+02:00 | commit 2014-08-27T17:23:53+02:00 | Cache homedir between invocations.
+0af1630 | author 2014-08-19T11:58:45-07:00 | commit 2014-08-19T11:58:45-07:00 | Update README
+bd2f203 | author 2014-08-19T11:48:28-07:00 | commit 2014-08-19T11:48:28-07:00 | Update README
+ecd0922 | author 2014-08-19T11:43:46-07:00 | commit 2014-08-19T11:43:46-07:00 | Expand
+b978440 | author 2014-08-19T11:38:27-07:00 | commit 2014-08-19T11:38:27-07:00 | LICENSE
+b40ba20 | author 2014-08-19T11:36:31-07:00 | commit 2014-08-19T11:36:31-07:00 | Initial commit

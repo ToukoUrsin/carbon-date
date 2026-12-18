@@ -1,0 +1,40 @@
+ef6905c | author 2014-06-27T08:25:42+09:00 | commit 2014-06-27T08:25:42+09:00 | fix tests
+e086682 | author 2014-06-20T21:15:12+09:00 | commit 2014-06-20T21:15:12+09:00 | rename helpers
+5378f97 | author 2014-04-24T16:02:36+09:00 | commit 2014-04-24T16:02:36+09:00 | wip
+811c9ed | author 2014-04-23T13:17:26+09:00 | commit 2014-04-23T13:17:26+09:00 | wip
+2f23c41 | author 2014-04-16T08:42:40+09:00 | commit 2014-04-16T08:42:40+09:00 | first working version
+c51f47b | author 2014-03-19T18:10:48+09:00 | commit 2014-03-19T18:10:48+09:00 | cleanup
+d191d75 | author 2014-03-04T14:13:01+09:00 | commit 2014-03-04T14:13:01+09:00 | rename helpers
+ac06fb6 | author 2014-03-03T16:53:57+09:00 | commit 2014-03-03T16:53:57+09:00 | handle edge case
+30e36d9 | author 2014-02-26T17:27:09+09:00 | commit 2014-02-26T17:27:09+09:00 | first working version
+ec69d4d | author 2014-02-04T15:50:14+09:00 | commit 2014-02-04T15:50:14+09:00 | wip
+d6bda3c | author 2014-01-31T11:53:35+09:00 | commit 2014-01-31T11:53:35+09:00 | wip
+d010c30 | author 2013-12-24T13:39:29+09:00 | commit 2013-12-24T13:39:29+09:00 | bump version
+8ac0ae0 | author 2013-12-23T11:54:50+09:00 | commit 2013-12-23T11:54:50+09:00 | fix tests
+9420fd8 | author 2013-11-15T15:36:00+09:00 | commit 2013-11-15T15:36:00+09:00 | wip
+6452d84 | author 2013-11-08T13:35:30+09:00 | commit 2013-11-08T13:35:30+09:00 | add core module
+e939f41 | author 2013-11-07T21:00:17+09:00 | commit 2013-11-07T21:00:17+09:00 | cleanup
+1343946 | author 2013-09-09T13:01:32+09:00 | commit 2013-09-09T13:01:32+09:00 | rename helpers
+e5c2604 | author 2013-08-13T17:12:42+09:00 | commit 2013-08-13T17:12:42+09:00 | handle edge case
+d382d5e | author 2013-08-05T13:58:32+09:00 | commit 2013-08-05T13:58:32+09:00 | add tests
+485cd2a | author 2013-07-15T16:57:27+09:00 | commit 2013-07-15T16:57:27+09:00 | add tests
+af5529e | author 2013-07-04T18:46:10+09:00 | commit 2013-07-04T18:46:10+09:00 | add example
+2a73011 | author 2013-05-22T16:35:06+09:00 | commit 2013-05-22T16:35:06+09:00 | bump version
+eb0ff1f | author 2013-05-07T10:54:33+09:00 | commit 2013-05-07T10:54:33+09:00 | cleanup
+3999048 | author 2013-03-28T15:05:59+09:00 | commit 2013-03-28T15:05:59+09:00 | fix tests
+113eb8b | author 2013-02-11T08:27:43+09:00 | commit 2013-02-11T08:27:43+09:00 | improve error handling
+54be022 | author 2013-01-11T16:55:11+09:00 | commit 2013-01-11T16:55:11+09:00 | small fixes
+700c19c | author 2012-12-28T12:32:26+09:00 | commit 2012-12-28T12:32:26+09:00 | handle edge case
+608fcc2 | author 2012-10-02T10:44:34+09:00 | commit 2012-10-02T10:44:34+09:00 | add example
+9d0de5c | author 2012-10-01T14:04:22+09:00 | commit 2012-10-01T14:04:22+09:00 | add license
+4d9b3c9 | author 2012-09-24T21:18:45+09:00 | commit 2012-09-24T21:18:45+09:00 | cleanup
+3fef30d | author 2012-09-13T11:08:45+09:00 | commit 2012-09-13T11:08:45+09:00 | cleanup
+ed9730e | author 2012-08-22T11:13:18+09:00 | commit 2012-08-22T11:13:18+09:00 | first working version
+0ba93ae | author 2012-08-09T11:03:33+09:00 | commit 2012-08-09T11:03:33+09:00 | first working version
+0aebbcc | author 2012-05-28T10:43:41+09:00 | commit 2012-05-28T10:43:41+09:00 | wip
+9cbb9f9 | author 2012-05-18T10:04:10+09:00 | commit 2012-05-18T10:04:10+09:00 | add license
+525c22a | author 2012-05-11T11:54:39+09:00 | commit 2012-05-11T11:54:39+09:00 | update README
+10717e8 | author 2012-03-27T12:34:59+09:00 | commit 2012-03-27T12:34:59+09:00 | add tests
+18b9349 | author 2012-03-21T15:55:29+09:00 | commit 2012-03-21T15:55:29+09:00 | add license
+fda10b5 | author 2012-01-18T10:45:45+09:00 | commit 2012-01-18T10:45:45+09:00 | initial commit
+f1f53db | author 2012-01-09T14:16:27+09:00 | commit 2012-01-09T14:16:27+09:00 | Initial commit

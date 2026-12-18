@@ -1,0 +1,71 @@
+83eea72 | author 2025-06-18T15:25:44-04:00 | commit 2025-06-18T15:25:44-04:00 | remove hackathon
+700dc55 | author 2025-06-04T08:41:09-04:00 | commit 2025-06-04T08:41:09-04:00 | add hackai
+e6cbc64 | author 2025-05-15T16:31:06+02:00 | commit 2025-05-15T16:31:06+02:00 | fallom
+b4b7ff9 | author 2025-05-01T12:10:25-04:00 | commit 2025-05-01T12:10:25-04:00 | add fallom
+02b1a07 | author 2025-04-28T10:48:52-04:00 | commit 2025-04-28T10:48:52-04:00 | remove a bunch of noise
+50bc898 | author 2025-04-03T11:16:16-04:00 | commit 2025-04-03T11:16:16-04:00 | add plaud notepin
+e21f83f | author 2025-03-16T10:26:40-04:00 | commit 2025-03-16T10:26:40-04:00 | remove tripleten and add spinai
+b45f036 | author 2025-02-14T19:47:11-05:00 | commit 2025-02-14T19:47:11-05:00 | add mintlify docs updater
+824fd4e | author 2025-02-14T19:19:17-05:00 | commit 2025-02-14T19:19:17-05:00 | add new spinai yt video
+50f0769 | author 2025-02-06T16:40:29-05:00 | commit 2025-02-06T16:40:29-05:00 | add github code reviewer
+a8b61a4 | author 2025-01-27T16:29:27-05:00 | commit 2025-01-27T16:29:27-05:00 | update with new resume checklist stuff
+b4f368a | author 2025-01-21T08:24:56-05:00 | commit 2025-01-21T08:24:56-05:00 | add tripleTen
+fc90049 | author 2025-01-04T11:05:17-05:00 | commit 2025-01-04T11:05:17-05:00 | add spinai
+fed9114 | author 2025-01-02T11:16:38-05:00 | commit 2025-01-02T11:16:38-05:00 | add daily ship
+c0bc72e | author 2024-12-04T12:33:37-05:00 | commit 2024-12-04T12:33:37-05:00 | links
+0c0e4b7 | author 2024-11-15T12:27:06-05:00 | commit 2024-11-15T12:27:06-05:00 | fix analytics
+97f24c1 | author 2024-11-15T12:21:08-05:00 | commit 2024-11-15T12:21:08-05:00 | add jetbrains stuff
+c8720f7 | author 2024-11-06T12:30:47-05:00 | commit 2024-11-06T12:30:47-05:00 | update hyrd link
+4dd0224 | author 2024-10-29T10:14:53-04:00 | commit 2024-10-29T10:14:53-04:00 | remove codedex
+5b4baee | author 2024-10-24T10:41:11-04:00 | commit 2024-10-24T10:41:11-04:00 | add latest yt video
+76f655e | author 2024-10-24T10:39:50-04:00 | commit 2024-10-24T10:39:50-04:00 | add another category
+0d200d0 | author 2024-10-24T10:39:24-04:00 | commit 2024-10-24T10:39:24-04:00 | add scrimba
+da77c1d | author 2024-10-21T16:18:57-04:00 | commit 2024-10-21T16:18:57-04:00 | update tagline
+c76fc2a | author 2024-10-21T16:17:47-04:00 | commit 2024-10-21T16:17:47-04:00 | update yt video
+3deb8a6 | author 2024-10-14T10:58:17-04:00 | commit 2024-10-14T10:58:17-04:00 | add codedex
+fdcb526 | author 2024-10-11T13:29:59-04:00 | commit 2024-10-11T13:29:59-04:00 | add linktree clone to linktree and update latest YT video
+475a70b | author 2024-10-10T20:14:57-04:00 | commit 2024-10-10T20:14:57-04:00 | add github icon easter egg last one i promise
+68e921d | author 2024-10-10T20:12:48-04:00 | commit 2024-10-10T20:12:48-04:00 | last commit i swear, update linktree preview with yt video working
+c3068e6 | author 2024-10-10T20:09:20-04:00 | commit 2024-10-10T20:09:20-04:00 | fix embed id
+f110e7d | author 2024-10-10T20:05:27-04:00 | commit 2024-10-10T20:05:27-04:00 | fix youtube embed
+d197d74 | author 2024-10-10T20:03:53-04:00 | commit 2024-10-10T20:03:53-04:00 | update readme and favicon
+d7aaceb | author 2024-10-10T19:56:36-04:00 | commit 2024-10-10T19:56:36-04:00 | try vercel location instead
+7eaa53b | author 2024-10-10T19:52:32-04:00 | commit 2024-10-10T19:52:32-04:00 | whoops
+ca307d4 | author 2024-10-10T19:50:19-04:00 | commit 2024-10-10T19:50:19-04:00 | try making it so only 1 visit gets fired
+205b037 | author 2024-10-10T18:00:21-04:00 | commit 2024-10-10T18:00:21-04:00 | cleanup lint errors and final readme touchups
+29f163d | author 2024-10-10T17:58:45-04:00 | commit 2024-10-10T17:58:45-04:00 | oops
+17e63d7 | author 2024-10-10T17:58:41-04:00 | commit 2024-10-10T17:58:41-04:00 | readme more
+7fa0102 | author 2024-10-10T17:54:56-04:00 | commit 2024-10-10T17:54:56-04:00 | bigger image
+fe2a398 | author 2024-10-10T17:54:27-04:00 | commit 2024-10-10T17:54:27-04:00 | bit bigger images'
+2090f70 | author 2024-10-10T17:54:13-04:00 | commit 2024-10-10T17:54:13-04:00 | final readme fluff
+6f6236e | author 2024-10-10T17:52:33-04:00 | commit 2024-10-10T17:52:33-04:00 | Create LICENSE
+59880ce | author 2024-10-10T17:51:12-04:00 | commit 2024-10-10T17:51:12-04:00 | more readme fluff
+3095c07 | author 2024-10-10T17:48:27-04:00 | commit 2024-10-10T17:48:27-04:00 | more readme
+cca1e8c | author 2024-10-10T17:45:11-04:00 | commit 2024-10-10T17:45:11-04:00 | update readme
+be7c683 | author 2024-10-10T17:39:19-04:00 | commit 2024-10-10T17:39:19-04:00 | fix youtube link
+6f9b633 | author 2024-10-10T17:30:03-04:00 | commit 2024-10-10T17:30:03-04:00 | final analytics working
+588a002 | author 2024-10-10T17:24:10-04:00 | commit 2024-10-10T17:24:10-04:00 | working
+1bdf65b | author 2024-10-10T17:11:13-04:00 | commit 2024-10-10T17:11:13-04:00 | base working ui
+db37b00 | author 2024-10-10T16:02:32-04:00 | commit 2024-10-10T16:02:32-04:00 | stable functionality working without ui working
+6005adf | author 2024-10-10T15:00:57-04:00 | commit 2024-10-10T15:00:57-04:00 | readme update
+68069a5 | author 2024-10-10T14:38:02-04:00 | commit 2024-10-10T14:38:02-04:00 | try this ip tracking
+113a43e | author 2024-10-10T14:33:03-04:00 | commit 2024-10-10T14:33:03-04:00 | revert back to ipapi
+e6730cf | author 2024-10-10T14:27:54-04:00 | commit 2024-10-10T14:27:54-04:00 | try adding middleware to get cloudflare stats
+fd85707 | author 2024-10-10T14:21:34-04:00 | commit 2024-10-10T14:21:34-04:00 | try
+7826984 | author 2024-10-10T13:41:51-04:00 | commit 2024-10-10T13:41:51-04:00 | add source to tracking
+fcdf06d | author 2024-10-10T00:21:20-04:00 | commit 2024-10-10T00:21:20-04:00 | diff middleware
+6b01fce | author 2024-10-10T00:10:02-04:00 | commit 2024-10-10T00:10:02-04:00 | goodbye github pages rip
+3b36685 | author 2024-10-09T22:56:15-04:00 | commit 2024-10-09T22:56:15-04:00 | fix lint error
+67aa041 | author 2024-10-09T22:54:22-04:00 | commit 2024-10-09T22:54:22-04:00 | does middleware break github pages lol
+2965cc9 | author 2024-10-08T20:58:16-04:00 | commit 2024-10-08T20:58:16-04:00 | add readme
+5ead301 | author 2024-10-08T19:01:12-04:00 | commit 2024-10-08T19:01:12-04:00 | fix yt link
+2746f67 | author 2024-10-08T18:29:39-04:00 | commit 2024-10-08T18:29:39-04:00 | add discord and tiktok and some small ui changes
+dc1ab3e | author 2024-10-08T17:28:53-04:00 | commit 2024-10-08T17:28:53-04:00 | these clouds are fine i guess
+9923397 | author 2024-10-08T15:52:13-04:00 | commit 2024-10-08T15:52:13-04:00 | oops again
+12c7c0d | author 2024-10-08T15:50:13-04:00 | commit 2024-10-08T15:50:13-04:00 | oops;
+a732322 | author 2024-10-08T15:48:35-04:00 | commit 2024-10-08T15:48:35-04:00 | replace image component
+d2d82e2 | author 2024-10-08T12:12:58-04:00 | commit 2024-10-08T12:12:58-04:00 | Merge branch 'main' of github.com:AtotheY/AtotheY.github.io
+1c0a0c7 | author 2024-10-08T12:12:42-04:00 | commit 2024-10-08T12:12:42-04:00 | add github page stuff to next config
+c074bad | author 2024-10-08T12:12:04-04:00 | commit 2024-10-08T12:12:04-04:00 | Create nextjs.yml
+adc28dc | author 2024-10-08T11:52:55-04:00 | commit 2024-10-08T11:52:55-04:00 | everything
+d3c2f71 | author 2024-10-08T11:51:07-04:00 | commit 2024-10-08T11:51:07-04:00 | Initial commit from Create Next App

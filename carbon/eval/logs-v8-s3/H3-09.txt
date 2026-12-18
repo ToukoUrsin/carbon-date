@@ -1,0 +1,13 @@
+67c82c3 | author 2014-10-19T07:08:56-06:00 | commit 2014-10-19T07:08:56-06:00 | Updated the variable handling system and added many example assembly files.
+7febd73 | author 2014-10-19T00:12:43-06:00 | commit 2014-10-19T00:12:43-06:00 | Updated Cardiac Assembler to include a bootloader.
+b5983a9 | author 2014-10-18T22:08:56-06:00 | commit 2014-10-18T22:08:56-06:00 | Completed the Cardiac Assembler.
+66c6d37 | author 2014-10-15T20:40:54-06:00 | commit 2014-10-15T20:40:54-06:00 | Missed something from the specs about returning from a subroutine, returning from subroutines will now work.
+3517f97 | author 2014-10-15T19:39:02-06:00 | commit 2014-10-15T19:39:02-06:00 | Grouped the Cardiac opcodes within their applicable Cardiac Memory/IO class.
+fe8583c | author 2014-10-15T19:31:36-06:00 | commit 2014-10-15T19:31:36-06:00 | Created base classes for both Memory and IO.
+d5b8b58 | author 2014-10-15T19:07:10-06:00 | commit 2014-10-15T19:07:10-06:00 | Added additional exception handled to Cardiac, and provided overriding abilities.
+e0c298b | author 2014-10-15T18:22:07-06:00 | commit 2014-10-15T18:22:07-06:00 | Added the Cardiac experiment and README file.
+f8a1531 | author 2014-08-14T16:47:42-06:00 | commit 2014-08-14T16:47:42-06:00 | Added jsonrpclib and xbmclib, updated xbmc_voice as well.
+b7b057a | author 2014-08-12T12:23:57-06:00 | commit 2014-08-12T12:23:57-06:00 | Added XBMC Voice control source code.
+539dcc6 | author 2014-08-07T23:40:14-06:00 | commit 2014-08-07T23:40:14-06:00 | Added gopherlib.py
+40c0ab4 | author 2014-08-07T16:19:53-06:00 | commit 2014-08-07T16:19:53-06:00 | Added bluez_uploader project.
+b056691 | author 2014-08-07T16:11:14-06:00 | commit 2014-08-07T16:11:14-06:00 | Added my bluez_locker project.

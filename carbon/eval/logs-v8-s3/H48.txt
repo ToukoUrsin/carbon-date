@@ -1,0 +1,300 @@
+49943b5a | author 2026-10-30T08:05:20-07:00 | commit 2026-10-30T08:05:20-07:00 | add `versionchanged` for ctx signature change (#6176)
+bfc8f983 | author 2026-10-30T08:03:23-07:00 | commit 2026-10-30T08:03:29-07:00 | add `versionchanged` for ctx signature change
+d04a0c15 | author 2026-10-30T07:47:20-07:00 | commit 2026-10-30T07:47:20-07:00 | fix example typo
+f2ef7a55 | author 2026-10-30T07:45:34-07:00 | commit 2026-10-30T07:45:34-07:00 | werkzeug 3.2 compat
+d086db85 | author 2026-10-07T07:02:54-07:00 | commit 2026-10-07T07:02:54-07:00 | fix typing
+329c32b9 | author 2026-10-07T07:01:40-07:00 | commit 2026-10-07T07:01:40-07:00 | fix dev
+41cb747c | author 2026-10-07T06:56:56-07:00 | commit 2026-10-07T06:56:56-07:00 | fix link
+728c5e44 | author 2026-10-07T06:56:05-07:00 | commit 2026-10-07T06:56:05-07:00 | drop support for Python 3.10 (#6168)
+7689f984 | author 2026-10-07T06:47:14-07:00 | commit 2026-10-07T06:47:14-07:00 | drop support for Python 3.10
+d73fa1cd | author 2026-09-08T09:40:33-07:00 | commit 2026-09-08T09:40:41-07:00 | fix docs ref
+d318b683 | author 2026-08-16T11:35:31-07:00 | commit 2026-08-16T11:35:31-07:00 | explain seek
+2a8a38b0 | author 2026-08-11T15:32:49-07:00 | commit 2026-08-11T15:32:49-07:00 | support query in methodview
+d8eaaba8 | author 2026-08-11T13:19:14-07:00 | commit 2026-08-11T13:19:14-07:00 | add `app.query` route decorator (#6133)
+89992954 | author 2026-08-11T13:15:18-07:00 | commit 2026-08-11T13:15:18-07:00 | add app.query route decorator
+3596b1ab | author 2026-08-11T12:56:09-07:00 | commit 2026-08-11T12:56:09-07:00 | add entry
+05e9c6bd | author 2026-08-11T12:48:40-07:00 | commit 2026-08-11T12:48:40-07:00 | Fix `.partition(":")` usage on potential IPv6 addresses (#6096)
+7203feab | author 2026-07-14T16:42:09+02:00 | commit 2026-08-11T12:44:45-07:00 | Fix IPv6 server name parsing
+de8429ff | author 2026-07-14T16:40:58+02:00 | commit 2026-08-11T12:44:45-07:00 | Fix IPv6 session transactions
+514fc6b3 | author 2026-08-11T12:43:58-07:00 | commit 2026-08-11T12:43:58-07:00 | Merge branch 'stable'
+81798b40 | author 2026-08-11T11:59:41-07:00 | commit 2026-08-11T11:59:41-07:00 | fix typos
+8b4fd5d1 | author 2026-08-10T16:45:01-07:00 | commit 2026-08-10T16:45:01-07:00 | use header properties
+6a2f545b | author 2026-07-30T10:29:33-07:00 | commit 2026-07-30T10:29:33-07:00 | Merge branch 'stable'
+30d1c5d6 | author 2026-07-30T10:27:54-07:00 | commit 2026-07-30T10:27:54-07:00 | test Python 3.15
+ff6fa22f | author 2026-07-30T10:25:54-07:00 | commit 2026-07-30T10:25:54-07:00 | update dependencies
+548994ea | author 2026-07-30T10:05:04-07:00 | commit 2026-07-30T10:05:04-07:00 | Replace the use of private `monkeypatch` fixture API (#6095)
+5ce121dd | author 2026-07-14T12:07:37+02:00 | commit 2026-07-30T10:01:20-07:00 | Replace the use of private `monkeypatch` fixture API
+8285adf5 | author 2026-06-10T11:03:21-07:00 | commit 2026-06-10T11:03:21-07:00 | update dev dependencies
+36e4a824 | author 2026-05-31T07:42:46-07:00 | commit 2026-05-31T07:42:46-07:00 | Any for  CertParamType type
+954f5684 | author 2026-05-18T16:35:44-07:00 | commit 2026-05-18T16:35:44-07:00 | update dev dependencies
+9fcd34c9 | author 2026-05-13T07:37:53-07:00 | commit 2026-05-13T07:37:53-07:00 | Merge branch 'stable'
+1d497472 | author 2026-05-13T07:37:21-07:00 | commit 2026-05-13T07:37:21-07:00 | update flask-mongoengine link
+7374c85d | author 2026-05-02T05:59:12-07:00 | commit 2026-05-02T05:59:12-07:00 | remove leftover setuptools
+dcbede0c | author 2026-05-01T20:58:56-07:00 | commit 2026-05-01T20:58:56-07:00 | autoescape selection uses case-insensitive comparison (#6013)
+9368fb3f | author 2026-05-01T20:53:36-07:00 | commit 2026-05-01T20:56:39-07:00 | case-insensitive comparison
+06ea505c | author 2026-05-01T20:17:23-07:00 | commit 2026-05-01T20:31:50-07:00 | separate copy per call
+2ac89889 | author 2026-04-08T21:04:03-07:00 | commit 2026-04-08T21:04:03-07:00 | Merge branch 'stable'
+68936208 | author 2026-04-08T21:01:29-07:00 | commit 2026-04-08T21:01:29-07:00 | fix typo
+258d68b6 | author 2026-04-05T12:32:14-07:00 | commit 2026-04-05T12:32:14-07:00 | Merge branch 'stable'
+a31e6b73 | author 2026-04-05T12:31:01-07:00 | commit 2026-04-05T12:31:01-07:00 | remove werkzeug host tests
+e4e4bf65 | author 2026-04-05T11:24:48-07:00 | commit 2026-04-05T11:24:48-07:00 | Merge branch 'stable'
+b21425d6 | author 2026-04-05T11:13:13-07:00 | commit 2026-04-05T11:13:13-07:00 | reduce venv size
+83dbcb22 | author 2026-04-03T15:59:16-07:00 | commit 2026-04-03T15:59:16-07:00 | update dev dependencies
+7ef2946f | author 2026-03-24T06:55:57-07:00 | commit 2026-03-24T06:55:57-07:00 | remove unicode host test (#5962)
+91c6b3fe | author 2026-03-24T06:47:30-07:00 | commit 2026-03-24T06:51:39-07:00 | remove unicode host test
+4cae5d8e | author 2026-03-08T16:21:50-07:00 | commit 2026-03-08T16:21:50-07:00 | Merge branch 'stable'
+a197702e | author 2026-03-08T16:20:07-07:00 | commit 2026-03-08T16:20:07-07:00 | update dev dependencies
+4774385a | author 2026-03-08T16:15:00-07:00 | commit 2026-03-08T16:15:00-07:00 | add zizmor to scan workflows (#5945)
+560c119e | author 2026-03-08T16:05:00-07:00 | commit 2026-03-08T16:05:00-07:00 | add zizmor to scan workflows
+3a9d54f3 | author 2026-03-04T07:36:21-08:00 | commit 2026-03-04T07:36:21-08:00 | Merge branch 'stable'
+a29f88ce | author 2026-03-04T07:36:09-08:00 | commit 2026-03-04T07:36:09-08:00 | document that headers must be set before streaming
+c34d6e81 | author 2026-02-19T20:00:34-08:00 | commit 2026-02-19T20:00:34-08:00 | all teardown callbacks are called despite errors (#5928)
+fbb6f0bc | author 2026-02-19T19:41:50-08:00 | commit 2026-02-19T19:41:50-08:00 | all teardown callbacks are called despite errors
+7b008869 | author 2026-02-19T08:42:33-08:00 | commit 2026-02-19T08:42:33-08:00 | fix typing
+a411a243 | author 2026-02-19T08:35:48-08:00 | commit 2026-02-19T08:35:48-08:00 | add back opening session on context push
+daca74d9 | author 2026-02-18T21:56:24-08:00 | commit 2026-02-18T21:56:24-08:00 | Merge branch 'stable'
+f00ad424 | author 2026-02-18T21:01:53-08:00 | commit 2026-02-18T21:01:53-08:00 | release version 3.1.3 (#5924)
+22d92470 | author 2026-02-18T19:41:55-08:00 | commit 2026-02-18T19:41:55-08:00 | release version 3.1.3
+089cb86d | author 2026-02-18T19:35:58-08:00 | commit 2026-02-18T19:35:58-08:00 | Merge commit from fork
+c17f3793 | author 2026-02-18T19:02:54-08:00 | commit 2026-02-18T19:02:54-08:00 | request context tracks session access
+27be9338 | author 2026-02-18T14:52:52-08:00 | commit 2026-02-18T14:52:52-08:00 | start version 3.1.3
+d98eb69a | author 2026-02-12T13:11:01-08:00 | commit 2026-02-12T13:11:01-08:00 | revert cli test change
+12e95c93 | author 2026-02-12T13:07:50-08:00 | commit 2026-02-12T13:07:50-08:00 | fix provide_automatic_options override (#5917)
+e82db2ca | author 2026-02-12T13:03:03-08:00 | commit 2026-02-12T13:03:03-08:00 | fix provide_automatic_options override
+d3b78fd1 | author 2026-02-06T13:22:54-08:00 | commit 2026-02-06T13:22:54-08:00 | Merge remote-tracking branch 'origin/stable'
+663198d7 | author 2026-02-03T10:22:19-08:00 | commit 2026-02-03T10:22:19-08:00 | update dev dependencies
+976459f7 | author 2026-02-03T10:20:49-08:00 | commit 2026-02-03T10:20:49-08:00 | fix editable werkzeug
+5e621a28 | author 2026-02-03T10:19:45-08:00 | commit 2026-02-03T10:19:45-08:00 | update domain matching tests for Werkzeug 3.2
+4e652d3f | author 2026-01-28T07:43:00-08:00 | commit 2026-01-28T07:43:00-08:00 | Abort if the instance folder cannot be created (#5903)
+3d03098a | author 2026-01-20T14:16:17+01:00 | commit 2026-01-27T09:18:37+01:00 | Abort if the instance folder cannot be created
+798e006f | author 2026-01-25T10:38:42-08:00 | commit 2026-01-25T10:38:42-08:00 | Merge branch 'stable'
+407eb76b | author 2026-01-25T10:35:12-08:00 | commit 2026-01-25T10:35:12-08:00 | document using gevent for async (#5900)
+ac5664d2 | author 2026-01-25T10:31:31-08:00 | commit 2026-01-25T10:33:13-08:00 | document using gevent for async
+23df07d7 | author 2026-01-24T19:55:36-08:00 | commit 2026-01-24T19:55:36-08:00 | Merge branch 'stable'
+4b8bde97 | author 2026-01-24T19:53:11-08:00 | commit 2026-01-24T19:53:11-08:00 | deprecate `should_ignore_error` (#5899)
+0292047b | author 2026-01-24T19:52:11-08:00 | commit 2026-01-24T19:52:11-08:00 | remove unused ruff check rule
+c77a5203 | author 2026-01-24T19:50:30-08:00 | commit 2026-01-24T19:50:30-08:00 | deprecate should_ignore_error
+9b74a90d | author 2026-01-24T19:11:02-08:00 | commit 2026-01-24T19:11:02-08:00 | fix codespell findings
+5880befc | author 2026-01-24T19:05:26-08:00 | commit 2026-01-24T19:05:26-08:00 | Merge branch 'stable'
+4f79d5b5 | author 2026-01-24T19:04:07-08:00 | commit 2026-01-24T19:04:07-08:00 | Increase required flit_core version to 3.11 (#5865)
+fe3b215d | author 2025-12-17T15:44:15+01:00 | commit 2026-01-24T19:02:37-08:00 | Increase required flit_core version to 3.11
+5559ef42 | author 2026-01-24T19:00:23-08:00 | commit 2026-01-24T19:00:23-08:00 | pre-commit: Add codespell (#5844)
+3709c4a9 | author 2026-01-24T18:58:45-08:00 | commit 2026-01-24T18:58:45-08:00 | update ruff hook and noqa
+709f83f6 | author 2025-11-05T18:13:26+01:00 | commit 2026-01-24T18:53:30-08:00 | pre-commit: Add codespell
+30da640f | author 2026-01-25T08:16:56+05:30 | commit 2026-01-24T18:46:56-08:00 | clarify 415 vs 400 errors for request.json (#5827)
+25642fd1 | author 2026-01-24T18:25:31-08:00 | commit 2026-01-24T18:25:31-08:00 | fix annotation for select_jinja_autoescape (#5808)
+809d5a88 | author 2026-01-24T17:18:35-08:00 | commit 2026-01-24T17:18:35-08:00 | redirect defaults to 303 (#5898)
+eca5fd1d | author 2026-01-24T16:50:54-08:00 | commit 2026-01-24T17:16:38-08:00 | redirect defaults to 303
+eb58d862 | author 2026-01-24T17:15:54-08:00 | commit 2026-01-24T17:15:54-08:00 | Merge branch 'stable'
+64dd0809 | author 2026-01-24T17:14:20-08:00 | commit 2026-01-24T17:14:20-08:00 | update dev dependencies
+97bddc1f | author 2026-01-05T08:49:46-08:00 | commit 2026-01-05T08:50:52-08:00 | update dev dependencies
+ad68a126 | author 2025-11-28T11:05:47-08:00 | commit 2025-11-28T11:05:52-08:00 | drop experimental 3.13t test env
+2579ce9f | author 2025-11-17T10:05:51-08:00 | commit 2025-11-17T10:05:51-08:00 | Merge branch 'stable'
+607d1948 | author 2025-11-17T10:05:39-08:00 | commit 2025-11-17T10:05:39-08:00 | split free threading envs
+218880c7 | author 2025-11-17T10:03:42-08:00 | commit 2025-11-17T10:03:42-08:00 | Merge branch 'stable'
+91700009 | author 2025-11-17T10:02:53-08:00 | commit 2025-11-17T10:02:53-08:00 | test py3.14
+96a01e42 | author 2025-11-17T09:45:56-08:00 | commit 2025-11-17T09:45:56-08:00 | Merge branch 'stable'
+da6d075d | author 2025-11-17T09:43:40-08:00 | commit 2025-11-17T09:43:40-08:00 | update dev dependencies
+70d04b5a | author 2025-11-17T08:49:53-08:00 | commit 2025-11-17T08:49:53-08:00 | pass context through dispatch methods (#5818)
+88a65bb3 | author 2025-10-14T22:26:26+02:00 | commit 2025-10-14T13:26:26-07:00 | Docs typo/markup fixes (#5829)
+6a649690 | author 2025-09-19T16:58:48-07:00 | commit 2025-09-19T17:33:30-07:00 | pass context through dispatch methods
+adf36367 | author 2025-09-19T16:45:27-07:00 | commit 2025-09-19T16:45:27-07:00 | merge app and request context (#5812)
+c2705ffd | author 2025-09-12T14:52:03-07:00 | commit 2025-09-19T16:43:53-07:00 | merge app and request context
+dbd4c288 | author 2025-09-06T22:01:22+05:30 | commit 2025-09-06T22:01:22+05:30 | Changed the static annotated type of select_jinja_autoescape method in src/flask/sansio/app.py
+33012325 | author 2025-08-19T14:09:56-07:00 | commit 2025-08-19T14:09:56-07:00 | Merge branch 'stable'
+85793d6c | author 2025-08-19T14:03:43-07:00 | commit 2025-08-19T14:03:43-07:00 | release version 3.1.2 (#5800)
+2c1b30d0 | author 2025-08-19T13:42:11-07:00 | commit 2025-08-19T13:57:47-07:00 | release version 3.1.2
+1292419d | author 2025-08-19T13:56:49-07:00 | commit 2025-08-19T13:56:49-07:00 | Update GitHub Actions workflow for artifact handling (#5795)
+4dd52ca9 | author 2025-08-06T21:44:28-07:00 | commit 2025-08-19T13:50:03-07:00 | Update GitHub Actions workflow for artifact handling
+55c62556 | author 2025-08-19T13:41:24-07:00 | commit 2025-08-19T13:41:24-07:00 | update dev dependencies
+ed1c9e95 | author 2025-08-19T12:36:00-07:00 | commit 2025-08-19T12:36:00-07:00 | support call template_filter without parens (#5736)
+edebd370 | author 2025-08-19T12:29:47-07:00 | commit 2025-08-19T12:33:21-07:00 | rewrite docs, clean up typing for template decorators
+daf1510a | author 2025-05-17T12:17:18+08:00 | commit 2025-08-19T12:33:21-07:00 | use template_filter without parens
+d8259eb1 | author 2025-08-19T10:43:16-07:00 | commit 2025-08-19T10:43:16-07:00 | use Jinja name consistently
+38b4c1e1 | author 2025-08-19T08:23:51-07:00 | commit 2025-08-19T08:23:51-07:00 | refactor stream_with_context for async views (#5799)
+9822a035 | author 2025-08-19T08:18:55-07:00 | commit 2025-08-19T08:18:55-07:00 | refactor stream_with_context for async views
+49b7e7bc | author 2025-08-18T11:44:57-07:00 | commit 2025-08-18T11:44:57-07:00 | security docs for TRUSTED_HOSTS (#5798)
+b228ca3d | author 2025-08-18T11:42:48-07:00 | commit 2025-08-18T11:42:48-07:00 | security docs for TRUSTED_HOSTS
+ff64079a | author 2025-08-18T10:51:12-07:00 | commit 2025-08-18T10:51:12-07:00 | update flask-talisman link
+1dfd7cd5 | author 2025-08-18T10:26:12-07:00 | commit 2025-08-18T10:26:12-07:00 | use IO[bytes] instead of BinaryIO for wider compatibility (#5777)
+d44f1c65 | author 2025-07-16T12:21:50+03:00 | commit 2025-08-18T10:22:59-07:00 | relax type hint for bytes io
+c56c5ec7 | author 2025-08-18T10:20:06-07:00 | commit 2025-08-18T10:20:06-07:00 | Docs: Fix escaping in HTML escaping example (#5742)
+0f839582 | author 2025-05-21T20:35:11+02:00 | commit 2025-08-18T10:19:18-07:00 | demonstrate escaping with query string
+7fea7cf1 | author 2025-08-18T10:08:07-07:00 | commit 2025-08-18T10:08:07-07:00 | Update macOS UI reference to “System Settings” (#5723)
+24824ff6 | author 2025-08-18T09:56:39-07:00 | commit 2025-08-18T09:56:39-07:00 | push preserved contexts in correct order (#5797)
+53b8f082 | author 2025-08-18T09:41:03-07:00 | commit 2025-08-18T09:45:56-07:00 | push preserved contexts in correct order
+5addaf83 | author 2025-08-18T09:42:21-07:00 | commit 2025-08-18T09:42:21-07:00 | start version 3.1.2
+85c5d93c | author 2025-06-12T13:48:07-07:00 | commit 2025-06-12T13:48:07-07:00 | Merge branch 'stable'
+85cc7104 | author 2025-06-12T13:46:49-07:00 | commit 2025-06-12T13:46:49-07:00 | svg logo
+284273e3 | author 2025-06-10T13:18:26-07:00 | commit 2025-06-10T13:18:26-07:00 | Merge branch 'stable'
+f17d9869 | author 2025-06-10T13:18:15-07:00 | commit 2025-06-10T13:18:15-07:00 | cleanup svg
+d6009c0a | author 2025-06-09T21:20:46-07:00 | commit 2025-06-09T21:20:46-07:00 | Merge branch 'stable'
+2b42a803 | author 2025-06-09T21:20:36-07:00 | commit 2025-06-09T21:20:36-07:00 | cleanup svg
+211cce03 | author 2025-06-09T14:33:44-07:00 | commit 2025-06-09T14:33:44-07:00 | Merge branch 'stable'
+a7b67c99 | author 2025-06-09T14:33:26-07:00 | commit 2025-06-09T14:33:26-07:00 | svg logo (#5757)
+a7589158 | author 2025-06-09T14:31:31-07:00 | commit 2025-06-09T14:31:31-07:00 | svg logo
+e9741288 | author 2025-06-08T09:54:32-07:00 | commit 2025-06-08T09:54:32-07:00 | Merge branch 'stable'
+f04c5e69 | author 2025-06-08T09:52:11-07:00 | commit 2025-06-08T09:52:11-07:00 | update dev dependencies
+c07b201c | author 2025-06-08T09:47:45-07:00 | commit 2025-06-08T09:47:45-07:00 | Merge pull request #5754
+adeea007 | author 2025-06-08T09:43:05-07:00 | commit 2025-06-08T09:43:05-07:00 | remove slsa provenance
+7bf3be8d | author 2025-05-01T21:10:57+05:30 | commit 2025-06-04T17:24:45-07:00 | Update server.rst
+a42c4d54 | author 2025-05-20T12:30:04-04:00 | commit 2025-05-20T12:30:04-04:00 | Fix global CONTRIBUTING link (#5737)
+184ec3c5 | author 2025-05-18T11:11:00-04:00 | commit 2025-05-20T12:26:17-04:00 | Fix global CONTRIBUTING link
+a5f97423 | author 2025-05-13T08:35:41-07:00 | commit 2025-05-13T08:35:41-07:00 | drop end of life python versions (#5731)
+52df9eed | author 2025-05-13T08:31:54-07:00 | commit 2025-05-13T08:31:54-07:00 | drop end of life python versions
+e7e53807 | author 2025-05-13T08:10:30-07:00 | commit 2025-05-13T08:10:30-07:00 | Merge branch 'stable'
+bbaf1333 | author 2025-05-13T08:09:39-07:00 | commit 2025-05-13T08:09:39-07:00 | fix syntax
+57e72869 | author 2025-05-13T08:01:42-07:00 | commit 2025-05-13T08:01:42-07:00 | release version 3.1.1 (#5730)
+7fff56f5 | author 2025-05-13T07:51:12-07:00 | commit 2025-05-13T07:51:12-07:00 | release version 3.1.1
+73d65040 | author 2025-05-13T07:46:54-07:00 | commit 2025-05-13T07:46:54-07:00 | Merge commit from fork
+cbb6c366 | author 2025-03-29T16:18:43-07:00 | commit 2025-05-12T18:30:27-07:00 | update docs about fallback order
+fb541598 | author 2025-03-10T16:34:12+00:00 | commit 2025-05-12T18:30:27-07:00 | secret key rotation: fix key list ordering
+bc143499 | author 2025-05-11T18:08:43-07:00 | commit 2025-05-11T18:08:43-07:00 | Merge branch 'stable'
+941efd4a | author 2025-05-11T18:04:35-07:00 | commit 2025-05-11T18:04:35-07:00 | use uv (#5727)
+0109e496 | author 2025-05-11T17:45:03-07:00 | commit 2025-05-11T17:58:53-07:00 | use uv
+11c45eeb | author 2025-05-11T05:58:48-07:00 | commit 2025-05-11T05:58:48-07:00 | update dev dependencies
+b78b5a21 | author 2025-03-30T13:17:17-07:00 | commit 2025-03-30T13:17:17-07:00 | Merge branch 'stable'
+e7851665 | author 2025-03-30T13:15:54-07:00 | commit 2025-03-30T13:15:54-07:00 | Async Iterable Response (#5659)
+410e5ab7 | author 2024-11-18T12:55:14-06:00 | commit 2025-03-30T13:14:25-07:00 | Accept `AsyncIterable` for responses
+bfffe87d | author 2025-03-29T15:57:16-07:00 | commit 2025-03-29T15:57:16-07:00 | add ghsa links
+73ce26c3 | author 2025-03-29T15:45:11-07:00 | commit 2025-03-29T15:45:11-07:00 | remove tests about deprecated pkgutil.get_loader (#5702)
+41ec5760 | author 2025-03-29T15:42:58-07:00 | commit 2025-03-29T15:42:58-07:00 | remove tests about deprecated pkgutil.get_loader
+2732c4db | author 2025-03-29T15:32:28-07:00 | commit 2025-03-29T15:32:28-07:00 | add endpoint name in favicon example (#5701)
+c94d2a77 | author 2025-03-29T15:30:56-07:00 | commit 2025-03-29T15:30:56-07:00 | add endpoint name in favicon example
+315ebc11 | author 2025-03-29T15:28:27-07:00 | commit 2025-03-29T15:28:27-07:00 | better type checking during deprecation (#5700)
+7d5d1874 | author 2025-03-29T15:23:34-07:00 | commit 2025-03-29T15:23:34-07:00 | better type checking during deprecation
+c7c8dc38 | author 2025-03-29T15:17:48-07:00 | commit 2025-03-29T15:17:48-07:00 | Remove HTTP Public Key Pinning from docs (#5695)
+2ae36c8d | author 2025-03-24T10:42:52+01:00 | commit 2025-03-29T15:16:24-07:00 | Remove HTTP Public Key Pinning from docs
+5ea0ab8e | author 2025-03-29T15:15:04-07:00 | commit 2025-03-29T15:15:04-07:00 | Handle help arg by itself the same as no args (#5674)
+da600394 | author 2025-01-29T22:22:52-05:00 | commit 2025-03-29T15:13:23-07:00 | Handle help arg by itself the same as no args
+08c480b3 | author 2025-03-29T15:10:55-07:00 | commit 2025-03-29T15:10:55-07:00 | Update app factory docs (#5671)
+f51a2383 | author 2025-01-26T01:12:11+03:00 | commit 2025-03-29T15:09:26-07:00 | fix bash cli syntax error and app name
+04b070fa | author 2025-03-29T14:49:06-07:00 | commit 2025-03-29T14:49:06-07:00 | Fix typo in the docs (#5650)
+75a8327c | author 2024-11-27T18:14:18+08:00 | commit 2025-03-29T14:47:41-07:00 | Update mongoengine.rst
+165af0a0 | author 2025-03-29T14:44:59-07:00 | commit 2025-03-29T14:44:59-07:00 | update dev dependencies
+235c52fa | author 2025-03-29T14:37:13-07:00 | commit 2025-03-29T14:37:13-07:00 | fix rtd build
+f61172b8 | author 2025-01-05T09:10:00-08:00 | commit 2025-01-05T09:10:00-08:00 | Merge branch 'stable'
+959052fb | author 2025-01-05T09:02:41-08:00 | commit 2025-01-05T09:09:33-08:00 | use global contributing guide
+5b525e97 | author 2025-01-05T09:01:49-08:00 | commit 2025-01-05T09:09:32-08:00 | markdown formatting
+60a11a73 | author 2025-01-05T09:02:41-08:00 | commit 2025-01-05T09:02:41-08:00 | use global contributing guide
+6b361ce0 | author 2025-01-05T09:01:49-08:00 | commit 2025-01-05T09:01:49-08:00 | markdown formatting
+6b054f8f | author 2024-11-23T17:54:29-08:00 | commit 2024-11-23T17:54:29-08:00 | Merge branch 'stable'
+f2674c5b | author 2024-11-23T17:52:56-08:00 | commit 2024-11-23T17:52:56-08:00 | fix type hint for `cli_runner.invoke` (#5647)
+54c3f87a | author 2024-11-23T03:23:09+03:00 | commit 2024-11-23T17:50:40-08:00 | fix type hint for `cli_runner.invoke`
+ea08f155 | author 2024-11-23T16:06:37-08:00 | commit 2024-11-23T16:06:37-08:00 | update `__version__` deprecation (#5649)
+b394a994 | author 2024-11-23T16:03:47-08:00 | commit 2024-11-23T16:03:47-08:00 | update `__version__` deprecation
+dcbe86bd | author 2024-11-23T16:01:16-08:00 | commit 2024-11-23T16:01:16-08:00 | start version 3.1.1
+d5b7a05a | author 2024-11-23T15:59:30-08:00 | commit 2024-11-23T15:59:30-08:00 | remove previously deprecated code (#5648)
+d22bfcd4 | author 2024-11-23T15:41:36-08:00 | commit 2024-11-23T15:41:36-08:00 | remove previously deprecated code
+4fec712f | author 2024-11-23T15:33:38-08:00 | commit 2024-11-23T15:33:38-08:00 | start version 3.2.0
+18ffe1ea | author 2024-11-20T19:37:06-08:00 | commit 2024-11-20T19:37:06-08:00 | add gettext config for docs
+bc098406 | author 2024-11-13T10:27:38-08:00 | commit 2024-11-13T10:27:38-08:00 | release version 3.1.0 (#5640)
+ab814966 | author 2024-11-13T08:43:28-08:00 | commit 2024-11-13T10:20:07-08:00 | release version 3.1.0
+70602a19 | author 2024-11-13T09:23:24-08:00 | commit 2024-11-13T09:23:24-08:00 | remove test pypi
+6748a093 | author 2024-11-13T08:48:10-08:00 | commit 2024-11-13T08:48:10-08:00 | update dev dependencies
+22c48a73 | author 2024-11-13T08:43:48-08:00 | commit 2024-11-13T08:43:48-08:00 | Merge remote-tracking branch 'origin/stable'
+2eab96a3 | author 2024-11-13T08:27:11-08:00 | commit 2024-11-13T08:27:11-08:00 | use generic bases for session (#5638)
+f49dbfd3 | author 2024-11-13T08:22:57-08:00 | commit 2024-11-13T08:22:57-08:00 | use generic bases for session
+7b21d43d | author 2024-11-12T21:03:23-08:00 | commit 2024-11-12T21:03:23-08:00 | configure and check `request.trusted_hosts` (#5637)
+4f7156f2 | author 2024-11-12T20:32:53-08:00 | commit 2024-11-12T21:01:55-08:00 | configure and check trusted_hosts
+10bdf61a | author 2024-11-12T10:13:39-08:00 | commit 2024-11-12T10:13:39-08:00 | setting `SERVER_NAME` does not restrict routing for both `subdomain_matching` and `host_matching` (#5634)
+4995a775 | author 2024-11-10T20:13:05-08:00 | commit 2024-11-12T08:58:08-08:00 | fix subdomain_matching=False behavior
+07c7d573 | author 2024-11-08T09:55:00-08:00 | commit 2024-11-08T09:55:00-08:00 | update min blinker version (#5633)
+470e2b8d | author 2024-11-08T09:48:59-08:00 | commit 2024-11-08T09:48:59-08:00 | update min blinker version
+a20bcff8 | author 2024-11-08T08:16:04-08:00 | commit 2024-11-08T08:16:04-08:00 | enable secret key rotation (#5632)
+e13373f8 | author 2024-11-08T08:09:01-08:00 | commit 2024-11-08T08:09:01-08:00 | enable secret key rotation
+7522c4bc | author 2024-11-07T11:56:26-08:00 | commit 2024-11-07T11:56:26-08:00 | update env file precedence (#5630)
+2c316030 | author 2024-11-07T11:27:51-08:00 | commit 2024-11-07T11:54:29-08:00 | update env file precedence
+6c44dd4b | author 2024-11-06T17:47:57+00:00 | commit 2024-11-06T09:47:57-08:00 | update helpers.send_from_directory docstring (#5599)
+98ae7189 | author 2024-11-01T18:06:34-07:00 | commit 2024-11-01T18:06:34-07:00 | fix mypy finding
+c62b03bc | author 2024-11-01T18:06:11-07:00 | commit 2024-11-01T18:06:11-07:00 | fix example and tutorial compatibility and update metadata (#5627)
+a9b99b34 | author 2024-11-01T18:00:39-07:00 | commit 2024-11-01T18:00:39-07:00 | update example project metadata
+8aa161a4 | author 2024-11-01T17:18:52-07:00 | commit 2024-11-01T17:18:52-07:00 | add sqlite datetime converter
+df201ed1 | author 2024-11-01T16:44:17-07:00 | commit 2024-11-01T16:44:17-07:00 | fix js example test
+ce08bc70 | author 2024-11-01T16:26:37-07:00 | commit 2024-11-01T16:26:37-07:00 | add SESSION_COOKIE_PARTITIONED config (#5499)
+9efc1ebe | author 2024-06-09T19:55:22-06:00 | commit 2024-11-01T16:24:15-07:00 | add SESSION_COOKIE_PARTITIONED config
+6f2014d3 | author 2024-11-01T13:21:35-07:00 | commit 2024-11-01T13:21:35-07:00 | add config and docs for limits (#5626)
+c7a53888 | author 2024-11-01T13:13:05-07:00 | commit 2024-11-01T13:17:53-07:00 | add config and docs for limits
+62c56e08 | author 2024-10-31T13:15:29-07:00 | commit 2024-10-31T13:15:29-07:00 | update minimum dependencies (#5624)
+8f37c82f | author 2024-10-31T13:11:06-07:00 | commit 2024-10-31T13:11:06-07:00 | update min dependencies
+39e72083 | author 2024-10-31T13:04:44-07:00 | commit 2024-10-31T13:08:52-07:00 | update dev dependencies
+227838c4 | author 2024-10-31T12:59:47-07:00 | commit 2024-10-31T13:08:52-07:00 | no need for separate requirements-skip folder anymore
+99ce7ed0 | author 2024-10-31T12:32:10-07:00 | commit 2024-10-31T12:32:10-07:00 | drop support for Python 3.8 (#5623)
+1d610e44 | author 2024-10-31T12:28:46-07:00 | commit 2024-10-31T12:30:53-07:00 | drop support for Python 3.8
+e8b91cd3 | author 2024-10-24T14:54:53-07:00 | commit 2024-10-24T14:54:53-07:00 | fix pyright type errors (#5620)
+9e831e91 | author 2024-08-06T16:46:15-06:00 | commit 2024-10-24T14:46:34-07:00 | fix pyright type errors
+5e8cb740 | author 2024-10-24T13:29:34-07:00 | commit 2024-10-24T13:29:34-07:00 | update test workflow trigger
+2778b7c2 | author 2024-10-24T13:28:57-07:00 | commit 2024-10-24T13:28:57-07:00 | Merge branch 'stable'
+96800fb6 | author 2024-10-24T13:28:46-07:00 | commit 2024-10-24T13:28:46-07:00 | update test workflow trigger
+8f2bc008 | author 2024-10-24T13:27:52-07:00 | commit 2024-10-24T13:27:52-07:00 | update dev dependencies
+9b554931 | author 2024-10-23T13:45:17-07:00 | commit 2024-10-23T13:45:17-07:00 | Merge branch '3.0.x'
+68150d4c | author 2024-10-22T14:16:56-07:00 | commit 2024-10-22T14:16:56-07:00 | Fix the issue link in the Flask 3.0.1 Changelog in the send_file argu… (#5618)
+74721b48 | author 2024-10-22T17:32:02-03:00 | commit 2024-10-22T17:32:02-03:00 | Fix the issue link in the Flask 3.0.1 Changelog in the send_file argument type entry
+d273f87a | author 2024-10-18T13:22:45-07:00 | commit 2024-10-18T13:22:45-07:00 | use python 3.9 to test dev versions (#5615)
+52ccd667 | author 2024-10-18T13:19:51-07:00 | commit 2024-10-18T13:19:51-07:00 | use python 3.9 to test dev versions
+dffe3034 | author 2024-10-18T13:04:35-07:00 | commit 2024-10-18T13:04:35-07:00 | fix mypy findings
+52c060f7 | author 2024-10-18T12:59:21-07:00 | commit 2024-10-18T12:59:21-07:00 | Fix typo in the changelog (#5609)
+c5a55765 | author 2024-10-18T10:03:49-07:00 | commit 2024-10-18T10:03:49-07:00 | update CHANGES.rst
+bca18041 | author 2024-10-18T10:03:09-07:00 | commit 2024-10-18T10:03:09-07:00 | Merge branch '3.0.x'
+b337d210 | author 2024-10-18T10:02:35-07:00 | commit 2024-10-18T10:02:35-07:00 | update dev dependencies
+e63ead42 | author 2024-09-22T21:42:35+08:00 | commit 2024-09-24T08:54:01+08:00 | Fix typo in the changelog
+2fec0b20 | author 2024-09-01T09:04:14-07:00 | commit 2024-09-01T09:04:14-07:00 | set up pre-commit lite workflow
+111e5bd3 | author 2024-09-01T08:48:02-07:00 | commit 2024-09-01T08:48:02-07:00 | set up pre-commit lite workflow
+db49548d | author 2024-09-01T08:32:27-07:00 | commit 2024-09-01T08:32:27-07:00 | set up pre-commit lite workflow
+f93dd6e8 | author 2024-08-23T18:05:21-07:00 | commit 2024-08-23T18:05:21-07:00 | remove pre-commit.ci update
+7e530703 | author 2024-08-23T17:20:31-07:00 | commit 2024-08-23T17:20:31-07:00 | Merge branch '3.0.x'
+c77b099c | author 2024-08-23T17:18:38-07:00 | commit 2024-08-23T17:18:38-07:00 | remove min python for pip-compile
+eeb5f95a | author 2024-08-23T16:41:53-07:00 | commit 2024-08-23T16:41:53-07:00 | Merge branch '3.0.x'
+40b78fa2 | author 2024-08-23T16:41:39-07:00 | commit 2024-08-23T16:41:39-07:00 | fix min python for pip-compile
+4e6384da | author 2024-08-23T16:34:57-07:00 | commit 2024-08-23T16:34:57-07:00 | Merge branch '3.0.x'
+2c5d6524 | author 2024-08-23T16:33:59-07:00 | commit 2024-08-23T16:33:59-07:00 | remove unused config
+176fdfa0 | author 2024-08-23T16:33:52-07:00 | commit 2024-08-23T16:33:52-07:00 | fix mypy findings
+2d31dce8 | author 2024-08-23T16:33:40-07:00 | commit 2024-08-23T16:33:40-07:00 | remove dependabot
+29a94bd1 | author 2024-08-23T16:33:27-07:00 | commit 2024-08-23T16:33:27-07:00 | update dev dependencies
+0f2ae2b9 | author 2024-08-23T16:32:33-07:00 | commit 2024-08-23T16:33:00-07:00 | add gha-update
+8a6cdf1e | author 2024-08-06T08:31:00-07:00 | commit 2024-08-06T08:31:00-07:00 | [pre-commit.ci] pre-commit autoupdate (#5541)
+326ad3f4 | author 2024-08-05T23:09:19+00:00 | commit 2024-08-05T23:09:19+00:00 | [pre-commit.ci] pre-commit autoupdate
+a7919970 | author 2024-08-03T07:28:45-07:00 | commit 2024-08-03T07:28:45-07:00 | Bump the github-actions group with 3 updates (#5539)
+4fe0aeba | author 2024-08-01T15:48:34+00:00 | commit 2024-08-01T15:48:34+00:00 | Bump the github-actions group with 3 updates
+a8956feb | author 2024-07-10T19:16:46-07:00 | commit 2024-07-10T19:16:46-07:00 | Add encoding parameter to open resource (#5526)
+28d5a4d7 | author 2024-07-10T14:37:32+00:00 | commit 2024-07-10T19:14:06-07:00 | add encoding parameter to open_resource
+5353f306 | author 2024-07-10T18:08:49-07:00 | commit 2024-07-10T18:08:49-07:00 | Update waitress.rst (#5522)
+321bd74b | author 2024-07-09T13:50:44+03:30 | commit 2024-07-10T18:06:15-07:00 | Update waitress.rst
+66af0e55 | author 2024-07-02T04:17:59-07:00 | commit 2024-07-02T04:17:59-07:00 | [pre-commit.ci] pre-commit autoupdate (#5517)
+3d357273 | author 2024-07-02T00:15:33+00:00 | commit 2024-07-02T00:15:33+00:00 | [pre-commit.ci] pre-commit autoupdate
+926ab921 | author 2024-07-01T16:14:08-07:00 | commit 2024-07-01T16:14:08-07:00 | Bump the python-requirements group in /requirements with 5 updates (#5514)
+088b58db | author 2024-07-01T12:47:02-07:00 | commit 2024-07-01T12:47:02-07:00 | Bump the github-actions group with 2 updates (#5516)
+7621b3d9 | author 2024-07-01T15:56:20+00:00 | commit 2024-07-01T15:56:20+00:00 | Bump the github-actions group with 2 updates
+e165f3ae | author 2024-07-01T15:28:16+00:00 | commit 2024-07-01T15:28:16+00:00 | Bump the python-requirements group in /requirements with 5 updates
+d718ecf6 | author 2024-06-05T13:23:18+01:00 | commit 2024-06-07T19:04:18+00:00 | Provide a configuration option to control automatic option responses
+0ce27278 | author 2024-06-03T15:25:32-07:00 | commit 2024-06-03T15:25:32-07:00 | [pre-commit.ci] pre-commit autoupdate (#5495)
+07c8f19b | author 2024-06-03T22:10:27+00:00 | commit 2024-06-03T22:10:27+00:00 | [pre-commit.ci] pre-commit autoupdate
+0d2100ed | author 2024-06-01T09:01:46-07:00 | commit 2024-06-01T09:01:46-07:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group (#5493)
+e3535f99 | author 2024-06-01T15:55:45+00:00 | commit 2024-06-01T15:55:45+00:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group
+422e05e2 | author 2024-06-01T08:16:45-07:00 | commit 2024-06-01T08:16:45-07:00 | Bump the python-requirements group in /requirements with 3 updates (#5492)
+f567ab90 | author 2024-06-01T15:12:17+00:00 | commit 2024-06-01T15:12:17+00:00 | Bump the python-requirements group in /requirements with 3 updates
+6d126e10 | author 2024-05-25T11:32:15-07:00 | commit 2024-05-25T11:32:15-07:00 | Added python type annotation and return type. (#5485)
+c7da8c2a | author 2024-05-19T16:34:00-04:00 | commit 2024-05-25T11:28:19-07:00 | Added python type annotation and return type.
+bb16048a | author 2024-05-25T11:27:37-07:00 | commit 2024-05-25T11:27:37-07:00 | Edited variable names in quickstart guide (#5487)
+767ad19b | author 2024-05-21T23:08:57+00:00 | commit 2024-05-25T11:25:24-07:00 | Edited variable names in the rendering templates section of the quickstart guide.
+a2f495b9 | author 2024-05-25T10:27:04-07:00 | commit 2024-05-25T10:27:04-07:00 | `SESSION_COOKIE_DOMAIN` caveat documentation (#5464)
+4a1766c2 | author 2024-04-15T18:28:25+02:00 | commit 2024-05-25T10:23:44-07:00 | document caveats on SESSION_COOKIE_DOMAIN
+255c8d66 | author 2024-05-11T08:40:26-07:00 | commit 2024-05-11T08:40:26-07:00 | Merge branch '3.0.x'
+bea5876e | author 2024-05-11T08:39:30-07:00 | commit 2024-05-11T08:39:30-07:00 | test with python 3.13 (#5481)
+9101439d | author 2024-05-11T08:37:47-07:00 | commit 2024-05-11T08:37:47-07:00 | test with python 3.13
+67ed3691 | author 2024-05-06T15:28:44-07:00 | commit 2024-05-06T15:28:44-07:00 | [pre-commit.ci] pre-commit autoupdate (#5477)
+4e894892 | author 2024-05-06T22:05:35+00:00 | commit 2024-05-06T22:05:35+00:00 | [pre-commit.ci] pre-commit autoupdate
+d64ecfb2 | author 2024-05-06T10:24:44-07:00 | commit 2024-05-06T10:24:44-07:00 | Bump the python-requirements group across 1 directory with 6 updates (#5476)
+860a25c3 | author 2024-05-06T10:23:10-07:00 | commit 2024-05-06T10:23:10-07:00 | fix mypy finding
+273123f6 | author 2024-05-06T17:19:27+00:00 | commit 2024-05-06T17:19:27+00:00 | Bump the python-requirements group across 1 directory with 6 updates
+fc605b57 | author 2024-05-06T10:17:48-07:00 | commit 2024-05-06T10:17:48-07:00 | Bump the github-actions group with 2 updates (#5473)
+a936b0c6 | author 2024-05-06T17:16:26+00:00 | commit 2024-05-06T17:16:26+00:00 | Bump the github-actions group with 2 updates
+4f42c642 | author 2024-05-06T10:13:35-07:00 | commit 2024-05-06T10:13:35-07:00 | Merge branch '3.0.x'
+eb1182a1 | author 2024-05-06T10:12:32-07:00 | commit 2024-05-06T10:12:32-07:00 | fix mypy finding
+a363642a | author 2024-05-06T10:09:58-07:00 | commit 2024-05-06T10:09:58-07:00 | fix mypy finding with new werkzeug endpoint type
+57add386 | author 2024-05-02T05:10:51-07:00 | commit 2024-05-02T05:10:51-07:00 | examples/javascript: Update Documentation URL in pyproject.toml (#5475)
+823e279e | author 2024-05-02T17:57:34+10:00 | commit 2024-05-02T17:57:34+10:00 | Update pyproject.toml
+11c15ddf | author 2024-04-23T16:54:09-07:00 | commit 2024-04-23T16:54:09-07:00 | Bump the python-requirements group in /requirements with 3 updates (#5468)
+224c639b | author 2024-04-23T23:52:58+00:00 | commit 2024-04-23T23:52:58+00:00 | Bump the python-requirements group in /requirements with 3 updates
+f48802ac | author 2024-04-23T16:52:13-07:00 | commit 2024-04-23T16:52:13-07:00 | Bump the github-actions group across 1 directory with 4 updates (#5470)
+b7278186 | author 2024-04-23T23:50:43+00:00 | commit 2024-04-23T23:50:43+00:00 | Bump the github-actions group across 1 directory with 4 updates

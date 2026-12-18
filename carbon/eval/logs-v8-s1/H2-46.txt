@@ -1,0 +1,256 @@
+fe4894f | author 2023-08-19T22:20:56-07:00 | commit 2023-08-19T22:20:56-07:00 | pigz version 2.8
+d9a51cd | author 2023-08-19T22:06:27-07:00 | commit 2023-08-19T22:06:27-07:00 | Remove side effect from assert().
+fb4222c | author 2023-08-19T21:57:04-07:00 | commit 2023-08-19T22:00:22-07:00 | Put modification times in the gzip header only for regular files.
+907ca07 | author 2023-08-18T03:27:12-07:00 | commit 2023-08-18T03:27:12-07:00 | Make pigz compatible with two-component zlib version numbers.
+e1ed230 | author 2022-12-31T21:28:26-08:00 | commit 2022-12-31T21:28:26-08:00 | Avoid calling memcpy() with a NULL pointer.
+e9c0bbb | author 2022-07-24T11:39:49-07:00 | commit 2022-07-24T11:39:49-07:00 | Write all available uncompressed output upon encountering an error.
+e1fa51c | author 2022-01-19T13:04:48-08:00 | commit 2022-01-19T13:04:48-08:00 | Avoid collision with Solaris definition of index_t.
+67fd6e4 | author 2022-01-16T09:23:07-08:00 | commit 2022-01-16T09:36:36-08:00 | Fix NOTHREAD compile error for combination code.
+cb8a432 | author 2022-01-15T10:51:18-08:00 | commit 2022-01-15T11:17:05-08:00 | pigz version 2.7
+072575b | author 2022-01-15T10:28:44-08:00 | commit 2022-01-15T11:17:05-08:00 | Permit Huffman only (-H) when not compiling with zopfli.
+95c54be | author 2022-01-13T21:59:10-08:00 | commit 2022-01-15T11:16:50-08:00 | Exit with status of zero if skipping non .gz files.
+326bba4 | author 2022-01-13T18:37:33-08:00 | commit 2022-01-13T18:37:33-08:00 | Fix bug when combining -l with -d.
+6df395c | author 2021-10-26T10:08:59-07:00 | commit 2021-10-26T10:08:59-07:00 | Add documentation for environment variables.
+90198bc | author 2021-08-21T16:19:19-07:00 | commit 2021-08-21T16:19:19-07:00 | Don't unlink input file if it has other links.
+66e8711 | author 2021-05-15T07:40:14-07:00 | commit 2021-05-15T07:40:14-07:00 | Fix pre-C99 type usage.
+d953302 | author 2021-05-15T07:34:47-07:00 | commit 2021-05-15T07:34:47-07:00 | Remove superceded type adjustments.
+364f970 | author 2021-05-15T00:52:55-07:00 | commit 2021-05-15T00:52:55-07:00 | Add a line with totals when listing more than one gzip member.
+03f08ef | author 2021-05-14T20:27:11-07:00 | commit 2021-05-14T20:27:11-07:00 | Show time stamp only for the first gzip member.
+b9a85ef | author 2021-04-11T17:35:46-07:00 | commit 2021-04-11T17:35:46-07:00 | Update try.h and try.c to the latest versions.
+b6da942 | author 2021-02-06T00:38:31-08:00 | commit 2021-02-06T00:46:10-08:00 | pigz version 2.6
+04cb4f3 | author 2021-02-06T00:18:03-08:00 | commit 2021-02-06T00:18:03-08:00 | Fail silently on a broken pipe.
+be56dba | author 2021-02-01T21:30:21-08:00 | commit 2021-02-01T21:30:21-08:00 | Add --huffman and --rle options to select compression strategies.
+c9de6c5 | author 2021-01-24T22:00:00-08:00 | commit 2021-01-31T03:40:57-08:00 | Portability improvements.
+f310c08 | author 2021-01-24T21:39:26-08:00 | commit 2021-01-24T21:39:26-08:00 | Fix usage of x2nmodp() when compiling for no threads.
+583d3be | author 2021-01-23T21:13:50-08:00 | commit 2021-01-23T21:13:50-08:00 | pigz version 2.5
+3b031d5 | author 2021-01-22T21:15:56-08:00 | commit 2021-01-22T21:15:56-08:00 | Don't delete a .zip file with more than one entry.
+bf19597 | author 2021-01-22T21:08:27-08:00 | commit 2021-01-22T21:08:27-08:00 | Add MinGW large file support.
+37ebc02 | author 2020-05-05T20:35:25-07:00 | commit 2020-05-05T20:35:25-07:00 | Use _commit on Windows for --synchronous (-Y) option.
+539a329 | author 2020-05-05T20:14:05-07:00 | commit 2020-05-05T20:18:33-07:00 | Add large file support for AIX.
+7385d92 | author 2020-05-05T12:05:02-07:00 | commit 2020-05-05T12:05:02-07:00 | Clean up the logic when asking to overwrite an existing file.
+56fc9bd | author 2020-04-12T20:19:01-07:00 | commit 2020-04-12T20:19:01-07:00 | Update yarn version, copyright year, and history.
+189866f | author 2020-04-12T20:16:31-07:00 | commit 2020-04-12T20:16:31-07:00 | Fix bug in yarn ignition() that would read from freed memory.
+e1c77f9 | author 2020-04-12T09:21:41-07:00 | commit 2020-04-12T20:03:59-07:00 | Note that user can provide an abort function in the yarn.h intro.
+9696c84 | author 2020-01-25T11:58:49-08:00 | commit 2020-01-25T11:58:49-08:00 | Ignore trailing junk on .gz by default, to emulate gzip.
+501a955 | author 2019-12-24T14:30:46-08:00 | commit 2019-12-24T14:48:49-08:00 | Fix bug where double syncs not inserted when using -i -p 1.
+c3de75b | author 2019-06-24T16:33:06-07:00 | commit 2019-06-24T16:33:06-07:00 | Write version and license information to stdout instead of stderr.
+ce021e0 | author 2019-04-11T23:00:01-07:00 | commit 2019-04-11T23:07:29-07:00 | Fix bug in -cdf junk copy.
+4dcde08 | author 2019-04-11T21:39:23-07:00 | commit 2019-04-11T22:35:38-07:00 | Trace the completion of the check value combination when debugging.
+9741c33 | author 2019-04-11T21:38:54-07:00 | commit 2019-04-11T22:35:33-07:00 | Maintain a list of allocation pointers when tracking memory.
+524cbed | author 2019-04-11T01:29:08-07:00 | commit 2019-04-11T01:40:48-07:00 | Fix use of FREE macro for proper memory tracking when debugging.
+26354b6 | author 2019-04-11T01:33:44-07:00 | commit 2019-04-11T01:39:47-07:00 | Correct debugging macro in Makefile.
+25d663c | author 2019-04-08T21:58:13-07:00 | commit 2019-04-09T20:07:38-07:00 | Add -C option to add a comment and show comments with -lv or -lvt.
+75edde7 | author 2019-04-07T19:48:33-07:00 | commit 2019-04-09T20:07:38-07:00 | Fix bug with -cdf on junk crossing buffer boundary.
+7b78fa6 | author 2019-04-07T10:04:08-07:00 | commit 2019-04-09T20:07:38-07:00 | Update list of options with arguments in error message.
+0561b2e | author 2019-04-06T21:39:04-07:00 | commit 2019-04-09T20:07:38-07:00 | Fix bug misidentifying a multi-entry zip file.
+780da78 | author 2019-04-06T01:26:44-07:00 | commit 2019-04-09T20:07:17-07:00 | Minor error message edit.
+ce0b222 | author 2019-04-03T16:17:55-07:00 | commit 2019-04-03T18:40:11-07:00 | Add debugging information to yarn error messages.
+1e847e6 | author 2019-04-02T22:14:44-07:00 | commit 2019-04-03T09:23:33-07:00 | Remedy potential lock-order inversion.
+da451f7 | author 2019-03-28T22:28:11-07:00 | commit 2019-03-28T22:28:11-07:00 | Avoid const warnings in zopfli's lz77.c.
+1de0bd0 | author 2019-02-03T18:58:10-08:00 | commit 2019-02-03T18:58:10-08:00 | Add commented-out build options to Makefile for run-time checks.
+23f6509 | author 2019-02-03T18:50:07-08:00 | commit 2019-02-03T18:50:07-08:00 | Update the CRC-32 combination routines.
+e846692 | author 2018-12-26T13:41:36-08:00 | commit 2018-12-26T13:41:36-08:00 | Generate zlib CRC tables in case compiled with dynamic tables.
+45a6a12 | author 2018-07-15T20:39:27-07:00 | commit 2018-07-15T21:35:41-07:00 | Add --alias/-A option to set .zip header name for stdin.
+13c1f55 | author 2018-06-14T12:04:58-07:00 | commit 2018-06-14T12:04:58-07:00 | Permit bit 11 of the flags in a zip entry header to be set.
+5b86ed0 | author 2018-05-08T21:40:56-07:00 | commit 2018-05-08T21:40:56-07:00 | Normalize the C style of yarn.c.
+43752cc | author 2018-05-08T21:20:39-07:00 | commit 2018-05-08T21:20:39-07:00 | Remove destruct() from yarn and usage from pigz.
+176b3ab | author 2017-12-27T21:05:39-08:00 | commit 2017-12-27T22:24:53-08:00 | Split symbols.h into symbols.h and symbols.c for clean compile.
+1a8e39b | author 2017-12-27T20:35:32-08:00 | commit 2017-12-27T20:56:26-08:00 | Update zopfli to current google state.
+0880e0b | author 2017-12-27T20:55:47-08:00 | commit 2017-12-27T20:56:26-08:00 | Update version number to 2.4.1.
+fe822cb | author 2017-12-26T20:53:01-08:00 | commit 2017-12-26T21:48:52-08:00 | pigz version 2.4
+0492a39 | author 2017-12-26T20:51:01-08:00 | commit 2017-12-26T21:45:26-08:00 | Fix sign error in calculation of compression reduction percentage.
+21a79f1 | author 2017-12-26T18:35:48-08:00 | commit 2017-12-26T20:25:07-08:00 | Return an exit code of 1 if any anomalous input encountered.
+228c00c | author 2017-12-26T17:20:45-08:00 | commit 2017-12-26T17:23:13-08:00 | Disallow an empty suffix.
+9c1eaa1 | author 2017-12-26T14:46:47-08:00 | commit 2017-12-26T16:35:01-08:00 | Improve compatibility for cross-platform testing.
+57864e6 | author 2017-12-26T12:39:17-08:00 | commit 2017-12-26T16:35:01-08:00 | Add --lzw option (not supported) for gzip compatibility.
+b505e4e | author 2017-12-26T12:34:53-08:00 | commit 2017-12-26T16:35:01-08:00 | Add --synchronous option to push written data to permanent storage.
+fc10bb0 | author 2017-12-24T23:34:39-08:00 | commit 2017-12-26T16:35:01-08:00 | Process options first.
+5d5d268 | author 2017-12-24T22:27:38-08:00 | commit 2017-12-26T16:31:50-08:00 | Pointless formatting changes.
+babfcf5 | author 2017-12-24T19:41:41-08:00 | commit 2017-12-24T19:41:41-08:00 | Update to 2017.
+9545e86 | author 2017-12-24T18:19:43-08:00 | commit 2017-12-24T19:37:13-08:00 | Update documentation.
+6876be2 | author 2016-12-18T19:05:51-08:00 | commit 2017-12-24T18:45:42-08:00 | Add "all" target for Makefile and update .gitignore for targets.
+b88a0e9 | author 2016-12-18T10:21:14-08:00 | commit 2017-12-24T18:45:42-08:00 | Fix bug in --list operation due to concurrent i/o on input.
+06e899b | author 2016-12-17T13:20:47-08:00 | commit 2017-12-24T18:45:35-08:00 | Add run-time zlib version check to handle weak-linking case.
+4e5047b | author 2016-12-13T20:23:15-08:00 | commit 2016-12-13T20:23:15-08:00 | Make the build a little more portable for non-gnu make and cc.
+59cf053 | author 2016-12-12T22:55:17-08:00 | commit 2016-12-12T22:59:59-08:00 | Add NOZOPFLI compile option, and pigzj build for no Zopfli.
+be0881d | author 2016-12-11T22:30:03-08:00 | commit 2016-12-11T22:32:19-08:00 | Update the documentation for -n, -N, -m, and -M.
+f316d4a | author 2016-12-11T21:53:09-08:00 | commit 2016-12-11T22:05:55-08:00 | Add -M, --time option to store or restore the modification time.
+33c140e | author 2016-12-11T21:37:57-08:00 | commit 2016-12-11T21:37:57-08:00 | Change -n, --no-name to also not store or restore mod time.
+6fda857 | author 2016-12-11T21:07:30-08:00 | commit 2016-12-11T21:11:52-08:00 | Use -m instead of -T for --no-time, for gzip compatibility.
+3369676 | author 2016-10-15T00:34:20-07:00 | commit 2016-10-15T00:39:17-07:00 | Remove unused macro.
+94339ce | author 2016-10-15T00:25:39-07:00 | commit 2016-10-15T00:39:17-07:00 | Avoid re-definition of local variable name.
+1963d3c | author 2016-10-15T00:10:53-07:00 | commit 2016-10-15T00:39:11-07:00 | Clean up type conversions.
+bc280f8 | author 2016-10-11T18:00:31-07:00 | commit 2016-10-11T18:03:58-07:00 | Avoid the use of variable length arrays.
+4079828 | author 2016-10-09T22:09:25-07:00 | commit 2016-10-11T00:08:17-07:00 | Produce Zip64 format as needed when using -K (--zip).
+9486b45 | author 2016-10-02T11:16:01-07:00 | commit 2016-10-02T11:18:38-07:00 | Avoid unnecessary dependence on fixed-length types.
+86cbfcd | author 2016-10-02T11:05:14-07:00 | commit 2016-10-02T11:05:14-07:00 | Update version number to 2.3.5.
+a6f3dab | author 2016-10-01T23:57:59-07:00 | commit 2016-10-01T23:57:59-07:00 | pigz version 2.3.4
+04c6ab1 | author 2016-10-01T23:44:00-07:00 | commit 2016-10-01T23:44:00-07:00 | Add warning for a zip file entry 4 GiB or larger.
+06b5347 | author 2016-10-01T21:20:32-07:00 | commit 2016-10-01T21:20:32-07:00 | Fix bug in directory traversal.
+1a4c404 | author 2016-09-27T11:47:27-07:00 | commit 2016-09-27T11:47:27-07:00 | Remove return of void in pigz.c.
+f77dc7e | author 2016-08-15T22:50:59-07:00 | commit 2016-08-15T22:50:59-07:00 | Permit named pipes as input, as made by mkfifo() or mknod().
+c7e0af8 | author 2016-05-29T22:45:25-07:00 | commit 2016-05-29T22:47:44-07:00 | Redefine functions unavailable on MinGW.
+7f050dd | author 2016-05-29T22:40:14-07:00 | commit 2016-05-29T22:40:14-07:00 | Use more common errno values to improve portability.
+b327e28 | author 2016-05-29T22:18:19-07:00 | commit 2016-05-29T22:18:19-07:00 | Add mentions of zopfli to documentation and help.
+c3f91d1 | author 2016-05-29T22:09:41-07:00 | commit 2016-05-29T22:09:41-07:00 | Put libraries at end of load commands for as-needed use case.
+e223c89 | author 2016-05-29T20:52:47-07:00 | commit 2016-05-29T20:52:47-07:00 | Add zlib version for verbose version option.
+374d167 | author 2016-05-29T20:42:35-07:00 | commit 2016-05-29T20:42:35-07:00 | Add an extra sync marker between independent blocks.
+b7d1db4 | author 2016-05-29T20:42:23-07:00 | commit 2016-05-29T20:42:23-07:00 | Add .gitignore.
+77ae783 | author 2015-08-19T20:39:37-07:00 | commit 2015-08-19T20:50:15-07:00 | Fix a bug where invalid LZW data could cause out of bounds access.
+52ca317 | author 2015-07-28T22:51:34-07:00 | commit 2015-07-28T22:51:34-07:00 | Avoid use of DEBUG macro -- use PIGZ_DEBUG instead.
+ebcac2e | author 2015-01-24T16:50:17-08:00 | commit 2015-01-24T16:52:27-08:00 | Update version number to 2.3.4.
+737c1e9 | author 2015-01-24T11:10:12-08:00 | commit 2015-01-24T11:10:12-08:00 | pigz version 2.3.3
+721b81d | author 2015-01-24T10:36:15-08:00 | commit 2015-01-24T11:07:06-08:00 | Change uint_fast32_t to uint32_t for unlzw().
+7fe325a | author 2015-01-24T10:14:49-08:00 | commit 2015-01-24T11:07:06-08:00 | Cast a size_t for use by printf.
+d21c4d7 | author 2015-01-24T09:17:44-08:00 | commit 2015-01-24T11:07:06-08:00 | Avoid unfounded gcc longjmp warning.
+849b6f9 | author 2015-01-24T08:57:20-08:00 | commit 2015-01-24T11:06:44-08:00 | Use EDOM instead of EFTYPE for decompression errors.
+dae5ccc | author 2015-01-24T08:25:15-08:00 | commit 2015-01-24T08:25:56-08:00 | Update copyright years in documentation, put date in footer.
+09b27ad | author 2015-01-24T08:15:03-08:00 | commit 2015-01-24T08:15:03-08:00 | Avoid odd gcc warning.
+dbdf2d0 | author 2015-01-24T06:59:40-08:00 | commit 2015-01-24T06:59:40-08:00 | pigz version 2.3.2
+6e2777a | author 2015-01-22T22:07:05-08:00 | commit 2015-01-22T23:34:49-08:00 | Delete output file when skipping invalid compressed input.
+1100df6 | author 2015-01-21T19:33:46-08:00 | commit 2015-01-21T23:42:11-08:00 | Improve error detection and check gzip header CRC if present.
+fbe3e26 | author 2015-01-21T19:34:40-08:00 | commit 2015-01-21T19:35:29-08:00 | Update years in copyright for --license.
+1fc7241 | author 2015-01-18T13:24:09-08:00 | commit 2015-01-19T20:12:31-08:00 | Do not abort on inflate data error -- continue to process files.
+7ff8032 | author 2015-01-13T00:56:06-08:00 | commit 2015-01-18T15:00:39-08:00 | Remove use of PATH_MAX.
+fdad140 | author 2015-01-11T20:21:24-08:00 | commit 2015-01-11T20:29:08-08:00 | When decompressing with -N or -NT, strip any path from header name.
+e5318b2 | author 2015-01-11T18:46:03-08:00 | commit 2015-01-11T20:27:43-08:00 | Simplify justname().
+5b6e93e | author 2015-01-11T18:07:37-08:00 | commit 2015-01-11T18:15:19-08:00 | Do not require that -d precede associated -N, -n, -T options.
+4ddf580 | author 2015-01-11T17:08:11-08:00 | commit 2015-01-11T18:15:10-08:00 | Allow larger blocksize (-b), taking max from 4 MiB to 512 MiB.
+5651eef | author 2015-01-11T15:57:26-08:00 | commit 2015-01-11T15:57:26-08:00 | Fix typo.
+966b162 | author 2015-01-11T13:20:43-08:00 | commit 2015-01-11T13:20:43-08:00 | Update 2014 to 2015.
+1703bb5 | author 2015-01-11T13:18:22-08:00 | commit 2015-01-11T13:18:22-08:00 | Update for new zopfli source code directory structure.
+0ff4f00 | author 2015-01-11T12:37:08-08:00 | commit 2015-01-11T13:07:34-08:00 | Update zopfli to current google state.
+7605adf | author 2015-01-11T12:34:31-08:00 | commit 2015-01-11T12:34:31-08:00 | Move zopfli files in preparation for incorporating new version.
+ef7b5fa | author 2014-09-29T22:32:02-07:00 | commit 2014-10-01T22:07:46-07:00 | Speed up GET() macro and make its usage and type consistent.
+6990ec3 | author 2014-09-29T22:26:48-07:00 | commit 2014-10-01T22:07:36-07:00 | Improve speed of unlzw.
+28d11df | author 2014-07-04T14:19:33-07:00 | commit 2014-07-04T14:19:33-07:00 | Change Makefile to move -lz to LDFLAGS to ease use of other builds.
+0c967f9 | author 2014-01-19T23:21:58-08:00 | commit 2014-01-19T23:21:58-08:00 | Do not return non-zero exit code when warnings issued.
+3d07a33 | author 2014-01-19T23:04:31-08:00 | commit 2014-01-19T23:04:31-08:00 | Add note in Makefile for Solaris users.
+ad5e9c3 | author 2014-01-19T22:41:10-08:00 | commit 2014-01-19T22:41:10-08:00 | Change whereis to which in Makefile -- seems to be more portable.
+b3f14dc | author 2014-01-19T22:34:50-08:00 | commit 2014-01-19T22:34:50-08:00 | Avoid warning on earlier gcc compilers.
+847e56a | author 2014-01-19T22:32:42-08:00 | commit 2014-01-19T22:32:42-08:00 | Change version number to 2.3.2.
+1c9c03b | author 2013-10-09T22:39:55-07:00 | commit 2013-10-09T23:54:15-07:00 | pigz version 2.3.1
+77321f6 | author 2013-10-09T22:38:21-07:00 | commit 2013-10-09T23:54:15-07:00 | Add -F, -I, -M, and -O options to documentation.
+e1b011e | author 2013-03-16T23:30:21-07:00 | commit 2013-03-17T18:20:48-07:00 | Add -F, -I, -M, and -O options for zopfli compression tuning.
+7a453f5 | author 2013-03-10T08:23:59-07:00 | commit 2013-03-17T18:16:05-07:00 | Support zopfli in single thread case.
+59f1fb9 | author 2013-03-10T09:14:22-07:00 | commit 2013-03-10T10:38:22-07:00 | Update pigz to changed zopfli interface.
+19ea206 | author 2013-03-10T08:25:26-07:00 | commit 2013-03-10T10:35:01-07:00 | Update zopfli to current google state.
+eb581f7 | author 2013-03-09T22:12:47-08:00 | commit 2013-03-09T22:12:47-08:00 | Fix casting error in uncompressed length calculation.
+b847966 | author 2013-03-08T23:38:53-08:00 | commit 2013-03-08T23:40:31-08:00 | Add memory allocation tracking to pigz, including yarn and zlib.
+e01aa83 | author 2013-03-08T13:10:31-08:00 | commit 2013-03-08T13:10:31-08:00 | Avoid unused variable warning for NOTHREAD.
+ffcbdef | author 2013-03-08T13:08:43-08:00 | commit 2013-03-08T13:08:43-08:00 | Respect LDFLAGS in Makefile.  Use CFLAGS consistently.
+f923814 | author 2013-03-05T21:36:45-08:00 | commit 2013-03-05T21:36:45-08:00 | Clean up spacing, line lengths.
+c08cc12 | author 2013-03-05T10:59:01-08:00 | commit 2013-03-05T10:59:01-08:00 | Fix builds of pigzt and pigzn to include zopfli, at -lm.
+3b59589 | author 2013-03-05T10:26:04-08:00 | commit 2013-03-05T10:26:04-08:00 | Change version number to 2.3.1.
+b6e5f29 | author 2013-03-03T23:42:45-08:00 | commit 2013-03-03T23:42:45-08:00 | pigz version 2.3
+12d8851 | author 2013-03-03T23:28:49-08:00 | commit 2013-03-03T23:28:49-08:00 | Fix handling of junk after compressed data.
+8835cab | author 2013-03-03T22:24:49-08:00 | commit 2013-03-03T22:24:49-08:00 | Add -11 option to documentation.
+7479e05 | author 2013-03-03T15:12:34-08:00 | commit 2013-03-03T22:06:35-08:00 | Add option for compression level 11 to use zopfli.
+820bd04 | author 2013-03-03T15:37:07-08:00 | commit 2013-03-03T22:06:35-08:00 | Put decompression globals into a global structure for readability.
+97af2dd | author 2013-03-03T12:54:58-08:00 | commit 2013-03-03T21:50:52-08:00 | Expose DeflatePart() in deflate.h interface.
+e10f6ef | author 2013-03-03T11:19:22-08:00 | commit 2013-03-03T11:19:22-08:00 | Add zopfli deflate code.
+58ba973 | author 2013-03-01T21:24:43-05:00 | commit 2013-03-01T23:27:30-08:00 | Make get_header() return values self-consistent.
+6cf2860 | author 2013-03-01T20:34:50-05:00 | commit 2013-03-01T20:34:50-05:00 | Do not decompress concatenated zlib streams -- only gzip streams.
+0eb30c3 | author 2013-01-13T01:08:58-08:00 | commit 2013-01-13T01:08:58-08:00 | Put all global variables in one global structure for readability.
+3c76fc1 | author 2013-01-12T18:32:23-08:00 | commit 2013-01-12T18:32:36-08:00 | Add 2013 to copyright.
+d78853c | author 2012-10-05T17:58:37-07:00 | commit 2012-10-05T17:58:37-07:00 | Don't complain about missing suffix when not writing output file.
+8041c56 | author 2012-07-28T13:37:52-07:00 | commit 2012-07-28T13:37:52-07:00 | Change version number to 2.2.6.
+fa19c00 | author 2012-07-28T13:08:31-07:00 | commit 2012-07-28T13:08:31-07:00 | pigz version 2.2.5
+d0572b9 | author 2012-07-26T23:55:05-07:00 | commit 2012-07-26T23:55:05-07:00 | Fix security problem with output file permissions while writing.
+713fdc1 | author 2012-07-08T16:02:30-07:00 | commit 2012-07-08T16:06:19-07:00 | Correct the display of help when the name is unpigz or gunzip.
+68d20cc | author 2012-07-08T13:05:24-07:00 | commit 2012-07-08T13:46:01-07:00 | Print name of executable in error messages.
+92d9d54 | author 2012-04-08T11:24:20-07:00 | commit 2012-04-08T11:24:20-07:00 | Change suffix to .tar when decompressing or listing .tgz.
+9ef658b | author 2012-03-15T12:55:51-07:00 | commit 2012-03-15T13:02:36-07:00 | Avoid race condition in free_pool().
+fa14203 | author 2012-03-15T13:01:54-07:00 | commit 2012-03-15T13:02:36-07:00 | Change version number to 2.2.5.
+cb19438 | author 2012-03-11T11:20:26-07:00 | commit 2012-03-11T11:36:30-07:00 | pigz version 2.2.4
+a8a7e97 | author 2012-03-11T11:23:59-07:00 | commit 2012-03-11T11:34:40-07:00 | Remove thread portability #defines in pigz.c.
+5d3f0c3 | author 2012-03-08T07:46:00-08:00 | commit 2012-03-08T07:46:00-08:00 | Fix license in pigz.spec.
+622442d | author 2012-03-03T00:52:00-08:00 | commit 2012-03-03T00:52:00-08:00 | Fix bug in zip (-K) output.
+ee3b9a6 | author 2012-02-12T10:29:32-08:00 | commit 2012-02-12T10:29:32-08:00 | Try a different way to avoid return value warnings.
+0d14755 | author 2012-02-11T21:18:18-08:00 | commit 2012-02-11T21:18:18-08:00 | Fix compress existence check for Linux.
+f423736 | author 2012-02-11T21:06:59-08:00 | commit 2012-02-11T21:06:59-08:00 | Use POSIX settings that work better with Solaris 10.
+102e5be | author 2012-01-29T15:46:49-08:00 | commit 2012-01-29T15:46:49-08:00 | Update zlib version checking to 1.2.6 for new functions.
+06e5422 | author 2012-01-22T20:19:27-08:00 | commit 2012-01-22T20:19:27-08:00 | Fix checking for existence of compress binary.
+4c99fe1 | author 2012-01-22T13:20:57-08:00 | commit 2012-01-22T13:28:32-08:00 | Check for existence of compress binary before using in make test.
+de5107a | author 2012-01-22T11:21:03-08:00 | commit 2012-01-22T11:21:03-08:00 | Improve the portability of printing the off_t type.
+8cce814 | author 2012-01-22T01:56:39-08:00 | commit 2012-01-22T01:56:39-08:00 | Avoid some return value warnings.
+1b90086 | author 2012-01-15T21:33:56-08:00 | commit 2012-01-15T21:33:56-08:00 | Change version number to 2.2.4.
+98eafca | author 2012-01-15T16:42:51-08:00 | commit 2012-01-15T16:44:09-08:00 | pigz version 2.2.3
+3ef5ec9 | author 2012-01-15T10:55:43-08:00 | commit 2012-01-15T10:55:43-08:00 | Fix bug where constructed dictionaries not being used.
+763c940 | author 2012-01-13T17:42:24-06:00 | commit 2012-01-14T00:05:03-06:00 | Have rsyncable compression be independent of threading.
+d46d26f | author 2012-01-13T16:56:17-06:00 | commit 2012-01-13T16:56:17-06:00 | Update yarn version numbers.
+9a91283 | author 2012-01-13T16:50:03-06:00 | commit 2012-01-13T16:50:03-06:00 | Fix documentation in yarn.h for yarn_prefix.
+a618a4e | author 2012-01-10T19:51:25-08:00 | commit 2012-01-10T19:51:25-08:00 | Fix bug in byte boundary improvement for no threads.
+aff2f54 | author 2012-01-08T13:47:50-08:00 | commit 2012-01-08T13:47:50-08:00 | Update #defines for thread portability and large files.
+c84581f | author 2012-01-07T10:51:18-08:00 | commit 2012-01-07T13:56:02-08:00 | Improve the efficiency of arriving at a byte boundary.
+71bc0c4 | author 2012-01-07T01:31:59-08:00 | commit 2012-01-07T01:31:59-08:00 | Change initial rsyncable hash to comparison value.
+7090b5e | author 2012-01-07T01:26:51-08:00 | commit 2012-01-07T01:29:36-08:00 | Reduce the number of input buffers.
+29b5cd1 | author 2012-01-07T01:25:53-08:00 | commit 2012-01-07T01:25:53-08:00 | Improve comments.
+91f06f9 | author 2012-01-07T01:10:51-08:00 | commit 2012-01-07T01:24:20-08:00 | Remove volatile in yarn.c.
+72a6b3e | author 2012-01-07T01:22:46-08:00 | commit 2012-01-07T01:23:19-08:00 | Update version to 2.2.3.
+e035335 | author 2012-01-01T14:52:03-08:00 | commit 2012-01-01T14:52:03-08:00 | pigz version 2.2.2
+507ef12 | author 2012-01-01T14:47:53-08:00 | commit 2012-01-01T14:47:53-08:00 | Fix another bug in --rsyncable buffer management.
+9d41d4d | author 2012-01-01T09:13:44-08:00 | commit 2012-01-01T09:13:44-08:00 | Update version number to 2.2.2.
+e454a6d | author 2012-01-01T02:23:42-08:00 | commit 2012-01-01T02:23:42-08:00 | Fix bug in --rsyncable buffer management.
+13ba026 | author 2011-12-31T21:50:03-08:00 | commit 2011-12-31T21:50:03-08:00 | Update version number to 2.2.1.
+2ee26fc | author 2011-12-31T18:40:12-08:00 | commit 2011-12-31T18:51:05-08:00 | Add --rsyncable option to pigz.1.
+8d7c405 | author 2011-12-31T18:37:05-08:00 | commit 2011-12-31T18:51:05-08:00 | Update version, version history for release.
+1f4ddae | author 2011-12-26T21:14:01-08:00 | commit 2011-12-31T18:44:18-08:00 | Add --rsyncable functionality.
+26d0d9a | author 2011-12-26T21:37:54-08:00 | commit 2011-12-31T18:10:01-08:00 | Fix construction and printing of 32-bit check values.
+52905ae | author 2011-12-19T20:17:11-08:00 | commit 2011-12-19T20:17:11-08:00 | Make the "threads" list head global variable volatile.
+6ac4ebc | author 2011-12-18T22:12:47-08:00 | commit 2011-12-18T22:12:47-08:00 | Check for expansion bound busting (e.g. modified zlib).
+231735d | author 2011-12-18T21:48:22-08:00 | commit 2011-12-18T21:48:22-08:00 | Update version to 2.1.8.
+a018f9c | author 2011-12-17T22:34:57-08:00 | commit 2011-12-17T22:34:57-08:00 | Update version number and copyright years.
+1a048ac | author 2011-12-17T22:27:44-08:00 | commit 2011-12-17T22:27:44-08:00 | Clean up for release.
+4fa6734 | author 2011-12-17T21:31:47-08:00 | commit 2011-12-17T21:31:47-08:00 | Determine number of processors on HP-UX [Lloyd].
+7ffde07 | author 2011-12-17T21:22:12-08:00 | commit 2011-12-17T21:22:12-08:00 | Change macro name MAX to MAX2 to avoid library conflicts.
+3367727 | author 2011-12-17T21:17:46-08:00 | commit 2011-12-17T21:17:46-08:00 | Fix thread synchronization problem when tracing.
+cdb17ed | author 2011-12-17T21:11:14-08:00 | commit 2011-12-17T21:11:14-08:00 | Exit with code 2 if a warning has been issued.
+511ec8a | author 2011-12-17T20:49:51-08:00 | commit 2011-12-17T20:49:51-08:00 | Use CC variable for compiler in Makefile.
+95ee110 | author 2011-12-17T20:16:20-08:00 | commit 2011-12-17T20:16:20-08:00 | Update version history for last commit.
+371c689 | author 2011-12-17T20:14:04-08:00 | commit 2011-12-17T20:14:04-08:00 | Update and sort options list in help.
+c887f56 | author 2011-12-17T19:53:42-08:00 | commit 2011-12-17T19:53:42-08:00 | Write data descriptor signature to be like Info-ZIP
+3c9662e | author 2011-11-04T17:35:21-07:00 | commit 2011-11-04T17:35:21-07:00 | Handle incredibly rare optional data descriptor cases.
+7b68e2d | author 2011-08-27T10:50:19-07:00 | commit 2011-08-27T10:50:19-07:00 | Decompress to stdout if name is "*cat"
+b2b8991 | author 2011-04-22T23:53:37-07:00 | commit 2011-04-22T23:53:37-07:00 | Do not check suffix when input file won't be modified
+9564f94 | author 2011-02-28T23:44:11-08:00 | commit 2011-02-28T23:45:56-08:00 | Fix comment on crc32_combine()
+7858d78 | author 2010-11-04T15:45:48-07:00 | commit 2010-11-04T15:45:48-07:00 | Fix bug in load() to set in_left to zero on end of file
+db4b2a9 | author 2010-07-04T23:51:38-07:00 | commit 2010-07-04T23:51:38-07:00 | Search for compressed suffix when decoding
+d809d6e | author 2010-07-04T15:00:06-07:00 | commit 2010-07-04T15:00:06-07:00 | Update version history
+e25053f | author 2010-07-04T14:58:46-07:00 | commit 2010-07-04T14:58:46-07:00 | Add PIGZ environment variable [Mueller]
+903268e | author 2010-07-04T14:47:54-07:00 | commit 2010-07-04T14:47:54-07:00 | Update version history
+c92471c | author 2010-07-03T10:27:16-07:00 | commit 2010-07-03T10:27:16-07:00 | Apply Obermaier changes to pigz.spec
+8d4e962 | author 2010-04-11T10:08:02-07:00 | commit 2010-04-11T10:08:02-07:00 | Test instead of display some make test output
+c2954c1 | author 2010-04-11T09:58:17-07:00 | commit 2010-04-11T09:58:17-07:00 | Remove pigz.ps
+6b555c4 | author 2010-04-09T15:14:09-07:00 | commit 2010-04-09T15:14:09-07:00 | Document -- option in pdf
+124e305 | author 2010-04-03T10:07:49-07:00 | commit 2010-04-03T10:07:49-07:00 | Remove carriage returns from pigz.spec
+20d6400 | author 2010-02-04T22:06:50-08:00 | commit 2010-02-04T22:06:50-08:00 | Complete update of -s option to -S
+0399695 | author 2010-02-04T22:01:24-08:00 | commit 2010-02-04T22:01:24-08:00 | Document -- option
+bb6cfb9 | author 2010-02-04T22:00:53-08:00 | commit 2010-02-04T22:00:53-08:00 | Replicate gzip -- option to suppress option decoding
+26691cd | author 2010-02-03T22:23:05-08:00 | commit 2010-02-03T22:23:05-08:00 | Add -cdf test cases
+d52e2aa | author 2010-02-03T22:18:08-08:00 | commit 2010-02-03T22:18:08-08:00 | Replicate gzip -cdf cat-like behavior
+f368fdd | author 2010-02-01T23:22:16-08:00 | commit 2010-02-01T23:22:16-08:00 | Add Version History notes
+9f7a22c | author 2010-01-25T22:27:02-08:00 | commit 2010-01-25T22:27:02-08:00 | Fix portability issue with non-2's complement
+f0a1499 | author 2010-01-25T05:45:18-08:00 | commit 2010-01-25T05:45:18-08:00 | Fix unused parameter warning
+b0a5c55 | author 2010-01-25T05:44:51-08:00 | commit 2010-01-25T05:44:51-08:00 | Add more gcc warnings
+b683fd5 | author 2010-01-25T05:41:49-08:00 | commit 2010-01-25T05:41:49-08:00 | Update version to 2.1.7
+92d565c | author 2010-01-25T10:30:45+01:00 | commit 2010-01-25T10:30:45+01:00 | pigz version 2.1.6
+0d895c8 | author 2010-01-25T10:30:45+01:00 | commit 2010-01-25T10:30:45+01:00 | pigz version 2.1.5
+828814b | author 2010-01-25T10:30:45+01:00 | commit 2010-01-25T10:30:45+01:00 | pigz version 2.1.4
+da1d46d | author 2010-01-25T10:30:44+01:00 | commit 2010-01-25T10:30:44+01:00 | pigz version 2.1.3
+5b5c78b | author 2010-01-25T10:30:44+01:00 | commit 2010-01-25T10:30:44+01:00 | pigz version 2.1.2
+7635551 | author 2010-01-25T10:30:44+01:00 | commit 2010-01-25T10:30:44+01:00 | pigz version 2.1.1
+c58a800 | author 2010-01-25T10:30:44+01:00 | commit 2010-01-25T10:30:44+01:00 | pigz version 2.1
+39e08d2 | author 2010-01-25T10:30:44+01:00 | commit 2010-01-25T10:30:44+01:00 | pigz version 2.0.1
+8d8128c | author 2010-01-25T10:30:44+01:00 | commit 2010-01-25T10:30:44+01:00 | pigz version 2.0
+016948d | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.8
+b0e0884 | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.7
+c1611b2 | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.61
+5eaff44 | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.6
+1b6545f | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.5
+3b051eb | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.4
+54655f6 | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.3
+7aefc5a | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.22
+a8f7942 | author 2010-01-25T10:30:43+01:00 | commit 2010-01-25T10:30:43+01:00 | pigz version 1.21
+c08f882 | author 2010-01-25T10:30:42+01:00 | commit 2010-01-25T10:30:42+01:00 | pigz version 1.1
+50d58f7 | author 2010-01-25T10:30:42+01:00 | commit 2010-01-25T10:30:42+01:00 | pigz version 1.0

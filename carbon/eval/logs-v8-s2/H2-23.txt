@@ -1,0 +1,300 @@
+6591314 | author 2026-12-01T08:03:49+01:00 | commit 2026-12-01T08:03:49+01:00 | Fix racy tests (#326)
+73957a6 | author 2026-08-05T15:25:42+05:30 | commit 2026-08-05T11:55:42+02:00 | Fix permanent event batching for infinite buffers (#325)
+e1ad81c | author 2026-06-19T16:43:30+08:00 | commit 2026-06-19T10:43:30+02:00 | Update Elixir/OTP versions in CI (#324)
+72198f8 | author 2026-01-09T16:44:33+09:00 | commit 2026-01-09T08:44:33+01:00 | Make the README the default docs page (#323)
+e166c22 | author 2025-12-22T03:46:40-05:00 | commit 2025-12-22T09:46:40+01:00 | update documentation (#322)
+db1a477 | author 2025-11-07T11:42:09+01:00 | commit 2025-11-07T11:42:09+01:00 | Clarify only one consumer per partition
+d1532fa | author 2025-07-15T21:19:21+02:00 | commit 2025-07-15T21:19:21+02:00 | Release v1.3.2
+c8814d9 | author 2025-07-15T21:06:09+02:00 | commit 2025-07-15T21:06:09+02:00 | Do not duplicate demand in BroadcastDispatcher (#319)
+0f0b680 | author 2025-06-30T10:38:28+02:00 | commit 2025-06-30T10:38:28+02:00 | Release v1.3.1
+60f4d50 | author 2025-06-30T01:37:25-07:00 | commit 2025-06-30T10:37:25+02:00 | Fix FIFO ordering for queued sync_info messages (#316)
+6d55d0a | author 2025-06-24T12:33:23+02:00 | commit 2025-06-24T12:33:23+02:00 | Release v1.3.0
+c018c31 | author 2025-06-22T10:35:26-07:00 | commit 2025-06-22T10:35:26-07:00 | Update CI (#314)
+ab7bd85 | author 2025-06-22T10:29:57-07:00 | commit 2025-06-22T10:31:30-07:00 | Send events to dispatchers even if there are no consumers
+cbeca52 | author 2025-06-16T16:55:57+02:00 | commit 2025-06-16T07:55:57-07:00 | Fix documentation indentation (#313)
+9b1edd4 | author 2025-02-09T10:56:16+01:00 | commit 2025-02-09T10:56:16+01:00 | Fix races in tests
+323f10b | author 2025-02-09T10:51:15+01:00 | commit 2025-02-09T10:51:15+01:00 | Update docs
+5d8193e | author 2025-02-09T10:36:56+01:00 | commit 2025-02-09T10:37:37+01:00 | Hold demand on broadcast dispatcher subscription until asking
+4ffb4e5 | author 2024-12-22T22:17:46+01:00 | commit 2024-12-22T22:17:46+01:00 | Update Elixir/Erlang versions in CI (#309)
+d5bb86c | author 2024-06-19T19:06:51+02:00 | commit 2024-06-19T19:06:51+02:00 | Clean up some formatting in the CHANGELOG
+df59760 | author 2024-06-20T00:32:21+09:00 | commit 2024-06-19T17:32:21+02:00 | Start requiring Elixir 1.11+ (#307)
+f2ce356 | author 2024-06-19T00:54:59+09:00 | commit 2024-06-18T17:54:59+02:00 | Simplify CI (#306)
+a0246d5 | author 2024-06-18T08:42:57+02:00 | commit 2024-06-18T08:42:57+02:00 | Update dependencies
+b2d47a5 | author 2023-10-30T14:49:37-05:00 | commit 2023-10-30T20:49:37+01:00 | documentation improvements (#304)
+fa62c80 | author 2023-10-05T09:54:12+02:00 | commit 2023-10-05T09:54:12+02:00 | Document Subscription Demand in `BroadcastDispatcher` (#303)
+184959e | author 2023-08-22T16:16:30+02:00 | commit 2023-08-22T16:16:30+02:00 | Fix indentation in `handle_demand/2` documentation (#302)
+b32630c | author 2023-08-05T07:11:52-06:00 | commit 2023-08-05T15:11:52+02:00 | Fix typo (#301)
+a372bf7 | author 2023-07-21T15:01:06+02:00 | commit 2023-07-21T15:01:09+02:00 | Fix Markdown formatting in handle_demand/2 docs
+4a5da60 | author 2023-05-06T22:53:03+05:00 | commit 2023-05-06T19:53:03+02:00 | Typo fix in genstage docs (#298)
+661f07b | author 2023-03-20T09:18:24+01:00 | commit 2023-03-20T09:18:27+01:00 | Release v1.2.1
+498b16a | author 2023-03-20T09:17:30+01:00 | commit 2023-03-20T09:18:26+01:00 | Add :on_cancel
+c31cb55 | author 2023-02-01T23:44:01+01:00 | commit 2023-03-20T09:18:26+01:00 | Release v1.2.0
+64811e0 | author 2023-02-03T14:54:53+08:00 | commit 2023-02-03T07:54:53+01:00 | Fix typo in the docs (#297)
+a0b704b | author 2023-01-25T08:27:26+01:00 | commit 2023-01-25T08:27:26+01:00 | Reuse counter module for testing
+24c8f7d | author 2023-01-25T08:23:14+01:00 | commit 2023-01-25T08:23:14+01:00 | Update CHANGELOG
+d9cfe7c | author 2023-01-25T08:20:47+01:00 | commit 2023-01-25T08:20:47+01:00 | Avoid sending events in accumulate demand (#296)
+f87ccd5 | author 2023-01-24T23:34:26+01:00 | commit 2023-01-24T23:34:26+01:00 | Update ExDoc
+3a38b4f | author 2023-01-24T23:33:21+01:00 | commit 2023-01-24T23:33:21+01:00 | Quote
+9962804 | author 2022-12-30T11:36:59+01:00 | commit 2022-12-30T07:36:59-03:00 | Polish docs for GenStage.PartitionDispatcher (#292)
+a95d3be | author 2022-12-30T11:33:55+01:00 | commit 2022-12-30T07:33:55-03:00 | Bump Erlang and Elixir versions in CI (#293)
+88e19ab | author 2022-10-23T01:08:58-07:00 | commit 2022-10-23T10:08:58+02:00 | Allow explicitly specifying :max_demand in DemandDispatcher (#291)
+8aa6f77 | author 2022-07-31T10:56:57+02:00 | commit 2022-07-31T10:56:57+02:00 | Add t:GenStage.PartitionDispatcher.hash_function/0 (#290)
+9366a08 | author 2022-06-04T10:53:12-05:00 | commit 2022-06-04T17:53:12+02:00 | Clarify the use of rest for one (#289)
+3eb946c | author 2022-05-26T19:33:53+08:00 | commit 2022-05-26T13:33:53+02:00 | Fix and migrate GitHub Actions to erlef/setup-beam (#288)
+75034be | author 2022-05-26T14:33:19+03:00 | commit 2022-05-26T14:33:19+03:00 | mix format
+77e7f2b | author 2022-05-26T09:47:12+03:00 | commit 2022-05-26T08:47:12+02:00 | Add references for license (#286)
+13bc6ea | author 2022-01-24T16:31:35-04:00 | commit 2022-01-24T21:31:35+01:00 | fix-code-comment (#283)
+329cd92 | author 2022-01-24T16:47:48+01:00 | commit 2022-01-24T16:47:48+01:00 | Clarify downsides to uneven partitions
+607763e | author 2022-01-23T09:45:34+01:00 | commit 2022-01-23T09:45:34+01:00 | Fix dispatcher module name in the docs
+044ab12 | author 2022-01-07T22:30:17+02:00 | commit 2022-01-07T22:30:17+02:00 | Add example of stopping with events in c:handle_demand/2 (#281)
+8e392dd | author 2022-01-06T10:52:00+02:00 | commit 2022-01-06T10:52:00+02:00 | Polish some references in the docs
+b1a83dc | author 2022-01-04T08:01:41+02:00 | commit 2022-01-04T08:01:41+02:00 | Bump OTP and Elixir versions in CI (#280)
+cd9ae4f | author 2022-01-03T12:51:06+02:00 | commit 2022-01-03T12:51:06+02:00 | Polish docs, especially around demand (#279)
+e7f1ef7 | author 2021-10-08T21:12:06+08:00 | commit 2021-10-08T15:12:06+02:00 | Shuffle the demands on first dispatch for load balancing across consumers (#277)
+254e237 | author 2021-08-31T15:25:03+02:00 | commit 2021-08-31T15:25:09+02:00 | Improve docs
+2bd4d39 | author 2021-08-29T00:00:10+08:00 | commit 2021-08-28T18:00:10+02:00 | Make comments clearer (#276)
+190b002 | author 2021-08-28T23:59:14+08:00 | commit 2021-08-28T17:59:14+02:00 | Format code (#275)
+727dae1 | author 2021-08-13T20:05:11+02:00 | commit 2021-08-13T20:05:11+02:00 | Release v1.1.1
+11eae98 | author 2021-08-13T00:36:16-10:00 | commit 2021-08-13T12:36:16+02:00 | Log a warning on a bad subscription (#274)
+6cb08ee | author 2021-02-28T22:44:56+10:00 | commit 2021-02-28T13:44:56+01:00 | chore: fix missing HTTPS on link (#273)
+9700d62 | author 2021-02-28T18:39:15+10:00 | commit 2021-02-28T09:39:15+01:00 | chore: remove trailing whitespace (#272)
+207dd5b | author 2021-02-23T22:43:40+01:00 | commit 2021-02-23T22:43:40+01:00 | Update CI config (#271)
+43ba4c7 | author 2021-02-05T10:45:26+01:00 | commit 2021-02-05T10:45:26+01:00 | Remove link to unknown callback
+8c627e2 | author 2021-02-05T10:43:02+01:00 | commit 2021-02-05T10:43:02+01:00 | Release v1.1.0
+60796e1 | author 2021-01-16T16:46:42+01:00 | commit 2021-01-16T16:46:42+01:00 | Update docs (#269)
+7143c04 | author 2020-12-22T11:28:24-05:00 | commit 2020-12-22T17:28:24+01:00 | fix(ConsumerSupervisor): allow map-style child specs (#268)
+bc53081 | author 2020-11-16T17:10:22+01:00 | commit 2020-11-16T17:10:22+01:00 | Fix typo in error message (#266)
+f4da24f | author 2020-10-17T12:47:35-05:00 | commit 2020-10-17T19:47:35+02:00 | Fix Elixir 1.11 warnings (#265)
+236a57e | author 2020-08-12T15:41:46-03:00 | commit 2020-08-12T20:41:46+02:00 | migrate CI from Travis to GitHub Actions (#263)
+5a97f5f | author 2020-08-12T04:27:56-03:00 | commit 2020-08-12T09:27:56+02:00 | Use the new child supervisor specifications for gen_event example (#262)
+b5d1772 | author 2020-06-28T12:09:17-03:00 | commit 2020-06-28T17:09:17+02:00 | Make :subscribe_to option type less restrictive (#261)
+55c25b9 | author 2020-06-23T15:53:24-03:00 | commit 2020-06-23T20:53:24+02:00 | Add recent Elixir and Erlang/OTP combinations to CI (#259)
+c0ad960 | author 2020-06-22T13:48:21+02:00 | commit 2020-06-22T13:48:27+02:00 | Bump assert_receive_timeout value
+952e5b1 | author 2020-06-21T11:13:36+02:00 | commit 2020-06-21T11:13:36+02:00 | Typo on documentation (#258)
+1ec5d26 | author 2020-06-20T01:58:01-07:00 | commit 2020-06-20T10:58:01+02:00 | Add callback to allow instrumenting discarded count and function to get estimated buffer size (#257)
+e2c45e6 | author 2020-02-27T19:54:32+09:00 | commit 2020-02-27T11:54:32+01:00 | Minor README tweaks (#255)
+d32efe6 | author 2020-02-03T12:11:26+01:00 | commit 2020-02-03T12:28:16+01:00 | Release v1.0.0
+4f3067f | author 2019-11-18T18:26:14+01:00 | commit 2019-11-18T18:26:14+01:00 | Update mix.exs
+81ca1b0 | author 2019-10-28T14:39:38+01:00 | commit 2019-10-28T14:39:38+01:00 | Release v0.14.3
+67cd575 | author 2019-10-11T16:37:42+02:00 | commit 2019-10-11T11:37:42-03:00 | Check the return value of the :hash function (#251)
+28c76d2 | author 2019-09-24T00:27:26+02:00 | commit 2019-09-24T00:27:26+02:00 | Allow custom subscription options in typespecs (#250)
+66a202f | author 2019-08-09T12:44:01+02:00 | commit 2019-08-09T12:44:01+02:00 | Formatting
+ae0a6c6 | author 2019-08-09T06:42:06-04:00 | commit 2019-08-09T12:42:06+02:00 | Missing handle info (#245)
+ee272d3 | author 2019-07-10T02:36:41-05:00 | commit 2019-07-10T09:36:41+02:00 | Add to opt to subscription_option (#247)
+556283f | author 2019-06-21T19:12:15+02:00 | commit 2019-06-21T19:12:15+02:00 | Improve GenStage docs (#244)
+5c443e4 | author 2019-06-21T09:25:07+01:00 | commit 2019-06-21T10:25:07+02:00 | [docs] Fix typo in state of supervised children (#242)
+dce675f | author 2019-06-21T09:24:40+01:00 | commit 2019-06-21T10:24:40+02:00 | [docs] Rename ambiguous `number` argument to `multiplier` (#243)
+6cbdc75 | author 2019-06-20T20:49:10+02:00 | commit 2019-06-20T20:49:10+02:00 | Update TravisCI configuration (#241)
+71c5080 | author 2019-06-20T15:52:21+02:00 | commit 2019-06-20T15:52:21+02:00 | Fix example in GenStage.Dispatcher.dispatch/3 doc (#240)
+dc9e547 | author 2019-06-12T23:53:26+02:00 | commit 2019-06-12T23:53:26+02:00 | Release v0.14.2
+ed2ebe5 | author 2019-06-12T23:16:01+02:00 | commit 2019-06-12T23:16:01+02:00 | Remove warnings on latest Elixir
+bfd9a59 | author 2019-05-31T17:03:48-03:00 | commit 2019-05-31T22:03:48+02:00 | Adjust specs to the standard (#237)
+974b82d | author 2019-05-20T18:47:09+09:00 | commit 2019-05-20T11:47:09+02:00 | Fix typo in module doc (#236)
+8770ee7 | author 2019-04-22T21:09:08+03:00 | commit 2019-04-22T20:09:08+02:00 | Add more comments in the docs about the :restart options for a children of a ConsumerSupervisor. (#232)
+5532e12 | author 2019-04-19T00:36:30-10:00 | commit 2019-04-19T12:36:29+02:00 | Add a section to the docs about implementing a Module-based supervisor (#230)
+f770cc5 | author 2019-04-02T18:57:08+02:00 | commit 2019-04-02T18:57:18+02:00 | Use @impl true annotations
+cb3056e | author 2019-03-21T18:11:57+01:00 | commit 2019-03-21T18:11:57+01:00 | Update README.md
+a16cd70 | author 2019-03-21T14:08:02+01:00 | commit 2019-03-21T14:08:02+01:00 | Fix type for subscription_options (#226)
+77485c8 | author 2019-02-20T08:00:48+01:00 | commit 2019-02-20T08:00:48+01:00 | Handle error tuples only on subscribe callback
+a09aa15 | author 2019-02-20T07:52:35+01:00 | commit 2019-02-20T07:52:35+01:00 | Make broadcast dispatcher subscribe idempotent (#225)
+c1fab76 | author 2018-12-30T09:38:00+01:00 | commit 2018-12-30T09:38:00+01:00 | Return stage instead of inner state in  code_change, closes #223
+663887a | author 2018-12-17T09:42:42+01:00 | commit 2018-12-17T09:42:45+01:00 | Improve docs for cancel/3, closes #222
+ca131db | author 2018-11-27T09:11:10+01:00 | commit 2018-11-27T09:11:10+01:00 | Remove empty new line from docs
+dfa5406 | author 2018-11-27T00:09:13-08:00 | commit 2018-11-27T09:09:13+01:00 | Minor README tweaks (#219)
+f5665b6 | author 2018-11-08T12:42:56+01:00 | commit 2018-11-08T12:42:56+01:00 | Document single consumer's demand never exceeded (#217)
+09bd916 | author 2018-11-07T14:30:27+01:00 | commit 2018-11-07T14:30:27+01:00 | Fix a reference in the docs for auto-linking (#216)
+355e9d6 | author 2018-10-19T14:39:18+02:00 | commit 2018-10-19T14:39:18+02:00 | Add GenStage.demand/1
+f07399e | author 2018-10-10T18:53:23+02:00 | commit 2018-10-10T18:53:23+02:00 | Improve docs
+9050f02 | author 2018-10-08T13:55:00+02:00 | commit 2018-10-08T13:55:04+02:00 | Run the formatter
+49944a3 | author 2018-10-08T13:50:35+02:00 | commit 2018-10-08T13:50:35+02:00 | Release v0.14.1
+8425878 | author 2018-10-08T12:29:30+02:00 | commit 2018-10-08T12:29:30+02:00 | Fix warnings and tests on Elixir/OTP master
+aad70dc | author 2018-08-11T22:39:06+02:00 | commit 2018-08-11T22:39:06+02:00 | Remove misleading explanation of old genstage behaviour (#212)
+1630358 | author 2018-06-26T17:53:49+02:00 | commit 2018-06-26T17:53:49+02:00 | Added missing code changes on GenStage documentation #210 (#211)
+9b7be08 | author 2018-06-10T23:04:24+02:00 | commit 2018-06-10T23:06:26+02:00 | Release v0.14.0
+2d3dd2e | author 2018-06-04T15:47:19+02:00 | commit 2018-06-04T15:47:27+02:00 | Take buffer management to a separate module
+b36c8b6 | author 2018-06-04T14:29:51+02:00 | commit 2018-06-04T14:29:55+02:00 | Use alias instead of import
+1011a3d | author 2018-06-04T14:24:15+02:00 | commit 2018-06-04T14:29:55+02:00 | Move streamer code to a separate module
+5ba10e0 | author 2018-06-04T14:11:47+02:00 | commit 2018-06-04T14:29:55+02:00 | Remove debug code
+6fd331f | author 2018-05-28T11:27:30+02:00 | commit 2018-05-28T11:27:30+02:00 | Update PartitionDispatcher docs (#204) (#209)
+3236449 | author 2018-05-25T21:46:04+02:00 | commit 2018-05-25T21:46:35+02:00 | Ensure producer_consumer stops asking if demand is 0
+843b7d1 | author 2018-05-19T16:51:27-04:00 | commit 2018-05-19T22:51:27+02:00 | Enforce the :hash option for non-int partitions in PartitionDispatcher (#208)
+f89456a | author 2018-05-18T18:52:52-04:00 | commit 2018-05-19T00:52:52+02:00 | Add 2-arity spec for ConsumerSupervisor.start_link/3 (#207)
+c92e303 | author 2018-05-18T09:24:12-04:00 | commit 2018-05-18T15:24:12+02:00 | Specify 0.13 in the installation instructions (#206)
+557835f | author 2018-05-17T21:46:57-04:00 | commit 2018-05-17T21:46:57-04:00 | Add links to some callbacks in the documentation
+64aee3b | author 2018-04-24T08:28:52+02:00 | commit 2018-04-24T08:28:57+02:00 | Talk about what happens with handle_events on crash, closes #202
+27a0f16 | author 2018-03-03T02:44:12+03:00 | commit 2018-03-03T00:44:12+01:00 | Fix a few typos in GenStage documentation (#198)
+203fab6 | author 2018-02-23T02:32:10-08:00 | commit 2018-02-23T11:32:10+01:00 | Format the codebase and check for formatted files on CI (#197)
+360657c | author 2018-02-06T16:39:26+01:00 | commit 2018-02-06T16:39:32+01:00 | Use proper tag for SASL reports
+35b3c39 | author 2018-01-29T16:37:36-05:00 | commit 2018-01-29T19:37:36-02:00 | Re-add `@behaviour` (#196)
+8f43e3e | author 2018-01-28T09:42:01-02:00 | commit 2018-01-28T09:43:17-02:00 | Release v0.13.1
+2b269ac | author 2018-01-28T09:40:13-02:00 | commit 2018-01-28T09:40:13-02:00 | Raise on restart: :permanent in ConsumerSupervisor
+c058f68 | author 2018-01-19T09:47:09+01:00 | commit 2018-01-19T10:42:55+01:00 | Do not inject @opts
+6ebc211 | author 2018-01-18T23:12:52+01:00 | commit 2018-01-18T23:12:52+01:00 | Fix init spec, add subscription options spec (#194)
+773583e | author 2018-01-15T14:51:05+01:00 | commit 2018-01-15T14:51:05+01:00 | Say the event has been discarded and link to the :partitions option
+4e07298 | author 2018-01-15T14:49:29+01:00 | commit 2018-01-15T14:49:29+01:00 | Log error on unknown partitions
+5981b1d | author 2018-01-13T21:02:23+01:00 | commit 2018-01-13T21:02:23+01:00 | Update docs
+519f3df | author 2018-01-13T20:58:59+01:00 | commit 2018-01-13T20:58:59+01:00 | Release v0.13.0
+eea1d84 | author 2018-01-13T20:36:33+01:00 | commit 2018-01-13T20:36:33+01:00 | Do not ask when restarting child, closes #191
+f0ba404 | author 2018-01-13T20:15:13+01:00 | commit 2018-01-13T20:15:13+01:00 | Do not report on shutdown tuple exit
+b8f0f7f | author 2017-11-13T22:29:58+01:00 | commit 2017-11-13T22:29:58+01:00 | Unify callback clauses into one
+d6b5c66 | author 2017-11-13T22:28:29+01:00 | commit 2017-11-13T22:28:29+01:00 | Add types for the options passed to `init/*` (#187)
+892c01f | author 2017-11-10T16:27:23+01:00 | commit 2017-11-10T16:27:23+01:00 | `:min_demand` can't be more than `:max_demand` (#189)
+04af1a0 | author 2017-11-08T13:30:01+01:00 | commit 2017-11-08T13:30:01+01:00 | Update CHANGELOG
+ff2d3a2 | author 2017-11-08T13:05:52+01:00 | commit 2017-11-08T13:05:52+01:00 | Use explicit child specs on Consumer Supervisor to avoid arg confusion
+3731a04 | author 2017-11-08T13:01:50+01:00 | commit 2017-11-08T13:02:03+01:00 | Update ConsumerSupervisor.init/2 to master
+44f4b93 | author 2017-11-08T12:57:52+01:00 | commit 2017-11-08T12:57:52+01:00 | Removing :max_dynamic as it doesn't seem used (#185)
+ef1422f | author 2017-11-02T15:41:50+01:00 | commit 2017-11-02T15:41:50+01:00 | Mark another test in Supervisor.init/1 check
+fabb51f | author 2017-11-02T14:19:28+01:00 | commit 2017-11-02T14:19:28+01:00 | Fix build on earlier Elixir versions
+e0eddf8 | author 2017-11-02T14:06:51+01:00 | commit 2017-11-02T14:08:38+01:00 | Use optional callbacks as in OTP 20
+2108785 | author 2017-09-07T16:21:02+02:00 | commit 2017-09-07T07:21:02-07:00 | Improve the documentation for ConsumerSupervisor (#180)
+4a5fa45 | author 2017-08-31T15:57:34+08:00 | commit 2017-08-31T09:57:34+02:00 | Specify 0.12 in the installation instructions (#178)
+9338273 | author 2017-08-22T11:08:00+01:00 | commit 2017-08-22T12:08:00+02:00 | Fix some minor things in the docs (#177)
+e69d3db | author 2017-08-20T12:31:34+02:00 | commit 2017-08-20T12:31:34+02:00 | Release v0.12.2
+6ee3dac | author 2017-08-20T10:26:33+00:00 | commit 2017-08-20T12:26:33+02:00 | Support new Supervision Style (#169)
+559063a | author 2017-08-18T15:26:29+00:00 | commit 2017-08-18T17:26:29+02:00 | TravisCI Test with newer Elixir & OTP Versions (#176)
+1f9157b | author 2017-08-16T18:27:19+10:00 | commit 2017-08-16T10:27:19+02:00 | Add :subscribe_to option to ConsumerSupervisor option type (#174)
+809d384 | author 2017-08-16T01:26:06-07:00 | commit 2017-08-16T10:26:06+02:00 | Fix typo in GenStage documentation (#175)
+c081fca | author 2017-08-15T03:36:42-05:00 | commit 2017-08-15T10:36:42+02:00 | Add missing curly brace to example in handle_subscribe docs (#173)
+284aa3f | author 2017-08-12T13:54:41+08:00 | commit 2017-08-12T07:54:41+02:00 | Improve doc (#171)
+d980356 | author 2017-08-06T16:01:28+00:00 | commit 2017-08-06T18:01:28+02:00 | Mark GenStage.child_spec/1 overridable (#168)
+0bc19fa | author 2017-07-15T18:56:55+02:00 | commit 2017-07-15T18:56:55+02:00 | Make sure producer consumer is flowing on other events
+36ccb9f | author 2017-07-15T18:44:50+02:00 | commit 2017-07-15T18:44:50+02:00 | Release v0.12.1
+116a386 | author 2017-07-15T18:42:46+02:00 | commit 2017-07-15T18:42:46+02:00 | Support Elixir v1.5 child specs
+d074321 | author 2017-07-15T16:09:55+02:00 | commit 2017-07-15T16:09:55+02:00 | Invoke handle_cancel only after all buffered events are pushed
+5f0242f | author 2017-07-15T02:06:59+02:00 | commit 2017-07-15T02:07:11+02:00 | Support new style supervisors in ConsumerSupervisor
+7896a39 | author 2017-07-15T02:06:48+02:00 | commit 2017-07-15T02:07:11+02:00 | Ensure :producer_consumer only trigger info if there are no events on incoming buffer
+7a4e914 | author 2017-07-01T11:18:46+02:00 | commit 2017-07-01T11:18:46+02:00 | Fix typo in async_info documentation (#166)
+babd1e2 | author 2017-06-22T11:57:19+02:00 | commit 2017-06-22T11:57:19+02:00 | Fix typo in GenStage documentation (#165)
+aa32e8b | author 2017-06-21T08:34:32-07:00 | commit 2017-06-21T17:34:32+02:00 | English language fixes (#164)
+9540db3 | author 2017-06-14T17:55:01+02:00 | commit 2017-06-14T17:55:01+02:00 | Updating docs about setting `Consumer` to `:manual`, not the `Producer` (#163)
+34b3e5f | author 2017-06-12T19:19:27-04:00 | commit 2017-06-13T00:19:27+01:00 | Fix typos in GenStage documentation (#162)
+151376e | author 2016-12-29T00:04:10-08:00 | commit 2017-05-28T22:12:26+02:00 | Fix incorrect typespec (`[options]`) by unwrapping it
+0eacf59 | author 2017-05-28T21:54:29+02:00 | commit 2017-05-28T21:54:29+02:00 | Update ExDoc
+f0af375 | author 2017-05-28T21:53:01+02:00 | commit 2017-05-28T21:53:01+02:00 | Release v0.12.0
+ea5d234 | author 2017-05-28T20:35:55+02:00 | commit 2017-05-28T20:35:55+02:00 | Rely on exit signals for termination (#155)
+e956d4e | author 2017-05-23T12:23:12+02:00 | commit 2017-05-23T12:23:12+02:00 | Avoid repeating the pipeline example
+614cb6c | author 2017-05-23T12:12:47+02:00 | commit 2017-05-23T12:12:47+02:00 | More GenStage docs
+5fb12a5 | author 2017-05-23T11:59:56+02:00 | commit 2017-05-23T11:59:56+02:00 | Add max demand option example to supervisor documentation part (#161)
+26bccf7 | author 2017-05-02T19:58:19+02:00 | commit 2017-05-02T19:58:19+02:00 | Fix spelling of "milliseconds" in inline comments (#160)
+d28f8c0 | author 2017-04-23T23:11:32+02:00 | commit 2017-04-23T23:11:32+02:00 | Polish the documentation in the GenStage module (#159)
+33fc82a | author 2017-04-23T14:15:18+02:00 | commit 2017-04-23T14:15:18+02:00 | Improve arguments names and specs (#158)
+5d36b09 | author 2017-04-23T13:37:49+02:00 | commit 2017-04-23T13:37:49+02:00 | Improve specs and introduce the subscription_tag/0 and from/0 types (#157)
+db84c8f | author 2017-04-22T18:41:16+02:00 | commit 2017-04-22T18:41:16+02:00 | Return the proper value and add specs to GenStage.ask/3 and GenStage.cancel/3 (#156)
+426cf61 | author 2017-04-14T12:36:37+02:00 | commit 2017-04-14T12:36:37+02:00 | Correct a couple of minor things in the docs for ConsumerSupervisor (#154)
+19299d5 | author 2017-04-08T00:31:38-05:00 | commit 2017-04-08T14:31:38+09:00 | Minor grammar cleanup (#153)
+3a7fe16 | author 2017-04-01T16:33:28+03:00 | commit 2017-04-01T22:33:28+09:00 | Removed unused parameter `pid` from sample `GenStage` broadcaster (#152)
+879f2d0 | author 2017-03-31T00:07:05+09:00 | commit 2017-03-31T00:07:05+09:00 | Use manual subscription only
+b38b46c | author 2017-03-30T10:58:44-04:00 | commit 2017-03-30T23:58:44+09:00 | send a :done message to consumer trying to subscribe after enumeration is complete (#151)
+a49ddc1 | author 2017-03-18T00:01:05+01:00 | commit 2017-03-18T00:01:05+01:00 | More docs
+5c9251e | author 2017-02-27T11:50:36+01:00 | commit 2017-02-27T11:50:36+01:00 | Improve GenStage docs
+34b220d | author 2017-02-20T12:45:57+01:00 | commit 2017-02-20T12:45:57+01:00 | Update CHANGELOG
+608bb06 | author 2017-02-20T12:44:00+01:00 | commit 2017-02-20T12:44:00+01:00 | Remove max_dynamic from ConsumerSupervisor
+502c23a | author 2017-01-24T09:20:13-07:00 | commit 2017-01-24T17:20:13+01:00 | Renamed `examples/dynamic_supervisor.exs` to `examples/consumer_supervisor.exs` (#144)
+d2625c6 | author 2017-01-22T00:29:01+01:00 | commit 2017-01-22T00:29:01+01:00 | Minor improvements to the GenStage docs (#142)
+6d7c4d9 | author 2017-01-18T04:06:05-07:00 | commit 2017-01-18T04:06:05-07:00 | Release v0.11.0
+fc8dd40 | author 2017-01-17T17:46:01-07:00 | commit 2017-01-17T17:46:01-07:00 | Remove duplicate links
+c9d55e5 | author 2017-01-17T17:43:35-07:00 | commit 2017-01-17T17:43:35-07:00 | Provide more links in the README
+2f8cf4d | author 2017-01-17T17:31:52-07:00 | commit 2017-01-17T17:38:28-07:00 | Initial work on v0.11.0
+ef08c9e | author 2017-01-16T01:32:08+01:00 | commit 2017-01-15T17:32:08-07:00 | Fix some function references in the docs for DynamicSupervisor (#140)
+541af76 | author 2016-12-21T11:46:03+01:00 | commit 2016-12-21T11:46:03+01:00 | Keep events count as an integer for producer_consumer
+286cf5d | author 2016-12-21T03:05:44-07:00 | commit 2016-12-21T11:05:44+01:00 | Accumulate demands, but don't sum them together (#138)
+155fe28 | author 2016-12-16T16:07:38-05:00 | commit 2016-12-16T22:07:38+01:00 | Typos in documentation. s/dispacher/dispatcher/g (#137)
+e013216 | author 2016-12-13T21:34:30+01:00 | commit 2016-12-13T21:34:30+01:00 | Minor fix in buffering docs (#135)
+14a2e68 | author 2016-12-13T10:39:58+11:00 | commit 2016-12-13T00:39:58+01:00 | QueueBroadcaster#sync_notify doesn't need pid var (#134)
+5bacc0a | author 2016-12-12T22:01:18+01:00 | commit 2016-12-12T22:01:18+01:00 | Update deps
+cd59e0c | author 2016-12-12T21:53:57+01:00 | commit 2016-12-12T21:53:57+01:00 | Release v0.10.0
+b894745 | author 2016-12-12T00:56:36+01:00 | commit 2016-12-12T00:56:36+01:00 | Generate demand for discarded messages in broadcast dispatcher
+7478eae | author 2016-12-08T20:18:25+01:00 | commit 2016-12-08T20:18:25+01:00 | Remove unecessary OK
+47a671c | author 2016-12-08T20:13:47+01:00 | commit 2016-12-08T20:13:47+01:00 | Ensure children are down before going down on coordinator
+1979711 | author 2016-12-08T20:01:18+01:00 | commit 2016-12-08T20:01:18+01:00 | Do not re-raise with stacktrace
+4725fe1 | author 2016-12-08T19:43:33+01:00 | commit 2016-12-08T19:43:33+01:00 | Ensure enumerable flows raise locally
+6262f1a | author 2016-12-08T19:40:32+01:00 | commit 2016-12-08T19:40:32+01:00 | Improve test resilience
+4353d83 | author 2016-12-08T17:34:44+01:00 | commit 2016-12-08T17:35:33+01:00 | Ensure processes with start link properly terminate if producers terminate
+d6a910a | author 2016-12-07T16:13:28+01:00 | commit 2016-12-07T16:13:28+01:00 | Add link to GenStage and Flow presentation
+53e847c | author 2016-11-30T23:05:49+01:00 | commit 2016-11-30T23:05:49+01:00 | Improve docs for from_enumerable
+5300622 | author 2016-11-29T15:24:53+01:00 | commit 2016-11-29T15:24:53+01:00 | Add Flow.take_sort/3
+2b9b996 | author 2016-11-29T12:06:18+01:00 | commit 2016-11-29T12:06:18+01:00 | Add Flow.map_values/2
+03ee392 | author 2016-11-29T11:45:57+01:00 | commit 2016-11-29T11:45:57+01:00 | Add group_by conveniences
+5dfb91f | author 2016-11-29T10:11:53+01:00 | commit 2016-11-29T10:11:53+01:00 | Improve docs for dispatchers throughout
+4095d21 | author 2016-11-29T01:00:55-08:00 | commit 2016-11-29T10:00:55+01:00 | Proposal for more example in documentation (#130)
+8696a71 | author 2016-11-21T13:06:56-08:00 | commit 2016-11-21T22:06:56+01:00 | Make docs around `subscribe_to` more accurate. (#126)
+d121ff8 | author 2016-11-21T21:52:28+01:00 | commit 2016-11-21T21:52:28+01:00 | Fix old reference to Flow.reduce_by_key/2 in docs (#125)
+6ef545b | author 2016-11-19T11:14:16+01:00 | commit 2016-11-19T11:14:16+01:00 | Fix typos in docs
+d5d522e | author 2016-11-19T11:08:27+01:00 | commit 2016-11-19T11:08:27+01:00 | Release v0.9.0
+ee22ee5 | author 2016-11-19T11:05:20+01:00 | commit 2016-11-19T11:05:27+01:00 | Do not emit warnings on producer done for DynamicSupervisor
+9fe5093 | author 2016-11-17T15:52:44-05:00 | commit 2016-11-17T21:52:44+01:00 | Update spec for producers to handle flows (#122)
+2d628de | author 2016-11-17T20:58:09+01:00 | commit 2016-11-17T20:58:09+01:00 | Fix options type
+7237484 | author 2016-11-16T14:05:49-07:00 | commit 2016-11-16T22:05:49+01:00 | Typo fix (#121)
+eb60d36 | author 2016-11-16T11:09:48-05:00 | commit 2016-11-16T17:09:48+01:00 | Add @spec for  Flow.emit/2 and allow for default argument (#120)
+10b2def | author 2016-11-05T21:07:24+01:00 | commit 2016-11-05T21:07:24+01:00 | Make sure no lingering monitors or messages on the inbox after GenStage.stream/1
+3dc29a8 | author 2016-11-01T21:04:46+01:00 | commit 2016-11-01T21:04:46+01:00 | Add (a)sync_resubscribe, closes #113
+6e791cf | author 2016-11-01T18:15:34+01:00 | commit 2016-11-01T18:15:34+01:00 | Ensure departition works with Flow.start_link/1, closes #115
+53f5b88 | author 2016-11-01T17:16:18+01:00 | commit 2016-11-01T17:16:18+01:00 | Do not log on forward for producer_consumer and silence other logs
+d19b8bf | author 2016-11-01T17:05:26+01:00 | commit 2016-11-01T17:05:26+01:00 | Include the callback for unexpected message
+eb61a53 | author 2016-11-01T16:03:05+00:00 | commit 2016-11-01T17:03:05+01:00 | Log on unexpected message (#91)
+691385c | author 2016-10-28T15:10:14-04:00 | commit 2016-10-28T21:10:14+02:00 | Improve docs (#117)
+da453c1 | author 2016-10-27T13:20:55-06:00 | commit 2016-10-27T21:20:55+02:00 | Fixes typo. (#116)
+1120133 | author 2016-10-25T20:43:03+02:00 | commit 2016-10-25T20:43:03+02:00 | Release v0.8.0
+ca7bb60 | author 2016-10-23T23:40:30+02:00 | commit 2016-10-23T23:40:30+02:00 | No need to wrap selector in :ok tuple
+1e36ae2 | author 2016-10-23T23:37:50+02:00 | commit 2016-10-23T23:37:50+02:00 | Selective Broadcast dispatches (#112)
+accec04 | author 2016-10-22T18:01:31+02:00 | commit 2016-10-22T18:01:31+02:00 | Pass the events length to dispatchers
+c3c3c81 | author 2016-10-21T12:13:01+02:00 | commit 2016-10-21T12:13:09+02:00 | Validate :subscribe_to is a list
+96e630e | author 2016-10-19T06:53:35-04:00 | commit 2016-10-19T06:53:35-04:00 | Typos and light editing (#110)
+a6d8658 | author 2016-10-18T21:01:01-05:00 | commit 2016-10-18T22:01:01-04:00 | Enum -> Flow (#109)
+149f53b | author 2016-10-18T17:25:51-04:00 | commit 2016-10-18T17:25:51-04:00 | Update docs
+d7d3acd | author 2016-10-18T17:24:30-04:00 | commit 2016-10-18T17:24:30-04:00 | Release v0.7.0
+1b3d253 | author 2016-10-15T09:09:57+02:00 | commit 2016-10-15T09:10:06+02:00 | Add docs on init+subscribe_to best practices
+7e8dbaa | author 2016-10-14T11:58:41-06:00 | commit 2016-10-14T19:58:41+02:00 | Doc fixes (#107)
+15b3383 | author 2016-10-15T00:50:15+07:00 | commit 2016-10-14T19:50:15+02:00 | Change Broadcaster to QueueBroadcaster in second buffered example (#106)
+de0a5eb | author 2016-10-14T10:17:53+02:00 | commit 2016-10-14T10:17:53+02:00 | Add more info to window headers
+b7425e1 | author 2016-10-14T10:17:05+02:00 | commit 2016-10-14T10:17:05+02:00 | Add periodic windows (processing time)
+629670a | author 2016-10-14T00:30:06+02:00 | commit 2016-10-14T00:30:06+02:00 | Support resetting or keeping buffer on watermark
+70fe0bc | author 2016-10-13T21:50:48+02:00 | commit 2016-10-13T21:50:48+02:00 | Remove warnings and fix tests
+728fb0a | author 2016-10-13T21:35:26+02:00 | commit 2016-10-13T21:35:51+02:00 | Add session windows
+eb50d45 | author 2016-10-13T14:00:39-04:00 | commit 2016-10-13T20:00:39+02:00 | Fix 2 typos (#104)
+62b8281 | author 2016-10-13T15:53:50+02:00 | commit 2016-10-13T15:53:50+02:00 | Introduce :key and pass options to windows
+9d3b3b1 | author 2016-10-13T14:31:04+02:00 | commit 2016-10-13T14:31:04+02:00 | Update CHANGELOG
+6d7efb0 | author 2016-10-13T14:24:58+02:00 | commit 2016-10-13T14:24:58+02:00 | Improve docs for triggers
+53bfeb0 | author 2016-10-13T14:08:52+02:00 | commit 2016-10-13T14:08:52+02:00 | Add support for uneven departition
+c89b00a | author 2016-10-13T13:41:41+02:00 | commit 2016-10-13T13:41:41+02:00 | Add count window tests
+10ae6b8 | author 2016-10-13T13:41:08+02:00 | commit 2016-10-13T13:41:18+02:00 | Introduce count based windows
+1021fb4 | author 2016-10-13T12:20:57+02:00 | commit 2016-10-13T13:41:18+02:00 | Improve typespecs and sketch count window
+a50c5a5 | author 2016-10-07T22:49:04+02:00 | commit 2016-10-07T22:49:04+02:00 | Flow.partition() missing in example (#99)
+370ddce | author 2016-10-06T16:26:46+02:00 | commit 2016-10-06T16:26:46+02:00 | Typo in #97 (#98)
+25e7f6f | author 2016-10-05T23:26:10+02:00 | commit 2016-10-05T23:26:10+02:00 | Change new/* to from_stages/2 and from_enumerable/2 (#97)
+66e6dba | author 2016-10-05T17:46:28+01:00 | commit 2016-10-05T18:46:28+02:00 | Docs/dynamic supervisor (#96)
+b622df3 | author 2016-10-05T00:40:56+02:00 | commit 2016-10-05T00:40:56+02:00 | Update CHANGELOG
+b37b67b | author 2016-10-05T00:32:52+02:00 | commit 2016-10-05T00:32:52+02:00 | Properly count the most recent entry for each fixed window
+03dfde0 | author 2016-10-04T23:15:33+02:00 | commit 2016-10-04T23:15:33+02:00 | Improve docs on processing time triggers
+afe6e81 | author 2016-10-04T20:11:08+02:00 | commit 2016-10-04T20:11:14+02:00 | Use millisecond, second, minute and hour for units
+6cfc3d7 | author 2016-10-04T12:09:33+02:00 | commit 2016-10-04T12:10:32+02:00 | Allow the current window to be retrieved on departition done
+5add0d9 | author 2016-10-04T11:55:50+02:00 | commit 2016-10-04T12:02:21+02:00 | Emit the proper window interval on fixed windows
+666e10d | author 2016-10-04T03:20:03-04:00 | commit 2016-10-04T09:20:03+02:00 | typos and light editing (#92)
+ced7d01 | author 2016-10-04T01:13:17+02:00 | commit 2016-10-04T01:13:17+02:00 | Release v0.6.0
+a39cfbc | author 2016-10-04T01:12:05+02:00 | commit 2016-10-04T01:12:05+02:00 | Add tests for departition
+36f4526 | author 2016-10-04T01:01:50+02:00 | commit 2016-10-04T01:01:50+02:00 | Improve broadcaster docs
+b1fb21a | author 2016-10-04T00:54:09+02:00 | commit 2016-10-04T00:54:17+02:00 | Add Flow.departition/5
+4349cac | author 2016-10-04T00:05:13+02:00 | commit 2016-10-04T00:09:50+02:00 | Front-end work on departition
+1920fe1 | author 2016-10-03T15:17:00+02:00 | commit 2016-10-03T15:17:00+02:00 | Update CHANGELOG
+4e3982a | author 2016-10-03T14:50:38+02:00 | commit 2016-10-03T14:50:38+02:00 | Respect min_demand in GenStage, closes #71
+0ba3766 | author 2016-10-03T13:08:06+02:00 | commit 2016-10-03T13:08:06+02:00 | Make it clear sync action is not a problem with multiple consumers
+9dfe293 | author 2016-10-03T11:44:25+02:00 | commit 2016-10-03T11:44:25+02:00 | Fix partitions for non-numeric dispatchers
+16337b9 | author 2016-09-30T12:57:18+02:00 | commit 2016-09-30T12:57:18+02:00 | Improve DynamicSupervisor docs
+b7d5574 | author 2016-09-30T10:34:43+02:00 | commit 2016-09-30T10:42:11+02:00 | Add a rate limiting examples to examples/ and to the docs
+2dddd5c | author 2016-09-29T21:12:34+01:00 | commit 2016-09-29T21:12:34+01:00 | Fix invalid hash error
+1eaa164 | author 2016-09-27T07:30:10-04:00 | commit 2016-09-27T13:30:10+02:00 | Fix minor grammatical issues (#90)
+26ec1ea | author 2016-09-24T22:29:07+01:00 | commit 2016-09-24T22:29:07+01:00 | Fix typo in partition dispatcher docs
+5a33550 | author 2016-09-24T17:27:44-04:00 | commit 2016-09-25T00:27:44+03:00 | alias Flow as well (#88)
+d80acc1 | author 2016-09-24T22:27:13+01:00 | commit 2016-09-25T00:27:13+03:00 | Support named partitions using enumerables (#89)
+82a7b2d | author 2016-09-24T21:49:27+01:00 | commit 2016-09-24T21:51:22+01:00 | Fix race condition in partitioned reduce/uniq_by test
+b637cb6 | author 2016-09-23T20:08:36+03:00 | commit 2016-09-23T20:08:36+03:00 | Improve buffering docs, closes #87
+4629164 | author 2016-09-20T12:57:57-07:00 | commit 2016-09-20T21:57:57+02:00 | fix milli-/micro-second consistency (#86)
+bf5107a | author 2016-09-19T22:48:16+02:00 | commit 2016-09-19T22:48:16+02:00 | Talk about producer->consumer tracking
+42182c5 | author 2016-09-19T16:01:40+02:00 | commit 2016-09-19T16:01:40+02:00 | Update CHANGELOG
+ee274b6 | author 2016-09-19T15:48:59+02:00 | commit 2016-09-19T15:49:10+02:00 | Normalizing the passing of options on merge, partition, new
+698f494 | author 2016-09-19T15:09:36+02:00 | commit 2016-09-19T15:09:36+02:00 | Document termination and more options on flow, closes #85
+45ae6ff | author 2016-09-19T02:22:01-06:00 | commit 2016-09-19T10:22:01+02:00 | Fix typo in GenStage.from_enumerable/2 docs (#84)
+7e5e2c0 | author 2016-09-17T10:54:31-03:00 | commit 2016-09-17T15:54:31+02:00 | fix typo (#82)
+8030ee7 | author 2016-09-14T12:36:48-06:00 | commit 2016-09-14T20:36:48+02:00 | Fix some grammar and typos (#81)
+161e07d | author 2016-09-13T09:39:32+02:00 | commit 2016-09-13T09:39:32+02:00 | Include an example of NaiveBroadcaster and Broadcaster
+72a0b60 | author 2016-09-08T02:07:02-04:00 | commit 2016-09-08T08:07:02+02:00 | typos and light editing (#78)

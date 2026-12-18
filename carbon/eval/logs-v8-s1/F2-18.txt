@@ -1,0 +1,300 @@
+5cf0387 | author 2026-03-26T22:59:15+05:45 | commit 2026-03-26T14:52:07+05:45 | perf: improved performance slightly
+d5cdc53 | author 2026-03-25T21:44:50+05:45 | commit 2026-03-26T14:52:07+05:45 | chore: minor updates
+6e7657c | author 2026-03-24T22:06:31+05:45 | commit 2026-03-26T14:52:07+05:45 | feat: added small improvement
+f612b6b | author 2026-03-24T22:40:17+05:45 | commit 2026-03-26T14:52:07+05:45 | update: adjusted logic
+fffab51 | author 2026-03-24T14:35:37+05:45 | commit 2026-03-26T14:52:07+05:45 | update: adjusted logic
+dfaac50 | author 2026-03-24T12:38:23+05:45 | commit 2026-03-26T14:52:07+05:45 | style: formatting changes
+3418255 | author 2026-03-23T19:58:23+05:45 | commit 2026-03-26T14:52:07+05:45 | style: formatting changes
+a0c4512 | author 2026-03-23T20:15:53+05:45 | commit 2026-03-26T14:52:07+05:45 | fix: minor bug fixes
+76a8543 | author 2026-03-23T10:53:34+05:45 | commit 2026-03-26T14:52:07+05:45 | style: formatting changes
+269f43b | author 2026-03-20T13:18:10+05:45 | commit 2026-03-26T14:52:06+05:45 | style: formatting changes
+6b6db09 | author 2026-03-20T19:46:52+05:45 | commit 2026-03-26T14:52:06+05:45 | update: adjusted logic
+19a444a | author 2026-03-20T11:58:47+05:45 | commit 2026-03-26T14:52:06+05:45 | refactor: cleaned up code
+17cc733 | author 2026-03-20T09:28:38+05:45 | commit 2026-03-26T14:52:06+05:45 | perf: improved performance slightly
+49a2857 | author 2026-03-19T22:46:07+05:45 | commit 2026-03-26T14:52:06+05:45 | style: formatting changes
+d351b3f | author 2026-03-18T19:21:01+05:45 | commit 2026-03-26T14:52:06+05:45 | chore: minor updates
+5375695 | author 2026-03-18T12:42:12+05:45 | commit 2026-03-26T14:52:06+05:45 | update: adjusted logic
+8b03e54 | author 2026-03-17T20:46:27+05:45 | commit 2026-03-26T14:52:04+05:45 | docs: updated notes
+4f9df0c | author 2026-03-17T15:19:38+05:45 | commit 2026-03-26T14:52:04+05:45 | fix: minor bug fixes
+677d3a0 | author 2026-03-16T15:28:02+05:45 | commit 2026-03-26T14:52:04+05:45 | feat: added small improvement
+35746c0 | author 2026-03-16T14:04:13+05:45 | commit 2026-03-26T14:52:04+05:45 | refactor: cleaned up code
+1be5008 | author 2026-03-13T21:15:44+05:45 | commit 2026-03-26T14:52:04+05:45 | fix: minor bug fixes
+f0cd241 | author 2026-03-13T18:13:42+05:45 | commit 2026-03-26T14:52:03+05:45 | chore: minor updates
+b5f2472 | author 2026-03-13T20:15:58+05:45 | commit 2026-03-26T14:52:03+05:45 | perf: improved performance slightly
+495e517 | author 2026-03-12T13:44:26+05:45 | commit 2026-03-26T14:52:03+05:45 | refactor: cleaned up code
+6d8a33e | author 2026-03-12T14:19:17+05:45 | commit 2026-03-26T14:52:03+05:45 | perf: improved performance slightly
+7e8e606 | author 2026-03-12T18:49:34+05:45 | commit 2026-03-26T14:52:03+05:45 | docs: updated notes
+1fe3ebd | author 2026-03-12T17:54:36+05:45 | commit 2026-03-26T14:52:03+05:45 | fix: minor bug fixes
+5567453 | author 2026-03-11T21:11:32+05:45 | commit 2026-03-26T14:52:03+05:45 | docs: updated notes
+87d0b2e | author 2026-03-10T09:43:21+05:45 | commit 2026-03-26T14:52:03+05:45 | perf: improved performance slightly
+7c39d5e | author 2026-03-10T17:01:14+05:45 | commit 2026-03-26T14:52:03+05:45 | docs: updated notes
+16c4e07 | author 2026-03-10T16:37:29+05:45 | commit 2026-03-26T14:52:03+05:45 | feat: added small improvement
+bc5c1f1 | author 2026-03-10T20:18:02+05:45 | commit 2026-03-26T14:52:03+05:45 | refactor: cleaned up code
+22baaa2 | author 2026-03-09T09:43:25+05:45 | commit 2026-03-26T14:52:02+05:45 | docs: updated notes
+e20f28a | author 2026-03-09T11:07:24+05:45 | commit 2026-03-26T14:52:02+05:45 | update: adjusted logic
+11845d5 | author 2026-03-09T20:44:42+05:45 | commit 2026-03-26T14:52:02+05:45 | update: adjusted logic
+fdad745 | author 2026-03-09T19:33:27+05:45 | commit 2026-03-26T14:52:02+05:45 | update: adjusted logic
+022a1ac | author 2026-03-06T14:51:37+05:45 | commit 2026-03-26T14:52:02+05:45 | docs: updated notes
+ff388ed | author 2026-03-06T18:15:19+05:45 | commit 2026-03-26T14:52:02+05:45 | update: adjusted logic
+90e3618 | author 2026-03-06T13:07:40+05:45 | commit 2026-03-26T14:52:02+05:45 | refactor: cleaned up code
+ea04344 | author 2026-03-06T20:18:21+05:45 | commit 2026-03-26T14:52:02+05:45 | update: adjusted logic
+728f1f2 | author 2026-03-05T11:15:32+05:45 | commit 2026-03-26T14:52:02+05:45 | fix: minor bug fixes
+8318416 | author 2026-03-05T12:46:45+05:45 | commit 2026-03-26T14:52:02+05:45 | chore: minor updates
+bd88daa | author 2026-03-05T21:04:37+05:45 | commit 2026-03-26T14:52:02+05:45 | chore: minor updates
+7c04d11 | author 2026-03-04T17:08:52+05:45 | commit 2026-03-26T14:52:02+05:45 | style: formatting changes
+c05e8b9 | author 2026-03-04T10:31:12+05:45 | commit 2026-03-26T14:52:01+05:45 | docs: updated notes
+9f68ea8 | author 2026-03-04T09:25:27+05:45 | commit 2026-03-26T14:52:01+05:45 | feat: added small improvement
+1d98b73 | author 2026-03-03T14:42:54+05:45 | commit 2026-03-26T14:52:01+05:45 | docs: updated notes
+20dd5a3 | author 2026-03-03T11:14:18+05:45 | commit 2026-03-26T14:52:01+05:45 | chore: minor updates
+0f13076 | author 2026-03-02T13:37:46+05:45 | commit 2026-03-26T14:52:01+05:45 | feat: added small improvement
+00ae6a8 | author 2026-03-01T14:21:10+05:45 | commit 2026-03-26T14:52:01+05:45 | style: formatting changes
+eb35f59 | author 2026-02-27T16:09:25+05:45 | commit 2026-03-26T14:52:01+05:45 | perf: improved performance slightly
+a5b0615 | author 2026-02-26T14:42:43+05:45 | commit 2026-03-26T14:52:01+05:45 | update: adjusted logic
+5c385cb | author 2026-02-26T15:47:56+05:45 | commit 2026-03-26T14:52:01+05:45 | refactor: cleaned up code
+970a4fd | author 2026-02-26T19:03:44+05:45 | commit 2026-03-26T14:52:01+05:45 | fix: minor bug fixes
+2452e47 | author 2026-02-26T15:44:17+05:45 | commit 2026-03-26T14:52:01+05:45 | chore: minor updates
+55f9e9f | author 2026-02-25T17:38:04+05:45 | commit 2026-03-26T14:52:01+05:45 | fix: minor bug fixes
+9a66fc5 | author 2026-02-25T18:34:47+05:45 | commit 2026-03-26T14:52:00+05:45 | refactor: cleaned up code
+de69ea0 | author 2026-02-24T16:48:14+05:45 | commit 2026-03-26T14:52:00+05:45 | docs: updated notes
+20e0ed5 | author 2026-02-24T15:59:58+05:45 | commit 2026-03-26T14:52:00+05:45 | fix: minor bug fixes
+2d8ffd6 | author 2026-02-24T14:58:09+05:45 | commit 2026-03-26T14:52:00+05:45 | chore: minor updates
+1d4bea8 | author 2026-02-23T17:19:50+05:45 | commit 2026-03-26T14:52:00+05:45 | style: formatting changes
+beb15b0 | author 2026-02-22T22:56:18+05:45 | commit 2026-03-26T14:52:00+05:45 | refactor: cleaned up code
+be6bca4 | author 2026-02-21T13:41:07+05:45 | commit 2026-03-26T14:52:00+05:45 | fix: minor bug fixes
+5ee95af | author 2026-02-21T15:49:42+05:45 | commit 2026-03-26T14:52:00+05:45 | perf: improved performance slightly
+06417c9 | author 2026-02-20T22:08:21+05:45 | commit 2026-03-26T14:52:00+05:45 | update: adjusted logic
+e997262 | author 2026-02-20T12:34:54+05:45 | commit 2026-03-26T14:52:00+05:45 | chore: minor updates
+35f1611 | author 2026-02-19T22:39:28+05:45 | commit 2026-03-26T14:52:00+05:45 | refactor: cleaned up code
+b0d2178 | author 2026-02-19T21:17:11+05:45 | commit 2026-03-26T14:51:59+05:45 | style: formatting changes
+d0f4609 | author 2026-02-19T14:52:45+05:45 | commit 2026-03-26T14:51:59+05:45 | perf: improved performance slightly
+d09f11c | author 2026-02-18T12:50:24+05:45 | commit 2026-03-26T14:51:59+05:45 | perf: improved performance slightly
+f0541d4 | author 2026-02-18T09:30:46+05:45 | commit 2026-03-26T14:51:59+05:45 | chore: minor updates
+0b7169b | author 2026-02-17T15:45:45+05:45 | commit 2026-03-26T14:51:59+05:45 | perf: improved performance slightly
+94c2b54 | author 2026-02-17T17:57:10+05:45 | commit 2026-03-26T14:51:59+05:45 | update: adjusted logic
+c8c93ce | author 2026-02-16T15:07:46+05:45 | commit 2026-03-26T14:51:59+05:45 | docs: updated notes
+fad59e4 | author 2026-02-16T22:04:35+05:45 | commit 2026-03-26T14:51:59+05:45 | chore: minor updates
+b18baab | author 2026-02-16T15:57:01+05:45 | commit 2026-03-26T14:51:59+05:45 | perf: improved performance slightly
+9356cf7 | author 2026-02-16T13:25:08+05:45 | commit 2026-03-26T14:51:59+05:45 | fix: minor bug fixes
+21a6f26 | author 2026-02-14T18:56:44+05:45 | commit 2026-03-26T14:51:57+05:45 | fix: minor bug fixes
+648e9ec | author 2026-02-13T17:08:59+05:45 | commit 2026-03-26T14:51:57+05:45 | docs: updated notes
+7d9df7f | author 2026-02-13T12:09:47+05:45 | commit 2026-03-26T14:51:57+05:45 | fix: minor bug fixes
+ec9bdcb | author 2026-02-13T11:29:50+05:45 | commit 2026-03-26T14:51:57+05:45 | perf: improved performance slightly
+4ac6517 | author 2026-02-12T18:47:50+05:45 | commit 2026-03-26T14:51:56+05:45 | chore: minor updates
+6304979 | author 2026-02-12T10:31:36+05:45 | commit 2026-03-26T14:51:56+05:45 | feat: added small improvement
+e7a726f | author 2026-02-12T16:17:43+05:45 | commit 2026-03-26T14:51:56+05:45 | chore: minor updates
+587eb6a | author 2026-02-12T19:21:17+05:45 | commit 2026-03-26T14:51:56+05:45 | perf: improved performance slightly
+6de2a14 | author 2026-02-11T19:52:09+05:45 | commit 2026-03-26T14:51:56+05:45 | update: adjusted logic
+0284b77 | author 2026-02-11T21:17:25+05:45 | commit 2026-03-26T14:51:56+05:45 | docs: updated notes
+ca66bc9 | author 2026-02-11T18:47:13+05:45 | commit 2026-03-26T14:51:56+05:45 | feat: added small improvement
+6177eff | author 2026-02-11T12:58:33+05:45 | commit 2026-03-26T14:51:56+05:45 | fix: minor bug fixes
+8a477ca | author 2026-02-10T21:51:20+05:45 | commit 2026-03-26T14:51:56+05:45 | chore: minor updates
+db4e7c9 | author 2026-02-10T12:46:25+05:45 | commit 2026-03-26T14:51:56+05:45 | docs: updated notes
+73267eb | author 2026-02-09T20:30:45+05:45 | commit 2026-03-26T14:51:56+05:45 | update: adjusted logic
+f67a9dc | author 2026-02-09T11:32:48+05:45 | commit 2026-03-26T14:51:55+05:45 | refactor: cleaned up code
+341c428 | author 2026-02-09T14:14:02+05:45 | commit 2026-03-26T14:51:55+05:45 | docs: updated notes
+54af659 | author 2026-02-08T13:47:17+05:45 | commit 2026-03-26T14:51:55+05:45 | chore: minor updates
+e3c7cf3 | author 2026-02-07T16:49:44+05:45 | commit 2026-03-26T14:51:55+05:45 | update: adjusted logic
+a6f2b8c | author 2026-02-07T17:37:54+05:45 | commit 2026-03-26T14:51:55+05:45 | refactor: cleaned up code
+cce4363 | author 2026-02-06T21:55:06+05:45 | commit 2026-03-26T14:51:55+05:45 | refactor: cleaned up code
+310a646 | author 2026-02-05T13:56:28+05:45 | commit 2026-03-26T14:51:55+05:45 | chore: minor updates
+e8fda21 | author 2026-02-04T20:54:28+05:45 | commit 2026-03-26T14:51:55+05:45 | feat: added small improvement
+c44c59f | author 2026-02-04T19:39:48+05:45 | commit 2026-03-26T14:51:55+05:45 | fix: minor bug fixes
+701b1b9 | author 2026-02-03T13:16:20+05:45 | commit 2026-03-26T14:51:55+05:45 | update: adjusted logic
+ecf47c7 | author 2026-02-03T21:49:12+05:45 | commit 2026-03-26T14:51:55+05:45 | fix: minor bug fixes
+b1d18bf | author 2026-02-03T12:04:15+05:45 | commit 2026-03-26T14:51:55+05:45 | feat: added small improvement
+2b053b4 | author 2026-02-02T17:05:52+05:45 | commit 2026-03-26T14:51:54+05:45 | update: adjusted logic
+c450676 | author 2026-02-02T17:20:33+05:45 | commit 2026-03-26T14:51:54+05:45 | chore: minor updates
+6f417f7 | author 2026-01-30T18:00:26+05:45 | commit 2026-03-26T14:51:54+05:45 | docs: updated notes
+c670cdf | author 2026-01-30T20:53:33+05:45 | commit 2026-03-26T14:51:54+05:45 | update: adjusted logic
+ce26d23 | author 2026-01-30T18:38:22+05:45 | commit 2026-03-26T14:51:54+05:45 | chore: minor updates
+713de41 | author 2026-01-29T09:46:16+05:45 | commit 2026-03-26T14:51:54+05:45 | perf: improved performance slightly
+83bbeac | author 2026-01-29T13:28:38+05:45 | commit 2026-03-26T14:51:54+05:45 | refactor: cleaned up code
+0e5e1ec | author 2026-01-29T12:54:15+05:45 | commit 2026-03-26T14:51:54+05:45 | perf: improved performance slightly
+20056cb | author 2026-01-28T20:22:03+05:45 | commit 2026-03-26T14:51:54+05:45 | feat: added small improvement
+4d05582 | author 2026-01-28T22:14:53+05:45 | commit 2026-03-26T14:51:54+05:45 | refactor: cleaned up code
+e41c745 | author 2026-01-28T19:24:11+05:45 | commit 2026-03-26T14:51:54+05:45 | perf: improved performance slightly
+39f1072 | author 2026-01-28T14:37:29+05:45 | commit 2026-03-26T14:51:54+05:45 | refactor: cleaned up code
+28d29ed | author 2026-01-27T11:24:34+05:45 | commit 2026-03-26T14:51:53+05:45 | refactor: cleaned up code
+3a892e8 | author 2026-01-26T10:51:53+05:45 | commit 2026-03-26T14:51:53+05:45 | fix: minor bug fixes
+493bcce | author 2026-01-26T18:54:30+05:45 | commit 2026-03-26T14:51:53+05:45 | docs: updated notes
+972347d | author 2026-01-26T11:52:24+05:45 | commit 2026-03-26T14:51:53+05:45 | style: formatting changes
+3c95074 | author 2026-01-25T15:34:49+05:45 | commit 2026-03-26T14:51:53+05:45 | fix: minor bug fixes
+377baf1 | author 2026-01-24T09:55:22+05:45 | commit 2026-03-26T14:51:53+05:45 | refactor: cleaned up code
+f4dbe45 | author 2026-01-23T19:42:16+05:45 | commit 2026-03-26T14:51:53+05:45 | docs: updated notes
+76b05cf | author 2026-01-22T11:44:42+05:45 | commit 2026-03-26T14:51:53+05:45 | chore: minor updates
+762b919 | author 2026-01-22T21:58:59+05:45 | commit 2026-03-26T14:51:53+05:45 | fix: minor bug fixes
+3e1d3d8 | author 2026-01-21T15:10:40+05:45 | commit 2026-03-26T14:51:53+05:45 | fix: minor bug fixes
+ead4f79 | author 2026-01-20T16:52:39+05:45 | commit 2026-03-26T14:51:53+05:45 | chore: minor updates
+f4375fb | author 2026-01-19T09:59:47+05:45 | commit 2026-03-26T14:51:52+05:45 | feat: added small improvement
+d41684d | author 2026-01-17T13:00:51+05:45 | commit 2026-03-26T14:51:51+05:45 | update: adjusted logic
+cf27fe2 | author 2026-01-16T12:44:13+05:45 | commit 2026-03-26T14:51:51+05:45 | style: formatting changes
+37a0dd4 | author 2026-01-15T12:00:14+05:45 | commit 2026-03-26T14:51:51+05:45 | fix: minor bug fixes
+5012429 | author 2026-01-15T21:19:12+05:45 | commit 2026-03-26T14:51:50+05:45 | style: formatting changes
+9576bb4 | author 2026-01-14T14:27:54+05:45 | commit 2026-03-26T14:51:50+05:45 | style: formatting changes
+f12a013 | author 2026-01-14T18:32:54+05:45 | commit 2026-03-26T14:51:50+05:45 | docs: updated notes
+600ca2e | author 2026-01-14T13:17:55+05:45 | commit 2026-03-26T14:51:50+05:45 | docs: updated notes
+9dc49c9 | author 2026-01-14T21:51:36+05:45 | commit 2026-03-26T14:51:50+05:45 | feat: added small improvement
+4113f01 | author 2026-01-13T16:23:00+05:45 | commit 2026-03-26T14:51:50+05:45 | style: formatting changes
+218b918 | author 2026-01-13T20:36:57+05:45 | commit 2026-03-26T14:51:50+05:45 | chore: minor updates
+c9495aa | author 2026-01-12T21:07:01+05:45 | commit 2026-03-26T14:51:50+05:45 | update: adjusted logic
+b9c9b24 | author 2026-01-12T10:11:30+05:45 | commit 2026-03-26T14:51:50+05:45 | chore: minor updates
+b5409ca | author 2026-01-12T16:26:41+05:45 | commit 2026-03-26T14:51:50+05:45 | docs: updated notes
+7f70bcc | author 2026-01-11T12:02:09+05:45 | commit 2026-03-26T14:51:50+05:45 | chore: minor updates
+906b582 | author 2026-01-10T10:18:12+05:45 | commit 2026-03-26T14:51:50+05:45 | refactor: cleaned up code
+b4fa3ff | author 2026-01-09T12:16:22+05:45 | commit 2026-03-26T14:51:49+05:45 | docs: updated notes
+b1cba24 | author 2026-01-09T12:17:13+05:45 | commit 2026-03-26T14:51:49+05:45 | refactor: cleaned up code
+6b4f399 | author 2026-01-09T14:55:04+05:45 | commit 2026-03-26T14:51:49+05:45 | fix: minor bug fixes
+dbfefbe | author 2026-01-08T09:23:01+05:45 | commit 2026-03-26T14:51:49+05:45 | perf: improved performance slightly
+975a0a5 | author 2026-01-08T13:52:56+05:45 | commit 2026-03-26T14:51:49+05:45 | style: formatting changes
+65cf6f9 | author 2026-01-07T15:08:09+05:45 | commit 2026-03-26T14:51:49+05:45 | docs: updated notes
+d801865 | author 2026-01-06T16:40:27+05:45 | commit 2026-03-26T14:51:49+05:45 | refactor: cleaned up code
+29844c9 | author 2026-01-06T09:29:22+05:45 | commit 2026-03-26T14:51:49+05:45 | feat: added small improvement
+05d6a5b | author 2026-01-06T18:32:01+05:45 | commit 2026-03-26T14:51:49+05:45 | feat: added small improvement
+368b199 | author 2026-01-05T19:15:05+05:45 | commit 2026-03-26T14:51:49+05:45 | style: formatting changes
+e38c49c | author 2026-01-05T10:01:20+05:45 | commit 2026-03-26T14:51:49+05:45 | perf: improved performance slightly
+5c3b5ca | author 2026-01-05T16:17:31+05:45 | commit 2026-03-26T14:51:49+05:45 | refactor: cleaned up code
+ccf29b5 | author 2026-01-05T19:53:55+05:45 | commit 2026-03-26T14:51:48+05:45 | perf: improved performance slightly
+4ab160b | author 2026-01-04T10:25:23+05:45 | commit 2026-03-26T14:51:48+05:45 | fix: minor bug fixes
+0322db3 | author 2026-01-04T10:52:33+05:45 | commit 2026-03-26T14:51:48+05:45 | chore: minor updates
+162e50f | author 2026-01-03T19:14:13+05:45 | commit 2026-03-26T14:51:48+05:45 | feat: added small improvement
+a61d145 | author 2026-01-02T09:55:31+05:45 | commit 2026-03-26T14:51:48+05:45 | refactor: cleaned up code
+8c79683 | author 2026-01-02T17:28:56+05:45 | commit 2026-03-26T14:51:48+05:45 | refactor: cleaned up code
+7e7b5dd | author 2026-01-02T18:36:30+05:45 | commit 2026-03-26T14:51:48+05:45 | update: adjusted logic
+fd08a1f | author 2026-01-01T15:10:11+05:45 | commit 2026-03-26T14:51:48+05:45 | update: adjusted logic
+f4cc618 | author 2025-12-31T16:13:37+05:45 | commit 2026-03-26T14:51:48+05:45 | update: adjusted logic
+73270ff | author 2025-12-30T15:08:10+05:45 | commit 2026-03-26T14:51:48+05:45 | fix: minor bug fixes
+c57eed6 | author 2025-12-29T19:33:14+05:45 | commit 2026-03-26T14:51:48+05:45 | style: formatting changes
+7da578b | author 2025-12-26T11:12:56+05:45 | commit 2026-03-26T14:51:48+05:45 | style: formatting changes
+615090d | author 2025-12-26T14:48:47+05:45 | commit 2026-03-26T14:51:47+05:45 | feat: added small improvement
+99fe0ff | author 2025-12-25T15:36:38+05:45 | commit 2026-03-26T14:51:47+05:45 | fix: minor bug fixes
+80b67d2 | author 2025-12-24T20:08:34+05:45 | commit 2026-03-26T14:51:47+05:45 | refactor: cleaned up code
+c69de3c | author 2025-12-24T18:18:06+05:45 | commit 2026-03-26T14:51:47+05:45 | feat: added small improvement
+7b89183 | author 2025-12-24T10:29:18+05:45 | commit 2026-03-26T14:51:47+05:45 | chore: minor updates
+f8a2b39 | author 2025-12-23T20:38:22+05:45 | commit 2026-03-26T14:51:47+05:45 | fix: minor bug fixes
+9706af4 | author 2025-12-23T16:11:10+05:45 | commit 2026-03-26T14:51:47+05:45 | refactor: cleaned up code
+ea177d1 | author 2025-12-22T21:29:05+05:45 | commit 2026-03-26T14:51:47+05:45 | refactor: cleaned up code
+e50822d | author 2025-12-22T14:22:08+05:45 | commit 2026-03-26T14:51:47+05:45 | update: adjusted logic
+f7b636b | author 2025-12-21T20:37:34+05:45 | commit 2026-03-26T14:51:37+05:45 | docs: updated notes
+7122f15 | author 2025-12-19T13:17:15+05:45 | commit 2026-03-26T14:51:37+05:45 | feat: added small improvement
+9b5b7ea | author 2025-12-18T20:10:07+05:45 | commit 2026-03-26T14:51:37+05:45 | style: formatting changes
+3cf7863 | author 2025-12-18T17:08:55+05:45 | commit 2026-03-26T14:51:37+05:45 | update: adjusted logic
+77c8f3d | author 2025-12-17T21:06:02+05:45 | commit 2026-03-26T14:51:37+05:45 | update: adjusted logic
+852d7cb | author 2025-12-17T22:13:46+05:45 | commit 2026-03-26T14:51:37+05:45 | docs: updated notes
+2dadb9d | author 2025-12-17T09:59:18+05:45 | commit 2026-03-26T14:51:37+05:45 | style: formatting changes
+fa52406 | author 2025-12-16T12:53:56+05:45 | commit 2026-03-26T14:51:37+05:45 | feat: added small improvement
+79ba6f5 | author 2025-12-16T13:12:03+05:45 | commit 2026-03-26T14:51:37+05:45 | refactor: cleaned up code
+7266d49 | author 2025-12-16T11:58:45+05:45 | commit 2026-03-26T14:51:37+05:45 | chore: minor updates
+38e28e3 | author 2025-12-15T09:11:49+05:45 | commit 2026-03-26T14:51:37+05:45 | update: adjusted logic
+cb22dde | author 2025-12-15T13:40:07+05:45 | commit 2026-03-26T14:51:36+05:45 | perf: improved performance slightly
+a3ff84d | author 2025-12-15T20:36:20+05:45 | commit 2026-03-26T14:51:36+05:45 | style: formatting changes
+b03e566 | author 2025-12-14T19:57:38+05:45 | commit 2026-03-26T14:51:36+05:45 | update: adjusted logic
+32a74c3 | author 2025-12-14T18:12:28+05:45 | commit 2026-03-26T14:51:36+05:45 | fix: minor bug fixes
+584d9fc | author 2025-12-13T17:09:34+05:45 | commit 2026-03-26T14:51:36+05:45 | fix: minor bug fixes
+a904bae | author 2025-12-13T09:08:55+05:45 | commit 2026-03-26T14:51:36+05:45 | docs: updated notes
+a5f6ea5 | author 2025-12-12T20:30:33+05:45 | commit 2026-03-26T14:51:36+05:45 | fix: minor bug fixes
+dc3b870 | author 2025-12-12T20:04:07+05:45 | commit 2026-03-26T14:51:36+05:45 | feat: added small improvement
+1067764 | author 2025-12-12T14:07:35+05:45 | commit 2026-03-26T14:51:36+05:45 | style: formatting changes
+3b4b675 | author 2025-12-11T15:11:11+05:45 | commit 2026-03-26T14:51:36+05:45 | perf: improved performance slightly
+b8b3522 | author 2025-12-11T20:16:11+05:45 | commit 2026-03-26T14:51:36+05:45 | fix: minor bug fixes
+4c396f3 | author 2025-12-11T21:00:23+05:45 | commit 2026-03-26T14:51:36+05:45 | update: adjusted logic
+9ebef8b | author 2025-12-11T21:41:43+05:45 | commit 2026-03-26T14:51:35+05:45 | docs: updated notes
+2df6272 | author 2025-12-10T12:36:42+05:45 | commit 2026-03-26T14:51:35+05:45 | chore: minor updates
+9946dc7 | author 2025-12-10T19:01:15+05:45 | commit 2026-03-26T14:51:35+05:45 | fix: minor bug fixes
+7c27167 | author 2025-12-10T21:29:26+05:45 | commit 2026-03-26T14:51:35+05:45 | fix: minor bug fixes
+3a3e9d7 | author 2025-12-09T18:00:41+05:45 | commit 2026-03-26T14:51:35+05:45 | refactor: cleaned up code
+aa96a72 | author 2025-12-09T13:42:05+05:45 | commit 2026-03-26T14:51:35+05:45 | style: formatting changes
+002c553 | author 2025-12-09T18:37:26+05:45 | commit 2026-03-26T14:51:35+05:45 | style: formatting changes
+1b52ba2 | author 2025-12-08T10:46:09+05:45 | commit 2026-03-26T14:51:35+05:45 | refactor: cleaned up code
+e6ebcae | author 2025-12-08T22:26:54+05:45 | commit 2026-03-26T14:51:35+05:45 | update: adjusted logic
+b3cb960 | author 2025-12-07T15:45:28+05:45 | commit 2026-03-26T14:51:35+05:45 | fix: minor bug fixes
+74063b4 | author 2025-12-07T21:40:28+05:45 | commit 2026-03-26T14:51:35+05:45 | style: formatting changes
+b563c05 | author 2025-12-05T09:19:49+05:45 | commit 2026-03-26T14:51:35+05:45 | update: adjusted logic
+76dbf81 | author 2025-12-05T13:42:05+05:45 | commit 2026-03-26T14:51:34+05:45 | docs: updated notes
+4512e12 | author 2025-12-04T15:05:43+05:45 | commit 2026-03-26T14:51:34+05:45 | update: adjusted logic
+d5e5317 | author 2025-12-04T20:34:48+05:45 | commit 2026-03-26T14:51:34+05:45 | chore: minor updates
+196508b | author 2025-12-04T11:33:27+05:45 | commit 2026-03-26T14:51:34+05:45 | feat: added small improvement
+3246d01 | author 2025-12-04T09:08:07+05:45 | commit 2026-03-26T14:51:34+05:45 | docs: updated notes
+f70e61d | author 2025-12-03T11:28:24+05:45 | commit 2026-03-26T14:51:34+05:45 | refactor: cleaned up code
+34f4ae5 | author 2025-12-02T17:45:53+05:45 | commit 2026-03-26T14:51:34+05:45 | feat: added small improvement
+40ba95e | author 2025-12-02T12:46:52+05:45 | commit 2026-03-26T14:51:34+05:45 | style: formatting changes
+6b3c1fe | author 2025-12-01T22:56:40+05:45 | commit 2026-03-26T14:51:34+05:45 | fix: minor bug fixes
+470e1f1 | author 2025-11-30T15:56:15+05:45 | commit 2026-03-26T14:51:34+05:45 | feat: added small improvement
+f7f31ad | author 2025-11-30T13:11:55+05:45 | commit 2026-03-26T14:51:34+05:45 | docs: updated notes
+f77e8ea | author 2025-11-28T18:06:21+05:45 | commit 2026-03-26T14:51:33+05:45 | update: adjusted logic
+c7d413a | author 2025-11-27T17:37:11+05:45 | commit 2026-03-26T14:51:33+05:45 | style: formatting changes
+dd9a5bb | author 2025-11-27T17:03:22+05:45 | commit 2026-03-26T14:51:33+05:45 | refactor: cleaned up code
+590cccc | author 2025-11-27T11:19:51+05:45 | commit 2026-03-26T14:51:33+05:45 | refactor: cleaned up code
+7479ba2 | author 2025-11-26T19:30:03+05:45 | commit 2026-03-26T14:51:33+05:45 | docs: updated notes
+99be18d | author 2025-11-26T14:06:57+05:45 | commit 2026-03-26T14:51:33+05:45 | perf: improved performance slightly
+43b8132 | author 2025-11-26T19:56:28+05:45 | commit 2026-03-26T14:51:33+05:45 | update: adjusted logic
+797f785 | author 2025-11-25T13:07:36+05:45 | commit 2026-03-26T14:51:33+05:45 | style: formatting changes
+b4214a7 | author 2025-11-25T17:13:03+05:45 | commit 2026-03-26T14:51:33+05:45 | docs: updated notes
+089fac3 | author 2025-11-25T20:58:11+05:45 | commit 2026-03-26T14:51:33+05:45 | feat: added small improvement
+05906ef | author 2025-11-24T22:25:11+05:45 | commit 2026-03-26T14:51:33+05:45 | style: formatting changes
+327b563 | author 2025-11-24T12:05:14+05:45 | commit 2026-03-26T14:51:33+05:45 | update: adjusted logic
+b5d7138 | author 2025-11-23T22:17:35+05:45 | commit 2026-03-26T14:51:31+05:45 | chore: minor updates
+c15614e | author 2025-11-22T15:37:39+05:45 | commit 2026-03-26T14:51:31+05:45 | chore: minor updates
+34cb15e | author 2025-11-22T19:41:35+05:45 | commit 2026-03-26T14:51:31+05:45 | perf: improved performance slightly
+9bc7e3b | author 2025-11-21T21:14:55+05:45 | commit 2026-03-26T14:51:31+05:45 | feat: added small improvement
+b306529 | author 2025-11-21T18:11:28+05:45 | commit 2026-03-26T14:51:30+05:45 | update: adjusted logic
+25be3e7 | author 2025-11-21T13:57:56+05:45 | commit 2026-03-26T14:51:30+05:45 | perf: improved performance slightly
+24e77e8 | author 2025-11-20T19:24:30+05:45 | commit 2026-03-26T14:51:30+05:45 | perf: improved performance slightly
+6ee736c | author 2025-11-19T13:32:53+05:45 | commit 2026-03-26T14:51:30+05:45 | feat: added small improvement
+37ef671 | author 2025-11-19T18:01:50+05:45 | commit 2026-03-26T14:51:30+05:45 | perf: improved performance slightly
+6e6a683 | author 2025-11-18T14:58:58+05:45 | commit 2026-03-26T14:51:30+05:45 | feat: added small improvement
+f383ba3 | author 2025-11-18T22:58:24+05:45 | commit 2026-03-26T14:51:30+05:45 | update: adjusted logic
+b8929a9 | author 2025-11-18T12:41:25+05:45 | commit 2026-03-26T14:51:30+05:45 | feat: added small improvement
+991f9c2 | author 2025-11-18T14:28:26+05:45 | commit 2026-03-26T14:51:30+05:45 | fix: minor bug fixes
+c3bb3e3 | author 2025-11-17T11:23:00+05:45 | commit 2026-03-26T14:51:30+05:45 | feat: added small improvement
+61c3b12 | author 2025-11-16T17:15:23+05:45 | commit 2026-03-26T14:51:30+05:45 | feat: added small improvement
+7f11d40 | author 2025-11-15T19:25:57+05:45 | commit 2026-03-26T14:51:30+05:45 | docs: updated notes
+32dc10b | author 2025-11-14T15:39:52+05:45 | commit 2026-03-26T14:51:29+05:45 | refactor: cleaned up code
+047682b | author 2025-11-13T10:59:44+05:45 | commit 2026-03-26T14:51:29+05:45 | refactor: cleaned up code
+5d2214d | author 2025-11-13T21:53:29+05:45 | commit 2026-03-26T14:51:29+05:45 | style: formatting changes
+ddda118 | author 2025-11-12T17:36:56+05:45 | commit 2026-03-26T14:51:29+05:45 | perf: improved performance slightly
+8cf0f1d | author 2025-11-12T17:36:36+05:45 | commit 2026-03-26T14:51:29+05:45 | perf: improved performance slightly
+a0f95d4 | author 2025-11-12T17:19:29+05:45 | commit 2026-03-26T14:51:29+05:45 | refactor: cleaned up code
+bd08094 | author 2025-11-12T09:16:45+05:45 | commit 2026-03-26T14:51:29+05:45 | style: formatting changes
+7d6421f | author 2025-11-11T12:52:13+05:45 | commit 2026-03-26T14:51:29+05:45 | chore: minor updates
+19ec611 | author 2025-11-11T18:21:31+05:45 | commit 2026-03-26T14:51:29+05:45 | chore: minor updates
+a2c4685 | author 2025-11-11T12:53:36+05:45 | commit 2026-03-26T14:51:29+05:45 | feat: added small improvement
+ab58fb2 | author 2025-11-11T16:14:34+05:45 | commit 2026-03-26T14:51:29+05:45 | docs: updated notes
+6625331 | author 2025-11-10T18:59:32+05:45 | commit 2026-03-26T14:51:28+05:45 | docs: updated notes
+5b361dc | author 2025-11-10T10:47:07+05:45 | commit 2026-03-26T14:51:28+05:45 | perf: improved performance slightly
+48d0e14 | author 2025-11-10T19:16:29+05:45 | commit 2026-03-26T14:51:28+05:45 | refactor: cleaned up code
+7fdbd9d | author 2025-11-08T12:14:38+05:45 | commit 2026-03-26T14:51:28+05:45 | update: adjusted logic
+eac588a | author 2025-11-07T20:32:33+05:45 | commit 2026-03-26T14:51:28+05:45 | chore: minor updates
+957c714 | author 2025-11-07T20:08:23+05:45 | commit 2026-03-26T14:51:28+05:45 | docs: updated notes
+5f805da | author 2025-11-06T12:24:16+05:45 | commit 2026-03-26T14:51:28+05:45 | style: formatting changes
+ec5986f | author 2025-11-05T12:07:21+05:45 | commit 2026-03-26T14:51:28+05:45 | refactor: cleaned up code
+ae4524d | author 2025-11-05T18:15:56+05:45 | commit 2026-03-26T14:51:28+05:45 | feat: added small improvement
+c958965 | author 2025-11-04T17:13:02+05:45 | commit 2026-03-26T14:51:28+05:45 | style: formatting changes
+e585e98 | author 2025-11-04T19:37:07+05:45 | commit 2026-03-26T14:51:28+05:45 | style: formatting changes
+110d094 | author 2025-11-03T22:06:32+05:45 | commit 2026-03-26T14:51:28+05:45 | feat: added small improvement
+48c8ecd | author 2025-11-03T14:55:49+05:45 | commit 2026-03-26T14:51:27+05:45 | fix: minor bug fixes
+7db55a4 | author 2025-11-03T17:47:17+05:45 | commit 2026-03-26T14:51:27+05:45 | feat: added small improvement
+745ed62 | author 2025-11-02T13:31:55+05:45 | commit 2026-03-26T14:51:27+05:45 | fix: minor bug fixes
+070826f | author 2025-11-01T09:32:49+05:45 | commit 2026-03-26T14:51:27+05:45 | update: adjusted logic
+6e85c5e | author 2025-10-31T16:45:11+05:45 | commit 2026-03-26T14:51:27+05:45 | fix: minor bug fixes
+5d791a9 | author 2025-10-30T17:55:08+05:45 | commit 2026-03-26T14:51:27+05:45 | style: formatting changes
+06977f6 | author 2025-10-30T14:13:42+05:45 | commit 2026-03-26T14:51:27+05:45 | perf: improved performance slightly
+7a849ad | author 2025-10-30T13:06:57+05:45 | commit 2026-03-26T14:51:27+05:45 | refactor: cleaned up code
+2bc292b | author 2025-10-29T17:53:50+05:45 | commit 2026-03-26T14:51:27+05:45 | fix: minor bug fixes
+4416ad2 | author 2025-10-29T21:19:52+05:45 | commit 2026-03-26T14:51:27+05:45 | refactor: cleaned up code
+946ea5c | author 2025-10-29T17:46:28+05:45 | commit 2026-03-26T14:51:27+05:45 | style: formatting changes
+48c6e97 | author 2025-10-29T21:05:24+05:45 | commit 2026-03-26T14:51:27+05:45 | perf: improved performance slightly
+aad5939 | author 2025-10-28T21:59:58+05:45 | commit 2026-03-26T14:51:25+05:45 | perf: improved performance slightly
+f6f2912 | author 2025-10-28T11:44:16+05:45 | commit 2026-03-26T14:51:24+05:45 | feat: added small improvement
+b6ec6e9 | author 2025-10-28T15:41:39+05:45 | commit 2026-03-26T14:51:24+05:45 | docs: updated notes
+f67d736 | author 2025-10-28T11:39:39+05:45 | commit 2026-03-26T14:51:24+05:45 | chore: minor updates
+065fefd | author 2025-10-27T13:35:53+05:45 | commit 2026-03-26T14:51:24+05:45 | style: formatting changes
+4404ec0 | author 2025-10-27T13:03:47+05:45 | commit 2026-03-26T14:51:24+05:45 | perf: improved performance slightly
+bd7e775 | author 2025-10-27T15:35:09+05:45 | commit 2026-03-26T14:51:24+05:45 | refactor: cleaned up code
+3a1afeb | author 2025-10-27T16:36:54+05:45 | commit 2026-03-26T14:51:24+05:45 | update: adjusted logic
+634f7be | author 2025-10-26T12:14:07+05:45 | commit 2026-03-26T14:51:24+05:45 | style: formatting changes
+2b71581 | author 2025-10-25T22:04:41+05:45 | commit 2026-03-26T14:51:24+05:45 | refactor: cleaned up code
+5ad1a7b | author 2025-10-25T12:00:35+05:45 | commit 2026-03-26T14:51:24+05:45 | update: adjusted logic
+e57932c | author 2025-10-24T13:24:54+05:45 | commit 2026-03-26T14:51:24+05:45 | perf: improved performance slightly
+a66b609 | author 2025-10-24T14:51:06+05:45 | commit 2026-03-26T14:51:24+05:45 | docs: updated notes
+c3207cb | author 2025-10-24T17:46:30+05:45 | commit 2026-03-26T14:51:23+05:45 | feat: added small improvement
+b931378 | author 2025-10-23T15:52:12+05:45 | commit 2026-03-26T14:51:23+05:45 | refactor: cleaned up code

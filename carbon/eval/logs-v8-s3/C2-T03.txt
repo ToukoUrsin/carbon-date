@@ -1,0 +1,132 @@
+d3d94cc | author 2026-09-16T05:30:32+05:30 | commit 2026-09-16T05:30:32+05:30 | fix: match on another key when the best key misses its threshold (#175)
+b676c50 | author 2026-08-27T22:49:57+05:30 | commit 2026-08-27T22:49:57+05:30 | fix: match decomposed (NFD) strings against composed (NFC) ones (#174)
+f7e9fd3 | author 2026-08-09T23:52:29+05:30 | commit 2026-08-09T23:52:29+05:30 | fix: use key position for keyIndex tie-breaking with array values (#173)
+7cf7a4b | author 2026-02-12T05:44:17+05:30 | commit 2026-02-12T05:44:17+05:30 | chore: Harden npm trusted publishing workflow (#171)
+65976ab | author 2026-01-15T12:16:49+05:30 | commit 2026-01-15T12:16:49+05:30 | feat: add matchSorterWithRankInfo to expose rank info in results (#169)
+1408a2b | author 2025-08-27T00:33:46+05:30 | commit 2025-08-27T00:33:46+05:30 | feat: Add getItemValues to exported members (#168)
+7622f0f | author 2025-07-25T05:02:18+05:30 | commit 2025-07-25T05:02:18+05:30 | chore: Update GitHub Actions workflows for npm trusted publishers and 2025 security changes (#166)
+7760f93 | author 2025-05-12T22:56:24+05:30 | commit 2025-05-12T22:56:24+05:30 | test: remove ts expect error for type assertion (#162)
+251eba1 | author 2025-04-26T03:06:20+05:30 | commit 2025-04-26T03:06:20+05:30 | feat(perf): improve getAcronym (#161)
+d415dfc | author 2025-03-16T06:50:44+05:30 | commit 2025-03-16T06:50:44+05:30 | fix: Make sure that later matches at the start of words rank higher than earlier substring matches (#160)
+cde3d8c | author 2025-02-22T03:58:20+05:30 | commit 2025-02-22T03:58:20+05:30 | fix(perf): Improve performance of getMatchRankings by replacing 4 string comparisons with a single indexOf (#158)
+fe1822a | author 2025-02-13T23:51:41+05:30 | commit 2025-02-13T23:51:41+05:30 | chore: remove changelog file
+6219517 | author 2025-02-01T21:45:25+05:30 | commit 2025-02-01T21:45:25+05:30 | fix: update github actions badge (#156)
+789feb1 | author 2024-08-06T23:05:43+05:30 | commit 2024-08-06T23:05:43+05:30 | feat(revert): support finding data with typos (#153) (#155)
+04d4792 | author 2024-07-19T07:45:56+05:30 | commit 2024-07-19T07:45:56+05:30 | fix(release): manually release a major version
+633fb60 | author 2024-07-18T14:23:43+05:30 | commit 2024-07-18T14:23:43+05:30 | feat: support finding data with typos (#153)
+7855279 | author 2023-11-09T01:21:28+05:30 | commit 2023-11-09T01:21:28+05:30 | fix: use `Object.hasOwnProperty` for additional browser support (#151)
+72bc823 | author 2023-10-18T22:39:53+05:30 | commit 2023-10-18T22:39:53+05:30 | fix: Defer the assignment of matchSorter.rankings (#148)
+7baf888 | author 2023-10-17T23:47:49+05:30 | commit 2023-10-17T23:47:49+05:30 | fix: upgraded remove-accents to 0.5.0 (#146)
+14d4d37 | author 2023-06-17T06:29:20+05:30 | commit 2023-06-17T06:29:20+05:30 | docs: removed obsolete threshold values (#145)
+3824469 | author 2023-01-26T08:32:29+05:30 | commit 2023-01-26T08:32:29+05:30 | chore: remove `styfle/cancel-workflow-action` usage (#143)
+0f3f58c | author 2022-04-02T14:59:04+05:30 | commit 2022-04-02T14:59:04+05:30 | docs: fix master to main in   CONTRIBUTING.md (#140)
+34d0bc5 | author 2021-07-19T17:40:02+05:30 | commit 2021-07-19T17:40:02+05:30 | docs: add AmitAber as a contributor for doc (#134)
+8d98883 | author 2021-07-19T17:39:22+05:30 | commit 2021-07-19T17:39:22+05:30 | docs: fix a typo in the function name (#133)
+505fa73 | author 2021-06-17T21:23:04+05:30 | commit 2021-06-17T21:23:04+05:30 | docs: add diesieben07 as a contributor for code (#130)
+a7e9193 | author 2021-06-17T21:22:44+05:30 | commit 2021-06-17T21:22:44+05:30 | fix(TS): allow readonly arrays as inputs (#129)
+5fb5095 | author 2020-11-20T23:50:13+05:30 | commit 2020-11-20T23:50:13+05:30 | docs: add tannerlinsley as a contributor (#125)
+a68fff0 | author 2020-11-20T23:49:31+05:30 | commit 2020-11-20T23:49:31+05:30 | feat: support custom sorter (#124)
+54969cc | author 2020-11-04T02:23:55+05:30 | commit 2020-11-04T02:23:55+05:30 | docs: add levenleven as a contributor (#123)
+e24caec | author 2020-11-04T02:23:08+05:30 | commit 2020-11-04T02:23:08+05:30 | feat: restrict threshold/ranking type to known values (#122)
+62cb856 | author 2020-10-28T05:37:49+05:30 | commit 2020-10-28T05:37:49+05:30 | chore: rename to main
+932a6d3 | author 2020-10-03T02:01:39+05:30 | commit 2020-10-03T02:01:39+05:30 | docs: add mart-jansink as a contributor (#121)
+04fed98 | author 2020-10-03T02:00:34+05:30 | commit 2020-10-03T02:00:34+05:30 | feat: handle nested arrays with wildcard keys (#120)
+3ceeec8 | author 2020-09-07T10:40:58+05:30 | commit 2020-09-07T10:40:58+05:30 | docs: add PhilGarb as a contributor (#118)
+5253457 | author 2020-09-07T10:39:37+05:30 | commit 2020-09-07T10:39:37+05:30 | fix: :bug: Fix TypeError (#117)
+82a00f0 | author 2020-09-07T10:34:09+05:30 | commit 2020-09-07T10:34:09+05:30 | chore: disable husky in CI
+f32f824 | author 2020-09-04T00:39:12+05:30 | commit 2020-09-04T00:39:12+05:30 | chore: Add 'Cancel Previous Runs' step (#115)
+6324a61 | author 2020-08-30T21:37:32+05:30 | commit 2020-08-30T21:37:32+05:30 | docs: add rbusquet as a contributor (#114)
+aaa859f | author 2020-08-30T21:36:28+05:30 | commit 2020-08-30T21:36:28+05:30 | chore: Cleaning up some of the type paremeters so TS can type infer them (#113)
+8023321 | author 2020-08-29T09:24:23+05:30 | commit 2020-08-29T09:24:23+05:30 | chore: remove unused devDep
+0dfee49 | author 2020-08-28T22:54:39+05:30 | commit 2020-08-28T22:54:39+05:30 | fix: Add types reference in package.json (#111)
+2d3f34b | author 2020-08-28T20:57:02+05:30 | commit 2020-08-28T20:57:02+05:30 | feat: migrate to TypeScript (#107)
+c1eed45 | author 2020-08-28T20:54:26+05:30 | commit 2020-08-28T20:54:26+05:30 | docs: add MichaelDeBoey as a contributor (#110)
+e03731e | author 2020-08-28T20:51:32+05:30 | commit 2020-08-28T20:51:32+05:30 | docs: add weyert as a contributor (#109)
+c09536d | author 2020-08-28T20:51:13+05:30 | commit 2020-08-28T20:51:13+05:30 | docs: add rbusquet as a contributor (#108)
+887fb62 | author 2020-07-15T01:34:42+05:30 | commit 2020-07-15T01:34:42+05:30 | docs: update matchSorter for UMD
+e2085b3 | author 2020-07-15T01:28:28+05:30 | commit 2020-07-15T01:28:28+05:30 | docs: update author comment and copyright
+27f097f | author 2020-07-15T01:25:37+05:30 | commit 2020-07-15T01:25:37+05:30 | feat: change export from default to named
+4524de2 | author 2020-07-15T01:21:28+05:30 | commit 2020-07-15T01:21:28+05:30 | feat(case): remove support of different casings (camel/kebab/etc)
+a6256bf | author 2020-07-10T00:50:51+05:30 | commit 2020-07-10T00:50:51+05:30 | docs: add marcosvega91 as a contributor (#105)
+1262f61 | author 2020-07-10T00:49:19+05:30 | commit 2020-07-10T00:49:19+05:30 | docs: add missing matchSorter (#104)
+29711f1 | author 2020-06-16T08:22:33+05:30 | commit 2020-06-16T08:22:33+05:30 | docs: remove all contributors note
+3910b29 | author 2020-06-16T08:21:37+05:30 | commit 2020-06-16T08:21:37+05:30 | docs: Readme adjustment (#102)
+d1e164e | author 2020-06-16T08:19:32+05:30 | commit 2020-06-16T08:19:32+05:30 | fix: still sort when search value is absent (#101)
+0ac4c26 | author 2020-06-04T03:14:54+05:30 | commit 2020-06-04T03:14:54+05:30 | docs: add SweVictor as a contributor (#99)
+d0e1aff | author 2020-06-04T03:12:55+05:30 | commit 2020-06-04T03:12:55+05:30 | docs: add with multi-instance filtering example (#98)
+9501cb6 | author 2020-04-16T05:57:52+05:30 | commit 2020-04-16T05:57:52+05:30 | docs: add tannerlinsley as a contributor (#96)
+339eb56 | author 2020-04-16T05:57:27+05:30 | commit 2020-04-16T05:57:27+05:30 | feat: add baseSort configuration option (#95)
+22c71e1 | author 2020-04-16T05:45:54+05:30 | commit 2020-04-16T05:45:54+05:30 | chore: fix Travis config
+4c95036 | author 2020-04-16T03:38:11+05:30 | commit 2020-04-16T03:38:11+05:30 | chore: update all deps and fix lint issues
+ab9e167 | author 2019-12-29T02:48:16+05:30 | commit 2019-12-29T02:48:16+05:30 | Update README.md
+bad1266 | author 2019-12-27T03:10:50+05:30 | commit 2019-12-27T03:10:50+05:30 | docs: add MichaelDeBoey as a contributor (#92)
+cd71efb | author 2019-12-27T03:10:11+05:30 | commit 2019-12-27T03:10:11+05:30 | feat: update dependencies (#91)
+b75108d | author 2019-12-20T05:09:47+05:30 | commit 2019-12-20T05:09:47+05:30 | docs: remove CodeFund sponsor (#90)
+05985cb | author 2019-08-01T22:32:17+05:30 | commit 2019-08-01T22:32:17+05:30 | docs: add skube as a contributor (#84)
+c008576 | author 2019-08-01T22:30:28+05:30 | commit 2019-08-01T22:30:28+05:30 | docs: more explicit example (#83)
+0e6ee9c | author 2019-07-02T22:24:34+05:30 | commit 2019-07-02T22:24:34+05:30 | fix: sort objects by matched key only (#79)
+6cf7ce3 | author 2019-07-02T22:22:05+05:30 | commit 2019-07-02T22:22:05+05:30 | Added prettierrc config (#80)
+c8d7b1d | author 2019-06-29T03:30:30+05:30 | commit 2019-06-29T03:30:30+05:30 | docs: add coderberry as a contributor (#77)
+25ebed8 | author 2019-06-29T03:28:58+05:30 | commit 2019-06-29T03:28:58+05:30 | chore: Add CodeFund sponsorship message to README (#76)
+a0c7c1a | author 2019-04-28T08:32:08+05:30 | commit 2019-04-28T08:32:08+05:30 | docs: add brandonkal as a contributor (#72)
+3686b05 | author 2019-04-28T08:31:08+05:30 | commit 2019-04-28T08:31:08+05:30 | fix(deps): add @babel/runtime as a dep
+35904d3 | author 2019-04-20T23:31:02+05:30 | commit 2019-04-20T23:31:02+05:30 | docs: remove roadmap
+0569580 | author 2019-04-20T23:25:01+05:30 | commit 2019-04-20T23:25:01+05:30 | feat: upgrade everything and remove CJS/UMD entries
+ca22856 | author 2019-03-16T00:51:38+05:30 | commit 2019-03-16T00:51:38+05:30 | docs: add samyan as a contributor (#68)
+ea25973 | author 2019-03-16T00:50:37+05:30 | commit 2019-03-16T00:50:37+05:30 | docs: add samyan as a contributor (#67)
+abdf6b6 | author 2019-03-16T00:49:56+05:30 | commit 2019-03-16T00:49:56+05:30 | fix: rankedItem casting to string (#64) (#66)
+ce653af | author 2019-03-09T01:55:52+05:30 | commit 2019-03-09T01:55:52+05:30 | feat: sort same ranked items alphabetically (#64)
+84a5b7b | author 2019-03-07T02:55:13+05:30 | commit 2019-03-07T02:55:13+05:30 | docs: add cmeeren as a contributor (#62)
+0c5a04d | author 2019-03-07T02:54:21+05:30 | commit 2019-03-07T02:54:21+05:30 | docs: add sdbrannum as a contributor (#61)
+bf01f07 | author 2019-03-07T02:44:08+05:30 | commit 2019-03-07T02:44:08+05:30 | fix: don't allow simple match to meet acronym threshold (#60)
+b088db2 | author 2019-01-17T19:51:01+05:30 | commit 2019-01-17T19:51:01+05:30 | fix: replace Diactric.js with remove-accents (#58)
+859f0c5 | author 2018-06-01T05:11:36+05:30 | commit 2018-06-01T05:11:36+05:30 | feat: add ability to set a threshold per key (#50)
+e4ebc43 | author 2018-03-17T00:32:21+05:30 | commit 2018-03-17T00:32:21+05:30 | docs: fix jsdoc for highest ranking method (#48)
+26facd6 | author 2018-02-07T02:40:03+05:30 | commit 2018-02-07T02:40:03+05:30 | fix: issue with filtering with property values of number 0 (#47)
+e64f9d2 | author 2018-02-07T02:29:57+05:30 | commit 2018-02-07T02:29:57+05:30 | chore: fix scripts setup. WAT
+fea3949 | author 2018-01-30T21:55:33+05:30 | commit 2018-01-30T21:55:33+05:30 | fix: replaced String.includes() with indexOf() due to IE incompatibility (#45)
+8ca582d | author 2018-01-11T21:07:25+05:30 | commit 2018-01-11T21:07:25+05:30 | chore: upgrade kcd-scripts
+ad4225a | author 2017-12-15T17:32:20+05:30 | commit 2017-12-15T17:32:20+05:30 | chore(deps): upgrade deps
+dc5d178 | author 2017-12-15T17:19:18+05:30 | commit 2017-12-15T17:19:18+05:30 | fix: skip search/sort when search term is empty (#40)
+a0cbffd | author 2017-11-23T02:51:34+05:30 | commit 2017-11-23T02:51:34+05:30 | fix: remove code sponsor link from Readme (#38)
+e8ea3b3 | author 2017-09-14T20:18:58+05:30 | commit 2017-09-14T20:18:58+05:30 | docs: add highlights to roadmap (#37)
+2566f4d | author 2017-09-07T19:49:58+05:30 | commit 2017-09-07T19:49:58+05:30 | docs: update docs and add npm-debug.log to gitignore (#36)
+63a5fb0 | author 2017-08-29T03:07:23+05:30 | commit 2017-08-29T03:07:23+05:30 | docs: fix readme missing underscore (#34)
+1ad3acd | author 2017-08-25T04:04:18+05:30 | commit 2017-08-25T04:04:18+05:30 | Create manual-releases.md
+ec56a89 | author 2017-08-25T04:03:50+05:30 | commit 2017-08-25T04:03:50+05:30 | Create MAINTAINING.md
+b0d6f67 | author 2017-08-25T03:54:38+05:30 | commit 2017-08-25T03:54:38+05:30 | feat: add sorting based on case to the ranking system (#33)
+2b555ea | author 2017-08-24T03:58:23+05:30 | commit 2017-08-24T03:58:23+05:30 | feat: null check in nested key resolution (#32)
+801bbbd | author 2017-06-24T21:49:05+05:30 | commit 2017-06-24T21:49:05+05:30 | fix(umd): add sourcemaps to minified
+05be40b | author 2017-06-24T21:42:12+05:30 | commit 2017-06-24T21:42:12+05:30 | fix(umd): add sourcemap
+78bc9cb | author 2017-06-24T21:24:17+05:30 | commit 2017-06-24T21:24:17+05:30 | feat: remove global-object dep and upgrade build
+8cdcc0b | author 2017-06-04T10:45:21+05:30 | commit 2017-06-04T10:45:21+05:30 | docs: add codesponsor.io
+ebc2a09 | author 2017-05-05T03:34:53+05:30 | commit 2017-05-05T03:34:53+05:30 | fix(sorting): change keyIndex only when ranking changes (#28)
+4180a2e | author 2017-01-04T03:13:40+05:30 | commit 2017-01-04T03:13:40+05:30 | docs(badges): add size and formats badges
+c855394 | author 2017-01-03T06:28:59+05:30 | commit 2017-01-03T06:28:59+05:30 | feat(MATCH): adds close match sort functionality (#27)
+6fe3ffe | author 2016-12-08T23:52:44+05:30 | commit 2016-12-08T23:52:44+05:30 | feat(ranking): Add min/max ranking options (#26)
+fb1af55 | author 2016-12-03T05:07:34+05:30 | commit 2016-12-03T05:07:34+05:30 | chore(build): make build work in node 4
+2fc07ce | author 2016-12-03T04:58:15+05:30 | commit 2016-12-03T04:58:15+05:30 | chore(deps): upgrade all deps and stuff
+24f31c8 | author 2016-08-05T23:14:16+05:30 | commit 2016-08-05T23:14:16+05:30 | chore: remove --coverage from watch
+f3385b2 | author 2016-08-05T23:12:33+05:30 | commit 2016-08-05T23:12:33+05:30 | test: add skipped tests for upcoming features
+9cf51d6 | author 2016-08-05T23:11:59+05:30 | commit 2016-08-05T23:11:59+05:30 | chore(deps): upgrade everything
+9808f75 | author 2016-07-19T09:18:33+05:30 | commit 2016-07-19T09:18:33+05:30 | feat(rankings): Add CASE_SENSITIVE_EQUAL threshold (#22)
+b78a0d8 | author 2016-06-23T07:15:33+05:30 | commit 2016-06-23T07:15:33+05:30 | feat(options): add support for callback properties (#21) (#19)
+f60a661 | author 2016-06-05T02:32:52+05:30 | commit 2016-06-05T02:32:52+05:30 | chore(deps): upgrade eslint config
+a54d9d4 | author 2016-06-05T02:18:44+05:30 | commit 2016-06-05T02:18:44+05:30 | chore(githooks): swap ghooks for husky (#18)
+3019fc1 | author 2016-06-04T02:34:30+05:30 | commit 2016-06-04T02:34:30+05:30 | test(jest): swap AVA for jest (#16)
+42923fd | author 2016-06-04T02:09:17+05:30 | commit 2016-06-04T02:09:17+05:30 | chore(build): simplify rollup build (#17)
+85cf390 | author 2016-06-03T04:43:34+05:30 | commit 2016-06-03T04:43:34+05:30 | fix(umd): do umd manually (#15)
+21721b1 | author 2016-06-02T11:45:06+05:30 | commit 2016-06-02T11:45:06+05:30 | docs: Update README to show a more organized documentation. (#13)
+f3c21a1 | author 2016-06-02T03:08:12+05:30 | commit 2016-06-02T03:08:12+05:30 | feat(match): ignore diacritics when matching by default (#10)
+ed5b19d | author 2016-06-01T05:28:36+05:30 | commit 2016-06-01T05:28:36+05:30 | chore(build): add rollup to bundle external deps (#9)
+a4bab5a | author 2016-06-01T01:42:34+05:30 | commit 2016-06-01T01:42:34+05:30 | docs(contrib): update @conorhastings and @kentcdodds contribs
+7935eaf | author 2016-06-01T01:39:37+05:30 | commit 2016-06-01T01:39:37+05:30 | feat(items): add support for arrays (#7)
+8e70e5c | author 2016-05-31T21:06:12+05:30 | commit 2016-05-31T21:06:12+05:30 | fix(lgtm): MAINTAINERS was improperly formatted.
+22f136f | author 2016-05-30T23:41:11+05:30 | commit 2016-05-30T23:41:11+05:30 | docs(readme): add documention for nested key match (#4)
+7dbcd10 | author 2016-05-30T23:26:01+05:30 | commit 2016-05-30T23:26:01+05:30 | feat(nested keys): add ability to pass in keypath for object value (#2)
+a8b6a19 | author 2016-05-30T22:47:05+05:30 | commit 2016-05-30T22:47:05+05:30 | chore(maintainers): add maintainers file
+ba34e1d | author 2016-05-30T20:31:18+05:30 | commit 2016-05-30T20:31:18+05:30 | docs(readme): add demo link
+a6d688f | author 2016-05-30T10:30:42+05:30 | commit 2016-05-30T10:30:42+05:30 | docs(examples): Add some examples
+4b0555f | author 2016-05-28T05:05:55+05:30 | commit 2016-05-28T05:05:55+05:30 | feat(thresholds): add threshold option
+9156556 | author 2016-05-27T19:37:57+05:30 | commit 2016-05-27T19:37:57+05:30 | chore(tooling): add .lgtm config to the repo
+e371cc3 | author 2016-05-27T12:17:59+05:30 | commit 2016-05-27T12:17:59+05:30 | feat(lib): initial release

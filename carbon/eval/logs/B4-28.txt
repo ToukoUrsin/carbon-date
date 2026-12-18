@@ -1,0 +1,38 @@
+5f4e5bd | author 2026-12-10T23:17:31+02:00 | commit 2026-12-10T23:17:31+02:00 | Write docs for privacy
+17653ec | author 2026-12-10T22:18:58+02:00 | commit 2026-12-10T22:18:58+02:00 | Add CI workflow
+2294ae3 | author 2026-12-10T20:51:09+02:00 | commit 2026-12-10T20:51:09+02:00 | CI: add workflow
+42cb8de | author 2026-12-10T20:03:37+02:00 | commit 2026-12-10T20:08:07+02:00 | Add CI workflow
+5825155 | author 2026-12-10T18:54:00+02:00 | commit 2026-12-10T18:54:00+02:00 | Update README
+2a05c9a | author 2026-11-09T11:09:45+02:00 | commit 2026-11-09T11:09:45+02:00 | Add icons
+e31459a | author 2026-11-09T10:02:43+02:00 | commit 2026-11-09T10:02:43+02:00 | Add images
+873fb6a | author 2026-11-09T09:54:40+02:00 | commit 2026-11-09T09:54:40+02:00 | Add smoke module
+555afb2 | author 2026-10-29T17:21:39+02:00 | commit 2026-10-29T17:21:39+02:00 | Add main module
+b2c0345 | author 2026-10-29T16:27:48+02:00 | commit 2026-10-29T16:27:48+02:00 | Add settings module
+596d606 | author 2026-10-29T15:41:04+02:00 | commit 2026-10-29T15:41:04+02:00 | Implement youtube
+d52df0f | author 2026-02-02T13:27:56+02:00 | commit 2026-02-02T13:27:56+02:00 | Add apis (wip)
+da5c051 | author 2025-07-24T19:03:35+02:00 | commit 2025-07-24T19:03:35+02:00 | Add pypi to apis
+2a2bda3 | author 2025-07-24T17:44:08+02:00 | commit 2025-07-24T17:44:08+02:00 | Continue apis
+bd9bf3f | author 2025-07-24T17:08:13+02:00 | commit 2025-07-24T17:08:13+02:00 | apis: add presets
+e5604f0 | author 2025-07-24T16:39:10+02:00 | commit 2025-07-24T16:40:53+02:00 | Add packagist to apis
+40211c6 | author 2025-07-24T15:13:15+02:00 | commit 2025-07-24T15:13:15+02:00 | apis: add packagephobia
+b0e728c | author 2025-06-23T10:47:46+02:00 | commit 2025-06-23T10:47:46+02:00 | Implement nuget
+f6da040 | author 2025-06-23T10:01:02+02:00 | commit 2025-06-23T10:01:02+02:00 | WIP apis
+e356fad | author 2025-06-04T09:32:39+02:00 | commit 2025-06-04T09:32:39+02:00 | apis: add mod
+e14f1c0 | author 2024-10-04T09:56:28+02:00 | commit 2024-10-04T09:56:28+02:00 | Add apis
+982e183 | author 2024-09-02T18:43:21+02:00 | commit 2024-09-02T18:43:21+02:00 | Add homebrew (wip)
+35e7297 | author 2024-09-02T17:46:27+02:00 | commit 2024-09-02T17:46:27+02:00 | WIP apis
+850f73e | author 2024-08-19T11:20:00+02:00 | commit 2024-08-19T11:20:00+02:00 | Add fixed (wip)
+d56d07e | author 2024-05-23T19:16:49+02:00 | commit 2024-05-23T19:20:47+02:00 | Add apis to apis
+2dea726 | author 2024-05-23T17:44:03+02:00 | commit 2024-05-23T17:44:03+02:00 | Add apis to apis
+ed90f29 | author 2024-05-23T16:19:44+02:00 | commit 2024-05-23T16:19:44+02:00 | Add codecov
+10cb75c | author 2023-11-03T11:29:36+02:00 | commit 2023-11-03T11:29:36+02:00 | Implement apis
+7927238 | author 2023-11-03T10:24:05+02:00 | commit 2023-11-03T10:26:59+02:00 | Continue src
+fb74d00 | author 2023-11-03T10:13:56+02:00 | commit 2023-11-03T10:13:56+02:00 | Add pages (wip)
+67aa333 | author 2023-09-16T15:29:09+02:00 | commit 2023-09-16T15:29:09+02:00 | Implement main
+6bf70fa | author 2023-04-13T11:53:05+02:00 | commit 2023-04-13T11:53:05+02:00 | Add fly (wip)
+1aa8895 | author 2023-04-13T10:18:17+02:00 | commit 2023-04-13T10:18:17+02:00 | Add .rustfmt to project
+8f3a770 | author 2020-12-17T15:27:14+02:00 | commit 2020-12-17T15:27:14+02:00 | Add .dockerignore to project
+6a6e647 | author 2020-11-04T20:44:13+02:00 | commit 2020-11-04T20:44:55+02:00 | Update project config
+6dce977 | author 2020-11-04T19:13:15+02:00 | commit 2020-11-04T19:13:15+02:00 | Add config
+77b6581 | author 2020-06-19T09:24:44+02:00 | commit 2020-06-19T09:26:43+02:00 | Set up dependencies
+fbc7e94 | author 2020-05-20T11:10:45+02:00 | commit 2020-05-20T11:15:17+02:00 | Set up project

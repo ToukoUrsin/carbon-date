@@ -1,0 +1,92 @@
+33b79ed | author 2025-04-10T09:59:46-07:00 | commit 2025-04-10T10:00:27-07:00 | Release 1.3.1
+27418cc | author 2025-04-10T09:57:14-07:00 | commit 2025-04-10T09:57:14-07:00 | Warn about infrequent maintenance, add syntax highlighting to README
+d9f22b0 | author 2025-04-10T09:44:14-07:00 | commit 2025-04-10T09:44:14-07:00 | Ran latest cog and click
+aba6560 | author 2025-04-10T09:42:35-07:00 | commit 2025-04-10T09:42:35-07:00 | Ran Black
+51eb85f | author 2025-04-10T09:41:48-07:00 | commit 2025-04-10T09:41:48-07:00 | Big update to GitHub Actions and Python tested versions
+8cf9042 | author 2025-04-10T09:39:38-07:00 | commit 2025-04-10T09:39:55-07:00 | Relax click requirement to allow 8.0 and higher
+14c2b03 | author 2025-04-10T13:37:57-03:00 | commit 2025-04-10T09:37:57-07:00 | Replace deprecated argument `error_bad_lines` and method `iteritems()` for pandas  (#92)
+1a7a9df | author 2021-11-18T08:33:36-08:00 | commit 2021-11-18T08:33:36-08:00 | Release 1.3
+8301695 | author 2021-11-18T08:19:10-08:00 | commit 2021-11-18T08:19:10-08:00 | Applied Black
+1fce578 | author 2021-11-18T08:19:02-08:00 | commit 2021-11-18T08:19:02-08:00 | Use cog to update --help in README, closes #82
+b686230 | author 2021-11-18T07:55:31-08:00 | commit 2021-11-18T07:55:31-08:00 | --fixed-column, --fixed-column-int, --fixed-column-float options
+a8a37a0 | author 2020-11-03T15:27:20-08:00 | commit 2020-11-03T15:27:20-08:00 | Release 1.2
+7a5787a | author 2020-11-03T15:24:18-08:00 | commit 2020-11-03T15:24:18-08:00 | Applied Black
+99e90e7 | author 2020-11-03T15:24:09-08:00 | commit 2020-11-03T15:24:09-08:00 | Fix pytest installation in CI
+95f2511 | author 2020-11-03T15:20:27-08:00 | commit 2020-11-03T15:20:27-08:00 | Switch to GitHub Actions for CI
+a419ed4 | author 2020-11-03T15:17:03-08:00 | commit 2020-11-03T15:17:03-08:00 | Bump dependencies, refs #73
+2311663 | author 2020-08-09T11:45:30-07:00 | commit 2020-08-09T11:45:30-07:00 | Release 1.1
+5fb07a3 | author 2020-08-09T11:44:10-07:00 | commit 2020-08-09T11:44:10-07:00 | Add changelog badge
+c251f91 | author 2020-07-09T12:46:08-05:00 | commit 2020-07-09T10:46:08-07:00 | added --just-strings feature, to import columns as strings by default (#58)
+97d10ea | author 2020-07-09T13:44:54-04:00 | commit 2020-07-09T10:44:54-07:00 | Fix typo in README.md (#68)
+dc4177b | author 2019-08-03T13:49:34+03:00 | commit 2019-08-03T13:50:48+03:00 | Release 1.0
+646dabf | author 2019-08-03T13:49:42+03:00 | commit 2019-08-03T13:49:42+03:00 | Drop support for Python 2.x (#56)
+8834c91 | author 2019-07-02T21:36:26-07:00 | commit 2019-07-02T21:36:26-07:00 | Release 0.9.2
+c0d39c6 | author 2019-07-02T21:34:32-07:00 | commit 2019-07-02T21:34:32-07:00 | Use ~= in setup.py but avoid pytest 5 (#51)
+672826d | author 2019-06-24T08:16:54-07:00 | commit 2019-06-24T08:16:54-07:00 | Releasing 0.9.1
+705d5dd | author 2019-06-24T08:15:27-07:00 | commit 2019-06-24T08:15:27-07:00 | Fix bug detecting FTS5, closes #41
+0a01428 | author 2019-01-16T21:17:02-08:00 | commit 2019-01-16T21:17:02-08:00 | Release version 0.9
+37c6d39 | author 2019-01-16T21:12:09-08:00 | commit 2019-01-16T21:12:09-08:00 | Applied black code formatting rules
+00c841f | author 2019-01-17T06:06:59+01:00 | commit 2019-01-16T21:06:59-08:00 | Add support for loading CSVs directly from URLs (#38)
+166fa70 | author 2019-01-16T21:01:21-08:00 | commit 2019-01-16T21:01:31-08:00 | Bump various library versions
+7b27e40 | author 2019-01-16T20:40:55-08:00 | commit 2019-01-16T20:40:55-08:00 | Added Apache 2 license badge
+dccbf65 | author 2018-04-29T22:10:13-07:00 | commit 2018-04-29T22:12:03-07:00 | New -pk/--primary-key options, closes #22
+bb71bab | author 2018-04-28T17:39:15-07:00 | commit 2018-04-28T17:39:15-07:00 | Create FTS index on values in extracted columns
+d475af9 | author 2018-04-24T08:37:33-07:00 | commit 2018-04-24T08:37:33-07:00 | 0.8.1 release
+0e0dad6 | author 2018-04-24T08:36:41-07:00 | commit 2018-04-24T08:36:41-07:00 | Updated changelog and readme, tweaked --help output
+f65187c | author 2018-04-24T08:22:13-07:00 | commit 2018-04-24T08:22:13-07:00 | Use Travis build stages to deploy once to PyPI
+28008fe | author 2018-04-24T08:08:37-07:00 | commit 2018-04-24T08:08:37-07:00 | get_long_description() now works in Python 2 as well
+d7c4ac3 | author 2018-04-24T08:04:47-07:00 | commit 2018-04-24T08:04:47-07:00 | v0.8 release, with PyPI friendly long_description
+97f2f74 | author 2018-04-24T08:01:03-07:00 | commit 2018-04-24T08:01:03-07:00 | -d and -df options for specifying date/datetime columns, closes #33
+2830a58 | author 2018-01-22T21:39:24-08:00 | commit 2018-01-22T21:59:15-08:00 | Ditch anaconda build optimizations
+42ae631 | author 2018-01-22T21:31:41-08:00 | commit 2018-01-22T21:59:15-08:00 | Maintain lookup tables in SQLite
+65ac5d4 | author 2017-12-29T15:33:40+00:00 | commit 2017-12-29T15:33:40+00:00 | --index option to specify which columns to index
+53e6254 | author 2017-12-27T00:03:20+00:00 | commit 2017-12-27T00:03:20+00:00 | Test confirming --shape and --filename-column and -c work together
+2c119b3 | author 2017-12-26T21:51:01+00:00 | commit 2017-12-26T21:51:01+00:00 | Use usecols when loading CSV if shape specified
+2347d6a | author 2017-12-26T21:44:48+00:00 | commit 2017-12-26T21:44:48+00:00 | --filename-column is now compatible with --shape
+9f029a5 | author 2017-12-26T21:17:50+00:00 | commit 2017-12-26T21:17:50+00:00 | --no-index-fks option
+4157df9 | author 2017-12-26T21:08:05+00:00 | commit 2017-12-26T21:08:05+00:00 | Added --filename-column option, refs #10
+b5b0b97 | author 2017-12-26T18:43:46+00:00 | commit 2017-12-26T18:43:46+00:00 | Fixes for Python 2, refs #25
+82c3d47 | author 2017-12-26T18:21:48+00:00 | commit 2017-12-26T18:21:48+00:00 | Implemented new --shape option - refs #25
+4df2d6a | author 2017-12-20T17:17:22+00:00 | commit 2017-12-20T17:59:32+00:00 | --table option for specifying table to write to
+a14dfd1 | author 2017-12-08T10:32:48-08:00 | commit 2017-12-08T10:32:48-08:00 | Updated README to cover --skip-errors
+c57f6d1 | author 2017-12-08T20:29:23+02:00 | commit 2017-12-08T10:29:23-08:00 | Add --skip-errors option (#20)
+00e8f7e | author 2017-12-08T04:53:12+02:00 | commit 2017-12-07T18:53:12-08:00 | Less verbosity (#19)
+1ed052f | author 2017-12-06T07:11:00-08:00 | commit 2017-12-06T07:11:00-08:00 | Link to Datasette
+24f7012 | author 2017-11-27T01:56:39+02:00 | commit 2017-11-26T15:56:39-08:00 | Add option for field quoting behaviour (#15)
+28f5a1d | author 2017-11-25T19:11:33-08:00 | commit 2017-11-25T19:11:33-08:00 | Release 0.7
+957d4f5 | author 2017-11-25T19:09:52-08:00 | commit 2017-11-25T19:09:52-08:00 | Added TSV example to the README
+5ee8fd5 | author 2017-11-25T19:00:53-08:00 | commit 2017-11-25T19:00:53-08:00 | Added -s option to README
+9070efd | author 2017-11-26T04:59:00+02:00 | commit 2017-11-25T18:59:00-08:00 | Add -s option to specify input field separator (#13)
+897a5c7 | author 2017-11-24T18:57:01-08:00 | commit 2017-11-24T18:57:01-08:00 | Release 0.6.1
+9273fcd | author 2017-11-24T18:53:19-08:00 | commit 2017-11-24T18:54:31-08:00 | -f and -c now work for single table multiple columns
+e61e486 | author 2017-11-24T15:12:10-08:00 | commit 2017-11-24T15:12:10-08:00 | Releasing 0.6 (with new changelog)
+15e326d | author 2017-11-19T08:33:17-08:00 | commit 2017-11-19T08:33:17-08:00 | --fts and --extract-column now cooperate
+2545bcf | author 2017-11-19T07:40:51-08:00 | commit 2017-11-19T07:40:51-08:00 | Updated --help example in README
+f728625 | author 2017-11-19T07:36:13-08:00 | commit 2017-11-19T07:36:13-08:00 | Added --fts option for setting up SQLite full-text search
+7ebdc3f | author 2017-11-18T21:57:52-08:00 | commit 2017-11-18T21:57:52-08:00 | Handle column names with spaces in them
+09a5226 | author 2017-11-18T21:57:27-08:00 | commit 2017-11-18T21:57:27-08:00 | Added 'csvs-to-sqlite --version' option
+6e65fe6 | author 2017-11-18T21:11:27-08:00 | commit 2017-11-18T21:11:27-08:00 | Release 0.5
+819b7f2 | author 2017-11-18T20:49:56-08:00 | commit 2017-11-18T20:49:56-08:00 | Removed unnecessary print statement
+0997b7b | author 2017-11-18T20:47:22-08:00 | commit 2017-11-18T20:47:22-08:00 | Foreign key extraction for mix of integer and NaN now works
+3373d8f | author 2017-11-18T20:00:29-08:00 | commit 2017-11-18T20:00:29-08:00 | Added test for column extraction
+9105c25 | author 2017-11-18T19:50:53-08:00 | commit 2017-11-18T19:50:53-08:00 | Fixed bug with accidentally hard-coded column
+6f3d0a7 | author 2017-11-18T19:35:12-08:00 | commit 2017-11-18T19:35:12-08:00 | Release 0.4
+9aa4ffa | author 2017-11-18T19:30:34-08:00 | commit 2017-11-18T19:30:34-08:00 | Automatically deploy tags as PyPI releases
+d991692 | author 2017-11-18T19:23:55-08:00 | commit 2017-11-18T19:23:55-08:00 | Fixed tests for Python 2
+a8ab524 | author 2017-11-18T19:07:34-08:00 | commit 2017-11-18T19:14:33-08:00 | Ensure columns of ints + NaNs map to SQLite INTEGER
+f2e24fd | author 2017-11-18T11:36:20-08:00 | commit 2017-11-18T11:36:20-08:00 | Use miniconda to speed up Travis CI builds (#8)
+339e873 | author 2017-11-18T10:36:27-08:00 | commit 2017-11-18T10:36:27-08:00 | Abandoning the miniconda Travis optimization
+0f627d1 | author 2017-11-18T10:24:38-08:00 | commit 2017-11-18T10:24:38-08:00 | Switch path to miniconda2/bin
+02a3c18 | author 2017-11-18T10:08:16-08:00 | commit 2017-11-18T10:08:16-08:00 | Speed up Travis CI build times with Anaconda
+4b07d1e | author 2017-11-18T09:54:17-08:00 | commit 2017-11-18T09:54:17-08:00 | Don't include an 'index' column - rely on SQLite rowid instead
+f6f3857 | author 2017-11-18T09:47:52-08:00 | commit 2017-11-18T09:47:52-08:00 | Added first end-to-end test of csvs-to-sqlite command
+e5263a5 | author 2017-11-16T22:37:17-08:00 | commit 2017-11-16T22:37:17-08:00 | Corrected example
+e75fc68 | author 2017-11-16T21:26:07-08:00 | commit 2017-11-16T21:26:07-08:00 | Added --extract-column to README
+d9ebb12 | author 2017-11-16T21:19:12-08:00 | commit 2017-11-16T21:19:12-08:00 | Configure Travis CI
+b1d1ce9 | author 2017-11-16T21:14:22-08:00 | commit 2017-11-16T21:14:22-08:00 | Mechanism for converting columns into separate tables
+e6fac01 | author 2017-11-14T21:58:12-08:00 | commit 2017-11-14T21:58:49-08:00 | Can now add new tables to existing database
+979b74d | author 2017-11-13T08:22:36-08:00 | commit 2017-11-13T08:22:44-08:00 | Fixed compatibility with Python 3
+c624055 | author 2017-11-12T22:54:57-08:00 | commit 2017-11-12T22:54:57-08:00 | Badge links to PyPI
+f968ec0 | author 2017-11-12T22:52:17-08:00 | commit 2017-11-12T22:52:17-08:00 | Create LICENSE
+2cd0da6 | author 2017-11-12T22:45:17-08:00 | commit 2017-11-12T22:45:17-08:00 | Create README.md
+f1dfe68 | author 2017-11-12T22:38:37-08:00 | commit 2017-11-12T22:38:37-08:00 | Initial release

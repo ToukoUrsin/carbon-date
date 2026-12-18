@@ -1,0 +1,272 @@
+15f69e4 | author 2026-06-10T17:46:52-04:00 | commit 2026-06-10T17:46:52-04:00 | oksh-7.9
+53b0829 | author 2026-03-23T21:38:35-04:00 | commit 2026-03-23T21:38:35-04:00 | Merge pull request #90 from lemon32767/patch-1
+204b395 | author 2026-03-21T10:07:53+01:00 | commit 2026-03-21T10:07:53+01:00 | Add antcc to supported compilers
+5c90c6c | author 2026-02-23T12:02:11-05:00 | commit 2026-02-23T12:02:11-05:00 | Merge pull request #88 from wordgitet/qnx-runtime-fix
+a5dc2ff | author 2026-02-22T22:44:09+02:00 | commit 2026-02-22T22:56:17+02:00 | fix qnx startup crash in inittraps
+b45bd62 | author 2026-02-22T15:08:30-05:00 | commit 2026-02-22T15:08:30-05:00 | Add QNX to the supported systems list
+3f56ef1 | author 2026-02-22T15:03:02-05:00 | commit 2026-02-22T15:03:02-05:00 | Support QNX, from @wordgitet in #87
+c08ab17 | author 2025-11-01T08:42:36-04:00 | commit 2025-11-01T08:42:36-04:00 | Release oksh-7.8
+936f355 | author 2025-07-25T15:13:09-04:00 | commit 2025-07-25T15:13:09-04:00 | Merge pull request #84 from yuce/fix-haiku
+df3dfb0 | author 2025-07-21T22:21:26+03:00 | commit 2025-07-21T22:21:26+03:00 | fix Haiku build
+c6d28cf | author 2025-05-09T09:25:31-04:00 | commit 2025-05-09T09:25:31-04:00 | oksh-7.7
+2484299 | author 2025-02-23T13:36:33-05:00 | commit 2025-02-23T13:36:33-05:00 | Support xlc for Mac OS X (tested on Tiger on actual hardware)
+bfff98f | author 2024-12-14T11:38:02-05:00 | commit 2024-12-14T11:38:02-05:00 | oksh-7.6
+9756b4f | author 2024-04-07T08:59:18-04:00 | commit 2024-04-07T08:59:18-04:00 | oksh-7.5
+4253ca8 | author 2023-11-18T19:31:39-05:00 | commit 2023-11-18T19:32:21-05:00 | oksh-7.4
+f067067 | author 2023-08-10T21:58:06-04:00 | commit 2023-08-10T21:58:06-04:00 | kefir does not understand -g or -w
+0f3cd2e | author 2023-08-10T21:38:38-04:00 | commit 2023-08-10T21:38:38-04:00 | Add kefir to the supported compilers list
+ebf8b07 | author 2023-08-03T18:27:14-04:00 | commit 2023-08-03T18:27:14-04:00 | Bring in post-7.3 commits
+5858a92 | author 2023-07-13T21:26:53-04:00 | commit 2023-07-13T21:26:53-04:00 | Add MSYS2 to the list of working systems
+61bde73 | author 2023-07-03T22:47:19-04:00 | commit 2023-07-03T22:47:19-04:00 | Prepare for kefir support.
+e6f14a4 | author 2023-04-16T19:04:35-04:00 | commit 2023-04-16T19:04:35-04:00 | oksh-7.3
+33368f5 | author 2023-02-11T10:42:54-05:00 | commit 2023-02-11T10:42:54-05:00 | Chase the three latest ksh commits:
+b793741 | author 2022-11-23T07:51:32-05:00 | commit 2022-11-23T07:51:32-05:00 | Add missing return types to configure checks. Fix #71
+7ee37a3 | author 2022-10-28T16:32:16-04:00 | commit 2022-10-28T16:32:16-04:00 | Release oksh-7.2
+0fa242b | author 2022-08-25T08:36:31-04:00 | commit 2022-08-25T08:36:31-04:00 | Add --cc and --cflags configure script flags to set CC and CFLAGS. You can still do things the old way via environment variables.
+279deff | author 2022-06-21T14:00:39-04:00 | commit 2022-06-21T14:00:39-04:00 | This was being compiled in unconditionally; let's fix that.
+62136f3 | author 2022-06-19T00:40:08-04:00 | commit 2022-06-19T00:43:32-04:00 | Add a configure check for _Noreturn Useful for cproc and other C11 compilers that don't support GNU __attribute__ extensions.
+88637ba | author 2022-06-16T23:40:25-04:00 | commit 2022-06-16T23:40:25-04:00 | Add chibicc
+42efb9e | author 2022-06-16T23:36:18-04:00 | commit 2022-06-16T23:36:18-04:00 | Add chibicc to compiler list
+b4f079f | author 2022-04-29T07:32:18-04:00 | commit 2022-04-29T07:32:18-04:00 | Release oksh-7.1
+e75d5c3 | author 2022-02-21T14:42:31-05:00 | commit 2022-02-21T14:56:53-05:00 | Support out-of-tree builds.
+4fc3251 | author 2022-02-21T13:14:47-05:00 | commit 2022-02-21T13:14:47-05:00 | Add --enable-small, which disable curses and extended history. It's a bit of a misnomer--only saves about 5 KB with clang. I noticed that oasis was using -DSMALL, so might as well offer the knob.
+9b48daa | author 2022-02-21T12:53:35-05:00 | commit 2022-02-21T12:53:35-05:00 | Add ncurses includes selection like emacs.c has.
+6325ed2 | author 2022-02-20T14:48:10-05:00 | commit 2022-02-20T14:48:10-05:00 | OpenBSD cranked to 7.1-beta, so sync oksh in preparation. Adds the following commit to misc.c: revision 1.78 date: 2021/12/24 22:08:37;  author: deraadt;  state: Exp;  lines: +3 -3;  commitid: mObak0n0Zwfi4u9a; when getopts prints "unknown option" or "requires argument", it should not print the shell script line number where this occured.  Doing so is pointless, or an information leak. This change does not affect any other error reporting. ok millert
+5e29a75 | author 2021-12-16T15:58:29-05:00 | commit 2021-12-16T15:58:29-05:00 | Sync with OpenBSD.
+182d9fc | author 2021-12-04T15:05:40-05:00 | commit 2021-12-04T15:05:40-05:00 | Support vbcc compiler.
+18d5ab4 | author 2021-12-04T12:16:19-05:00 | commit 2021-12-04T12:17:56-05:00 | Fix setresgid and setresuid test parameters. Found by vbcc.
+4c94c69 | author 2021-10-09T18:46:13-04:00 | commit 2021-10-09T18:46:13-04:00 | Release oksh-7.0
+be763a7 | author 2021-07-05T10:04:38-04:00 | commit 2021-07-05T10:04:38-04:00 | Sync with OpenBSD
+7a5f8be | author 2021-06-27T14:14:40-04:00 | commit 2021-06-27T14:14:40-04:00 | Sync from OpenBSD
+b9b207c | author 2021-06-03T13:52:11-04:00 | commit 2021-06-03T13:52:11-04:00 | Use old conversion of clock_gettime if on Mac OS X prior to 10.12 Fix #61
+f0bab08 | author 2021-05-11T14:54:07-04:00 | commit 2021-05-11T14:54:07-04:00 | Remove unofficial Homebrew package
+d62c0bc | author 2021-04-30T20:26:14-04:00 | commit 2021-04-30T20:26:14-04:00 | Release oksh-6.9
+5ac6c48 | author 2021-04-30T19:22:54-04:00 | commit 2021-04-30T19:22:54-04:00 | Add a ${LIBS} variable to the end of the all: target link line. Requested by @firasuke in #45.
+25a57b1 | author 2021-04-16T17:45:10-04:00 | commit 2021-04-16T17:45:10-04:00 | Make --no-strip help line under 80 characters
+50ff670 | author 2021-04-16T17:37:47-04:00 | commit 2021-04-16T17:37:47-04:00 | Merge pull request #62 from sham1/make-strip-optional
+9f7e44b | author 2021-04-16T23:28:07+03:00 | commit 2021-04-16T23:28:07+03:00 | Make stripping of executables optional
+a4112dc | author 2021-04-13T20:19:17-04:00 | commit 2021-04-13T20:19:17-04:00 | Add SerenityOS to OS list
+0ec68ed | author 2021-03-14T09:32:30-04:00 | commit 2021-03-14T09:32:30-04:00 | Merge pull request #60 from alisonatwork/configure-timerclear
+596abbf | author 2021-03-14T07:49:48+00:00 | commit 2021-03-14T07:49:48+00:00 | add check for timerclear and implementation
+72c07a6 | author 2021-03-13T01:59:44-05:00 | commit 2021-03-13T01:59:44-05:00 | configure: Intentionally fail reallocarray check on Android. We learned that at least on Termux, there are situations where the headers and libc don't agree on the existance of reallocarray. The portable version we carry in the repo is straight out of OpenBSD, so it is fine to unconditionally use it on Android. Fix #53
+a41ee4b | author 2021-03-11T22:50:25-05:00 | commit 2021-03-11T22:50:25-05:00 | Pull in another OpenBSD commit originally reported by @netzbasis
+31c55ec | author 2021-03-11T09:06:12-05:00 | commit 2021-03-11T09:06:12-05:00 | Update README.md
+9732236 | author 2021-03-10T16:27:08-05:00 | commit 2021-03-10T16:27:08-05:00 | Chase two commits made earlier today. They fix an issue first reported here.
+27efeb2 | author 2021-03-06T11:38:20-05:00 | commit 2021-03-06T11:38:20-05:00 | Update to latest OpenBSD code.
+5686a43 | author 2021-03-04T22:09:59-05:00 | commit 2021-03-04T22:09:59-05:00 | Fix up FreeBSD CTRL handling in vi mode
+bedf4ef | author 2021-03-03T10:07:06-05:00 | commit 2021-03-03T10:07:06-05:00 | Code consistency
+dc2491e | author 2021-02-16T22:49:08-05:00 | commit 2021-02-16T22:49:08-05:00 | Fix a long-standing credit omission
+c8ae931 | author 2021-02-16T22:41:03-05:00 | commit 2021-02-16T22:41:03-05:00 | Merge pull request #58 from inet56/master
+b681853 | author 2021-02-13T22:05:31+06:00 | commit 2021-02-17T02:49:18+06:00 | configure: Use substring processing instead of cut(1)
+70e44f7 | author 2021-02-15T00:36:16-05:00 | commit 2021-02-15T00:36:16-05:00 | Add support for Nils Weller's C compiler (nwcc) On OpenBSD, nwcc needs special LDFLAGS. Detect and add.
+d479454 | author 2021-02-14T22:40:07-05:00 | commit 2021-02-14T22:40:07-05:00 | Add more compilers to check in configure. CompCert on OpenBSD requires extra flags. Detect and add.
+446bd95 | author 2021-01-06T16:25:13-05:00 | commit 2021-01-06T16:25:13-05:00 | Don't put -lcurses in the curses check. Breaks tcc.
+473fcda | author 2021-01-03T03:52:57-05:00 | commit 2021-01-03T03:52:57-05:00 | CompCert can build oksh on OpenBSD/amd64; add it to the list.
+db2df18 | author 2021-01-03T03:48:50-05:00 | commit 2021-01-03T03:48:50-05:00 | We weren't actually checking the case where you don't use -std=c99. We are now! Should be a no-op on all modern-ish clang and gcc.
+668c326 | author 2021-01-03T02:41:48-05:00 | commit 2021-01-03T02:41:48-05:00 | Add tcc to supported compilers list
+02afc28 | author 2021-01-03T02:11:04-05:00 | commit 2021-01-03T02:11:04-05:00 | Merge pull request #57 from dcand/master
+511ae76 | author 2021-01-03T09:46:12+06:00 | commit 2021-01-03T09:54:06+06:00 | configure: Produce an uninstall target
+44e3428 | author 2020-12-05T13:30:52-05:00 | commit 2020-12-05T13:30:52-05:00 | understands -> accepts
+b19cd40 | author 2020-12-04T16:38:51-05:00 | commit 2020-12-04T16:40:18-05:00 | Add another check for -std=gnu99 for very old GCC compilers.
+257266d | author 2020-11-19T17:59:56-05:00 | commit 2020-11-19T17:59:56-05:00 | Let's ship the default ksh.kshrc. Some people will certainly find it useful. While here, we do ship a default .profile -- rename it more clearly Fix #52
+4c046b0 | author 2020-11-19T16:00:25-05:00 | commit 2020-11-19T16:00:25-05:00 | penBSD --> OpenBSD
+374afac | author 2020-11-18T11:15:28-05:00 | commit 2020-11-18T11:15:28-05:00 | Upstream
+4061c7b | author 2020-11-18T11:14:38-05:00 | commit 2020-11-18T11:14:38-05:00 | Clarify patch process further.
+025c323 | author 2020-11-18T11:08:15-05:00 | commit 2020-11-18T11:08:15-05:00 | On second thought, we carry the original ksh.1 manual page. Let's choose the correct manual page depending on whether or not --enable-ksh was issued to configure.
+f5cb271 | author 2020-11-18T11:04:32-05:00 | commit 2020-11-18T11:04:32-05:00 | Update oksh manual page to the latest. Alerted by gotroyb127 in #55
+7656e9b | author 2020-11-18T10:58:27-05:00 | commit 2020-11-18T10:58:27-05:00 | Clarify patch process.
+a41ca8c | author 2020-11-01T10:49:27-05:00 | commit 2020-11-01T10:49:27-05:00 | Post-6.8, cclasses was made const. Let's chase that.
+aec8612 | author 2020-11-01T10:06:47-05:00 | commit 2020-11-01T10:09:28-05:00 | Linux has a getauxval(AT_SECURE) function, which is equivalent to OpenBSD's issetugid. Let's use it.
+d79764e | author 2020-11-01T09:30:08-05:00 | commit 2020-11-01T09:30:08-05:00 | It is easier to remove than to add. This allows Linux to compile OOTB with --no-thanks.
+35d7afb | author 2020-11-01T09:11:35-05:00 | commit 2020-11-01T09:11:35-05:00 | Merge pull request #50 from Head-on-a-Stick/debian-packages
+ad2f10c | author 2020-11-01T10:10:50+00:00 | commit 2020-11-01T10:10:50+00:00 | README.md: added link for Debian packages
+343cc6e | author 2020-10-31T20:48:51-04:00 | commit 2020-10-31T20:48:51-04:00 | This is oksh-6.8.1
+d54b0d1 | author 2020-10-31T20:40:56-04:00 | commit 2020-10-31T20:40:56-04:00 | Add an OKSH_VERSION default variable with the current oksh version.
+a8c51c0 | author 2020-10-31T20:31:09-04:00 | commit 2020-10-31T20:31:09-04:00 | Set up siglist manually if we're on Linux. Fix #48
+d4810a4 | author 2020-10-31T18:25:07-04:00 | commit 2020-10-31T18:25:07-04:00 | If the user didn't specify CFLAGS on the command line, check to see if the compiler can use -g -O2 as default flags (similar to GNU default flags) and use those if the compiler can.
+d401cd5 | author 2020-10-31T16:29:22-04:00 | commit 2020-10-31T16:29:22-04:00 | musl-libc doesn't have a CTRL define. Perhaps other systems don't either. Wrap the define to only trigger if you don't have it. Fix #49
+ecb75ab | author 2020-10-30T20:45:10-04:00 | commit 2020-10-30T20:45:10-04:00 | Allow this code to be commented out when not compiling with curses.
+fe33dbf | author 2020-10-30T20:42:25-04:00 | commit 2020-10-30T20:42:25-04:00 | This is oksh-6.8
+189dc1e | author 2020-09-23T13:19:03-04:00 | commit 2020-09-23T13:19:03-04:00 | Default to ST_MTIM when using --no-thanks
+f48e09f | author 2020-09-12T23:43:06-04:00 | commit 2020-09-12T23:43:06-04:00 | I was asked to release a new tarball because of the cross compiling support. So let's just make a new tarball, 6.7.1, that matches 6.8-beta as of today.
+721f97d | author 2020-07-30T17:17:27-04:00 | commit 2020-07-30T17:17:27-04:00 | Separate out compilation and linking in configure tests. This allows --enable-lto to work with clang/lld.
+60610d7 | author 2020-07-24T21:42:58-04:00 | commit 2020-07-24T21:42:58-04:00 | Update from OpenBSD --- revision 1.75 date: 2020/07/22 19:20:41;  author: millert;  state: Exp;  lines: +4 -1;  commitid: Tej2RU5tigjse4jC; Collapse consecutive stars to avoid exponential behavior. OK tb@ --- For more info see: https://marc.info/?l=openbsd-misc&m=159544517625473&w=2
+15d35ee | author 2020-07-23T10:30:02-04:00 | commit 2020-07-23T10:30:02-04:00 | --no-thanks isn't just for cross compiling
+6c54d46 | author 2020-07-23T10:21:23-04:00 | commit 2020-07-23T10:21:23-04:00 | For loop initial declarations is a better C99 check for older gcc versions.
+2d633ad | author 2020-07-23T10:12:44-04:00 | commit 2020-07-23T10:12:44-04:00 | If using --no-thanks and you didn't specify the environment variable CC, default to gcc. This probably won't work in terms of cross compilation, but should build a native oksh with all the compat compiled in (provided the system has a gcc executable, of course).
+842de51 | author 2020-07-22T16:43:47-04:00 | commit 2020-07-22T16:43:47-04:00 | Only add -std=gnu99 if using --no-thanks.
+62a13d3 | author 2020-07-22T16:37:20-04:00 | commit 2020-07-22T16:37:20-04:00 | Fix typo
+a7bc2bd | author 2020-07-22T16:35:01-04:00 | commit 2020-07-22T16:35:01-04:00 | Make cross compiling a real possibility, with instructions.
+203506e | author 2020-07-12T10:39:24-04:00 | commit 2020-07-12T10:39:24-04:00 | Update to latest OpenBSD code.
+53b138c | author 2020-07-12T10:30:21-04:00 | commit 2020-07-12T10:30:21-04:00 | Improve package-at-a-glace in README.md
+6d93631 | author 2020-07-09T14:02:07-04:00 | commit 2020-07-09T14:02:07-04:00 | Add --enable-lto for those who want link-time optimization.
+5bbd418 | author 2020-06-24T14:35:48-04:00 | commit 2020-06-24T14:35:48-04:00 | HP-UX support
+4578528 | author 2020-06-24T14:30:11-04:00 | commit 2020-06-24T14:30:11-04:00 | Add HP-UX to list of supported platforms
+315aa92 | author 2020-06-07T20:43:02-04:00 | commit 2020-06-07T20:43:02-04:00 | configure: improve clock_gettime diagnostic messages
+246e682 | author 2020-06-04T12:43:10-04:00 | commit 2020-06-04T12:43:10-04:00 | Older Linux has clock_gettime in librt; check for that. Fix #44
+13e3b14 | author 2020-05-08T20:57:07-04:00 | commit 2020-05-08T20:57:07-04:00 | Variables have $'s.
+62d0e1b | author 2020-05-08T20:46:34-04:00 | commit 2020-05-08T20:46:34-04:00 | Make BINDIR and MANDIR actually depend on PREFIX. Noticed from a comment from Glaucus Linux on om4, which also applies to oksh: https://github.com/glaucuslinux/glaucus/tree/master/cerata/om4
+d5dc133 | author 2020-05-08T13:45:41-04:00 | commit 2020-05-08T13:45:41-04:00 | Pull in latest upstream code, which is #43 from Michael Forney. https://marc.info/?l=openbsd-cvs&m=158894826204982&w=2 Fix #43
+512565f | author 2020-05-08T01:28:36-04:00 | commit 2020-05-08T01:28:36-04:00 | Solaris has a function named sig2str. Rename ours oksh_sig2str. Makes it clear that this is a portability function. Discovered building oksh-6.7 on Tribblix.
+ddc59b9 | author 2020-05-02T14:32:36-04:00 | commit 2020-05-02T14:32:57-04:00 | oksh-6.7
+55c521e | author 2020-05-02T00:27:00-04:00 | commit 2020-05-02T00:27:00-04:00 | Improve README.md
+ece2fc2 | author 2020-05-02T00:17:19-04:00 | commit 2020-05-02T00:17:19-04:00 | Apply upstream fix from late February
+8493fe8 | author 2020-05-02T00:15:39-04:00 | commit 2020-05-02T00:15:39-04:00 | Apply some style tweaks.
+009e70d | author 2020-05-01T11:58:20-04:00 | commit 2020-05-01T11:58:20-04:00 | Explicitly say "no" if you don't have __dead2.
+1484194 | author 2020-05-01T11:52:52-04:00 | commit 2020-05-01T11:52:52-04:00 | Add Haiku to list of supported platforms
+9afc5a7 | author 2020-05-01T15:47:37+00:00 | commit 2020-05-01T15:47:37+00:00 | Add Haiku support. Fixes #42
+caf98eb | author 2020-04-09T14:25:38-05:00 | commit 2020-04-09T14:25:38-05:00 | Merge pull request #40 from matijaskala/master
+e3fb770 | author 2020-03-28T17:18:48-04:00 | commit 2020-03-28T17:18:48-04:00 | Add fallback LLONG_MAX and LLONG_MIN defines to strtonum.c
+70d25d9 | author 2020-03-26T23:35:08+01:00 | commit 2020-03-26T23:59:23+01:00 | Do not assume signal numbers
+c74e56d | author 2020-03-17T18:19:50-04:00 | commit 2020-03-17T18:19:50-04:00 | Add Unixware 7 to the supported list
+542fec9 | author 2020-02-08T11:07:18-05:00 | commit 2020-02-08T11:08:26-05:00 | Remove the rescue script; doesn't work any more.
+fa16ee9 | author 2020-02-05T08:00:31-05:00 | commit 2020-02-05T08:00:31-05:00 | If you don't have __attribute__((noreturn)) support, assume you don't have any __attribute__ support.
+24e859a | author 2020-02-05T07:55:28-05:00 | commit 2020-02-05T07:55:28-05:00 | If a system doesn't have a __dead or __dead2 macro, check explicitly for __attribute__((noreturn)) support from the compiler. Remove the __dead macro entirely if the compiler doesn't have attribute support.
+44a70a0 | author 2020-01-07T12:55:13-05:00 | commit 2020-01-07T12:55:13-05:00 | Add SlackBuilds link to README.md
+63c19f1 | author 2019-12-31T12:22:07-05:00 | commit 2019-12-31T12:22:07-05:00 | Tighten configure a little
+cd9bb4a | author 2019-12-31T12:19:13-05:00 | commit 2019-12-31T12:19:13-05:00 | Merge pull request #38 from orbea/bindir
+e19363e | author 2019-12-31T12:04:01-05:00 | commit 2019-12-31T12:04:01-05:00 | Add WSL and WSL2 to supported platforms
+b93b524 | author 2019-12-31T08:29:24-08:00 | commit 2019-12-31T08:29:24-08:00 | configure: Implement --bindir.
+6f58755 | author 2019-12-31T11:01:21-05:00 | commit 2019-12-31T11:01:21-05:00 | Add midipix to the list of supported systems.
+a0342ac | author 2019-12-31T11:00:09-05:00 | commit 2019-12-31T11:00:09-05:00 | Merge pull request #37 from Redfoxymoon/master
+a6906cf | author 2019-12-31T16:42:30+01:00 | commit 2019-12-31T16:42:30+01:00 | portable.h: midipix port
+aa96f22 | author 2019-12-16T19:40:44-05:00 | commit 2019-12-16T19:40:44-05:00 | Manual page updates. While here, I noticed AUR has a package.
+4642124 | author 2019-11-01T23:26:02-04:00 | commit 2019-11-01T23:26:02-04:00 | Update to latest ksh code; fixes a hard failure with history.
+9a200fc | author 2019-10-24T10:08:45-04:00 | commit 2019-10-24T10:08:45-04:00 | Remove clear line from example .profile
+ff5ca9c | author 2019-10-21T08:59:36-04:00 | commit 2019-10-21T08:59:36-04:00 | Release oksh-6.6
+9d992e0 | author 2019-08-25T13:56:53-04:00 | commit 2019-08-25T13:56:53-04:00 | oksh was promoted from pkgsrc-wip to pkgsrc
+c57eb16 | author 2019-07-24T11:50:08-04:00 | commit 2019-07-24T11:50:08-04:00 | CVSROOT:	/cvs Module name:	src Changes by:	bcallah@cvs.openbsd.org	2019/07/24 08:33:16
+9f2d3c8 | author 2019-07-24T08:39:13-04:00 | commit 2019-07-24T08:39:13-04:00 | Merge pull request #35 from coypoop/timespec-macro
+9f7888f | author 2019-07-24T14:16:31+03:00 | commit 2019-07-24T14:16:31+03:00 | Protect timespec* macros with ifndef rather than !OpenBSD.
+6924710 | author 2019-07-23T19:39:42-04:00 | commit 2019-07-23T19:39:42-04:00 | Pull in all ksh changes up to CVSROOT:	/cvs Module name:	src Changes by:	deraadt@cvs.openbsd.org	2019/06/28 07:35:05
+b8decd6 | author 2019-06-20T06:41:34-04:00 | commit 2019-06-20T06:41:34-04:00 | CVSROOT:	/cvs Module name:	src Changes by:	millert@cvs.openbsd.org	2019/06/19 12:18:22
+5a8f1c5 | author 2019-06-09T17:02:42-04:00 | commit 2019-06-09T17:02:42-04:00 | Merge pull request #34 from sirn/macports-brew
+54d64a9 | author 2019-06-09T22:16:36+07:00 | commit 2019-06-09T22:16:36+07:00 | Mention MacPorts and Homebrew in README
+51fa4b3 | author 2019-06-01T18:37:39-04:00 | commit 2019-06-01T18:37:39-04:00 | Merge pull request #33 from roryrjb/master
+63dc77d | author 2019-06-01T08:36:33+01:00 | commit 2019-06-01T08:36:33+01:00 | Add Ubuntu PPA package system to README.md
+598388b | author 2019-04-10T23:30:59-04:00 | commit 2019-04-10T23:30:59-04:00 | Add another C compiler that can build oksh.
+0c94b1b | author 2019-04-10T19:55:43-04:00 | commit 2019-04-10T19:55:43-04:00 | Release oksh-6.5 From now on, we will make releases with the same version number as the corresponding OpenBSD release.
+9c179f6 | author 2019-04-07T17:44:10-04:00 | commit 2019-04-07T17:44:10-04:00 | Update oksh.1 Closes #32
+1bcebb5 | author 2019-04-06T10:14:20-04:00 | commit 2019-04-06T10:14:20-04:00 | Update to what will likely be ksh in OpenBSD 6.5.
+9b0270b | author 2019-02-13T15:52:46-05:00 | commit 2019-02-13T15:52:46-05:00 | Merge pull request #29 from mazocomp/patch-1
+dce70ca | author 2019-02-13T22:42:06+02:00 | commit 2019-02-13T22:42:06+02:00 | Add Ravenports package system to README.md
+a362603 | author 2019-01-09T22:10:03-05:00 | commit 2019-01-09T22:10:03-05:00 | Travis-CI is removing osx_image: xcode6.4 soon. Let's just use the default macOS image, and guarantee support for all version of Mac OS X. We already do that, and in reality oksh should always compile on all versions of BSD-based Mac OS.
+24c88e6 | author 2019-01-09T22:04:31-05:00 | commit 2019-01-09T22:04:31-05:00 | Update to OpenBSD ksh code from 2019-01-09.
+93e6a9c | author 2018-10-09T15:34:26-04:00 | commit 2018-10-09T15:34:26-04:00 | Small commit to tag for release. This matches OpenBSD 6.4.
+0f8a3f5 | author 2018-09-30T17:24:49-04:00 | commit 2018-09-30T17:24:49-04:00 | From upstream: export PWD and OLDPWD
+4f5769c | author 2018-09-29T22:00:16-04:00 | commit 2018-09-29T22:00:16-04:00 | Update README.md
+55f5441 | author 2018-09-29T21:58:41-04:00 | commit 2018-09-29T21:58:41-04:00 | Merge pull request #28 from tssva/solaris
+8a4d0ec | author 2018-09-29T15:46:42-04:00 | commit 2018-09-29T15:46:42-04:00 | Merge pull request #27 from tssva/master
+0848bc4 | author 2018-09-28T23:17:26-04:00 | commit 2018-09-28T23:17:26-04:00 | Add includes and defines to portable.h for Solaris
+b2bab82 | author 2018-09-28T15:28:05-04:00 | commit 2018-09-28T23:13:56-04:00 | Avoid conflict on systems which have gmatch in libgen, ie Solaris
+3fb210f | author 2018-09-28T23:02:54-04:00 | commit 2018-09-28T23:02:54-04:00 | Correct #elif statements in emacs.c and var.c to use defined operator
+543b0e8 | author 2018-09-23T14:46:24-04:00 | commit 2018-09-23T14:46:24-04:00 | Add asprintf to rescue script.
+b4df6ae | author 2018-09-23T14:37:02-04:00 | commit 2018-09-23T14:37:02-04:00 | Add -DNO_CURSES where appropriate in rescue script.
+cb2378a | author 2018-09-23T14:34:56-04:00 | commit 2018-09-23T14:34:56-04:00 | Add note about ncurses in README.md
+bbbcad2 | author 2018-09-23T14:31:27-04:00 | commit 2018-09-23T14:31:27-04:00 | We're approaching OpenBSD 6.4 now; this is close to what will be released. Note now that oksh will use ncurses if it finds it during the configure stage. If you don't want ncurses support (used for screen clearing), pass the --disable-curses flag to configure.
+af6237e | author 2018-09-23T13:53:28-04:00 | commit 2018-09-23T13:53:28-04:00 | Add HardenedBSD and SoloBSD to the list of supported operating systems.
+43636a3 | author 2018-09-17T18:38:19-04:00 | commit 2018-09-17T18:38:19-04:00 | Merge pull request #26 from NattyNarwhal/fix-pase
+65ae933 | author 2018-09-17T23:33:29+00:00 | commit 2018-09-17T23:33:29+00:00 | update readme for i
+75e0f73 | author 2018-09-17T18:27:59-04:00 | commit 2018-09-17T18:27:59-04:00 | Merge pull request #25 from NattyNarwhal/fix-pase
+902b540 | author 2018-09-17T13:09:01+00:00 | commit 2018-09-17T13:09:01+00:00 | fix PASE build
+3fa6169 | author 2018-07-29T01:55:39-04:00 | commit 2018-07-29T01:55:39-04:00 | Update configure script to handle lacc.
+60381c9 | author 2018-07-29T01:12:00-04:00 | commit 2018-07-29T01:12:00-04:00 | Merge pull request #24 from tssva/portability
+9cb0fe3 | author 2018-07-28T14:42:43-04:00 | commit 2018-07-28T15:22:30-04:00 | Have all OS's always use portability queue routines.
+fc2a64c | author 2018-07-25T21:43:01-04:00 | commit 2018-07-25T21:43:01-04:00 | Let's always have macOS use the portability queue routines. This was tested on Mac OS X 10.4 (PowerPC).
+1f76802 | author 2018-06-08T19:54:24-04:00 | commit 2018-06-08T19:54:24-04:00 | Merge pull request #23 from larryhynes/patch-3
+792f70d | author 2018-06-08T23:13:16+01:00 | commit 2018-06-08T23:13:16+01:00 | configure: prefix 'echo' in Makefile with @
+18047b7 | author 2018-06-06T12:51:40-04:00 | commit 2018-06-06T12:51:40-04:00 | Update README.md
+38f511c | author 2018-06-06T12:49:09-04:00 | commit 2018-06-06T12:49:09-04:00 | Merge pull request #20 from larryhynes/patch-1
+60ed7a3 | author 2018-06-06T12:49:00-04:00 | commit 2018-06-06T12:49:00-04:00 | Merge pull request #21 from larryhynes/patch-2
+cf4902e | author 2018-06-06T09:18:40+01:00 | commit 2018-06-06T09:18:40+01:00 | asprintf.c - stray whitespace
+f976c29 | author 2018-06-06T09:17:00+01:00 | commit 2018-06-06T09:17:00+01:00 | portable.h - stray whitespace
+d72108a | author 2018-06-05T20:51:28-04:00 | commit 2018-06-05T20:51:28-04:00 | Update README.md
+fef22d8 | author 2018-06-05T20:46:51-04:00 | commit 2018-06-05T20:46:51-04:00 | Merge pull request #18 from tssva/portability
+ff08712 | author 2018-06-04T04:06:07-04:00 | commit 2018-06-04T19:30:59-04:00 | Add support for AIX
+8324673 | author 2018-06-04T14:25:37-04:00 | commit 2018-06-04T14:25:37-04:00 | Check for st_mtim and st_mtimespec. Fallback to st_mtime.
+5dd5c00 | author 2018-06-04T03:49:00-04:00 | commit 2018-06-04T09:03:32-04:00 | If F_DUPFD_CLOEXEC missing use F_DUPFD and set FD_CLOEXEC
+bc20e26 | author 2018-06-04T03:36:21-04:00 | commit 2018-06-04T03:36:21-04:00 | Add check for sig_t and add implementation
+d595cab | author 2018-06-04T03:22:01-04:00 | commit 2018-06-04T03:22:01-04:00 | Add check for timeradd/timersub and implementations
+abb8d4d | author 2018-06-03T08:54:12-04:00 | commit 2018-06-04T03:20:47-04:00 | Add check for asprintf and portable implementation
+37c70ab | author 2018-06-03T15:33:45-04:00 | commit 2018-06-03T15:33:45-04:00 | Merge pull request #17 from tssva/master
+386a9d1 | author 2018-06-03T08:41:17-04:00 | commit 2018-06-03T08:41:17-04:00 | Add pconfig.h to .gitignore
+4d2eb6d | author 2018-06-01T15:11:23-04:00 | commit 2018-06-01T15:11:23-04:00 | Small tweak to manual page.
+be846ca | author 2018-05-19T22:34:52-04:00 | commit 2018-05-19T22:34:52-04:00 | type is now a shell built-in instead of an alias
+99e9078 | author 2018-05-02T22:02:38-04:00 | commit 2018-05-02T22:04:42-04:00 | Update to latest OpenBSD code.
+768bf7d | author 2018-04-21T16:53:40-04:00 | commit 2018-04-21T16:53:40-04:00 | Update to latest ksh(1) code. This changes all use of long to uint64_t, making oksh now 64-bit on 32-bit platforms. While here, fix up some Cygwin compile warnings.
+bb1108a | author 2018-04-01T21:58:01-04:00 | commit 2018-04-01T21:58:23-04:00 | Fix cygwin build
+2a04e92 | author 2018-04-01T21:55:11-04:00 | commit 2018-04-01T21:55:11-04:00 | This is the OpenBSD 6.3 ksh.
+01fa54f | author 2018-02-06T23:25:46-05:00 | commit 2018-02-06T23:25:46-05:00 | Merge pull request #15 from dressupgeekout/destdir_support
+f65ba33 | author 2018-02-06T20:17:22-08:00 | commit 2018-02-06T20:17:22-08:00 | Add proper DESTDIR support for staged installst.
+06c39c6 | author 2018-01-27T00:03:14-05:00 | commit 2018-01-27T00:03:14-05:00 | Fix Android (Termux) build
+84788d1 | author 2018-01-26T23:51:47-05:00 | commit 2018-01-26T23:52:36-05:00 | Add a supported compilers list to README.md
+a7b8cae | author 2018-01-26T21:42:29-05:00 | commit 2018-01-26T21:42:29-05:00 | Keep configure lines to 80 columns.
+31dee66 | author 2018-01-26T11:22:21-05:00 | commit 2018-01-26T11:22:21-05:00 | Fix cygwin build
+7ccd41f | author 2018-01-20T11:18:07-05:00 | commit 2018-01-20T11:18:07-05:00 | Update to latest code & new tarball.
+952f2c0 | author 2018-01-20T00:54:06-05:00 | commit 2018-01-20T00:54:06-05:00 | Add --enable-static, --enable-ksh, and --enable-sh configure options. Each has a corresponding --disable flag.
+62f501f | author 2018-01-16T23:16:58-05:00 | commit 2018-01-16T23:16:58-05:00 | Last commit added a function declared __dead which is a synonym for __attribute__((__no_return__)). Check for it in configure as well as the FreeBSD synonym __dead2. Fall back to __attribute__((__no_return__)) if you don't have either.
+34dc34c | author 2018-01-16T23:01:05-05:00 | commit 2018-01-16T23:01:05-05:00 | Update to latest upstream code.
+94493b3 | author 2018-01-15T21:25:36-05:00 | commit 2018-01-15T21:31:03-05:00 | Update to latest code. Add Makefile and README to .gitignore
+e30f4d7 | author 2018-01-14T00:01:51-05:00 | commit 2018-01-14T00:01:51-05:00 | Build oksh with musl-libc (checked with Alpine Linux).
+6642191 | author 2018-01-13T18:05:16-05:00 | commit 2018-01-13T18:05:16-05:00 | Add confstr.c to rescue.sh
+6ad610f | author 2018-01-12T23:33:13-05:00 | commit 2018-01-12T23:33:13-05:00 | Unbreak Linux... will have to think of a workaround if/when the time comes.
+f6a92e0 | author 2018-01-12T23:27:51-05:00 | commit 2018-01-12T23:27:51-05:00 | NetBSD defines MAXLOGNAME different from all other BSDs.
+b76e327 | author 2018-01-12T23:11:25-05:00 | commit 2018-01-12T23:11:25-05:00 | Update README.md
+464f18e | author 2018-01-12T22:45:57-05:00 | commit 2018-01-12T22:49:40-05:00 | Add check for confstr() and minimal portable implementation of it. This fixes the build on Android termux, at least.
+061993b | author 2018-01-12T03:09:11-05:00 | commit 2018-01-12T03:09:11-05:00 | Check for pledge in configure. Lets oksh build on old versions of OpenBSD.
+4ff2091 | author 2018-01-11T23:16:14-05:00 | commit 2018-01-11T23:16:14-05:00 | Partially revert FreeBSD fix.
+749b46f | author 2018-01-11T23:03:10-05:00 | commit 2018-01-11T23:10:48-05:00 | Fix configure for FreeBSD ports.
+7da390b | author 2018-01-11T22:00:17-05:00 | commit 2018-01-11T22:01:12-05:00 | Sync with OpenBSD. Add configure check for -w flag; use it if your compiler has it.
+663ad4a | author 2018-01-08T15:47:03-05:00 | commit 2018-01-08T15:47:03-05:00 | reallocarray check needs to check for reallocarray, not strtonum.
+366df88 | author 2018-01-07T19:30:51-05:00 | commit 2018-01-07T19:32:15-05:00 | Linux needs to include sys/types.h and grp.h
+b9fce76 | author 2018-01-07T19:24:30-05:00 | commit 2018-01-07T19:24:30-05:00 | It's vis.c that needs to include portable.h, not reallocarray.c
+b4d91cd | author 2018-01-07T19:18:53-05:00 | commit 2018-01-07T19:18:53-05:00 | reallocarray.c needs to include portable.h
+84d9719 | author 2018-01-07T19:13:27-05:00 | commit 2018-01-07T19:13:27-05:00 | Fix includes in history.c
+0ba5429 | author 2018-01-07T19:10:43-05:00 | commit 2018-01-07T19:10:43-05:00 | Allow portable files to be built.
+86e34b9 | author 2018-01-07T18:55:41-05:00 | commit 2018-01-07T18:55:41-05:00 | Fix configure script.
+190750d | author 2018-01-07T18:45:40-05:00 | commit 2018-01-07T18:45:40-05:00 | Fix Travis-CI build
+53a5705 | author 2018-01-07T18:38:45-05:00 | commit 2018-01-07T18:40:53-05:00 | Convert GNU make to a configure script and POSIX make. While here, update to the latest ksh code.
+5b00926 | author 2018-01-02T21:36:45-05:00 | commit 2018-01-02T21:36:45-05:00 | Update to latest code.
+f72d80e | author 2017-12-27T15:38:11-05:00 | commit 2017-12-27T15:38:11-05:00 | Update to newest ksh code. NOTE this changes the default PS1 to your machine's short hostname.
+9f7e906 | author 2017-11-09T23:18:01-05:00 | commit 2017-11-09T23:18:01-05:00 | New tarball after the Mac OS X man page path change.
+7bdde00 | author 2017-11-09T11:39:11-05:00 | commit 2017-11-09T11:39:11-05:00 | Merge pull request #14 from jaywilliams/macos-manpage
+8295e32 | author 2017-11-09T09:46:52-06:00 | commit 2017-11-09T09:46:52-06:00 | Adjust man doc path for Darwin
+9017c6a | author 2017-11-08T23:33:03-05:00 | commit 2017-11-08T23:33:03-05:00 | Add a rescue script that can be used to build oksh without make or even a truly working shell.
+592ed6b | author 2017-11-07T11:54:37-05:00 | commit 2017-11-07T11:54:37-05:00 | Fix includes
+05fda47 | author 2017-11-07T10:41:57-05:00 | commit 2017-11-07T10:41:57-05:00 | FreeBSD and DragonFly also need stravis().
+528c677 | author 2017-10-30T20:20:36-04:00 | commit 2017-10-30T20:20:36-04:00 | Allow build on OpenBSD. Make compiling easier for everyone. Add a .gitignore so I don't inadvertently commit a binary.
+00aa354 | author 2017-10-27T13:35:59-04:00 | commit 2017-10-27T13:35:59-04:00 | New tarball.
+25ac532 | author 2017-10-27T13:35:11-04:00 | commit 2017-10-27T13:35:11-04:00 | Update to latest code.
+d9a0ffe | author 2017-09-24T11:28:12-04:00 | commit 2017-09-24T11:28:12-04:00 | Crank version number, new tarball.
+d58fb08 | author 2017-09-24T11:25:44-04:00 | commit 2017-09-24T11:25:44-04:00 | Mac OS X needs stravis().
+baafdd7 | author 2017-09-24T11:14:56-04:00 | commit 2017-09-24T11:14:56-04:00 | Add some struct stat compat for Mac OS X.
+bc38a7f | author 2017-09-24T11:10:18-04:00 | commit 2017-09-24T11:10:18-04:00 | Second blind attempt to fix Mac OS X.
+674e04c | author 2017-09-24T11:07:25-04:00 | commit 2017-09-24T11:07:25-04:00 | Maybe fix Mac OS X (blind). Add Travis-CI.
+9727c7e | author 2017-09-17T18:00:15-04:00 | commit 2017-09-17T18:00:15-04:00 | Make this build on Linux proper. Silence some warnings.
+9310d68 | author 2017-09-17T17:41:19-04:00 | commit 2017-09-17T17:41:19-04:00 | Fix UPDATE routine.
+d0301f9 | author 2017-09-17T17:38:34-04:00 | commit 2017-09-17T17:38:34-04:00 | Add timespeccmp and timespecsub to all the portable includes.
+4a538b3 | author 2017-09-17T17:23:17-04:00 | commit 2017-09-17T17:23:17-04:00 | Remove accidentally added file.
+e3fc9d2 | author 2017-09-17T17:13:35-04:00 | commit 2017-09-17T17:13:35-04:00 | Update to latest OpenBSD ksh code. Add Cygwin support.
+abe2dfd | author 2017-05-15T11:49:10-04:00 | commit 2017-05-15T11:49:10-04:00 | Merge pull request #6 from akacase/master
+afb27d6 | author 2017-05-10T00:18:05-04:00 | commit 2017-05-10T00:18:05-04:00 | cleanup errors for clang.
+7b72283 | author 2017-05-07T17:39:42-04:00 | commit 2017-05-07T17:39:42-04:00 | fix clang error about format string.
+fd2fe45 | author 2017-02-22T09:35:56-05:00 | commit 2017-02-22T09:35:56-05:00 | Merge pull request #4 from akacase/master
+f086b16 | author 2017-02-20T23:07:13-05:00 | commit 2017-02-20T23:07:13-05:00 | fix linux with queue.h
+a2123b3 | author 2016-01-28T04:15:02-05:00 | commit 2016-01-28T04:15:02-05:00 | New tarball for Mac OS X homebrew people.
+4b6bfbd | author 2016-01-28T19:56:29-05:00 | commit 2016-01-28T19:56:29-05:00 | Merge pull request #3 from geoff-codes/darwin
+6fa683f | author 2016-01-18T10:30:20-08:00 | commit 2016-01-21T00:33:32-08:00 | Add Darwin/Mac OS X support.
+eb2e067 | author 2015-06-13T14:20:54-04:00 | commit 2015-06-13T14:20:54-04:00 | FreeBSD/DragonFly BSD has an array one char larger than OpenBSD. Fix that.
+f2c5d66 | author 2015-06-08T12:08:13-04:00 | commit 2015-06-08T12:08:13-04:00 | Update to latest OpenBSD ksh code. Redo portability work in the style of how I did mg-portable, which will be easier to maintain in the long run.
+97bf44c | author 2015-05-06T22:39:37-04:00 | commit 2015-05-06T22:39:37-04:00 | Merge pull request #1 from 0xMF/master
+101f09f | author 2015-05-06T15:26:03-04:00 | commit 2015-05-06T15:26:03-04:00 | make install on Ubuntu and FreeBSD
+934a677 | author 2015-04-11T10:48:17-04:00 | commit 2015-04-11T10:48:17-04:00 | Tidy README.md
+f9f031a | author 2015-04-11T14:28:02-04:00 | commit 2015-04-11T14:28:02-04:00 | Add Linux support. Release this as oksh-4.
+5d115e1 | author 2015-04-09T23:01:45-04:00 | commit 2015-04-09T23:01:45-04:00 | Clearer README.md
+a3e8db3 | author 2015-04-09T22:54:37-04:00 | commit 2015-04-09T22:54:37-04:00 | Add an example .profile
+444f2af | author 2015-04-09T19:30:13-04:00 | commit 2015-04-09T19:39:40-04:00 | NetBSD does not have setresgid and setresuid so provide compatability calls in misc.c Now that oksh supports NetBSD, release version oksh-3.
+eea25b6 | author 2015-04-07T17:52:40-04:00 | commit 2015-04-07T17:52:40-04:00 | Add tarball location.
+701fce4 | author 2015-04-07T17:47:34-04:00 | commit 2015-04-07T17:47:34-04:00 | Update man pages.
+507638d | author 2015-04-07T17:41:15-04:00 | commit 2015-04-07T17:41:15-04:00 | Update oksh to latest OpenBSD code.
+a2c12c5 | author 2015-01-09T16:32:50-05:00 | commit 2015-01-09T16:32:50-05:00 | Fix srand cpp block
+514407b | author 2015-01-07T23:42:34-05:00 | commit 2015-01-07T23:42:34-05:00 | Make universal Makefile. Install as oksh instead of ksh to avoid naming conflicts. Update manpage to reflect name change.
+4120f98 | author 2015-01-05T19:17:21-05:00 | commit 2015-01-05T19:17:21-05:00 | Import oksh

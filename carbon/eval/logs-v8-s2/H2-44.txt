@@ -1,0 +1,300 @@
+8e0218bd | author 2026-11-13T14:19:01+00:00 | commit 2026-12-15T20:23:22+04:00 | QUIC: shared client connection id on NAT rebinding
+b5f5ad0d | author 2026-12-10T22:43:45+04:00 | commit 2026-12-15T17:19:34+04:00 | QUIC: ignored loss of path challenges in congestion control
+5bf4e6c2 | author 2026-12-14T13:40:04+00:00 | commit 2026-12-14T18:00:19+04:00 | QUIC: removed unreachable check in transport parameters parsing
+0dc51b3e | author 2026-12-01T19:11:00+08:00 | commit 2026-12-14T18:00:19+04:00 | QUIC: rejected integer transport parameters with trailing bytes
+40058636 | author 2026-10-27T14:09:05+00:00 | commit 2026-12-14T12:24:26+05:30 | Log: fixed path length in root test with disable_symlinks
+8da8aff9 | author 2026-10-21T13:27:58+04:00 | commit 2026-12-10T22:18:08+04:00 | QUIC: fix packet acknowledgement
+2fb164f2 | author 2026-10-23T10:00:03+05:30 | commit 2026-12-10T19:17:21+04:00 | GeoIP: added the $geoip_asn variable
+e0daee8e | author 2026-12-10T19:14:39+04:00 | commit 2026-12-10T19:15:50+04:00 | Version bump
+e9b917e3 | author 2026-11-30T19:38:13+04:00 | commit 2026-12-02T21:52:24+04:00 | nginx-1.31.11-RELEASE
+2ca0dc15 | author 2026-11-23T09:41:36+05:30 | commit 2026-12-02T21:39:07+04:00 | Mp4: fixed heap buffer overflow on truncated atom headers
+c8cc6dbf | author 2026-11-27T16:36:57+04:00 | commit 2026-12-02T21:38:40+04:00 | QUIC: disabled connection reuse while in SSL handshake
+6e3fa7d0 | author 2026-11-20T17:21:12+04:00 | commit 2026-12-02T21:38:15+04:00 | Fixed copying names with null characters
+f6f56c26 | author 2026-11-20T17:28:25+00:00 | commit 2026-12-02T21:37:50+04:00 | Variables: avoid relinking when looking up unknown headers
+ab3bce2c | author 2026-11-20T16:40:56+00:00 | commit 2026-12-02T21:37:50+04:00 | Variables: factored out matching of unknown headers
+f0ea02a0 | author 2026-11-25T18:38:14+04:00 | commit 2026-12-02T21:37:50+04:00 | Variables: fixed NGX_SUPPRESS_WARN misuse
+3a78ba90 | author 2026-11-13T19:58:37+04:00 | commit 2026-12-02T21:37:24+04:00 | SSL: fixed handling of event handlers overwritten by the application
+0cc54fb8 | author 2026-11-13T17:54:55+04:00 | commit 2026-12-02T21:36:55+04:00 | Avoid discarding body in subrequests
+e76b6746 | author 2026-10-20T13:02:35-07:00 | commit 2026-11-27T19:22:14+04:00 | QUIC: avoid updating connection address for a backup path
+c9486339 | author 2026-08-10T18:07:24-07:00 | commit 2026-11-27T18:45:35+04:00 | QUIC: avoided using a path retired during packet handling.
+ffb1810f | author 2026-11-06T13:42:48-08:00 | commit 2026-11-27T18:30:38+04:00 | QUIC: shared a zero-length client connection id between paths
+fa2a49a4 | author 2026-11-06T13:42:48-08:00 | commit 2026-11-27T18:30:38+04:00 | QUIC: rejected NEW_CONNECTION_ID from a client with zero-length ids
+dcc3bb25 | author 2026-10-20T15:31:16-07:00 | commit 2026-11-27T18:19:10+04:00 | Mail: fixed worker_shutdown_timeout during Auth-Wait
+0e0c6edd | author 2026-11-26T14:05:31+00:00 | commit 2026-11-26T20:43:25+04:00 | SSL: workaround for SSL_get_negotiated_group() with no session
+6d81cb7c | author 2026-11-11T21:29:47+05:30 | commit 2026-11-25T22:50:43+04:00 | QUIC: preserved handshake error with OpenSSL QUIC API
+75f57249 | author 2026-11-11T21:29:47+05:30 | commit 2026-11-25T22:50:43+04:00 | QUIC: fixed parsing of transport parameter IDs
+46ee78a0 | author 2026-11-12T23:30:20+04:00 | commit 2026-11-25T21:36:52+04:00 | HTTP/2: fixed handling of INITIAL_WINDOW_SIZE with exceeding delta
+9788bab5 | author 2026-08-21T15:28:46-05:00 | commit 2026-11-25T14:24:27+00:00 | Resolver: avoid signed overflow assembling values from DNS responses
+d59c45e9 | author 2026-10-12T12:56:37-06:00 | commit 2026-11-25T17:36:06+04:00 | Fixed testing unset path bytes for an empty variable root
+69b110d5 | author 2026-10-12T12:56:37-06:00 | commit 2026-11-25T17:36:06+04:00 | Core: fixed reading past an empty string in ngx_test_full_name()
+a364c836 | author 2026-11-10T10:52:32-08:00 | commit 2026-11-25T17:31:32+04:00 | Validated buffer sizes in send chain callbacks
+2402d2f9 | author 2026-10-06T11:26:23+00:00 | commit 2026-11-24T20:13:33+04:00 | Resolver: limited name length in DNS responses
+cae53f32 | author 2026-10-06T15:08:37+00:00 | commit 2026-11-24T20:13:33+04:00 | Resolver: limited name length in DNS queries
+5856b2b3 | author 2026-10-08T11:14:39+00:00 | commit 2026-11-24T20:13:33+04:00 | Resolver: check for empty names before allocating a query
+8a3c777f | author 2026-11-24T17:59:58+04:00 | commit 2026-11-24T18:03:43+04:00 | Version bump
+6c42faed | author 2026-11-19T20:20:02+04:00 | commit 2026-11-19T20:56:13+04:00 | nginx-1.31.10-RELEASE
+a12a232e | author 2026-11-17T23:44:39+04:00 | commit 2026-11-19T20:56:13+04:00 | Core: avoid repeating send_chain() when it sent nothing
+2c846282 | author 2026-11-17T23:02:36+04:00 | commit 2026-11-19T20:56:13+04:00 | Avoid repeating send_chain() when it sent nothing
+2e8440bc | author 2026-11-18T20:37:50+04:00 | commit 2026-11-18T20:40:13+04:00 | Version bump
+c2c44702 | author 2026-11-06T20:55:25+04:00 | commit 2026-11-11T21:48:23+04:00 | nginx-1.31.9-RELEASE
+d1ffe6fa | author 2026-11-05T18:50:48+04:00 | commit 2026-11-11T16:18:05+04:00 | Try files: fix uri formating in case of script underwrite
+c4892abc | author 2026-10-29T20:39:27+04:00 | commit 2026-11-11T16:17:45+04:00 | Core: fixed segfault in PROXY protocol v2 with dynamic certificates
+b5252dae | author 2026-11-01T16:46:22+04:00 | commit 2026-11-11T16:17:24+04:00 | QUIC: avoid main connection reuse after creating a stream
+1d1d861a | author 2026-11-04T09:54:11-08:00 | commit 2026-11-11T16:17:01+04:00 | Mail: blocked client writes while resolving SMTP client
+013ce187 | author 2026-11-04T09:54:11-08:00 | commit 2026-11-11T16:17:01+04:00 | Mail: blocked client writes while connecting to upstream
+a22ab710 | author 2026-11-04T09:54:11-08:00 | commit 2026-11-11T16:17:01+04:00 | Mail: blocked client writes while waiting for auth_http response
+754fe68c | author 2026-11-04T09:54:11-08:00 | commit 2026-11-11T16:17:01+04:00 | Mail: fixed use-after-free on client reset during auth_http request
+e505109a | author 2026-06-20T05:04:41+03:00 | commit 2026-11-11T16:17:01+04:00 | Mail: updated ngx_mail_send() to set handlers on s->quit.
+e27f5fa8 | author 2026-10-29T21:37:05+04:00 | commit 2026-11-11T16:16:37+04:00 | HTTP/2: account for queued frames when validating WINDOW_UPDATE
+e39708ed | author 2026-10-28T21:51:48+04:00 | commit 2026-11-11T16:15:47+04:00 | Resolver: fix non-current resolve finalization from resolve handler
+8492a8b8 | author 2026-11-06T20:02:09+04:00 | commit 2026-11-11T16:15:47+04:00 | Resolver: report error on CNAME restart failure
+c51ffa2d | author 2026-10-27T15:02:12+04:00 | commit 2026-11-11T16:15:24+04:00 | HTTP/3: explicit handling of NGX_AGAIN
+2b129b93 | author 2024-03-30T05:06:59+03:00 | commit 2026-11-11T16:15:24+04:00 | Request body: explicit handling of NGX_AGAIN.
+6f9fceed | author 2026-10-14T10:48:06-07:00 | commit 2026-11-11T16:14:46+04:00 | Stream: client SSL certificates were not checked with SNI
+d9fd14eb | author 2026-09-29T09:19:30-07:00 | commit 2026-11-11T16:14:17+04:00 | Stream ssl_preread: forbid duplicate SNI and ALPN
+30b8bf67 | author 2026-09-21T09:57:19-07:00 | commit 2026-11-11T16:14:17+04:00 | Stream ssl_preread: forbid trailing data in extensions
+2df48a50 | author 2026-09-17T16:10:11+04:00 | commit 2026-11-11T16:13:49+04:00 | HTTP/2: reset reusable connection status on stream creation
+2a3a19c6 | author 2026-11-09T17:10:27+04:00 | commit 2026-11-09T17:29:49+04:00 | Updated zlib used for win32 builds
+d17f1d24 | author 2026-11-06T15:47:47+04:00 | commit 2026-11-06T21:04:11+04:00 | Map: fixed regex pattern lifetime
+62f94cf6 | author 2026-07-18T19:45:55+03:00 | commit 2026-11-05T19:50:02+04:00 | Index: fixed handling of non-cacheable variables.
+d45e6c5c | author 2026-09-17T13:22:33-07:00 | commit 2026-11-05T18:27:12+04:00 | OCSP: preserved serial number sign in cache keys
+d56c3fb5 | author 2026-09-17T13:22:33-07:00 | commit 2026-11-05T18:27:12+04:00 | OCSP: removed padding of serial in cache keys
+45ae79aa | author 2026-10-28T07:25:20+09:00 | commit 2026-11-05T10:54:49+05:30 | GeoIP: rejected out-of-range coordinates from MMDB lookups
+f7504639 | author 2026-10-25T13:54:45+01:00 | commit 2026-11-04T16:16:45-08:00 | Control API: warn in single process mode only if API is enabled
+a4b48220 | author 2026-08-04T06:34:19-07:00 | commit 2026-11-05T00:42:24+04:00 | Request body: flood detection for chunked request body
+cc1bbc7f | author 2026-09-25T15:19:04+02:00 | commit 2026-11-05T00:11:29+04:00 | HTTP/2: ignore unknown flags in the SETTINGS message
+867aefdd | author 2026-09-25T15:34:44+00:00 | commit 2026-11-04T22:09:10+04:00 | HTTP/2: do not block the output queue on trailers
+61031503 | author 2026-09-25T14:16:36+00:00 | commit 2026-11-04T22:09:10+04:00 | HTTP/2: optimized queuing of DATA frames
+050076e2 | author 2026-11-02T13:07:30+09:00 | commit 2026-11-04T08:16:34-08:00 | Control API: fixed handling of oversized requests
+67290bfe | author 2026-10-09T12:08:23-07:00 | commit 2026-10-28T12:37:18-07:00 | Fixed $cookie_ after a cookie without a name
+5cb1e207 | author 2026-10-28T08:55:50-07:00 | commit 2026-10-28T10:08:44-07:00 | OCSP: disabled handling of headers without a colon
+297861bf | author 2026-10-28T08:55:50-07:00 | commit 2026-10-28T10:08:44-07:00 | Mail: disabled handling of headers without a colon in auth_http
+da92f58a | author 2024-05-08T23:00:07+03:00 | commit 2026-10-28T10:08:44-07:00 | Disabled handling of headers without a colon.
+835be60c | author 2026-10-23T06:47:25+02:00 | commit 2026-10-28T20:26:26+04:00 | HTTP/3: fix QPACK static table values to match RFC 9204
+797c039a | author 2026-09-29T21:36:48+01:00 | commit 2026-10-27T16:51:17+00:00 | SSL: explicitly clear the session staging buffer
+9a7439fd | author 2026-10-09T14:57:16-07:00 | commit 2026-10-23T07:54:13-07:00 | Core: made initgroups() failures fatal
+148c7567 | author 2024-04-27T18:18:13+03:00 | commit 2026-10-22T17:05:26+04:00 | Proxy: use zero Content-Length while discarding request body.
+807e53d9 | author 2025-07-07T04:34:18+03:00 | commit 2026-10-22T15:59:04+04:00 | Limit conn: fixed counter leak on memory allocation errors.
+83f04190 | author 2026-10-22T15:55:01+04:00 | commit 2026-10-22T15:57:45+04:00 | Version bump
+140aa942 | author 2026-10-21T11:29:49+00:00 | commit 2026-10-21T18:24:51+04:00 | nginx-1.31.8-RELEASE
+80f0b3b8 | author 2026-10-19T15:53:30+00:00 | commit 2026-10-21T11:48:28+04:00 | Core: working_directory validation
+0e20f1fb | author 2026-10-19T15:53:30+00:00 | commit 2026-10-21T11:48:28+04:00 | Core: working_directory relative to prefix
+b38c9d80 | author 2026-10-01T12:59:44+09:00 | commit 2026-10-20T13:54:33+01:00 | HTTP/3: avoid unaligned stores in Huffman encoding
+4953fc6f | author 2026-10-19T19:17:59+00:00 | commit 2026-10-20T14:52:02+04:00 | Misc: fixed "zip" target with GNU sed
+97e4e7a2 | author 2026-09-28T14:13:07-07:00 | commit 2026-10-20T14:51:36+04:00 | GH: request an id token and pass secrets to a callee in buildbot.yml
+398a48e3 | author 2026-09-30T13:12:44+00:00 | commit 2026-10-19T23:54:18+05:30 | GH: workflow to generate windows zip
+c42f8fa5 | author 2026-10-19T13:06:39-04:00 | commit 2026-10-19T10:24:03-07:00 | Fixed a typo
+1725db90 | author 2026-09-30T09:52:47-07:00 | commit 2026-10-16T09:42:01-07:00 | JSON: report escaped strings as separate parser events
+57d05f37 | author 2026-09-30T09:52:19-07:00 | commit 2026-10-16T09:42:01-07:00 | JSON: modified ngx_json_unescape_string() to unescape into a new buffer
+82f5fd93 | author 2026-10-15T20:15:37+05:30 | commit 2026-10-15T19:37:10+04:00 | Fixed Priority parsing of large integers on 32-bit platforms
+c44e4c6b | author 2026-10-01T12:49:15-07:00 | commit 2026-10-15T08:35:38-07:00 | Core: fixed ioctl(FIOASYNC) argument type
+7e40bbc0 | author 2026-10-01T09:44:28-07:00 | commit 2026-10-15T08:35:38-07:00 | Control API: use more portable ioctl(FIOASYNC)
+faf94389 | author 2026-07-22T16:10:18-07:00 | commit 2026-10-15T08:15:52-07:00 | SSL: workaround for i2d_SSL_SESSION() negative values
+e72a6a0b | author 2026-09-29T09:33:47-07:00 | commit 2026-10-15T08:13:24-07:00 | SSL: ignored EIO after shutdown with kernel TLS
+2b84cd7d | author 2026-09-17T10:23:21-07:00 | commit 2026-10-15T08:12:19-07:00 | Dav: restored the request URI on a destination mapping error.
+1f214f41 | author 2026-09-04T22:52:07+07:00 | commit 2026-10-15T08:07:43-07:00 | Control API: log errors from accepted socket setup
+1f868497 | author 2026-10-05T13:28:14-07:00 | commit 2026-10-15T08:06:49-07:00 | Win32: removed unused winsock extension function pointers
+b390773f | author 2026-10-05T13:27:47-07:00 | commit 2026-10-15T08:06:49-07:00 | Win32: removed the iocp event module
+35a437d3 | author 2026-08-29T05:53:38+00:00 | commit 2026-10-15T19:00:47+04:00 | HTTP/3: avoid undefined behaviour with empty encoder field values
+cae99998 | author 2026-10-15T15:46:43+04:00 | commit 2026-10-15T15:51:50+04:00 | Version bump
+28c4fc45 | author 2026-09-30T18:34:53+04:00 | commit 2026-10-01T21:19:27+04:00 | nginx-1.31.7-RELEASE
+f8a23425 | author 2026-07-10T20:10:12+04:00 | commit 2026-10-01T21:19:27+04:00 | Avoid post-rewrite URI to path mapping with alias
+6aa4b3fd | author 2026-07-29T16:57:59+04:00 | commit 2026-10-01T21:19:27+04:00 | Script: reserved memory overrun protection in ngx_http_script_run()
+1916f26e | author 2026-07-22T16:48:37-07:00 | commit 2026-10-01T21:19:27+04:00 | SSL: synced all session ticket keys to the worker process
+1c173a2d | author 2026-07-22T17:48:55-07:00 | commit 2026-10-01T21:19:27+04:00 | HTTP/3: kept the skipped frame length separate from data length
+6adfc05e | author 2026-08-17T09:19:46-07:00 | commit 2026-10-01T21:18:52+04:00 | Limited the number of pending operations per request
+adf76b2f | author 2024-02-20T01:23:43+03:00 | commit 2026-10-01T16:34:43+04:00 | Upstream: fixed X-Accel-Redirect handling from cache files.
+2b5c2b60 | author 2026-09-08T19:56:49+00:00 | commit 2026-09-30T20:17:54+04:00 | GeoIP: support for the MaxMind DB (MMDB) databases
+d30f68d8 | author 2026-09-30T17:23:05+04:00 | commit 2026-09-30T18:05:11+04:00 | Updated OpenSSL and PCRE used for win32 builds
+b8625960 | author 2026-09-29T21:09:54+00:00 | commit 2026-09-29T14:39:10-07:00 | QUIC: fixed binary upgrade from older versions
+63af971a | author 2026-09-29T15:07:24+00:00 | commit 2026-09-29T21:46:41+04:00 | QUIC: support BPF reload and binary upgrade
+ce6e7d6c | author 2026-09-29T15:04:37+00:00 | commit 2026-09-29T21:46:41+04:00 | QUIC: added BPF packet data fallback
+b74b5c96 | author 2026-09-24T16:40:33+01:00 | commit 2026-09-28T22:01:20+01:00 | HTTP/2: switch to RFC 9218 priorities
+4f21c3dd | author 2026-09-22T01:53:10+01:00 | commit 2026-09-28T22:01:20+01:00 | HTTP/2: merge upstream Priority header for proxied requests
+4d147459 | author 2026-09-22T01:52:41+01:00 | commit 2026-09-28T22:01:20+01:00 | HTTP/2: parse Priority request header
+2b6c2de4 | author 2026-09-23T21:17:33+01:00 | commit 2026-09-28T22:01:20+01:00 | HTTP/2: handle PRIORITY_UPDATE frames
+b5bd4b34 | author 2026-09-23T21:09:36+01:00 | commit 2026-09-28T22:01:20+01:00 | Add RFC 9218 priority types and parser
+939334ef | author 2026-09-23T11:31:48-07:00 | commit 2026-09-25T22:27:38+04:00 | QUIC: fixed frame threshold with a small stream buffer size
+d115763f | author 2026-08-13T05:40:29-07:00 | commit 2026-09-25T22:27:38+04:00 | Rejected zero size in buffer-size directives
+d10dd312 | author 2026-09-21T13:32:36-07:00 | commit 2026-09-24T12:33:26-07:00 | SSL: avoid matching IP addresses in dNSName and commonName
+4f86b96d | author 2025-08-21T04:41:27+03:00 | commit 2026-09-24T12:33:26-07:00 | SSL: support for iPAddress subjectAltName in certificates.
+0831b97e | author 2025-08-21T04:40:59+03:00 | commit 2026-09-24T12:33:26-07:00 | SSL: fixed subjectAltName and commonName debug logging.
+1967e2bd | author 2026-09-14T13:34:42+00:00 | commit 2026-09-24T20:16:39+04:00 | SSL: avoid writing to a connection with a failed read
+381c876e | author 2026-09-14T13:34:20+00:00 | commit 2026-09-24T20:16:39+04:00 | SSL: clarified clean shutdown condition
+ef0aa967 | author 2026-09-16T16:11:52+04:00 | commit 2026-09-16T16:13:02+04:00 | Version bump
+3dbce288 | author 2026-09-11T08:18:36-07:00 | commit 2026-09-15T16:31:12-07:00 | Dav: destination validation for COPY and MOVE with "alias".
+0a5db852 | author 2026-09-15T11:28:07+00:00 | commit 2026-09-15T19:06:48+04:00 | nginx-1.31.6-RELEASE
+22ba5662 | author 2026-09-10T18:38:31+04:00 | commit 2026-09-15T19:06:31+04:00 | QUIC: ignore the QUIC extension received in TLS handshake
+7c736326 | author 2026-09-08T19:56:38+00:00 | commit 2026-09-15T19:06:31+04:00 | QUIC: registering the compat extension in all SSL contexts
+f9c4264b | author 2026-09-07T19:47:51+04:00 | commit 2026-09-11T17:46:20+04:00 | Geo: check binary base CRC32 before relocation
+ea5b634f | author 2026-09-10T21:07:12+00:00 | commit 2026-09-11T16:27:35+04:00 | Control API: fixed socket inheritance on binary upgrade
+df5269cc | author 2026-09-09T18:23:22+04:00 | commit 2026-09-10T12:10:38+04:00 | Handle nested location lookup error
+005f9f5d | author 2026-09-09T17:32:34+04:00 | commit 2026-09-09T19:37:03+04:00 | Handle predicate location variable error
+5c812c03 | author 2026-09-04T16:34:57+04:00 | commit 2026-09-07T20:08:48+04:00 | Removed non-existing support link in the man page
+76a8d9f0 | author 2026-09-04T16:10:24+04:00 | commit 2026-09-07T20:08:48+04:00 | Added -l option to the man page
+69dcf98c | author 2026-09-07T20:00:22+04:00 | commit 2026-09-07T20:08:48+04:00 | Version bump
+231a60ee | author 2026-08-28T15:52:47+04:00 | commit 2026-09-02T15:17:13+04:00 | nginx-1.31.5-RELEASE
+0356f3d2 | author 2026-09-01T21:51:10+04:00 | commit 2026-09-01T22:22:29+04:00 | Updated OpenSSL and PCRE used for win32 builds
+1c1c17c1 | author 2026-02-05T22:25:19+00:00 | commit 2026-09-01T10:34:56-07:00 | Control API: in memory config dump.
+74133fba | author 2025-12-30T19:35:18+00:00 | commit 2026-09-01T10:34:56-07:00 | Control API: reload support.
+4bc459a1 | author 2026-03-25T01:08:25+00:00 | commit 2026-09-01T10:34:56-07:00 | Control API.
+032e181d | author 2026-08-18T01:40:08+00:00 | commit 2026-08-31T14:22:50-07:00 | JSON: fixed overflow detection in length calculation
+5f54125d | author 2026-03-29T10:47:49+04:00 | commit 2026-08-26T15:14:20+04:00 | Predicate locations
+8fa349ce | author 2026-08-21T20:48:15+00:00 | commit 2026-08-25T19:16:57-07:00 | Event pipe: do not free buffers still used by the downstream
+028c0fab | author 2026-08-11T14:06:19-07:00 | commit 2026-08-25T14:36:54-07:00 | Slice filter: overflow protection in slice range requests
+9c30a4de | author 2026-08-12T12:41:54-07:00 | commit 2026-08-25T14:36:09-07:00 | QUIC: rejected CRYPTO frames received in 1-RTT packets
+9b76c21b | author 2026-08-11T11:06:28-07:00 | commit 2026-08-25T14:35:31-07:00 | Memcached: respect the end marker in the maximum supported length
+76364bdd | author 2026-08-20T16:53:42+04:00 | commit 2026-08-25T21:33:21+04:00 | Core: delete accept timer on worker shutdown
+ee03ec42 | author 2026-08-18T20:58:42+04:00 | commit 2026-08-25T21:33:21+04:00 | Core: make channel file descriptor errors non-fatal
+a1f4a617 | author 2026-08-12T09:52:08-07:00 | commit 2026-08-24T11:08:31-07:00 | Added the json parser module
+55db1978 | author 2026-08-12T09:42:28-07:00 | commit 2026-08-24T11:08:31-07:00 | Core: allowed top-level scalars in the JSON parser
+74660990 | author 2026-08-12T09:40:34-07:00 | commit 2026-08-24T11:08:31-07:00 | Core: added json parser
+bc1cb568 | author 2026-08-12T09:39:11-07:00 | commit 2026-08-24T11:08:31-07:00 | Core: added JSON unescape functionality
+3f6f7824 | author 2026-04-08T21:07:15+04:00 | commit 2026-08-21T17:00:43+04:00 | Added client_body_early_read directive
+bc7c3424 | author 2026-08-19T12:41:08-07:00 | commit 2026-08-19T19:24:25-07:00 | Uwsgi: support for multibyte parameter name lengths.
+6ae731d0 | author 2026-08-19T12:41:08-07:00 | commit 2026-08-19T19:24:25-07:00 | FastCGI: support for multibyte parameter name lengths.
+e3cffe30 | author 2026-08-19T19:17:38-07:00 | commit 2026-08-19T19:24:25-07:00 | Version bump
+39ffdd8e | author 2026-08-11T23:49:38+04:00 | commit 2026-08-12T00:07:37+04:00 | nginx-1.31.4-RELEASE
+8d966670 | author 2026-08-10T20:53:52+04:00 | commit 2026-08-11T23:39:53+04:00 | Mail: PROXY protocol v2 support to backends
+11d11b5f | author 2026-08-10T20:53:44+04:00 | commit 2026-08-11T23:39:53+04:00 | Stream: PROXY protocol v2 support to backends
+cfb1d173 | author 2026-08-10T18:10:44+04:00 | commit 2026-08-11T23:39:53+04:00 | Core: PROXY protocol v2 write support
+49181eb1 | author 2026-08-11T17:03:46+04:00 | commit 2026-08-11T23:39:53+04:00 | Core: PROXY protocol v2 macros
+05549db0 | author 2026-04-16T11:45:23-07:00 | commit 2026-08-11T23:39:53+04:00 | Core: CRC32c (Castagnoli93) implementation
+7ac8bdf5 | author 2026-08-07T22:20:38+00:00 | commit 2026-08-11T11:09:34-07:00 | Upstream: reserved padding in state structures
+0826449c | author 2026-08-10T14:17:08-07:00 | commit 2026-08-10T19:18:08-07:00 | Upstream: fixed MSVC compilation after dea68dbf126f.
+836704c6 | author 2026-07-16T22:00:32+00:00 | commit 2026-08-10T11:23:36-07:00 | Core: added data model and JSON serialization libraries.
+3c65267a | author 2026-08-05T19:07:20+02:00 | commit 2026-08-10T15:54:23+05:30 | Upstream: reject zero WINDOW_UPDATE increments
+dea68dbf | author 2026-07-21T18:14:39+04:00 | commit 2026-08-07T18:54:23+04:00 | Upstream: special handling of the "Host" header in proxy and gRPC
+e419e28c | author 2026-08-06T21:14:27+04:00 | commit 2026-08-06T22:19:11+04:00 | Fixed overflow detection in chunked parser
+f340e788 | author 2026-07-21T23:23:09-07:00 | commit 2026-08-05T09:14:23+05:30 | gRPC: narrowed special handling of "trailer only" responses
+4b90ec76 | author 2026-07-16T08:53:21-07:00 | commit 2026-07-29T12:29:23-07:00 | Script: improved compatibility of complex value codes
+03baa844 | author 2026-07-28T19:04:28+04:00 | commit 2026-07-29T20:14:43+04:00 | QUIC: log RESET_STREAM final size as a decimal number
+269cdf78 | author 2026-07-28T18:34:36+04:00 | commit 2026-07-29T20:14:43+04:00 | QUIC: always validate stream final size
+e3548e30 | author 2026-07-23T11:33:13+04:00 | commit 2026-07-29T20:14:43+04:00 | QUIC: apply stream flow control to RESET_STREAM final_size
+01a6ff75 | author 2026-07-26T11:49:50+03:30 | commit 2026-07-28T19:21:19+03:30 | GH: restrict the mark_stale job to nginx/nginx
+33eedb5a | author 2026-07-22T20:11:50+04:00 | commit 2026-07-25T00:50:53+04:00 | Format specifier fixes in error logging
+0cb3d7fb | author 2026-07-22T09:12:28-07:00 | commit 2026-07-24T20:31:03+04:00 | Events: validate descriptor before FD_SET()
+5e0deb70 | author 2026-07-21T04:35:57+01:00 | commit 2026-07-24T08:42:30-07:00 | Perl: fixed $r->print() zero copy with mutable scalars
+eaac3d77 | author 2026-05-04T17:02:43+05:30 | commit 2026-07-22T16:43:02+04:00 | Autoindex: use temporary pool for directory entries
+ad8c94a6 | author 2026-07-21T21:18:54+04:00 | commit 2026-07-22T14:47:33+04:00 | Updated security policy report methods
+95a24d1b | author 2026-07-17T13:16:08-07:00 | commit 2026-07-17T15:02:43-07:00 | Image filter: fixed reading past the received data
+fc9749b4 | author 2026-07-15T17:45:35-07:00 | commit 2026-07-16T12:27:25-07:00 | Xslt: xmlCreatePushParserCtxt() error handling
+dbfd4b52 | author 2026-07-16T12:21:48-07:00 | commit 2026-07-16T12:27:25-07:00 | Version bump
+073ab5db | author 2026-07-15T17:12:37+04:00 | commit 2026-07-15T20:03:14+04:00 | nginx-1.31.3-RELEASE
+700dc9e0 | author 2026-06-29T21:49:27+04:00 | commit 2026-07-15T19:51:22+04:00 | Avoid duplicate subrequest finalization
+0cca8e05 | author 2026-05-15T00:48:50-07:00 | commit 2026-07-15T19:51:22+04:00 | Fixed uninitialized memory read caused by stale regex captures.
+a8289aa6 | author 2026-07-03T15:11:09+04:00 | commit 2026-07-15T19:51:22+04:00 | Script: avoid garbage at the end of the result string
+25f920ec | author 2026-06-19T22:54:46+03:00 | commit 2026-07-15T19:51:22+04:00 | Script: buffer overrun protection in direct script usage.
+4d32a270 | author 2026-06-19T22:55:38+03:00 | commit 2026-07-15T19:51:22+04:00 | Access log: buffer overrun protection.
+b7675404 | author 2026-06-19T22:54:27+03:00 | commit 2026-07-15T19:51:22+04:00 | Script: buffer overrun protection.
+28219209 | author 2026-06-19T22:54:19+03:00 | commit 2026-07-15T19:51:22+04:00 | Script: simplified copy capture codes.
+d798231b | author 2026-07-13T22:16:34+04:00 | commit 2026-07-15T18:37:17+04:00 | Disable HTTP keepalive for HTTP CONNECT requests
+f4758681 | author 2026-07-02T15:09:35+04:00 | commit 2026-07-15T18:37:17+04:00 | Reject HTTP CONNECT requests with body
+f847651e | author 2026-06-05T15:26:21+04:00 | commit 2026-07-15T18:37:17+04:00 | Tunnel: ignore request body
+6ab37e10 | author 2026-04-27T13:22:16+02:00 | commit 2026-07-15T16:59:06+04:00 | Stream: proxy_socket_sndbuf and proxy_socket_rcvbuf directives
+04d11830 | author 2026-04-27T13:22:16+02:00 | commit 2026-07-15T16:59:06+04:00 | Upstream: proxy_socket_sndbuf and proxy_socket_rcvbuf directives
+3fe9fc45 | author 2026-04-30T14:43:49+02:00 | commit 2026-07-15T16:59:06+04:00 | Events: support for SO_SNDBUF on outbound peer connections
+a277069b | author 2026-07-15T15:08:30+04:00 | commit 2026-07-15T16:58:20+04:00 | HTTP/2: reject requests with out-of-order pseudo-headers
+a28f950f | author 2026-07-13T15:12:47-07:00 | commit 2026-07-15T15:02:04+04:00 | Configure: include crypt.h for crypt() feature tests
+cf94d569 | author 2026-07-06T07:14:28+03:00 | commit 2026-07-15T14:06:50+04:00 | Perl: request object validation
+d9b76696 | author 2026-06-26T22:23:28+03:00 | commit 2026-07-15T14:06:50+04:00 | Perl: introduced reference counting for perl scalars
+a6a942fd | author 2026-06-26T22:23:25+03:00 | commit 2026-07-15T14:06:50+04:00 | Perl: added handler type checks
+9e32c636 | author 2026-05-19T07:59:56+00:00 | commit 2026-07-14T20:38:57+08:00 | Proxy: fixed HTTP/2 upstream with revalidated cache send
+44c66e92 | author 2026-06-08T03:52:24+00:00 | commit 2026-07-14T20:38:57+08:00 | Upstream: limit response header field sizes for HTTP/2 and gRPC
+5f92d7af | author 2026-06-01T08:41:33+00:00 | commit 2026-07-14T20:38:57+08:00 | HTTP/2: fixed INITIAL_WINDOW_SIZE with saved state
+db9ba42d | author 2026-06-16T19:58:28+01:00 | commit 2026-07-13T11:46:20-07:00 | SSL: fixed memory leak in ngx_ssl_get_ech_outer_server_name().
+4d0e620f | author 2025-11-09T12:01:38+03:00 | commit 2026-07-13T10:49:14-07:00 | Xslt: xml_external_entities directive
+017dbad8 | author 2025-11-09T12:01:35+03:00 | commit 2026-07-13T10:49:14-07:00 | Xslt: disabled loading of external entities over the network
+18ccebb1 | author 2026-07-08T15:29:50+04:00 | commit 2026-07-08T21:23:26+04:00 | Fix setting the IPV6_DONTFRAG socket option
+3f720dc7 | author 2026-06-17T23:06:33-07:00 | commit 2026-07-08T16:13:45+04:00 | Upstream: Upgrade header processing
+29c23ad8 | author 2026-07-02T18:35:34+04:00 | commit 2026-07-03T21:59:53+04:00 | Charset: disabled charset_map with utf-8 in the first column
+8f3465ac | author 2026-06-10T05:52:46+01:00 | commit 2026-06-30T19:36:43+01:00 | GH: explicitly set permissions in workflows
+072f6fdb | author 2026-06-29T19:03:32+01:00 | commit 2026-06-29T20:22:32+01:00 | Revert "HTTP/2: fixed overlapping memcpy in CONTINUATION frames"
+42f8df65 | author 2026-06-24T07:22:43+08:00 | commit 2026-06-25T09:15:44-07:00 | Add missing bounds check in ngx_{http,stream}_compile_complex_value()
+2d71bdcf | author 2026-06-21T17:30:29+08:00 | commit 2026-06-24T17:57:50+01:00 | HTTP/2: fixed overlapping memcpy in CONTINUATION frames
+be84ac8b | author 2026-06-22T15:49:26+08:00 | commit 2026-06-23T15:24:27+01:00 | Configure: set cache line size for loongarch64
+e01f4fe3 | author 2026-06-23T15:21:15+01:00 | commit 2026-06-23T15:22:11+01:00 | Version bump
+2fd01ed4 | author 2026-06-05T15:31:14+04:00 | commit 2026-06-17T07:40:35-07:00 | nginx-1.31.2-RELEASE
+319a0bff | author 2026-06-01T21:46:48+04:00 | commit 2026-06-17T07:40:35-07:00 | Charset: fixed another rare buffer overread in recode_from_utf8()
+26d824ec | author 2026-06-02T19:37:17+04:00 | commit 2026-06-17T07:40:35-07:00 | Upstream: limit header length for HTTP/2 and gRPC
+9e293766 | author 2026-05-19T16:09:35+04:00 | commit 2026-06-17T07:40:35-07:00 | HTTP/3: avoid recreation of standard client uni streams
+ceccdbd2 | author 2026-05-19T15:46:31+04:00 | commit 2026-06-17T07:40:35-07:00 | HTTP/3: allocate insert buffer from connection pool
+875750a4 | author 2026-05-19T15:43:41+04:00 | commit 2026-06-17T07:40:35-07:00 | HTTP/3: use max table capacity for insert buffer allocation
+ab976ab3 | author 2026-06-16T19:30:59+04:00 | commit 2026-06-16T14:47:04-07:00 | Updated OpenSSL used for win32 builds
+da80db97 | author 2026-06-11T06:15:32+01:00 | commit 2026-06-11T06:23:00+01:00 | GH: fix check-whitespace.yaml error return with multiple commits
+e09c0d32 | author 2026-06-05T12:58:53+05:30 | commit 2026-06-11T09:12:57+05:30 | Access log: fix "request_length" format length
+bedf18f9 | author 2026-06-10T21:32:41+04:00 | commit 2026-06-11T01:40:19+05:30 | Secure link: compare hashes in constant time
+b23fdb91 | author 2026-06-10T21:30:46+04:00 | commit 2026-06-11T01:40:19+05:30 | Secure link: style
+126cb16e | author 2026-06-10T18:50:47+01:00 | commit 2026-06-10T19:23:40+01:00 | GH: fix check-whitespace.yaml error return with multiple commits
+fefae70f | author 2026-06-10T18:46:39+01:00 | commit 2026-06-10T19:23:40+01:00 | GH: fix summary formatting for check-whitespace.yaml
+8bbaf83d | author 2026-06-08T18:23:56+04:00 | commit 2026-06-10T22:21:10+04:00 | Updated link to OpenSSL commit
+455fbf8c | author 2026-06-08T18:13:24+04:00 | commit 2026-06-10T22:21:10+04:00 | Style
+d994f5b8 | author 2026-05-08T15:32:41+04:00 | commit 2026-06-09T19:04:17+04:00 | Split clients: improved calculation of range boundaries
+cab06973 | author 2026-06-05T17:07:11+01:00 | commit 2026-06-08T15:49:02+01:00 | GH: remove the set-creation-date.yaml workflow
+ac4bedfa | author 2025-06-20T18:16:16+03:00 | commit 2026-06-08T14:29:08+04:00 | Xslt: fix handling of vsnprintf() return value
+1c387799 | author 2026-06-02T08:02:17-07:00 | commit 2026-06-04T09:50:50-07:00 | SSL: add $ssl_sigalgs variable
+c5f2afd5 | author 2026-05-21T10:38:47-07:00 | commit 2026-06-02T15:30:30-07:00 | Switched $request_id to SipHash-based generation
+6067896f | author 2026-05-21T10:37:23-07:00 | commit 2026-06-02T15:30:30-07:00 | Core: added SipHash-2-4 implementation
+25273ede | author 2026-06-02T14:39:36-07:00 | commit 2026-06-02T15:30:30-07:00 | Version bump
+d4420528 | author 2026-05-22T12:06:11+04:00 | commit 2026-05-22T19:02:07+04:00 | nginx-1.31.1-RELEASE
+ca4f92a2 | author 2026-05-14T18:42:18+04:00 | commit 2026-05-22T18:55:09+04:00 | Rewrite: fix buffer overflow with overlapping captures
+475732a3 | author 2026-05-14T17:47:42+04:00 | commit 2026-05-21T18:00:00+04:00 | Rewrite: harden escape flags control
+eff11088 | author 2026-05-14T15:35:28+04:00 | commit 2026-05-15T16:25:01+04:00 | Mail: style
+a4d5da3e | author 2026-04-25T16:41:36+04:00 | commit 2026-05-15T16:25:01+04:00 | Mail: fix session cleanup on error path
+58a7bc34 | author 2026-04-26T20:20:26+04:00 | commit 2026-05-15T16:23:39+04:00 | HTTP/2: limit Content-Type and Location response header length
+18a70a4d | author 2026-04-27T09:40:16+04:00 | commit 2026-05-15T16:20:30+04:00 | Mp4: avoid adding or comparing to null pointer
+7d76d672 | author 2026-05-13T20:12:38+01:00 | commit 2026-05-13T20:19:15+01:00 | GH: fix set-creation-date.yaml workflow
+80ee028b | author 2026-05-13T20:18:39+01:00 | commit 2026-05-13T20:19:15+01:00 | Version bump
+e8053c86 | author 2026-05-13T15:34:55+04:00 | commit 2026-05-13T21:19:47+04:00 | nginx-1.31.0-RELEASE
+c24fb259 | author 2026-05-04T18:43:17+04:00 | commit 2026-05-13T21:19:47+04:00 | Proxy: fix large body with proxy_set_body and HTTP/2
+2046b45a | author 2026-04-22T09:39:31+04:00 | commit 2026-05-13T21:19:47+04:00 | Rewrite: fixed escaping and possible buffer overrun
+5f86648e | author 2026-04-29T23:02:20+04:00 | commit 2026-05-13T21:19:47+04:00 | Upstream: fixed parsing of split status lines
+f79c286b | author 2026-04-29T21:56:51+04:00 | commit 2026-05-13T21:19:47+04:00 | Upstream: reset parsing state after invalid status line
+696a7f1b | author 2026-04-12T07:13:23+01:00 | commit 2026-05-13T21:19:47+04:00 | Charset: fix buffer over-read in recode_from_utf8().
+f37ec3e5 | author 2026-04-30T17:15:53+04:00 | commit 2026-05-13T21:19:47+04:00 | QUIC: avoid assigning unvalidated address to new streams
+71841dce | author 2026-04-21T14:51:41+04:00 | commit 2026-05-13T21:19:47+04:00 | OCSP: resolve cleanup on connection close
+319b4ea6 | author 2026-03-04T18:46:34+00:00 | commit 2026-05-12T19:42:40+01:00 | GH: set new issues creation date
+a43c76b4 | author 2026-05-08T19:38:43+04:00 | commit 2026-05-11T19:40:47+04:00 | Reject HTTP CONNECT method with no port after colon
+631bfa19 | author 2026-05-07T14:08:25+04:00 | commit 2026-05-08T09:42:58+04:00 | Support 407 code in "satisfy any" and "auth_delay"
+4e9289e5 | author 2026-04-16T20:57:24+04:00 | commit 2026-05-08T09:42:58+04:00 | Proxy authentication for CONNECT requests
+8599df49 | author 2026-04-16T20:48:02+04:00 | commit 2026-05-08T09:42:58+04:00 | HTTP tunnel module
+8de740f8 | author 2026-05-05T19:17:59+01:00 | commit 2026-05-07T15:27:02+01:00 | GH: update the stale PR/issue workflow
+1a2adac3 | author 2026-05-05T15:22:05+04:00 | commit 2026-05-07T13:18:39+04:00 | Proxy: fix keepalive for HTTP/2 with explicit or no body
+f0a08464 | author 2026-05-05T12:01:04+00:00 | commit 2026-05-06T19:35:17+05:30 | Dav: improved path validation for COPY and MOVE operations
+3b5da468 | author 2016-10-28T16:01:53+03:00 | commit 2026-05-04T21:19:40+05:30 | Stream: least_time balancer module
+5760d614 | author 2016-10-28T16:01:53+03:00 | commit 2026-05-04T21:19:40+05:30 | Upstream: least_time balancer module
+45554176 | author 2016-10-24T12:41:10+03:00 | commit 2026-05-04T21:19:40+05:30 | Upstream: locked version of ngx_*_upstream_free_round_robin_peer().
+35510ddc | author 2026-04-29T19:18:03+01:00 | commit 2026-05-01T22:43:35+01:00 | Configure: fix gcc version detection in some corner cases
+6eb7dcdd | author 2025-11-14T16:06:56+04:00 | commit 2026-04-30T15:09:24+04:00 | Request body: restored buffered empty body special case
+484a9863 | author 2026-04-28T13:31:03+04:00 | commit 2026-04-30T15:07:34+04:00 | Stream: evaluate proxy_ssl_alpn once
+297b0964 | author 2026-04-23T21:24:24+00:00 | commit 2026-04-29T09:58:29-07:00 | Configure: renamed the upstream sticky module option.
+bac04c1b | author 2026-03-20T04:46:01+00:00 | commit 2026-04-24T17:33:41+01:00 | Update CONTRIBUTING.md
+07c7adfc | author 2026-03-26T17:51:56+00:00 | commit 2026-04-24T17:33:41+01:00 | GH: add a workflow to check for whitespace issues
+1f27ab1c | author 2026-03-04T18:52:07+00:00 | commit 2026-04-24T17:33:41+01:00 | GH: check commit messages for the most common errors
+61c5178f | author 2026-03-04T18:44:33+00:00 | commit 2026-04-24T17:33:41+01:00 | GH: mark old issues & PRs as stale
+6991e3e1 | author 2026-03-04T18:42:07+00:00 | commit 2026-04-24T17:33:41+01:00 | GH: post a new issue welcome comment
+83ae7d30 | author 2026-03-05T01:34:29+00:00 | commit 2026-04-24T17:33:41+01:00 | GH: update the GitHub pull-request template
+b0a4d0fb | author 2026-03-19T04:21:21+00:00 | commit 2026-04-20T19:56:40+01:00 | Avoid undefined behaviour in ngx_pstrdup()
+98fc3bb7 | author 2026-02-02T14:46:00-08:00 | commit 2026-04-17T14:16:31-07:00 | Stream: support ALPN for proxy_ssl upstream.
+d7dd7e9a | author 2026-04-10T21:42:18+04:00 | commit 2026-04-16T19:47:46+04:00 | HTTP/3: optimize encoder stream memory usage
+4e89ce22 | author 2026-04-15T13:49:00+04:00 | commit 2026-04-16T19:47:03+04:00 | Restrict duplicate TE headers in HTTP/2 and HTTP/3
+ff8221b4 | author 2026-04-16T17:57:13+04:00 | commit 2026-04-16T18:39:23+04:00 | SSL: logging level of "record layer failure" errors
+ea72fa1d | author 2026-04-15T22:22:43+04:00 | commit 2026-04-16T15:25:55+04:00 | QUIC: simplified ngx_quic_cbs_recv_rcd()
+4dd7ec9a | author 2026-04-15T22:12:28+04:00 | commit 2026-04-16T15:25:55+04:00 | QUIC: always populate ngx_quic_cbs_recv_rcd() output arguments
+abc72c5a | author 2026-04-07T09:26:40-07:00 | commit 2026-04-14T11:26:42-06:00 | SSL: compatibility with renamed error codes in OpenSSL 4.0.
+aa09c199 | author 2024-05-06T00:07:18+03:00 | commit 2026-04-14T11:26:42-06:00 | SSL: logging level of "invalid alert" errors.
+06c9d63f | author 2024-05-06T00:06:15+03:00 | commit 2026-04-14T11:26:42-06:00 | SSL: logging level of all "SSL alert number N" errors.
+bbaac1d4 | author 2026-04-14T16:48:30+04:00 | commit 2026-04-14T16:57:41+04:00 | Updated OpenSSL used for win32 builds
+d3a76322 | author 2026-04-08T17:19:24+04:00 | commit 2026-04-14T09:53:13+04:00 | Restrict connection-specific headers in HTTP/2 and HTTP/3
+00979ba9 | author 2026-04-08T16:51:07+04:00 | commit 2026-04-14T09:53:13+04:00 | Remove Proxy-Connection HTTP upstream header
+b761b048 | author 2026-04-01T19:17:55+01:00 | commit 2026-04-13T14:20:23+01:00 | GH: add a workflow to check for the 'version bump' commit
+97722672 | author 2026-04-13T14:18:45+01:00 | commit 2026-04-13T14:20:23+01:00 | Version bump
+5eaf45f1 | author 2026-04-06T21:40:05+04:00 | commit 2026-04-07T15:37:12+04:00 | nginx-1.29.8-RELEASE
+1709bffe | author 2026-03-15T15:56:01+00:00 | commit 2026-04-06T20:59:00+04:00 | Upstream: reset early_hints_length on upstream reinit.
+067d766f | author 2026-04-05T11:31:15+02:00 | commit 2026-04-06T14:53:54+04:00 | Fix $request_port and $is_request_port in subrequests
+36569416 | author 2024-05-24T00:20:01+03:00 | commit 2026-04-06T14:08:36+04:00 | Added max_headers directive.
+06c30ec2 | author 2026-03-04T01:27:45-08:00 | commit 2026-04-06T14:07:18+04:00 | Upstream: fix integer underflow in charset parsing
+2ff1a969 | author 2026-04-01T11:03:21-07:00 | commit 2026-04-03T11:57:21-07:00 | Removed CLOCK_MONOTONIC_FAST support.
+7924a4ec | author 2026-04-02T17:41:56+04:00 | commit 2026-04-02T20:54:32+04:00 | Upstream: fixed processing multiple 103 (early hints) responses.
+9fd94af4 | author 2026-03-19T21:02:05+08:00 | commit 2026-03-31T15:36:50+01:00 | Update CONTRIBUTING.md
+0d025b4a | author 2026-03-10T16:28:04+04:00 | commit 2026-03-31T12:32:19+04:00 | SSL: compatibility with OpenSSL 4.0.

@@ -1,0 +1,300 @@
+3a4e515 | author 2026-12-11T19:06:21-08:00 | commit 2026-12-12T01:42:24-08:00 | Compute the CRC-32 using carryless multiply on 64-bit RISC-V.
+2791608 | author 2026-12-10T23:06:05-08:00 | commit 2026-12-11T11:30:22-08:00 | Use 256-bit carry-less multiply for CRC-32 on x86-64.
+a8bc458 | author 2026-12-09T11:20:16-08:00 | commit 2026-12-11T11:30:22-08:00 | Keep crc32() fast for short lengths on 32 and 64-bit x86.
+abb2344 | author 2026-12-09T11:20:16-08:00 | commit 2026-12-11T11:28:53-08:00 | Compute the CRC-32 using carryless multiply on 32-bit x86.
+04da1bc | author 2026-12-08T13:03:53-08:00 | commit 2026-12-10T21:48:36-08:00 | Use carryless multiply for CRC-32 on 5 to 15 bytes on x86-64.
+65ca4a3 | author 2026-12-08T13:03:53-08:00 | commit 2026-12-10T21:48:36-08:00 | Compute the CRC-32 using carryless multiply on x86-64.
+3e2f525 | author 2026-12-10T21:40:02-08:00 | commit 2026-12-10T21:48:36-08:00 | Remove configure test that runs compiled code.
+40f1440 | author 2026-12-10T19:56:51-08:00 | commit 2026-12-10T20:00:07-08:00 | Pull in bzip2 explicitly for MSYS2 workflows.
+21c304a | author 2026-12-10T18:29:39-08:00 | commit 2026-12-10T18:35:33-08:00 | Clean up zlib.map.
+358aaf6 | author 2026-12-07T16:21:46-08:00 | commit 2026-12-07T19:02:48-08:00 | Avoid conversion warnings in the braided CRC-32 code.
+5be708b | author 2026-11-29T08:23:21-08:00 | commit 2026-12-07T19:02:48-08:00 | Report compiled-in Adler-32 and CRC-32 acceleration in flags.
+2db6285 | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Add an Adler-32 test to test/example.c.
+b26a2fd | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Use RISC-V vectors for Adler-32 when available.
+78fe418 | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Move hardware instruction checks to zutil.c for RISC-V use.
+45e9110 | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Align the vector loads for long lengths in the Adler-32.
+3e2adb6 | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Use NEON for Adler-32 on 32-bit ARM compile targets with NEON.
+8d52483 | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Use NEON instructions for Adler-32 on 64-bit ARM.
+7fdc852 | author 2026-11-29T00:30:29-08:00 | commit 2026-12-07T19:02:48-08:00 | Use SSSE3 instructions for Adler-32 when available.
+ce9b5ea | author 2026-11-29T00:28:31-08:00 | commit 2026-12-07T19:02:48-08:00 | Insert hooks for adler32() to use vector instructions.
+c338e71 | author 2026-11-29T00:25:12-08:00 | commit 2026-12-07T19:02:21-08:00 | Avoid a MOD63() undefined behavior in adler32.c.
+70f1078 | author 2026-11-29T00:25:12-08:00 | commit 2026-12-07T15:48:03-08:00 | Reduce the adler32() result even if the input isn't reduced.
+707451d | author 2026-11-28T08:48:06-08:00 | commit 2026-12-07T15:48:01-08:00 | Add a CRC-32 test to test/example.c.
+db84203 | author 2026-11-28T07:44:15-08:00 | commit 2026-12-04T00:32:02-08:00 | Extend ARM CRC32 hardware capability caching.
+a28e8d5 | author 2026-11-25T13:32:13-08:00 | commit 2026-11-26T20:13:07-08:00 | Add detection of ARM CRC32 and PMULL instructions for NetBSD.
+63694c8 | author 2026-11-25T13:14:25-08:00 | commit 2026-11-26T20:13:07-08:00 | Add detection of ARM CRC32 and PMULL instructions for OpenBSD.
+10fac3b | author 2026-11-25T09:29:14-08:00 | commit 2026-11-26T20:13:07-08:00 | Use #pragma instead of #warning on MSVC in zutil.h.
+ba62f36 | author 2026-11-24T14:40:18-08:00 | commit 2026-11-26T20:13:07-08:00 | Add documentation for contributors and reporters.
+d0c773d | author 2026-11-22T21:35:54-08:00 | commit 2026-11-26T19:50:13-08:00 | Add Z_NO_ARMCRC32_BATCH to leave out the ARM CRC-32 batches.
+ba662fb | author 2026-11-22T21:35:53-08:00 | commit 2026-11-26T19:48:02-08:00 | Use the ARM carry-less multiply to combine the batch CRCs.
+545985f | author 2026-11-22T21:35:53-08:00 | commit 2026-11-26T19:44:16-08:00 | Detect the ARM 64-bit carry-less multiply instruction.
+dca5f89 | author 2026-11-22T21:35:53-08:00 | commit 2026-11-26T19:43:49-08:00 | Unroll the ARM CRC-32 loop on the remaining words.
+273bd18 | author 2026-11-22T21:35:53-08:00 | commit 2026-11-26T14:45:39-08:00 | Use a table of batch sizes for the ARM CRC-32 instructions.
+a858971 | author 2026-11-22T21:35:53-08:00 | commit 2026-11-26T13:46:00-08:00 | Use the ARM CRC-32 instructions when the processor has them.
+4dd3aa5 | author 2026-11-20T18:24:38-08:00 | commit 2026-11-20T23:23:33-08:00 | Fix ARM hardware CRC-32 bug on big-endian.
+617e19a | author 2026-11-20T14:36:26-08:00 | commit 2026-11-20T14:36:26-08:00 | Limit code line length.
+090cc60 | author 2026-11-15T21:09:24-08:00 | commit 2026-11-20T14:33:21-08:00 | Tune the choice of crc32 braids to the register size and length.
+24703fb | author 2026-11-15T21:09:09-08:00 | commit 2026-11-20T14:33:21-08:00 | Use Z_U8 for ARM CRC32 hardware instructions.
+def6ba0 | author 2026-11-11T11:30:26-08:00 | commit 2026-11-20T14:33:21-08:00 | Support the Z_U4 and Z_U8 types for Z_SOLO compiles.
+3c69dcf | author 2026-11-15T11:08:42-08:00 | commit 2026-11-20T14:33:21-08:00 | Unroll the byte loops in the braided crc32_z() calculation.
+3491b75 | author 2026-11-15T21:08:39-08:00 | commit 2026-11-20T14:33:21-08:00 | Speed up inflate_fast() on 32-bit machines.
+aa1efa8 | author 2026-11-15T21:07:57-08:00 | commit 2026-11-20T14:33:20-08:00 | Test for 64-bit registers and fast unaligned loads at compile time.
+a080242 | author 2026-11-15T21:07:45-08:00 | commit 2026-11-19T14:46:17-08:00 | Add Z_INFLATE_BYTES to test byte-wise loads in inflate_fast().
+fd3c715 | author 2026-11-15T21:07:32-08:00 | commit 2026-11-19T14:45:02-08:00 | Use a byte swap for inflate_fast() loads on big-endian machines.
+16697f8 | author 2026-11-15T21:07:12-08:00 | commit 2026-11-19T12:58:18-08:00 | Remove a test in inflate_fast() that is never true.
+00dd07f | author 2026-11-15T20:57:01-08:00 | commit 2026-11-19T12:58:15-08:00 | Keep inflateBack() off of the 64-bit fast loop.
+fc3dc8a | author 2026-11-19T10:20:18-08:00 | commit 2026-11-19T12:55:37-08:00 | Speed up inflate with 64-bit fetches and wide match copies.
+22c0866 | author 2026-11-19T10:20:03-08:00 | commit 2026-11-19T12:25:10-08:00 | Speed up inflate by increasing its decoding table root sizes.
+8dcc311 | author 2026-11-10T14:46:12-08:00 | commit 2026-11-19T12:25:03-08:00 | Accept variable assignments as configure arguments.
+2b64394 | author 2026-11-06T11:25:33-08:00 | commit 2026-11-19T12:21:26-08:00 | Compile the CMake static library as position-independent code.
+c36fdab | author 2026-11-06T10:06:35-08:00 | commit 2026-11-06T11:22:29-08:00 | Remove old assembler cruft from Makefile.in and configure.
+092ced5 | author 2026-11-04T10:59:45-08:00 | commit 2026-11-05T21:25:04-08:00 | Avoid comparing unrelated pointers in inflateCopy().
+9b06fde | author 2026-11-05T20:12:01-08:00 | commit 2026-11-05T21:25:00-08:00 | Document that len must be zero if buf is Z_NULL in adler32().
+aae8e7d | author 2026-11-05T23:18:33+01:00 | commit 2026-11-05T20:02:51-08:00 | Cancel superseded CI workflow runs when a pull request is updated.
+fff5ed9 | author 2026-11-05T20:00:45+01:00 | commit 2026-11-05T15:10:23-08:00 | CMake: Fix checks for visibility attribute support.
+9e1cf92 | author 2026-11-05T14:32:21-08:00 | commit 2026-11-05T14:35:09-08:00 | Update develop branch version to 1.4.0.1.
+99623ef | author 2026-11-04T20:32:10-08:00 | commit 2026-11-04T20:32:10-08:00 | zlib 1.4
+757f052 | author 2026-11-03T16:32:46-08:00 | commit 2026-11-03T16:56:32-08:00 | Avoid signed/unsigned warning in minizip zip.c.
+6fd01c5 | author 2026-11-03T12:33:48-08:00 | commit 2026-11-03T16:56:32-08:00 | Guard debug character classification for Huffman symbols.
+9a4ecd4 | author 2026-11-03T16:09:24-08:00 | commit 2026-11-03T16:56:32-08:00 | Move NO_ADDFILEINEXISTINGZIP to compile minizip zip.c properly.
+70fed9d | author 2026-11-03T16:07:59-08:00 | commit 2026-11-03T16:15:30-08:00 | Don't return a freed pointer on a zipOpen3() failure.
+3fd14df | author 2026-08-04T02:23:32-04:00 | commit 2026-11-03T16:15:30-08:00 | Fix memory leak in minizip's zipOpen3().
+fd54d99 | author 2026-11-03T15:01:47-08:00 | commit 2026-11-03T15:52:35-08:00 | Avoid path traversals in miniunz selectively by path components.
+0da544d | author 2026-11-03T01:44:58+05:30 | commit 2026-11-03T15:04:48-08:00 | Avoid residual path-traversal vulnerabilities in miniunz.
+6755f18 | author 2026-03-24T10:20:29+01:00 | commit 2026-11-03T14:46:10-08:00 | Add missing link for miniunzip in Makefile.am.
+5540b9b | author 2026-11-03T14:41:59-08:00 | commit 2026-11-03T14:41:59-08:00 | Remove base address for ARM64 Windows in Makefile.msc.
+b41f738 | author 2026-07-28T18:09:54-05:00 | commit 2026-11-03T14:33:08-08:00 | Avoid conversion warning on crc32.c assignment.
+5115fe7 | author 2026-11-03T14:29:31-08:00 | commit 2026-11-03T14:30:40-08:00 | Avoid use of caddr_t type in minigzip.c.
+31881fd | author 2026-11-03T14:03:11-08:00 | commit 2026-11-03T14:14:29-08:00 | Use only the Zip64 locator that immediately precedes the EOCD.
+efcc5b7 | author 2026-11-03T12:52:14-08:00 | commit 2026-11-03T12:52:14-08:00 | Avoid dependence on NULL where it might not be defined.
+f2b0e50 | author 2026-05-29T19:18:11+05:30 | commit 2026-11-03T12:44:32-08:00 | Avoid a signed integer undefined behavior in mztools.c.
+4c94e39 | author 2026-10-15T07:19:43+00:00 | commit 2026-11-03T12:21:27-08:00 | Keep unzip ZIP64 decoding inside the extra-field boundaries.
+2022b9d | author 2026-11-03T10:15:28-08:00 | commit 2026-11-03T10:17:10-08:00 | Correct sign of temporary variable in deflate.c.
+bd5cbdd | author 2026-11-03T09:12:01-08:00 | commit 2026-11-03T10:13:17-08:00 | Avoid corrupt zip headers from Zip64 extra field overflows.
+3bb329c | author 2026-11-02T20:46:43-08:00 | commit 2026-11-02T20:46:43-08:00 | Repair cygwin workflow.
+67ebacb | author 2026-11-02T17:32:57-08:00 | commit 2026-11-02T17:35:06-08:00 | Avoid undefined symbols warnings when compiling solo.
+2fd31f0 | author 2026-11-02T17:08:31-08:00 | commit 2026-11-02T17:15:12-08:00 | Avoid a possible out-of-bounds write after inflateReset().
+1e4178b | author 2026-11-02T20:43:28+00:00 | commit 2026-11-02T16:23:52-08:00 | Fix deflateResetKeep() when used in the middle of a stream.
+ea1bfb6 | author 2026-11-02T14:52:05-08:00 | commit 2026-11-02T14:56:36-08:00 | Skirt a useless warning about vectors in structures on PowerPC.
+085cb0a | author 2026-11-02T10:54:42-08:00 | commit 2026-11-02T10:54:42-08:00 | Use the PCG generator in minizip zip.c instead of the old rand().
+ba245a1 | author 2026-11-02T10:40:37-08:00 | commit 2026-11-02T10:40:37-08:00 | Clean up use of const in contrib/crc32vx/crc32_vx.c.
+ea2d322 | author 2026-11-02T09:46:01-08:00 | commit 2026-11-02T10:29:46-08:00 | Generate and use a .exp file for shared symbols on AIX.
+d0fa161 | author 2026-11-02T09:09:39-08:00 | commit 2026-11-02T10:26:40-08:00 | Handle malloc(0) returning NULL in infcover.
+62e3e3a | author 2026-11-02T08:54:04-08:00 | commit 2026-11-02T08:54:04-08:00 | CMake: Use quoted names for CMake 4.
+aaa772c | author 2026-11-01T20:34:46-08:00 | commit 2026-11-01T20:38:14-08:00 | Honor the promise to detect a bad deflateSetDictionary() call.
+1e75b82 | author 2026-11-01T20:11:30-08:00 | commit 2026-11-01T20:11:30-08:00 | CMake: Clean up parallel testing.
+6cd5ccb | author 2026-11-01T20:09:51-08:00 | commit 2026-11-01T20:10:52-08:00 | Avoid making gzprintf a stub when compiling as C++ code.
+ddc6083 | author 2026-10-23T19:06:42+05:30 | commit 2026-11-01T20:05:44-08:00 | Fix corruption in Zip64 directory entries with file comments.
+37c16af | author 2026-03-01T15:05:17+03:00 | commit 2026-11-01T20:03:04-08:00 | Fix Android large file support.
+1bdfa90 | author 2026-11-01T18:15:49-08:00 | commit 2026-11-01T18:25:22-08:00 | CMake: Avoid file collisions during tests done in parallel.
+6ddc2d0 | author 2026-11-01T17:15:21-08:00 | commit 2026-11-01T18:25:22-08:00 | Fix configure when using zlib.map with some linkers.
+066e0b6 | author 2026-08-19T00:19:19+00:00 | commit 2026-11-01T18:25:22-08:00 | Fix miscount of bytes consumed when returning Z_NEED_DICT.
+ec9d91d | author 2026-11-01T15:58:54-08:00 | commit 2026-11-01T18:25:22-08:00 | Expand on the application's responsibility in minizip's unzip.h.
+3ee7b16 | author 2026-05-30T21:41:20+05:30 | commit 2026-11-01T15:36:54-08:00 | Include errno.h even if NO_STRERROR defined.
+c445d9a | author 2026-11-01T14:44:20-08:00 | commit 2026-11-01T15:05:43-08:00 | CMake: Up the cmake version to 3.15.
+723dde6 | author 2026-11-01T21:36:46+01:00 | commit 2026-11-01T13:54:03-08:00 | CMake: Don't use --fresh before cmake 3.24.
+69a1ffe | author 2026-10-31T11:31:39-07:00 | commit 2026-10-31T11:42:09-07:00 | Avoid bogus warning on variable not initialized in miniunz.c.
+dfa9664 | author 2026-10-30T20:31:19-07:00 | commit 2026-10-30T20:31:19-07:00 | Remove implied data error guarantee for a too-small window size.
+c21cbec | author 2026-06-20T08:13:43-04:00 | commit 2026-10-30T20:19:48-07:00 | CMake: Fix warning about mis-matching arguments.
+524022e | author 2026-06-20T08:19:14-04:00 | commit 2026-10-30T20:03:38-07:00 | CMake: Fix source directory not existing error.
+4420074 | author 2026-10-30T19:19:24-07:00 | commit 2026-10-30T19:42:06-07:00 | Use the generated zconf.h for the test programs when out of tree.
+815ea43 | author 2026-10-30T19:11:32-07:00 | commit 2026-10-30T19:41:37-07:00 | Enable 64-bit offsets in Windows, default to long for z_off_t.
+71747d1 | author 2026-06-03T21:43:47+00:00 | commit 2026-10-27T15:12:24-07:00 | Clarify inflateGetHeader header reuse.
+1ab0b2b | author 2026-06-05T00:33:39+00:00 | commit 2026-10-27T15:12:24-07:00 | Clarify that undocumented functions are not part of the API.
+ea1a724 | author 2026-06-05T19:10:15+00:00 | commit 2026-10-27T15:12:24-07:00 | Free Turbo C allocation when pointer table is full.
+86fd1ab | author 2026-06-05T19:10:15+00:00 | commit 2026-10-27T15:12:24-07:00 | Reject exclusive gzopen mode without O_EXCL.
+2ec717a | author 2026-06-05T19:10:15+00:00 | commit 2026-10-27T15:12:24-07:00 | Fix gzdopen close-on-exec to use the correct flag.
+f40786e | author 2026-06-05T19:10:16+00:00 | commit 2026-10-27T15:12:24-07:00 | Clear gz skip when forced seek reaches EOF.
+12d7b90 | author 2026-06-05T19:10:15+00:00 | commit 2026-10-27T15:12:24-07:00 | Check deflatePrime pending capacity.
+e7bb978 | author 2026-06-05T19:10:15+00:00 | commit 2026-10-27T15:11:18-07:00 | Keep primed inflate streams off of the fast path.
+40e399f | author 2026-10-26T14:16:57-07:00 | commit 2026-10-27T14:59:41-07:00 | Restore the requested wrap on inflateReset() after inflateSync().
+c042415 | author 2026-06-05T19:10:16+00:00 | commit 2026-10-27T14:59:00-07:00 | Restore requested inflate window on reset.
+8179479 | author 2026-10-26T14:14:33-07:00 | commit 2026-10-27T14:59:00-07:00 | Use the maximum window size after inflateSync() if not yet known.
+6be4bcd | author 2026-10-26T09:31:04-07:00 | commit 2026-10-26T09:31:04-07:00 | Avoid undefined pointer comparisons in gz_vacate().
+e490427 | author 2026-10-11T10:27:48+09:00 | commit 2026-10-26T00:26:01-07:00 | CMake: Drop Apple settings from Windows dll tests.
+8372ed6 | author 2026-10-09T20:34:32+09:00 | commit 2026-10-26T00:25:10-07:00 | CMake: Pass Apple target settings to tests.
+f8f31cf | author 2026-09-15T08:24:02-04:00 | commit 2026-10-26T00:21:41-07:00 | CMake: Replace CheckFunctionExists with CheckSymbolExists.
+4e2313a | author 2026-10-25T23:31:11-07:00 | commit 2026-10-25T23:35:16-07:00 | Check for zipOpenNewFileInZip4_64 allocation failure before use.
+cae4af4 | author 2026-06-01T12:59:41+05:30 | commit 2026-10-25T23:29:03-07:00 | Read extra field headers byte-wise in zipRemoveExtraInfoBlock().
+fb1dc03 | author 2021-07-08T13:02:37-07:00 | commit 2026-10-25T23:25:18-07:00 | Add a check in minizip/zip.c for an allocation failure.
+c86c95d | author 2026-10-19T00:02:41+05:30 | commit 2026-10-25T23:24:50-07:00 | Validate extra field block size in zipRemoveExtraInfoBlock.
+6201bd6 | author 2026-10-18T15:06:03+05:30 | commit 2026-10-25T23:24:01-07:00 | Fix NULL dereference on repeated minizip zipAlreadyThere() calls.
+2804ba7 | author 2026-10-19T09:28:41+01:00 | commit 2026-10-25T23:21:55-07:00 | Fix double free in minizip block_central_name().
+e494ea6 | author 2026-10-04T22:11:49+08:00 | commit 2026-10-25T22:49:10-07:00 | Fix raw deflate completion at exact output capacity.
+c3f90a4 | author 2026-10-25T20:50:07-07:00 | commit 2026-10-25T20:50:07-07:00 | Adjust some source line lengths.
+750b5a3 | author 2026-10-25T20:26:47-07:00 | commit 2026-10-25T20:26:47-07:00 | Fix some typos in zlib.h.
+e3cd2b1 | author 2026-10-25T20:25:33-07:00 | commit 2026-10-25T20:25:33-07:00 | Note that deflateBound() cannot precede deflateSetDictionary().
+d9be1ee | author 2026-08-24T20:42:47+09:00 | commit 2026-10-25T20:12:58-07:00 | Reject negative file descriptors in gzdopen().
+ec2603b | author 2026-08-31T05:01:27-04:00 | commit 2026-10-25T20:10:49-07:00 | Reject a null dictionary in inflateSetDictionary().
+ce32a19 | author 2026-10-25T20:07:37-07:00 | commit 2026-10-25T20:07:37-07:00 | Fix gzopen_w() for paths not representable in the locale.
+d891c48 | author 2026-09-26T08:54:54+08:00 | commit 2026-10-25T19:04:01-07:00 | Fix gzgets() to honor the zlib.h promise to return an empty string.
+e9415f7 | author 2026-10-25T18:29:35-07:00 | commit 2026-10-25T19:04:01-07:00 | Avoid writing uninitialized data on a gzip zero fill.
+647a8c3 | author 2026-10-25T17:59:59-07:00 | commit 2026-10-25T19:04:01-07:00 | Set dest->state to Z_NULL when a stream copy fails.
+51c7cd2 | author 2026-10-05T16:35:10+00:00 | commit 2026-10-25T19:04:01-07:00 | Discard unconsumed zero fill in gz_zero() on a write error.
+b2596bd | author 2026-10-05T16:35:20+00:00 | commit 2026-10-25T19:04:01-07:00 | Apply a pending skip in gzdirect() after gz_look().
+6cf6cd6 | author 2025-05-01T23:22:31+08:00 | commit 2026-10-25T19:04:01-07:00 | Remove offset pointer optimization in inftree9.c.
+2bed3d6 | author 2026-10-25T12:41:54-07:00 | commit 2026-10-25T19:04:01-07:00 | Avoid the possibility of overflow in deflate_stored() comparisons.
+6a02e87 | author 2026-10-05T15:44:10+00:00 | commit 2026-10-25T19:04:01-07:00 | Consume pending output in gz_skip before returning a fetch error.
+03a7e0d | author 2026-10-25T12:12:22-07:00 | commit 2026-10-25T19:04:01-07:00 | Don't treat errors in the first gzip member as trailing garbage.
+9c3f27f | author 2026-10-25T11:56:45-07:00 | commit 2026-10-25T19:04:01-07:00 | Update contrib/ada for cmake 4.4.
+745013e | author 2026-10-25T11:18:49-07:00 | commit 2026-10-25T11:18:49-07:00 | Bump contrib workflow checkout to v5 for node.js 24.
+9d314c3 | author 2026-10-25T10:08:02-07:00 | commit 2026-10-25T10:38:46-07:00 | Retain and deliver buffered data on a gzip read error.
+767c4c9 | author 2026-06-09T18:23:30+03:00 | commit 2026-09-20T20:39:44-07:00 | Honor deflateReset promise to reset the header.
+ec63cd6 | author 2026-09-20T20:24:20-07:00 | commit 2026-09-20T20:24:20-07:00 | Fix one more truncated stream detection bug.
+930cdf0 | author 2026-09-20T19:03:17-07:00 | commit 2026-09-20T19:37:08-07:00 | Restore the proper detection of truncated gzip streams.
+a82e0db | author 2026-09-20T18:59:44-07:00 | commit 2026-09-20T18:59:44-07:00 | Move BLOCKED definition after errno.h include.
+a05eacf | author 2026-08-07T10:06:24-04:00 | commit 2026-09-20T18:26:23-07:00 | Fix bug where a complete gzip stream can be reported as truncated.
+6ed77c4 | author 2026-09-20T18:01:14-07:00 | commit 2026-09-20T18:01:14-07:00 | Leave the stream position unchanged when gzseek() fails.
+6995c67 | author 2026-09-20T17:28:56-07:00 | commit 2026-09-20T17:41:22-07:00 | Avoid signed-overflow undefined behaviors in gzseek.
+b31d984 | author 2026-09-06T20:26:43+00:00 | commit 2026-09-20T13:58:55-07:00 | Fix bug in successive gzwrite SEEK_CURs losing zero fill.
+98095f8 | author 2026-08-11T12:17:05+02:00 | commit 2026-09-20T08:35:19-07:00 | CMake: Avoid USE_FILE32API if MSVC.
+4296ab6 | author 2026-06-15T12:53:26+02:00 | commit 2026-09-20T08:32:39-07:00 | CMake: Add prefix to puff tests.
+2f0a85e | author 2026-06-15T10:39:20+02:00 | commit 2026-09-20T08:32:13-07:00 | CMake: Correct minizip symbol.
+6b5ad87 | author 2026-05-15T12:27:59+02:00 | commit 2026-09-20T08:30:24-07:00 | CMake: Move minizip genex to the correct places.
+c352fa0 | author 2026-05-06T13:32:47+02:00 | commit 2026-09-20T08:28:12-07:00 | CMake: Fix prefixing symbols.
+b66f482 | author 2026-05-06T13:32:13+02:00 | commit 2026-09-20T08:27:33-07:00 | CMake: Fix minizip config.
+acf5b37 | author 2026-05-06T13:31:42+02:00 | commit 2026-09-20T08:26:32-07:00 | CMake: Fix install of minizip pkgconfig.
+dd79f18 | author 2026-05-06T13:28:32+02:00 | commit 2026-09-20T08:18:22-07:00 | CMake: Fix installation of public headers.
+2b5c6fc | author 2026-03-30T11:25:33+02:00 | commit 2026-09-20T08:17:48-07:00 | CMake: Fix genex expressions in CMakeLists.txt.
+05fa094 | author 2026-03-18T15:55:02+01:00 | commit 2026-09-20T08:15:59-07:00 | CMake: Avoid coverage-test when cross-compiling.
+9bace80 | author 2026-02-27T14:06:51+01:00 | commit 2026-09-20T08:13:14-07:00 | CMake: Improve formatting, long lines broken into readable chunks.
+e5374a8 | author 2026-02-23T23:15:30+01:00 | commit 2026-09-20T08:08:08-07:00 | CMake: Update component note in README-cmake.md.
+d81c2d7 | author 2026-09-16T19:39:45-07:00 | commit 2026-09-16T19:44:59-07:00 | Honor gzprintf's all-or-nothing-written contract when blocked.
+813dac5 | author 2026-09-16T17:55:36-07:00 | commit 2026-09-16T17:55:36-07:00 | Avoid use of EAGAIN or EWOULDBLOCK if not defined.
+7235b0a | author 2026-09-16T17:39:49-07:00 | commit 2026-09-16T17:39:49-07:00 | Remedy another missing return statement in gzwrite.c.
+df84af2 | author 2026-09-16T16:26:14-07:00 | commit 2026-09-16T17:21:03-07:00 | Fix buffer overflow bug in non-blocking gzwrite.
+bbc2ccf | author 2026-06-19T16:50:46-07:00 | commit 2026-06-19T16:50:46-07:00 | Remedy missing return statement in gzwrite.c.
+e3dc0a8 | author 2026-04-05T15:14:04-07:00 | commit 2026-06-01T02:11:27-07:00 | Avoid undefined behavior in gzwrite.c.
+bb0c497 | author 2026-03-18T15:55:02+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Avoid coverage testing when cross-compiling.
+d491f4a | author 2026-03-18T15:49:28+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Fix tests with pre-3.24 cmake updates.
+25e021a | author 2026-03-18T15:14:38+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Avoid running integration tests when not installing.
+629d8cb | author 2026-02-28T16:52:41+01:00 | commit 2026-06-01T02:11:27-07:00 | Remove redundant cmake runs in testing.
+8be6629 | author 2026-02-28T16:50:53+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Avoid masking a slash in REPLACE.
+6672d10 | author 2026-02-28T16:00:43+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Fix broken link_helper.
+160de9b | author 2026-02-28T15:38:28+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Fix DLL details when building with cmake.
+3e8969d | author 2026-02-28T13:37:28+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Avoid test in tests.
+13c70da | author 2026-02-28T13:37:06+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Fix Ada configuration.
+6d3b776 | author 2026-02-28T12:20:47+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Move minizip tests into test directory.
+2da4816 | author 2026-02-28T12:14:19+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Move iostream3 tests into test directory.
+c95cdea | author 2026-02-28T11:32:04+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Move blast tests into test directory.
+bcf22ee | author 2026-02-28T11:18:28+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Move Ada tests to test directory.
+1110699 | author 2026-02-28T11:16:18+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Enable Ada to compile in different directories.
+4fd956f | author 2026-02-28T09:42:19+01:00 | commit 2026-06-01T02:11:27-07:00 | CMake: Avoid resource conflict in blast tests.
+6de84ae | author 2026-02-28T09:32:36+01:00 | commit 2026-06-01T01:59:26-07:00 | CMake: Fix Ada test.dep-graph.
+979a56e | author 2026-02-28T09:15:46+01:00 | commit 2026-06-01T01:58:57-07:00 | CMake: Fix zlib test-dep-graph.
+6a0e00f | author 2026-02-28T09:08:44+01:00 | commit 2026-06-01T01:58:41-07:00 | CMake: Fix puff-test-dep-graph.
+7ccaebc | author 2026-02-28T08:59:14+01:00 | commit 2026-06-01T01:58:26-07:00 | CMake: Fix minizip test-dep-graph.
+213ea4d | author 2026-02-27T20:19:11+01:00 | commit 2026-06-01T00:20:00-07:00 | CMake: Correct the iostream3_add_subdirectory test dependency.
+f8444a9 | author 2026-02-27T20:16:01+01:00 | commit 2026-06-01T00:19:31-07:00 | CMake: Correct the name of blast_testStatic.
+90d5bd8 | author 2026-02-27T19:36:42+01:00 | commit 2026-06-01T00:19:01-07:00 | CMake: Prefix targets and tests with zlib_ when not standalone.
+ace35f6 | author 2026-02-27T14:06:51+01:00 | commit 2026-06-01T00:18:35-07:00 | CMake: Break long lines for readability.
+582b8ef | author 2026-02-27T14:06:19+01:00 | commit 2026-06-01T00:18:05-07:00 | CMake: Remove unnecessary make_directory calls.
+b2ed197 | author 2026-02-27T12:13:59+01:00 | commit 2026-05-31T23:22:32-07:00 | CMake: Consolidate build tests in the test directory.
+81b3af3 | author 2026-02-26T18:04:07+01:00 | commit 2026-05-31T23:21:16-07:00 | Avoid minizip test in c-std.
+d567128 | author 2026-02-26T16:48:12+01:00 | commit 2026-05-31T23:20:55-07:00 | CMake: Rename the targets to the same schema.
+321c6fb | author 2026-02-26T16:40:54+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Set puff build defaults to zlib defaults.
+6bda445 | author 2026-02-26T16:40:25+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Set iostream build defaults to zlib defaults.
+59c7b00 | author 2026-02-26T16:40:05+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Set blast build defaults to zlib defaults.
+e1a1c15 | author 2026-02-26T16:39:46+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Set Ada build defaults to zlib defaults.
+2d2b187 | author 2026-02-26T16:29:12+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add tests for zlib1.dll.
+337803a | author 2026-02-26T16:28:48+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add installation and export to zlib1.dll and zlibwapi.dll.
+0c147a7 | author 2026-02-26T16:27:05+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add alias for chainbuilding zlib1-dll.
+74c677c | author 2026-02-26T16:26:24+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add proper reconfiguration for standalone zlib1.dll.
+d287163 | author 2026-02-26T16:24:54+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add path handling for standalone and chainbuild zlib1-dll.
+8849c7c | author 2026-02-26T16:20:42+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add debug-postfix to zlib1-dll.
+b49dce6 | author 2026-02-26T14:49:10+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Enable tests for standalone puff.
+dda8535 | author 2026-02-26T14:48:42+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Allow minizip to build on 32-bit.
+8dab7e8 | author 2026-02-26T14:48:14+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add missing suffix for iostream.
+4b4588d | author 2026-02-26T14:47:52+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Use targets for iostream.
+7a675db | author 2026-02-26T14:47:22+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Move redundant variables higher in level.
+aa9e122 | author 2026-02-25T18:05:23+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Export puff symbols.
+6af5136 | author 2026-02-25T17:31:51+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Fix conditional around wrong statement.
+2d407ac | author 2026-02-25T17:14:04+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Remove extra parenthesis.
+9c19e68 | author 2026-02-25T16:15:41+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Move CMAKE_WINDOWS_EXPORT_ALL_SYMBOLS to the right place.
+e2a957b | author 2026-02-25T16:02:46+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Fix testzlib standalone build.
+4a181d8 | author 2026-02-25T15:32:46+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Export symbols from iostream3.
+dd0d778 | author 2026-02-25T15:31:43+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Unify target names for blast.
+27703b2 | author 2026-02-25T15:30:13+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Fix zlib1.dll typo.
+ecea898 | author 2026-02-25T15:29:56+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Add indicator to check if minizip was compiled with bzip2.
+caa5163 | author 2026-02-25T15:25:07+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Bring all configs to the same level.
+29e991a | author 2026-02-25T11:49:37+01:00 | commit 2026-05-31T23:20:16-07:00 | Add Windows to contrib tests and test contribs standalone.
+021a130 | author 2026-02-25T11:37:40+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Give clear option-names for zlib1_dll.
+5c0dfd2 | author 2026-02-25T11:22:37+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Fix zlib1-dll when building from within zlib.
+4072767 | author 2026-02-25T11:21:05+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Fix assembler detection.
+e171c51 | author 2026-02-25T11:20:46+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Fix gvmat warning about unused linker-inputs.
+43129bf | author 2026-02-24T19:18:14+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Create all package targets.
+0d10bbd | author 2026-02-24T18:22:47+01:00 | commit 2026-05-31T23:20:16-07:00 | CMake: Avoid failure if only static or shared is found.
+1c2519c | author 2026-02-23T23:14:32+01:00 | commit 2026-03-28T22:12:37-07:00 | CMake: Update README-cmake.md.
+494708c | author 2026-02-22T13:58:03+01:00 | commit 2026-03-28T22:12:37-07:00 | CMake: Fix naming on cygwin.
+b55070a | author 2026-02-22T12:36:16+01:00 | commit 2026-03-28T22:12:37-07:00 | CMake: Fix naming of libs on MSVC.
+bc406b9 | author 2026-02-21T09:54:00+01:00 | commit 2026-03-28T22:12:37-07:00 | Use scp for vmactions which is hopefully more robust.
+faaaab2 | author 2026-02-21T09:03:42+01:00 | commit 2026-03-28T21:54:26-07:00 | CMake: Search for minizip the right way.
+7d697b0 | author 2026-02-21T08:58:31+01:00 | commit 2026-03-28T21:54:10-07:00 | CMake: Clarify README-cmake.md about usage of components.
+d767818 | author 2026-02-21T08:51:24+01:00 | commit 2026-03-28T21:53:36-07:00 | CMake: Add found vars for components.
+88b597d | author 2026-02-21T08:24:22+01:00 | commit 2026-03-28T21:53:18-07:00 | CMake: Check for loaded config in minizip.
+a18d683 | author 2026-02-21T08:15:46+01:00 | commit 2026-03-28T21:52:58-07:00 | CMake: Reduce the noise in ZLIBConfig.cmake and minizipConfig.cmake.
+02adb14 | author 2026-02-21T08:02:12+01:00 | commit 2026-03-28T21:52:43-07:00 | CMake: Check for loaded config.
+51b2667 | author 2026-03-23T20:15:56+11:00 | commit 2026-03-27T16:21:55-07:00 | Correct errno symbol in zlib.h comment.
+f9dd600 | author 2026-03-26T17:27:50-07:00 | commit 2026-03-26T17:27:50-07:00 | Clean up comment formatting in minizip's zip.c and unzip.c.
+7cdaaa0 | author 2026-02-18T18:57:07+01:00 | commit 2026-03-26T16:05:52-07:00 | CMake: Don't add coverage tests if gcov is not found.
+91292b1 | author 2026-02-18T18:20:57+01:00 | commit 2026-03-26T16:05:52-07:00 | CMake: Emit correct variables for absolute install directories.
+ed659f3 | author 2026-02-18T18:08:39+01:00 | commit 2026-03-26T16:05:52-07:00 | CMake: Use prefix for includedir in .pc file.
+bb65dcb | author 2026-02-18T18:07:07+01:00 | commit 2026-03-26T16:05:37-07:00 | CMake: Define exec_prefix to be the same as prefix in .pc file.
+74030f2 | author 2026-03-26T15:35:49-07:00 | commit 2026-03-26T15:46:52-07:00 | Clean up skipset.h comment formatting.
+c68d46a | author 2026-03-26T15:27:13-07:00 | commit 2026-03-26T15:46:52-07:00 | Make skipset functions static (not external) in minizip.
+2d20523 | author 2026-02-21T10:20:02+01:00 | commit 2026-03-26T15:39:18-07:00 | Remove C99 intermingled variable declarations from minizip.
+60ab906 | author 2026-02-18T14:33:27+01:00 | commit 2026-03-23T21:07:26-07:00 | Add setting of VGFMAFLAG to configure for s390x.
+63a623c | author 2026-03-09T10:12:38-07:00 | commit 2026-03-09T10:12:38-07:00 | Correct ENOUGH_LENS and ENOUGH_DIST for PKZIP_BUG_WORKAROUND.
+09a1572 | author 2026-02-21T23:03:37-08:00 | commit 2026-02-21T23:07:18-08:00 | Fix inflateBack() bug that would fail to detect a too far back.
+846a66a | author 2026-02-17T14:52:56-08:00 | commit 2026-02-17T14:52:56-08:00 | Remove redundant check in zmemzero().
+cb14dc9 | author 2026-02-17T10:48:39-05:00 | commit 2026-02-17T14:22:10-08:00 | Add dependency to ints.h in minizip Makefile.am.
+dd625a9 | author 2026-02-17T14:07:56-08:00 | commit 2026-02-17T14:12:15-08:00 | Change version number on develop branch to 1.3.2.1.
+da607da | author 2026-02-17T05:01:19-08:00 | commit 2026-02-17T05:01:19-08:00 | zlib 1.3.2
+9e35567 | author 2026-02-17T02:31:51-08:00 | commit 2026-02-17T04:47:06-08:00 | Version 1.3.2
+890953a | author 2026-02-17T04:46:34-08:00 | commit 2026-02-17T04:47:06-08:00 | Remove carriage returns from win32/zlib.def.
+b739f6f | author 2026-02-17T04:35:55-08:00 | commit 2026-02-17T04:36:48-08:00 | Make type changes for solo code explicit in test/minigzip.c.
+591ef31 | author 2026-02-17T04:35:11-08:00 | commit 2026-02-17T04:36:48-08:00 | Avoid using the value of an undefined macro in crc32.c.
+3b4b11d | author 2026-02-17T02:01:48-08:00 | commit 2026-02-17T02:03:53-08:00 | Remove make cover from the configure workflows.
+6d95c6f | author 2026-02-16T22:02:09-08:00 | commit 2026-02-17T01:35:27-08:00 | Fix the minizip Makefile to work with both BSD and GNU make.
+f8b0f9b | author 2026-02-16T23:28:11-08:00 | commit 2026-02-17T01:13:25-08:00 | Use command instead of which in ./configure.
+40d0519 | author 2026-02-16T21:44:25-08:00 | commit 2026-02-16T21:44:25-08:00 | Factor out a set_uniq() function to set the seed with noise.
+1ebcfc9 | author 2026-02-16T20:58:45-08:00 | commit 2026-02-16T20:58:45-08:00 | Replace strcpy() with memcpy() in contrib/minizip.
+33e7106 | author 2026-02-16T18:26:35-08:00 | commit 2026-02-16T18:53:00-08:00 | Align the backup zmem* functions with their library counterparts.
+d7bc8ca | author 2026-02-16T17:50:09-08:00 | commit 2026-02-16T17:50:09-08:00 | Define NULL in inftrees.c if needed.
+731ce0c | author 2026-02-16T17:49:11-08:00 | commit 2026-02-16T17:49:11-08:00 | Remove GNU-only constructs from Makefile.in.
+725b6ee | author 2026-02-16T17:13:29-08:00 | commit 2026-02-16T17:13:29-08:00 | Fix --insecure option for shared libraries.
+8016572 | author 2026-02-16T02:17:43-08:00 | commit 2026-02-16T02:25:37-08:00 | Adjust cmake defaults.
+fa5ea47 | author 2026-02-13T18:40:53-08:00 | commit 2026-02-16T02:25:37-08:00 | Remove vstudio projects in lieu of cmake-generated projects.
+0b3932c | author 2026-02-15T00:15:41+01:00 | commit 2026-02-16T02:25:37-08:00 | CMake: Add build for zlib1.dll with zlib and minizip.
+965fbb5 | author 2026-02-14T23:54:26+01:00 | commit 2026-02-16T01:57:40-08:00 | CMake: Remove "compatible" zlib and minizip installations.
+f4f3449 | author 2026-02-13T17:26:40-08:00 | commit 2026-02-13T17:26:40-08:00 | Clean up debug sign conversions in deflate.c and trees.c.
+9ac9b6b | author 2022-07-18T17:02:37+01:00 | commit 2026-02-13T15:12:34-08:00 | Fix the minizip Makefile to use the default variables and rules.
+3c173d5 | author 2023-05-02T11:45:41-04:00 | commit 2026-02-13T14:43:20-08:00 | Match signedness in format specifiers.
+c271172 | author 2022-01-26T17:54:30+08:00 | commit 2026-02-13T14:25:13-08:00 | Return error codes in minizip miniunz.c and minuzip.c.
+09f8d2b | author 2026-02-13T14:08:43-08:00 | commit 2026-02-13T14:10:20-08:00 | Add --disable-shared to --static ./configure option.
+aa82531 | author 2026-02-12T22:28:57-08:00 | commit 2026-02-12T22:32:06-08:00 | Permit all ./configure parameters to use '=' or ' '.
+00aa188 | author 2023-09-02T17:24:26+03:00 | commit 2026-02-12T22:32:06-08:00 | Permit ./configure parameters using '=' to contain '='.
+a793abe | author 2024-05-29T09:47:06-04:00 | commit 2026-02-12T10:48:55-08:00 | Add repository README to the nuget package.
+e0aef12 | author 2023-08-30T14:44:59+02:00 | commit 2026-02-12T10:14:06-08:00 | Add LICENSE.Info-Zip to contrib/minizip.
+e5c1cd1 | author 2023-08-06T13:47:22+02:00 | commit 2026-02-12T10:09:17-08:00 | Remove extraneous spaces in contrib/minizip/miniunz.c.
+2570416 | author 2026-02-12T01:25:19-08:00 | commit 2026-02-12T01:34:02-08:00 | Update URLs to use https.
+3f5d21e | author 2026-02-12T00:53:08-08:00 | commit 2026-02-12T01:01:44-08:00 | Use underscores for Windows POSIX names in zpipe.c.
+af0aa9b | author 2024-06-09T10:51:17+02:00 | commit 2026-02-11T15:40:53-08:00 | Catch a file open error in contrib/minizip/mztools.c.
+43386cf | author 2024-09-28T09:40:46+03:00 | commit 2026-02-11T15:19:44-08:00 | Add --mandir to ./configure to specify manual directory.
+3dc79aa | author 2024-10-22T09:47:46+03:00 | commit 2026-02-11T15:16:57-08:00 | Fix AIX compile options for 64 bits.
+4df5acd | author 2024-11-23T19:51:31+03:00 | commit 2026-02-11T15:16:57-08:00 | Don't use *64 functions on Android before API level 24.
+249e753 | author 2025-05-01T16:18:28+09:00 | commit 2026-02-11T12:19:30-08:00 | Specify the zlib license in pkg-config files.
+cf14996 | author 2026-02-05T10:23:23+01:00 | commit 2026-02-11T12:05:23-08:00 | Add -static-libgcc to mingw build.
+5c47755 | author 2025-08-25T15:38:00+08:00 | commit 2026-02-11T11:51:20-08:00 | Check for invalid NULL pointer inputs to zlib operations.
+d37e27e | author 2026-02-10T22:32:14-08:00 | commit 2026-02-10T22:37:25-08:00 | Reduce warnings in contrib/minizip.
+fb8dd62 | author 2026-02-10T18:24:49-08:00 | commit 2026-02-10T22:37:25-08:00 | Clean up the use of switch cases.
+5a153ad | author 2026-02-10T18:23:39-08:00 | commit 2026-02-10T22:37:25-08:00 | Correct printf types in test/example.c.
+fc7593c | author 2026-02-10T18:08:12-08:00 | commit 2026-02-10T22:37:25-08:00 | Avoid missing-extern warnings.
+ab8d74f | author 2026-01-29T10:45:17+00:00 | commit 2026-02-10T14:33:00-08:00 | Bump the .github workflows action versions.
+029a4a4 | author 2026-02-10T09:13:23-08:00 | commit 2026-02-10T09:17:13-08:00 | Remove carriage returns from contrib/testzlib files.
+81c41dd | author 2026-02-09T07:06:18-08:00 | commit 2026-02-09T16:34:03-08:00 | Fix the usage of types in deflate.c for when an int is 16 bits.
+fd2fe58 | author 2026-02-08T12:40:39-08:00 | commit 2026-02-09T07:09:52-08:00 | Add more compiler warnings for ./configure --warn --warn.
+8371b53 | author 2026-02-08T10:54:46-08:00 | commit 2026-02-09T07:09:52-08:00 | Allow --const to be used in configure without --warn.
+8ad678e | author 2026-02-07T22:40:23-08:00 | commit 2026-02-09T07:08:54-08:00 | Make sign change in compress.c explicit.
+f7d8be0 | author 2026-02-07T22:29:42-08:00 | commit 2026-02-09T07:08:54-08:00 | Add a test to configure to check for a working compiler.
+61f3438 | author 2026-02-07T22:26:38-08:00 | commit 2026-02-09T07:08:54-08:00 | Use _WIN32 instead of WIN32 in pufftest.c.

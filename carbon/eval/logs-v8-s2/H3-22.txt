@@ -1,0 +1,300 @@
+c80a30fc | author 2026-12-14T16:15:28+00:00 | commit 2026-12-14T16:15:28+00:00 | Add Affinity Designer magic (Artem Novak)
+10b79dc6 | author 2026-12-13T17:55:25+00:00 | commit 2026-12-13T17:55:25+00:00 | PR/208: Mia McMahill: Add mimetype for Doom wads
+de5c40a8 | author 2026-12-13T17:52:50+00:00 | commit 2026-12-13T17:52:50+00:00 | PR/209: Mia McMahill: Remove incorrect Boom/linuxdoom demo, add correct Boom and various others
+49a0cd3a | author 2026-12-12T16:14:57+00:00 | commit 2026-12-12T16:14:57+00:00 | move to the right place.
+503014b4 | author 2026-12-12T15:11:13+00:00 | commit 2026-12-12T15:11:13+00:00 | forgot to add the test result.
+6a3a6107 | author 2026-12-12T13:13:30+00:00 | commit 2026-12-12T13:13:30+00:00 | PR/206: soma0212: keep the annotation terminator inside the field in parse_extra
+b489e429 | author 2026-12-11T23:57:40+00:00 | commit 2026-12-11T23:57:40+00:00 | Disable landlock with -S (Charles G Waldman)
+0080d12c | author 2026-12-11T23:56:07+00:00 | commit 2026-12-11T23:56:07+00:00 | Microsoft Money database (Jet 4 / MSISAM engine) (Lee Dowon)
+4b38cd74 | author 2026-12-11T23:50:23+00:00 | commit 2026-12-11T23:50:23+00:00 | Add support for parsing Matter OTA firmware update files. These files are used by the Matter protocol to provide generic devices with a firmware upgrade. (Yacin Belmihoub-Martel)
+8b0870fd | author 2026-12-11T23:46:09+00:00 | commit 2026-12-11T23:46:09+00:00 | PR/207: soma0212: move the nofork check to the fork path in uncompressbuf
+25e99579 | author 2026-12-10T22:32:29+00:00 | commit 2026-12-10T22:32:29+00:00 | PR/205: soma0212: bound the record length before advancing uc in simh_parse
+43504829 | author 2026-12-06T13:19:43+00:00 | commit 2026-12-06T13:19:43+00:00 | PR/204: soma0212: looks_ucs16 appends the high surrogate to ubf before it records it in hi, so a surrogate pair lands in ubf twice, once as the bare half and once as the decoded code point, and *ulen runs one high per astral character. file_ascmagic_with_encoding hands ubf straight to encode_utf8, which renders the stray half as the cesu-8 sequence ed a0 bd, so a plain utf-16 file holding U+1F600 makes the text pass of softmagic run over 41 ed a0 bd f0 9f 98 80 42 instead of 41 f0 9f 98 80 42 and every later offset shifts by three bytes.  the same loop also returns success with hi still set, which reports a file whose trailing pair is truncated as valid utf-16, and looks_ucs32 lets a bare surrogate code point through the same way.  file_looks_utf8 already refuses surrogate encodings via accept_ranges, so the cheaper fix is to hold the two wide decoders to that same invariant rather than teach encode_utf8 to defend itself; rerunning the decode over tests/utf16xmlsvg.testfile gives the same 2781 code points and the same utf8 bytes, and behavior changes only on astral pairs and on ill-formed input.
+86483e44 | author 2026-12-03T14:56:06+00:00 | commit 2026-12-03T14:56:06+00:00 | For DER types, return a deterministic sorting value instead of 0 so the reproducible builds work (Jan-Benedict Glaw)
+0eec8fb0 | author 2026-11-30T18:31:52+00:00 | commit 2026-11-30T18:31:52+00:00 | PR/823: liweitianux: fix dragonfly note parsing.
+42a5448a | author 2026-11-29T17:41:24+00:00 | commit 2026-11-29T17:41:24+00:00 | Trim down to the basename of the file for reproducible builds (Jan-Benedict Glaw) While here use +=2 instead of 2 ++
+b693eed3 | author 2026-11-26T14:59:51+00:00 | commit 2026-11-26T14:59:51+00:00 | Check the parameter values for -P for validity (leoli236)
+ac156c8b | author 2026-11-26T14:53:30+00:00 | commit 2026-11-26T14:53:30+00:00 | When -E error out for unreadable files as documented (leoli236)
+2f859db9 | author 2026-11-26T14:39:31+00:00 | commit 2026-11-26T14:39:31+00:00 | PR/202: soma0212: fix misaligned loads in cdf_read_property_info and cdf_unpack_catalog
+4fd573d0 | author 2026-11-24T18:32:57+00:00 | commit 2026-11-24T18:32:57+00:00 | PR/201: soma0212: terminate p->s before strtoull for .o indirect offsets in mget
+dc8e874a | author 2026-11-24T18:30:14+00:00 | commit 2026-11-24T18:30:14+00:00 | PR/200: soma0212: treat O_CREAT and O_TRUNC as writes in the open rules
+dc7ba212 | author 2026-11-21T17:52:55+00:00 | commit 2026-11-21T17:52:55+00:00 | remove the empty env
+981b4370 | author 2026-11-21T14:03:20+00:00 | commit 2026-11-21T14:03:20+00:00 | Use the head of the lha package. the older tag does not build anymore with recent versions of gcc because of -Wimpilicit-int
+d4cb4f64 | author 2026-11-20T15:07:20+00:00 | commit 2026-11-20T15:07:20+00:00 | Add v8 support for RV565 (Ayushman Bhattacharya)
+6da1ce89 | author 2026-11-20T14:54:54+00:00 | commit 2026-11-20T14:54:54+00:00 | PR/195: soma0212: check for tm->year bounds
+3bdd224d | author 2026-11-20T14:51:10+00:00 | commit 2026-11-20T14:51:10+00:00 | PR/196: soma0212: prevent reads past end of buffer in the /f case.
+cdce0661 | author 2026-11-20T14:47:05+00:00 | commit 2026-11-20T14:47:05+00:00 | PR/197: soma0212: use futimens() to prevent TOCTOU where is available.
+fcb7b503 | author 2026-11-20T14:42:38+00:00 | commit 2026-11-20T14:42:38+00:00 | PR/198: Kenneth Shaw: Fix bug introduced with the unaligned cdf fix, and add tests.
+32b180f3 | author 2026-11-20T14:38:33+00:00 | commit 2026-11-20T14:38:33+00:00 | PR/199: Kenneth Shaw: Fix comma printing, and incorrect constant inside ifdef
+bbffb78d | author 2026-11-14T15:33:35+00:00 | commit 2026-11-14T15:33:35+00:00 | PR/194: 0xdevalias: Add Apple Photos property list journal magic
+4c98a9ea | author 2026-11-14T15:31:33+00:00 | commit 2026-11-14T15:31:33+00:00 | fix sunway
+e21714a4 | author 2026-11-14T15:27:46+00:00 | commit 2026-11-14T15:27:46+00:00 | PR/193: cheznewa Add Sunway (custom unofficial number for the Sunway/SW-64 instruction set)
+204cf586 | author 2026-11-14T14:59:51+00:00 | commit 2026-11-14T14:59:51+00:00 | PR/192: sevaksargsyan: g->charjump was adjusted to &g->charjump[-(CHAR_MIN)] in computejumps() so that it can be indexed by signed chars; undo the adjustment before freeing it, same as regfree() does.
+8f2696b2 | author 2026-11-12T20:26:12+00:00 | commit 2026-11-12T20:26:12+00:00 | PR/822: Ayushman Bhattacharya: Magic for RV565 video, now with format version 7
+b778217d | author 2026-11-09T18:36:40+00:00 | commit 2026-11-09T18:36:40+00:00 | Clamp paramaters to SIZE_MAX / 2 to prevent overflows (runpei miao)
+87e3caac | author 2026-11-09T18:28:10+00:00 | commit 2026-11-09T18:28:10+00:00 | bump ruby to beat the bump of html in sgml:1.53 (Olav Moerkrid)
+f851f46b | author 2026-11-03T20:58:12+00:00 | commit 2026-11-03T20:58:12+00:00 | Oops forgot to add that as part of PR/186
+f5e28671 | author 2026-11-03T12:55:04+00:00 | commit 2026-11-03T12:55:04+00:00 | Portability fixes from Yegor Yefremov
+584caf71 | author 2026-10-30T14:28:30+00:00 | commit 2026-10-30T14:28:30+00:00 | remove debugging printf.
+e538991a | author 2026-10-29T19:08:29+00:00 | commit 2026-10-29T19:08:29+00:00 | remove unused label
+589c6a61 | author 2026-10-29T19:07:45+00:00 | commit 2026-10-29T19:07:45+00:00 | PR/188: soma0212: fix use after free
+b41051b7 | author 2026-10-29T18:58:30+00:00 | commit 2026-10-29T18:58:30+00:00 | PR/190: Artem Novak: recognize Casio graphing calculator files
+457e44b8 | author 2026-10-29T18:54:31+00:00 | commit 2026-10-29T18:54:31+00:00 | PR/186: jtbandes: Add MCAP
+6bed5886 | author 2026-10-29T18:51:31+00:00 | commit 2026-10-29T18:51:31+00:00 | PR/187: soma0212: treat a short read in buffer_File as an error
+8f17d5e5 | author 2026-10-29T18:49:48+00:00 | commit 2026-10-29T18:49:48+00:00 | PR/188: soma0212: fix inverted test and double free
+a263c904 | author 2026-10-29T18:19:14+00:00 | commit 2026-10-29T18:19:14+00:00 | PR/191: soma0212: don't leave tv_sec uninitialized in cdf_timestamp_to_timespec
+41b11230 | author 2026-10-22T19:11:42+00:00 | commit 2026-10-22T19:11:42+00:00 | PR/814: p_turczak@wiwa.de: Add STEP file format detection for 3D-CAD data
+81c1be79 | author 2026-10-22T19:10:22+00:00 | commit 2026-10-22T19:10:22+00:00 | PR/813: douzeb: YBLOB post-quantum object storage format support
+751b6497 | author 2026-10-22T19:08:56+00:00 | commit 2026-10-22T19:08:56+00:00 | PR/794: SINN: Fix SEGV on Android-4.4 by checking setlocale return and regex ranges.
+fa063973 | author 2026-10-22T16:10:30+00:00 | commit 2026-10-22T16:10:30+00:00 | PR/815: lav: Text containing SO/SI (0x0e/0x0f) is classified as "data", even when it is ordinary terminal-formatted text.
+d0cf7501 | author 2026-10-22T15:59:50+00:00 | commit 2026-10-22T15:59:50+00:00 | PR/816: shb: garbage version for text containing "%PDF-", wrong version for UTF-8 BOM PDFs
+ba72caa5 | author 2026-10-22T15:55:33+00:00 | commit 2026-10-22T15:55:33+00:00 | TrueType fonts lose their MIME type since the FontKit change (Nicolas Grekas)
+f09f5f37 | author 2026-10-22T15:53:54+00:00 | commit 2026-10-22T15:53:54+00:00 | recognize SH4A no-FPU ELF objects (Artem Novak)
+0b3fad95 | author 2026-10-22T15:45:54+00:00 | commit 2026-10-22T15:45:54+00:00 | Properly check offset
+f54b0776 | author 2026-10-22T15:44:03+00:00 | commit 2026-10-22T15:44:03+00:00 | PR/183:soma0121: file_pipe2file sets umask(0) around mkstemp and restores it afterwards. umask is process-wide, so in a threaded libmagic consumer any file another thread creates during that window gets no umask applied: open(path, O_CREAT, 0666) under umask 022 comes out 0666. the window opens whenever magic_descriptor is handed a pipe or socket whose data starts with an ELF header (file_tryelf -> file_pipe2file), so whoever supplies that stream can keep reopening it. with one thread identifying a 256-byte ELF header from pipes and another creating files under umask 022, 33715 of 200000 files came out 0666; with umask(0177) it is 0 of 200000 and the tests still pass. 0177 also keeps the temporary 0600 on libcs whose mkstemp honours the umask. a file created concurrently can still pick up the temporary mask, but that only makes it more restrictive, never group or world writable.
+4ee5ca8f | author 2026-10-16T14:19:05+00:00 | commit 2026-10-16T14:19:05+00:00 | check offset before copying (found by oss-fuzz)
+f7f841f1 | author 2026-10-14T17:51:29+00:00 | commit 2026-10-14T17:51:29+00:00 | handle renaming of file_ca.readme to file.readme
+4eae60a6 | author 2026-10-14T16:54:08+00:00 | commit 2026-10-14T16:54:08+00:00 | PR/181: soma0121: fix infinite loop in cdf_unpack_catalog on zero-length record
+f1100515 | author 2026-10-13T18:39:56+00:00 | commit 2026-10-13T18:39:56+00:00 | PR/798: Anton Monroe: Search more for info files.
+9184ead1 | author 2026-10-13T18:38:06+00:00 | commit 2026-10-13T18:38:06+00:00 | PR/799: Anton Monroe: Trim cr/eof for __OS2__
+8dea80fa | author 2026-10-13T18:03:46+00:00 | commit 2026-10-13T18:03:46+00:00 | PR/804: will2397: Don't try to print NULL.
+712375c5 | author 2026-10-13T17:45:51+00:00 | commit 2026-10-13T17:45:51+00:00 | PR/807: Huimin Zeng: the lifecycle of fnamebuf is complicated so use a local copy to avoid use-after-free
+bcbb6064 | author 2026-10-13T16:26:49+00:00 | commit 2026-10-13T16:26:49+00:00 | PR/808: mgl: Don't use unaligned pointers
+06ac9cb3 | author 2026-10-13T16:22:27+00:00 | commit 2026-10-13T16:22:27+00:00 | Undo previous, it beats Word docs and other zip files now
+7b292d2a | author 2026-10-13T16:15:52+00:00 | commit 2026-10-13T16:15:52+00:00 | PR/789: david.hedley: Bump zip to beat DOS/MBR RCVS: ----------------------------------------------------------------------
+09eb1aa0 | author 2026-10-13T15:59:45+00:00 | commit 2026-10-13T15:59:45+00:00 | fix typo
+dd0ce2be | author 2026-10-13T15:56:01+00:00 | commit 2026-10-13T15:56:01+00:00 | PR/811: polluks: Add autodocs
+e05b2cae | author 2026-10-13T15:54:30+00:00 | commit 2026-10-13T15:54:30+00:00 | more careful with ifdefs for unused variables
+029e5bae | author 2026-10-13T15:54:12+00:00 | commit 2026-10-13T15:54:12+00:00 | PR/812: mgl: NUL terminate string passed to cdf_app_to_mime()
+7136dcd9 | author 2026-10-13T14:17:13+00:00 | commit 2026-10-13T14:17:13+00:00 | Fix from Lawrence D'Oliveiro
+2bd95557 | author 2026-10-12T16:26:17+00:00 | commit 2026-10-12T16:26:17+00:00 | Add tarantool tests (Sergey Bronnikov)
+b4c112c6 | author 2026-10-12T16:18:39+00:00 | commit 2026-10-12T16:18:39+00:00 | Add support for Neversight (from support at neversight dot com)
+c3ff6ac2 | author 2026-10-12T16:16:56+00:00 | commit 2026-10-12T16:16:56+00:00 | From Link Mauve, update mime for nintendo roms https://www.iana.org/assignments/media-types/application/vnd.nintendo.nitro.rom
+0a4e6759 | author 2026-10-10T15:47:56+00:00 | commit 2026-10-10T12:01:16-04:00 | Add tarantool (Sergey Bronnikov)
+5823e047 | author 2026-10-04T20:51:43+00:00 | commit 2026-10-10T12:01:16-04:00 | More plan9 executable archs from Grayson Tinker
+a1479e90 | author 2026-10-03T19:07:47+00:00 | commit 2026-10-10T12:01:16-04:00 | LD_PRELOAD change
+75dc3587 | author 2026-10-03T19:07:33+00:00 | commit 2026-10-10T12:01:16-04:00 | catch up with missing stuff was moved to the missing directory.
+b3aa8f75 | author 2026-10-03T19:03:10+00:00 | commit 2026-10-10T12:01:16-04:00 | seccomp functions return negative errno's and 0 for success.
+e3ac30d2 | author 2026-10-03T18:56:14+00:00 | commit 2026-10-10T12:01:16-04:00 | GitHub/179: wehrwolfmann: Don't install the seccomp filter when LD_PRELOAD is set
+5e41e168 | author 2026-10-03T18:53:32+00:00 | commit 2026-10-10T12:01:16-04:00 | GitHub/180: landfillbaby: riff: fix WebP VP8L alpha detection
+dc32b7e3 | author 2026-09-28T20:02:56+00:00 | commit 2026-10-10T12:01:16-04:00 | PR/801: Leon: Add compression types for MAME disk images
+8f104500 | author 2026-09-28T19:24:23+00:00 | commit 2026-10-10T12:01:16-04:00 | PR/803: polluks: Add Ninja Tracker Plus
+98038627 | author 2026-09-28T15:48:36+00:00 | commit 2026-10-10T12:01:16-04:00 | PR/810: suyuanwang: NUL terminate the directory name in debugging code.
+08f1381d | author 2026-09-20T19:02:14+00:00 | commit 2026-10-10T12:01:16-04:00 | Allow dup3 for the archs that use it to emulate dup2 (Lars Corneliussen)
+c103bdc5 | author 2026-09-20T17:52:25+00:00 | commit 2026-10-10T12:01:16-04:00 | Add support for Apple Sparse Image (ASIF) format (Guy Harris)
+5ceeb27f | author 2026-08-29T14:48:46+00:00 | commit 2026-10-10T12:01:16-04:00 | Fix default magic location (Cameron Armstrong)
+5e57b94c | author 2026-08-28T14:26:57-04:00 | commit 2026-08-28T14:26:57-04:00 | make executable
+f0cb2aa5 | author 2026-08-28T17:27:14+00:00 | commit 2026-08-28T17:27:14+00:00 | PR/802: Kid: Add env -S to commands
+aea115be | author 2026-08-28T17:18:01+00:00 | commit 2026-08-28T17:18:01+00:00 | PR/795: polluks: Add bitmap font
+6926336f | author 2026-08-28T15:48:22+00:00 | commit 2026-08-28T15:48:22+00:00 | Add support for parsing old Portable Executables which are not COFF based. They are used by: - Windows NT 3.1 ePDK (September 1991, build 196) - Windows NT 3.1 PDK1 (October 1991) - Microsoft C/C++ 7.0
+2220970c | author 2026-08-28T15:45:34+00:00 | commit 2026-08-28T15:45:34+00:00 | Limit memory use from the cdf parser (Acts1631)
+b6f64801 | author 2026-08-28T15:37:16+00:00 | commit 2026-08-28T15:37:16+00:00 | Recognize AaruFormat images (Mike Swanson)
+b01da8dd | author 2026-08-28T15:34:29+00:00 | commit 2026-08-28T15:34:29+00:00 | more changes
+24bbf7f7 | author 2026-08-28T15:34:20+00:00 | commit 2026-08-28T15:34:20+00:00 | add brackets around strings
+c15a8178 | author 2026-08-28T15:33:00+00:00 | commit 2026-08-28T15:33:00+00:00 | teach file about snapshots (Taylor Campbell)
+facbbe7a | author 2026-08-28T15:26:23+00:00 | commit 2026-08-28T15:26:23+00:00 | Add amiga port (Cameron Armstrong)
+1d7c7c07 | author 2026-08-28T15:12:29+00:00 | commit 2026-08-28T15:12:29+00:00 | fix check that caused an extra space to be printed.
+ea59758e | author 2026-08-28T13:35:35+00:00 | commit 2026-08-28T13:35:35+00:00 | move substitute implementations into missing
+dcf34952 | author 2026-08-27T17:37:15+00:00 | commit 2026-08-27T17:37:15+00:00 | PR/785: hexa: Disable execute restrictions for now. On NixOS and Fedora this breaks executing binaries like bzip2
+f7185a13 | author 2026-08-23T20:44:30+00:00 | commit 2026-08-23T20:44:30+00:00 | Recognize MIPS COFF executables compiled by an old MS compiler. These executables have optional COFF header which is 160 bytes long. Can be found in Windows NT 3.1 April 1991 build (WOW Reversi MIPS Demo). (from pali)
+9de57c0b | author 2026-08-20T14:30:08+00:00 | commit 2026-08-20T14:30:08+00:00 | fix missing _
+db69d9fe | author 2026-08-17T08:58:26+00:00 | commit 2026-08-17T08:58:26+00:00 | Add Fabylon FAB2 book container (Martijn Benders)
+711ccc26 | author 2026-08-05T07:29:07+00:00 | commit 2026-08-05T07:29:07+00:00 | Recognize COFF object files and executables with mask 0x8080 Mask 0x8080 is set by older version of MS CL386.EXE compiler. (from pali)
+565c7caf | author 2026-08-03T08:07:26+00:00 | commit 2026-08-03T08:07:26+00:00 | Prevent misdetection that matches MIPS COFF binaries with 7 sections and they are detected as an LFS filesystem image. (from pali)
+1079438b | author 2026-08-03T08:04:54+00:00 | commit 2026-08-03T08:04:54+00:00 | Check the length of the Windows COFF Optional Header in Portable Executables before reading it. This prevents reading and parsing Windows COFF Optional Header if is not present. (from pali)
+61e0e1c1 | author 2026-08-02T11:55:45+00:00 | commit 2026-08-02T11:55:45+00:00 | Remove url (Michael Kebe)
+4263527b | author 2026-07-31T16:46:15+00:00 | commit 2026-07-31T16:46:15+00:00 | Add nfdump
+78ca8eda | author 2026-07-12T11:33:19+00:00 | commit 2026-07-12T11:33:19+00:00 | Add mime for XBM (r1w1s1)
+d330264f | author 2026-07-12T11:32:02+00:00 | commit 2026-07-12T11:32:02+00:00 | Use snprintf (orbisai security)
+54296600 | author 2026-07-06T14:44:41+00:00 | commit 2026-07-06T14:44:41+00:00 | Add LMDB
+7fdb7bf9 | author 2026-06-28T23:25:49+00:00 | commit 2026-06-28T23:25:49+00:00 | Add st_flags printing support.
+61d32c41 | author 2026-06-24T22:10:05+00:00 | commit 2026-06-24T22:10:05+00:00 | PR/174: Nathan Scott: Add sysstat sar data file detection
+b610530d | author 2026-06-09T20:39:31+00:00 | commit 2026-06-09T20:39:31+00:00 | PR/173: neheb: Allow U+0000 (NUL) in UTF-16/32 text detection
+558181b8 | author 2026-06-08T22:16:44+00:00 | commit 2026-06-08T22:16:44+00:00 | add missing endif
+bccec717 | author 2026-06-08T21:05:38+00:00 | commit 2026-06-08T21:05:38+00:00 | comment out lrzip and explain why this time
+4e059e0b | author 2026-06-08T20:27:11+00:00 | commit 2026-06-08T20:27:11+00:00 | Fix LZ4 support, enable LRZIP
+b2ec6f7c | author 2026-06-08T20:08:35+00:00 | commit 2026-06-08T20:08:35+00:00 | note lz4
+720797ad | author 2026-06-08T16:06:51-04:00 | commit 2026-06-08T16:06:51-04:00 | commit
+6f542ce1 | author 2026-06-08T20:04:41+00:00 | commit 2026-06-08T20:04:41+00:00 | First pass at lz4 support (untested)
+eb754ace | author 2026-06-07T23:44:12+00:00 | commit 2026-06-07T23:44:12+00:00 | welcome to 5.48
+65258d43 | author 2026-06-07T22:40:58+00:00 | commit 2026-06-07T22:40:58+00:00 | PR/775: svmdhdvn: Add missing newlines
+a35b20d2 | author 2026-06-02T22:05:09+00:00 | commit 2026-06-02T22:05:09+00:00 | PR/688: ea9dtx: Remove second magic "require" that was less strict than the first one.
+c5254336 | author 2026-06-02T19:58:38+00:00 | commit 2026-06-02T19:58:38+00:00 | PR/712: jsummers: fix for a file with a single CR
+a491d83b | author 2026-06-02T19:41:27+00:00 | commit 2026-06-02T19:41:27+00:00 | Add nix
+ad878362 | author 2026-06-02T18:47:23+00:00 | commit 2026-06-02T18:47:23+00:00 | PR/692: adepasquale: Handle binary emails
+c5258b57 | author 2026-06-02T18:16:34+00:00 | commit 2026-06-02T18:16:34+00:00 | PR/699: pertusus: Fix info detection
+73b3f895 | author 2026-06-02T17:57:22+00:00 | commit 2026-06-02T17:57:22+00:00 | fix typo
+bcd62470 | author 2026-06-02T17:50:54+00:00 | commit 2026-06-02T17:50:54+00:00 | PR/713: georges: Handle csv with only 2 fields.
+6d187156 | author 2026-06-02T17:44:28+00:00 | commit 2026-06-02T17:44:28+00:00 | PR/756: davidsong: Add SBIG CCD files
+02950949 | author 2026-06-02T17:33:48+00:00 | commit 2026-06-02T17:33:48+00:00 | PR/770: gabriel-vasile: Make media types consistent.
+4ae752d1 | author 2026-06-02T17:32:17+00:00 | commit 2026-06-02T17:32:17+00:00 | Pr/758: davidsong: Improve MacPaint
+3d88e254 | author 2026-06-02T17:29:55+00:00 | commit 2026-06-02T17:29:55+00:00 | PR/757: davidsong: more interleaf magic
+bc896810 | author 2026-06-02T17:28:15+00:00 | commit 2026-06-02T17:28:15+00:00 | PR/759: davidsong: Add sun icon magic
+17fee377 | author 2026-06-02T17:26:42+00:00 | commit 2026-06-02T17:26:42+00:00 | PR/761: ilia: Limit cdf sat allocation
+11acf5a6 | author 2026-06-02T17:19:02+00:00 | commit 2026-06-02T17:19:02+00:00 | PR/762: FuzzAnything: Prevent NULL pointer dereference
+92f98aef | author 2026-06-02T17:16:59+00:00 | commit 2026-06-02T17:16:59+00:00 | PR/763: FuzzAnything: Prevent crash with empty search
+010f8737 | author 2026-06-02T17:05:51+00:00 | commit 2026-06-02T17:05:51+00:00 | PR/767: tobil: Fix out-of-bounds read in from_oct
+ae686698 | author 2026-06-02T16:59:22+00:00 | commit 2026-06-02T16:59:22+00:00 | PR/771: polluks: Add Mii data
+ff4fbd50 | author 2026-06-02T16:56:40+00:00 | commit 2026-06-02T16:56:40+00:00 | PR/772: mike_menny: Check for NULL in gettag()
+3baaed60 | author 2026-06-02T16:53:30+00:00 | commit 2026-06-02T16:53:30+00:00 | PR/773: polluks: Add acorn magic
+c69366db | author 2026-05-25T14:07:05+00:00 | commit 2026-05-25T14:07:05+00:00 | No need to keep going if we are going to error out, and prevents a potential integer overflow reported by u3612707 at connect dot hku dot hk
+c1887da6 | author 2026-05-17T17:30:59+00:00 | commit 2026-05-17T17:30:59+00:00 | Fix EXFAT detection (David Timber)
+7a2b2a4b | author 2026-05-17T17:10:25+00:00 | commit 2026-05-17T17:10:25+00:00 | Handle parsing guids in big endian machines (Christoph Biedl)
+44cfb238 | author 2026-05-16T15:21:40+00:00 | commit 2026-05-16T15:21:40+00:00 | Don't regfree() if regcomp() failed. Steve Grubb
+e37b7777 | author 2026-05-14T18:54:27+00:00 | commit 2026-05-14T18:54:27+00:00 | Fix builds with seccomp disabled (Christoph Biedl)
+39831ae3 | author 2026-05-14T02:00:00+00:00 | commit 2026-05-14T02:00:00+00:00 | fix continuation levels (Paul E. Jones)
+328c416f | author 2026-05-13T17:57:13+00:00 | commit 2026-05-13T17:57:13+00:00 | AES files >= Version 2 have tags (Paul E. Jones)
+15731bc9 | author 2026-05-11T18:24:04+00:00 | commit 2026-05-11T18:24:04+00:00 | landlock support
+86db9691 | author 2026-05-11T18:23:16+00:00 | commit 2026-05-11T18:23:16+00:00 | Add landlock
+98093b2c | author 2026-05-11T18:21:39+00:00 | commit 2026-05-11T18:21:39+00:00 | Add copyright
+752ff70b | author 2026-05-11T17:00:20+00:00 | commit 2026-05-11T17:00:20+00:00 | limit length of string because it might not be NUL terminated
+c18098f7 | author 2026-05-11T16:19:42+00:00 | commit 2026-05-11T16:19:42+00:00 | This adds landlock to the existing sandbox. Unlike seccomp, it is much less prone to breaking when dependencies or features change. It isolates filesystem and network where possible using the kernel lsm which is available on modern distros by default.
+d1253f68 | author 2026-05-11T16:06:03+00:00 | commit 2026-05-11T16:06:03+00:00 | Improvements to seccomp from valoq: The ERRNO_RULE allows to add new syscalls which may be used by new versions of dependencies. As a result any changes in dependencies that use these syscalls lead to a graceful fallback instead of killing the process. Also allow only readonly access in normal operation.
+21a73875 | author 2026-05-10T01:25:02+00:00 | commit 2026-05-10T01:25:02+00:00 | PR/169: Paul E. Jones: More precise magic for AES
+c3ff0263 | author 2026-05-10T01:23:57+00:00 | commit 2026-05-10T01:23:57+00:00 | REmove +'s
+f717ec77 | author 2026-05-10T01:15:16+00:00 | commit 2026-05-10T01:15:16+00:00 | PR/168: Yuvraj Saxena: Add Fuchsia archive
+df433bfc | author 2026-05-09T22:44:32+00:00 | commit 2026-05-09T22:44:32+00:00 | Check for end of line (evilrabbit @ tutamail dot com)
+4aeb7e02 | author 2026-05-09T22:41:29+00:00 | commit 2026-05-09T22:41:29+00:00 | Limit size of FILE_PSTRING (evilrabbit @ tutamail dot com)
+d04eb416 | author 2026-05-09T22:34:29+00:00 | commit 2026-05-09T22:34:29+00:00 | Check for val == NULL and set EFAULT. Don't need ms for getmaxparam. (evilrabbit @ tutamail dot com)
+c026fc1f | author 2026-05-09T22:30:49+00:00 | commit 2026-05-09T22:30:49+00:00 | Add decl for magic_getmaxparam
+a85d02b5 | author 2026-05-09T22:30:16+00:00 | commit 2026-05-09T22:30:16+00:00 | Add checks for out of range parameters (evilrabbit @ tutamail dot com)
+a5690bd7 | author 2026-05-09T22:17:17+00:00 | commit 2026-05-09T22:17:17+00:00 | Prevent incorrect result for nbytes > 2GB (which needs a custom configuration) (evilrabbit @ tutamail dot com)
+b75b4ac5 | author 2026-05-09T22:14:09+00:00 | commit 2026-05-09T22:14:09+00:00 | Add missing check to prevent subtraction underflow. (evilrabbit @ tutamail dot com)
+838a0b70 | author 2026-05-09T22:11:41+00:00 | commit 2026-05-09T22:11:41+00:00 | The available input size is in *n not bytes_max (evilrabbit @ tutamail dot com)
+c2e00c1d | author 2026-05-09T22:08:32+00:00 | commit 2026-05-09T22:08:32+00:00 | Clamp year to avoid running the loop many times. (evilrabbit @ tutamail dot com)
+3cc40b98 | author 2026-05-09T22:06:12+00:00 | commit 2026-05-09T22:06:12+00:00 | Avoid reading past EOB for sections with length < 2 (evilrabbit @ tutamail dot com)
+fa8658e0 | author 2026-05-09T22:04:06+00:00 | commit 2026-05-09T22:04:06+00:00 | Fix memory leak in lrzip decompressor (evilrabbit @ tutamail dot com)
+e40e79b0 | author 2026-05-09T20:08:12+00:00 | commit 2026-05-09T20:08:12+00:00 | Add session layout (Silas Poulson)
+10cf3c8b | author 2026-05-09T20:03:34+00:00 | commit 2026-05-09T20:03:34+00:00 | dd partclone by etidart
+0d8c41d7 | author 2026-04-30T18:40:15+00:00 | commit 2026-04-30T18:40:15+00:00 | Make magic stronger using only known versions to further process the magic (Teemu Hukkanen)
+bb8edd19 | author 2026-04-30T16:16:47+00:00 | commit 2026-04-30T16:16:47+00:00 | New Atari-st magic from Teemu Hukkanen
+6bb1b445 | author 2026-04-24T19:14:02+00:00 | commit 2026-04-24T19:14:02+00:00 | Add missing bounds check (Alexandru Hossu)
+1632db81 | author 2026-04-20T14:53:18+00:00 | commit 2026-04-20T14:53:18+00:00 | Add Coff for OMNI VM (Pali)
+2866af2e | author 2026-04-19T20:19:20+00:00 | commit 2026-04-19T20:19:20+00:00 | fix typo
+d3ea09d1 | author 2026-04-19T20:17:41+00:00 | commit 2026-04-19T20:17:41+00:00 | Regognize mips R4000 compiled with MSVC (Pali)
+df26cccb | author 2026-04-19T19:58:28+00:00 | commit 2026-04-19T19:58:28+00:00 | mention new types in log.
+554b77bf | author 2026-04-19T19:57:35+00:00 | commit 2026-04-19T19:57:35+00:00 | Use beguid
+ea095db9 | author 2026-04-19T19:57:14+00:00 | commit 2026-04-19T19:57:14+00:00 | document swap.[ch]
+797a2755 | author 2026-04-19T19:56:49+00:00 | commit 2026-04-19T19:56:49+00:00 | Add LE/BE GUID
+a2911ef3 | author 2026-04-19T19:14:57+00:00 | commit 2026-04-19T19:14:57+00:00 | PR/755: MysteryBlokHea: Add zim
+246021fd | author 2026-04-17T15:24:30+00:00 | commit 2026-04-17T15:24:30+00:00 | PR/686: rmoeller: Recognize FreeBSD lua interpreter
+8636dab6 | author 2026-04-17T15:22:11+00:00 | commit 2026-04-17T15:22:11+00:00 | PR/697: prosfilaes: Add Audfprint magic
+fa87529f | author 2026-04-17T15:18:41+00:00 | commit 2026-04-17T15:18:41+00:00 | PR/733: Sniper733: Fix and add tests for APNG files.
+b56d6d20 | author 2026-04-17T15:13:18+00:00 | commit 2026-04-17T15:13:18+00:00 | PR/736: davidsong: Add crunch magic
+ec618988 | author 2026-04-17T15:08:14+00:00 | commit 2026-04-17T15:08:14+00:00 | PR/737: davidsong: Add MOST CFF
+39deb349 | author 2026-04-17T15:06:27+00:00 | commit 2026-04-17T15:06:27+00:00 | Ack kerwin's fixes.
+3e07a56f | author 2026-04-17T15:04:21+00:00 | commit 2026-04-17T15:04:21+00:00 | check offset before assigning pointer (kerwin)
+1e736ab4 | author 2026-04-17T14:58:57+00:00 | commit 2026-04-17T14:58:57+00:00 | Limit the number of entries to prevent integer overflow on 32 bits (kerwin)
+3b847f67 | author 2026-04-17T14:55:18+00:00 | commit 2026-04-17T14:55:18+00:00 | Add validation that the number of magic entries is reasonable (kerwin)
+53de5ad4 | author 2026-04-17T14:47:03+00:00 | commit 2026-04-17T14:47:03+00:00 | Prevent integer overflow on large buffers (kerwin)
+8b47990f | author 2026-04-17T14:43:18+00:00 | commit 2026-04-17T14:43:18+00:00 | PR/467, revert to the original mime
+37a7d203 | author 2026-04-17T13:35:33+00:00 | commit 2026-04-17T13:35:33+00:00 | PR/738: b-at-bareos: add Bareos Volume full identification, add Bareos Disaster Recovery Image
+7f9c1576 | author 2026-04-17T12:52:29+00:00 | commit 2026-04-17T12:52:29+00:00 | Add DTSZ magic
+d3d9544d | author 2026-04-16T20:25:40+00:00 | commit 2026-04-16T20:25:40+00:00 | PR/715: isao: Add osu (commented) and osr files
+3e9c92e0 | author 2026-04-16T20:21:26+00:00 | commit 2026-04-16T20:21:26+00:00 | PR/717: maarten: Add UDD magic
+c1962036 | author 2026-04-16T19:50:52+00:00 | commit 2026-04-16T19:50:52+00:00 | PR/741: fractale: Add support for .sparseimage format
+a5905d1e | author 2026-04-16T19:46:30+00:00 | commit 2026-04-16T19:46:30+00:00 | PR/732: maarten: Add Jasc Paint Shop Pro Browser files
+0bf36ae0 | author 2026-04-16T19:22:53+00:00 | commit 2026-04-16T19:22:53+00:00 | PR/716: maarten: Add DMG
+6973b6b2 | author 2026-04-16T19:12:15+00:00 | commit 2026-04-16T19:12:15+00:00 | PR/724: polluks: Support for 1st Word Plus
+0c3ec03c | author 2026-04-16T18:17:04+00:00 | commit 2026-04-16T18:17:04+00:00 | PR/719: yscialom: Strengthen c++ magic
+16afbc1f | author 2026-04-16T18:06:17+00:00 | commit 2026-04-16T18:06:17+00:00 | PR/731: nicolasmeric: Comment out weak magic
+b1ffe62c | author 2026-04-16T17:32:24+00:00 | commit 2026-04-16T17:32:24+00:00 | PR/726: davidsong: Add MIME to Amiga Workbench icons
+c8b1576e | author 2026-04-16T17:27:00+00:00 | commit 2026-04-16T17:27:00+00:00 | PR/727: Helge Kerutzmann: Fix doc issues
+474962d1 | author 2026-04-16T17:09:52+00:00 | commit 2026-04-16T17:09:52+00:00 | PR/730: Leon: change Web/P -> WebP
+94f34426 | author 2026-04-16T15:13:19+00:00 | commit 2026-04-16T15:13:19+00:00 | PR/740: davidsong: Add andrew
+bd6b73c1 | author 2026-04-16T15:06:17+00:00 | commit 2026-04-16T15:06:17+00:00 | PR/742: davidsong: Add autocad slide
+e2e9d2ee | author 2026-04-16T15:01:10+00:00 | commit 2026-04-16T15:01:10+00:00 | PR/743: davidsong: Add Fiasco
+2e5ac09a | author 2026-04-16T14:54:52+00:00 | commit 2026-04-16T14:54:52+00:00 | PR/744: davidsong: Add MRF
+cfa47a56 | author 2026-04-15T22:31:03+00:00 | commit 2026-04-15T22:31:03+00:00 | comment out dup
+619f9566 | author 2026-04-15T22:26:36+00:00 | commit 2026-04-15T22:26:36+00:00 | PR/747: davidsong: Add compuserve RLE
+0f38a233 | author 2026-04-15T22:16:46+00:00 | commit 2026-04-15T22:16:46+00:00 | PR/748: davidsong: Add FaceSaver magic
+12b76648 | author 2026-04-15T20:00:20+00:00 | commit 2026-04-15T20:00:20+00:00 | PR/745: streamout: Don't flush when trying to set negative offsets     on pipes, just continue, fixes 'cat file.zip | file -'
+63c161a8 | author 2026-04-15T17:29:21+00:00 | commit 2026-04-15T17:29:21+00:00 | PR/750: antiomie8: According to https://www.rfc-editor.org/rfc/rfc9239.pdf the mime type for javascript is text/javascript not application/javascript.
+0d435dc7 | author 2026-04-15T16:56:41+00:00 | commit 2026-04-15T16:56:41+00:00 | PR/752: vmihalko: Add qemu compression formats
+fa66260f | author 2026-04-15T16:53:39+00:00 | commit 2026-04-15T16:53:39+00:00 | PR/753: vmihalko: Fix race is magic_getpath()
+096b9449 | author 2026-04-13T16:35:09+00:00 | commit 2026-04-13T16:35:09+00:00 | Fix bug with posix_spawnp error checking (from raf)
+6ab29d0c | author 2026-04-12T22:23:50+00:00 | commit 2026-04-12T22:23:50+00:00 | PR/746: David Song: Fix Atari DEGAS rules to work with NEOchrome and GEM images
+c5460571 | author 2026-04-12T22:15:14+00:00 | commit 2026-04-12T22:15:14+00:00 | PR/725: inliniac: Revert previous and always set offset.
+50fc7a6b | author 2026-04-12T21:14:24+00:00 | commit 2026-04-12T21:14:24+00:00 | PR/166: flanglet: Add Kanzi magic
+fa932ca9 | author 2026-04-12T21:11:22+00:00 | commit 2026-04-12T21:11:22+00:00 | PR/167: OxXA: Add new Android Binary XML Magic
+adfc2a0c | author 2026-04-02T01:52:59+00:00 | commit 2026-04-02T01:52:59+00:00 | Prevent moving past the start of the string (Martijn Perdaan)
+f37cc42c | author 2026-03-25T22:10:22+00:00 | commit 2026-03-25T22:10:22+00:00 | Revert PR/679: matches too many unix stanza files (like toml). https://bbs.archlinux.org/viewtopic.php?pid=2292157#p2292157
+e3cad6b4 | author 2026-03-24T22:28:58+00:00 | commit 2026-03-24T22:28:58+00:00 | Recognize FontKit (Adobe Typekit) obfuscated fonts
+482259e5 | author 2026-03-23T14:48:06+00:00 | commit 2026-03-23T14:48:06+00:00 | Add some ufs 2 flags (Dag-Erling Smørgrav)
+fbac7e72 | author 2026-03-23T14:23:11+00:00 | commit 2026-03-23T14:23:11+00:00 | initialize bb only on startup, not each time.
+c26ba279 | author 2026-03-20T13:59:12+00:00 | commit 2026-03-20T13:59:12+00:00 | Add a2ml and k9 (Jonathan D.A. Jewell)
+badbd111 | author 2026-03-20T13:55:27+00:00 | commit 2026-03-20T13:55:27+00:00 | allow period in extensions
+5a42c66b | author 2026-03-20T13:42:47+00:00 | commit 2026-03-20T13:42:47+00:00 | Add ZXC (Bertrand Lebonnois)
+fac0603d | author 2026-03-11T20:05:18+00:00 | commit 2026-03-11T20:05:18+00:00 | PR/728: Anton Moore: restore regex/c
+6584ad69 | author 2026-03-11T19:11:07+00:00 | commit 2026-03-11T19:11:07+00:00 | PR/728: Anton Monroe: Reinstate regex/c
+f8f8745c | author 2026-03-04T10:26:12+00:00 | commit 2026-03-04T10:26:12+00:00 | convert tab to spaces
+f7044348 | author 2026-03-03T14:55:15+00:00 | commit 2026-03-03T14:55:15+00:00 | Use self._close Vincent Mihalkovic
+0a21e4bd | author 2026-02-28T16:15:59+00:00 | commit 2026-02-28T16:15:59+00:00 | Simplify a bit argument passing. Always initialize bb in msetoffset() (Steve Grubb)
+5a38acfb | author 2026-02-28T16:14:12+00:00 | commit 2026-02-28T16:14:12+00:00 | fix c++ compilation
+fd2e9a35 | author 2026-02-27T14:52:30+00:00 | commit 2026-02-27T14:52:30+00:00 | fix typo (Werner Fink)
+7d206129 | author 2026-02-26T16:32:27+00:00 | commit 2026-02-26T16:32:27+00:00 | welcome 5.47
+772f20ee | author 2026-02-16T14:39:53+00:00 | commit 2026-02-16T14:39:53+00:00 | More magic freom Marc Chantreux (also fix some whitespace)
+141dde1f | author 2026-02-16T14:17:34+00:00 | commit 2026-02-16T14:17:34+00:00 | cache _close (Vincent Mihalkovic)
+9c049efd | author 2026-02-10T15:35:02+00:00 | commit 2026-02-10T15:35:02+00:00 | Fix TypeError: 'NoneType' object is not callable in magic.close() https://bugzilla.redhat.com/show_bug.cgi?id=2419719
+6403d2b3 | author 2026-02-09T17:10:42+00:00 | commit 2026-02-09T17:10:42+00:00 | Error in cdf_find_stream still need to return the same index for directories
+b72edbb5 | author 2026-02-07T21:56:41+00:00 | commit 2026-02-07T21:56:41+00:00 | Magdir/music: add support for Sibelius files
+b387d8f5 | author 2026-02-06T14:04:20+00:00 | commit 2026-02-06T14:04:20+00:00 | add missing endif
+4a5ed789 | author 2026-02-05T18:55:44+00:00 | commit 2026-02-05T18:55:44+00:00 | PR/700: Samueru: allow getcwd for GCONF_PATH set.
+6ff27f1e | author 2026-02-05T18:51:36+00:00 | commit 2026-02-05T18:51:36+00:00 | PR/710: David Song: Add parallels disk image
+bf03d497 | author 2026-02-05T18:49:06+00:00 | commit 2026-02-05T18:49:06+00:00 | PR/709: polluks: shorter magic
+06565e1b | author 2026-02-04T14:57:30+00:00 | commit 2026-02-04T14:57:30+00:00 | CDF change
+0e9e9fdc | author 2026-02-04T14:56:28+00:00 | commit 2026-02-04T14:56:28+00:00 | In case of multiple OLE objects embedded in a CDF, identifying the top document requires traversing the directory entries in sequential order either to catch the creating application or the required user stream. (Thomas Ledoux)
+2a457644 | author 2026-02-01T16:29:21+00:00 | commit 2026-02-01T16:29:21+00:00 | New from Benedikt Radtke
+7cfaa306 | author 2026-02-01T16:25:09+00:00 | commit 2026-02-01T16:25:09+00:00 | new magic from Benedikt Radtke
+74309b5a | author 2026-02-01T16:17:53+00:00 | commit 2026-02-01T16:17:53+00:00 | add more TeX programs (anthromnix)
+a4968ca6 | author 2026-01-31T15:44:17+00:00 | commit 2026-01-31T15:44:17+00:00 | Add WonderSwan P/ECE executables (Adrian Siekierka)
+6de9e856 | author 2026-01-25T16:07:06+00:00 | commit 2026-01-25T16:07:06+00:00 | From Egor: add lua5.5
+6d83f1d0 | author 2026-01-23T17:02:27+00:00 | commit 2026-01-23T17:02:27+00:00 | Add quite ok audio format (alexmyczko)
+0fac3e2c | author 2026-01-23T16:41:32+00:00 | commit 2026-01-23T16:41:32+00:00 | embeddedc: Add definition for ASAM e.V Measurement Data Format #159
+1df5be46 | author 2026-01-19T18:53:58+00:00 | commit 2026-01-19T18:53:58+00:00 | don't update times if stat(2) fails (Steven Grubb)
+acfbd734 | author 2026-01-10T16:18:18+00:00 | commit 2026-01-10T16:18:18+00:00 | PR/706: xrayz: Add NUL termination check
+9515bbe0 | author 2026-01-10T16:16:27+00:00 | commit 2026-01-10T16:16:27+00:00 | PR/703: RolandK: Add proxmox formats
+55007a15 | author 2026-01-10T15:53:34+00:00 | commit 2026-01-10T15:53:34+00:00 | Update arj
+22ad28e9 | author 2026-01-10T15:49:11+00:00 | commit 2026-01-10T15:49:11+00:00 | PR/695: polluks: Add AWS Tape
+0da83d9a | author 2026-01-10T15:45:02+00:00 | commit 2026-01-10T15:45:02+00:00 | New magic from Dmitry Brant
+ff0decb2 | author 2026-01-10T14:38:14+00:00 | commit 2026-01-10T14:38:14+00:00 | Add blender v5+ (Lawrence D'Oliveiro)
+5184ca24 | author 2025-12-27T15:29:44+00:00 | commit 2025-12-27T15:29:44+00:00 | fix CD-ROM .bin/.img images, from DankRank
+9ed4d8c6 | author 2025-12-18T18:33:33+00:00 | commit 2025-12-18T18:33:33+00:00 | Update the PGP magic definitions to support modern standards (RFC 4880, RFC 6637, Crypto Refresh) and aligns them with the latest IANA registry. From Session Hu
+6e3c576e | author 2025-11-24T15:45:00+00:00 | commit 2025-11-24T15:45:00+00:00 | PR/696: polluks: Fix mangled lines
+f47f6642 | author 2025-11-24T14:22:31+00:00 | commit 2025-11-24T14:22:31+00:00 | Update magic from Jason Summers
+021a1116 | author 2025-11-22T20:59:37+00:00 | commit 2025-11-22T20:59:37+00:00 | PR/964: yedaya: fix for single digit pages
+cc0f5788 | author 2025-11-22T18:04:04+00:00 | commit 2025-11-22T18:04:04+00:00 | magic: remove incorrect commented-out amigaos magic
+553a69c1 | author 2025-11-16T15:43:37+00:00 | commit 2025-11-16T15:43:37+00:00 | Add CIS/CSO images (Robert Jäschke)
+a05f89f6 | author 2025-11-10T16:06:19+00:00 | commit 2025-11-10T16:06:19+00:00 | Add PostgreSQL WAL segment magic (Arthur Nascimento)
+e33f5990 | author 2025-11-04T20:42:42+00:00 | commit 2025-11-04T20:42:42+00:00 | PR/689: weijinjin: Fix for incomplete format
+aa12ab73 | author 2025-10-22T19:39:12+00:00 | commit 2025-10-22T19:39:12+00:00 | PR/684: polluks: Add notes database
+f1adef05 | author 2025-10-22T19:31:31+00:00 | commit 2025-10-22T19:31:31+00:00 | PR/685: Handle zip files from piped input
+5a089c72 | author 2025-10-08T16:40:52+00:00 | commit 2025-10-08T16:40:52+00:00 | PR/683: hgarrereyn: Fix use after free by invalidating the ms->file pointer cached.
+7ed3febf | author 2025-09-11T01:49:39+00:00 | commit 2025-09-11T01:49:39+00:00 | PR/682: alip: Add syd magic
+1b55e0f3 | author 2025-09-08T13:16:48+00:00 | commit 2025-09-08T13:16:48+00:00 | try to fix the linux header mess again.
+986f65dc | author 2025-09-08T12:48:15+00:00 | commit 2025-09-08T12:48:15+00:00 | PR/541: amber: Beat DOS/MBR boot sector
+9ebf54ab | author 2025-09-06T17:40:48+00:00 | commit 2025-09-06T17:40:48+00:00 | don't include <linux/termios.h> conflicts with ioctl.h:  /usr/x86_64-linux-gnu/include/bits/ioctl-types.h:27:8: error: redefinition of `struct winsize'     27 | struct winsize        |        ^~~~~~~  In file included from /usr/x86_64-linux-gnu/include/asm/termios.h:1,                   from /usr/x86_64-linux-gnu/include/linux/termios.h:6,                   from seccomp.c:41:  /usr/x86_64-linux-gnu/include/asm-generic/termios.h:15:8: note: originally defined here     15 | struct winsize {        |        ^~~~~~~  /usr/x86_64-linux-gnu/include/bits/ioctl-types.h:36:8: error: redefinition of `struct termio'     36 | struct termio        |        ^~~~~~  /usr/x86_64-linux-gnu/include/asm-generic/termios.h:23:8: note: originally defined here     23 | struct termio {        |        ^~~~~~
+c29edcbc | author 2025-09-06T17:00:32+00:00 | commit 2025-09-06T17:00:32+00:00 | PR/677: jsummers: use msdosdate/time in arj
+7a1ada9c | author 2025-09-06T16:58:00+00:00 | commit 2025-09-06T16:58:00+00:00 | PR/679: adepasquale: allow both \r and \n
+f55b2c09 | author 2025-09-06T16:54:59+00:00 | commit 2025-09-06T16:54:59+00:00 | PR/678: tobias: add TCGETS2
+74e451be | author 2025-07-23T18:57:38+00:00 | commit 2025-07-23T18:57:38+00:00 | PR/670: polluks: fix zero pages
+23a5bc52 | author 2025-07-23T18:54:02+00:00 | commit 2025-07-23T18:54:02+00:00 | PR/675: gabriel-vasile: check the filename itself not the length of the filename
+055b5316 | author 2025-07-23T18:52:08+00:00 | commit 2025-07-23T18:52:08+00:00 | PR/672: jukuisma: Increase default FILE_NAME_MAX from 100 to 150
+5a0eae5c | author 2025-07-23T18:44:58+00:00 | commit 2025-07-23T18:44:58+00:00 | PR/674: Julia Scheaffer: Add aseprite mime type.
+7b4417cc | author 2025-07-12T14:30:14+00:00 | commit 2025-07-12T14:30:14+00:00 | Jeremy Linton: The linux kernel has an optional decompressor in its EFI stub. This decompressor basically wraps the normal PE images but is currently being detected as a generic PE image rather than as a linux kernel.
+c88adc49 | author 2025-07-02T17:35:12+00:00 | commit 2025-07-02T17:35:12+00:00 | PR/149: fxlb: Fix OpenFlow capitalization
+9505a205 | author 2025-06-27T16:58:46+00:00 | commit 2025-06-27T16:58:46+00:00 | Use OFFPOSITIVE for ttcomp-display (Jason Summers)
+64df708f | author 2025-06-27T16:57:44+00:00 | commit 2025-06-27T16:57:44+00:00 | Add printf attribute
+c37edda5 | author 2025-06-27T15:15:44+00:00 | commit 2025-06-27T15:15:44+00:00 | Remove DLT prefix (fxlb)
+90e86867 | author 2025-06-27T15:13:53+00:00 | commit 2025-06-27T15:13:53+00:00 | Ada SF3 (Yukari Hafner)
+4ba126c0 | author 2025-06-17T21:24:36+00:00 | commit 2025-06-17T21:24:36+00:00 | clarify UNKN.UNKN
+dd9e7f79 | author 2025-06-17T21:14:40+00:00 | commit 2025-06-17T21:14:40+00:00 | Update for python-3.1{4,5} and pypy-3.1{0,1} (Michal Gorny)
+eb618315 | author 2025-06-08T15:40:37+00:00 | commit 2025-06-08T15:40:37+00:00 | PR/666: douzeb: Add Yblob magic
+0b47f1ec | author 2025-06-08T15:39:09+00:00 | commit 2025-06-08T15:39:09+00:00 | PR/665: jsummers: Fix cut-n-paste bug.
+6b5e5401 | author 2025-06-08T15:37:23+00:00 | commit 2025-06-08T15:37:23+00:00 | PR/667: mh4ckt3mh4ckt1c4s: Improve webassembly magic
+bff507db | author 2025-06-08T14:53:11+00:00 | commit 2025-06-08T14:53:11+00:00 | PR/664: jsummers: Match the code in what the named patterns return.
+6063aaa3 | author 2025-06-08T14:42:11+00:00 | commit 2025-06-08T14:42:11+00:00 | Preserve rv if it was not 0, otherwise return if a match has been found.
+c46411c7 | author 2025-05-31T23:31:45+00:00 | commit 2025-05-31T23:31:45+00:00 | Be more selective about SimH archives so that they don't get confused with JPEG2000 (Thomas Ledoux)
+135f9a2f | author 2025-05-31T15:42:06+00:00 | commit 2025-05-31T15:42:06+00:00 | PR/663: darktohka: Add Panda3D file recognition
+1666f0b8 | author 2025-05-31T14:57:43+00:00 | commit 2025-05-31T14:57:43+00:00 | Reduce ttcomp false positives (A. IOOSS)
+22d9f7de | author 2025-05-30T13:55:02+00:00 | commit 2025-05-30T13:55:02+00:00 | PR/625: mgkurtz: Add LuaTex

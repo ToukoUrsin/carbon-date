@@ -1,0 +1,300 @@
+af46702b0 | author 2026-12-10T19:21:00+01:00 | commit 2026-12-16T20:00:08+01:00 | vo_gpu_next: try a failed motion interpolation again on option changes
+55030c6d0 | author 2026-12-10T19:19:49+01:00 | commit 2026-12-16T20:00:08+01:00 | vo_gpu_next: add options for the motion estimation
+62fb26250 | author 2026-12-10T19:16:34+01:00 | commit 2026-12-16T20:00:08+01:00 | vo_gpu_next: add options for the motion interpolation
+6f648692a | author 2026-12-10T19:14:07+01:00 | commit 2026-12-16T20:00:08+01:00 | vo_gpu_next: add --interpolation=motion
+3f95ea9ce | author 2026-12-10T18:46:28+01:00 | commit 2026-12-16T20:00:08+01:00 | vo_gpu_next: report the motion estimation passes in vo-passes
+a9a701f61 | author 2026-12-10T18:46:04+01:00 | commit 2026-12-16T20:00:08+01:00 | vo: raise the pass limit of the performance data to 128
+700302a1d | author 2026-12-10T18:40:31+01:00 | commit 2026-12-16T20:00:08+01:00 | vo_gpu_next: don't abort on unknown render stages
+9880c3f7a | author 2026-12-15T15:16:44+01:00 | commit 2026-12-15T20:00:53+01:00 | vo_gpu_next/context: swap OpenGL buffers through libplacebo
+412645e6e | author 2026-12-14T19:04:22+01:00 | commit 2026-12-14T22:43:27+01:00 | sub/packer: use pool for packaged images
+075e1ff43 | author 2026-12-12T14:13:33+01:00 | commit 2026-12-14T19:58:24+01:00 | ci/mac: pin macos-15-intel homebrew to a better matching version
+99ea3db65 | author 2026-12-12T12:00:46+01:00 | commit 2026-12-14T19:58:24+01:00 | ci/mac: pin macos-26-intel homebrew to a better matching version
+b8a3ac834 | author 2026-12-11T21:38:25+01:00 | commit 2026-12-14T19:58:24+01:00 | ci/mac: explicitly checkout homebrew/core
+e0b932888 | author 2026-12-11T21:37:35+01:00 | commit 2026-12-14T19:58:24+01:00 | ci/mac: remove old pkg-config homebrew name collision workaround
+84b0d8b0d | author 2026-12-11T21:15:16+01:00 | commit 2026-12-14T19:58:24+01:00 | ci/mac: remove old python intel runner workaround
+55de5f162 | author 2026-11-25T18:59:56+01:00 | commit 2026-12-12T00:39:31+01:00 | chmap_avchannel: describe maps not in native order with a custom order
+8093e94f5 | author 2026-11-25T18:59:24+01:00 | commit 2026-12-12T00:39:31+01:00 | chmap_avchannel: convert custom order layouts to channel maps
+2973cafcd | author 2026-12-10T21:16:09+01:00 | commit 2026-12-11T22:08:22+01:00 | vo_gpu_next: don't hold the DR lock while destroying a buffer
+fa29e0113 | author 2026-12-10T22:56:48+01:00 | commit 2026-12-11T22:08:11+01:00 | vo_gpu_next: queue the frames at un-rounded timestamps
+a3d084d90 | author 2026-12-10T22:56:48+01:00 | commit 2026-12-11T22:08:11+01:00 | common: move the un-rounding of a timestamp to mp_pts_unround()
+e217f7671 | author 2026-12-11T10:15:06+01:00 | commit 2026-12-11T17:03:44+01:00 | ci/win32: pin Vulkan to v1.4.369
+afd386480 | author 2026-11-29T21:16:11+05:30 | commit 2026-12-06T17:35:48+00:00 | Revert "wayland_common: guard against negative configure sizes"
+fb46e8f9a | author 2026-11-29T21:16:11+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: reselect current output when its removed
+dd3563063 | author 2026-11-29T21:16:11+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: extract surface output tracking into helpers
+aaabad11e | author 2026-11-22T21:13:29+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: clear current output before removing it
+052ff5d8c | author 2026-11-26T20:49:00+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: store configure bounds in surface local coordinates
+a070d9817 | author 2026-11-29T20:47:54+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: reuse seat_handle_caps when removing a seat
+1de7a87d3 | author 2026-11-22T23:28:25+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: release outputs and input devices when possible
+82671ee7e | author 2026-11-22T23:23:44+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: destroy cursor shape device on seat pointer capability lost
+d56d953a2 | author 2026-11-22T23:00:18+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: fix output name/make/model string lifetimes
+b1a900fc4 | author 2026-11-22T20:41:06+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: don't derive output rectangle until done event
+b1e88feef | author 2026-11-22T20:47:54+05:30 | commit 2026-12-06T17:35:48+00:00 | video/{opengl,vulkan}/wayland: don't commit on render opts update
+38e3ff3b7 | author 2026-11-22T20:44:40+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: don't pick mutually exclusive resize axes
+bddb4bc04 | author 2026-11-22T22:07:20+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: don't use safe wl_list iterator
+b4f1bbe24 | author 2026-11-26T20:44:19+05:30 | commit 2026-12-06T17:35:48+00:00 | wayland: fix guard for wl_fixes.destroy
+2a106158f | author 2026-12-05T02:15:40+01:00 | commit 2026-12-05T20:10:42+01:00 | hwdec_vulkan: take the extra queue families from mpvk_ctx
+6628009e1 | author 2026-12-05T02:13:55+01:00 | commit 2026-12-05T20:10:42+01:00 | hwdec_vulkan: ask loader for vkGetPhysicalDeviceQueueFamilyProperties2
+0983b93c1 | author 2026-12-05T02:12:08+01:00 | commit 2026-12-05T20:10:42+01:00 | vulkan: pass mppl_vulkan_params to mppl_create_vulkan()
+848054cb3 | author 2026-12-05T02:10:16+01:00 | commit 2026-12-05T20:10:42+01:00 | hwdec_vulkan: don't require a pl_vk_inst
+dad3076a3 | author 2026-12-05T02:09:49+01:00 | commit 2026-12-05T20:10:42+01:00 | vulkan: look up mpvk_ctx through the ra
+fada47d15 | author 2026-11-27T15:21:29+01:00 | commit 2026-12-05T00:52:57+01:00 | demux_mkv: keep the buffers of the content encodings
+36aa55d05 | author 2026-11-27T15:21:29+01:00 | commit 2026-12-05T00:52:57+01:00 | demux_mkv: grow the zlib output buffer geometrically
+97f1d5071 | author 2026-11-17T18:18:23+01:00 | commit 2026-12-03T15:59:11+01:00 | osxbundle: add an option to list the libraries that get bundled
+c1a0b00ab | author 2026-11-17T14:24:01+01:00 | commit 2026-12-03T15:59:11+01:00 | ci/publish-release: link the build details of the development build
+b95003224 | author 2026-11-17T14:24:01+01:00 | commit 2026-12-03T15:59:11+01:00 | ci/mac: write the build details
+ed4faa833 | author 2026-11-17T14:23:51+01:00 | commit 2026-12-03T15:59:11+01:00 | ci/mingw64-full: write the build details
+ef1bc5f9a | author 2026-11-17T14:23:50+01:00 | commit 2026-12-03T15:59:11+01:00 | ci/mingw64-full: keep the downloaded cppwinrt archive
+87ca8f6ba | author 2026-11-17T14:23:41+01:00 | commit 2026-12-03T15:59:11+01:00 | ci/mingw: write the build details
+9bc4d8f32 | author 2026-11-17T14:23:33+01:00 | commit 2026-12-03T15:59:11+01:00 | ci/win32: write the build details
+b341f92aa | author 2026-11-17T14:23:10+01:00 | commit 2026-12-03T15:59:11+01:00 | ci: add build_details to the common build script
+00fcf1f4c | author 2026-11-17T14:23:03+01:00 | commit 2026-12-03T15:59:11+01:00 | ci: add a script that lists what a build was made from
+6a9819831 | author 2026-11-26T23:53:16+05:30 | commit 2026-11-29T12:58:54+01:00 | player/loadfile: remove stray spaces
+33b4c0511 | author 2026-11-25T22:54:22+01:00 | commit 2026-11-28T13:08:36+01:00 | mac/input: pass file paths to load commands as arguments
+47535d8e2 | author 2026-11-25T22:46:34+01:00 | commit 2026-11-28T13:08:36+01:00 | mac/input: remove unnecessary @objc attribute
+2b81a6c25 | author 2026-11-23T21:10:34+01:00 | commit 2026-11-28T13:07:49+01:00 | ci/mac: link libplacebo before installing ffmpeg-full
+86efc96da | author 2026-11-21T23:15:39+01:00 | commit 2026-11-28T13:07:49+01:00 | mac/menu_context: add support for chapter timestamps
+c22fb508e | author 2026-11-21T22:57:43+01:00 | commit 2026-11-28T13:07:49+01:00 | mac/menu_context: add support for shortcuts
+70f78d0de | author 2026-11-21T22:52:18+01:00 | commit 2026-11-28T13:07:49+01:00 | mac/menu: deactivate auto localization of shortcuts
+1eab28e7b | author 2026-11-25T23:14:54-05:00 | commit 2026-11-26T07:07:54+01:00 | misc/io_utils: use 0666 creation mode for mp_save_to_file
+6c32abf46 | author 2026-11-25T23:12:38-05:00 | commit 2026-11-26T07:07:54+01:00 | misc/io_utils: add mp_mkostemps_mode
+04b1afc49 | author 2026-11-24T17:38:02+01:00 | commit 2026-11-25T16:00:39+01:00 | DOCS: remove references to input mode (the old slave mode)
+d32c910be | author 2026-11-22T10:56:45-05:00 | commit 2026-11-24T16:27:40+01:00 | DOCS/man/options: clarify --keep-open documentation
+35efcf53d | author 2026-11-23T19:02:21+05:30 | commit 2026-11-23T16:59:13+01:00 | player/loadfile: add `term-show-{tracks,editions}` options
+c47ba38f5 | author 2026-11-23T13:37:36+01:00 | commit 2026-11-23T14:54:14+01:00 | ci/win32: pin libaom to last working version
+1eb941fdb | author 2026-11-22T12:04:47+05:30 | commit 2026-11-22T18:02:04+00:00 | wayland: don't use old viewport after scale changes
+c2a42f414 | author 2026-11-22T10:33:48+01:00 | commit 2026-11-22T17:07:37+01:00 | csputils: fix target-gamut=auto limiting the gamut to BT.709
+da09f092a | author 2026-11-22T10:22:22+00:00 | commit 2026-11-22T16:56:19+01:00 | ci: bump cross-platform-actions/action from 1.7.0 to 1.8.0
+6460efb9f | author 2026-11-21T23:10:53-07:00 | commit 2026-11-22T16:54:46+01:00 | osc.lua: remove the logo when idlescreen or the OSC is turned off
+09cf7a11f | author 2026-11-13T18:34:09+01:00 | commit 2026-11-22T10:01:36+01:00 | vo_gpu_next: map queued frames again when the reference white changes
+67e895eb1 | author 2026-11-21T22:15:44+03:00 | commit 2026-11-22T09:24:43+01:00 | demux_edl: remove stray quote from two error messages
+19f31e25f | author 2026-11-20T21:59:55+01:00 | commit 2026-11-22T09:24:14+01:00 | vo_gpu_next: render the blended subtitles again after a screenshot
+37d7b139a | author 2026-11-18T19:39:38+01:00 | commit 2026-11-22T09:23:50+01:00 | cocoa-cb: add option to make libmpv renderer selectable
+3e8aa53ec | author 2026-11-12T02:23:23+01:00 | commit 2026-11-22T09:23:50+01:00 | libmpv: use the gpu-next renderer by default in the render API
+eb565a237 | author 2026-11-12T01:58:07+01:00 | commit 2026-11-22T09:23:50+01:00 | libmpv: add renderer selection to the render API
+ad9d8503e | author 2026-11-12T01:53:22+01:00 | commit 2026-11-22T09:23:50+01:00 | libmpv: add a gpu-next render backend
+aeae42b10 | author 2026-11-12T01:50:54+01:00 | commit 2026-11-22T09:23:50+01:00 | vo_gpu_next: add a function to drop the queued frames
+98793c33d | author 2026-11-12T01:50:45+01:00 | commit 2026-11-22T09:23:50+01:00 | vo_gpu_next: factor out the queue reset
+54f8cff47 | author 2026-11-12T01:50:43+01:00 | commit 2026-11-22T09:23:50+01:00 | vo_gpu_next: allow render without an OSD source
+690c6d1c7 | author 2026-11-12T01:49:00+01:00 | commit 2026-11-22T09:23:50+01:00 | libmpv_gpu: factor out the creation of the API context
+8c283111d | author 2026-11-12T01:48:05+01:00 | commit 2026-11-22T09:23:50+01:00 | vo_libmpv: tell the render backend about pause
+65ca7af0b | author 2026-11-12T01:47:45+01:00 | commit 2026-11-22T09:23:50+01:00 | vo_libmpv: keep frame IDs increasing across VO instances
+731927ffc | author 2026-11-09T14:25:26+01:00 | commit 2026-11-22T09:18:31+01:00 | stream_bluray: hold timed stills in menus
+69e61577b | author 2026-11-09T14:25:25+01:00 | commit 2026-11-22T09:18:31+01:00 | stream_dvdnav: hold timed stills
+dd828eb13 | author 2026-11-09T14:25:24+01:00 | commit 2026-11-22T09:18:31+01:00 | player/discnav: end timed disc stills
+21e0f5c66 | author 2026-11-09T13:59:11+01:00 | commit 2026-11-22T09:18:31+01:00 | stream_dvdnav: treat a move into another title as a jump
+59af683b1 | author 2026-11-09T13:15:15+01:00 | commit 2026-11-22T09:18:31+01:00 | demux_disc: update the aspect ratio at disc jumps
+e4c1b61a1 | author 2026-11-09T13:17:52+01:00 | commit 2026-11-22T09:18:31+01:00 | demux_disc: give the disc aspect ratio as display aspect ratio
+cf389b1e9 | author 2026-11-09T13:32:22+01:00 | commit 2026-11-22T09:18:31+01:00 | command: derive demux-par from a container display aspect ratio
+699bf0ce2 | author 2026-11-09T13:13:05+01:00 | commit 2026-11-22T09:18:31+01:00 | f_decoder_wrapper: apply a container display aspect ratio
+a9ec329c2 | author 2026-11-09T13:17:25+01:00 | commit 2026-11-22T09:18:31+01:00 | stream: give the disc aspect ratio as integers
+7f505de18 | author 2026-11-14T14:15:45+01:00 | commit 2026-11-21T14:32:51+01:00 | mac/view: fix inverted isOpaque property
+ac85b4e40 | author 2026-11-18T21:49:05+01:00 | commit 2026-11-21T14:32:16+01:00 | ci/mac: move lowest supported target test runner to newest image
+3c77045b7 | author 2026-11-14T14:28:37+01:00 | commit 2026-11-21T14:32:16+01:00 | ci/mac: add macOS 26 intel runner
+33185c5d5 | author 2026-11-17T20:50:20+01:00 | commit 2026-11-21T14:31:18+01:00 | mac/menu_context: add support for disabled menu items
+5355bb52d | author 2026-11-17T20:46:47+01:00 | commit 2026-11-21T14:31:18+01:00 | mac/menu_context: add support for checked menu items
+7bf74eff6 | author 2026-11-17T20:09:38+01:00 | commit 2026-11-21T14:31:18+01:00 | mac/menu_context: add native macOS context menu support
+e7b565ebc | author 2026-11-15T13:15:45+01:00 | commit 2026-11-21T14:31:18+01:00 | mac/menu: split generic menu creation from menu bar functionality
+e0ec371a6 | author 2026-11-15T12:00:05+01:00 | commit 2026-11-21T14:31:18+01:00 | mac/menu: use a computed property for InputHelper too
+3ea5a87df | author 2026-11-20T00:12:20-05:00 | commit 2026-11-21T14:30:24+01:00 | cocoa-cb: remove GLLayer.displayLock to correct a recursive deadlock
+d11ffba25 | author 2026-11-19T21:45:34+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: remove the vsync graphs of the first page
+4a794fda9 | author 2026-11-19T21:45:33+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: add the plot_sync_every_frame script-opt
+3baddc169 | author 2026-11-19T21:45:33+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: add the plot_sync_band script-opt
+4fcb42c37 | author 2026-11-19T21:45:33+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: add the plot_sync_dashes script-opt
+1d6945046 | author 2026-11-19T21:45:32+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: graph the vsync ratio and jitter on the sync page
+67243988c | author 2026-11-19T21:45:32+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: graph the speed corrections of display sync
+38c098cd0 | author 2026-11-19T21:45:32+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: show the distribution of the sync values
+bdccf1bda | author 2026-11-19T21:45:32+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: add a page with graphs of the sync values
+23af71835 | author 2026-11-19T21:45:31+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: let a page be drawn as an overlay
+ba59d2d2a | author 2026-11-19T21:45:31+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: set the ASS formatting where a page is printed
+ef06c2810 | author 2026-11-19T21:45:31+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: keep the units of the sync values in a table
+3f7c7f124 | author 2026-11-19T21:45:31+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: show the mean and deviation of the sync values
+a4a2e3833 | author 2026-11-19T15:48:03+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: show the presentation delay
+5e2e28ad3 | author 2026-11-19T15:47:55+01:00 | commit 2026-11-20T16:07:44+01:00 | stats.lua: show the A/V difference in milliseconds
+8e74ff447 | author 2026-11-19T16:15:28+01:00 | commit 2026-11-20T16:07:44+01:00 | vo: announce the presentation delay when it changes
+ee54be6e1 | author 2026-11-20T00:55:37+01:00 | commit 2026-11-20T15:59:37+01:00 | player/video: low-pass the A/V difference in display time
+9983e2076 | author 2026-11-20T09:59:22+01:00 | commit 2026-11-20T15:59:37+01:00 | player/command: apply an audio-delay change to a delayed audio start
+21f9c642e | author 2026-11-20T10:05:38+01:00 | commit 2026-11-20T15:59:37+01:00 | vo: don't read the frame after handing it to a VO that frees it
+59e00d314 | author 2026-11-20T10:49:17+01:00 | commit 2026-11-20T14:21:25+01:00 | stream_bluray: don't read past the RLE elements of a menu object
+94127e1e1 | author 2026-11-12T08:51:42+01:00 | commit 2026-11-20T10:33:36+01:00 | vo_gpu_next: support direct rendering with OpenGL
+4b7217bb4 | author 2026-11-12T08:49:14+01:00 | commit 2026-11-20T10:33:36+01:00 | vo_gpu_next: leave the thread safety of get_image to the caller
+7852114dc | author 2026-11-12T08:47:10+01:00 | commit 2026-11-20T10:33:36+01:00 | vo: use get_image when get_image_ts returns no image
+b7339522c | author 2026-11-12T20:01:00+01:00 | commit 2026-11-19T14:58:35+01:00 | wayland: convert the presentation time from the compositor's clock
+ee85c7d57 | author 2026-11-12T20:01:00+01:00 | commit 2026-11-19T14:58:35+01:00 | wayland: request the presentation feedback for every swap
+2fe406569 | author 2026-11-12T01:41:10+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: take the vsync of a display synced flip from the vsync grid
+4952e93af | author 2026-11-11T15:47:18+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: trust presentation engine if VRR is enabled
+9a4c33450 | author 2026-11-11T15:47:18+01:00 | commit 2026-11-19T14:58:35+01:00 | drm: report a fixed refresh rate while VRR is off
+d1e5c1cd1 | author 2026-11-11T15:47:18+01:00 | commit 2026-11-19T14:58:35+01:00 | video/out: report whether the display refreshes with the presents
+dbbd382ce | author 2026-11-11T15:47:18+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: disable vsync estimate for VRR
+67d8a9781 | author 2026-11-11T15:47:17+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: wait exactly on a display that refreshes with the presents
+dbc10cbb6 | author 2026-11-11T15:47:17+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: time frames at their pts on a display that shows presents exactly
+ffb7e7b66 | author 2026-11-11T15:45:24+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: hide the lateness of timed frames in the swapchain
+8da8f71ac | author 2026-11-11T15:45:23+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: estimate the presentation delay of a frame without a reported time
+0bba09d03 | author 2026-11-11T15:43:42+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: present timed frames half a vsync before the nearest vsync
+329c6eb61 | author 2026-11-11T15:42:45+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: track the vsync grid of the display
+f5e41aa18 | author 2026-11-11T15:41:23+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: expose the presentation delay of timed frames as a property
+657fb2edd | author 2026-11-11T15:38:05+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: remove last_queue_display_time from the presentation feedback
+a9ec6d7a7 | author 2026-11-11T15:37:43+01:00 | commit 2026-11-19T14:58:35+01:00 | mac: report the next vsync as the estimated display time of the swap
+d305b3f0d | author 2026-11-11T15:37:20+01:00 | commit 2026-11-19T14:58:35+01:00 | drm: tag the page flip with the swap of its frame
+8b9d04013 | author 2026-11-11T15:36:27+01:00 | commit 2026-11-19T14:58:35+01:00 | present_sync: report which swap was displayed and when
+7cecdee0c | author 2026-11-09T18:55:00+01:00 | commit 2026-11-19T14:58:35+01:00 | osdep/timer: add mp_time_ns_from_clock()
+d252a8995 | author 2026-11-11T15:32:12+01:00 | commit 2026-11-19T14:58:35+01:00 | d3d11: take the vsync duration from the refresh rate
+e9729d57b | author 2026-11-11T15:32:11+01:00 | commit 2026-11-19T14:58:35+01:00 | d3d11: report the displayed present instead of a prediction
+3b840aa17 | author 2026-11-11T15:30:14+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: predict the display time of a swap from a displayed one
+55d1d25c7 | author 2026-11-12T14:19:43+01:00 | commit 2026-11-19T14:58:35+01:00 | f_decoder_wrapper: follow the audio timestamps without steps
+ceb2d6b03 | author 2026-11-12T14:19:43+01:00 | commit 2026-11-19T14:58:35+01:00 | player/video: pace the frames by their un-rounded timestamps
+ba548d9c7 | author 2026-11-12T14:19:42+01:00 | commit 2026-11-19T14:58:35+01:00 | common: give the tolerance of the timestamp un-rounding a name
+627c3d7bf | author 2026-11-12T12:32:49+01:00 | commit 2026-11-19T14:58:35+01:00 | player: count the gap of a delayed audio start, not a frame
+e6f49ddd9 | author 2026-11-10T19:57:07+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: set the lowest timer slack on the VO thread
+94034892f | author 2026-11-10T19:56:44+01:00 | commit 2026-11-19T14:58:35+01:00 | osdep/threads: add mp_thread_set_min_timer_slack()
+a29b8aa36 | author 2026-11-08T08:56:37+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: improve timed frames precision
+1aaf57ecd | author 2026-11-10T19:53:09+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: use mp_sleep_ns() to wait for the frame time
+5c59a0c38 | author 2026-11-10T19:51:41+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: remove VO_EVENT_LIVE_RESIZING
+90dcec731 | author 2026-11-11T00:52:45+01:00 | commit 2026-11-19T14:58:35+01:00 | vo_drm: queue the buffer of the mode set as the frame on screen
+9f2b206ad | author 2026-11-07T13:25:28+01:00 | commit 2026-11-19T14:58:35+01:00 | player/video: reset the display sync phase at a speed change
+c90350a4c | author 2026-10-12T08:16:11+02:00 | commit 2026-11-19T14:58:35+01:00 | player/video: spread display sync drops and repeats over the frame
+25e7b13bb | author 2026-10-12T08:16:10+02:00 | commit 2026-11-19T14:58:35+01:00 | player/video: count display sync drops and repeats in display time
+96d62b6ab | author 2026-10-12T08:16:09+02:00 | commit 2026-11-19T14:58:35+01:00 | player/video: show the first display synced frame at its target time
+483e4a83c | author 2026-10-12T08:16:08+02:00 | commit 2026-11-19T14:58:35+01:00 | player/audio: time a delayed audio start from the playback start
+e305dff1e | author 2026-11-05T17:24:03+01:00 | commit 2026-11-19T14:58:35+01:00 | player/video: keep the A/V difference while display timing is unknown
+3df389318 | author 2026-11-05T17:23:12+01:00 | commit 2026-11-19T14:58:35+01:00 | vo: end a display-synced frame one vsync after its last one starts
+fe3db0f3c | author 2026-11-18T06:41:13+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: add a workaround for snapped fullscreen on Windows 10 1809
+6796cd552 | author 2026-11-17T18:30:08+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: don't give a minimized window a client area
+d6be1f1e6 | author 2026-11-17T18:30:06+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: don't lose WM_QUIT in the window dragging loop
+f45f9bce8 | author 2026-11-17T16:57:57+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: apply a new video size after the window is dropped
+bbd5fc26e | author 2026-11-17T16:57:56+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: set moving for the whole move and size loop
+21380108a | author 2026-11-17T16:53:03+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: take the pending resize before applying it
+74ba3728e | author 2026-11-18T15:32:22+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: keep the DWM frame rendering enabled
+a2c303230 | author 2026-11-17T16:43:48+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: enter fullscreen right after a DWM composition pass
+b94b1d87f | author 2026-11-17T16:43:46+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: wait for DWM when leaving fullscreen
+7281b38f6 | author 2026-11-17T12:56:02+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: don't mark the first window placement as pending
+34cd423b7 | author 2026-11-17T12:56:01+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: apply a resize of a maximized window to its restore rect
+e66137f99 | author 2026-11-17T12:56:00+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: fit the window size with the borders of the normal window
+a8f0ac841 | author 2026-11-17T12:55:59+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: keep the invisible borders of the normal window
+fa7ea9c99 | author 2026-11-17T03:29:03+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: don't restore to maximized after a geometry change
+b9f904a49 | author 2026-11-17T03:29:02+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: write both window state options in WM_SIZE
+d05f11392 | author 2026-11-16T19:53:37+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: apply --show-in-taskbar=no at window creation
+13dcb2ed5 | author 2026-11-16T19:53:36+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: apply border changes to a maximized window
+6611c75b8 | author 2026-11-16T19:53:35+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: don't cut the maximized size with the track size
+48edc9803 | author 2026-11-16T19:53:34+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: keep the frame styles with --border=no
+2711fb829 | author 2026-11-16T19:53:33+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: apply a fullscreen change to a minimized window
+0d00beea0 | author 2026-11-16T19:53:32+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: leave the maximized state in one step on fullscreen change
+ffe530ea5 | author 2026-11-16T19:53:31+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: remove pending_maximize
+1b7985a2d | author 2026-11-16T16:19:16+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: pass work area coordinates to SetWindowPlacement
+7a2931d4f | author 2026-11-16T16:19:15+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: keep the size set while maximized or minimized
+a7546d051 | author 2026-11-16T16:19:14+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: use the borders of the normal window for the restore rect
+5f614f500 | author 2026-11-16T16:19:13+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: add update_restore_rect()
+3f0628bf7 | author 2026-11-16T16:19:12+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: pass the maximized state to the border helpers
+542f7df1a | author 2026-11-16T16:19:11+01:00 | commit 2026-11-19T14:43:40+01:00 | w32_common: update the corner preference on every fullscreen change
+9c3a0f903 | author 2026-11-15T17:21:49+01:00 | commit 2026-11-18T16:16:26+01:00 | wayland: keep the fallback color when only the representation changes
+f92afa75c | author 2026-11-12T01:45:30+01:00 | commit 2026-11-17T14:31:11+01:00 | vo_gpu_next/context: wrap the framebuffer of a ra_gl texture
+eb6582c76 | author 2026-11-12T01:44:33+01:00 | commit 2026-11-17T14:31:11+01:00 | ra_gl: add a getter for the framebuffer object of a texture
+3322fa2af | author 2026-11-12T01:44:16+01:00 | commit 2026-11-17T14:31:11+01:00 | vo_gpu_next: move the ra_tex wrapping to the context
+92fea3f85 | author 2026-11-12T01:42:47+01:00 | commit 2026-11-17T14:31:11+01:00 | vo_gpu_next/context: create the swapchain on request
+90b43df50 | author 2026-11-12T01:42:20+01:00 | commit 2026-11-17T14:31:11+01:00 | vo_gpu_next: create the ra_ctx in the VO
+0096fd852 | author 2026-11-12T01:41:28+01:00 | commit 2026-11-17T14:31:11+01:00 | vo_gpu_next/context: split the swapchain creation from the GPU creation
+b6a0dee6e | author 2026-11-12T01:39:40+01:00 | commit 2026-11-17T14:31:11+01:00 | vo_gpu_next/context: take the options from the ra_ctx
+543a8c2c5 | author 2026-11-15T16:51:50+01:00 | commit 2026-11-15T16:51:50+01:00 | ci/mingw: update dependency versions
+3d73d07e6 | author 2026-11-10T14:57:48+01:00 | commit 2026-11-15T13:40:30+01:00 | osdep/w32_register: don't set the default verb
+faa7bd9aa | author 2026-11-10T14:39:55+01:00 | commit 2026-11-15T13:40:30+01:00 | osdep/w32_register: remove the name from the file handler
+a29643f28 | author 2026-11-10T12:09:22+01:00 | commit 2026-11-15T13:40:30+01:00 | osdep/w32_register: remove the previous registration before registering
+b8eac6a21 | author 2026-11-10T12:08:35+01:00 | commit 2026-11-15T13:40:30+01:00 | osdep/w32_register: factor out the removal of the registration
+11fa279f9 | author 2026-11-10T12:05:25+01:00 | commit 2026-11-15T13:40:30+01:00 | osdep/w32_register: notify the shell after changing associations
+140fabef4 | author 2026-11-09T16:34:32+01:00 | commit 2026-11-15T13:40:30+01:00 | osdep/w32_register: register disc images and disc folder files
+0360607c7 | author 2026-11-09T16:37:57+01:00 | commit 2026-11-15T13:40:30+01:00 | osxbundle: add a disc document type
+55a67c87e | author 2026-11-09T16:31:00+01:00 | commit 2026-11-15T13:40:30+01:00 | etc/mpv.desktop: add DVD, Blu-ray and disc image types
+b7fed9d09 | author 2026-11-09T16:29:49+01:00 | commit 2026-11-15T13:40:30+01:00 | stream_bluray: open the disc from index.bdmv
+9f5c8b29d | author 2026-11-09T16:29:48+01:00 | commit 2026-11-15T13:40:30+01:00 | stream_dvda: open the disc from any of its IFO files
+3d9e06ba2 | author 2026-11-09T16:29:48+01:00 | commit 2026-11-15T13:40:30+01:00 | stream_dvdnav: open the disc from any of its IFO files
+ae7806465 | author 2026-11-09T16:36:57+01:00 | commit 2026-11-15T13:40:30+01:00 | osxbundle: remove the vcd URL scheme
+2b362ce42 | author 2026-11-09T16:29:36+01:00 | commit 2026-11-15T13:40:30+01:00 | DOCS/man/options: mention the DVD-Audio AutoPlay handler
+331ddd712 | author 2026-11-12T00:17:34+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: move the renderer to gpu_next/video.c
+f066dc337 | author 2026-11-12T00:16:57+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: name the renderer functions after the struct
+7aa49cfac | author 2026-11-12T00:16:55+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: move the renderer state into its own struct
+5d98c0ca3 | author 2026-11-11T16:09:30+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the renderer teardown out of uninit()
+74b13e829 | author 2026-11-11T16:09:29+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the renderer setup out of preinit()
+ced6a8ea2 | author 2026-11-12T10:52:40+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: read the options for the alpha request of a new context
+f5f56d443 | author 2026-11-12T10:52:23+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: factor out the alpha request
+97abe7378 | author 2026-11-11T16:08:50+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: drop the checks for a partial init from uninit()
+53f462de3 | author 2026-11-11T16:08:48+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: don't run uninit() when the context can't be created
+a50768339 | author 2026-11-11T16:07:45+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass priv to configure_queue()
+15af0c0bb | author 2026-11-11T16:07:43+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: access the renderer state through functions
+e6b5ca05f | author 2026-11-11T16:07:08+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: factor out the check for an automatic ICC profile
+69d86092d | author 2026-11-11T16:06:48+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the option update out of control()
+d02b53129 | author 2026-11-11T16:06:47+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split get_image() from its vo callback
+a9823091d | author 2026-11-11T16:05:49+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the format check out of query_format()
+764e8f657 | author 2026-11-11T16:05:48+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the rectangle update out of resize()
+1ae97e7ed | author 2026-11-11T16:05:23+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass the framebuffer depth to render_frame()
+1c41ed7cc | author 2026-11-11T16:05:21+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass the display state to begin_frame()
+6969f2ae4 | author 2026-11-11T16:00:37+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the rendering out of draw_frame()
+9f874b260 | author 2026-11-11T15:58:56+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: put an externally set color space into the swapchain frame
+45bb1d5af | author 2026-11-11T15:57:34+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: compute the target params outside of the lock
+e99605076 | author 2026-11-11T15:57:32+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the color space hint out of draw_frame()
+ab888ac54 | author 2026-11-11T15:54:51+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: split the queue update out of draw_frame()
+82adc0890 | author 2026-11-11T15:54:30+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: factor out the render parameters of a frame
+61523e5ba | author 2026-11-11T15:51:21+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: keep the framebuffer depth in priv
+eb91f3dd2 | author 2026-11-11T15:51:03+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: read the display state once per frame
+cc401bca9 | author 2026-11-11T15:47:44+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass priv to video_screenshot()
+6e687905f | author 2026-11-11T15:47:29+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass priv to the option update functions
+eb2d13234 | author 2026-11-11T15:47:28+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: set the frame queue size from the VO callbacks
+3f34fc678 | author 2026-11-11T15:46:45+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: keep the image params from reconfig
+d6d356c44 | author 2026-11-11T15:46:10+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass priv to update_overlays()
+50d30a4ad | author 2026-11-11T15:46:09+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: keep the OSD source in priv
+fc64eaf60 | author 2026-11-11T15:45:48+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: rename the local struct osd_state
+dde82e262 | author 2026-11-11T15:45:19+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: reference priv from frame_priv
+51cf0a5d0 | author 2026-11-11T15:45:09+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: pass priv to helpers that don't need the vo
+839bf4461 | author 2026-11-12T10:49:52+01:00 | commit 2026-11-15T13:40:00+01:00 | vo_gpu_next: update the options before the alpha request
+bb4823e5f | author 2026-11-08T15:50:06+01:00 | commit 2026-11-14T14:22:56+01:00 | ao_coreaudio: fix data race on hw_latency_ns
+5a5d2f5e9 | author 2026-11-08T13:26:24+01:00 | commit 2026-11-14T14:19:23+01:00 | ao_avfoundation: fix busy loop when switching device while paused
+f32e7ef1e | author 2026-11-11T19:32:13-05:00 | commit 2026-11-14T14:14:01+01:00 | mac/view: fix a libmpv build failure under macOS with Vulkan disabled
+649001d4e | author 2026-11-13T22:21:09+01:00 | commit 2026-11-13T22:12:31+00:00 | clipboard-wayland: stop dispatching when the display has an error
+3833a8b81 | author 2026-11-13T22:20:38+01:00 | commit 2026-11-13T22:12:31+00:00 | wayland: stop dispatching when the display has an error
+fe753a782 | author 2026-11-10T18:46:24+02:00 | commit 2026-11-12T21:58:30+02:00 | win32: timers: restore perwait behavior on idle
+bcde6b93c | author 2026-11-09T23:36:16+08:00 | commit 2026-11-10T17:51:56+01:00 | misc/language: map Malay codes zlm/zsm to may
+3239a8f37 | author 2026-11-09T22:16:23-05:00 | commit 2026-11-10T16:34:39+01:00 | osc.lua: don't limit hitbox extensions for menu and custom buttons
+d075ec2a2 | author 2026-11-09T12:32:10+01:00 | commit 2026-11-10T11:46:44+01:00 | stream_libarchive: recode entry names with --metadata-codepage
+ecd5469c4 | author 2026-11-09T11:53:02+01:00 | commit 2026-11-10T11:46:44+01:00 | stream_libarchive: use libarchive's types for callbacks and read results
+ab14e6242 | author 2026-11-09T11:52:57+01:00 | commit 2026-11-10T11:46:44+01:00 | stream_libarchive: return libarchive error codes from the seek callback
+da156ae56 | author 2026-11-09T11:52:12+01:00 | commit 2026-11-10T11:46:44+01:00 | stream_libarchive: don't corrupt the stream position on a failed seek
+8267b81b0 | author 2026-11-09T11:51:39+01:00 | commit 2026-11-10T11:46:44+01:00 | stream_libarchive: keep skip requests within the stream position range
+bc1f43c21 | author 2026-11-09T11:51:21+01:00 | commit 2026-11-10T11:46:44+01:00 | stream_libarchive: fix truncation of the seek result
+64f3d6586 | author 2026-11-04T12:50:08+01:00 | commit 2026-11-10T11:13:48+01:00 | fuzzers: let the player shut down before destroying it
+190f2e614 | author 2026-11-04T12:49:51+01:00 | commit 2026-11-10T11:13:48+01:00 | fuzzers: start every input from idle mode
+e55227c57 | author 2026-11-04T12:49:42+01:00 | commit 2026-11-10T11:13:48+01:00 | fuzzers: add helpers to sync with the core thread
+dbd3f001c | author 2026-11-04T12:49:32+01:00 | commit 2026-11-10T11:13:48+01:00 | input/dnd: don't start the drag and drop client for fuzzing
+5ea34a0c0 | author 2026-11-04T07:36:07+01:00 | commit 2026-11-10T11:13:48+01:00 | player/client: quit before playback for the options parser fuzzer
+0945aa0d6 | author 2026-11-02T09:45:35+01:00 | commit 2026-11-10T11:13:48+01:00 | stream_file: keep fdclose:// descriptors open in fuzzing builds
+1f0e69bde | author 2026-11-02T02:50:15+01:00 | commit 2026-11-10T11:13:48+01:00 | fuzzers: generate dictionaries
+bccdeffce | author 2026-11-02T02:50:15+01:00 | commit 2026-11-10T11:13:48+01:00 | TOOLS: add a fuzzer dictionary generator
+67c95bc41 | author 2026-11-02T02:50:10+01:00 | commit 2026-11-10T11:13:48+01:00 | fuzzers: add a subtitle file fuzzer
+c7a12868a | author 2026-11-02T02:50:03+01:00 | commit 2026-11-10T11:13:48+01:00 | fuzzers: add an IPC fuzzer
+d0cbdc3cd | author 2026-11-01T14:08:22+01:00 | commit 2026-11-10T11:13:48+01:00 | command: don't read overlay-add sources for fuzzing
+a61f6c3ab | author 2026-09-05T04:18:54+05:30 | commit 2026-11-09T15:12:08+01:00 | wayland: log fixed/variable refresh rate
+3a1fe3da2 | author 2026-09-05T04:00:34+05:30 | commit 2026-11-09T15:12:08+01:00 | wayland: remove present_v2 field
+7b5793f19 | author 2026-11-09T07:30:55+05:30 | commit 2026-11-09T15:12:08+01:00 | wayland: fix stray comma
+7c6538313 | author 2026-11-08T13:11:36+01:00 | commit 2026-11-09T15:02:07+01:00 | win32: raise the timer resolution during playback
+c3189a0d2 | author 2026-11-08T13:05:49+01:00 | commit 2026-11-09T15:02:07+01:00 | Revert "win32: increase hires timer resolution"
+d91123d9a | author 2026-11-09T01:25:43+01:00 | commit 2026-11-09T12:16:51+01:00 | DOCS/man/input: note that working-directory keeps symbolic links
+710b2391e | author 2026-11-09T01:25:23+01:00 | commit 2026-11-09T12:16:51+01:00 | misc/path_utils: ignore a PWD that is not the current directory
+d9d402dc0 | author 2026-11-08T16:42:41+01:00 | commit 2026-11-09T01:26:35+01:00 | ci/mingw64-full: update FFmpeg-Builds images after repo move
+8bc468896 | author 2026-11-05T16:44:22+01:00 | commit 2026-11-08T11:16:07+01:00 | ci/mingw64-full: enable SDL
+3ee7ca57d | author 2026-11-06T11:17:17+01:00 | commit 2026-11-08T11:15:50+01:00 | ytdl_hook.lua: don't disable video for audio-only sources
+45e5144ac | author 2026-11-07T08:54:04+01:00 | commit 2026-11-08T11:13:33+01:00 | TOOLS/lua/autocrop.lua: enable runtime script-opt updates
+e2bc55474 | author 2026-11-07T14:48:56+01:00 | commit 2026-11-08T11:13:13+01:00 | ci/mac: also link libplacebo in the case it isn't yet
+1b012976c | author 2026-11-07T14:22:31+01:00 | commit 2026-11-08T11:13:13+01:00 | ci/mac: cache libplacebo and ffmpeg source builds
+d6349ffa4 | author 2026-11-08T02:46:24+00:00 | commit 2026-11-08T11:12:34+01:00 | osc.lua: fix edge hitbox extensions when windowcontrols is enabled
+55d3feb45 | author 2026-11-05T15:38:04+01:00 | commit 2026-11-07T06:29:15+01:00 | vd_lavc: hold back 4 hardware decoded frames instead of 2
+7cf40ca1f | author 2026-11-05T15:04:05+01:00 | commit 2026-11-07T06:29:15+01:00 | vd_lavc: delay hwaccel frames before passing them on
+902818753 | author 2026-11-01T01:01:52+01:00 | commit 2026-11-05T16:31:48+01:00 | context_drm_egl: use gbm_surface_create_with_modifiers2
+0cfa4abab | author 2026-11-01T01:01:52+01:00 | commit 2026-11-05T16:31:48+01:00 | meson: require gbm >= 21.3.0
+3138fc8ee | author 2026-11-03T16:56:08+01:00 | commit 2026-11-05T00:33:41+01:00 | Update MPV_VERSION
+b0841e8c4 | author 2026-11-03T16:56:08+01:00 | commit 2026-11-05T00:33:41+01:00 | Release 0.42.0
+dcf951772 | author 2026-11-03T16:56:02+01:00 | commit 2026-11-05T00:33:41+01:00 | DOCS/interface-changes: put each change on one line
+d39344a4a | author 2026-11-04T23:27:34+01:00 | commit 2026-11-05T00:31:11+01:00 | ci/mac: revert install libarchive and svt-av1 from source on macOS 27
+c440b419b | author 2026-11-04T18:36:12+01:00 | commit 2026-11-05T00:31:11+01:00 | ci/mac: disable fail-fast on macOS runners
+3166c410b | author 2026-11-04T18:45:14+01:00 | commit 2026-11-04T23:25:42+01:00 | ci/mac: install libarchive and svt-av1 from source on macOS 27 runner
+2084f6aa6 | author 2026-11-03T23:18:54+01:00 | commit 2026-11-04T23:25:25+01:00 | ci/mac: build for macOS 27.2 on the macOS 27 runner
+858e0e508 | author 2026-11-04T20:02:23+01:00 | commit 2026-11-04T22:11:03+01:00 | demux_mkv: zero the padding of LZO input buffers
+fb9260398 | author 2026-11-04T15:16:40+00:00 | commit 2026-11-04T22:11:03+01:00 | demux_mkv: pad header stripping output for LZO
+2a675d3b6 | author 2026-11-04T20:35:25+01:00 | commit 2026-11-04T22:10:47+01:00 | ytdl_hook: add titles only for playlist entries that are added
+64f94d840 | author 2026-11-04T20:34:47+01:00 | commit 2026-11-04T22:10:47+01:00 | ytdl_hook: pass subtitle data as a data URL
+e509edd62 | author 2026-11-04T20:30:09+01:00 | commit 2026-11-04T22:10:47+01:00 | ytdl_hook: escape durations in EDL URLs

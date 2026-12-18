@@ -1,0 +1,55 @@
+49c6f4b | author 2026-08-02T21:04:01-07:00 | commit 2026-08-02T21:04:01-07:00 | link to microgpt
+1734ff2 | author 2020-04-18T12:15:25-07:00 | commit 2020-04-18T12:15:25-07:00 | add setup.py to allow registering micrograd as package under pypi
+d02c453 | author 2020-04-18T11:11:47-07:00 | commit 2020-04-18T11:11:47-07:00 | license should not be markdown, fixing
+a9f7ea4 | author 2020-04-18T02:18:56-07:00 | commit 2020-04-18T02:18:56-07:00 | rename test file to agree better with standard naming schema
+63efdb6 | author 2020-04-18T02:12:20-07:00 | commit 2020-04-18T02:12:20-07:00 | fix typo in readme
+38fa68c | author 2020-04-18T02:11:17-07:00 | commit 2020-04-18T02:11:17-07:00 | make puppy image better by matching width and cropping a bit
+83a97eb | author 2020-04-18T02:04:24-07:00 | commit 2020-04-18T02:04:24-07:00 | add brief section of the training demo
+7976a87 | author 2020-04-18T01:54:25-07:00 | commit 2020-04-18T01:54:25-07:00 | attempt to produce svgs instead of pngs and lay them out LR to save some space
+f76a921 | author 2020-04-18T01:28:58-07:00 | commit 2020-04-18T01:28:58-07:00 | small tweaks and bug fixes to docs
+440c663 | author 2020-04-17T21:47:00-07:00 | commit 2020-04-17T21:47:00-07:00 | add a number of more ops including -,/,**, and supporting unit tests
+4b5d801 | author 2020-04-15T10:22:35-07:00 | commit 2020-04-15T10:22:35-07:00 | Merge pull request #5 from bpesquet/master
+4c79f9b | author 2020-04-15T10:22:16+02:00 | commit 2020-04-15T10:22:16+02:00 | Actually use h variable in example
+b8c4767 | author 2020-04-14T02:29:52-07:00 | commit 2020-04-14T02:29:52-07:00 | last few silly tweaks, really off to bed now
+43ad06d | author 2020-04-14T02:24:34-07:00 | commit 2020-04-14T02:24:34-07:00 | add a super basic test comparing our grad backward pass to that of pytorch
+5ed55db | author 2020-04-14T02:08:42-07:00 | commit 2020-04-14T02:08:42-07:00 | actually include the tracing notebook. i guess it's getting late
+f2bc180 | author 2020-04-14T02:07:41-07:00 | commit 2020-04-14T02:07:41-07:00 | actually include the output
+3817511 | author 2020-04-14T02:07:06-07:00 | commit 2020-04-14T02:07:06-07:00 | add graphviz gracing utility which I think is cute
+a86fa55 | author 2020-04-14T01:21:57-07:00 | commit 2020-04-14T01:21:57-07:00 | ok much cleaner to use a set here to not have too much state and side effects
+622f831 | author 2020-04-14T00:29:50-07:00 | commit 2020-04-14T00:29:50-07:00 | add tiny example usage
+3d1312b | author 2020-04-14T00:25:30-07:00 | commit 2020-04-14T00:25:30-07:00 | fix a bug, end up in a much better spot overall. thank you @sinjax and @evcu for help and contributions on which i drew for this commit
+c69d3b9 | author 2020-04-13T10:27:07-07:00 | commit 2020-04-13T10:27:07-07:00 | change MicroGrad to micrograd. This feels important
+a68683c | author 2020-04-12T21:56:36-07:00 | commit 2020-04-12T21:56:36-07:00 | fix typo in neuron call from back when i was debugging, use generator there is no need to construct a list here
+269f463 | author 2020-04-12T21:50:34-07:00 | commit 2020-04-12T21:50:34-07:00 | explain a bit more more
+04901fd | author 2020-04-12T21:48:55-07:00 | commit 2020-04-12T21:48:55-07:00 | explain bit more
+45856df | author 2020-04-12T21:36:00-07:00 | commit 2020-04-12T21:36:00-07:00 | haha
+e56d63e | author 2020-04-02T10:03:31-07:00 | commit 2020-04-02T10:03:31-07:00 | add license
+b8e103a | author 2020-03-27T13:37:02-07:00 | commit 2020-03-27T13:37:02-07:00 | improve error handling
+f607cc0 | author 2020-03-12T19:06:50-07:00 | commit 2020-03-12T19:06:50-07:00 | add license
+93801e9 | author 2020-03-12T10:10:45-07:00 | commit 2020-03-12T10:10:45-07:00 | cleanup
+74600ea | author 2020-02-23T16:18:05-07:00 | commit 2020-02-23T16:18:05-07:00 | tidy up
+d8b739f | author 2019-12-26T13:51:46-07:00 | commit 2019-12-26T13:51:46-07:00 | update README
+9661589 | author 2019-12-14T12:13:09-07:00 | commit 2019-12-14T12:13:09-07:00 | bump version
+8cd69df | author 2019-12-12T20:01:05-07:00 | commit 2019-12-12T20:01:05-07:00 | tidy up
+97a0b19 | author 2019-10-27T17:35:39-07:00 | commit 2019-10-27T17:35:39-07:00 | tidy up
+af96de9 | author 2019-09-30T16:41:51-07:00 | commit 2019-09-30T16:41:51-07:00 | tidy up
+ca5b134 | author 2019-07-02T13:55:23-07:00 | commit 2019-07-02T13:55:23-07:00 | add tests
+d8c5b68 | author 2019-06-28T13:53:49-07:00 | commit 2019-06-28T13:53:49-07:00 | add license
+c2b0084 | author 2019-06-21T11:46:13-07:00 | commit 2019-06-21T11:46:13-07:00 | add tests
+43a2ac4 | author 2019-05-01T10:37:05-07:00 | commit 2019-05-01T10:37:05-07:00 | add docs
+d39bf96 | author 2019-03-03T15:35:45-07:00 | commit 2019-03-03T15:35:45-07:00 | improve error handling
+71b9c9e | author 2019-02-10T14:03:03-07:00 | commit 2019-02-10T14:03:03-07:00 | cleanup
+cdf7b73 | author 2019-01-26T14:53:20-07:00 | commit 2019-01-26T14:53:20-07:00 | cleanup
+a658241 | author 2019-01-11T18:42:25-07:00 | commit 2019-01-11T18:42:25-07:00 | add core module
+99a9e7c | author 2018-12-18T10:25:23-07:00 | commit 2018-12-18T10:25:23-07:00 | refactor
+71e6bec | author 2018-11-06T11:53:56-07:00 | commit 2018-11-06T11:53:56-07:00 | fix tests
+7eef768 | author 2018-09-19T16:46:23-07:00 | commit 2018-09-19T16:46:23-07:00 | add core module
+d38b4dd | author 2018-09-04T13:51:21-07:00 | commit 2018-09-04T13:51:21-07:00 | add docs
+4c4025b | author 2018-09-01T14:14:30-07:00 | commit 2018-09-01T14:14:30-07:00 | add license
+6f254ac | author 2018-08-18T08:50:38-07:00 | commit 2018-08-18T08:50:38-07:00 | improve error handling
+afda327 | author 2018-07-24T20:02:42-07:00 | commit 2018-07-24T20:02:42-07:00 | bump version
+f9693c7 | author 2018-07-08T15:56:25-07:00 | commit 2018-07-08T15:56:25-07:00 | refactor
+eca6f17 | author 2018-07-08T09:40:07-07:00 | commit 2018-07-08T09:40:07-07:00 | initial commit
+435ac13 | author 2018-05-27T11:46:28-07:00 | commit 2018-05-27T11:46:28-07:00 | update README
+953f818 | author 2018-05-14T11:21:36-07:00 | commit 2018-05-14T11:21:36-07:00 | rename helpers
+79dab90 | author 2018-05-01T13:50:30-07:00 | commit 2018-05-01T13:50:30-07:00 | Initial commit

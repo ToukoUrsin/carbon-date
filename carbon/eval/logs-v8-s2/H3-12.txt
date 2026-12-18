@@ -1,0 +1,50 @@
+850f941 | author 2021-12-23T13:15:08-05:00 | commit 2021-12-23T13:15:08-05:00 | updated for Python 3.
+9d845b8 | author 2021-12-23T13:11:48-05:00 | commit 2021-12-23T13:11:48-05:00 | ported to Python3
+95c0da1 | author 2009-12-07T20:51:33-05:00 | commit 2009-12-07T20:51:33-05:00 | version bump
+c94aab6 | author 2009-01-24T17:42:23-05:00 | commit 2009-01-24T17:42:23-05:00 | change notation to match George Bell's
+d48148a | author 2009-01-24T16:49:33-05:00 | commit 2009-01-24T16:49:33-05:00 | store the number of undos, to display at game end.
+00e4d69 | author 2009-01-18T15:36:34-05:00 | commit 2009-01-18T15:36:34-05:00 | version bump
+6d6e92a | author 2009-01-18T15:35:51-05:00 | commit 2009-01-18T15:35:51-05:00 | fix selection state bug
+f2175c6 | author 2009-01-18T14:10:51-05:00 | commit 2009-01-18T14:10:51-05:00 | added variable theme support
+18a88e2 | author 2009-01-17T12:31:10-05:00 | commit 2009-01-17T12:31:10-05:00 | removing unmoved book db and updated changelog
+fe3eae1 | author 2009-01-17T12:19:52-05:00 | commit 2009-01-17T12:19:52-05:00 | fix for bug when selection state was lost after rotation/flip
+fa6d089 | author 2009-01-17T11:04:50-05:00 | commit 2009-01-17T11:04:50-05:00 | change to theme
+a2be95c | author 2009-01-16T23:47:03-05:00 | commit 2009-01-16T23:47:03-05:00 | updated
+30d9059 | author 2009-01-16T23:46:02-05:00 | commit 2009-01-16T23:46:02-05:00 | version bump.  And a new, somewhat dubious theme.
+b2c0751 | author 2009-01-16T23:01:23-05:00 | commit 2009-01-16T23:01:23-05:00 | various improvements
+c0556c7 | author 2009-01-16T20:10:43-05:00 | commit 2009-01-16T20:10:43-05:00 | added transpositions
+dfdd4ce | author 2009-01-16T19:40:41-05:00 | commit 2009-01-16T19:40:41-05:00 | added board flipping
+46fd361 | author 2009-01-16T00:55:26-05:00 | commit 2009-01-16T00:55:26-05:00 | flipping added to engine.
+8189ee8 | author 2009-01-16T00:32:07-05:00 | commit 2009-01-16T00:32:07-05:00 | support for board rotation
+193b776 | author 2009-01-14T20:51:12-05:00 | commit 2009-01-14T20:51:12-05:00 | make show_hints setting persist from game to game
+8654e49 | author 2009-01-11T22:34:47-05:00 | commit 2009-01-11T22:34:47-05:00 | corrected README by removing BUGS section.  There are no bugs.
+3214e57 | author 2009-01-11T21:58:18-05:00 | commit 2009-01-11T21:58:18-05:00 | version bump
+d238df8 | author 2009-01-11T21:53:05-05:00 | commit 2009-01-11T21:53:05-05:00 | give hints also when hinting is turned on, and when moves are undone
+58b747c | author 2009-01-11T18:19:45-05:00 | commit 2009-01-11T18:19:45-05:00 | update version
+e039c26 | author 2009-01-11T17:53:31-05:00 | commit 2009-01-11T17:53:31-05:00 | fix (?) for fullscreen toggle for drivers other than x11; notification of hint mode; use in-memory database rather than dbm for book; added custom icon.
+198216d | author 2009-01-11T03:25:17-05:00 | commit 2009-01-11T03:25:17-05:00 | slight update
+24cc1fe | author 2009-01-11T03:08:34-05:00 | commit 2009-01-11T03:08:34-05:00 | excitingly good-enough version
+80eb20a | author 2009-01-11T02:21:21-05:00 | commit 2009-01-11T02:21:21-05:00 | hinting implemented, and a move list
+5c0c0bb | author 2009-01-10T23:13:18-05:00 | commit 2009-01-10T23:13:18-05:00 | removing dead code
+826b443 | author 2009-01-10T22:56:36-05:00 | commit 2009-01-10T22:56:36-05:00 | minor adjustments -- docstring, default param values
+744caba | author 2009-01-10T22:23:52-05:00 | commit 2009-01-10T22:23:52-05:00 | rolled book code into engine.py; calculated book up to 5 levels
+f519236 | author 2009-01-10T19:11:52-05:00 | commit 2009-01-10T19:11:52-05:00 | more data
+2037077 | author 2009-01-10T17:06:29-05:00 | commit 2009-01-10T17:06:29-05:00 | sync the db during processing
+f37d073 | author 2009-01-10T16:30:08-05:00 | commit 2009-01-10T16:30:08-05:00 | db for  five-row game
+27241e6 | author 2009-01-10T16:19:28-05:00 | commit 2009-01-10T16:19:28-05:00 | fix typo in engine.py, and get book.py to work a bit better
+3634ea6 | author 2009-01-10T15:36:25-05:00 | commit 2009-01-10T15:36:25-05:00 | add simple book-building functionality
+24351f6 | author 2009-01-05T23:02:31-05:00 | commit 2009-01-05T23:02:31-05:00 | added "algebraic" notation with Point class; renamed iterwalk() walk() and got rid of old walk(); made hints a secret option
+243bf07 | author 2009-01-04T23:29:18-05:00 | commit 2009-01-04T23:29:18-05:00 | more efficient implementation of get_winning_moves
+eef54dd | author 2009-01-04T23:16:26-05:00 | commit 2009-01-04T23:16:26-05:00 | added iterwalk
+7a7d3f1 | author 2009-01-04T01:06:34-05:00 | commit 2009-01-04T01:06:34-05:00 | help screen
+990b930 | author 2009-01-02T22:50:57-05:00 | commit 2009-01-02T22:50:57-05:00 | unfinished help dialog
+eb5a44c | author 2009-01-02T14:02:01-05:00 | commit 2009-01-02T14:02:01-05:00 | added sounds.  Clicks aren't working well -- they are delayed, so I've commented them out.
+605f8c4 | author 2009-01-02T00:38:52-05:00 | commit 2009-01-02T00:38:52-05:00 | some refinements
+c22c332 | author 2009-01-01T21:39:43-05:00 | commit 2009-01-01T21:39:43-05:00 | first working game
+6fd965f | author 2009-01-01T18:28:03-05:00 | commit 2009-01-01T18:28:03-05:00 | some small progress
+7c20d33 | author 2009-01-01T13:50:16-05:00 | commit 2009-01-01T13:50:16-05:00 | getting ready for pygame gui
+0a6b77c | author 2008-12-31T11:47:32-05:00 | commit 2008-12-31T11:47:32-05:00 | api improvements, docstrings
+448b5ab | author 2008-12-30T22:15:13-05:00 | commit 2008-12-30T22:15:13-05:00 | some useful properties
+3776ea5 | author 2008-12-30T22:06:01-05:00 | commit 2008-12-30T22:06:01-05:00 | minor tweak
+78ddc84 | author 2008-12-30T21:59:49-05:00 | commit 2008-12-30T21:59:49-05:00 | added undo and other pointless features
+8666f82 | author 2008-12-30T21:05:35-05:00 | commit 2008-12-30T21:05:35-05:00 | silly peg game

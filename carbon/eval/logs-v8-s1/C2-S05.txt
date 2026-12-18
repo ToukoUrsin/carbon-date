@@ -1,0 +1,300 @@
+e1acb0f | author 2024-10-18T09:10:52+10:00 | commit 2026-10-18T09:10:52+10:00 | Merge pull request #500 from orielhaim/update-ci-workflows
+a6e22c7 | author 2024-10-15T22:42:20+03:00 | commit 2026-10-17T19:18:38+03:00 | Update CI actions and Rust toolchain setup
+ad133c7 | author 2024-10-16T21:24:13+10:00 | commit 2026-10-16T21:24:13+10:00 | Merge pull request #501 from bitflags/chore/error-msgs-update
+5153b16 | author 2024-10-16T21:21:26+10:00 | commit 2026-10-16T21:21:26+10:00 | update compiler messages for current beta
+4aa7de5 | author 2024-09-18T08:59:48+02:00 | commit 2026-09-18T08:59:48+02:00 | Merge pull request #499 from christophacham/fix/bitflags-match-evaluate-once
+7d56068 | author 2024-09-16T10:56:47+02:00 | commit 2026-09-16T10:56:47+02:00 | Fix repeated input evaluation in bitflags_match!
+05fd7c6 | author 2024-09-11T16:08:14+10:00 | commit 2026-09-11T16:08:14+10:00 | Merge pull request #498 from xtqqczze/authors
+4557db9 | author 2024-09-10T10:53:14+01:00 | commit 2026-09-10T10:53:14+01:00 | cargo: remove deprecated package authors field
+2ea88ef | author 2024-09-10T11:10:45+10:00 | commit 2026-09-10T11:10:45+10:00 | Merge pull request #497 from bitflags/cargo/2.13.2
+967ea5e | author 2024-09-10T11:05:35+10:00 | commit 2026-09-10T11:05:35+10:00 | prepare for 2.13.2 release
+8e9d6b0 | author 2024-09-10T11:03:05+10:00 | commit 2026-09-10T11:03:05+10:00 | Merge pull request #496 from bitflags/fix/rustc-ice
+35b4dbd | author 2024-09-10T10:19:47+10:00 | commit 2026-09-10T10:19:47+10:00 | re-pull const declarations outside of nested const
+d3189ed | author 2024-07-16T19:48:24+10:00 | commit 2026-07-16T19:48:24+10:00 | Merge pull request #494 from DanielEScherzer/flags-docs-example
+2f7916e | author 2024-07-15T15:24:36-07:00 | commit 2026-07-15T15:24:36-07:00 | Flags: adjust order of elements in manual implementation example
+96219e0 | author 2024-07-16T06:34:22+10:00 | commit 2026-07-16T06:34:22+10:00 | Merge pull request #493 from bitflags/cargo/2.13.1
+4b76edf | author 2024-07-16T06:25:42+10:00 | commit 2026-07-16T06:25:42+10:00 | prepare for 2.13.1 release
+4cc3f58 | author 2024-07-13T05:16:48+10:00 | commit 2026-07-13T05:16:48+10:00 | Merge pull request #492 from bolshoytoster/main
+27f8746 | author 2024-07-11T10:16:02+01:00 | commit 2026-07-11T10:16:02+01:00 | Bless compile fail stderr
+ec87f11 | author 2024-07-10T10:31:50+01:00 | commit 2026-07-10T10:31:50+01:00 | Support the MSRV
+764f56c | author 2024-07-03T23:59:57+01:00 | commit 2026-07-03T23:59:57+01:00 | Remove unused variable warning with empty bitflags
+bbc13a5 | author 2024-07-03T11:25:56+01:00 | commit 2026-07-03T11:25:56+01:00 | Fix `const _ = !0;`
+6f6abad | author 2024-07-03T08:01:02+01:00 | commit 2026-07-03T08:01:02+01:00 | Fix Self in flags
+51747d5 | author 2024-07-01T10:09:31+01:00 | commit 2026-07-01T10:09:31+01:00 | Lower the LLVM IR output of the generated output
+2374b9b | author 2024-06-06T09:56:00+10:00 | commit 2026-06-06T09:56:00+10:00 | prepare for 2.13.0 release
+ebd07b1 | author 2024-06-06T09:54:20+10:00 | commit 2026-06-06T09:54:20+10:00 | Merge pull request #489 from ssrlive/main
+726b0d2 | author 2024-06-06T06:54:07+08:00 | commit 2026-06-06T06:54:07+08:00 | Change visibility of new function to crate scope
+ed994d7 | author 2024-06-04T09:07:22+08:00 | commit 2026-06-05T19:38:28+08:00 | move iter_equal_names to trait Flags
+d6f69cd | author 2024-06-03T12:01:46+08:00 | commit 2026-06-03T13:26:42+08:00 | add MyFlags::Abc::iter_equal_names() method
+1053805 | author 2024-06-01T09:59:46+10:00 | commit 2026-06-01T09:59:46+10:00 | Merge pull request #488 from bitflags/cargo/2.12.1
+7633f99 | author 2024-06-01T07:41:18+10:00 | commit 2026-06-01T07:41:18+10:00 | prepare for 2.12.1 release
+2bc2b31 | author 2024-06-01T07:39:09+10:00 | commit 2026-06-01T07:39:09+10:00 | Merge pull request #487 from bitflags/fix/macro-expansion
+6671acb | author 2024-06-01T07:36:13+10:00 | commit 2026-06-01T07:36:13+10:00 | add a few docs for tt-munchers
+c06bccb | author 2024-06-01T06:24:53+10:00 | commit 2026-06-01T06:24:53+10:00 | namaespace #[flag_name] under #[bitflags()]
+cdbd5c5 | author 2024-06-01T05:52:46+10:00 | commit 2026-06-01T05:52:46+10:00 | remove workaround for 2023 rustdoc issue
+e4885b7 | author 2024-06-01T05:48:08+10:00 | commit 2026-06-01T05:48:08+10:00 | reorganize compile-pass tests
+c66928c | author 2024-06-01T05:30:08+10:00 | commit 2026-06-01T05:30:08+10:00 | restore flag_name tests
+2416c5e | author 2024-05-31T22:37:46+10:00 | commit 2026-05-31T22:37:46+10:00 | consolidate more allows
+0b4f209 | author 2024-05-31T22:31:33+10:00 | commit 2026-05-31T22:31:33+10:00 | align other repro case with new format
+f0622a5 | author 2024-05-31T22:28:30+10:00 | commit 2026-05-31T22:28:30+10:00 | avoid nesting flag name under expr to reduce expansion
+2ff2be6 | author 2024-05-31T21:31:07+10:00 | commit 2026-05-31T21:31:07+10:00 | revert flag_name feature
+011ce66 | author 2024-05-31T21:21:04+10:00 | commit 2026-05-31T21:21:04+10:00 | add repro test case for macro expansion issue
+9a03d01 | author 2024-05-29T22:30:39+10:00 | commit 2026-05-29T22:30:39+10:00 | Merge pull request #485 from bitflags/cargo/2.12.0
+a1082ed | author 2024-05-29T22:27:33+10:00 | commit 2026-05-29T22:27:33+10:00 | prepare for 2.12.0 release
+daeab1f | author 2024-05-29T22:25:47+10:00 | commit 2026-05-29T22:25:47+10:00 | Merge pull request #484 from bitflags/feat/all_named
+3fff292 | author 2024-05-29T22:21:20+10:00 | commit 2026-05-29T22:21:20+10:00 | update compile error messages
+20c7c04 | author 2024-05-29T22:13:48+10:00 | commit 2026-05-29T22:13:48+10:00 | make sure all_named impl is actually const promoted
+d34ecc1 | author 2024-05-29T22:10:33+10:00 | commit 2026-05-29T22:10:33+10:00 | ignore another clippy lint
+1fef948 | author 2024-05-29T22:01:46+10:00 | commit 2026-05-29T22:01:46+10:00 | add an all_named ctor for filtering out catch-all flags
+334ea81 | author 2024-05-29T15:14:03+10:00 | commit 2026-05-29T15:14:03+10:00 | Merge pull request #483 from bitflags/feat/flag-name
+db3820f | author 2024-05-29T14:27:36+10:00 | commit 2026-05-29T14:27:36+10:00 | support expression flag_names
+a6a4dd8 | author 2024-05-29T14:23:28+10:00 | commit 2026-05-29T14:23:28+10:00 | clarify behavior of duplicate flag_names
+0835ad8 | author 2024-05-29T12:18:09+10:00 | commit 2026-05-29T12:18:09+10:00 | add some tests for malformed flag_name
+a22d334 | author 2024-05-29T12:02:31+10:00 | commit 2026-05-29T12:02:31+10:00 | add some docs on #[flag_name]
+81bf7f5 | author 2024-05-29T11:59:12+10:00 | commit 2026-05-29T11:59:12+10:00 | fill in some tests for custom flag names
+f3bc752 | author 2024-05-29T11:36:55+10:00 | commit 2026-05-29T11:36:55+10:00 | fix up some comments
+71e233d | author 2024-05-29T11:29:13+10:00 | commit 2026-05-29T11:29:13+10:00 | add a custom #[flag_name] attribute
+0ca3c52 | author 2024-04-14T19:42:58+10:00 | commit 2026-04-14T19:42:58+10:00 | Merge pull request #482 from KodrAus/cargo/2.11.1
+99b9869 | author 2024-04-14T19:38:39+10:00 | commit 2026-04-14T19:38:39+10:00 | prepare for 2.11.1 release
+087dfc8 | author 2024-04-14T19:36:41+10:00 | commit 2026-04-14T19:36:41+10:00 | Merge pull request #481 from KodrAus/docs/clarifications
+be9c8c0 | author 2024-04-14T19:32:29+10:00 | commit 2026-04-14T19:32:29+10:00 | update more compile error messages
+a0692c1 | author 2024-04-14T19:19:08+10:00 | commit 2026-04-14T19:19:08+10:00 | fix up compile error messages
+f62664d | author 2024-04-14T19:16:00+10:00 | commit 2026-04-14T19:16:00+10:00 | fix up contains and intersection docs
+5e844ce | author 2024-04-14T19:11:24+10:00 | commit 2026-04-14T19:11:24+10:00 | clarify self and other in method docs
+7519b4e | author 2024-03-14T19:56:40+10:00 | commit 2026-03-14T19:56:40+10:00 | Merge pull request #477 from DanielEScherzer/patch-1
+13374ec | author 2024-03-09T01:53:02-07:00 | commit 2026-03-13T18:53:49-07:00 | example_generated.rs: add missing third slash for doc comment
+210e1df | author 2024-03-14T10:44:04+10:00 | commit 2026-03-14T10:44:04+10:00 | Merge pull request #478 from DanielEScherzer/beta-bless
+91d07bf | author 2024-03-09T16:39:07-07:00 | commit 2026-03-09T16:39:07-07:00 | Bless compile-fail tests for current beta
+fe2f045 | author 2024-02-15T08:40:55+10:00 | commit 2026-02-14T08:40:55+10:00 | Merge pull request #474 from bitflags/cargo/2.11.0
+fb716bb | author 2024-02-15T08:11:31+10:00 | commit 2026-02-14T08:11:31+10:00 | prepare for 2.11.0 release
+2b31648 | author 2024-02-15T08:06:35+10:00 | commit 2026-02-14T08:06:35+10:00 | Merge pull request #473 from WaterWhisperer/feat/get-unknown-bits
+767de18 | author 2024-02-14T13:44:26+08:00 | commit 2026-02-13T13:44:26+08:00 | Fix clippy error
+7660aff | author 2024-02-13T19:52:46+08:00 | commit 2026-02-12T19:53:02+08:00 | Add tests
+aae17a3 | author 2024-02-13T13:13:19+08:00 | commit 2026-02-12T13:15:57+08:00 | Add methods to get the known/unknown bits from a flags value
+668cfde | author 2023-12-10T11:39:51+10:00 | commit 2025-12-09T11:39:51+10:00 | Merge pull request #462 from james7132/serde_core
+37c2859 | author 2023-09-22T00:16:32-07:00 | commit 2025-12-07T18:03:16-05:00 | Use serde_core instead of serde
+3512daf | author 2023-10-21T07:17:22+10:00 | commit 2025-10-20T07:17:22+10:00 | Merge pull request #468 from bitflags/cargo/2.10.0
+220b184 | author 2023-10-21T07:12:31+10:00 | commit 2025-10-20T07:12:31+10:00 | prepare for 2.10.0 release
+b7913a5 | author 2023-10-20T19:54:53+10:00 | commit 2025-10-19T19:54:53+10:00 | Merge pull request #467 from KodrAus/feat/serde_core
+f15a9bf | author 2023-10-20T19:48:57+10:00 | commit 2025-10-19T19:48:57+10:00 | depend on serde_core instead of serde
+62afbd3 | author 2023-10-20T19:22:33+10:00 | commit 2025-10-19T19:22:33+10:00 | Merge pull request #466 from KodrAus/chore/iter-named-tests
+c874daf | author 2023-10-20T19:16:09+10:00 | commit 2025-10-19T19:16:09+10:00 | rename iter_named to iter_defined_names
+ca754dc | author 2023-10-20T19:00:14+10:00 | commit 2025-10-19T19:00:14+10:00 | Merge pull request #465 from ssrlive/main
+65cf9db | author 2023-10-09T21:00:42+08:00 | commit 2025-10-08T21:09:41+08:00 | Fix bitflags_custom_bits.stderr & bitflags_trait_custom.stderr
+2094baf | author 2023-10-04T14:30:56+08:00 | commit 2025-10-03T17:07:11+08:00 | rename all_named_flags to iter_named
+ae279af | author 2023-09-25T10:41:08+08:00 | commit 2025-09-24T10:41:08+08:00 | Implement iterator for all named flags
+5efe035 | author 2023-09-03T15:59:19+10:00 | commit 2025-09-02T15:59:19+10:00 | Merge pull request #461 from KodrAus/cargo/2.9.4
+3989005 | author 2023-09-03T15:54:00+10:00 | commit 2025-09-02T15:54:00+10:00 | prepare for 2.9.4 release
+ff193dc | author 2023-09-03T08:43:42+10:00 | commit 2025-09-02T08:43:42+10:00 | Merge pull request #460 from bitflags/doc/cargo-features
+50c4236 | author 2023-09-02T07:41:53+10:00 | commit 2025-09-01T07:41:53+10:00 | add Cargo features to readme
+6f0b48a | author 2023-08-23T20:44:27+10:00 | commit 2025-08-22T20:44:27+10:00 | Merge pull request #459 from KodrAus/cargo/2.9.3
+ab395dd | author 2023-08-23T20:40:20+10:00 | commit 2025-08-22T20:40:20+10:00 | prepare for 2.9.3 release
+a214a17 | author 2023-08-23T20:33:06+10:00 | commit 2025-08-22T20:33:06+10:00 | Merge pull request #458 from nnethercote/streamline-generated-code
+26dc57c | author 2023-08-21T08:43:03+10:00 | commit 2025-08-20T12:22:21+10:00 | Avoid calling `InternalBitFlags::{bits,from_bits_retain}`.
+bb51d97 | author 2023-08-20T21:44:02+10:00 | commit 2025-08-20T12:13:49+10:00 | Avoid local variables in generated code.
+76b5a79 | author 2023-08-17T21:03:51+10:00 | commit 2025-08-16T21:03:51+10:00 | Merge pull request #456 from KodrAus/cargo/2.9.2
+aa9e71b | author 2023-08-17T21:00:54+10:00 | commit 2025-08-16T21:00:54+10:00 | remove reference to std internal features
+b4cb356 | author 2023-08-17T20:41:42+10:00 | commit 2025-08-16T20:41:42+10:00 | prepare for 2.9.2 release
+a35b5b9 | author 2023-08-17T20:39:51+10:00 | commit 2025-08-16T20:39:51+10:00 | Merge pull request #454 from KodrAus/fix/rustc-dep-of-std
+a50ad6e | author 2023-08-16T21:53:23+10:00 | commit 2025-08-15T21:53:23+10:00 | update more error messages
+e776195 | author 2023-08-12T20:28:41+10:00 | commit 2025-08-11T20:28:41+10:00 | update compiler errors
+0039c5f | author 2023-08-12T20:20:58+10:00 | commit 2025-08-11T20:20:58+10:00 | remove rustc internal crate feature
+64616e6 | author 2023-07-28T14:23:06+10:00 | commit 2025-07-27T14:23:06+10:00 | Merge pull request #453 from bitflags/fix/match-docs
+1211978 | author 2023-07-28T10:35:59+10:00 | commit 2025-07-27T10:35:59+10:00 | fix up inaccurate docs on bitflags_match
+8bfe81a | author 2023-05-18T21:20:48+10:00 | commit 2025-05-17T21:20:48+10:00 | Merge pull request #446 from bitflags/KodrAus-patch-1
+674476a | author 2023-05-18T21:18:05+10:00 | commit 2025-05-17T21:18:05+10:00 | only run lib tests through miri
+c077f54 | author 2023-05-18T21:15:52+10:00 | commit 2025-05-17T21:15:52+10:00 | fix difference in the spec
+a1e4ad5 | author 2023-05-16T09:50:08+10:00 | commit 2025-05-15T09:50:08+10:00 | Merge pull request #445 from KodrAus/cargo/v2.9.1
+d400f9a | author 2023-05-16T09:46:16+10:00 | commit 2025-05-15T09:46:16+10:00 | prepare for 2.9.1 release
+3b80802 | author 2023-05-16T09:44:03+10:00 | commit 2025-05-15T09:44:03+10:00 | Merge pull request #444 from KodrAus/docs/cargo-features
+46bf129 | author 2023-05-16T08:20:26+10:00 | commit 2025-05-15T08:20:26+10:00 | update compile errors
+92e48c6 | author 2023-05-16T08:07:45+10:00 | commit 2025-05-15T08:07:45+10:00 | document Cargo features
+876b673 | author 2023-03-02T20:02:09+10:00 | commit 2025-03-01T20:02:09+10:00 | Merge pull request #439 from KodrAus/cargo/2.9.0
+f4933b4 | author 2023-03-02T19:58:35+10:00 | commit 2025-03-01T19:58:35+10:00 | prepare for 2.9.0 release
+5789707 | author 2023-03-02T15:51:01+10:00 | commit 2025-03-01T15:51:01+10:00 | Merge pull request #438 from KodrAus/fix/ui-tests
+0236fbb | author 2023-03-02T09:35:45+10:00 | commit 2025-03-01T09:35:45+10:00 | fix up UI tests
+09341cd | author 2023-03-02T09:30:30+10:00 | commit 2025-03-01T09:30:30+10:00 | Merge pull request #437 from wysiwys/wysiwys/add-clear-method
+f10fc4f | author 2023-03-01T16:29:32+01:00 | commit 2025-02-28T16:29:37+01:00 | add tests for `clear()` trait method
+1970857 | author 2023-03-01T16:29:23+01:00 | commit 2025-02-28T16:29:23+01:00 | add `clear()` method to trait
+c345adb | author 2023-02-06T13:18:44+10:00 | commit 2025-02-05T13:18:44+10:00 | Merge pull request #434 from bitflags/KodrAus-patch-1
+3fc29ad | author 2023-02-06T13:14:25+10:00 | commit 2025-02-05T13:14:25+10:00 | pin checkout action for miri job
+9f45223 | author 2023-02-06T13:00:57+10:00 | commit 2025-02-05T13:00:57+10:00 | Merge pull request #433 from bitflags/ci/remove-scorecard
+54723ce | author 2023-02-06T12:57:12+10:00 | commit 2025-02-05T12:57:12+10:00 | remove scorecard job from CI
+4c9c09d | author 2023-01-16T11:37:48+10:00 | commit 2025-01-15T11:37:48+10:00 | Merge pull request #432 from bitflags/cargo/2.8.0
+6a5c774 | author 2023-01-16T11:29:36+10:00 | commit 2025-01-15T11:29:36+10:00 | prepare for 2.8.0 release
+2f5abb5 | author 2023-01-16T11:28:02+10:00 | commit 2025-01-15T11:28:02+10:00 | Merge pull request #431 from bitflags/feat/bitflags-match
+1db8e8e | author 2023-01-16T11:25:09+10:00 | commit 2025-01-15T11:25:09+10:00 | finalize bitflags_match
+ccc9389 | author 2023-01-16T11:05:23+10:00 | commit 2025-01-15T11:05:23+10:00 | Merge pull request #423 from YuniqueUnic/main
+2e977df | author 2023-01-15T21:53:15+08:00 | commit 2025-01-14T21:53:15+08:00 | feat(bitflags): Enhance the functionality and flexibility of the `bitflags_match` macro
+b391c2b | author 2023-01-11T11:20:59+08:00 | commit 2025-01-10T11:20:59+08:00 | refactor(match): 重命名 bitflag 匹配宏并优化相关文档
+d9095a1 | author 2023-01-10T21:44:17-05:00 | commit 2025-01-09T21:44:17-05:00 | Merge branch 'bitflags:main' into main
+67b916d | author 2023-01-11T10:51:43+10:00 | commit 2025-01-10T10:51:43+10:00 | Merge pull request #430 from bitflags/cargo/2.7.0
+1738234 | author 2023-01-11T10:48:23+10:00 | commit 2025-01-10T10:48:23+10:00 | prepare for 2.7.0 release
+c61d911 | author 2023-01-11T10:46:40+10:00 | commit 2025-01-10T10:46:40+10:00 | Merge pull request #429 from bitflags/fix/err-msgs-2
+f56c863 | author 2023-01-11T10:44:14+10:00 | commit 2025-01-10T10:44:14+10:00 | update rust before building
+95f38c8 | author 2023-01-11T10:41:07+10:00 | commit 2025-01-10T10:41:07+10:00 | update error messages
+fb4e4cf | author 2023-01-11T10:29:54+10:00 | commit 2025-01-10T10:29:54+10:00 | Merge pull request #428 from wysiwys/main
+30a2de7 | author 2023-01-08T20:25:01+01:00 | commit 2025-01-07T20:25:55+01:00 | add `truncate(&mut self)` method to unset unknown bits
+d0576f4 | author 2023-01-06T08:50:19+10:00 | commit 2025-01-05T08:50:19+10:00 | Merge pull request #427 from bitflags/ci/error-msgs
+29e5969 | author 2023-01-03T09:12:17+10:00 | commit 2025-01-02T09:12:17+10:00 | remove match case
+5a31154 | author 2023-01-03T09:01:19+10:00 | commit 2025-01-02T09:01:19+10:00 | add test case for match statement
+d1c8d1a | author 2023-01-03T08:54:51+10:00 | commit 2025-01-02T08:54:51+10:00 | update error messages
+dba5697 | author 2022-12-26T11:12:38+10:00 | commit 2024-12-25T11:12:38+10:00 | Merge pull request #426 from wysiwys/main
+5d4ef30 | author 2022-12-21T13:03:55+01:00 | commit 2024-12-20T13:03:55+01:00 | add method to check if unknown bits are set
+2606ba4 | author 2022-10-26T01:46:50+08:00 | commit 2024-10-25T01:46:50+08:00 | feat(core): Add match_bitflag macro for bitflag matching
+ad860f7 | author 2022-10-17T16:36:28+10:00 | commit 2024-10-16T16:36:28+10:00 | Merge pull request #422 from bitflags/chore/dependency-updates
+a687365 | author 2022-10-17T16:17:39+10:00 | commit 2024-10-16T16:17:39+10:00 | update zerocopy version in example
+668b262 | author 2022-07-28T08:15:02+10:00 | commit 2024-07-27T08:15:02+10:00 | Merge pull request #417 from waywardmonkeys/fix-ci
+dfd97f7 | author 2022-07-27T11:21:06+07:00 | commit 2024-07-26T11:21:06+07:00 | smoke-test: Allow some clippy restrictions.
+e65d9d0 | author 2022-07-27T11:12:24+07:00 | commit 2024-07-26T11:20:05+07:00 | Update stderr messages.
+8fb5b44 | author 2022-07-21T04:39:16-07:00 | commit 2024-07-20T04:39:16-07:00 | Merge pull request #415 from waywardmonkeys/clippy-on-extra-features
+ecc563c | author 2022-07-21T17:47:41+07:00 | commit 2024-07-20T17:47:41+07:00 | Run clippy on extra features in CI.
+d542803 | author 2022-07-09T07:41:47+10:00 | commit 2024-07-08T07:41:47+10:00 | Merge pull request #414 from waywardmonkeys/fix-doc_lazy_continuation-lints
+d622248 | author 2022-07-04T08:12:05+07:00 | commit 2024-07-03T08:12:05+07:00 | Fix `clippy::doc_lazy_continuation` lints
+1f7de52 | author 2022-06-26T09:45:47+10:00 | commit 2024-06-25T09:45:47+10:00 | Merge pull request #412 from KodrAus/cargo/2.6.0
+f775aa4 | author 2022-06-26T09:30:57+10:00 | commit 2024-06-25T09:30:57+10:00 | prepare for 2.6.0 release
+e9ef11f | author 2022-06-26T09:29:08+10:00 | commit 2024-06-25T09:29:08+10:00 | Merge pull request #411 from KodrAus/fix/impl-mode-attributes
+fc47326 | author 2022-06-26T09:14:38+10:00 | commit 2024-06-25T09:14:38+10:00 | allow specifying outer attributes in impl mode
+2836429 | author 2022-06-23T22:47:58-07:00 | commit 2024-06-22T22:47:58-07:00 | Merge pull request #410 from waywardmonkeys/fix-typo
+41a0b49 | author 2022-06-24T12:06:55+07:00 | commit 2024-06-23T12:06:55+07:00 | Fix typo
+8143815 | author 2022-06-18T08:34:16+10:00 | commit 2024-06-17T08:34:16+10:00 | Merge pull request #408 from KodrAus/chore/ci-fix
+f08b20d | author 2022-06-18T08:31:39+10:00 | commit 2024-06-17T08:31:39+10:00 | update stderr messages
+81de4e6 | author 2022-06-18T07:44:37+10:00 | commit 2024-06-17T07:44:37+10:00 | update to scorecard 2.3.1
+712be17 | author 2022-06-18T07:39:09+10:00 | commit 2024-06-17T07:39:09+10:00 | Merge pull request #396 from bitflags/ci/scorecard
+47a0e06 | author 2022-05-27T13:53:06+10:00 | commit 2024-05-26T13:53:06+10:00 | Merge pull request #405 from joshka/main
+f0fd962 | author 2022-04-01T12:49:50-07:00 | commit 2024-03-31T12:49:50-07:00 | chore(deps): bump serde_derive and bytemuck versions
+24abad6 | author 2022-03-26T07:53:07+10:00 | commit 2024-03-25T07:53:07+10:00 | Merge pull request #404 from dextero/minimum-versions
+f806b27 | author 2022-03-22T22:56:55+01:00 | commit 2024-03-21T23:18:58+01:00 | Bump required dependency versions
+37dd2ba | author 2022-03-22T22:45:05+01:00 | commit 2024-03-21T23:18:58+01:00 | Add check-minimal action to GH workflows
+3284680 | author 2022-03-22T10:40:14+10:00 | commit 2024-03-21T10:40:14+10:00 | Merge pull request #403 from KodrAus/chore/fix-msgs
+3434f9e | author 2022-03-22T07:39:18+10:00 | commit 2024-03-21T07:39:18+10:00 | update error messages and zerocopy
+958ff7e | author 2022-03-22T07:32:14+10:00 | commit 2024-03-21T07:32:14+10:00 | Merge pull request #402 from dextero/sync-changelog-with-release-notes
+11c55d4 | author 2022-03-21T22:00:05+01:00 | commit 2024-03-20T22:07:10+01:00 | Sync CHANGELOG.md with github release notes
+e1680ad | author 2022-03-20T10:57:10+10:00 | commit 2024-03-19T10:57:10+10:00 | Merge pull request #401 from KodrAus/cargo/2.5.0
+e81d5a7 | author 2022-03-20T10:48:11+10:00 | commit 2024-03-19T10:48:11+10:00 | prepare for 2.5.0 release
+784233a | author 2022-03-20T10:46:13+10:00 | commit 2024-03-19T10:46:13+10:00 | Merge pull request #400 from KodrAus/feat/parser-modes
+fe472aa | author 2022-03-20T09:13:48+10:00 | commit 2024-03-19T09:13:48+10:00 | support truncating or strict-named variants of parsing and formatting
+e2dea3a | author 2022-02-15T13:19:10+11:00 | commit 2024-02-15T13:19:10+11:00 | Merge pull request #398 from tgross35/patch-1
+cf52b8a | author 2022-02-05T19:26:41-06:00 | commit 2024-02-05T19:26:41-06:00 | Derive `Debug` for `Flag<B>`
+f6c3681 | author 2022-02-02T07:47:22+10:00 | commit 2024-02-02T07:47:22+10:00 | add OSFF Scorecard workflow
+3aea331 | author 2022-01-17T08:08:33+10:00 | commit 2024-01-17T08:08:33+10:00 | Merge pull request #394 from KodrAus/cargo/2.4.2
+e91d8b5 | author 2022-01-17T08:04:16+10:00 | commit 2024-01-17T08:04:16+10:00 | prepare for 2.4.2 release
+573f9fc | author 2022-01-17T07:51:52+10:00 | commit 2024-01-17T07:51:52+10:00 | Merge pull request #392 from dtolnay-contrib/localmacros
+02939f7 | author 2022-01-15T19:45:05-08:00 | commit 2024-01-15T19:53:32-08:00 | Update ui tests
+49dbeb5 | author 2022-01-15T19:30:42-08:00 | commit 2024-01-15T19:53:32-08:00 | Delete local_inner_macros from exported macros
+0d3a48b | author 2022-01-15T19:29:47-08:00 | commit 2024-01-15T19:53:32-08:00 | Change all local macro calls to call through $crate::
+2234053 | author 2022-01-16T13:53:17+10:00 | commit 2024-01-16T13:53:17+10:00 | Merge pull request #393 from dtolnay-contrib/lint
+b2cf947 | author 2022-01-15T19:47:27-08:00 | commit 2024-01-15T19:47:33-08:00 | Remove old unused_tuple_struct_fields lint
+0bc18e7 | author 2021-12-30T15:16:35+10:00 | commit 2023-12-30T15:16:35+10:00 | Merge pull request #388 from GnomedDev/packed-internal
+5719a31 | author 2021-12-18T20:42:49+00:00 | commit 2023-12-18T20:56:46+00:00 | Add compile-pass test
+4a16e58 | author 2021-11-29T10:48:09+00:00 | commit 2023-12-18T20:39:54+00:00 | Add support for impl mode structs to be repr(packed)
+0d2e73e | author 2021-12-12T09:38:18+10:00 | commit 2023-12-12T09:38:18+10:00 | Merge pull request #390 from KodrAus/fix/ci
+064e515 | author 2021-12-12T09:35:16+10:00 | commit 2023-12-12T09:35:16+10:00 | Merge pull request #387 from jamessan/exclude-anchors
+377eea9 | author 2021-12-12T09:33:20+10:00 | commit 2023-12-12T09:33:20+10:00 | update error messages
+4568df7 | author 2021-11-27T08:55:49-05:00 | commit 2023-11-27T08:55:49-05:00 | Cargo.toml: Anchor excludes to root of the package
+c0e8ea1 | author 2021-10-16T08:22:59+10:00 | commit 2023-10-16T08:22:59+10:00 | Merge pull request #381 from KodrAus/cargo/2.4.1
+ad4e0ef | author 2021-10-16T08:18:48+10:00 | commit 2023-10-16T08:18:48+10:00 | prepare for 2.4.1 release
+cda43ac | author 2021-10-16T08:16:57+10:00 | commit 2023-10-16T08:16:57+10:00 | Merge pull request #380 from KodrAus/ci/compile-pass-clippy
+12965e4 | author 2021-10-16T08:05:05+10:00 | commit 2023-10-16T08:05:05+10:00 | ignore a few tests that run slowly in miri
+7a3eb7b | author 2021-10-16T07:47:40+10:00 | commit 2023-10-16T07:47:40+10:00 | replace MIPS with Miri for cross endian tests
+afba366 | author 2021-10-09T14:54:39+10:00 | commit 2023-10-09T14:54:39+10:00 | just rely on smoke test for clippy
+db7075b | author 2021-10-09T14:47:14+10:00 | commit 2023-10-09T14:47:14+10:00 | explicitly test on beta
+30c2d91 | author 2021-10-09T14:45:14+10:00 | commit 2023-10-09T14:45:14+10:00 | run clippy in compile-pass tests if available
+6f1ee33 | author 2021-08-11T19:32:05+10:00 | commit 2023-08-11T19:32:05+10:00 | Merge pull request #376 from KodrAus/cargo/2.4.0
+0609ac7 | author 2021-08-11T19:26:31+10:00 | commit 2023-08-11T19:26:31+10:00 | prepare for 2.4.0 release
+142e21c | author 2021-08-11T19:12:49+10:00 | commit 2023-08-11T19:12:49+10:00 | Merge pull request #369 from bitflags/feat/spec
+5f79a9b | author 2021-08-11T19:05:22+10:00 | commit 2023-08-11T19:05:22+10:00 | fix up an unwanted compiler error
+62c96e2 | author 2021-08-11T19:02:51+10:00 | commit 2023-08-11T19:02:51+10:00 | update error message
+5cf318c | author 2021-08-11T18:57:06+10:00 | commit 2023-08-11T18:57:06+10:00 | ensure compile tests run in CI
+ab81f22 | author 2021-08-11T18:51:40+10:00 | commit 2023-08-11T18:51:40+10:00 | redundant qualifier
+2851e5b | author 2021-08-11T18:48:57+10:00 | commit 2023-08-11T18:48:57+10:00 | fix up some broken links
+6e69f42 | author 2021-08-11T18:47:15+10:00 | commit 2023-08-11T18:47:15+10:00 | use const fns for name comparison
+e53bc06 | author 2021-08-01T08:59:43+10:00 | commit 2023-08-01T08:59:43+10:00 | add some key definitions to the readme
+deb2ae2 | author 2021-08-01T08:45:37+10:00 | commit 2023-08-01T08:45:37+10:00 | Merge pull request #374 from MitMaro/mitmaro/allow-all-linting
+61aa88f | author 2021-08-01T08:42:52+10:00 | commit 2023-08-01T08:42:52+10:00 | update the readme
+5a6ccd9 | author 2021-08-01T08:39:07+10:00 | commit 2023-08-01T08:39:07+10:00 | more docs
+d0d70d9 | author 2021-07-31T20:20:06+10:00 | commit 2023-07-31T20:20:06+10:00 | fill in more docs
+c14eee1 | author 2021-07-31T19:59:59+10:00 | commit 2023-07-31T19:59:59+10:00 | work on docs
+ec9bd8b | author 2021-07-24T10:45:27+10:00 | commit 2023-07-24T10:45:27+10:00 | work on library docs
+836e09a | author 2021-07-19T11:31:59-02:30 | commit 2023-07-22T10:45:36-02:30 | Update smoke test to verify all Clippy/rustc lints
+010b1e0 | author 2021-07-17T15:13:16+10:00 | commit 2023-07-17T15:13:16+10:00 | start reworking the library docs
+6fa0dca | author 2021-07-14T16:41:28+10:00 | commit 2023-07-14T16:41:28+10:00 | align spec for difference to actual behavior
+bd02113 | author 2021-07-14T16:20:18+10:00 | commit 2023-07-14T16:20:18+10:00 | align docs to spec terminology
+82dbbaf | author 2021-07-11T13:03:46+10:00 | commit 2023-07-14T15:45:54+10:00 | align truncation to existing semantics
+7b4d965 | author 2021-07-04T09:31:51+10:00 | commit 2023-07-14T15:45:54+10:00 | formatting changes
+90d7e4f | author 2021-07-04T09:19:44+10:00 | commit 2023-07-14T15:45:54+10:00 | clarify truncate and fmt behavior
+65ccb00 | author 2021-07-03T13:36:58+10:00 | commit 2023-07-14T15:45:54+10:00 | specify formatting modes
+35912ea | author 2021-07-02T08:49:38+10:00 | commit 2023-07-14T15:45:54+10:00 | make formatting/parsing non-truncating
+09751e6 | author 2021-07-01T22:49:48+10:00 | commit 2023-07-14T15:45:54+10:00 | ingore unknown bits in formatting
+767b35e | author 2021-07-01T17:53:25+10:00 | commit 2023-07-14T15:45:54+10:00 | remove normalization
+d259af2 | author 2021-07-01T16:13:51+10:00 | commit 2023-07-14T15:45:54+10:00 | rework bits definitions
+2f5a327 | author 2021-07-01T14:13:00+10:00 | commit 2023-07-14T15:45:54+10:00 | work on spec around bitwise ops
+dcde6bc | author 2021-06-30T13:43:25+10:00 | commit 2023-07-14T15:45:54+10:00 | add unnamed flags
+5042923 | author 2021-06-30T08:43:42+10:00 | commit 2023-07-14T15:45:54+10:00 | clarify more iteration and formatting
+38dbb30 | author 2021-06-29T22:35:50+10:00 | commit 2023-07-14T15:45:54+10:00 | don't require iterating or formatting unknown bits
+690fa8a | author 2021-06-29T21:44:21+10:00 | commit 2023-07-14T15:45:54+10:00 | reword iteration to reflect truncation
+67d05aa | author 2021-06-29T21:16:43+10:00 | commit 2023-07-14T15:45:54+10:00 | update iteration and formatting
+a576db6 | author 2021-06-29T11:04:09+10:00 | commit 2023-07-14T15:45:54+10:00 | tighten up formatting
+8dd21b7 | author 2021-06-29T10:53:38+10:00 | commit 2023-07-14T15:45:54+10:00 | remove spurious section breaks
+47e44c3 | author 2021-06-29T10:52:33+10:00 | commit 2023-07-14T15:45:54+10:00 | change formatting
+9c1b950 | author 2021-06-29T10:49:56+10:00 | commit 2023-07-14T15:45:54+10:00 | add examples
+15cd01e | author 2021-06-29T08:41:31+10:00 | commit 2023-07-14T15:45:54+10:00 | add sections for iteration and formatting
+1cf9f65 | author 2021-06-29T00:11:30+10:00 | commit 2023-07-14T15:45:54+10:00 | Update spec.md
+a27fa34 | author 2021-06-28T22:10:25+10:00 | commit 2023-07-14T15:45:54+10:00 | initial specification
+4d4686b | author 2021-07-14T15:44:34+10:00 | commit 2023-07-14T15:44:34+10:00 | Merge pull request #371 from KodrAus/feat/unnamed_flags
+1254219 | author 2021-07-14T15:37:19+10:00 | commit 2023-07-14T15:37:19+10:00 | restore all-features in smoke-test
+865718c | author 2021-07-11T12:56:28+10:00 | commit 2023-07-11T12:56:28+10:00 | update tests
+da0dffd | author 2021-07-11T10:28:21+10:00 | commit 2023-07-11T10:28:21+10:00 | fix up tests with unnamed flags
+e8bb73d | author 2021-07-09T14:44:22+10:00 | commit 2023-07-09T14:44:22+10:00 | align from_bits_truncate to complement
+23f769d | author 2021-07-04T08:39:02+10:00 | commit 2023-07-04T08:39:02+10:00 | start filling in tests for external flags
+0818ecf | author 2021-07-04T08:05:34+10:00 | commit 2023-07-04T08:05:34+10:00 | keep old impl of from_bits_truncate for now
+aa55275 | author 2021-07-04T07:38:44+10:00 | commit 2023-07-04T07:38:44+10:00 | revert truncating ops for now
+7cef1ec | author 2021-06-30T21:06:44+10:00 | commit 2023-06-30T21:06:44+10:00 | make impl spec complient and support unnamed flags
+a702cad | author 2021-06-27T18:15:34+10:00 | commit 2023-06-27T18:15:34+10:00 | Merge pull request #368 from eldruin/remove-html-root-url
+785e993 | author 2021-06-27T07:29:02+02:00 | commit 2023-06-27T07:29:02+02:00 | Remove html_root_url
+e3f940e | author 2021-06-27T14:26:33+10:00 | commit 2023-06-27T14:26:33+10:00 | Merge pull request #367 from KodrAus/cargo/2.3.3
+e1332fc | author 2021-06-27T14:21:44+10:00 | commit 2023-06-27T14:21:44+10:00 | prepare for 2.3.3 release
+9dacde2 | author 2021-06-27T14:12:25+10:00 | commit 2023-06-27T14:12:25+10:00 | Merge pull request #366 from KodrAus/feat/test-cleanups
+7a18e3f | author 2021-06-26T22:10:44+10:00 | commit 2023-06-26T22:10:44+10:00 | include tests for hex, binary, and octal
+c3c09e0 | author 2021-06-26T21:54:30+10:00 | commit 2023-06-26T21:54:30+10:00 | remove unneeded condition
+0fecaec | author 2021-06-26T21:53:09+10:00 | commit 2023-06-26T21:53:09+10:00 | fill in tests for intersection and union
+7396fb6 | author 2021-06-26T21:34:29+10:00 | commit 2023-06-26T21:34:29+10:00 | fill in tests for insert remove and toggle
+2c63f0a | author 2021-06-26T20:32:58+10:00 | commit 2023-06-26T20:32:58+10:00 | only yield flags if they include as-yet unyielded bits
+1e8d9f7 | author 2021-06-26T17:03:13+10:00 | commit 2023-06-26T17:03:13+10:00 | fill in some more tests
+420efc0 | author 2021-06-26T15:36:12+10:00 | commit 2023-06-26T15:36:12+10:00 | fill in tests for from_* methods
+7128ead | author 2021-06-26T13:23:15+10:00 | commit 2023-06-26T13:23:15+10:00 | fill in some more tests
+3ccec5b | author 2021-06-26T13:08:34+10:00 | commit 2023-06-26T13:08:34+10:00 | test aginst specific bits values
+69a3798 | author 2021-06-26T12:38:45+10:00 | commit 2023-06-26T12:38:45+10:00 | align impls of all flags methods
+9b09a3e | author 2021-06-23T22:18:12+10:00 | commit 2023-06-23T22:18:12+10:00 | add repro for difference bug
+9b58521 | author 2021-06-23T21:50:17+10:00 | commit 2023-06-23T21:50:17+10:00 | start filling in some tests
+5c94987 | author 2021-06-23T13:54:41+10:00 | commit 2023-06-23T13:54:41+10:00 | start adding some tests
+1e3fa88 | author 2021-06-20T19:47:17+10:00 | commit 2023-06-20T19:47:17+10:00 | update tests
+f77b613 | author 2021-06-20T19:42:36+10:00 | commit 2023-06-20T19:42:36+10:00 | start stubbing out new test organization
+a7b7ade | author 2021-06-13T15:22:43+10:00 | commit 2023-06-13T15:22:43+10:00 | Merge pull request #362 from KodrAus/cargo/2.3.2
+1ee7678 | author 2021-06-13T15:15:02+10:00 | commit 2023-06-13T15:15:02+10:00 | prepare for 2.3.2 release
+024057e | author 2021-06-13T12:46:05+10:00 | commit 2023-06-13T12:46:05+10:00 | Merge pull request #361 from OccupyMars2025/patch-1
+810e2c6 | author 2021-06-13T08:55:08+08:00 | commit 2023-06-13T08:55:08+08:00 | [doc] [src/lib.rs]  delete redundant path prefix
+7a3961a | author 2021-05-18T00:24:43+10:00 | commit 2023-05-18T00:24:43+10:00 | Merge pull request #358 from KodrAus/cargo/2.3.1
+3aa881b | author 2021-05-18T00:16:39+10:00 | commit 2023-05-18T00:16:39+10:00 | prepare for 2.3.1 release
+fed5645 | author 2021-05-18T00:15:19+10:00 | commit 2023-05-18T00:15:19+10:00 | Merge pull request #355 from KodrAus/fix/self-in-flags
+7bd72af | author 2021-05-18T00:08:33+10:00 | commit 2023-05-18T00:08:33+10:00 | fix up example feature
+c84ae75 | author 2021-05-18T00:06:53+10:00 | commit 2023-05-18T00:06:53+10:00 | fix up clippy in CI
+b1c67c2 | author 2021-05-18T00:05:01+10:00 | commit 2023-05-18T00:05:01+10:00 | fix up clippy lints and flag exprs referring to Self
+88c261f | author 2021-05-17T21:24:33+10:00 | commit 2023-05-17T21:24:33+10:00 | fix up custom bits test
+c69caa3 | author 2021-05-17T21:20:14+10:00 | commit 2023-05-17T21:20:14+10:00 | add regression test for Self in flags values
+27b890b | author 2021-05-17T12:44:08+10:00 | commit 2023-05-17T12:44:08+10:00 | Merge pull request #352 from KodrAus/cargo/2.3.0
+9d98cad | author 2021-05-17T12:36:03+10:00 | commit 2023-05-17T12:36:03+10:00 | prepare for 2.3.0 release
+541bdbd | author 2021-05-17T12:17:14+10:00 | commit 2023-05-17T12:17:14+10:00 | Merge pull request #351 from KodrAus/feat/public-traits
+e7946a6 | author 2021-05-17T12:00:34+10:00 | commit 2023-05-17T12:00:34+10:00 | add big endian tests to CI
+8edc6dc | author 2021-05-17T09:21:28+10:00 | commit 2023-05-17T09:21:28+10:00 | fix up serde support
+49de503 | author 2021-05-17T09:16:39+10:00 | commit 2023-05-17T09:16:39+10:00 | add docs for missing iter module
+86d6222 | author 2021-05-17T09:12:48+10:00 | commit 2023-05-17T09:12:48+10:00 | tidy up hex flag parsing and formatting
+9e4d8ab | author 2021-05-08T07:46:46+10:00 | commit 2023-05-08T07:46:46+10:00 | add more tests around BitFlags to Flags conversion
+7545169 | author 2021-05-08T07:32:27+10:00 | commit 2023-05-08T07:32:27+10:00 | add test coverage for more trait methods
+71aa3b7 | author 2021-05-07T10:17:17+10:00 | commit 2023-05-07T10:17:17+10:00 | fix up build on MSRV
+7deaf7b | author 2021-05-06T22:38:46+10:00 | commit 2023-05-06T22:38:46+10:00 | clean up UI tests
+66048a4 | author 2021-05-05T18:08:10+10:00 | commit 2023-05-05T18:08:10+10:00 | test on beta and nightly again
+be47bba | author 2021-05-05T18:05:30+10:00 | commit 2023-05-05T18:05:30+10:00 | simplify CI
+fcfb3aa | author 2021-05-05T15:37:19+10:00 | commit 2023-05-05T15:37:19+10:00 | refactor external crates so they can be shared
+2e14397 | author 2021-05-05T15:12:47+10:00 | commit 2023-05-05T15:12:47+10:00 | fix up build on 1.56.0
+0061cd2 | author 2021-05-05T13:12:34+10:00 | commit 2023-05-05T13:12:34+10:00 | update references to Flags trait

@@ -1,0 +1,300 @@
+93acc7b | author 2026-10-26T21:23:47+05:30 | commit 2026-10-26T08:53:47-07:00 | Fix missing prototype for newlineScanByteCountForTesting (#1720)
+4167fa7 | author 2026-10-27T00:49:19+09:00 | commit 2026-10-26T08:49:19-07:00 | Fix removeMember truncating string keys at embedded NULs (#1721)
+f1ec138 | author 2026-10-26T21:18:28+05:30 | commit 2026-10-26T08:48:28-07:00 | fix double-free in CZString copy assignment operator (#1706)
+839a454 | author 2026-10-26T15:57:46+01:00 | commit 2026-10-26T07:57:46-07:00 | fix(fuzz): use the real reader settings keys in the fuzzer (#1730)
+3347a4b | author 2026-08-20T15:44:45-07:00 | commit 2026-08-20T15:44:45-07:00 | docs: modernize doxygen build and publish from this repository (#1711)
+c6f68ac | author 2026-08-20T18:23:26-04:00 | commit 2026-08-20T15:23:26-07:00 | fix: make the JSONCPP_USE_SECURE_MEMORY build compile and pass (#1709)
+85b88e9 | author 2026-08-21T01:17:02+03:00 | commit 2026-08-20T15:17:02-07:00 | report an error instead of abort() while parsing an input strings with too deep nested objects/arrays when JSON_USE_EXCEPTION=0 (#1710)
+60de77f | author 2026-07-29T03:42:11+03:00 | commit 2026-07-28T17:42:11-07:00 | ci(zizmor): trigger on push to master, not the non-existent main (#1707)
+07b067e | author 2026-07-28T16:25:49-07:00 | commit 2026-07-28T16:25:49-07:00 | ci(meson): switch coverage upload to official coverallsapp action (#1708)
+edc01ab | author 2026-07-02T01:26:29+02:00 | commit 2026-07-01T16:26:29-07:00 | test: make ValueTest/objects float check robust against x87 excess precision (#1700)
+affc500 | author 2026-07-02T04:49:51+05:30 | commit 2026-07-01T16:19:51-07:00 | honor length in valueToQuotedString fast path (#1701)
+b5ab350 | author 2026-06-24T15:53:51-07:00 | commit 2026-06-24T15:53:51-07:00 | Add GitHub Actions workflow for Zizmor security analysis (#1699)
+800aa28 | author 2026-06-17T01:07:12-07:00 | commit 2026-06-17T01:07:12-07:00 | fix: bump SOVERSION to 28 for the removed std::string_view symbols (#1694) (#1697)
+22c7ec3 | author 2026-06-17T00:51:49-07:00 | commit 2026-06-17T00:51:49-07:00 | fix: allow a comment between a trailing comma and ']' (#1500) (#1696)
+1127961 | author 2026-06-16T16:03:00-07:00 | commit 2026-06-16T16:03:00-07:00 | fix: accept subnormal doubles when parsing (#1427) (#1695)
+43f3834 | author 2026-06-16T14:40:21-07:00 | commit 2026-06-16T14:40:21-07:00 | fix: make array operator[] dense when assigning past the end (#1611) (#1693)
+5f1f240 | author 2026-06-13T21:24:24-07:00 | commit 2026-06-13T21:24:24-07:00 | ci: bump actions off deprecated Node 20 (#1691)
+8281fff | author 2026-06-13T21:11:21-07:00 | commit 2026-06-13T21:11:21-07:00 | chore: bump version to 1.9.9 (#1690)
+8519b83 | author 2026-06-14T05:16:10+02:00 | commit 2026-06-13T20:16:10-07:00 | fix: avoid quadratic re-scan of comments after a value (#1689)
+d4d0721 | author 2026-05-14T16:14:02-07:00 | commit 2026-05-14T16:14:02-07:00 | feat: improve type assertion messages with actual ValueType (#1686)
+71d46ca | author 2026-05-14T15:57:53-07:00 | commit 2026-05-14T15:57:53-07:00 | fix: GCC 16 / C++20 build failure with u8 string literals (#1685)
+4f7d46f | author 2026-05-14T15:51:42-07:00 | commit 2026-05-14T15:51:42-07:00 | docs: remove conan and vcpkg instructions from README (#1683)
+755d0a6 | author 2026-04-23T16:34:58-07:00 | commit 2026-04-23T16:34:58-07:00 | Improve formatting (#1680)
+64f54a4 | author 2026-04-23T16:20:58-07:00 | commit 2026-04-23T16:20:58-07:00 | feat: add .members() iterator adapter for range-based for loops (#288) (#1679)
+941802d | author 2026-04-09T11:42:28-07:00 | commit 2026-04-09T11:42:28-07:00 | feat: add Json::version() to expose runtime version (#1531) (#1678)
+2179730 | author 2026-04-09T11:05:57-07:00 | commit 2026-04-09T11:05:57-07:00 | docs: update amalgamation instructions and add github action (#1677)
+36f94b6 | author 2026-04-09T11:01:46-07:00 | commit 2026-04-09T11:01:46-07:00 | chore: remove leftover CMake checks for std::string_view (#1676)
+c67034e | author 2026-04-09T10:37:08-07:00 | commit 2026-04-09T10:37:08-07:00 | Fix C++11 ABI breakage when compiled with C++17 #1668 (#1675)
+2c2754f | author 2026-04-07T20:46:24-07:00 | commit 2026-04-07T20:46:24-07:00 | ci: suppress Node 20 deprecation and missing python-version warnings (#1674)
+87576c4 | author 2026-04-07T20:29:23-07:00 | commit 2026-04-07T20:29:23-07:00 | Fix CMake 4.0 compatibility in jsoncppConfig.cmake.in (#1671)
+19a794d | author 2026-04-07T19:54:04-07:00 | commit 2026-04-07T19:54:04-07:00 | prevent macro redefined for JSON_HAS_INT64 (#1673)
+cdc8483 | author 2026-03-19T17:59:27-07:00 | commit 2026-03-19T17:59:27-07:00 | Revert soversion change -- unnecessary (#1667)
+8e9b4e4 | author 2026-03-19T17:38:44-07:00 | commit 2026-03-19T17:38:44-07:00 | Update version to 1.9.8, remove qualifier from version string (#1666)
+3455302 | author 2026-03-16T13:09:40-07:00 | commit 2026-03-16T13:09:40-07:00 | Update bazel config for 9.x (#1655)
+ce757be | author 2026-03-15T22:51:09-07:00 | commit 2026-03-15T22:51:09-07:00 | Fix use-after-free in Reader::parse(std::istream&) (#1665)
+02e903a | author 2026-03-15T22:45:14-07:00 | commit 2026-03-15T22:45:14-07:00 | Revert "Fix number parsing failing under non-C locales" (#1664)
+9a5bbec | author 2026-03-15T22:38:17-07:00 | commit 2026-03-15T22:38:17-07:00 | Fix string_view ABI mismatch between library and consumers (#1661)
+d4742c2 | author 2026-03-15T22:36:29-07:00 | commit 2026-03-15T22:36:29-07:00 | Fix MSAN issue in #1626 (#1654)
+94aee4f | author 2026-03-15T22:36:14-07:00 | commit 2026-03-15T22:36:14-07:00 | Reject unescaped control characters in JSON strings (#1663)
+8661f9e | author 2026-03-15T22:33:54-07:00 | commit 2026-03-15T22:33:54-07:00 | Fix number parsing failing under non-C locales (#1662)
+215b025 | author 2026-03-15T17:57:42-07:00 | commit 2026-03-15T17:57:42-07:00 | Scope JSON_DLL_BUILD to shared lib target only (#1660)
+ef08771 | author 2026-03-15T17:54:08-07:00 | commit 2026-03-15T17:54:08-07:00 | Fix CMake deprecation warning for compatibility with CMake < 3.10    (#1659)
+134138d | author 2026-03-15T16:33:53-07:00 | commit 2026-03-15T16:33:53-07:00 | Fix uninitialized CMake variable in version.in (#1658)
+715735a | author 2026-03-15T13:57:22-07:00 | commit 2026-03-15T13:57:22-07:00 | Change stack depth limit to 256 (#1657)
+dbd0850 | author 2026-03-10T01:33:25+01:00 | commit 2026-03-09T17:33:25-07:00 | Adding a cmake option to exclude the jsoncpp files from install. (#1596)
+87139dd | author 2026-03-09T12:15:08-07:00 | commit 2026-03-09T12:15:08-07:00 | Update README with project status and focus (#1639)
+dc45da8 | author 2026-03-02T19:19:30-08:00 | commit 2026-03-02T19:19:30-08:00 | fixup project version updater (#1649)
+1d5b0b1 | author 2026-03-03T10:59:37+08:00 | commit 2026-03-02T18:59:37-08:00 | prevent test colision when running in parallel via RESOURCE_LOCK (#1637)
+acf3b5d | author 2026-03-02T18:50:47-08:00 | commit 2026-03-02T18:50:47-08:00 | Add test for allowDroppedNullPlaceholders (#1648)
+728ad03 | author 2026-03-02T18:48:27-08:00 | commit 2026-03-02T18:48:27-08:00 | Clarify version update comments in workflow script
+c4a1e4c | author 2026-03-02T18:45:47-08:00 | commit 2026-03-02T18:45:47-08:00 | Update versioning in update-project-version.yml
+b52dce4 | author 2026-03-02T18:42:21-08:00 | commit 2026-03-02T18:42:21-08:00 | Update versioning logic in workflow configuration
+4bf4e7f | author 2026-03-02T18:37:44-08:00 | commit 2026-03-02T18:37:44-08:00 | Update version descriptions and improve sed commands
+50dbfd6 | author 2026-03-02T18:30:20-08:00 | commit 2026-03-02T18:30:20-08:00 | Update version input descriptions and handling
+3b55871 | author 2026-03-02T18:26:01-08:00 | commit 2026-03-02T18:26:01-08:00 | Enhance version update workflow with input validation
+e732415 | author 2026-03-02T18:23:43-08:00 | commit 2026-03-02T18:23:43-08:00 | Rename workflow and update descriptions
+fb3e750 | author 2026-03-02T18:22:46-08:00 | commit 2026-03-02T18:22:46-08:00 | Refactor version bump workflow for clarity and functionality
+3b8f743 | author 2026-03-02T18:18:31-08:00 | commit 2026-03-02T18:18:31-08:00 | Rename version-bump.yml to update-project-version.yml
+257e15a | author 2026-03-02T18:11:42-08:00 | commit 2026-03-02T18:11:42-08:00 | Add version-bump workflow configuration
+4188925 | author 2026-03-02T18:11:03-08:00 | commit 2026-03-02T18:11:03-08:00 | Add workflow for version bumping
+2b3cc5a | author 2026-03-02T17:37:00-08:00 | commit 2026-03-02T17:37:00-08:00 | Remove build directory exclusion from gcovr config (#1640)
+e799ca0 | author 2026-02-03T11:54:59-08:00 | commit 2026-02-03T11:54:59-08:00 | Add gcovr.cfg to fix CI coverage merge errors (#1635)
+32f924f | author 2026-02-02T12:58:19-08:00 | commit 2026-02-02T12:58:19-08:00 | Cleanup README.md, fix broken link. (#1633)
+b511d9e | author 2025-11-12T09:14:04+01:00 | commit 2025-11-12T00:14:04-08:00 | [docs] Consuming JSONCpp via Conan package manager (#1622)
+e16663c | author 2025-11-12T03:10:33-05:00 | commit 2025-11-12T00:10:33-08:00 | Remove deprecated/removed clang-tidy key AnalyzeTemporaryDtors (#1614) (#1615)
+30e7528 | author 2025-11-12T00:07:06-08:00 | commit 2025-11-12T00:07:06-08:00 | Return false in Reader::readValue when stack limit is exceeded (#1619)
+4bcbc6a | author 2025-11-12T00:01:15-08:00 | commit 2025-11-12T00:01:15-08:00 | Add Bazel tests (#1601)
+6f6aca1 | author 2025-11-11T23:58:32-08:00 | commit 2025-11-11T23:58:32-08:00 | Make the build configuration under Bazel more correct. (#1600)
+9af09c4 | author 2025-11-10T17:51:20-08:00 | commit 2025-11-10T17:51:20-08:00 | Fix "include what you use" issue (#1625)
+ca98c98 | author 2025-03-18T16:15:37-07:00 | commit 2025-03-18T16:15:37-07:00 | Add a BUILD.bazel file for //example. (#1602)
+037752d | author 2025-03-12T15:57:16-07:00 | commit 2025-03-12T15:57:16-07:00 | Set up for Bazel module builds. (#1597)
+ba00447 | author 2025-01-10T23:38:47+00:00 | commit 2025-01-10T15:38:47-08:00 | Added Value::findType with String key (#1574)
+60ccc1f | author 2025-01-10T18:25:25-05:00 | commit 2025-01-10T15:25:25-08:00 | feat: support std::string_view in Value API (#1584)
+07a8fe6 | author 2025-01-10T18:17:00-05:00 | commit 2025-01-10T15:17:00-08:00 | Drop pre-C++11 alternatives (#1593)
+dca8a24 | author 2024-12-05T07:28:16+01:00 | commit 2024-12-04T22:28:16-08:00 | Fix comparison warnings caused by 54fc4e2 (#1575)
+3f86349 | author 2024-12-03T08:19:05+01:00 | commit 2024-12-02T23:19:05-08:00 | Fix name of static library when targeting MinGW. (#1579)
+2b3815c | author 2024-12-03T08:00:25+01:00 | commit 2024-12-02T23:00:25-08:00 | the cgi module was removed from Python3.13 (#1578)
+bd25fc5 | author 2024-09-30T18:23:00-04:00 | commit 2024-09-30T15:23:00-07:00 | fix(build): remove `check_required_components` for meson build (#1570)
+8214f71 | author 2024-09-12T19:58:39+02:00 | commit 2024-09-12T10:58:39-07:00 | Fix typo in JSONCPP_USE_SECURE_MEMORY vs JSONCPP_USING_SECURE_MEMORY (#1567)
+07e3d1b | author 2024-09-12T07:43:25+07:00 | commit 2024-09-11T17:43:25-07:00 | Fix deallocate for working on old compiers (#1478)
+871f0cc | author 2024-09-11T17:01:27-07:00 | commit 2024-09-11T17:01:27-07:00 | Release 1.9.6 and move versions to 1.9.7 (#1566)
+54fc4e2 | author 2024-09-12T02:53:22+03:00 | commit 2024-09-11T16:53:22-07:00 | json_value.cpp bug in the edges of uint/int (#1519)
+76ff1db | author 2024-09-12T01:47:59+02:00 | commit 2024-09-11T16:47:59-07:00 | Fixes PreventInSourceBuilds.cmake to work with add_subdirectory (#1383)
+89e2973 | author 2024-09-09T20:18:29-07:00 | commit 2024-09-09T20:18:29-07:00 | Don't use build dir build interfaces (#1419)
+7f36cdb | author 2024-09-10T10:14:36+07:00 | commit 2024-09-09T20:14:36-07:00 | Added Value::find with String key (#1467)
+2067f66 | author 2024-09-10T11:14:17+08:00 | commit 2024-09-09T20:14:17-07:00 | cmake export configuration: allow repeating find_package(jsoncpp) calls (#1491)
+3aa1192 | author 2024-09-10T05:11:44+02:00 | commit 2024-09-09T20:11:44-07:00 | Introduce CharReaderBuilder::ecma404Mode (#1333)
+99e8ca6 | author 2024-09-10T13:09:10+10:00 | commit 2024-09-09T20:09:10-07:00 | meson.build: fix the version number (#1432)
+162ead3 | author 2024-09-10T06:08:55+03:00 | commit 2024-09-09T20:08:55-07:00 | include/json/value.h is changed (#1462)
+4b1bd44 | author 2024-09-09T23:08:12-04:00 | commit 2024-09-09T20:08:12-07:00 | Create a jsoncppConfig.cmake file, even if building under meson (#1486)
+f459022 | author 2024-09-10T05:06:22+02:00 | commit 2024-09-09T20:06:22-07:00 | Update CMakeLists.txt (#1528)
+fa0dff1 | author 2024-09-10T05:02:24+02:00 | commit 2024-09-09T20:02:24-07:00 | Protect target JsonCpp::JsonCpp against multi-include (#1435)
+48d2e10 | author 2024-09-10T05:00:06+02:00 | commit 2024-09-09T20:00:06-07:00 | Opportunistically take advantage of C++20 move-in/out-of stringstream (#1457)
+2072e2b | author 2024-09-10T04:56:37+02:00 | commit 2024-09-09T19:56:37-07:00 | Use current source / binary dir when assuring out of source builds (#1527)
+fdb529b | author 2024-09-09T19:53:56-07:00 | commit 2024-09-09T19:53:56-07:00 | Move removeIndex's result instead of copying (#1516)
+8d1ea70 | author 2024-09-09T19:07:04-07:00 | commit 2024-09-09T19:07:04-07:00 | Update cmake.yml
+d13801e | author 2024-09-09T19:06:30-07:00 | commit 2024-09-09T19:06:30-07:00 | Update meson.yml (#1564)
+d791737 | author 2024-09-09T19:05:11-07:00 | commit 2024-09-09T19:05:11-07:00 | Create cmake.yml (#1563)
+a4a083c | author 2024-09-10T03:57:51+02:00 | commit 2024-09-09T18:57:51-07:00 | remove ccache micro management (#1448)
+62f7f3e | author 2024-09-09T22:53:23-03:00 | commit 2024-09-09T18:53:23-07:00 | Add security policy (#1484)
+742c645 | author 2024-09-10T04:51:35+03:00 | commit 2024-09-09T18:51:35-07:00 | Update readFromString.cpp (#1477)
+31754ce | author 2024-09-10T08:51:11+07:00 | commit 2024-09-09T18:51:11-07:00 | Fixed setting JSONCPP_USE_SECURE_MEMORY definition (#1479)
+483f1c3 | author 2024-09-10T08:50:38+07:00 | commit 2024-09-09T18:50:38-07:00 | Fix compile on windows with clang (#1480)
+c04c0c2 | author 2024-09-09T21:48:54-04:00 | commit 2024-09-09T18:48:54-07:00 | CharReader: Add StructuredError (#1409)
+c857395 | author 2024-09-10T04:43:32+03:00 | commit 2024-09-09T18:43:32-07:00 | Update link in amalgamate.py (#1335)
+d39b0df | author 2024-09-10T03:42:54+02:00 | commit 2024-09-09T18:42:54-07:00 | Bump CMake policy version to avoid deprecation warning (#1499)
+fd1abe4 | author 2024-09-10T03:42:23+02:00 | commit 2024-09-09T18:42:23-07:00 | build(meson): use find_program('python3') (#1386)
+badbbc7 | author 2024-09-09T18:35:49-07:00 | commit 2024-09-09T18:35:49-07:00 | Update clang-format.yml
+caf5fb0 | author 2024-09-09T18:35:36-07:00 | commit 2024-09-09T18:35:36-07:00 | Update meson.yml (#1562)
+57de64b | author 2024-09-09T18:29:28-07:00 | commit 2024-09-09T18:29:28-07:00 | Add code coverage (#1561)
+78893d3 | author 2024-09-09T18:19:48-07:00 | commit 2024-09-09T18:19:48-07:00 | Update clang-format.yml
+034976a | author 2024-09-09T17:38:22-07:00 | commit 2024-09-09T17:38:22-07:00 | add a valueToQuotedString overload  (#1397)
+e1a3c64 | author 2024-09-09T20:34:55-04:00 | commit 2024-09-09T17:34:55-07:00 | Fix asserts in Value::setComment (#1445)
+3c2205c | author 2024-09-09T20:32:17-04:00 | commit 2024-09-09T17:32:17-07:00 | Fix out-of-bounds read. (#1503)
+0a9b9d9 | author 2024-09-09T20:30:16-04:00 | commit 2024-09-09T17:30:16-07:00 | Fix a parser bug where tokens are misidentified as commas. (#1502)
+c3a9866 | author 2024-09-09T17:19:14-07:00 | commit 2024-09-09T17:19:14-07:00 | Update clang-format.yml
+073ad7e | author 2024-09-09T17:19:04-07:00 | commit 2024-09-09T17:19:04-07:00 | Update meson.yml
+65d92a4 | author 2024-09-09T17:10:48-07:00 | commit 2024-09-09T17:10:48-07:00 | Update meson.yml (#1554)
+ccea7db | author 2024-09-09T17:07:11-07:00 | commit 2024-09-09T17:07:11-07:00 | Clang format updates (#1560)
+4290915 | author 2024-09-09T16:56:02-07:00 | commit 2024-09-09T16:56:02-07:00 | Update clang-format.yml
+cc28be0 | author 2024-09-09T16:54:56-07:00 | commit 2024-09-09T16:54:56-07:00 | Update clang-format.yml
+255ebc5 | author 2024-09-09T16:52:59-07:00 | commit 2024-09-09T16:52:59-07:00 | Create clang-format.yml
+c8166dd | author 2024-09-09T16:30:33-07:00 | commit 2024-09-09T16:30:33-07:00 | add comment space directive (#1558)
+73c9450 | author 2024-09-09T15:50:39-07:00 | commit 2024-09-09T15:50:39-07:00 | Delete .travis_scripts directory (#1556)
+d2a9495 | author 2024-09-09T15:50:23-07:00 | commit 2024-09-09T15:50:23-07:00 | Delete .travis.yml (#1557)
+5c003ec | author 2024-09-09T15:48:18-07:00 | commit 2024-09-09T15:48:18-07:00 | Fix clang format issues (#1555)
+6668fa5 | author 2024-09-09T11:50:31-07:00 | commit 2024-09-09T11:50:31-07:00 | Delete .github/workflows/c-cpp.yml
+79ade90 | author 2024-09-09T11:46:57-07:00 | commit 2024-09-09T11:46:57-07:00 | Rename meson_build_and_run to meson.yml
+01b11d2 | author 2024-09-09T11:40:13-07:00 | commit 2024-09-09T11:40:13-07:00 | Create meson_build_and_run (#1553)
+cd8173c | author 2024-09-09T11:39:17-07:00 | commit 2024-09-09T11:39:17-07:00 | Create c-cpp.yml
+69098a1 | author 2023-06-27T16:42:38+02:00 | commit 2023-06-27T10:42:38-04:00 | Avoid using cmake glob vars if we are a subproject (#1459)
+3d9bf8e | author 2023-06-07T18:11:01+02:00 | commit 2023-06-07T12:11:01-04:00 | feat: adds front and back methods to Value type (#1458)
+8190e06 | author 2022-07-14T23:57:37+02:00 | commit 2022-07-14T17:57:37-04:00 | Fix wrong usage of doxygen groups (#1417)
+42e892d | author 2022-01-12T21:27:16+00:00 | commit 2022-01-12T16:27:16-05:00 | Use default rather than hard-coded 8 for maximum aggregate member alignment (#1378)
+a1f1613 | author 2021-12-14T21:04:47-05:00 | commit 2021-12-14T18:04:47-08:00 | Fix various typos (#1350)
+2d55c74 | author 2021-12-15T04:00:28+02:00 | commit 2021-12-14T18:00:28-08:00 | Parse large floats as infinity (#1349) (#1353)
+5defb4e | author 2021-11-03T12:53:28-05:00 | commit 2021-11-03T12:53:28-05:00 | Merge pull request #1351 from open-source-parsers/drop-deprecation-warnings
+c4904b2 | author 2021-11-03T11:39:54-05:00 | commit 2021-11-03T11:39:54-05:00 | Bump micro version
+54a5432 | author 2021-11-03T11:35:15-05:00 | commit 2021-11-03T11:35:15-05:00 | Drop compile-time deprecation warning
+b22302e | author 2021-11-03T10:41:12-05:00 | commit 2021-11-03T10:41:12-05:00 | Merge pull request #1347 from fjtrujy/position_independent_code
+29f9853 | author 2021-10-25T23:49:43+02:00 | commit 2021-10-29T10:41:41+02:00 | Fix cmake config for POSITION_INDEPENDENT_CODE enabling it just when BUILD_SHARED_LIBS is ON
+fa747b1 | author 2021-10-26T16:04:17-05:00 | commit 2021-10-28T13:38:53-05:00 | clang-format is not available by default
+94a6220 | author 2021-09-21T06:55:25+01:00 | commit 2021-09-21T01:55:25-04:00 | Document skipBom in CharReaderBuilder (#1332)
+c39fbda | author 2021-08-12T21:08:46+00:00 | commit 2021-08-12T17:08:46-04:00 | minor fix for code examples (#1317)
+65bb1b1 | author 2021-06-23T11:03:44-07:00 | commit 2021-06-23T11:03:44-07:00 | CMake: Remove ancient version checks (#1299)
+375a111 | author 2021-05-06T04:03:02+02:00 | commit 2021-05-05T21:03:02-05:00 | Add support for Bazel build system (#1275)
+5fabc5e | author 2021-05-06T03:55:25+02:00 | commit 2021-05-05T20:55:25-05:00 | conversion errors only if warnings as errors enabled (#1284)
+ed1ab7a | author 2021-05-05T00:27:30-05:00 | commit 2021-05-05T01:21:22-05:00 | Avoid getline(s, EOF)
+bb34617 | author 2021-05-04T23:49:10-05:00 | commit 2021-05-04T23:49:10-05:00 | Merge branch 'cmake-config-improvements' #1271
+993e4e2 | author 2021-04-14T20:50:43+02:00 | commit 2021-05-04T23:34:28-05:00 |  - isolated namespace targets into separate file
+2af4a4c | author 2021-04-02T22:30:43+02:00 | commit 2021-05-04T23:34:28-05:00 | - workaround for CMake < 3.18 ALIAS target limitation to not point to non-GLOBAL IMPORTED target
+a3914b7 | author 2021-03-06T13:49:53+01:00 | commit 2021-05-04T23:34:28-05:00 |  - narrowed lines to be aligned with overall file line width
+cee42e0 | author 2021-02-28T00:25:48+01:00 | commit 2021-05-04T23:34:28-05:00 | - empty line at end of file
+62f3e03 | author 2021-02-27T22:35:57+01:00 | commit 2021-05-04T23:34:28-05:00 |  - declare namespaced export target to simplify the library usage
+b640795 | author 2021-02-27T18:25:11+01:00 | commit 2021-05-04T23:34:28-05:00 |  - exported targets go to separate generated file and package config file generated from template to use automatic package resolving and resolution logic
+94cda30 | author 2021-03-18T05:22:35-04:00 | commit 2021-03-18T05:22:35-04:00 | Rearrange Comments::set (#1278)
+1ee39a6 | author 2021-03-02T23:57:54+08:00 | commit 2021-03-06T01:33:15-06:00 | add comment for emitUTF8 in header
+b1bd848 | author 2021-02-20T16:07:34-05:00 | commit 2021-02-20T16:07:34-05:00 | fix sign-conversion warning (#1268)
+09c5ecd | author 2021-02-03T23:42:12+01:00 | commit 2021-02-20T13:40:52-06:00 | only append _static suffix for microsoft toolchains
+fda274d | author 2021-02-09T23:50:37-05:00 | commit 2021-02-09T23:50:37-05:00 | Fix Value::resize to fill all array elements (#1265)
+da9e17d | author 2021-01-17T18:57:28-08:00 | commit 2021-02-03T14:29:20-06:00 | allow selection of Windows MSVC runtime
+ac28702 | author 2021-01-26T14:59:12-05:00 | commit 2021-02-03T13:40:56-06:00 | Fixed pkg-config Version
+c9a9762 | author 2021-01-15T13:19:59+03:00 | commit 2021-01-15T11:49:10-05:00 | minor fixes for 64 bits and refactor code
+eab8ebe | author 2021-01-04T15:10:05+01:00 | commit 2021-01-10T00:50:48-06:00 | Disable also Visual Studio warning C4275 (std::exception used as base class in dll-interface class) when building as DLL and JSONCPP_DISABLE_DLL_INTERFACE_WARNING is defined.
+fe9663e | author 2020-12-21T04:41:37-05:00 | commit 2021-01-10T00:40:21-06:00 | `Json::ValueIterator` operators `*` and `->` need to be const
+5c4219b | author 2021-01-10T00:17:35-06:00 | commit 2021-01-10T00:18:59-06:00 | Update version in dox
+be4a512 | author 2021-01-09T22:39:07-06:00 | commit 2021-01-09T22:39:07-06:00 | Remove trailing space characters (#1256)
+9409824 | author 2020-12-16T03:08:05+08:00 | commit 2020-12-15T11:08:05-08:00 | Fix a precision bug of valueToString, prevent to give an error result… (#1246)
+8954092 | author 2020-11-06T15:35:51-06:00 | commit 2020-11-06T13:35:51-08:00 | ENH: Prevent cmake in source builds (#1091)
+ceae0e3 | author 2020-11-06T22:22:26+01:00 | commit 2020-11-06T13:22:26-08:00 | Fix clang-tidy warnings (#1231)
+30170d6 | author 2020-10-13T17:55:58+02:00 | commit 2020-11-02T10:51:39-05:00 | Fix c++20 compilation problem for clang10 and fix potential bug due to compiler optimization
+5f4e104 | author 2020-10-10T11:30:19-05:00 | commit 2020-10-10T11:30:19-05:00 | Merge pull request #1229 from open-source-parsers/pypi
+bb9db78 | author 2020-10-10T11:20:19-05:00 | commit 2020-10-10T11:20:19-05:00 | Do not allow failures on osx
+1664b6b | author 2020-10-10T09:06:43-05:00 | commit 2020-10-10T11:19:28-05:00 | Try meson/ninja from pypi
+5d1cb30 | author 2020-10-10T10:29:19-05:00 | commit 2020-10-10T11:10:09-05:00 | clang-format
+c60ebf7 | author 2020-10-01T12:22:04-04:00 | commit 2020-10-03T23:09:25-05:00 | test: ensure the version numbers agree
+72db276 | author 2020-10-01T12:21:48-04:00 | commit 2020-10-03T23:09:25-05:00 | version.h: fix the version number in the header
+9059f5c | author 2020-09-25T19:19:16-07:00 | commit 2020-09-25T19:19:16-07:00 | Roll version numbers for 1.9.4 release (#1223)
+45733df | author 2020-06-03T12:19:51+02:00 | commit 2020-09-01T23:02:57-05:00 | meson: Don't specifically look for python3
+5be07bd | author 2020-07-20T08:36:30-04:00 | commit 2020-07-20T20:36:30+08:00 | Fix generation of pkg-config file with absolute includedir/libdir. (#1199)
+bf0cfa5 | author 2020-07-14T16:37:22+08:00 | commit 2020-07-14T16:37:22+08:00 | hot fix for building static lib (#1203)
+cfc1ad7 | author 2020-07-13T20:33:58+08:00 | commit 2020-07-13T20:33:58+08:00 | Enhance cmake script (#1197)
+c8453d3 | author 2020-06-24T07:52:28+10:00 | commit 2020-06-23T14:52:28-07:00 | Delete nullptr Json::Value constructor (#1194)
+632044a | author 2020-06-11T18:14:03-04:00 | commit 2020-06-11T18:14:03-04:00 | Billy donahue avoid isprint (#1191)
+b3189a0 | author 2020-06-11T17:43:44-04:00 | commit 2020-06-11T17:43:44-04:00 | avoid isprint, because it is locale specific (#1189)
+9be5895 | author 2020-05-30T20:20:20-07:00 | commit 2020-05-30T20:20:20-07:00 | Issue 1182: Fix fuzzing bug (#1183)
+6aba23f | author 2020-05-29T19:20:26+05:30 | commit 2020-05-29T21:50:26+08:00 | Fixes Oss-Fuzz issue: 21916 (#1180)
+c161f4a | author 2020-05-21T11:30:59-04:00 | commit 2020-05-21T11:30:59-04:00 | Escape control chars even if emitting UTF8 (#1178)
+75b360a | author 2020-05-13T18:37:02-04:00 | commit 2020-05-13T18:37:02-04:00 | spot fix #1171: isprint argument must be representable as unsigned char (#1173)
+e36cff1 | author 2020-05-12T16:19:36-07:00 | commit 2020-05-12T19:19:36-04:00 | clang-tidy + any_of usage (#1171)
+b8cb888 | author 2020-05-07T20:00:12-05:00 | commit 2020-05-08T09:00:12+08:00 | Added current dir specifier for PowerShell (#1169)
+d2d4c74 | author 2020-04-30T18:05:17+08:00 | commit 2020-04-30T18:05:17+08:00 | Update README.md and add dota17 to AUTHORS list. (#1168)
+8b7ea09 | author 2020-04-30T17:58:07+08:00 | commit 2020-04-30T17:58:07+08:00 | Bump soversion to 24 (#1167)
+a4fb5db | author 2020-04-30T10:31:54+08:00 | commit 2020-04-30T10:31:54+08:00 | Put ".exe" and ".dll" together to make test usable in build dir. (#1166)
+d517d59 | author 2020-04-29T08:27:43-05:00 | commit 2020-04-29T08:27:43-05:00 | Merge pull request #1165 from mrjoel/mrjoel/cmake-updates
+e9b0b96 | author 2020-02-19T09:14:08-07:00 | commit 2020-04-28T15:21:16-06:00 | Remove redundant cmake_minimum_required from example
+3f0d63b | author 2020-02-18T13:56:26-07:00 | commit 2020-04-28T15:21:16-06:00 | Use internal CMake compiler version directly
+524234e | author 2020-01-20T13:21:14-07:00 | commit 2020-04-28T15:21:16-06:00 | Use non-version checked add_compile_options
+9abf119 | author 2020-02-18T16:55:45-07:00 | commit 2020-04-28T15:21:16-06:00 | Remove unused CMake variable
+8a5e792 | author 2019-12-31T20:38:39-07:00 | commit 2020-04-28T15:21:16-06:00 | Add Clang support, be explicit about MSVC flags
+30eb5ce | author 2019-12-31T20:23:08-07:00 | commit 2020-04-28T15:21:16-06:00 | Check compiler using CMAKE_CXX_COMPILER_ID
+12ceb01 | author 2019-12-31T16:07:22-07:00 | commit 2020-04-28T15:21:16-06:00 | Always use consistent CXX_STANDARD
+edc6239 | author 2019-12-31T16:03:32-07:00 | commit 2020-04-28T15:21:16-06:00 | Not needed to specify CMAKE_MACOSX_RPATH
+5a0152a | author 2019-12-31T15:42:19-07:00 | commit 2020-04-28T15:21:16-06:00 | Only set CMAKE_BUILD_TYPE for single config generators
+c648b03 | author 2020-02-18T18:04:59-07:00 | commit 2020-04-28T15:21:16-06:00 | Consolidate setting of jsoncpp target properties
+a3afd74 | author 2020-02-18T18:04:04-07:00 | commit 2020-04-28T15:21:16-06:00 | Don't use unique variable for postfix
+2cb16b3 | author 2020-04-28T17:30:08+08:00 | commit 2020-04-28T17:30:08+08:00 | allowBom -> skipBom (#1162)
+83946a2 | author 2020-04-28T15:16:05+08:00 | commit 2020-04-28T15:16:05+08:00 | Ignore byte order mark in the head of UTF-8 text. (#1149)
+91f1553 | author 2020-03-23T17:34:46-07:00 | commit 2020-04-24T13:40:51-05:00 | Make throwRuntimeError/throwLogicError print msg when built with JSON_USE_EXCEPTION=0
+5813ab1 | author 2020-04-24T13:06:44-05:00 | commit 2020-04-24T13:06:44-05:00 | Merge branch 'fixup-tests' into 'master' (#1102)
+a0b8c3e | author 2020-04-24T09:24:22-05:00 | commit 2020-04-24T12:43:17-05:00 | Do not run colliding tests at same time
+b349221 | author 2019-11-14T10:52:13-08:00 | commit 2020-04-24T12:43:17-05:00 | Cleanup test configurations
+9e23f66 | author 2019-11-14T10:41:25-08:00 | commit 2020-04-24T12:43:17-05:00 | Issue 1102: Fixup test suite, fix broken tests
+411d88f | author 2020-04-24T01:45:19-05:00 | commit 2020-04-24T12:43:17-05:00 | Stop checking status; raise instead
+1ff6bb6 | author 2020-04-24T00:58:35-05:00 | commit 2020-04-24T12:43:17-05:00 | ninja test
+8b20b7a | author 2019-12-30T11:37:14-05:00 | commit 2020-04-23T23:22:10-05:00 | amalgamate: add version.h and allocator.h to the forwards header
+2e54e8f | author 2020-04-24T05:52:56+02:00 | commit 2020-04-23T22:52:56-05:00 | adding myself to AUTHORS as per commits (#1109)
+90ca694 | author 2020-04-11T22:26:04-07:00 | commit 2020-04-12T01:26:04-04:00 | clang-tidy fixes again (#1155)
+3beb37e | author 2020-02-14T05:25:08+08:00 | commit 2020-02-13T13:25:08-08:00 | revert trailing comma in old Reader (#1126)
+dc180eb | author 2020-02-13T14:22:49-07:00 | commit 2020-02-13T13:22:49-08:00 | Remove '=delete' from template methods for Xcode 8 (#1133)
+a6fe8e2 | author 2020-02-13T22:20:46+01:00 | commit 2020-02-13T13:20:46-08:00 | Use ccache right (#1139)
+edf528e | author 2020-02-02T20:03:45-08:00 | commit 2020-02-02T23:03:45-05:00 | clang-tidy fixes again (#1087)
+6317f9a | author 2020-01-20T17:12:35+08:00 | commit 2020-01-20T17:12:35+08:00 | fix compile warnning using cmake (#1132)
+6bc55ec | author 2020-01-07T02:23:50+01:00 | commit 2020-01-07T09:23:50+08:00 | Meson updates (#1124)
+f11611c | author 2019-12-28T16:04:24+09:00 | commit 2019-12-28T15:04:24+08:00 | json_writer: fix inverted sense in isAnyCharRequiredQuoting (#1120)
+8f7f35c | author 2019-12-26T16:08:17+08:00 | commit 2019-12-26T16:08:17+08:00 | Replace Raw Unicode in Testcase (#1127)
+7e5485a | author 2019-12-23T06:04:44+03:00 | commit 2019-12-23T11:04:44+08:00 | Add option JSONCPP_WITH_EXAMPLE (#1099)
+92d9025 | author 2019-12-23T10:56:54+08:00 | commit 2019-12-23T10:56:54+08:00 | fix Reader bug and add testcase (#1122)
+d6c4a8f | author 2019-12-11T15:12:37-05:00 | commit 2019-12-11T12:12:37-08:00 | tweak to avoid implicit narrowing warning. (#1114)
+a3c8642 | author 2019-12-04T10:24:52+08:00 | commit 2019-12-04T10:24:52+08:00 | Add test cases for Reader  (#1108)
+2983f5a | author 2019-12-04T09:08:45+08:00 | commit 2019-12-04T09:08:45+08:00 | Run Clang-tidy with modernize-use-auto (#1077)
+a0bd9ad | author 2019-12-03T09:13:42+08:00 | commit 2019-12-03T09:13:42+08:00 | Add an insert overload function (#1110)
+9e0d70a | author 2019-11-15T09:18:32-05:00 | commit 2019-11-15T09:18:32-05:00 | eliminate some redundancy in test_lib_json/main.cpp (#1104)
+f200239 | author 2019-11-15T14:51:43+08:00 | commit 2019-11-15T14:51:43+08:00 | Add some testcases for charReader (#1095)
+cfc3e92 | author 2019-11-15T00:31:06-06:00 | commit 2019-11-15T00:31:06-06:00 | Merge pull request #1101 from open-source-parsers/drop_cpptl_support
+a481201 | author 2019-11-14T10:15:49-08:00 | commit 2019-11-14T10:21:15-08:00 | Readd some overzealously removed code
+9704ced | author 2019-11-14T09:38:11-08:00 | commit 2019-11-14T09:38:11-08:00 | Issue 1100: Drop CPPTL support
+781eec4 | author 2019-11-14T00:21:18-06:00 | commit 2019-11-14T00:21:18-06:00 | Merge pull request #1098 from cdunn2001/allow-trailing-commas
+1c8f7d8 | author 2019-11-04T13:29:17+01:00 | commit 2019-11-14T00:05:24-06:00 | Run clang-format
+554d961 | author 2019-10-17T16:03:31+02:00 | commit 2019-11-14T00:05:24-06:00 | Allow trailing comma in arrays if dropped null placeholders are not allowed
+01db7b7 | author 2019-10-16T17:07:41+02:00 | commit 2019-11-14T00:05:24-06:00 | Allow trailing comma in objects
+d2e6a97 | author 2019-11-12T02:16:54-05:00 | commit 2019-11-12T02:16:54-05:00 | some test coverage for Value::iterator (#1093)
+53c8e2c | author 2019-11-11T22:43:52-05:00 | commit 2019-11-11T22:43:52-05:00 | Issue 1066 (#1080)
+645cd04 | author 2019-11-08T19:49:16-08:00 | commit 2019-11-09T11:49:16+08:00 | Number fixes (#1053)
+ff58fdc | author 2019-11-07T15:25:06+08:00 | commit 2019-11-07T15:25:06+08:00 | Update coverage badge (#1088)
+82b7367 | author 2019-10-26T15:57:35+08:00 | commit 2019-11-06T21:38:47-08:00 | add testcase for json_value.cpp to improve coverage [90+%]
+a86e129 | author 2019-11-04T07:46:51-06:00 | commit 2019-11-06T21:06:57-08:00 | ENH: Move to requiring python 3
+5fb17a6 | author 2019-11-04T07:37:19-06:00 | commit 2019-11-06T21:06:57-08:00 | COMP: Remove shadow variable warning
+7429bb2 | author 2019-11-04T07:35:52-06:00 | commit 2019-11-06T21:06:57-08:00 | COMP: Fix type mismatch ambiguity
+2eb20a9 | author 2019-11-04T01:20:17-08:00 | commit 2019-11-04T01:41:35-08:00 | Remove deprecated makerelease.py
+638ad26 | author 2019-11-03T15:27:39-05:00 | commit 2019-11-04T01:37:02-08:00 | Explicitly specify hexfloat in TestResult operator<< (#1078)
+ec9302c | author 2019-11-04T01:13:59-08:00 | commit 2019-11-04T01:29:02-08:00 | Avoid deprecated Meson feature
+fb9aaf8 | author 2019-11-04T00:27:02-08:00 | commit 2019-11-04T01:29:02-08:00 | Update meson/python
+2703c30 | author 2019-10-26T17:03:05+08:00 | commit 2019-10-26T17:03:05+08:00 | add coverage badge in readme (#1072)
+c634b98 | author 2019-10-25T17:12:11+08:00 | commit 2019-10-25T17:12:11+08:00 | modify README.md: add some badges (#1070)
+6c9408d | author 2019-10-24T06:31:25+08:00 | commit 2019-10-23T15:31:25-07:00 | remove pushError in CharReader (#1055)
+54bd178 | author 2019-10-24T06:30:34+08:00 | commit 2019-10-23T15:30:34-07:00 | update testcases to improve coverage (#1061)
+41ffff0 | author 2019-10-18T20:06:56+02:00 | commit 2019-10-18T11:06:56-07:00 | Fix link to Amalgamated wiki article (#1064)
+b082693 | author 2019-10-17T12:52:13-05:00 | commit 2019-10-17T10:52:13-07:00 | COMP: Improve const correctness for ValueIterators (#1056)
+a955529 | author 2019-10-17T18:47:51+01:00 | commit 2019-10-17T10:47:51-07:00 | Added emitUTF8 setting. (#1045)
+f59ac2a | author 2019-10-18T01:46:41+08:00 | commit 2019-10-17T10:46:41-07:00 | add coveralls to test coverage (#1060)
+a07b37e | author 2019-10-17T10:43:25-07:00 | commit 2019-10-17T10:43:25-07:00 | Improve performance for comment parsing (#1052)
+aebc7fa | author 2019-10-16T09:38:05-05:00 | commit 2019-10-17T11:11:34-05:00 | BUG: New CMake features used that break backward compatibility
+bdacfd7 | author 2019-10-16T14:33:53+08:00 | commit 2019-10-16T14:33:53+08:00 | add a new method to insert a new value in an array at specific index. (#949)
+c5f66ab | author 2019-10-16T06:48:50+08:00 | commit 2019-10-15T15:48:50-07:00 | Test Framework Modify : Remove JSONTEST_REGISTER_FIXTURE (#1050)
+bcad4e4 | author 2019-10-15T00:27:23-07:00 | commit 2019-10-15T15:27:23+08:00 | clang-tidy cleanups 2 (#1048)
+7329223 | author 2019-10-14T09:42:47+08:00 | commit 2019-10-14T09:42:47+08:00 | fix clang-format (#1049)
+2e33c21 | author 2019-10-11T15:08:42-07:00 | commit 2019-10-11T15:08:42-07:00 | Fix fuzzer off by one error (#1047)
+ddc0748 | author 2019-10-12T05:39:09+08:00 | commit 2019-10-11T14:39:09-07:00 | add testcases for writerTest [improve coverage] (#1039)
+2ee3b1d | author 2019-10-11T21:33:36+03:00 | commit 2019-10-11T11:33:36-07:00 | Re-add JSONCPP_NORETURN (#1041)
+f34bf24 | author 2019-10-11T11:19:00-07:00 | commit 2019-10-11T11:19:00-07:00 | Issue #958: Travis CI should enforce clang-format standards (#1026)
+c4bc6da | author 2019-10-10T04:22:25+02:00 | commit 2019-10-10T10:22:25+08:00 | Fix dead link in CONTRIBUTING.md (#1044)
+736409f | author 2019-10-02T03:54:07+08:00 | commit 2019-10-01T12:54:07-07:00 | fix clang-format error for ci (#1036)
+7e97345 | author 2019-10-01T12:53:42-07:00 | commit 2019-10-01T12:53:42-07:00 | Add vcpkg installation instructions (#1037)
+227c7cd | author 2019-09-26T05:07:34+08:00 | commit 2019-09-25T14:07:34-07:00 | Supplement the testcase for comparing object (#1032)
+00c2c9f | author 2019-09-26T05:07:08+08:00 | commit 2019-09-25T14:07:08-07:00 | Supplement the testcase for comparing the Array and Null (#1031)
+d448610 | author 2019-09-25T14:05:45-07:00 | commit 2019-09-25T14:05:45-07:00 | Fixup Json::Value append methods, run clang format. (#1022)
+00b979f | author 2019-09-25T14:04:53-07:00 | commit 2019-09-25T14:04:53-07:00 | Issue #970: Rename features.h to json_features.h (#1024)
+ae4dc9a | author 2019-09-25T14:03:30-07:00 | commit 2019-09-25T14:03:30-07:00 | clang-tidy fixes (#1033)
+e9ccbe0 | author 2019-09-18T04:30:00+08:00 | commit 2019-09-17T13:30:00-07:00 | Create an example directory and add some code examples. (#944)
+21e3d21 | author 2019-09-17T12:46:55-07:00 | commit 2019-09-17T12:46:55-07:00 | pkgconfig: Fix for cross compilation (#1027)
+c97bd59 | author 2019-09-18T03:46:29+08:00 | commit 2019-09-17T12:46:29-07:00 | add a testcase in ValueTest:CopyObject (#1028)
+81ae1d5 | author 2019-09-16T12:37:14-07:00 | commit 2019-09-16T12:37:14-07:00 | Just run clang format (#1025)
+18f790f | author 2019-09-16T12:27:59-07:00 | commit 2019-09-16T12:27:59-07:00 | Issue 1021: Fix clang 10 compilation (#1023)
+3013ed4 | author 2019-09-16T12:24:13-07:00 | commit 2019-09-16T12:24:13-07:00 | jsoncpp: Define JSON_USE_INT64_DOUBLE_CONVERSION for clang as well. (#1002)
+2cb9a58 | author 2019-09-17T02:25:22+08:00 | commit 2019-09-16T11:25:22-07:00 | reinforce readToken function and add simple tests (#1012)
+c5cb313 | author 2019-09-16T19:41:50+02:00 | commit 2019-09-16T10:41:50-07:00 | Do not allow tokenError tokens after input if failIfExtra is set. (#1014)
+abcd3f7 | author 2019-09-17T01:40:35+08:00 | commit 2019-09-16T10:40:35-07:00 | Modify code comments in write.h (#987)
+d622250 | author 2019-09-17T01:40:09+08:00 | commit 2019-09-16T10:40:09-07:00 | Check the comments array boundry. (#993)
+db61dba | author 2019-09-17T01:35:48+08:00 | commit 2019-09-16T10:35:48-07:00 | Improving Code Readability (#1004)
+7ef0f9f | author 2019-09-17T01:33:47+08:00 | commit 2019-09-16T10:33:47-07:00 | [Language Conformance] Use constexpr restriction in jsoncpp (#1005)
+3550a0a | author 2019-09-17T01:32:46+08:00 | commit 2019-09-16T10:32:46-07:00 | add some testcases: WriteTest, StreamWriterTest (#1015)
+21ab829 | author 2019-09-16T10:30:59-07:00 | commit 2019-09-16T10:30:59-07:00 | Add dictionary for fuzzing (#1020)
+fd94025 | author 2019-08-27T03:47:54+08:00 | commit 2019-08-26T12:47:54-07:00 | change the returned value (#1003)
+472adb6 | author 2019-08-26T15:37:05-04:00 | commit 2019-08-26T12:37:05-07:00 | Fix a coupe of typos (#1007)
+c92c87b | author 2019-08-27T03:36:51+08:00 | commit 2019-08-26T12:36:51-07:00 |  Add some test cases in ValueTest (#1010)
+b941149 | author 2019-08-26T21:36:27+02:00 | commit 2019-08-26T12:36:27-07:00 | tests: Improve CharReaderFailIfExtraTest (#1011)
+2cf939e | author 2019-08-14T13:42:10+08:00 | commit 2019-08-13T22:42:10-07:00 | change Value::null to Value::nullSingleton() (#1000)
+7b28698 | author 2019-08-13T22:41:43-07:00 | commit 2019-08-13T22:41:43-07:00 | Cleanup versioning strategy relanding (#989) (#997)
+0d27381 | author 2019-07-31T11:26:48-07:00 | commit 2019-07-31T11:26:48-07:00 | Revert "Cleanup versioning strategy (#989)" (#996)

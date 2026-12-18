@@ -1,0 +1,300 @@
+f4c37acc7 | author 2026-12-16T06:59:45+00:00 | commit 2026-12-16T06:59:45+00:00 | Bump hypothesis version to 6.177.0 and update changelog
+b392240e4 | author 2026-12-15T21:57:08-08:00 | commit 2026-12-15T21:57:08-08:00 | Merge pull request #5050 from Zac-HD/claude/bugfixes-round-2-1797366933
+4b4b1f963 | author 2026-12-16T04:18:56+00:00 | commit 2026-12-16T04:18:56+00:00 | Round the real bound of complex_numbers() down to its width too
+243b5b42d | author 2026-12-16T03:51:49+00:00 | commit 2026-12-16T03:51:53+00:00 | Cover negated case-insensitive classes without literal members
+0bd825ad2 | author 2026-12-15T21:58:34+00:00 | commit 2026-12-16T03:51:53+00:00 | Don't count scanning modules for constants as draw time
+7fbf14cd1 | author 2026-12-15T20:23:45+00:00 | commit 2026-12-16T03:51:52+00:00 | Add release notes
+596c9fd7e | author 2026-12-10T18:57:44+00:00 | commit 2026-12-16T03:51:52+00:00 | Fix from_regex generating non-matching characters for negated classes with IGNORECASE
+9351dd2cd | author 2026-12-15T20:23:45+00:00 | commit 2026-12-16T03:51:52+00:00 | Suppress filter_too_much in a test of subnormal floats
+557b721c1 | author 2026-12-15T20:08:59+00:00 | commit 2026-12-16T03:51:52+00:00 | Deliver RedisExampleDatabase listener events
+c9525fa46 | author 2026-12-15T20:08:59+00:00 | commit 2026-12-16T03:51:52+00:00 | Pass elements kwargs on for time dtypes without units in arrays()
+5900aae6f | author 2026-12-15T20:08:59+00:00 | commit 2026-12-16T03:51:52+00:00 | Keep column dtypes in data_frames(rows=...) with any index
+8c09a8670 | author 2026-12-15T20:08:59+00:00 | commit 2026-12-16T03:51:52+00:00 | Fix codemod for positional arguments to recursive() and characters()
+7a5309927 | author 2026-12-15T20:05:46+00:00 | commit 2026-12-16T03:51:52+00:00 | Measure the HypoFuzz shrink timeout in wall-clock time
+34f31497f | author 2026-12-15T20:04:46+00:00 | commit 2026-12-16T03:51:51+00:00 | Report failing explicit examples as failed in observability
+47f969e26 | author 2026-12-15T20:04:46+00:00 | commit 2026-12-16T03:51:51+00:00 | Warn when --hypothesis-seed has no effect due to derandomize
+436cc20d9 | author 2026-12-15T20:04:34+00:00 | commit 2026-12-16T03:51:51+00:00 | Keep BackgroundWriteDatabase working after a failed write
+892407de7 | author 2026-12-15T20:04:34+00:00 | commit 2026-12-16T03:51:51+00:00 | Reject truncated input in choices_from_bytes
+05bfbdfc1 | author 2026-12-15T20:00:44+00:00 | commit 2026-12-16T03:51:51+00:00 | Respect the range of each method in randoms()
+4272bab2e | author 2026-12-15T19:59:30+00:00 | commit 2026-12-16T03:51:51+00:00 | Clamp complex_numbers() components to their width
+4776bab9b | author 2026-12-15T19:59:30+00:00 | commit 2026-12-16T03:51:51+00:00 | Fix empty and missing slices from slices()
+0b4b59dbf | author 2026-12-15T19:55:05+00:00 | commit 2026-12-16T03:51:51+00:00 | Only pad from_regex() with newlines which are in the alphabet
+25a74559d | author 2026-12-15T19:55:05+00:00 | commit 2026-12-16T03:51:50+00:00 | Respect the sign of zero when rewriting filters on floats()
+40be2fe1e | author 2026-12-15T19:55:05+00:00 | commit 2026-12-16T03:51:50+00:00 | Fix truthiness filter rewrites for split and isascii
+60dd85d46 | author 2026-12-11T12:56:56-05:00 | commit 2026-12-16T03:51:50+00:00 | Fix regex match filter rewriting with flags
+bed5e2b24 | author 2026-12-15T19:54:56+00:00 | commit 2026-12-16T03:51:50+00:00 | Only add infinities on the unbounded side in decimals()
+a9914c78a | author 2026-12-16T02:59:42+00:00 | commit 2026-12-16T02:59:42+00:00 | Bump hypothesis version to 6.176.1 and update changelog
+46769f09c | author 2026-12-15T18:01:11-08:00 | commit 2026-12-15T18:01:11-08:00 | Merge pull request #5052 from HypothesisWorks/claude/hypofuzz-bayesian-scheduling
+e508a0145 | author 2026-12-16T00:24:48+00:00 | commit 2026-12-16T00:24:48+00:00 | Bump hypothesis version to 6.176.0 and update changelog
+b1ea71a7b | author 2026-12-15T15:23:14-08:00 | commit 2026-12-15T15:23:14-08:00 | Merge pull request #5047 from Zac-HD/claude/hypofuzz-branch-coverage
+7792d2677 | author 2026-12-15T09:55:18+00:00 | commit 2026-12-15T22:14:13+00:00 | Choose HypoFuzz targets by Thompson sampling, with a cost for switching
+5534a2422 | author 2026-12-15T09:55:18+00:00 | commit 2026-12-15T22:14:13+00:00 | Add Bayesian estimates of how quickly HypoFuzz discovers behaviors
+8629995a8 | author 2026-12-15T09:55:16+00:00 | commit 2026-12-15T22:14:13+00:00 | Count which source of inputs discovered each HypoFuzz behavior
+b925b1581 | author 2026-12-15T21:26:20+00:00 | commit 2026-12-15T21:26:20+00:00 | Shrink and explain each distinct failure in HypoFuzz
+1dd2ab509 | author 2026-12-15T21:26:20+00:00 | commit 2026-12-15T21:26:20+00:00 | Halve the attempts the explain phase makes to vary each argument
+d8737a870 | author 2026-12-15T21:26:19+00:00 | commit 2026-12-15T21:26:19+00:00 | Collect lines and branches with one tracer
+1ea66f8a3 | author 2026-12-15T19:20:30+00:00 | commit 2026-12-15T19:20:30+00:00 | Bump hypothesis version to 6.175.0 and update changelog
+56c58dfa0 | author 2026-12-15T10:25:53-08:00 | commit 2026-12-15T10:25:53-08:00 | Merge pull request #5049 from Zac-HD/claude/sweet-heisenberg-ku4y8f
+a5d38570d | author 2026-12-15T11:09:24+00:00 | commit 2026-12-15T11:09:24+00:00 | Add release notes
+347cd03a6 | author 2026-12-15T11:09:24+00:00 | commit 2026-12-15T11:09:24+00:00 | Use the sort key in Ordering.sort_regions_with_gaps
+6be44322d | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Splice replacement spans at the start of the span in the optimiser
+663efb62b | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Fix _index_to_size when the logarithm rounds up to an integer
+2b2a234c0 | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Key the randoms() replay cache on argument values
+32670ca53 | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Detect unrepresentable float elements of arrays on NumPy 2
+be4bf8075 | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Fix float clamping for huge ranges and zero-only ranges
+4930d8afe | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Enforce the deadline for stateful rules and invariants
+a61d232dc | author 2026-12-15T11:09:23+00:00 | commit 2026-12-15T11:09:23+00:00 | Fix argument order in _gets_first_item
+c88a0531d | author 2026-12-15T08:07:23+00:00 | commit 2026-12-15T08:07:23+00:00 | Bump hypothesis version to 6.174.1 and update changelog
+bf7f53cc9 | author 2026-12-14T23:42:41-08:00 | commit 2026-12-14T23:42:41-08:00 | Merge pull request #5045 from Zac-HD/claude/funny-bohr-n9sfyh
+758db8e2c | author 2026-12-15T07:32:19+00:00 | commit 2026-12-15T07:32:19+00:00 | Bump hypothesis version to 6.174.0 and update changelog
+d9d9f0913 | author 2026-12-14T23:11:24-08:00 | commit 2026-12-14T23:11:24-08:00 | Merge pull request #5039 from Zac-HD/observability-settings
+70c0d0b8a | author 2026-12-14T10:23:39+00:00 | commit 2026-12-15T06:33:33+00:00 | Remove low-value shrinker tests
+0e00dd08d | author 2026-12-14T10:19:43+00:00 | commit 2026-12-15T06:33:33+00:00 | Inline find_run
+f27ca27d3 | author 2026-12-14T09:33:47+00:00 | commit 2026-12-15T06:33:33+00:00 | Make normalize_unicode_chars adaptive
+753516ded | author 2026-12-14T09:22:08+00:00 | commit 2026-12-15T06:33:33+00:00 | Make try_trivial_spans adaptive
+3f65fe037 | author 2026-12-14T08:59:01+00:00 | commit 2026-12-15T06:33:33+00:00 | Shrink the elements of strings and bytestrings as choices
+c268d5138 | author 2026-08-01T05:06:37+00:00 | commit 2026-12-15T06:33:15+00:00 | Stabilize observability: settings.observability and public API
+9c440952e | author 2026-12-15T06:27:55+00:00 | commit 2026-12-15T06:27:55+00:00 | Bump hypothesis version to 6.173.4 and update changelog
+b6a66757d | author 2026-12-14T21:59:00-08:00 | commit 2026-12-14T21:59:00-08:00 | Merge pull request #5044 from Zac-HD/claude/hypofuzz-structure-mutation
+bed3b2de1 | author 2026-12-14T16:38:43-08:00 | commit 2026-12-14T16:38:43-08:00 | Merge pull request #5046 from onwardfave/docs-unittest-setup
+ee819812e | author 2026-12-15T00:17:05+00:00 | commit 2026-12-15T00:17:05+00:00 | Mutate along the structure of an input in HypoFuzz
+119be4f15 | author 2026-12-15T00:17:04+00:00 | commit 2026-12-15T00:17:04+00:00 | Vary arguments in the explain phase by drawing them afresh
+4a61c282e | author 2026-12-15T00:17:02+00:00 | commit 2026-12-15T00:17:02+00:00 | Add edits which follow the structure of a test case
+d94dfd893 | author 2026-12-15T00:16:59+00:00 | commit 2026-12-15T00:16:59+00:00 | Replay choices with holes, and say what follows them with options
+d2b5aa14a | author 2026-12-14T22:58:01+00:00 | commit 2026-12-15T00:16:28+00:00 | Move the engine's span duplication to a mutators module
+a5c0d7426 | author 2026-12-14T19:04:13+03:00 | commit 2026-12-14T19:04:13+03:00 | Document that unittest setUp/tearDown run once per @given test
+48a250a07 | author 2026-12-14T01:44:38+00:00 | commit 2026-12-14T01:44:38+00:00 | Bump hypothesis version to 6.173.3 and update changelog
+38d671e4c | author 2026-12-13T16:47:17-08:00 | commit 2026-12-13T16:47:17-08:00 | Merge pull request #5043 from alex-feel/fix-site-packages-check-on-windows
+31104407c | author 2026-12-13T19:28:35+02:00 | commit 2026-12-14T01:03:52+02:00 | Detect Windows site-packages paths when collecting constants
+37cfe93d1 | author 2026-12-11T22:45:52+00:00 | commit 2026-12-11T22:45:52+00:00 | Bump hypothesis version to 6.173.2 and update changelog
+4c90144b2 | author 2026-12-11T14:16:05-08:00 | commit 2026-12-11T14:16:05-08:00 | Merge pull request #5038 from Zac-HD/claude/hypofuzz-coverage
+98013e3bd | author 2026-12-11T21:37:27+00:00 | commit 2026-12-11T21:37:27+00:00 | Fix two HypoFuzz bugs found by its tests in CI
+c860d92b9 | author 2026-12-11T21:16:30+00:00 | commit 2026-12-11T21:16:30+00:00 | Adapt HypoFuzz tests to the dashboard's new state module
+4bbdd10c2 | author 2026-12-11T21:05:40+00:00 | commit 2026-12-11T21:05:40+00:00 | Merge the in-browser HypoFuzz dashboard
+be3f58894 | author 2026-12-11T20:57:20+00:00 | commit 2026-12-11T21:04:53+00:00 | Update stale links and licensing text for HypoFuzz
+f233ea8e4 | author 2026-12-11T20:36:09+00:00 | commit 2026-12-11T21:04:53+00:00 | Save a shrunk HypoFuzz failure before deleting the unshrunk one
+6d1150236 | author 2026-12-11T06:08:27+00:00 | commit 2026-12-11T21:04:53+00:00 | Suggest hypothesis[fuzz] when the hypofuzz backend is missing a dependency
+036a09714 | author 2026-12-11T09:58:27+00:00 | commit 2026-12-11T21:04:52+00:00 | Fix HypoFuzz returning to a test with function-scoped fixtures
+06780af3e | author 2026-12-11T08:51:05+00:00 | commit 2026-12-11T21:04:52+00:00 | Give the dependencies of hypothesis[fuzz] lower bounds
+ada58a2eb | author 2026-12-11T08:51:05+00:00 | commit 2026-12-11T21:04:52+00:00 | Require full test coverage of HypoFuzz
+34a64ace0 | author 2026-12-11T08:50:53+00:00 | commit 2026-12-11T21:04:52+00:00 | Fix HypoFuzz bugs found while testing it
+296f6594d | author 2026-12-11T08:50:53+00:00 | commit 2026-12-11T21:04:52+00:00 | Remove dead code from HypoFuzz
+a798467dd | author 2026-12-11T20:55:42+00:00 | commit 2026-12-11T20:55:42+00:00 | Bump hypothesis version to 6.173.1 and update changelog
+78522c55d | author 2026-12-11T11:51:56-08:00 | commit 2026-12-11T11:51:56-08:00 | Merge pull request #5036 from arod19/fix-numpy-union-dtypes
+8b92a047e | author 2026-12-11T19:41:19+00:00 | commit 2026-12-11T19:41:19+00:00 | Specify the encoding for a subprocess in a test
+e7427e902 | author 2026-12-11T19:24:12+00:00 | commit 2026-12-11T19:24:19+00:00 | Use human-written text on the demo's project picker
+a0f3c52f7 | author 2026-12-11T09:21:20+00:00 | commit 2026-12-11T19:24:18+00:00 | Use the self-repository syntax for our action, and reword the demos page
+07ad0bd9e | author 2026-12-11T09:02:40+00:00 | commit 2026-12-11T19:24:18+00:00 | Keep the demo's route in the website's url, and in the live website
+ac67a5433 | author 2026-12-11T08:44:45+00:00 | commit 2026-12-11T19:24:18+00:00 | Show the HypoFuzz demo under the website's header
+625728913 | author 2026-12-11T08:27:08+00:00 | commit 2026-12-11T19:24:18+00:00 | Run the browser dashboard and fuzz workers separately, and host it
+84be318c6 | author 2026-12-11T08:07:29+00:00 | commit 2026-12-11T19:24:18+00:00 | Run HypoFuzz and its dashboard entirely in the browser
+118fca21e | author 2026-12-11T12:42:58-05:00 | commit 2026-12-11T12:42:58-05:00 | Return union dtype strategy directly to satisfy pyrefly
+15a2655ac | author 2026-12-11T10:26:20+00:00 | commit 2026-12-11T10:26:20+00:00 | Bump hypothesis version to 6.173.0 and update changelog
+c042a9493 | author 2026-12-11T02:01:04-08:00 | commit 2026-12-11T02:01:04-08:00 | Merge pull request #5026 from Zac-HD/observability-provider-config
+e309dd154 | author 2026-12-11T09:59:01+00:00 | commit 2026-12-11T09:59:01+00:00 | Bump hypothesis version to 6.172.0 and update changelog
+ba2c11998 | author 2026-12-11T01:19:17-08:00 | commit 2026-12-11T01:19:17-08:00 | Merge pull request #4878 from Liam-DeVoe/lowlevel
+a29da3b7e | author 2026-12-11T00:58:20-08:00 | commit 2026-12-11T00:58:20-08:00 | claude: merge upstream/master
+22d634e27 | author 2026-08-01T04:54:40+00:00 | commit 2026-12-11T07:16:21+00:00 | Add PrimitiveProvider.observability, deprecating on_observation
+f62ec6337 | author 2026-12-11T06:50:58+00:00 | commit 2026-12-11T06:50:58+00:00 | Bump hypothesis version to 6.171.0 and update changelog
+f196d760a | author 2026-12-10T22:16:27-08:00 | commit 2026-12-10T22:16:27-08:00 | Merge pull request #5035 from Zac-HD/claude/bold-einstein-08omec
+c5af4eae0 | author 2026-12-11T05:55:14+00:00 | commit 2026-12-11T05:55:14+00:00 | Skip the hypofuzz backend in a test when its dependencies are missing
+7757f9fd4 | author 2026-12-11T05:49:06+00:00 | commit 2026-12-11T05:49:06+00:00 | Check type coverage for the public parts of HypoFuzz only
+f86f89f5c | author 2026-12-11T05:30:16+00:00 | commit 2026-12-11T05:30:16+00:00 | Allow a corpus test to fail while we work out why it is flaky
+422f82090 | author 2026-12-11T05:30:15+00:00 | commit 2026-12-11T05:30:15+00:00 | Update HypoFuzz for observability being configured per test case
+bee7d08d9 | author 2026-12-11T04:58:48+00:00 | commit 2026-12-11T05:00:08+00:00 | Fix problems found in review of the HypoFuzz merge
+29ac64c70 | author 2026-12-10T23:48:57+00:00 | commit 2026-12-11T05:00:07+00:00 | Require the HypoFuzz tests on Python 3.11, 3.13, and 3.15
+216ee2eca | author 2026-12-10T22:29:14+00:00 | commit 2026-12-11T05:00:07+00:00 | Keep fuzzing other tests after a problem in setup or teardown
+c25850a2a | author 2026-12-10T22:02:09+00:00 | commit 2026-12-11T05:00:07+00:00 | Make one ConjectureData per input, instead of one per draw
+a594be9c9 | author 2026-12-10T22:02:09+00:00 | commit 2026-12-11T05:00:07+00:00 | Make tracing cheaper
+1babf959d | author 2026-12-10T21:57:20+00:00 | commit 2026-12-11T05:00:07+00:00 | Slow timed reports down over five minutes
+37669260f | author 2026-12-10T21:57:20+00:00 | commit 2026-12-11T05:00:07+00:00 | Stop counting two kinds of noise as new behaviors
+3de2f1c54 | author 2026-12-10T21:57:20+00:00 | commit 2026-12-11T05:00:07+00:00 | Only change the replay queue from the fuzzing thread
+bf9b3a16b | author 2026-12-10T21:56:41+00:00 | commit 2026-12-11T05:00:07+00:00 | Give each forked worker its own uuid
+a80dd91ab | author 2026-12-10T21:56:30+00:00 | commit 2026-12-11T05:00:06+00:00 | Don't replace a flaky failure with a passing run
+4afd19e78 | author 2026-12-10T21:56:30+00:00 | commit 2026-12-11T05:00:06+00:00 | Tear down a test whose fixtures failed
+4b5ae8102 | author 2026-12-10T21:56:21+00:00 | commit 2026-12-11T05:00:06+00:00 | Don't mistake slow or crashed workers for finished ones
+cd2677945 | author 2026-12-10T21:55:36+00:00 | commit 2026-12-11T05:00:06+00:00 | Trace packages installed outside a virtualenv
+16049157f | author 2026-12-10T21:55:35+00:00 | commit 2026-12-11T05:00:06+00:00 | Keep replays aligned across forced choices
+872910cda | author 2026-12-10T20:44:34+00:00 | commit 2026-12-11T05:00:06+00:00 | Fold more of the HypoFuzz docs into the Hypothesis docs
+2e5f43930 | author 2026-12-10T20:37:55+00:00 | commit 2026-12-11T05:00:06+00:00 | Document 'hypothesis fuzz' with the rest of the CLI
+1f74bcd85 | author 2026-12-10T20:37:55+00:00 | commit 2026-12-11T05:00:06+00:00 | Define the fuzz command in hypothesis.extra.cli
+8cff38422 | author 2026-12-10T10:22:12+00:00 | commit 2026-12-11T05:00:06+00:00 | Add release notes for HypoFuzz
+6e0e51831 | author 2026-12-10T10:22:12+00:00 | commit 2026-12-11T05:00:05+00:00 | Keep the first line when adding a license header
+146c20860 | author 2026-12-10T10:22:12+00:00 | commit 2026-12-11T05:00:05+00:00 | Make the HypoFuzz coverage tests pass on Python 3.12
+092f3a3c7 | author 2026-12-10T10:22:12+00:00 | commit 2026-12-11T05:00:05+00:00 | Integrate the HypoFuzz docs
+91e95abac | author 2026-12-10T10:22:11+00:00 | commit 2026-12-11T05:00:05+00:00 | Ship the HypoFuzz dashboard in wheels and the sdist
+1780d229a | author 2026-12-10T07:12:07+00:00 | commit 2026-12-11T05:00:05+00:00 | Check the HypoFuzz dashboard in CI, and keep its dependencies updated
+937f7b4be | author 2026-12-10T07:12:07+00:00 | commit 2026-12-11T05:00:05+00:00 | Fix pyrefly errors in HypoFuzz
+8ade0b318 | author 2026-12-10T07:12:07+00:00 | commit 2026-12-11T05:00:05+00:00 | Drop hypofuzz_version from worker identities
+a7e876420 | author 2026-12-10T07:12:07+00:00 | commit 2026-12-11T05:00:05+00:00 | Ignore the plugin from standalone HypoFuzz releases
+b2ac9bca4 | author 2026-12-10T06:27:45+00:00 | commit 2026-12-11T05:00:04+00:00 | Fix mypy errors in HypoFuzz
+8100e9b27 | author 2026-12-10T06:22:20+00:00 | commit 2026-12-11T05:00:04+00:00 | Pass explicit encodings in HypoFuzz and its tests
+587850ad5 | author 2026-12-10T06:16:16+00:00 | commit 2026-12-11T05:00:04+00:00 | Adapt HypoFuzz to live in the Hypothesis repository
+51b65eb2d | author 2026-12-11T04:59:48+00:00 | commit 2026-12-11T04:59:48+00:00 | Import HypoFuzz, preserving history
+e885f775c | author 2026-12-11T04:16:10+00:00 | commit 2026-12-11T04:16:10+00:00 | Bump hypothesis version to 6.170.44 and update changelog
+38e5e8d04 | author 2026-12-10T19:46:26-08:00 | commit 2026-12-10T19:46:26-08:00 | Merge pull request #5028 from arod19/arrays-scalar-type-inference
+94a9ee22a | author 2026-12-11T02:12:33+00:00 | commit 2026-12-11T02:12:33+00:00 | Bump hypothesis version to 6.170.43 and update changelog
+3ad039e74 | author 2026-12-10T16:54:21-08:00 | commit 2026-12-10T16:54:21-08:00 | Merge pull request #5033 from Zac-HD/claude/database-listener-atomic-write
+f7927e390 | author 2026-12-11T00:37:12+00:00 | commit 2026-12-11T00:37:12+00:00 | Bump hypothesis version to 6.170.42 and update changelog
+8ae6db74c | author 2026-12-10T16:16:04-08:00 | commit 2026-12-10T16:16:04-08:00 | Merge pull request #5029 from robin11030o/django-extra-zoneinfo
+e6338f3c0 | author 2026-12-10T21:40:36+01:00 | commit 2026-12-11T00:33:29+01:00 | Define the all extra in terms of the other extras
+556122cd1 | author 2026-12-10T16:29:58+01:00 | commit 2026-12-11T00:33:28+01:00 | Make the django extra depend on the zoneinfo extra
+aa8136957 | author 2026-12-10T23:30:56+00:00 | commit 2026-12-10T23:30:56+00:00 | Bump hypothesis version to 6.170.41 and update changelog
+9118d42a4 | author 2026-12-10T15:09:12-08:00 | commit 2026-12-10T15:09:12-08:00 | claude: merge upstream/master
+23a8f454a | author 2026-12-10T14:52:56-08:00 | commit 2026-12-10T14:52:56-08:00 | Merge pull request #5032 from Zac-HD/claude/epic-bell-ua7jee
+33cb275a5 | author 2026-12-10T22:18:40+00:00 | commit 2026-12-10T22:18:40+00:00 | Don't let database listeners read half-written values
+21eac8394 | author 2026-12-10T20:39:43+00:00 | commit 2026-12-10T22:04:30+00:00 | Never derive strategy labels from hash()
+0c77eaa2f | author 2026-12-10T12:22:51-08:00 | commit 2026-12-10T12:22:51-08:00 | claude: merge upstream/master
+951c5572d | author 2026-12-10T12:18:47-08:00 | commit 2026-12-10T12:18:47-08:00 | wording
+eb087a86f | author 2026-12-10T09:57:11-05:00 | commit 2026-12-10T09:57:11-05:00 | Fix union dtype handling in hypothesis.extra.numpy
+45fea12c8 | author 2026-12-10T08:56:39+00:00 | commit 2026-12-10T08:56:39+00:00 | Bump hypothesis version to 6.170.40 and update changelog
+cf5d3069d | author 2026-12-10T00:17:38-08:00 | commit 2026-12-10T00:17:38-08:00 | Merge pull request #4919 from Liam-DeVoe/import-public-submodules
+d27969802 | author 2026-12-10T08:09:52+00:00 | commit 2026-12-10T08:09:52+00:00 | Bump hypothesis version to 6.170.39 and update changelog
+4e2f6b408 | author 2026-12-10T13:04:18+05:30 | commit 2026-12-10T07:34:18+00:00 | Fix settings fallback chain growing with each parametrized pytest run (#5021)
+28cf6a81b | author 2026-12-10T06:49:00+00:00 | commit 2026-12-10T06:49:00+00:00 | Bump hypothesis version to 6.170.38 and update changelog
+117774ddf | author 2026-12-09T22:02:26-08:00 | commit 2026-12-09T22:02:26-08:00 | Merge pull request #5023 from Zac-HD/observability-effective-config
+a88f8e287 | author 2026-12-10T06:00:48+00:00 | commit 2026-12-10T06:00:48+00:00 | Bump hypothesis version to 6.170.37 and update changelog
+94af9869a | author 2026-12-10T05:54:47+00:00 | commit 2026-12-10T05:54:47+00:00 | Relicense HypoFuzz under the MPL-2.0
+cc88e1ec8 | author 2026-12-09T21:54:18-08:00 | commit 2026-12-09T21:54:18-08:00 | claude: fix pyrefly errors in many's max_size handling
+4cd814354 | author 2026-12-09T21:47:14-08:00 | commit 2026-12-09T21:47:14-08:00 | claude: merge upstream/master
+7b6b01eb8 | author 2026-12-09T21:20:05-08:00 | commit 2026-12-09T21:20:05-08:00 | drop extra
+e22c56780 | author 2026-12-09T21:17:58-08:00 | commit 2026-12-09T21:17:58-08:00 | Merge pull request #4843 from HypothesisWorks/claude/invert-holes
+0f09ed397 | author 2026-12-10T00:53:28+00:00 | commit 2026-12-10T04:42:04+00:00 | Check uniqueness keys when inverting unique sampled lists
+1b86c165a | author 2026-12-10T04:42:03+00:00 | commit 2026-12-10T04:42:03+00:00 | Don't analyse builtin functions as string packs on PyPy
+652b97884 | author 2026-12-10T00:52:46+00:00 | commit 2026-12-10T00:52:46+00:00 | Stop inversion claiming values are Impossible without proof
+d96eb1f44 | author 2026-10-22T22:53:38+00:00 | commit 2026-12-09T23:25:12+00:00 | Treat impure user code during inversion as unknown
+9a4a30d02 | author 2026-08-06T19:15:29+00:00 | commit 2026-12-09T23:25:12+00:00 | Demonstrate the hole-filling search the inversion design enables
+7f628fa18 | author 2026-08-06T00:43:30+00:00 | commit 2026-12-09T23:25:12+00:00 | Invert string concatenation and single-field formatting in map()
+40fca44b1 | author 2026-08-06T00:37:23+00:00 | commit 2026-12-09T23:25:12+00:00 | Make inversion a total protocol over holes and Impossible
+1fee3e367 | author 2026-12-09T17:56:46-05:00 | commit 2026-12-09T17:56:46-05:00 | Preserve scalar type in numpy arrays and integer_array_indices annotations
+bf339abf7 | author 2026-12-09T22:16:41+00:00 | commit 2026-12-09T22:16:41+00:00 | Bump hypothesis version to 6.170.36 and update changelog
+accf5fed5 | author 2026-12-09T21:49:24+00:00 | commit 2026-12-09T21:49:24+00:00 | Refactor observability internals ahead of stabilization
+0fc202025 | author 2026-12-09T13:45:59-08:00 | commit 2026-12-09T13:45:59-08:00 | Merge pull request #4947 from Zac-HD/claude/perf-harder
+62f270da8 | author 2026-12-09T20:40:49+00:00 | commit 2026-12-09T20:40:49+00:00 | Xfail the nested-given random state test under crosshair
+c602ee49a | author 2026-10-26T21:39:13+00:00 | commit 2026-12-09T03:51:11+00:00 | Isolate global-random deprecation tests from earlier tests
+e7776fb35 | author 2026-10-23T01:51:11+00:00 | commit 2026-12-09T03:51:11+00:00 | Reuse a ConjectureData in draw_choice
+adc3cd5ed | author 2026-10-23T01:43:32+00:00 | commit 2026-12-09T03:51:11+00:00 | Speed up span replay and mutator group calculation
+b49bf4c26 | author 2026-10-23T01:38:59+00:00 | commit 2026-12-09T03:51:11+00:00 | Save and restore PRNG states once per run, not once per test case
+e7d91f161 | author 2026-12-08T22:58:44+00:00 | commit 2026-12-08T22:58:44+00:00 | Bump hypothesis version to 6.170.35 and update changelog
+c93ff1710 | author 2026-12-08T14:34:24-08:00 | commit 2026-12-08T14:34:24-08:00 | Merge pull request #5016 from Asimmirzac/fix/try-lower-node-span-bounds
+c220a0bb9 | author 2026-12-08T17:35:42+00:00 | commit 2026-12-08T17:35:42+00:00 | Bump hypothesis version to 6.170.34 and update changelog
+b4666ab6d | author 2026-12-08T08:47:27-08:00 | commit 2026-12-08T08:47:27-08:00 | Merge pull request #5019 from arod19/sampled-from-enum-type
+46ae1a2f1 | author 2026-12-07T22:23:05+00:00 | commit 2026-12-07T22:23:05+00:00 | Bump hypothesis version to 6.170.33 and update changelog
+8c6badb6a | author 2026-12-07T13:55:04-08:00 | commit 2026-12-07T13:55:04-08:00 | Merge pull request #4900 from MarcoGorelli/pyrefly
+5468aa6de | author 2026-12-07T13:38:08-05:00 | commit 2026-12-07T13:38:08-05:00 | Infer enum member type from sampled_from(EnumClass)
+67f037206 | author 2026-12-06T23:29:24+00:00 | commit 2026-12-06T23:29:24+00:00 | Bump hypothesis version to 6.170.32 and update changelog
+7687303be | author 2026-12-06T14:55:03-08:00 | commit 2026-12-06T14:55:03-08:00 | Merge pull request #4961 from patrick-immometrica/fix-regex-bytes-negated-ignorecase
+d662bcfd8 | author 2026-12-06T14:00:41-08:00 | commit 2026-12-06T14:26:46-08:00 | Use interval subtraction and a charclass filter for negated literals
+368b29098 | author 2026-11-29T20:23:44+01:00 | commit 2026-12-06T14:26:46-08:00 | Simplify from_regex handling of negated literals with IGNORECASE
+5904bbe68 | author 2026-11-15T15:58:05+01:00 | commit 2026-12-06T14:26:46-08:00 | Fix from_regex crash on negated bytes literal with IGNORECASE
+cdd481a03 | author 2026-12-06T22:24:46+00:00 | commit 2026-12-06T22:24:46+00:00 | Bump hypothesis version to 6.170.31 and update changelog
+bacfc9e4c | author 2026-12-07T07:53:15+10:00 | commit 2026-12-06T13:53:15-08:00 | Import partial filters and Annotated metadata in ghostwritten tests
+c750f2851 | author 2026-12-06T13:52:55-08:00 | commit 2026-12-06T13:52:55-08:00 | Merge pull request #5018 from HypothesisWorks/create-pull-request/patch
+c2c2e9cd1 | author 2026-12-06T21:41:43+00:00 | commit 2026-12-06T21:41:43+00:00 | Bump hypothesis version to 6.170.30 and update changelog
+8321ebc38 | author 2026-12-06T13:19:39-08:00 | commit 2026-12-06T13:19:39-08:00 | Merge pull request #5017 from arod19/datetimes-overloads-naive-bounds
+934b0a64a | author 2026-12-06T00:05:17+00:00 | commit 2026-12-06T00:05:17+00:00 | Update pinned dependencies
+1dd20b452 | author 2026-12-05T14:15:13-05:00 | commit 2026-12-05T14:15:13-05:00 | Keep the naive datetimes overload without allow_imaginary
+4032594e5 | author 2026-12-04T15:35:48-05:00 | commit 2026-12-05T12:43:12-05:00 | Accept allow_imaginary and naive bounds with optional timezones in datetimes overloads
+4667e406e | author 2026-12-05T17:05:46+00:00 | commit 2026-12-05T17:05:46+00:00 | Bump hypothesis version to 6.170.29 and update changelog
+2235c3b05 | author 2026-12-05T08:46:06-08:00 | commit 2026-12-05T08:46:06-08:00 | Merge pull request #5015 from arod19/ip-addresses-version-overloads
+d08573c2e | author 2026-12-05T19:05:37+03:00 | commit 2026-12-05T19:05:37+03:00 | Guard span indexing in shrinker alternative and trivial-span passes
+e7626b9ff | author 2026-12-04T15:32:07-05:00 | commit 2026-12-04T15:32:07-05:00 | Infer the address type from ip_addresses(v=...) and network objects
+279e1c6a1 | author 2026-12-04T18:25:49+00:00 | commit 2026-12-04T18:39:59+00:00 | Give FlakyFailure an __init__ matching its __new__
+62c921726 | author 2026-12-04T17:52:50+00:00 | commit 2026-12-04T18:39:59+00:00 | Update pyrefly to 1.5.2
+a698a4f4d | author 2026-12-04T17:52:50+00:00 | commit 2026-12-04T17:52:50+00:00 | Merge remote-tracking branch 'upstream/master' into pyrefly
+9563f0f2f | author 2026-12-04T00:04:45+00:00 | commit 2026-12-04T00:04:45+00:00 | Bump hypothesis version to 6.170.28 and update changelog
+18855eb08 | author 2026-12-03T15:43:46-08:00 | commit 2026-12-03T15:43:46-08:00 | Merge pull request #5005 from MatthewDeSouza/fix-symlinked-stdlib-location
+bb9c94412 | author 2026-12-02T23:55:17-05:00 | commit 2026-12-03T00:16:25-05:00 | Check unresolved module paths in ModuleLocation.from_path
+b1841830a | author 2026-11-30T18:29:28+00:00 | commit 2026-11-30T18:29:28+00:00 | Bump hypothesis version to 6.170.27 and update changelog
+e9f41a6b3 | author 2026-11-30T18:55:40+01:00 | commit 2026-11-30T18:55:40+01:00 | Merge pull request #4991 from Zac-HD/claude/amazing-galileo-16n56j
+e831789a2 | author 2026-11-30T11:56:41+00:00 | commit 2026-11-30T11:56:41+00:00 | Declare _test_case for type checkers
+703ad36da | author 2026-11-30T09:28:38+00:00 | commit 2026-11-30T09:28:38+00:00 | Bump hypothesis version to 6.170.26 and update changelog
+d1ddfa39a | author 2026-11-30T00:45:07-08:00 | commit 2026-11-30T00:45:07-08:00 | Merge pull request #4986 from LowmistLMT/fix/lower-integers-together-shrink-towards
+aeea71d9a | author 2026-11-30T00:31:08-08:00 | commit 2026-11-30T00:31:08-08:00 | Merge pull request #4990 from HypothesisWorks/create-pull-request/patch
+ee81e1178 | author 2026-11-30T00:25:00-08:00 | commit 2026-11-30T00:25:00-08:00 | Merge remote-tracking branch 'upstream/master' into plait/review-hypothesis-4986
+fc712b4cb | author 2026-11-30T08:23:56+00:00 | commit 2026-11-30T08:23:56+00:00 | Bump hypothesis version to 6.170.25 and update changelog
+825dcf0c5 | author 2026-11-30T00:04:47-08:00 | commit 2026-11-30T00:04:47-08:00 | better test
+9597b7001 | author 2026-11-30T00:01:27-08:00 | commit 2026-11-30T00:01:27-08:00 | wording
+66353c909 | author 2026-11-29T23:57:00-08:00 | commit 2026-11-29T23:57:00-08:00 | Merge pull request #4993 from jguida941/fix/shared-falsy-key
+2daafbbc1 | author 2026-11-29T00:30:42-05:00 | commit 2026-11-29T00:30:42-05:00 | Fix shared() ignoring falsy keys
+b71cb96a4 | author 2026-11-29T02:38:31+00:00 | commit 2026-11-29T02:38:31+00:00 | Bump hypothesis version to 6.170.24 and update changelog
+4260ce9b2 | author 2026-11-29T03:09:13+01:00 | commit 2026-11-29T03:09:13+01:00 | Merge pull request #4989 from pganssle/abort-on-debugger-quit
+df41298df | author 2026-11-29T00:05:12+00:00 | commit 2026-11-29T00:05:12+00:00 | Update pinned dependencies
+5b78cba16 | author 2026-11-28T14:40:03-05:00 | commit 2026-11-28T14:40:03-05:00 | Fix new tests on Python 3.15+ and under crosshair
+0f4790781 | author 2026-11-28T14:15:43-05:00 | commit 2026-11-28T14:15:43-05:00 | Fix import order and mypy error
+bf89c72cf | author 2026-11-28T12:11:03-05:00 | commit 2026-11-28T12:11:03-05:00 | Stop immediately when the user quits the debugger
+b187b5265 | author 2026-11-28T16:20:50+08:00 | commit 2026-11-28T16:20:50+08:00 | Fix lower_integers_together shrink pass for non-zero shrink_towards
+ccc7afac4 | author 2026-11-28T00:39:09+00:00 | commit 2026-11-28T00:39:09+00:00 | Store stateful TestCase on the machine class
+3beed8385 | author 2026-11-28T00:38:29+00:00 | commit 2026-11-28T00:38:29+00:00 | Bump hypothesis version to 6.170.23 and update changelog
+83a6932b7 | author 2026-11-27T11:29:26-08:00 | commit 2026-11-27T11:29:26-08:00 | Merge pull request #4983 from P403n1x87/perf/prng-bookkeeping
+ecb5a0573 | author 2026-11-27T16:16:43+00:00 | commit 2026-11-27T16:25:06+00:00 | Manage the global random state more cheaply
+7a8efed94 | author 2026-11-27T16:08:31+00:00 | commit 2026-11-27T16:08:31+00:00 | Bump hypothesis version to 6.170.22 and update changelog
+90b4cad95 | author 2026-11-27T07:39:14-08:00 | commit 2026-11-27T07:39:14-08:00 | Merge pull request #4982 from Zac-HD/claude/funny-albattani-ice2z9
+72a692a2c | author 2026-11-27T15:33:31+00:00 | commit 2026-11-27T15:33:31+00:00 | Bump hypothesis version to 6.170.21 and update changelog
+3d9d3bae6 | author 2026-11-27T07:10:46-08:00 | commit 2026-11-27T07:10:46-08:00 | Merge pull request #4973 from HypothesisWorks/create-pull-request/patch
+99715e364 | author 2026-11-27T15:03:25+00:00 | commit 2026-11-27T15:03:25+00:00 | Bump hypothesis version to 6.170.20 and update changelog
+3881898bf | author 2026-11-27T06:03:07-08:00 | commit 2026-11-27T06:03:07-08:00 | Merge pull request #4979 from patrick-immometrica/perf-local-constants-scan
+eec7a3cba | author 2026-11-27T14:02:05+00:00 | commit 2026-11-27T14:02:05+00:00 | Bump hypothesis version to 6.170.19 and update changelog
+05268a75c | author 2026-11-27T13:48:05+00:00 | commit 2026-11-27T13:48:05+00:00 | Shuffle the local-constants scan order per process
+3c1448fb9 | author 2026-11-27T05:33:16-08:00 | commit 2026-11-27T05:33:16-08:00 | Merge pull request #4963 from patrick-immometrica/perf-tz-transitions
+6710fdb25 | author 2026-11-27T13:23:02+00:00 | commit 2026-11-27T13:23:02+00:00 | Bump hypothesis version to 6.170.18 and update changelog
+949e17c14 | author 2026-11-27T05:00:46-08:00 | commit 2026-11-27T05:00:46-08:00 | Merge pull request #4912 from reachsridhard/fix/randoms-invalid-bounds
+16dc3c921 | author 2026-11-26T05:02:04-08:00 | commit 2026-11-26T05:02:04-08:00 | Merge pull request #4969 from Liam-DeVoe/gate-major-releases
+b9d568cc5 | author 2026-11-23T13:08:41-08:00 | commit 2026-11-23T13:08:41-08:00 | Merge pull request #4980 from pschanely/fix-integer-division-test-overflow
+d7c5212be | author 2026-11-23T20:48:43+00:00 | commit 2026-11-23T20:48:43+00:00 | Use floor division in test_integer_division_shrinks_positive_integers
+225559a5b | author 2026-11-23T19:44:56+01:00 | commit 2026-11-23T19:44:56+01:00 | Check for test files before resolving paths in is_local_module_file
+c744c6bc9 | author 2026-11-23T19:33:52+01:00 | commit 2026-11-23T19:33:52+01:00 | Merge remote-tracking branch 'upstream/master' into perf-tz-transitions
+1dbf246dd | author 2026-11-22T13:26:56-08:00 | commit 2026-11-22T13:26:56-08:00 | Merge pull request #4974 from Liam-DeVoe/fix-flaky-tests
+d2360e1ba | author 2026-11-22T00:10:20-08:00 | commit 2026-11-22T00:10:20-08:00 | Fix two flaky tests
+396617659 | author 2026-11-22T00:05:41+00:00 | commit 2026-11-22T00:05:41+00:00 | Update pinned dependencies
+7b2e2e216 | author 2026-11-20T01:38:44-08:00 | commit 2026-11-20T01:38:44-08:00 | format
+909f036af | author 2026-11-20T01:36:37-08:00 | commit 2026-11-20T01:36:37-08:00 | lazy-import extra, provisional, and stateful
+644a9e4ac | author 2026-11-20T01:34:19-08:00 | commit 2026-11-20T01:34:19-08:00 | Merge remote-tracking branch 'upstream/master' into plait/review-hypothesis-4919
+9a15ddde5 | author 2026-11-20T07:45:13+00:00 | commit 2026-11-20T07:45:13+00:00 | Bump hypothesis version to 6.170.17 and update changelog
+97ec1b796 | author 2026-11-19T23:33:24-08:00 | commit 2026-11-19T23:33:24-08:00 | better security around major releases
+df67e397a | author 2026-11-19T23:22:52-08:00 | commit 2026-11-19T23:22:52-08:00 | Merge pull request #4965 from anubhavlal07/fix/scrutineer-clear-monitoring-events
+cedb6d392 | author 2026-11-19T22:52:59-08:00 | commit 2026-11-19T22:52:59-08:00 | fix test
+6c5bf66d7 | author 2026-11-19T22:38:11-08:00 | commit 2026-11-19T22:38:11-08:00 | adjust comment and test
+78ce35b1c | author 2026-11-19T19:05:49-08:00 | commit 2026-11-19T19:05:49-08:00 | Merge remote-tracking branch 'upstream/master' into plait/review-hypothesis-4912
+9ea72564e | author 2026-11-19T19:41:58+00:00 | commit 2026-11-19T19:41:58+00:00 | Bump hypothesis version to 6.170.16 and update changelog
+eb28706b4 | author 2026-11-19T13:56:58-05:00 | commit 2026-11-19T13:56:58-05:00 | Merge pull request #4968 from HypothesisWorks/claude/upbeat-ride-3q2kom
+f004787f1 | author 2026-11-19T18:53:30+00:00 | commit 2026-11-19T18:53:30+00:00 | Build i686 manylinux wheel on ubuntu-24.04 instead of making it optional
+e92e5c813 | author 2026-11-19T13:51:16-05:00 | commit 2026-11-19T13:51:16-05:00 | Merge pull request #4967 from HypothesisWorks/claude/upbeat-ride-3q2kom
+0799c4e1f | author 2026-11-18T17:15:39-08:00 | commit 2026-11-18T17:15:39-08:00 | format
+d17b39971 | author 2026-11-18T17:13:11-08:00 | commit 2026-11-18T17:13:11-08:00 | adjust implementation
+88017d653 | author 2026-11-19T00:17:07+00:00 | commit 2026-11-19T00:17:07+00:00 | Make the i686 manylinux wheel build optional
+62cbe6f56 | author 2026-11-18T15:53:07-08:00 | commit 2026-11-18T15:53:07-08:00 | Merge remote-tracking branch 'upstream/master' into plait/review-hypothesis-4912
+ea5fae21a | author 2026-11-18T15:49:42-08:00 | commit 2026-11-18T15:49:42-08:00 | claude: merge upstream/master
+ecea8d257 | author 2026-11-18T18:25:34-05:00 | commit 2026-11-18T18:25:34-05:00 | Merge pull request #4966 from HypothesisWorks/claude/upbeat-ride-3q2kom
+6b89daf4e | author 2026-11-18T23:09:56+00:00 | commit 2026-11-18T23:09:56+00:00 | Make crosshair xfail of test_assume_has_status_reason non-strict
+d84d91633 | author 2026-11-18T22:07:20+00:00 | commit 2026-11-18T22:07:20+00:00 | Pin pyodide release build to ubuntu-24.04
+80c6ec5c5 | author 2026-11-18T03:11:41-05:00 | commit 2026-11-18T03:11:41-05:00 | Merge pull request #4945 from HypothesisWorks/create-pull-request/patch
+b1d18b9d2 | author 2026-11-18T07:44:11+00:00 | commit 2026-11-18T07:44:11+00:00 | Define our own AnyStr TypeVar
+43d151b1f | author 2026-11-18T07:28:16+00:00 | commit 2026-11-18T07:28:16+00:00 | Remove unused type: ignore now that watchdog is fixed
+72bbe1608 | author 2026-11-18T02:27:11+00:00 | commit 2026-11-18T02:27:11+00:00 | Update pinned dependencies
+70ff7c576 | author 2026-11-17T23:30:16+01:00 | commit 2026-11-17T23:30:16+01:00 | Merge remote-tracking branch 'upstream/master' into perf-tz-transitions
+238160bd0 | author 2026-11-17T17:10:24-05:00 | commit 2026-11-17T17:10:24-05:00 | Merge pull request #4962 from patrick-immometrica/perf-shrinker-sort-key
+522100feb | author 2026-11-17T23:10:12+01:00 | commit 2026-11-17T23:10:12+01:00 | Test that _tz_state matches astimezone, including Europe/Dublin transitions
+d0ef50c33 | author 2026-11-17T01:40:49+05:30 | commit 2026-11-17T01:40:49+05:30 | Clear scrutineer monitoring events on exit
+7305efe68 | author 2026-11-15T16:06:49+01:00 | commit 2026-11-15T16:06:49+01:00 | Call tz.fromutc directly when probing timezone transitions
+7975b072b | author 2026-11-15T16:05:42+01:00 | commit 2026-11-15T16:05:42+01:00 | Compare shrink candidates lazily instead of building full sort keys
+9ab0be61a | author 2026-11-06T09:52:49+00:00 | commit 2026-11-06T09:52:49+00:00 | Bump hypothesis version to 6.170.15 and update changelog
+460d72ffe | author 2026-11-06T01:17:20-08:00 | commit 2026-11-06T01:17:20-08:00 | Merge pull request #4946 from jorenham/typing/errors/coverage
+26f163498 | author 2026-11-05T22:52:24+01:00 | commit 2026-11-05T22:52:33+01:00 | Enfore 100% public type coverage in CI with `pyrefly coverage check`
+fb080181e | author 2026-11-05T22:50:43+01:00 | commit 2026-11-05T22:52:33+01:00 | `version`: fill in the missing type annotation
+7af78916a | author 2026-11-05T22:22:45+01:00 | commit 2026-11-05T22:52:33+01:00 | Rephrase release note as suggested in review
+95e090639 | author 2026-10-28T14:34:15+01:00 | commit 2026-11-05T22:52:33+01:00 | Add release notes
+b7d543325 | author 2026-10-26T12:03:55+01:00 | commit 2026-11-05T22:52:33+01:00 | `extra.ghostwriter`: fill in the missing type annotations
+35372788e | author 2026-10-26T12:01:24+01:00 | commit 2026-11-05T22:52:33+01:00 | `extra.codemods`: fill in the missing type annotations
+bd1a894ea | author 2026-10-23T01:34:47+02:00 | commit 2026-11-05T22:52:33+01:00 | `extra.dpcontracts`: fill in the missing type annotation
+4bb761ec1 | author 2026-10-23T01:14:01+02:00 | commit 2026-11-05T22:52:33+01:00 | `errors`: remove spurious blank line
+01dd0c789 | author 2026-10-23T01:11:20+02:00 | commit 2026-11-05T22:52:33+01:00 | `strategies._internal.core.DataObject`: fill in the missing type annotations
+80ea51a43 | author 2026-10-23T01:09:36+02:00 | commit 2026-11-05T22:52:32+01:00 | `extra.redis`: fill in the missing type annotations
+e7bf38b2f | author 2026-10-23T01:07:47+02:00 | commit 2026-11-05T22:52:32+01:00 | `extra.numpy`: fill in the missing type annotation
+02f1b2c95 | author 2026-10-23T00:20:08+02:00 | commit 2026-11-05T22:52:32+01:00 | `provisional`: fill in the missing type annotations
+27da83356 | author 2026-10-23T00:18:02+02:00 | commit 2026-11-05T22:52:32+01:00 | `database`: fill in the missing type annotations
+1ad033131 | author 2026-10-22T23:55:09+02:00 | commit 2026-11-05T22:52:32+01:00 | `errors`: fill in the missing type annotations
+535f94db5 | author 2026-11-03T14:03:27-05:00 | commit 2026-11-03T14:03:27-05:00 | Merge pull request #4955 from moreati/issue4948
+d59c70c1c | author 2026-11-01T15:24:24+00:00 | commit 2026-11-01T15:30:40+00:00 | Always update managed uv to run upgrade-requirements task
+624e6ae0c | author 2026-11-01T15:22:28+00:00 | commit 2026-11-01T15:22:28+00:00 | Install and use managed version of uv for build tasks
+c6eb95dea | author 2026-11-01T15:16:28+00:00 | commit 2026-11-01T15:16:28+00:00 | Require Linux to run upgrade-requirements task

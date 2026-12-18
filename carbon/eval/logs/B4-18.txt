@@ -1,0 +1,28 @@
+6056884 | author 2024-12-13T16:57:25+01:00 | commit 2024-12-13T16:57:25+01:00 | Set up GitHub Actions
+38d3a81 | author 2024-12-13T16:31:27+01:00 | commit 2024-12-13T16:31:27+01:00 | Add assets
+6cacc38 | author 2024-06-11T10:13:00+01:00 | commit 2024-06-11T10:13:00+01:00 | Add trancute_message
+70df628 | author 2024-03-22T11:38:06+01:00 | commit 2024-03-22T11:38:06+01:00 | Add get_file
+63a4ce3 | author 2024-02-23T15:07:08+01:00 | commit 2024-02-23T15:07:08+01:00 | Add env (wip)
+e5e2d54 | author 2024-02-23T14:28:51+01:00 | commit 2024-02-23T14:28:51+01:00 | Implement __init__
+eef6572 | author 2023-10-11T19:02:34+01:00 | commit 2023-10-11T19:02:34+01:00 | Implement downloading_file
+fbfea2b | author 2022-11-03T16:30:00+01:00 | commit 2022-11-03T16:30:31+01:00 | Add __init__
+0040575 | author 2022-11-03T15:04:33+01:00 | commit 2022-11-03T15:04:33+01:00 | Implement handlers
+8f191e9 | author 2022-10-01T13:22:20+01:00 | commit 2022-10-01T13:22:20+01:00 | Add auth (wip)
+91c7f51 | author 2022-08-24T13:41:51+01:00 | commit 2022-08-24T13:41:51+01:00 | Start __init__
+c74c95b | author 2022-05-16T18:49:23+01:00 | commit 2022-05-16T18:52:44+01:00 | Add general (wip)
+025065b | author 2022-05-16T18:15:42+01:00 | commit 2022-05-16T18:15:42+01:00 | Add error_handler
+57dca96 | author 2022-05-16T17:31:13+01:00 | commit 2022-05-16T17:31:13+01:00 | Add downloader to cogs
+3817cb1 | author 2022-05-16T16:43:40+01:00 | commit 2022-05-16T16:43:40+01:00 | Start __init__
+e6020b8 | author 2022-05-16T15:12:09+01:00 | commit 2022-05-16T15:12:09+01:00 | Implement bot
+7b5fb6f | author 2022-04-30T10:30:51+01:00 | commit 2022-04-30T10:30:51+01:00 | Implement __init__
+32b47d0 | author 2021-12-22T22:39:02+01:00 | commit 2021-12-22T22:39:02+01:00 | Add run (wip)
+fb977e8 | author 2021-12-22T21:04:32+01:00 | commit 2021-12-22T21:04:32+01:00 | Add docker-compose.prod to project
+c59da94 | author 2021-12-22T19:42:42+01:00 | commit 2021-12-22T19:42:42+01:00 | Add docker-compose.local
+ae8492a | author 2021-09-16T10:35:53+01:00 | commit 2021-09-16T10:35:53+01:00 | Add docker-compose.api (wip)
+6c72820 | author 2021-09-16T10:13:19+01:00 | commit 2021-09-16T10:13:19+01:00 | project: add .example
+e4eb894 | author 2021-09-16T09:47:36+01:00 | commit 2021-09-16T09:47:36+01:00 | Add .dockerignore to project
+182d5fb | author 2021-07-19T20:53:58+01:00 | commit 2021-07-19T20:53:58+01:00 | Update dependencies
+1e4b601 | author 2021-06-28T16:49:46+01:00 | commit 2021-06-28T16:49:46+01:00 | Configure build
+a202510 | author 2021-06-04T11:20:20+01:00 | commit 2021-06-04T11:20:20+01:00 | Update project config
+5f30689 | author 2020-12-07T17:43:55+01:00 | commit 2020-12-07T17:43:55+01:00 | Configure build
+640afca | author 2020-10-23T13:35:40+01:00 | commit 2020-10-23T13:35:40+01:00 | Initial commit

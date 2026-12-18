@@ -1,0 +1,27 @@
+4b0c5e9 | author 2025-02-10T20:27:26+00:00 | commit 2025-02-10T20:27:26+00:00 | Add assets
+3f073d9 | author 2025-01-07T12:05:21+00:00 | commit 2025-01-07T12:08:25+00:00 | Add static assets
+a9f5cbd | author 2025-01-07T11:56:34+00:00 | commit 2025-01-07T11:56:34+00:00 | WIP tapnote
+807326f | author 2025-01-07T10:21:12+00:00 | commit 2025-01-07T10:21:12+00:00 | Add editor (wip)
+2740467 | author 2024-11-15T09:34:09+00:00 | commit 2024-11-15T09:34:09+00:00 | Continue tapnote
+b28f8d2 | author 2024-02-12T11:41:03+00:00 | commit 2024-02-12T11:41:03+00:00 | Implement 404
+9bb8f7e | author 2023-12-29T15:22:56+00:00 | commit 2023-12-29T15:22:56+00:00 | migrations: add __init__
+fbc1fd7 | author 2023-11-27T18:36:58+00:00 | commit 2023-11-27T18:36:58+00:00 | 0001_initial: initial implementation
+3f5df87 | author 2023-11-27T18:25:02+00:00 | commit 2023-11-27T18:25:02+00:00 | Add views
+23cccbf | author 2023-11-27T17:54:02+00:00 | commit 2023-11-27T17:57:29+00:00 | models: initial implementation
+fb5023d | author 2023-11-14T14:59:46+00:00 | commit 2023-11-14T14:59:46+00:00 | Add editor
+5282981 | author 2023-10-30T11:36:10+00:00 | commit 2023-10-30T11:36:10+00:00 | Start styles
+a05126e | author 2023-10-05T15:45:08+00:00 | commit 2023-10-05T15:45:08+00:00 | Implement openai_helper
+0cfc311 | author 2023-05-08T14:45:03+00:00 | commit 2023-05-08T14:45:03+00:00 | Add wsgi (wip)
+11032ed | author 2023-05-08T14:16:25+00:00 | commit 2023-05-08T14:16:25+00:00 | Add urls to prototype
+332c8fa | author 2023-04-18T22:13:46+00:00 | commit 2023-04-18T22:13:46+00:00 | Add settings
+3186d06 | author 2023-04-18T20:59:46+00:00 | commit 2023-04-18T20:59:46+00:00 | Add asgi (wip)
+c4b9a86 | author 2023-04-18T20:46:42+00:00 | commit 2023-04-18T20:46:42+00:00 | Start __init__
+b09c938 | author 2023-04-18T20:17:49+00:00 | commit 2023-04-18T20:17:49+00:00 | Continue project
+8115ece | author 2023-04-18T19:12:39+00:00 | commit 2023-04-18T19:12:39+00:00 | Add manage to project
+34aea2c | author 2022-12-01T14:09:54+00:00 | commit 2022-12-01T14:09:54+00:00 | Add example
+bf1879c | author 2022-10-21T15:41:58+00:00 | commit 2022-10-21T15:41:58+00:00 | Add tooling config
+aab624d | author 2022-10-21T14:47:30+00:00 | commit 2022-10-21T14:47:30+00:00 | Configure build
+e132fde | author 2022-06-21T15:12:54+00:00 | commit 2022-06-21T15:12:54+00:00 | Add config
+dbca7af | author 2022-06-21T14:30:00+00:00 | commit 2022-06-21T14:30:00+00:00 | Add config
+904be0c | author 2020-09-02T11:46:58+00:00 | commit 2020-09-02T11:46:58+00:00 | Update project config
+bb3d150 | author 2020-09-02T11:04:11+00:00 | commit 2020-09-02T11:04:11+00:00 | first commit

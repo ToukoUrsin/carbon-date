@@ -90,7 +90,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
       <section className="notes">
         <h2>{s.level === 'green' || s.level === 'grey' ? 'What this does and does not tell you' : 'What could explain this honestly'}</h2>
         <ul>
-          {s.level === 'red' && <li>A computer with a wrong clock records impossible dates honestly. If all findings come from one machine on one day, ask about it.</li>}
+          {s.level === 'red' && <li>Two honest causes exist: a computer with a wrong clock, or a history the owner rewrote later (squashed or reordered) while keeping the old dates. In our tests the second happened to 2 of 30 real projects. Ask which it was.</li>}
           {s.level === 'amber' && <li>Moving a repository from another host, squashing or rebuilding your own history, or restoring old code from a backup also records many dated commits at once. Ask which it was.</li>}
           {s.rebased_notes > 0 && <li><b>{plural(s.rebased_notes, 'commit has', 'commits have')} an old author date but a later commit date that fits the contents.</b> That is what rebasing or cherry-picking does, so {s.rebased_notes === 1 ? 'it is' : 'they are'} not counted.</li>}
           {s.commits - s.datable > 0 && <li><b>{n(s.commits - s.datable)} of {n(s.commits)} commits contain no package lock files or tool versions</b>, so package publish dates cannot date them. That is common and says nothing bad about the author.</li>}

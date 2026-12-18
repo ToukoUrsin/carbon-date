@@ -1,0 +1,36 @@
+f306e59 | author 2026-12-11T14:29:12+01:00 | commit 2026-12-11T14:29:12+01:00 | feat: masked product placement, Nano Banana 3 only, full-resolution images (#20)
+26820d1 | author 2026-12-11T13:10:29+01:00 | commit 2026-12-11T13:10:29+01:00 | feat: add hard-mask edits and update Gemini models (#19)
+ab3c237 | author 2026-10-30T09:09:07+01:00 | commit 2026-10-30T09:09:07+01:00 | Merge pull request #17 from baktakt/dependabot/npm_and_yarn/npm_and_yarn-e5a595f223
+578cbc2 | author 2024-10-04T13:25:30+01:00 | commit 2024-10-04T13:25:30+01:00 | Merge pull request #16 from baktakt/copilot/update-to-new-models
+d5831d3 | author 2024-10-04T12:47:07+01:00 | commit 2024-10-04T12:47:07+01:00 | Merge pull request #14 from baktakt/copilot/fix-model-aspect-ratio-issue
+d68e9ce | author 2024-10-04T12:32:36+01:00 | commit 2024-10-04T12:32:36+01:00 | Merge pull request #12 from baktakt/copilot/fix-3-1-pro-model-issue
+6b93e69 | author 2024-10-04T11:53:19+01:00 | commit 2024-10-04T11:53:19+01:00 | Merge pull request #10 from baktakt/dependabot/npm_and_yarn/npm_and_yarn-4c0fbd0a1f
+15eb0c9 | author 2024-07-15T16:50:17+01:00 | commit 2024-07-15T16:50:17+01:00 | Merge pull request #5 from baktakt/dependabot/npm_and_yarn/npm_and_yarn-bb3626eb1a
+06a374a | author 2024-07-15T16:42:07+01:00 | commit 2024-07-15T16:44:30+01:00 | Merge pull request #9 from baktakt/copilot/update-gemini-models
+3a34c8e | author 2024-07-15T16:32:21+01:00 | commit 2024-07-15T16:32:21+01:00 | Merge pull request #7 from baktakt/copilot/fix-api-calling-error
+d4b41b7 | author 2024-07-15T16:00:27+01:00 | commit 2024-07-15T16:00:27+01:00 | build(deps): bump next from 16.1.1 to 16.1.6 (#4)
+1a258a8 | author 2024-07-15T15:52:10+01:00 | commit 2024-07-15T15:52:10+01:00 | build(deps): bump lodash-es from 4.17.22 to 4.17.23 (#3)
+f726d17 | author 2024-04-08T12:53:12+01:00 | commit 2024-04-08T12:53:12+01:00 | build(deps): bump diff from 5.2.0 to 5.2.2 (#2)
+b3232c3 | author 2024-04-08T12:32:46+01:00 | commit 2024-04-08T12:32:46+01:00 | fix:clarify auth settings
+82cf4f2 | author 2024-04-08T11:39:35+01:00 | commit 2024-04-08T11:39:35+01:00 | fix:intentional user management
+7f5ca05 | author 2024-04-08T11:32:04+01:00 | commit 2024-04-08T11:32:04+01:00 | refactor:upgrade to nextjs 16
+9141ba4 | author 2023-12-29T09:42:22+01:00 | commit 2023-12-29T09:42:22+01:00 | build(deps): bump next from 15.1.11 to 15.5.9 (#1)
+6637d51 | author 2023-07-31T15:47:24+01:00 | commit 2023-07-31T15:47:24+01:00 | fix:bump nextjs version
+052cec3 | author 2023-07-31T14:41:12+01:00 | commit 2023-07-31T14:45:49+01:00 | fix:moved repo
+3c4a822 | author 2022-02-24T13:27:20+01:00 | commit 2022-02-24T13:27:20+01:00 | fix: changed text for the iterate button
+ed078cd | author 2022-02-14T16:22:10+01:00 | commit 2022-02-14T16:22:10+01:00 | fix:fixed bug with properties when changing models
+861320b | author 2022-02-04T18:50:05+01:00 | commit 2022-02-04T18:50:05+01:00 | fix: adding loader for combining images
+3869b15 | author 2022-02-04T17:41:56+01:00 | commit 2022-02-04T17:41:56+01:00 | fix:reset to run security check only on PRs
+e8957f9 | author 2022-01-10T11:04:26+01:00 | commit 2022-01-10T11:04:26+01:00 | fix:run security check on push to main
+fc5d480 | author 2022-01-10T10:34:49+01:00 | commit 2022-01-10T10:34:49+01:00 | feat: restructure API with generate-* routes, add Generated frame, and improve canvas layout
+5d10e3f | author 2021-12-03T21:57:26+01:00 | commit 2021-12-03T21:57:26+01:00 | feat:adding security review with claude code action
+a49f79f | author 2021-12-03T20:25:42+01:00 | commit 2021-12-03T20:25:42+01:00 | fix:no aspect ratio information in prompt
+54390bd | author 2021-12-03T19:41:10+01:00 | commit 2021-12-03T19:41:10+01:00 | fix:api authentication checks
+96ecd37 | author 2021-12-03T19:07:49+01:00 | commit 2021-12-03T19:07:49+01:00 | fix:added allowed emails to enable locking the app down to specific users
+ec5885c | author 2021-10-11T10:30:56+01:00 | commit 2021-10-11T10:30:56+01:00 | fix:always add the AuthProvider
+5a4c233 | author 2021-10-11T09:35:01+01:00 | commit 2021-10-11T09:35:01+01:00 | fix:Force dynamic rendering to support session context
+a4968f5 | author 2021-10-11T09:24:06+01:00 | commit 2021-10-11T09:24:06+01:00 | feat:adding optional google login capabilities with next-auth
+0f80670 | author 2021-09-15T10:29:30+01:00 | commit 2021-09-15T10:29:30+01:00 | fix:linting errors and warnings
+e3da8a6 | author 2021-08-13T15:43:05+01:00 | commit 2021-08-13T15:43:05+01:00 | feat:adding linting
+f75d571 | author 2021-08-13T14:50:47+01:00 | commit 2021-08-13T14:50:47+01:00 | feat:adding initial tests
+ffb59a4 | author 2021-08-13T14:04:34+01:00 | commit 2021-08-13T14:04:34+01:00 | init: opus incipit

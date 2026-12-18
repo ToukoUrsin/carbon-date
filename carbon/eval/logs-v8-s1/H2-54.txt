@@ -1,0 +1,300 @@
+43fca52d | author 2026-11-03T01:15:26+05:00 | commit 2026-11-02T15:15:26-05:00 | deps: body-parser@^2.4.0 (#7563)
+6389ae5e | author 2026-11-02T21:08:18+01:00 | commit 2026-11-02T21:08:18+01:00 | build(deps): bump the github-actions group with 7 updates (#7575)
+bcc0551c | author 2026-11-02T07:25:45+01:00 | commit 2026-11-02T07:25:45+01:00 | build(deps-dev): bump hbs from 4.3.1 to 4.4.0 (#7580)
+1c6f1b0f | author 2026-10-24T02:51:08+05:30 | commit 2026-10-23T16:21:08-05:00 | test: expand coverage for request, response and view behavior (#7112)
+0dee2c52 | author 2026-10-17T20:42:03+04:00 | commit 2026-10-17T11:42:03-05:00 | docs: correct crossed names in the emeritus triagers list (#7529)
+a419aa73 | author 2026-10-09T16:24:38+00:00 | commit 2026-10-09T11:24:38-05:00 | Revert "build(deps-dev): bump supertest from 6.3.0 to 7.3.0 (#7494)" (#7518)
+6d2df035 | author 2026-10-10T00:54:30+09:00 | commit 2026-10-09T10:54:30-05:00 | build(deps-dev): bump supertest from 6.3.0 to 7.3.0 (#7494)
+cf6722bf | author 2026-10-09T14:47:46+02:00 | commit 2026-10-09T14:47:46+02:00 | 5.3.0 (#7468)
+8c2fcfcb | author 2026-10-09T19:53:54+08:00 | commit 2026-10-09T13:53:54+02:00 | docs: fix typos and a stale API reference in lib comments (#7512)
+9efc29e2 | author 2026-10-07T00:19:38+03:00 | commit 2026-10-06T23:19:38+02:00 | docs: fix pass-through typos (#7509)
+2717ae3c | author 2026-10-06T23:16:14+02:00 | commit 2026-10-06T23:16:14+02:00 | build(deps): bump the github-actions group with 3 updates (#7499)
+de777714 | author 2026-10-06T23:15:31+02:00 | commit 2026-10-06T23:15:31+02:00 | build(deps-dev): bump hbs from 4.3.0 to 4.3.1 (#7500)
+9169cbe1 | author 2026-10-07T02:57:44+08:00 | commit 2026-10-06T20:57:44+02:00 | docs: add missing apostrophe in example (#7483)
+7ef98448 | author 2026-09-28T23:59:24-05:00 | commit 2026-09-28T23:59:24-05:00 | build(deps-dev): bump morgan from 1.12.0 to 1.12.1 (#7493)
+3b7e39fe | author 2026-09-28T21:34:58-04:00 | commit 2026-09-28T20:34:58-05:00 | deps: bump qs minimum to 6.16.0 (#7478)
+98bd4cd9 | author 2026-09-28T18:25:04+05:00 | commit 2026-09-28T08:25:04-05:00 | deps: proxy-addr@^2.0.8 (#7474)
+9a34acf0 | author 2026-09-16T01:52:26+08:00 | commit 2026-09-15T19:52:26+02:00 | fix(res.send): preserve ETag generation with Transfer-Encoding (#7459)
+3ce6d0eb | author 2026-09-13T13:55:13+02:00 | commit 2026-09-13T13:55:13+02:00 | ci: add npm staged publication with dist-tag support (#7464)
+53d4a0d6 | author 2026-09-11T20:54:15+08:00 | commit 2026-09-11T07:54:15-05:00 | docs: fix capitalization of GitHub Discussions in Readme (#7426)
+bed501c6 | author 2026-09-08T15:33:05+02:00 | commit 2026-09-08T15:33:05+02:00 | build(deps-dev): bump morgan from 1.11.0 to 1.12.0 (#7461)
+4e65ec98 | author 2026-09-08T15:32:19+02:00 | commit 2026-09-08T15:32:19+02:00 | build(deps): bump the github-actions group with 5 updates (#7462)
+4fe723da | author 2026-09-08T15:08:49+02:00 | commit 2026-09-08T15:08:49+02:00 | build(deps-dev): bump hbs from 4.2.1 to 4.3.0 (#7450)
+c35284ee | author 2026-09-08T15:07:34+02:00 | commit 2026-09-08T15:07:34+02:00 | chore: group github actions updates (#7460)
+023767fe | author 2026-08-22T15:59:54-05:00 | commit 2026-08-22T15:59:54-05:00 | build(deps): bump github/codeql-action/upload-sarif (#7400)
+2574a53b | author 2026-08-22T15:57:13-05:00 | commit 2026-08-22T15:57:13-05:00 | build(deps): bump coverallsapp/github-action from 2.3.7 to 2.3.8 (#7399)
+91d333b4 | author 2026-08-23T02:22:57+05:30 | commit 2026-08-22T15:52:57-05:00 | docs(res.location): clean up deprecated back string references (#7406)
+28f732e9 | author 2026-08-22T15:52:19-05:00 | commit 2026-08-22T15:52:19-05:00 | build(deps): bump actions/checkout from 7.0.0 to 7.0.1 (#7403)
+8ba0c07f | author 2026-08-23T04:37:48+08:00 | commit 2026-08-22T22:37:48+02:00 | deps: bump body-parser to ^2.3.0 to fix CVE-2026-12590 (#7390)
+a3714473 | author 2026-07-27T16:54:23-05:00 | commit 2026-07-27T16:54:23-05:00 | build(deps-dev): bump hbs from 4.2.0 to 4.2.1 (#7152)
+ae6dd376 | author 2026-07-12T19:22:00+01:00 | commit 2026-07-12T13:22:00-05:00 | feat: allow conditional revalidation for QUERY requests (#7366)
+ba006766 | author 2026-07-06T17:04:47+02:00 | commit 2026-07-06T17:04:47+02:00 | build(deps-dev): bump morgan from 1.10.1 to 1.11.0 (#7353)
+5175d2f3 | author 2026-07-06T17:03:45+02:00 | commit 2026-07-06T17:03:45+02:00 | build(deps): bump actions/checkout from 6.0.2 to 7.0.0 (#7345)
+66878d3e | author 2026-07-05T14:03:11-05:00 | commit 2026-07-05T14:03:11-05:00 | docs: use the new logo (#7316)
+18e5985b | author 2026-06-16T06:06:31+03:00 | commit 2026-06-15T22:06:31-05:00 | fix(res.send): add Content-Length header only if Transfer-Encoding is not present (#4893)
+59e205a5 | author 2026-06-15T19:45:22-07:00 | commit 2026-06-15T21:45:22-05:00 | Upgrade `content-disposition` (#7233)
+b3004cb8 | author 2026-06-15T21:36:46-05:00 | commit 2026-06-15T21:36:46-05:00 | build(deps): bump github/codeql-action from 4.35.2 to 4.36.0 (#7297)
+9d8223d9 | author 2026-06-16T08:04:06+05:30 | commit 2026-06-15T21:34:06-05:00 | fix: replace deprecated trimRight() with trimEnd() (#7265)
+90ec6206 | author 2026-06-16T02:06:43+05:30 | commit 2026-06-15T15:36:43-05:00 | Improve error logging by logging full error object (#6464)
+cb19f041 | author 2026-06-15T12:49:53-07:00 | commit 2026-06-15T14:49:53-05:00 | Upgrade `content-type` (#7234)
+a08da78e | author 2026-06-14T20:02:34+03:00 | commit 2026-06-14T12:02:34-05:00 | deps: bump qs minimum to 6.15.2 (#7305)
+dae209ae | author 2026-05-17T09:48:32-05:00 | commit 2026-05-17T09:48:32-05:00 | build(deps): bump github/codeql-action from 4.35.1 to 4.35.2 (#7212)
+777001a0 | author 2026-05-17T09:46:35-05:00 | commit 2026-05-17T09:46:35-05:00 | build(deps): bump actions/upload-artifact from 7.0.0 to 7.0.1 (#7211)
+64576bde | author 2026-05-17T09:43:59-05:00 | commit 2026-05-17T09:43:59-05:00 | build(deps): bump actions/setup-node from 6.3.0 to 6.4.0 (#7210)
+f5c159b1 | author 2026-05-17T20:13:12+05:30 | commit 2026-05-17T09:43:12-05:00 | ci: build express with node.js v26 (#7218)
+2eae22b1 | author 2026-05-17T16:42:10+02:00 | commit 2026-05-17T09:42:10-05:00 | chore: ensure safe config in the npmrc (#7144)
+f873ac23 | author 2026-05-04T10:53:41+02:00 | commit 2026-05-04T10:53:41+02:00 | fixed typo in history.md (#7191)
+6340c1ea | author 2026-04-23T19:50:02+02:00 | commit 2026-04-23T19:50:02+02:00 | build(deps): bump github/codeql-action from 4.32.4 to 4.35.1 (#7150)
+8cc3afa8 | author 2026-04-23T19:49:19+02:00 | commit 2026-04-23T19:49:19+02:00 | build(deps): bump actions/setup-node from 6.2.0 to 6.3.0 (#7149)
+e7fd63a3 | author 2026-04-23T19:48:35+02:00 | commit 2026-04-23T19:48:35+02:00 | build(deps): bump actions/download-artifact from 8.0.0 to 8.0.1 (#7148)
+8e022edc | author 2026-04-07T02:28:04+05:30 | commit 2026-04-06T16:58:04-04:00 | docs: update npm install docs URL in Readme.md (#7159)
+e5099198 | author 2026-03-31T10:09:23+05:30 | commit 2026-03-30T23:39:23-05:00 | docs: remove dead link from Readme (#7136)
+6c4249fe | author 2026-03-01T13:55:02+00:00 | commit 2026-03-01T08:55:02-05:00 | docs: replace dummy with placeholder in example comments (#7064)
+06e2367f | author 2026-03-01T11:24:13+01:00 | commit 2026-03-01T11:24:13+01:00 | build(deps): bump actions/upload-artifact from 6.0.0 to 7.0.0 (#7074)
+e3b962c5 | author 2026-03-01T11:23:27+01:00 | commit 2026-03-01T11:23:27+01:00 | build(deps): bump actions/download-artifact from 7.0.0 to 8.0.0 (#7073)
+411061d9 | author 2026-03-01T11:21:45+01:00 | commit 2026-03-01T11:21:45+01:00 | build(deps): bump github/codeql-action from 4.32.0 to 4.32.4 (#7072)
+b4ab7d65 | author 2026-02-23T15:28:26+05:30 | commit 2026-02-23T10:58:26+01:00 | test: include edge case tests for `res.type()` (#7037)
+c4cc78bd | author 2026-02-22T08:45:11+05:30 | commit 2026-02-21T22:15:11-05:00 | docs: fix README security policy link (#7029)
+925a1dff | author 2026-02-21T22:11:08-05:00 | commit 2026-02-21T22:11:08-05:00 | fix: bump qs minimum to ^6.14.2 for CVE-2026-2391 (#7057)
+9c85a25c | author 2026-02-14T20:25:36+03:00 | commit 2026-02-14T12:25:36-05:00 | Remove duplicate tests in res.location and res.jsonp (#6996)
+1140301f | author 2026-02-10T00:10:13+01:00 | commit 2026-02-10T00:10:13+01:00 | build(deps): bump github/codeql-action from 4.31.9 to 4.32.0 (#7013)
+c76ed5ae | author 2026-02-10T00:05:17+01:00 | commit 2026-02-10T00:05:17+01:00 | build(deps): bump actions/setup-node from 6.1.0 to 6.2.0 (#7012)
+2d4192eb | author 2026-02-10T00:04:00+01:00 | commit 2026-02-10T00:04:00+01:00 | build(deps): bump actions/checkout from 6.0.1 to 6.0.2 (#7011)
+66404b34 | author 2026-02-01T07:04:08-05:00 | commit 2026-02-01T13:04:08+01:00 | docs: Add @GroophyLifefor to the triage team (#6995)
+d1277239 | author 2026-02-01T03:12:23+00:00 | commit 2026-01-31T22:12:23-05:00 | fix: search example to support Redis v4+ and Express 4/5 (#6274)
+6b7ccfcf | author 2026-02-01T03:53:38+01:00 | commit 2026-01-31T21:53:38-05:00 | test: add test for normalizeType fallback when mime lookup fails (#6894)
+c9ecf7b6 | author 2026-02-01T08:21:17+05:30 | commit 2026-01-31T21:51:17-05:00 | feat: Allow passing null or undefined as the value for options in app.render (#6903)
+a479419b | author 2026-01-19T09:56:53-05:00 | commit 2026-01-19T09:56:53-05:00 | feat: do not modify the Content-Type twice when sending strings (#6991)
+5a4568ab | author 2026-01-17T17:36:22-05:00 | commit 2026-01-17T17:36:22-05:00 | chore: remove benchmarks directory (#6992)
+912893c0 | author 2026-01-17T03:27:22+01:00 | commit 2026-01-16T21:27:22-05:00 | test: added unit tests for utils.compileETag to cover valid and invalid inputs (#6534)
+ae265a90 | author 2026-01-16T23:19:39+02:00 | commit 2026-01-16T16:19:39-05:00 | docs: fix JSDoc for req.accepts() return value and parameter format (#6936)
+9a3f7ff4 | author 2026-01-16T23:29:01+08:00 | commit 2026-01-16T10:29:01-05:00 | Polish HTML structure of the response in the res.redirect() function (#5167)
+2cd372e3 | author 2026-01-12T04:28:54-05:00 | commit 2026-01-12T10:28:54+01:00 | docs: add @krzysdz to the triage team (#6482)
+04d3a499 | author 2026-01-07T09:48:47-05:00 | commit 2026-01-07T09:48:47-05:00 | build(deps): bump actions/setup-node from 6.0.0 to 6.1.0 (#6962)
+bc7d155f | author 2026-01-07T09:47:41-05:00 | commit 2026-01-07T09:47:41-05:00 | build(deps): bump actions/checkout from 6.0.0 to 6.0.1 (#6963)
+00bb633c | author 2026-01-07T11:46:37-03:00 | commit 2026-01-07T15:46:37+01:00 | deps: qs@^6.14.1
+3c0ad4e8 | author 2026-01-07T09:46:20-05:00 | commit 2026-01-07T09:46:20-05:00 | build(deps): bump github/codeql-action from 4.31.6 to 4.31.9 (#6964)
+4ae96bdf | author 2026-01-07T09:45:47-05:00 | commit 2026-01-07T09:45:47-05:00 | build(deps): bump actions/upload-artifact from 5.0.0 to 6.0.0 (#6965)
+6cd404eb | author 2026-01-07T15:41:34+01:00 | commit 2026-01-07T09:41:34-05:00 | fix: enhance req.acceptsCharsets method (#6088)
+3e81873b | author 2026-01-07T09:38:53-05:00 | commit 2026-01-07T09:38:53-05:00 | build(deps): bump actions/download-artifact from 6.0.0 to 7.0.0 (#6961)
+b5aae875 | author 2026-01-05T17:51:23-05:00 | commit 2026-01-05T17:54:09-05:00 | doc: fix security.md link to point to security tab
+b8fc000f | author 2025-06-13T11:29:27+02:00 | commit 2026-01-05T17:46:28-05:00 | docs: use global Security policy
+c2fb76e9 | author 2025-12-19T02:44:49-07:00 | commit 2025-12-19T10:44:49+01:00 | docs: add @rxmarbles to triagers (#6953)
+9eb70015 | author 2025-12-03T16:08:09-06:00 | commit 2025-12-09T09:32:11-06:00 | 📝 add note to history
+dbac741a | author 2025-12-01T19:35:03+01:00 | commit 2025-12-01T15:27:35-05:00 | 5.2.1
+697547cd | author 2025-12-01T19:33:09+01:00 | commit 2025-12-01T15:27:35-05:00 | Revert "sec: security patch for CVE-2024-51999"
+4007ad10 | author 2025-12-01T17:17:31+01:00 | commit 2025-12-01T17:17:31+01:00 | Release: 5.2.0 (#6920)
+2f64f68c | author 2025-12-01T10:12:41-06:00 | commit 2025-12-01T17:15:17+01:00 | sec: security patch for CVE-2024-51999
+ed0ba3f1 | author 2025-12-01T13:13:45+01:00 | commit 2025-12-01T13:13:45+01:00 | build(deps): bump actions/checkout from 5.0.0 to 6.0.0 (#6928)
+8eace460 | author 2025-12-01T13:12:52+01:00 | commit 2025-12-01T13:12:52+01:00 | build(deps): bump github/codeql-action from 4.31.2 to 4.31.6 (#6929)
+30bae810 | author 2025-12-01T13:12:08+01:00 | commit 2025-12-01T13:12:08+01:00 | build(deps): bump coverallsapp/github-action from 2.3.6 to 2.3.7 (#6930)
+758d4355 | author 2025-11-26T19:49:57+05:30 | commit 2025-11-26T15:19:57+01:00 | deps: body-parser@^2.2.1 (#6922)
+77bcd527 | author 2025-11-25T05:32:32-05:00 | commit 2025-11-25T11:32:32+01:00 | docs: update emeritus triagers (#6890)
+f33caf1f | author 2025-11-24T22:32:28-05:00 | commit 2025-11-24T22:32:28-05:00 | Nominate to @efekrskl for triage team (#6888)
+54af593b | author 2025-11-24T04:52:16+05:00 | commit 2025-11-23T18:52:16-05:00 | refactor: use cached slice in app.listen (#6897)
+2551a7d8 | author 2025-11-18T10:42:56+01:00 | commit 2025-11-18T10:42:56+01:00 | docs: switch badges from badgen.net to shields.io (#6900)
+4453d83c | author 2025-11-01T10:46:37+01:00 | commit 2025-11-01T10:46:37+01:00 | build(deps): bump actions/upload-artifact from 4.6.2 to 5.0.0 (#6868)
+db507669 | author 2025-11-01T10:45:51+01:00 | commit 2025-11-01T10:45:51+01:00 | build(deps): bump github/codeql-action from 3.30.5 to 4.31.2 (#6869)
+374fc1a0 | author 2025-11-01T10:45:07+01:00 | commit 2025-11-01T10:45:07+01:00 | build(deps): bump actions/setup-node from 5.0.0 to 6.0.0 (#6870)
+1b196c8b | author 2025-11-01T10:44:12+01:00 | commit 2025-11-01T10:44:12+01:00 | build(deps): bump actions/download-artifact from 5.0.0 to 6.0.0 (#6871)
+64e7373d | author 2025-10-16T13:51:39+02:00 | commit 2025-10-16T13:51:39+02:00 | ci: add node.js 25 to test matrix (#6843)
+e4fb370a | author 2025-10-03T14:44:02+02:00 | commit 2025-10-03T14:44:02+02:00 | build(deps): bump actions/download-artifact from 4.3.0 to 5.0.0 (#6793)
+60d4c16c | author 2025-10-03T14:43:54+02:00 | commit 2025-10-03T14:43:54+02:00 | build(deps): bump actions/setup-node from 4.4.0 to 5.0.0 (#6794)
+9e6760e1 | author 2025-10-03T14:43:45+02:00 | commit 2025-10-03T14:43:45+02:00 | build(deps): bump ossf/scorecard-action from 2.4.2 to 2.4.3 (#6795)
+ffa89f2c | author 2025-10-03T14:40:08+02:00 | commit 2025-10-03T14:40:08+02:00 | build(deps): bump github/codeql-action from 3.29.7 to 3.30.5 (#6796)
+b9b9f52b | author 2025-10-03T14:34:25+02:00 | commit 2025-10-03T14:34:25+02:00 | build(deps): bump actions/checkout from 4.2.2 to 5.0.0 (#6797)
+9a7afb28 | author 2025-09-25T07:20:45+02:00 | commit 2025-09-25T07:20:45+02:00 | chore: remove history.md from being packaged on publish (#6780)
+2eb42059 | author 2025-09-14T09:39:32-05:00 | commit 2025-09-14T09:39:32-05:00 | build(deps): bump github/codeql-action from 3.29.2 to 3.29.5 (#6675)
+aa907945 | author 2025-08-22T12:42:09+05:30 | commit 2025-08-22T09:12:09+02:00 | doc: update express app example (#6718)
+89f198c6 | author 2025-08-21T10:05:29-05:00 | commit 2025-08-21T10:05:29-05:00 | lib: use req.socket over deprecated req.connection (#6705)
+d9a62f98 | author 2025-08-20T18:48:36+05:30 | commit 2025-08-20T15:18:36+02:00 | chore: update git rules to ignore `yarn.lock` file (#6588)
+8f21493c | author 2025-08-13T04:28:13+05:30 | commit 2025-08-12T17:58:13-05:00 | lint: add --fix flag to automatic fix linting issue (#6644)
+6616e39d | author 2025-08-05T20:24:48-05:00 | commit 2025-08-05T20:24:48-05:00 | build(deps-dev): bump cookie-session from 2.1.0 to 2.1.1 (#6678)
+ed64290e | author 2025-08-05T20:24:22-05:00 | commit 2025-08-05T20:24:22-05:00 | build(deps-dev): bump morgan from 1.10.0 to 1.10.1 (#6679)
+b52ff7ca | author 2025-07-30T19:11:53+05:30 | commit 2025-07-30T08:41:53-05:00 | update contributing and COC links (#6601)
+9420cd3f | author 2025-07-21T19:14:33-04:00 | commit 2025-07-21T19:14:33-04:00 | doc: fix the Contributing.md link (#6653)
+ef5f2e13 | author 2025-07-15T21:27:50-05:00 | commit 2025-07-15T21:27:50-05:00 | ci: run CI when the markdown changes (#6632)
+c5b8d55a | author 2025-07-14T22:18:10-05:00 | commit 2025-07-14T22:18:10-05:00 | feat: add deprecation warnings for redirect arguments undefined (#6405)
+7a931121 | author 2025-07-09T10:27:41+02:00 | commit 2025-07-09T10:27:41+02:00 | build(deps): bump github/codeql-action from 3.28.18 to 3.29.2 (#6618)
+b0ed15b4 | author 2025-07-04T23:47:31+09:00 | commit 2025-07-04T09:47:31-05:00 | chore: fix typo (#6609)
+3910323d | author 2025-07-03T08:03:10+05:30 | commit 2025-07-02T21:33:10-05:00 | chore: use node protocol for node builtin module (#6520)
+98c85eb0 | author 2025-06-28T06:40:36+05:30 | commit 2025-06-27T20:10:36-05:00 | chore: enforce explicit Buffer import and add lint rule (#6525)
+a039e491 | author 2025-06-18T23:36:52+02:00 | commit 2025-06-18T23:36:52+02:00 | build(deps): bump ossf/scorecard-action from 2.4.1 to 2.4.2 (#6548)
+ffc562c7 | author 2025-06-18T23:36:20+02:00 | commit 2025-06-18T23:36:20+02:00 | build(deps): bump github/codeql-action from 3.28.16 to 3.28.18 (#6549)
+52872b84 | author 2025-06-09T15:34:53-05:00 | commit 2025-06-09T15:34:53-05:00 | fix(docs): move documentation and charters to the discussions and .github … (#6427)
+b8ab4659 | author 2025-05-29T05:56:16+05:30 | commit 2025-05-28T19:26:16-05:00 | test: add coverage for app.listen() variants (#6476)
+fedd60e6 | author 2025-05-29T05:46:44+05:30 | commit 2025-05-28T19:16:44-05:00 | ci: allow manual triggering of workflow (#6515)
+99a0bd33 | author 2025-05-29T02:55:05+03:00 | commit 2025-05-28T18:55:05-05:00 | ci: disable credential persistence for checkout actions (#6522)
+dfd18512 | author 2025-05-27T17:36:50+09:00 | commit 2025-05-27T10:36:50+02:00 | test: fix typos in test descriptions (#6535)
+9f4dbe3a | author 2025-05-15T12:40:26-04:00 | commit 2025-05-15T11:40:26-05:00 | chore: wider range for query test skip (#6512)
+9784321e | author 2025-05-09T15:29:27+02:00 | commit 2025-05-09T15:29:27+02:00 | ci: update codeql config (#6488)
+ee1ef41b | author 2025-05-08T04:08:25+02:00 | commit 2025-05-07T21:08:25-05:00 | ci: add node.js 24 to test matrix (#6504)
+1ca803dd | author 2025-05-05T23:02:23+02:00 | commit 2025-05-05T23:02:23+02:00 | build(deps): bump actions/download-artifact from 4.2.1 to 4.3.0 (#6496)
+73555815 | author 2025-05-05T23:02:09+02:00 | commit 2025-05-05T23:02:09+02:00 | build(deps): bump actions/setup-node from 4.3.0 to 4.4.0 (#6497)
+a1161b46 | author 2025-05-05T23:01:58+02:00 | commit 2025-05-05T23:01:58+02:00 | build(deps): bump github/codeql-action from 3.28.13 to 3.28.16 (#6498)
+f9954dd3 | author 2025-04-17T00:18:38+08:00 | commit 2025-04-16T11:18:38-05:00 | fix(test): remove duplicate word (#6456)
+5da5a11a | author 2025-04-11T07:27:43+05:30 | commit 2025-04-10T20:57:43-05:00 | increased code coverage of utils.js file (#6386)
+3dc96995 | author 2025-04-10T18:49:23-07:00 | commit 2025-04-10T20:49:23-05:00 | Refactor: simplify `acceptsLanguages` implementation using spread operator (#6137)
+fa40ecfe | author 2025-04-04T21:53:14-05:00 | commit 2025-04-04T21:53:14-05:00 | build(deps): bump github/codeql-action from 3.28.11 to 3.28.13 (#6429)
+cd7d4397 | author 2025-03-27T20:13:27-05:00 | commit 2025-03-28T13:29:16-05:00 | 5.1.0
+4c4f3ea1 | author 2025-03-28T01:46:06+01:00 | commit 2025-03-27T19:46:06-05:00 | fix(deps): serve-static@^2.2.0 (#6418)
+cb4c56e9 | author 2025-03-28T02:43:18+03:00 | commit 2025-03-27T18:43:18-05:00 | fix(docs): remove @mertcanaltin from Triagers (#6408)
+7b44e1d8 | author 2025-03-26T15:43:11+01:00 | commit 2025-03-27T15:46:29+01:00 | ci: use full SHAs for github action versions
+eb6d1258 | author 2025-03-27T02:47:40+01:00 | commit 2025-03-27T02:47:40+01:00 | deps: router@^2.2.0 (#6417)
+f1a2dc88 | author 2025-03-27T02:32:28+01:00 | commit 2025-03-27T02:32:28+01:00 | deps: type-is@^2.0.1 (#6420)
+6b51e8ef | author 2025-03-27T02:31:57+01:00 | commit 2025-03-27T02:31:57+01:00 | deps: body-parser@^2.2.0 (#6419)
+1f311c59 | author 2025-03-23T20:08:24-05:00 | commit 2025-03-23T20:08:24-05:00 | build(deps-dev): bump cookie-session from 2.0.0 to 2.1.0 (#6399)
+9e971442 | author 2025-03-18T19:12:45-05:00 | commit 2025-03-18T19:12:45-05:00 | feat(deps): finalhandler@2.1.0 (#6373)
+29d09803 | author 2025-03-18T17:12:20+01:00 | commit 2025-03-18T17:12:20+01:00 | build(deps): bump ossf/scorecard-action from 2.4.0 to 2.4.1 (#6397)
+1d63162d | author 2025-03-18T17:11:59+01:00 | commit 2025-03-18T17:11:59+01:00 | build(deps): bump github/codeql-action from 3.24.7 to 3.28.11 (#6398)
+4a2175df | author 2025-03-16T17:44:57-05:00 | commit 2025-03-16T17:44:57-05:00 | fix dependabot config (#6392)
+0bb00e19 | author 2025-03-11T22:50:59+01:00 | commit 2025-03-11T22:50:59+01:00 | ci: add dependabot (#5435)
+1e359f57 | author 2025-03-11T16:49:58-05:00 | commit 2025-03-11T22:49:58+01:00 | fix(deps): qs@^6.14.0 (#6374)
+9cbe2c2c | author 2025-03-11T22:49:08+01:00 | commit 2025-03-11T22:49:08+01:00 | docs: add @dpopp07 to the triage team (#6352)
+35e15362 | author 2025-03-05T10:11:29-05:00 | commit 2025-03-05T09:11:29-06:00 | fix(docs): clarify guidelines for becoming a committer (#6364)
+90e522ac | author 2025-03-04T09:09:18-05:00 | commit 2025-03-04T08:09:18-06:00 | fix(docs): update guidance for triager nominations (#6349)
+59703c23 | author 2025-02-27T22:47:13+01:00 | commit 2025-02-27T22:47:13+01:00 | docs: update emeritus triagers (#6345)
+caa4f68e | author 2025-02-14T17:20:53+01:00 | commit 2025-02-14T10:20:53-06:00 | feat: Extend res.links() to allow adding multiple links with the same rel (closes #2729) (#4885)
+6ed34395 | author 2025-02-14T16:51:27+01:00 | commit 2025-02-14T09:51:27-06:00 | fix(docs): Update multiple links to use `https` instead of `http` (#6338)
+327af123 | author 2025-02-13T14:39:31-05:00 | commit 2025-02-13T13:39:31-06:00 | feat: add support for ETag option in res.sendFile (#6073)
+d2de128a | author 2025-02-13T10:44:50-06:00 | commit 2025-02-13T10:44:50-06:00 | fix (deps): update deps (#6337)
+2a53336e | author 2025-02-12T08:47:19-08:00 | commit 2025-02-12T10:47:19-06:00 | fix(deps): nyc@^17.1.0 (#6122)
+a42413d4 | author 2025-02-12T17:22:11+01:00 | commit 2025-02-12T10:22:11-06:00 | fix(docs): Update repo captains (#6234)
+c2f576cb | author 2025-02-12T10:09:50-06:00 | commit 2025-02-12T10:09:50-06:00 | feat(deps): router@^2.1.0 (#6331)
+99473c59 | author 2025-02-12T09:44:53-06:00 | commit 2025-02-12T09:44:53-06:00 | feat(deps): body-parser@^2.1.0 (#6332)
+2d589b64 | author 2025-02-12T09:38:10-06:00 | commit 2025-02-12T09:38:10-06:00 | fix(docs): retroactively note 5.0.0-beta.1 api change in history file (#6333)
+85e48bb8 | author 2025-02-10T20:41:39+01:00 | commit 2025-02-10T13:41:39-06:00 | fix(deps): update debug to ^4.4.0 (#6313)
+55869f49 | author 2025-01-18T21:37:48+01:00 | commit 2025-02-10T11:23:02-06:00 | feat: Added check to support Uint8Array in response sending (#6285)
+af7cd908 | author 2025-02-05T12:05:39-06:00 | commit 2025-02-05T12:05:39-06:00 | feat(deps): use carat notation for dependency versions (#6317)
+ae6a4621 | author 2025-02-05T18:40:08+01:00 | commit 2025-02-05T11:40:08-06:00 | fix(ci): updated scorecard actions (#6322)
+8d393459 | author 2025-02-05T18:25:48+01:00 | commit 2025-02-05T11:25:48-06:00 | fix(ci): fix npm install --include typo (#6324)
+a5cb681e | author 2025-02-05T13:27:59+01:00 | commit 2025-02-05T13:27:59+01:00 | ci: updated github actions ci workflow (#6314)
+511d9dfc | author 2025-02-04T11:59:48+01:00 | commit 2025-02-04T11:59:48+01:00 | refactor: simplify `normalizeTypes` function (#6097)
+7f13d572 | author 2025-02-04T11:28:18+01:00 | commit 2025-02-04T11:28:18+01:00 | docs: include team email in the security policy (#6278)
+62336717 | author 2025-01-26T16:24:07+05:30 | commit 2025-01-26T11:54:07+01:00 | fix: added a missing semicolon in css styles in examples/auth (#6297)
+3bbffdc4 | author 2025-01-13T13:30:47-05:00 | commit 2025-01-23T09:51:45-06:00 | docs: add @Phillip9587 to the triage team
+ff86319e | author 2025-01-15T07:39:30+01:00 | commit 2025-01-15T07:39:30+01:00 | ci: add support for OSSF scorecard reporting (#5431)
+1c5cf0fe | author 2025-01-08T11:36:06-08:00 | commit 2025-01-14T13:01:39-06:00 | refactor: remove `Invalid action input`
+256a3d15 | author 2024-12-02T11:03:36+01:00 | commit 2025-01-12T11:08:51-06:00 | Remove unused `depd` dependency
+4f952a95 | author 2025-01-08T17:20:29-06:00 | commit 2025-01-11T11:12:04-06:00 | fix: remove download size badges
+41113599 | author 2024-12-21T22:58:33+01:00 | commit 2025-01-10T11:53:44-06:00 | fix(refactor): prefix built-in node module imports
+6a40af82 | author 2025-01-08T21:45:36+01:00 | commit 2025-01-08T14:45:36-06:00 | fix(devdeps): update dev deps (#6211)
+246f6f5a | author 2025-01-08T16:56:16+01:00 | commit 2025-01-08T09:56:16-06:00 | fix: Remove `utils-merge` dependency - use spread syntax instead (#6091)
+b11122be | author 2025-01-02T08:00:30+01:00 | commit 2025-01-02T08:00:30+01:00 | chore: replace `methods` dependency with standard library (#6196)
+43020ff2 | author 2024-12-20T12:18:55-05:00 | commit 2024-12-20T18:18:55+01:00 | docs: clarify the security process in the triage role (#6217)
+e4a61bd8 | author 2024-11-28T01:22:22+05:00 | commit 2024-11-27T21:22:22+01:00 | refactor: improve readability (#6173)
+39f5d633 | author 2024-11-27T19:59:36+01:00 | commit 2024-11-27T19:59:36+01:00 | docs: add @rxmarbles to the triage team (#6151)
+52ed6460 | author 2024-11-20T14:40:39-05:00 | commit 2024-11-20T14:40:39-05:00 | update history.md for acceptParams change (#6177)
+4e92ac90 | author 2024-11-15T17:23:42+01:00 | commit 2024-11-15T10:23:42-06:00 | cleanup: remove AsyncLocalStorage check from tests (#6147)
+9f8589e3 | author 2024-11-15T17:08:49+01:00 | commit 2024-11-15T10:16:29-06:00 | cleanup: remove unnecessary require for global Buffer
+cc751cff | author 2024-11-05T19:08:48-05:00 | commit 2024-11-15T08:53:37-06:00 | improve step update documentation
+805ef52a | author 2024-11-14T13:01:25-08:00 | commit 2024-11-14T16:01:25-05:00 | Use loop for acceptParams (#6066)
+9e3dbb43 | author 2024-11-12T16:30:34+01:00 | commit 2024-11-12T09:30:34-06:00 | chore(test): remove promise support check from tests (#6148)
+b31910c5 | author 2024-10-29T13:35:44+01:00 | commit 2024-10-29T13:35:44+01:00 | docs: Add DCO (#6048)
+c70197ad | author 2024-10-27T15:40:33+05:30 | commit 2024-10-27T11:10:33+01:00 | fix(buffer): use node:buffer instead of safe-buffer (#6071)
+8cb53ea5 | author 2024-10-22T20:22:26+02:00 | commit 2024-10-22T20:22:26+02:00 | refactor: Remove Object.setPrototypeOf polyfill (#6081)
+e162764f | author 2024-10-20T11:10:23-07:00 | commit 2024-10-20T20:10:23+02:00 | docs: add bjohansebas as repo captain for expressjs.com (#6058)
+508c7409 | author 2024-10-20T13:09:00-05:00 | commit 2024-10-20T20:09:00+02:00 | docs: update readme (#5994)
+b274047a | author 2024-10-20T13:07:22-05:00 | commit 2024-10-20T20:07:22+02:00 | docs: update homepage link http to https (#5920)
+082d6d12 | author 2024-10-20T13:06:49-05:00 | commit 2024-10-20T20:06:49+02:00 | test: add discarded middleware test (#5819)
+94546a3c | author 2024-10-20T12:58:49-05:00 | commit 2024-10-20T19:58:49+02:00 | docs: add funding (#6064)
+ab022403 | author 2024-10-20T12:25:56-05:00 | commit 2024-10-20T19:25:56+02:00 | build: Node.js 23.0 (#6075)
+a46cfdc3 | author 2024-10-09T21:40:05+02:00 | commit 2024-10-09T21:40:05+02:00 | docs: update captains
+d14b2de7 | author 2024-10-08T21:31:10+02:00 | commit 2024-10-08T21:31:10+02:00 | 5.0.1
+2027b87a | author 2024-10-08T10:10:56+00:00 | commit 2024-10-08T12:10:56+02:00 | fix(deps): cookie@0.7.0
+2cbf2272 | author 2024-10-06T14:06:57-07:00 | commit 2024-10-06T14:06:57-07:00 | Link and update captains (#6013)
+3e1a1ced | author 2024-10-06T17:34:26+02:00 | commit 2024-10-06T17:34:26+02:00 | Add @bjohansebas to the triage team (#6009)
+6340d150 | author 2024-09-30T16:49:26-04:00 | commit 2024-09-30T16:49:26-04:00 | remove --bail from test script (#5962)
+344b022f | author 2024-09-09T23:35:36-05:00 | commit 2024-09-09T23:37:22-05:00 | 5.0.0
+0c49926a | author 2024-09-09T23:34:03-05:00 | commit 2024-09-09T23:34:03-05:00 | fix(deps): send@^1.1.0
+b3906cbd | author 2024-09-09T23:32:19-05:00 | commit 2024-09-09T23:32:19-05:00 | fix(deps): serve-static@^2.1.0
+fed8c2a8 | author 2024-09-09T22:32:07-05:00 | commit 2024-09-09T23:27:40-05:00 | fix(deps): body-parser@^2.0.1
+bdd81f86 | author 2024-09-09T20:28:55-07:00 | commit 2024-09-09T20:28:55-07:00 | Delete `back` as a magic string (#5933)
+6c98f80b | author 2024-09-09T21:32:49-05:00 | commit 2024-09-09T21:49:35-05:00 | 🔧 update CI, remove unsupported versions, clean up
+f9256ef3 | author 2024-09-09T21:11:23-05:00 | commit 2024-09-09T21:11:23-05:00 | Merge branch '5.0' into 5-merge
+e5feb9fc | author 2024-09-09T21:06:41-05:00 | commit 2024-09-09T21:07:57-05:00 | Merge tag '4.20.0' into 5.0
+21df421e | author 2024-09-10T03:32:10+02:00 | commit 2024-09-10T04:01:43+02:00 | 4.20.0
+4c9ddc1c | author 2024-09-10T03:24:32+02:00 | commit 2024-09-10T04:01:43+02:00 | feat: upgrade to serve-static@0.16.0
+9ebe5d50 | author 2024-09-10T02:46:25+02:00 | commit 2024-09-10T04:01:43+02:00 | feat: upgrade to send@0.19.0 (#5928)
+ec4a01b6 | author 2024-09-10T01:36:30+02:00 | commit 2024-09-10T04:01:43+02:00 | feat: upgrade to body-parser@1.20.3 (#5926)
+54271f69 | author 2024-09-09T17:16:58-05:00 | commit 2024-09-10T04:00:58+02:00 | fix: don't render redirect values in anchor href
+02649089 | author 2024-09-09T17:50:11-05:00 | commit 2024-09-09T17:50:11-05:00 | feat(deps)!: router@^2.0.0 (#5885)
+4d713d2b | author 2024-09-09T18:03:32-04:00 | commit 2024-09-09T17:03:32-05:00 | update to fresh@2.0.0 (#5916)
+125bb742 | author 2024-09-09T14:02:06-07:00 | commit 2024-09-09T16:02:06-05:00 | path-to-regexp@0.1.10 (#5902)
+accafc65 | author 2024-09-02T13:36:21-05:00 | commit 2024-09-02T13:36:21-05:00 | fix(deps): finalhandler@^2.0.0 (#5899)
+05f40f43 | author 2024-08-31T13:09:21-05:00 | commit 2024-08-31T13:09:21-05:00 | fix(deps)!: content-disposition@^1.0.0 (#5884)
+402e7f65 | author 2024-08-31T12:31:31-05:00 | commit 2024-08-31T12:31:31-05:00 | fix(deps): type-is@^2.0.0 (#5883)
+4e61d010 | author 2024-08-31T11:06:25-05:00 | commit 2024-08-31T11:06:25-05:00 | fix(deps)!: mime-types@^3.0.0 (#5882)
+77484757 | author 2024-08-31T10:55:04-05:00 | commit 2024-08-31T10:55:04-05:00 | fix(deps): accepts@^2.0.0 (#5881)
+91a58b5b | author 2024-08-24T05:17:12+06:00 | commit 2024-08-23T18:17:12-05:00 | cookie-signature@^1.2.1 (#5833)
+13e68943 | author 2024-08-23T23:10:16+02:00 | commit 2024-08-23T14:10:16-07:00 | chore: qs@6.13.0 (#5847)
+65b62065 | author 2024-08-23T16:07:45-05:00 | commit 2024-08-23T14:07:45-07:00 | fix(deps) serve-staic@2.0.0 (#5790)
+2a980ad1 | author 2024-08-23T22:39:13+02:00 | commit 2024-08-23T13:39:13-07:00 | merge-descriptors@1.0.3 (#5781)
+0b243b1a | author 2024-08-23T22:37:27+02:00 | commit 2024-08-23T13:37:27-07:00 | 5.x: Upgrading `merge-descriptors` with allowing minors (#5782)
+a3e7e05e | author 2024-08-22T22:25:14+06:00 | commit 2024-08-22T18:25:14+02:00 | docs: specify new instructions for `question` and `discuss`
+c5addb9a | author 2024-08-21T20:15:02-07:00 | commit 2024-08-21T20:15:02-07:00 | deps: path-to-regexp@0.1.8 (#5603)
+e35380a3 | author 2024-08-19T22:12:24+02:00 | commit 2024-08-19T22:12:24+02:00 | docs: add @IamLizu to the triage team (#5836)
+f5b6e67a | author 2024-08-18T13:37:51-05:00 | commit 2024-08-18T20:37:51+02:00 | docs: update scorecard link (#5814)
+09831580 | author 2024-08-17T17:21:29+02:00 | commit 2024-08-17T10:21:29-05:00 | refactor: replace 'path-is-absolute' dep with node:path isAbsolute method (#5830)
+41c054cf | author 2024-08-17T17:20:25+02:00 | commit 2024-08-17T10:20:25-05:00 | chore: upgrade `debug` dep from 3.10 to 4.3.6 (#5829)
+ecf762ff | author 2024-08-09T09:59:53-07:00 | commit 2024-08-09T09:59:53-07:00 | fix(deps)!: send@^1.0.0 (#5786)
+63992bb1 | author 2024-08-02T16:17:44-05:00 | commit 2024-08-02T16:24:55-05:00 | Merge branch 'ci/v5-node-lts' into 5-merge
+ea497060 | author 2024-08-02T15:53:19-05:00 | commit 2024-08-02T15:57:43-05:00 | Merge branch 'master' into 5-merge
+dde1f7d6 | author 2024-08-02T15:38:18-05:00 | commit 2024-08-02T15:38:18-05:00 | Merge branch '5.0' into 5-merge
+82fc12a4 | author 2024-08-02T16:26:45-04:00 | commit 2024-08-02T15:26:45-05:00 | Ignore `expires` and `maxAge` in `res.clearCookie()` (#5792)
+9c756b01 | author 2024-08-02T13:15:51-05:00 | commit 2024-08-02T13:15:51-05:00 | 💚 remove node <11, all failing permanently now
+160b91cb | author 2024-08-02T16:07:36+02:00 | commit 2024-08-02T16:07:36+02:00 | feat: adopt Node@18 as the minimum supported version (#5803)
+d106bf53 | author 2024-08-01T17:42:07-06:00 | commit 2024-08-01T19:42:07-04:00 | Use Array.flat instead of array-flatten (#5677)
+723b5451 | author 2024-07-30T17:49:13-04:00 | commit 2024-07-30T14:49:13-07:00 | Throw on invalid status codes (#4212)
+2177f67f | author 2024-07-28T12:55:10+02:00 | commit 2024-07-28T12:55:10+02:00 | docs: add OSSF Scorecard badge (#5436)
+f4bd86ed | author 2024-07-27T14:15:55-04:00 | commit 2024-07-27T14:15:55-04:00 | Replace Appveyor windows testing with GHA (#5599)
+c96c690d | author 2024-07-25T15:59:34-05:00 | commit 2024-07-25T16:55:48-05:00 | Merge branch 'master' into 5.0
+088856c3 | author 2024-07-25T12:30:07-05:00 | commit 2024-07-25T12:39:38-05:00 | 💚 add legacy CI, clean up
+2ec589c1 | author 2024-07-18T02:44:03+06:00 | commit 2024-07-17T13:44:03-07:00 | Fix Contributor Covenant link definition reference in attribution section (#5762)
+4cf7eed9 | author 2024-06-26T18:23:19-04:00 | commit 2024-06-26T18:23:19-04:00 | remove minor version pinning from ci (#5722)
+6d084715 | author 2024-06-10T16:19:11-05:00 | commit 2024-06-10T17:19:11-04:00 | 📝 update people, add ctcpip to TC (#5683)
+61421a8c | author 2024-06-08T23:25:42-04:00 | commit 2024-06-08T23:25:42-04:00 | skip QUERY tests for Node 21 only, still not supported (#5695)
+f42b160b | author 2024-06-07T19:48:48-04:00 | commit 2024-06-07T19:48:48-04:00 | [v4] Deprecate `res.clearCookie` accepting `options.maxAge` and `options.expires` (#5672)
+689073d6 | author 2024-06-05T16:25:58-05:00 | commit 2024-06-05T17:25:58-04:00 | ✨ bring back query tests for node 21 (#5690)
+2803a2b3 | author 2024-05-23T00:29:16+02:00 | commit 2024-05-22T18:29:16-04:00 | docs: add @UlisesGascon as captain for cookie-parser (#5666)
+ee40a881 | author 2017-02-20T17:36:39-06:00 | commit 2024-05-17T13:47:56-07:00 | call callback once on listen error
+a7d6d29e | author 2024-05-13T16:12:36-07:00 | commit 2024-05-13T21:31:23-05:00 | Add @UlisesGascon to mime repos
+897290b6 | author 2024-05-10T16:09:39-07:00 | commit 2024-05-13T21:31:23-05:00 | List and sort all projects, add captains
+700349ff | author 2024-05-09T00:02:11+03:00 | commit 2024-05-08T17:02:11-04:00 | doc: add table of contents, tc/triager lists to readme (#5619)
+4b9cd2fd | author 2024-05-05T01:15:53+03:00 | commit 2024-05-04T18:15:53-04:00 | add support Node.js@22 in the CI (#5627)
+b44191eb | author 2024-05-04T18:01:42-04:00 | commit 2024-05-04T18:01:42-04:00 | ignore ETAG query test as well, reuse skip util (#5639)
+8417c60f | author 2024-05-04T17:09:52-04:00 | commit 2024-05-04T17:09:52-04:00 | skip QUERY method test (#5628)
+bf91946b | author 2024-05-04T13:53:09-07:00 | commit 2024-05-04T16:53:09-04:00 | deps: encodeurl@~2.0.0 (#5569)
+26801a0a | author 2022-02-21T12:17:50-06:00 | commit 2024-04-29T10:12:23-05:00 | Use object with null prototype for settings closes #4835
+14439731 | author 2022-03-17T12:34:13-05:00 | commit 2024-04-29T09:43:25-05:00 | Use object with null prototype for various app properties
+d97d79ed | author 2024-04-17T14:25:38+02:00 | commit 2024-04-21T11:48:10+02:00 | docs: add UlisesGascon as triage initiative captain
+26e53f0f | author 2024-04-17T15:13:07+02:00 | commit 2024-04-17T15:13:07+02:00 | ci: add CodeQL (SAST) (#5433)
+6abec204 | author 2024-04-17T13:53:16+02:00 | commit 2024-04-17T13:53:16+02:00 | docs: update triage nomination policy (#5600)
+4b3b8cc2 | author 2024-04-11T19:19:47+02:00 | commit 2024-04-11T19:19:47+02:00 | feat: adopt Node@18 as the minimum supported version
+e9bcdd39 | author 2024-04-11T19:16:20+02:00 | commit 2024-04-11T19:16:20+02:00 | ci: adopt Node@18 as the minimum supported version
+815f7993 | author 2024-04-10T18:53:52+02:00 | commit 2024-04-10T18:53:52+02:00 | docs: update reference to the threat model (#5590)
+7f9e5843 | author 2024-04-08T09:02:12-04:00 | commit 2024-04-09T08:51:51-05:00 | add jonchurch as repo captain on several packages
+93cf646d | author 2024-04-07T09:40:16-07:00 | commit 2024-04-07T18:40:16+02:00 | docs: add blakeembrey as captain for encodeurl (#5579)
+2676a1f2 | author 2024-04-04T13:01:35+02:00 | commit 2024-04-04T13:01:35+02:00 | docs: add reference to the Threat Model
+6da57c78 | author 2024-03-25T22:45:13-04:00 | commit 2024-03-27T09:57:44-05:00 | remove examples from the ignore
+d546f93f | author 2024-03-25T22:29:05-04:00 | commit 2024-03-27T09:57:44-05:00 | add develop to branches
+4771ba2b | author 2024-03-25T22:12:28-04:00 | commit 2024-03-27T09:57:44-05:00 | crib fastify's ci concurrency logic
+3ae704f6 | author 2024-03-25T21:43:35-04:00 | commit 2024-03-27T09:57:44-05:00 | update ci push trigger only to some branches, ignore examples, .md
+8b6d3496 | author 2024-03-26T17:01:30+01:00 | commit 2024-03-27T09:57:09-05:00 | Update Security.md
+36b81481 | author 2024-03-26T17:01:17+01:00 | commit 2024-03-27T09:57:09-05:00 | Update Security.md
+6d98d2e1 | author 2024-03-26T17:01:11+01:00 | commit 2024-03-27T09:57:09-05:00 | Update Release-Process.md
+51a76366 | author 2024-03-26T15:44:10+01:00 | commit 2024-03-27T09:57:09-05:00 | refactor: reword to pre-releases
+4e3f95c0 | author 2024-03-26T15:41:07+01:00 | commit 2024-03-27T09:57:09-05:00 | Update Security.md
+88bd6d8e | author 2024-03-26T15:32:34+01:00 | commit 2024-03-27T09:57:09-05:00 | Update Release-Process.md
+51595d40 | author 2024-03-26T12:37:28+01:00 | commit 2024-03-27T09:57:09-05:00 | feat: document beta releases expectations
+94669f92 | author 2024-03-25T10:03:18-05:00 | commit 2024-03-26T09:41:06-05:00 | remove duplicate location test for data uri
+cd7d79f9 | author 2024-03-25T09:41:30-05:00 | commit 2024-03-25T09:41:30-05:00 | v5.0.0-beta.3
+5e2345e9 | author 2024-03-25T09:38:58-05:00 | commit 2024-03-25T09:38:58-05:00 | Merge branch '5.0' into 5.x
+6415f703 | author 2024-03-25T09:37:02-05:00 | commit 2024-03-25T09:37:02-05:00 | Merge tag '4.19.2' into 5.0
+b28db2c1 | author 2024-03-25T09:26:03-05:00 | commit 2024-03-25T09:29:41-05:00 | 4.19.2
+0b746953 | author 2024-03-21T12:13:56-05:00 | commit 2024-03-25T09:29:41-05:00 | Improved fix for open redirect allow list bypass
+04bc6278 | author 2024-03-25T09:26:03-05:00 | commit 2024-03-25T09:26:03-05:00 | 4.19.2
+da4d763f | author 2024-03-21T12:13:56-05:00 | commit 2024-03-25T09:22:34-05:00 | Improved fix for open redirect allow list bypass
+7091ec17 | author 2024-03-20T22:00:19-05:00 | commit 2024-03-20T22:00:19-05:00 | 5.0.0-beta.2
+416ba025 | author 2024-03-20T21:47:11-05:00 | commit 2024-03-20T21:52:27-05:00 | build: disable test for 4.x which is failing in v5
+60fb1d2a | author 2024-03-20T21:17:26-05:00 | commit 2024-03-20T21:17:26-05:00 | Merge tag '4.19.1' into 5.x

@@ -1,0 +1,50 @@
+59389c2 | author 2025-06-05T18:06:54-06:00 | commit 2025-06-05T18:06:54-06:00 | Update version to 0.1.3
+9c8f963 | author 2025-06-05T17:53:27-06:00 | commit 2025-06-05T17:57:39-06:00 | feat: upgrade fleet list command with Rich terminal UI
+b6a542e | author 2025-06-04T18:14:19-06:00 | commit 2025-06-04T18:14:19-06:00 | Update version
+1a14149 | author 2025-06-04T18:01:28-06:00 | commit 2025-06-04T18:01:28-06:00 | Merge pull request #9 from nachoal/fix/cli-usage-and-shortcuts
+72aaa5b | author 2025-06-04T17:56:25-06:00 | commit 2025-06-04T17:57:46-06:00 | fix: update CLI usage and add command shortcuts
+a6e3eb3 | author 2025-06-01T15:00:14-06:00 | commit 2025-06-01T15:00:14-06:00 | update dependencies and add license
+ff3db8d | author 2025-06-01T14:19:09-06:00 | commit 2025-06-01T14:19:09-06:00 | Merge pull request #7 from nachoal/add-status-tracking
+ffd7c9c | author 2025-06-01T14:11:56-06:00 | commit 2025-06-01T14:11:56-06:00 | feat: add real-time agent status tracking and watch mode
+f3bc129 | author 2025-06-01T13:05:21-06:00 | commit 2025-06-01T13:05:21-06:00 | style: apply automatic formatting from ruff
+2d1dc31 | author 2025-06-01T13:03:35-06:00 | commit 2025-06-01T13:03:35-06:00 | fix: fix critical bugs in agent management and improve reliability
+eee016b | author 2025-05-31T20:23:57-06:00 | commit 2025-05-31T20:23:57-06:00 | Merge pull request #6 from nachoal/feat/project-based-config
+bbb892d | author 2025-05-31T19:52:49-06:00 | commit 2025-05-31T19:52:49-06:00 | fix: fix test failures and linting issues in CI/CD
+f882f19 | author 2025-05-31T19:44:21-06:00 | commit 2025-05-31T19:44:21-06:00 | fix: fix Agent constructor indentation in logs tests
+90ce3df | author 2025-05-31T19:41:28-06:00 | commit 2025-05-31T19:41:28-06:00 | fix: fix indentation in kill test methods
+7f68f90 | author 2025-05-31T19:38:28-06:00 | commit 2025-05-31T19:38:28-06:00 | fix: fix remaining indentation errors in logs tests
+5983b6d | author 2025-05-31T19:35:48-06:00 | commit 2025-05-31T19:35:48-06:00 | fix: fix indentation errors in test files
+2b4490e | author 2025-05-31T19:32:00-06:00 | commit 2025-05-31T19:32:00-06:00 | fix: apply double-patching to logs and prompt command tests
+4a9e51a | author 2025-05-31T19:28:46-06:00 | commit 2025-05-31T19:28:46-06:00 | fix: apply double-patching to kill command tests
+98cd99a | author 2025-05-31T19:23:42-06:00 | commit 2025-05-31T19:23:42-06:00 | fix: apply double-patching to attach command tests
+9f32d58 | author 2025-05-31T19:17:11-06:00 | commit 2025-05-31T19:17:11-06:00 | fix: use double-patching strategy for ensure_project_config in tests
+107f84d | author 2025-05-31T19:05:03-06:00 | commit 2025-05-31T19:05:03-06:00 | Fix CI/CD test failures by separating coverage from test runs
+b21c8c7 | author 2025-05-31T18:33:33-06:00 | commit 2025-05-31T18:33:33-06:00 | feat: Implement project-based configuration system
+eeff931 | author 2025-05-31T17:57:21-06:00 | commit 2025-05-31T17:57:21-06:00 | Merge pull request #5 from nachoal/feat/add-update-command
+d314f74 | author 2025-05-31T17:54:24-06:00 | commit 2025-05-31T17:54:24-06:00 | fix: Add types-requests to mypy CI workflow
+d68b40d | author 2025-05-31T17:50:42-06:00 | commit 2025-05-31T17:50:42-06:00 | feat: Add update command for self-updating AI Fleet
+9022094 | author 2025-05-31T17:34:29-06:00 | commit 2025-05-31T17:34:29-06:00 | Merge pull request #4 from nachoal/feat/implement-mvp
+ba036f9 | author 2025-05-31T17:28:14-06:00 | commit 2025-05-31T17:28:14-06:00 | fix: Apply ruff 0.11.12 formatting rules (spaces around operators)
+224c504 | author 2025-05-31T17:26:40-06:00 | commit 2025-05-31T17:26:40-06:00 | chore: Update ruff to match CI version (0.11.12)
+e73f7ab | author 2025-05-31T17:21:50-06:00 | commit 2025-05-31T17:21:50-06:00 | fix: Apply ruff formatting to pass CI checks
+bd45b78 | author 2025-05-31T17:20:15-06:00 | commit 2025-05-31T17:20:15-06:00 | fix: Remove unused pytest imports to fix CI linting
+76f4d34 | author 2025-05-31T16:30:37-06:00 | commit 2025-05-31T16:30:37-06:00 | feat: Implement complete MVP with all core commands
+96812a7 | author 2025-05-31T15:41:53-06:00 | commit 2025-05-31T15:41:53-06:00 | Merge pull request #3 from nachoal/feat/add-tests-and-ci
+b4a0945 | author 2025-05-31T15:39:24-06:00 | commit 2025-05-31T15:39:24-06:00 | Fix CI issues
+301d9e9 | author 2025-05-31T15:36:28-06:00 | commit 2025-05-31T15:36:28-06:00 | Merge main into feat/add-tests-and-ci - properly resolved conflicts
+f333b52 | author 2025-05-31T15:34:03-06:00 | commit 2025-05-31T15:34:03-06:00 | Fix linting issues after merge
+3f2e958 | author 2025-05-31T15:33:20-06:00 | commit 2025-05-31T15:33:20-06:00 | Merge origin/main into feat/add-tests-and-ci
+a68311c | author 2025-05-31T15:12:36-06:00 | commit 2025-05-31T15:12:36-06:00 | Fix worktree test for existing branch
+34131d1 | author 2025-05-31T15:09:50-06:00 | commit 2025-05-31T15:09:50-06:00 | Fix Python version requirement for CI compatibility
+029647b | author 2025-05-31T15:02:40-06:00 | commit 2025-05-31T15:02:40-06:00 | Fix conflicts with main and ensure Python 3.9 compatibility
+bb2e6af | author 2025-05-31T14:54:52-06:00 | commit 2025-05-31T14:54:52-06:00 | Merge main into feat/add-tests-and-ci, resolving conflicts and fixing linting issues
+6c05ccc | author 2025-05-31T14:45:19-06:00 | commit 2025-05-31T14:45:19-06:00 | Merge pull request #1 from nachoal/feat/mvp-implementation
+553501b | author 2025-05-31T14:42:16-06:00 | commit 2025-05-31T14:42:16-06:00 | Fix linting issues and re-enable pytest pre-push hook
+622d90c | author 2025-05-31T14:39:23-06:00 | commit 2025-05-31T14:39:23-06:00 | fix: resolve linting and formatting issues
+68a191f | author 2025-05-31T14:35:26-06:00 | commit 2025-05-31T14:35:26-06:00 | chore: configure Lefthook for git hooks
+c2f08da | author 2025-05-31T13:09:50-06:00 | commit 2025-05-31T13:09:50-06:00 | test: add comprehensive test suite and CI/CD workflows
+9f7b080 | author 2025-05-31T12:59:38-06:00 | commit 2025-05-31T12:59:38-06:00 | Merge pull request #2 from nachoal/add-claude-github-actions-1748717940459
+4af6301 | author 2025-05-31T12:59:02-06:00 | commit 2025-05-31T12:59:02-06:00 | Add Claude PR Assistant workflow
+57a5b7b | author 2025-05-31T12:55:03-06:00 | commit 2025-05-31T12:55:03-06:00 | feat: implement MVP foundation for AI Fleet
+6b955b2 | author 2025-05-31T12:39:08-06:00 | commit 2025-05-31T12:39:08-06:00 | Clean project and add claude
+1c95935 | author 2025-05-31T11:32:40-06:00 | commit 2025-05-31T11:32:40-06:00 | Start uv

@@ -1,0 +1,111 @@
+eedf571 | author 2020-03-11T11:19:54-04:00 | commit 2020-03-11T11:19:54-04:00 | Merge pull request #1027 from iuliaturc-google/master
+8028c04 | author 2020-03-11T11:02:42-04:00 | commit 2020-03-11T11:02:42-04:00 | Add links to 24 smaller BERT models.
+cc7051d | author 2019-10-17T12:45:31-07:00 | commit 2019-10-17T12:45:31-07:00 | Updating XNLI paths
+88a817c | author 2019-07-15T21:40:48-04:00 | commit 2019-07-15T21:40:48-04:00 | Merge pull request #764 from google-research/slavpetrov-patch-1
+67a4537 | author 2019-07-15T21:32:06-04:00 | commit 2019-07-15T21:32:06-04:00 | Update multilingual.md
+0fce551 | author 2019-05-31T12:56:44-07:00 | commit 2019-05-31T12:56:44-07:00 | Adding Whole Word Masking
+d66a146 | author 2019-03-28T09:29:59-07:00 | commit 2019-03-28T09:29:59-07:00 | (1) Updating TF Hub classifier (2) Updating tokenizer to support emojis
+7c1a4bf | author 2019-03-20T10:47:30-07:00 | commit 2019-03-20T10:47:30-07:00 | Replace the usage of FLAGS.bert_hub_module_handle with function argument to faciliate code reuse in colabs.
+ffbda2a | author 2019-02-12T14:17:23-08:00 | commit 2019-02-12T14:17:23-08:00 | Merge pull request #431 from dalequark/colab-tfhub
+3084a39 | author 2019-02-12T14:09:10-08:00 | commit 2019-02-12T14:09:10-08:00 | Changed colab link
+0a0ea64 | author 2019-02-12T14:06:08-08:00 | commit 2019-02-12T14:06:08-08:00 | Merge pull request #430 from dalequark/colab-tfhub
+46ec4d8 | author 2019-02-12T13:42:37-08:00 | commit 2019-02-12T14:00:33-08:00 | Update README.md
+55cb665 | author 2019-02-12T13:30:36-08:00 | commit 2019-02-12T14:00:23-08:00 | Ready-to-run colab tutorial on using BERT with tf hub on GPUS
+bee6030 | author 2019-02-07T13:16:36-08:00 | commit 2019-02-07T13:16:36-08:00 | Adding TF Hub support
+f39e881 | author 2018-12-18T15:52:39-08:00 | commit 2018-12-18T15:52:39-08:00 | Padding examples for TPU eval/predictions and checking case match
+b8ba348 | author 2018-12-18T10:40:44-08:00 | commit 2018-12-18T10:40:44-08:00 | Merge pull request #266 from msramalho/patch-1
+c74caa3 | author 2018-12-18T10:36:05-08:00 | commit 2018-12-18T10:36:05-08:00 | Merge pull request #214 from hsm207/patch-1
+95beaf3 | author 2018-12-18T10:34:51-08:00 | commit 2018-12-18T10:34:51-08:00 | Merge pull request #209 from leoxzhao/typofix
+7f51d42 | author 2018-12-18T10:29:23-08:00 | commit 2018-12-18T10:29:23-08:00 | Merge pull request #270 from ywkim/typo
+85f453a | author 2018-12-18T10:29:11-08:00 | commit 2018-12-18T10:29:11-08:00 | Merge pull request #252 from tianxin1860/master
+4be9723 | author 2018-12-18T10:25:07-08:00 | commit 2018-12-18T10:25:07-08:00 | Merge pull request #274 from soloice/master
+094e9de | author 2018-12-16T01:50:37+08:00 | commit 2018-12-16T01:50:37+08:00 | FIX: Python3 compatibility.
+933848a | author 2018-12-15T07:47:32+09:00 | commit 2018-12-15T07:47:32+09:00 | Fix typo in optimization.py
+284945c | author 2018-12-13T15:15:33+00:00 | commit 2018-12-13T15:15:33+00:00 | Tokenization code simplification
+738b648 | author 2018-12-11T17:26:53+08:00 | commit 2018-12-11T17:26:53+08:00 | fix typo
+0bf3c6e | author 2018-12-02T13:46:16+08:00 | commit 2018-12-02T13:46:16+08:00 | Fix  BERT acronym to be consistent with paper
+00bea23 | author 2018-11-30T23:12:41-05:00 | commit 2018-11-30T23:12:41-05:00 | Fixed some typos in comments.
+4a47cc2 | author 2018-11-27T17:26:49-08:00 | commit 2018-11-27T17:26:49-08:00 | Merge pull request #170 from imcaspar/patch-1
+d452612 | author 2018-11-27T17:22:44-08:00 | commit 2018-11-27T17:22:44-08:00 | Putting nampledtuple in global scope
+ad88ff1 | author 2018-11-26T11:43:01+08:00 | commit 2018-11-26T11:43:01+08:00 | Fix typo in README.md
+68d5076 | author 2018-11-24T16:52:26-08:00 | commit 2018-11-24T16:52:26-08:00 | Adding BERT-Large cased
+32ac476 | author 2018-11-23T19:11:17-08:00 | commit 2018-11-23T19:11:17-08:00 | Merge pull request #167 from eric-haibin-lin/patch-2
+a9ba4b8 | author 2018-11-23T17:11:27-08:00 | commit 2018-11-23T17:11:27-08:00 | Clarifying readme about Chinese space tokenization
+332a687 | author 2018-11-23T17:02:39-08:00 | commit 2018-11-23T17:02:39-08:00 | Adding new multilingual model
+f76bd0f | author 2018-11-23T16:20:48-08:00 | commit 2018-11-23T16:20:48-08:00 | Fix typo
+1cd50d7 | author 2018-11-23T16:18:08-08:00 | commit 2018-11-23T16:18:08-08:00 | Updating formatting
+216d92a | author 2018-11-21T15:11:02-08:00 | commit 2018-11-21T15:11:02-08:00 | Merge pull request #158 from zhaoyongke/master
+b32ebca | author 2018-11-22T00:29:44+08:00 | commit 2018-11-22T00:29:44+08:00 | Fix squad 2.0 dev data link
+4d4e26d | author 2018-11-16T11:29:55-08:00 | commit 2018-11-16T11:29:55-08:00 | Merge pull request #137 from JasonJPu/master
+d9ec144 | author 2018-11-16T11:21:31-08:00 | commit 2018-11-16T11:21:31-08:00 | Fix squad 2.0 command
+c8757ce | author 2018-11-16T08:35:54-08:00 | commit 2018-11-16T08:35:54-08:00 | Merge pull request #132 from pengli09/fix-boundary-checking-bug
+7bebe59 | author 2018-11-16T20:10:01+08:00 | commit 2018-11-16T20:10:01+08:00 | fix boundary checking bug
+6045470 | author 2018-11-15T15:39:59-08:00 | commit 2018-11-15T15:39:59-08:00 | Adding SQuAD 2.0 support
+9d81f96 | author 2018-11-14T09:33:02-08:00 | commit 2018-11-14T09:33:02-08:00 | Merge pull request #120 from qwfy/master
+075828d | author 2018-11-14T15:40:40+08:00 | commit 2018-11-14T15:40:40+08:00 | Define initialized_variable_names even if init_checkpoint is None
+35deae7 | author 2018-11-09T14:32:35-08:00 | commit 2018-11-09T14:32:35-08:00 | Merge pull request #93 from artemisart/fix-test
+ff7d05a | author 2018-11-09T17:11:03+01:00 | commit 2018-11-09T17:11:43+01:00 | fix test
+3c67c1d | author 2018-11-09T08:00:41-08:00 | commit 2018-11-09T08:00:41-08:00 | Running through pyformat to meet Google code standards
+aefad12 | author 2018-11-09T07:24:46-08:00 | commit 2018-11-09T07:24:46-08:00 | Merge pull request #79 from BogdanDidenko/backward_convert
+2d7a34b | author 2018-11-09T11:39:11+02:00 | commit 2018-11-09T11:39:11+02:00 | return API method "convert_tokens_to_ids(vocab, tokens)" and add  "convert_ids_to_tokens(inv_vocab, ids)"
+870e56f | author 2018-11-07T16:06:27-08:00 | commit 2018-11-07T16:06:27-08:00 | Fixing comment
+1da14bd | author 2018-11-07T16:04:32-08:00 | commit 2018-11-07T16:04:32-08:00 | Fixing bug introducing in classification
+ea8737b | author 2018-11-07T23:41:34+02:00 | commit 2018-11-07T23:41:34+02:00 | Add method for converting ids to tokens.
+803d025 | author 2018-11-07T12:16:25-08:00 | commit 2018-11-07T12:16:25-08:00 | Update README to clarify feature extraction
+32e04fe | author 2018-11-07T10:51:03-08:00 | commit 2018-11-07T10:51:03-08:00 | Merge pull request #68 from cbockman/patch-1
+b47db61 | author 2018-11-07T10:49:50-08:00 | commit 2018-11-07T10:49:50-08:00 | Updating chainer FAQ
+8fbff63 | author 2018-11-07T10:40:40-08:00 | commit 2018-11-07T10:40:40-08:00 | Fixing CoLA predict mode
+2930b5f | author 2018-11-07T10:33:46-08:00 | commit 2018-11-07T10:33:46-08:00 | Merge pull request #76 from zrcahyx/master
+a6fbc50 | author 2018-11-07T10:30:56-08:00 | commit 2018-11-07T10:30:56-08:00 | Fixing python2 logging for extract_features.py
+08509ea | author 2018-11-07T16:31:49+08:00 | commit 2018-11-07T16:31:49+08:00 | fix predict example label map error
+a21d484 | author 2018-11-06T16:12:08-08:00 | commit 2018-11-06T16:12:08-08:00 | Merge pull request #69 from aijunbai/fix
+ee24fa5 | author 2018-11-06T16:00:23-08:00 | commit 2018-11-06T16:00:23-08:00 | fixed predict mode APIs miss-usages
+b545f6f | author 2018-11-06T14:28:49-08:00 | commit 2018-11-06T14:28:49-08:00 | Update modeling.py
+a22de7e | author 2018-11-06T14:25:42-08:00 | commit 2018-11-06T14:25:42-08:00 | fix to model variable scope
+b443ca9 | author 2018-11-06T12:53:26-08:00 | commit 2018-11-06T12:53:26-08:00 | Merge pull request #56 from abhishekraok/support_predictor
+98268e3 | author 2018-11-06T10:47:05-08:00 | commit 2018-11-06T10:47:05-08:00 | Rename inference mode inputs from predict to test
+99baaf7 | author 2018-11-06T10:43:12-08:00 | commit 2018-11-06T10:43:12-08:00 | Fixing typo filed -> file
+41d6111 | author 2018-11-05T14:19:21-08:00 | commit 2018-11-05T14:19:21-08:00 | Match indentation of the project
+9126c8b | author 2018-11-05T14:16:59-08:00 | commit 2018-11-05T14:16:59-08:00 | Fix comments and remove unused variable
+970f934 | author 2018-11-05T14:11:46-08:00 | commit 2018-11-05T14:11:46-08:00 | Fix function keyword for EstimatorSpec
+0c1b415 | author 2018-11-05T13:35:39-08:00 | commit 2018-11-05T13:35:39-08:00 | Merge branch 'support_predictor' of https://github.com/abhishekraok/bert into support_predictor
+1724840 | author 2018-11-05T13:35:31-08:00 | commit 2018-11-05T13:35:31-08:00 | Change predict output to tsv
+5e10be4 | author 2018-11-05T13:34:49-08:00 | commit 2018-11-05T13:34:49-08:00 | Add info about predict mode
+e13c1f3 | author 2018-11-05T12:19:16-08:00 | commit 2018-11-05T12:19:16-08:00 | Fixing typo in function name and updating README
+2f82f21 | author 2018-11-05T11:19:05-08:00 | commit 2018-11-05T11:19:05-08:00 | Merge pull request #52 from rodgzilla/typo_correction
+6901202 | author 2018-11-05T10:52:59-08:00 | commit 2018-11-05T10:52:59-08:00 | Add get_predict_examples functions to data processors
+c472857 | author 2018-11-05T09:56:32-08:00 | commit 2018-11-05T09:56:32-08:00 | Add prediction function
+ee61551 | author 2018-11-05T09:47:37-08:00 | commit 2018-11-05T09:47:37-08:00 | Updating run_classifier.py to be backwards compatible
+e6b57e1 | author 2018-11-05T09:28:53-08:00 | commit 2018-11-05T09:28:53-08:00 | Merge branch 'master' of https://github.com/abhishekraok/bert
+f10ab0b | author 2018-11-05T15:35:02+01:00 | commit 2018-11-05T15:35:02+01:00 | typo correction.
+bd51596 | author 2018-11-04T17:56:28-08:00 | commit 2018-11-04T17:56:28-08:00 | Clarifying multilingual README
+c175dd0 | author 2018-11-04T15:24:18-08:00 | commit 2018-11-04T15:24:18-08:00 | Fixing typo
+66a81a6 | author 2018-11-04T12:58:26-08:00 | commit 2018-11-04T12:58:26-08:00 | Fixing multilingual table
+f18bd94 | author 2018-11-04T12:48:46-08:00 | commit 2018-11-04T12:48:46-08:00 | Adding support for multilingual models
+a4dc5da | author 2018-11-02T15:51:56-07:00 | commit 2018-11-02T15:51:56-07:00 | Improving run_squad.py flag validation
+04f9e5d | author 2018-11-02T15:50:52-07:00 | commit 2018-11-02T15:50:52-07:00 | Merge pull request #1 from google-research/master
+4e2e06a | author 2018-11-02T14:04:04-07:00 | commit 2018-11-02T14:04:04-07:00 | Fixing formatting with pyformat
+507e7df | author 2018-11-02T09:58:32-07:00 | commit 2018-11-02T09:58:32-07:00 | Merge pull request #37 from artemisart/master
+1c7653c | author 2018-11-02T09:58:22-07:00 | commit 2018-11-02T09:58:22-07:00 | Merge pull request #36 from 0xflotus/patch-1
+b9836fc | author 2018-11-02T15:59:11+01:00 | commit 2018-11-02T15:59:11+01:00 | comments: fix the alignement of type_ids It seems the [] on CLS and SEP were added after and the masking was not realigned
+098b8cb | author 2018-11-02T09:18:57+01:00 | commit 2018-11-02T09:18:57+01:00 | fixed usable
+0bd5fb6 | author 2018-11-01T21:26:59-07:00 | commit 2018-11-01T21:26:59-07:00 | Merge pull request #31 from georgefeng/master
+d58b158 | author 2018-11-02T12:20:58+08:00 | commit 2018-11-02T12:20:58+08:00 | fix typo
+39ed6c5 | author 2018-11-01T21:17:57-07:00 | commit 2018-11-01T21:17:57-07:00 | Merge pull request #25 from eric-haibin-lin/patch-1
+4cf3d02 | author 2018-11-01T17:15:19-07:00 | commit 2018-11-01T17:15:19-07:00 | Update modeling.py
+9c8798f | author 2018-11-01T06:20:50-07:00 | commit 2018-11-01T06:20:50-07:00 | Merge pull request #19 from craigcitro/hostname
+f2fe83a | author 2018-11-01T00:07:55-07:00 | commit 2018-11-01T00:07:55-07:00 | Fix the colab hostname in README.md.
+a08ff75 | author 2018-10-31T20:04:46-07:00 | commit 2018-10-31T20:04:46-07:00 | Fix SQuAD hyperparams and improve README
+fce8854 | author 2018-10-31T18:56:02-07:00 | commit 2018-10-31T18:56:02-07:00 | Merge pull request #14 from ming-wei-chang/patch-1
+beefe9c | author 2018-11-01T02:49:44+01:00 | commit 2018-11-01T02:49:44+01:00 | Fix typos.
+2ad77b5 | author 2018-10-31T18:32:37-07:00 | commit 2018-10-31T18:32:37-07:00 | Updating run_squad.py to reduce CPU memory usage
+ea44c15 | author 2018-10-31T15:50:14-07:00 | commit 2018-10-31T15:50:14-07:00 | Updating requirements.txt to make it only 1.11.0
+54e2155 | author 2018-10-31T15:34:06-07:00 | commit 2018-10-31T15:34:06-07:00 | Updating documentation and adding requirements.txt
+6d6e691 | author 2018-10-31T14:09:03-07:00 | commit 2018-10-31T14:09:03-07:00 | Merge pull request #10 from ammarasmro/patch-1
+57f9528 | author 2018-10-31T14:49:48-06:00 | commit 2018-10-31T14:49:48-06:00 | Fix (are -> care) typo in README.md
+aff0e6a | author 2018-10-31T10:08:59-07:00 | commit 2018-10-31T10:08:59-07:00 | Merge pull request #7 from stefan-it/typo-fixes
+d8014ef | author 2018-10-31T18:04:12+01:00 | commit 2018-10-31T18:04:12+01:00 | tree-wide: minor typo fixes
+d45d0fb | author 2018-10-31T09:06:34-07:00 | commit 2018-10-31T09:06:34-07:00 | Merge pull request #6 from cbockman/patch-1
+bed1f85 | author 2018-10-31T09:04:25-07:00 | commit 2018-10-31T09:04:25-07:00 | minor README spelling
+fe35475 | author 2018-10-31T08:19:12-07:00 | commit 2018-10-31T08:19:12-07:00 | Initial BERT release
+f7c3e8c | author 2018-10-25T16:04:53-07:00 | commit 2018-10-25T16:04:53-07:00 | Adding placeholder README.md file

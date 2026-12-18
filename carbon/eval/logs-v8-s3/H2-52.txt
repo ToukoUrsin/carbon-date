@@ -1,0 +1,300 @@
+8a97b0fe | author 2026-11-01T09:36:15+01:00 | commit 2026-11-01T09:36:15+01:00 | Reduction of diff in the config (#6606)
+be04c853 | author 2026-10-12T09:27:01+03:00 | commit 2026-10-12T06:27:01+00:00 | Fix a link to Arch Linux wiki (#6658)
+572ca52d | author 2026-10-08T11:19:09+02:00 | commit 2026-10-08T09:19:09+00:00 | i3-msg.man: add missing long form for `-t` flag (#6657)
+903bcd51 | author 2026-09-21T05:02:18-07:00 | commit 2026-09-21T14:02:18+02:00 | drag: prevent nested mouse drag loops (#6649)
+c05f5229 | author 2026-09-21T06:52:04-04:00 | commit 2026-09-21T12:52:04+02:00 | libi3, i3bar: fix CI on main by keeping const pointers from strchr/strstr (#6654)
+9be3249a | author 2026-07-28T08:22:26+02:00 | commit 2026-07-28T06:22:26+00:00 | Enforce tracking of ignored events by 32-bit full sequence (#6642)
+f7d5b898 | author 2026-06-24T08:26:18+02:00 | commit 2026-06-24T08:26:18+02:00 | CONTRIBUTING: discourage Conventional Commits in favor of scope (#6630)
+8f09b7f0 | author 2026-05-24T19:00:43+02:00 | commit 2026-05-24T19:00:43+02:00 | testcases: make cmd call sync_with_i3 by default (#6601)
+12fe799e | author 2026-02-08T14:14:56+01:00 | commit 2026-02-08T14:28:08+01:00 | t/316-drag-container: add missing xtest_sync_with_i3
+111aa2e1 | author 2026-01-26T08:45:34+01:00 | commit 2026-01-26T20:33:03+01:00 | ipc: list q3ipc library for C++
+1a7b8948 | author 2025-12-29T09:50:44+01:00 | commit 2026-01-26T20:31:48+01:00 | CONTRIBUTING: include AI contribution policy
+098a025c | author 2026-01-11T21:27:15+00:00 | commit 2026-01-14T18:20:21+01:00 | i3-sensible-terminal: add ghostty
+57f62862 | author 2026-01-06T22:13:37+01:00 | commit 2026-01-07T08:47:26+01:00 | GitHub Actions: install libcrypt-dev in travis-base.Dockerfile
+745fc604 | author 2025-12-29T11:20:17+01:00 | commit 2026-01-05T16:55:25+01:00 | use setlocale(3) (NetBSD lacks uselocale(3))
+49cbf9a6 | author 2025-12-29T10:32:19+01:00 | commit 2025-12-29T11:12:04+01:00 | Fix ctype(3) function arguments.
+06dfce68 | author 2025-12-29T09:46:04+01:00 | commit 2025-12-29T11:06:18+01:00 | flake.nix: disable fortify hardening (results in compiler warnings)
+81cb0640 | author 2025-12-19T09:07:22+01:00 | commit 2025-12-23T18:01:22+01:00 | declare a development shell in flake.nix
+177f2765 | author 2025-12-23T15:51:12+01:00 | commit 2025-12-23T15:51:12+01:00 | tests: generalize crash test to table-driven command tests (#6569)
+e285b3c4 | author 2025-12-23T15:11:03+01:00 | commit 2025-12-23T15:11:03+01:00 | Fix i3bar workspace buttons for primary screen (#6564)
+3a6f17d7 | author 2025-12-22T16:43:43+01:00 | commit 2025-12-22T18:06:21+01:00 | t/289-ipc-shutdown-event: remove AnyEvent timers
+92345804 | author 2025-12-22T15:55:58+01:00 | commit 2025-12-22T18:06:21+01:00 | t/294-focus-order.t: fix mark command (needs to use id=)
+071aa15e | author 2025-12-22T15:43:03+01:00 | commit 2025-12-22T18:06:21+01:00 | t/323-net-frame-extents: wait for window to close before proceeding
+be440e01 | author 2025-12-22T15:31:47+01:00 | commit 2025-12-22T18:06:21+01:00 | t/133-size-hints: synchronize with i3 before inspecting X11 windows
+71dd66f3 | author 2025-12-22T08:43:52+01:00 | commit 2025-12-22T08:43:52+01:00 | cmd_floating: Fix crash when running empty workspace (#6563)
+0e2e8290 | author 2025-12-20T02:04:30-05:00 | commit 2025-12-20T08:04:30+01:00 | provide I3_WINDOW_ID to processes called with exec when possible (#6160)
+cbe78b4e | author 2025-12-19T08:29:02+01:00 | commit 2025-12-19T08:29:02+01:00 | clear old release-notes post 4.25 release
+a194acc2 | author 2025-12-19T08:27:34+01:00 | commit 2025-12-19T08:28:21+01:00 | release.sh: update version numbers post 4.25 release
+10840a79 | author 2025-12-19T08:28:09+01:00 | commit 2025-12-19T08:28:21+01:00 | debian: update changelog
+3fa5d421 | author 2025-12-19T08:20:08+01:00 | commit 2025-12-19T08:20:08+01:00 | Merge branch 'release-4.25'
+acf73a33 | author 2025-12-19T08:20:07+01:00 | commit 2025-12-19T08:20:07+01:00 | Restore non-git version suffix
+1d8fcb85 | author 2025-12-19T08:19:53+01:00 | commit 2025-12-19T08:19:53+01:00 | release i3 4.25
+8944b0e5 | author 2025-12-19T08:16:33+01:00 | commit 2025-12-19T08:16:33+01:00 | release.sh: fix website updates after migration to hugo
+1a1ea5b5 | author 2025-12-19T07:49:24+01:00 | commit 2025-12-19T07:49:24+01:00 | release.sh: fix shebang for NixOS
+3ac79edb | author 2025-12-19T07:49:07+01:00 | commit 2025-12-19T07:49:07+01:00 | meson: strip release-notes/ directory from dist tarballs
+b9339988 | author 2025-12-18T18:43:56+01:00 | commit 2025-12-18T18:43:56+01:00 | Revert "include i3.service systemd user unit (#6547)" (#6554)
+c5d0d5e8 | author 2025-12-16T18:01:07+01:00 | commit 2025-12-16T18:01:07+01:00 | include i3.service systemd user unit (#6547)
+d45c6ebd | author 2025-12-15T18:49:41+01:00 | commit 2025-12-15T18:49:41+01:00 | t/318-i3-dmenu-desktop.t: use $Config{perlpath} (absolute) over $^X (#6548)
+d88f0b83 | author 2025-12-14T10:44:25+00:00 | commit 2025-12-14T11:44:25+01:00 | i3test: add require statements before pragma imports (#6538)
+9911520f | author 2025-12-13T12:07:44+01:00 | commit 2025-12-13T12:07:44+01:00 | t/323-net-frame-extents.t: unflake by adding sync_with_i3 (#6545)
+0d6c6def | author 2025-12-13T07:30:29+00:00 | commit 2025-12-13T08:30:29+01:00 | t/318-i3-dmenu-desktop: Use $^X for generated script shebang (#6537)
+5446ea33 | author 2025-12-13T08:27:00+01:00 | commit 2025-12-13T08:27:00+01:00 | fix switching to/restoring from LC_NUMERIC (#6544)
+072e2ffc | author 2025-12-12T14:40:31-05:00 | commit 2025-12-12T20:40:31+01:00 | i3.desktop: set Type=XSession (#6460)
+f231b384 | author 2025-12-06T10:05:59+01:00 | commit 2025-12-06T10:05:59+01:00 | delete pseudo-doc.doxygen (#6536)
+b1e99d8f | author 2025-11-07T10:49:03+01:00 | commit 2025-11-07T09:49:03+00:00 | Chore: Code cleanup and style improvements (#6516)
+d674090f | author 2025-11-07T08:18:36+01:00 | commit 2025-11-07T08:18:36+01:00 | commands_parser.c: Make re-entrant (#6523)
+e035d0c6 | author 2025-11-05T22:56:49+01:00 | commit 2025-11-05T22:56:49+01:00 | Refactor: Extract parser stack implementation to parser_util (#6514)
+197bad6f | author 2025-11-05T22:46:34+01:00 | commit 2025-11-05T22:46:34+01:00 | Update to clang-format-20 (#6521)
+2711f427 | author 2025-11-05T07:43:12+00:00 | commit 2025-11-05T07:43:12+00:00 | Remove spurious character from hex code (#6500)
+14a84076 | author 2025-10-31T09:50:32+01:00 | commit 2025-10-31T09:50:32+01:00 | commands: Simplify criteria matching by iterating over all_cons (#6515)
+c7344095 | author 2025-10-31T07:38:41+01:00 | commit 2025-10-31T07:38:41+01:00 | Fix leak sanitizer memleaks (#6520)
+683c4f77 | author 2025-10-13T08:58:13+02:00 | commit 2025-10-13T08:58:13+02:00 | Ensure execl is followed by exit (#6510)
+5c321cc5 | author 2025-10-08T17:49:16+02:00 | commit 2025-10-08T17:49:16+02:00 | main: debug build: Avoid buffer over-read and simplify (#6507)
+1cc25480 | author 2025-10-07T17:37:04+02:00 | commit 2025-10-07T17:37:04+02:00 | 271-for_window_tilingfloating: Fix flaky test (#6509)
+45bfae0f | author 2025-10-07T17:36:09+02:00 | commit 2025-10-07T17:36:09+02:00 | assignments: Avoid crash when using for_window reload (#6508)
+0d47ec22 | author 2025-10-07T17:34:57+02:00 | commit 2025-10-07T17:34:57+02:00 | randr: Avoid use-after-free in RandR <= 1.4 (#6506)
+389cf064 | author 2025-10-07T17:33:07+02:00 | commit 2025-10-07T17:33:07+02:00 | randr: Fix memleak (#6505)
+b3329fbb | author 2025-10-07T17:32:15+02:00 | commit 2025-10-07T17:32:15+02:00 | tiling_drag: Fix crash when performing tree_move (#6503)
+e8e063cf | author 2025-10-06T08:09:17+02:00 | commit 2025-10-06T08:09:17+02:00 | Fix AdressSanitizer failures in tests (#6502)
+ab6a75a6 | author 2025-10-03T15:12:50+03:00 | commit 2025-10-03T14:12:50+02:00 | fix libi3: in dpi retrieval function wrong variable used (#6466)
+d1daf169 | author 2025-08-29T18:30:55+02:00 | commit 2025-08-29T18:30:55+02:00 | GitHub Actions: stop pushing to Balto (they’re shutting down) (#6491)
+9fc24064 | author 2025-07-09T02:56:55-04:00 | commit 2025-07-09T06:56:55+00:00 | Fix paragraph separators cutting off titles (#6337)
+cfa4cf16 | author 2025-04-22T00:26:17+03:00 | commit 2025-04-21T23:26:17+02:00 | Set `_NET_FRAME_EXTENTS` according to the actual decoration size (#5944)
+44b67d11 | author 2025-03-21T14:48:29+02:00 | commit 2025-03-21T12:48:29+00:00 | Fix typos via codespell (#6415)
+853b0d91 | author 2024-12-30T08:29:29+01:00 | commit 2024-12-30T08:29:29+01:00 | i3bar: fix clang compilation error by using const size_t (#6349)
+9dc52300 | author 2024-12-29T19:50:09+01:00 | commit 2024-12-29T19:50:09+01:00 | Update meson setup command to remove warning (#6338)
+2746e031 | author 2024-11-06T19:17:37+01:00 | commit 2024-11-06T19:22:15+01:00 | i3bar: work around weird clang compiler behavior
+e107254f | author 2024-11-06T18:47:56+01:00 | commit 2024-11-06T19:22:15+01:00 | GitHub Actions: update actions/upload-artifact to v4
+2f9ffa31 | author 2024-11-06T18:34:21+01:00 | commit 2024-11-06T18:34:21+01:00 | debian: update changelog
+d64e5df5 | author 2024-11-06T18:27:13+01:00 | commit 2024-11-06T18:27:13+01:00 | Merge branch 'release-4.24'
+454fb633 | author 2024-11-06T18:27:13+01:00 | commit 2024-11-06T18:27:13+01:00 | Restore non-git version suffix
+4a42eb08 | author 2024-11-06T18:26:52+01:00 | commit 2024-11-06T18:26:52+01:00 | release i3 4.24
+4661e74b | author 2024-08-05T18:23:55+02:00 | commit 2024-08-05T18:23:55+02:00 | Fix: remove "dynamic" TWM (#6193)
+d05eed3c | author 2024-07-12T09:17:25+02:00 | commit 2024-07-12T09:17:25+02:00 | Consider fullscreen windows maximized (#6153)
+45d8f98f | author 2024-07-10T08:40:50+02:00 | commit 2024-07-10T08:40:50+02:00 |  complete-run.pl: Un-set I3SOCK (#6139)
+05feaecf | author 2024-07-09T20:03:57+02:00 | commit 2024-07-09T18:03:57+00:00 | Remove v3 to v4 automatic migration logic (#6144)
+5413c15e | author 2024-07-09T17:41:11+02:00 | commit 2024-07-09T17:41:11+02:00 | Fix crash when reloading config with invalid criteria (#6142)
+be840af4 | author 2024-07-04T21:44:41+02:00 | commit 2024-07-04T21:44:41+02:00 | tiling_drag: Allow swapping containers (#6084)
+42159989 | author 2024-06-20T07:05:50+02:00 | commit 2024-06-20T07:05:50+02:00 | GH action: Upload built htmls (#6070)
+1ee963ed | author 2024-06-03T17:00:47+02:00 | commit 2024-06-03T17:00:47+02:00 | Fix crash with focus output and scratchpad (#6079)
+11c0a956 | author 2024-06-01T06:57:12-03:00 | commit 2024-06-01T09:57:12+00:00 | docs/ipc: Add more elaborate description to workspace events (#6089)
+822477cb | author 2024-05-21T17:19:11+02:00 | commit 2024-05-21T17:19:11+02:00 | Add `popup_during_fullscreen all` option (#6068)
+cd657349 | author 2024-05-21T17:16:23+02:00 | commit 2024-05-21T17:16:23+02:00 | docs/ipc: Fix enumerated list (#6069)
+1993b7e3 | author 2024-05-20T21:10:21+02:00 | commit 2024-05-20T21:26:27+02:00 | Add `popup_during_fullscreen all` option
+3b1747a1 | author 2024-05-20T21:11:07+02:00 | commit 2024-05-20T21:13:41+02:00 | Add tests for popup_during_fullscreen
+9a69c1ee | author 2024-05-20T14:13:26+03:00 | commit 2024-05-20T13:13:26+02:00 | Fix size_t format specifiers on 32 bit systems (#6065)
+82a1c101 | author 2024-05-20T09:17:16+02:00 | commit 2024-05-20T09:17:16+02:00 | i3bar: Fix clicks with horizontal padding (#6064)
+093e3cf1 | author 2024-05-19T11:15:54+02:00 | commit 2024-05-20T09:15:57+02:00 | docs/ipc: Update information on IPC socket
+00aaa84a | author 2024-05-19T11:15:21+02:00 | commit 2024-05-20T09:15:57+02:00 | ipc_connect: Delete outdated path
+caf5b32d | author 2024-05-17T19:49:54+00:00 | commit 2024-05-17T21:49:54+02:00 | Reap zombie children on i3 start (#5909)
+854696cf | author 2024-05-17T21:41:45+02:00 | commit 2024-05-17T21:41:45+02:00 | Remove pledge() support for OpenBSD (#6048)
+c06ac08a | author 2024-05-17T21:38:15+02:00 | commit 2024-05-17T21:38:15+02:00 | docs: Fix "Focus the next output" example (#6054)
+1597ec27 | author 2024-05-16T10:50:06+03:00 | commit 2024-05-16T07:50:06+00:00 | add WINDOW_TYPE_NOTIFICATION to floating list (#6017)
+60949443 | author 2024-05-05T10:47:17+02:00 | commit 2024-05-05T10:47:17+02:00 | testsuite docs: Update instructions (#6034)
+d54a10b2 | author 2024-04-30T13:41:45+02:00 | commit 2024-04-30T13:41:45+02:00 | i3bar-workspace-protocol: Make examples (more) POSIX compliant (#6029)
+e020701d | author 2024-04-30T13:39:54+02:00 | commit 2024-04-30T13:39:54+02:00 | errorlog: Check errorfile exists (#6028)
+5834b7e8 | author 2024-04-19T13:12:11-04:00 | commit 2024-04-19T19:12:11+02:00 | Use I3SOCK environment variable for path in AnyEvent::I3 (#5987)
+91ce3bdb | author 2024-04-19T08:45:34+02:00 | commit 2024-04-19T08:45:34+02:00 | AnyEvent::I3: rip out taint mode compatibility (#5999)
+ffbbbf34 | author 2024-04-16T14:38:23+03:00 | commit 2024-04-16T11:38:23+00:00 | Add a newline at the end of the version option output. (#5980)
+051d3537 | author 2024-04-09T17:43:02+02:00 | commit 2024-04-09T17:43:02+02:00 | AnyEvent-I3: bump to 0.19 (#5990)
+d91597b1 | author 2024-04-09T02:28:40-04:00 | commit 2024-04-09T08:28:40+02:00 | Check if subscribe event type is supported in AnyEvent::I3 (#5988)
+47cab33a | author 2024-03-20T13:58:56+01:00 | commit 2024-03-20T12:58:56+00:00 | Fix missing SIGUSR2 posix signal handling (#5960)
+910e5858 | author 2024-02-12T08:40:39+01:00 | commit 2024-02-12T08:40:39+01:00 | Support multiple _NET_WM_STATE changes in one ClientMessage (#5910)
+6a530de2 | author 2024-02-06T14:28:20-05:00 | commit 2024-02-06T20:28:20+01:00 | Create new workspaces to the right of existing ones with the same number
+06391671 | author 2024-02-06T14:07:21-05:00 | commit 2024-02-06T20:07:21+01:00 | Don't skip identically numbered workspaces when moving to next/prev (#4578)
+60cc6ce1 | author 2024-02-05T08:27:31+01:00 | commit 2024-02-05T08:27:31+01:00 | Use new GitHub issue templates (#5900)
+b9a796b2 | author 2024-02-04T17:50:36+03:00 | commit 2024-02-04T15:50:36+01:00 | doc: update meson build instruction (#5899)
+f8befe37 | author 2024-01-31T08:14:32+01:00 | commit 2024-01-31T08:14:32+01:00 | Avoid creating redundant containers when switching between tabbed/stacked and split layouts (#5469)
+230147c8 | author 2024-01-30T08:53:32+01:00 | commit 2024-01-30T08:53:32+01:00 | smart_borders: Deprecate option (#5889)
+c3173af2 | author 2024-01-28T13:00:16+01:00 | commit 2024-01-28T13:00:16+01:00 | Merge pull request #5787 from elebow/userguide-default_border-title-layout-note
+ca510e5e | author 2024-01-28T11:30:28+01:00 | commit 2024-01-28T11:30:28+01:00 | Shrinking on a per-block basis (#5818)
+f1696245 | author 2024-01-27T11:37:05+01:00 | commit 2024-01-27T11:37:05+01:00 | clang-format: enable InsertBraces (#5882)
+5fdfb145 | author 2024-01-26T08:51:28+01:00 | commit 2024-01-26T08:51:28+01:00 | con_is_maximized: Fix case where parent is workspace (#5880)
+a56670bc | author 2024-01-23T23:49:33-06:00 | commit 2024-01-24T14:29:01+01:00 | split up compound test assertions
+b660d6a9 | author 2024-01-22T13:34:40-06:00 | commit 2024-01-22T20:34:40+01:00 | Add support for _NET_WM_STATE_MAXIMIZED_{HORZ, VERT} (#5840)
+9aba4311 | author 2023-11-21T22:04:05-05:00 | commit 2023-12-13T12:45:14+02:00 | Make raphamorim/rio one of i3's sensible terminals.
+96d37627 | author 2023-11-26T02:32:25-05:00 | commit 2023-11-26T02:38:02-05:00 | docs: Add note to `default_border` about title bar in stacking/tabbed
+69f68dcd | author 2023-11-05T11:08:44+01:00 | commit 2023-11-05T11:08:44+01:00 | focus workspace: consider workspace_auto_back_and_forth (#5754)
+a36618f9 | author 2023-11-05T11:08:10+01:00 | commit 2023-11-05T11:08:10+01:00 | Clean up old release notes (#5753)
+b42dc210 | author 2023-11-05T11:04:04+01:00 | commit 2023-11-05T11:04:04+01:00 | bindings: Do not grab pointer when executing bindings (#5755)
+f1f22829 | author 2023-10-29T18:51:27+01:00 | commit 2023-11-04T12:18:03+01:00 | docs: fix typo in i3bar-workspace-protocol
+1da50c4a | author 2023-10-29T15:42:25+01:00 | commit 2023-10-29T15:42:25+01:00 | debian: update changelog
+06b3137b | author 2023-10-29T09:58:05+01:00 | commit 2023-10-29T09:58:05+01:00 | Merge branch 'release-4.23'
+ee12c2d1 | author 2023-10-29T09:58:05+01:00 | commit 2023-10-29T09:58:05+01:00 | Restore non-git version suffix
+f844de8e | author 2023-10-29T09:57:51+01:00 | commit 2023-10-29T09:57:51+01:00 | release i3 4.23
+26608b74 | author 2023-09-23T18:06:54+03:00 | commit 2023-09-23T17:06:54+02:00 | Fix failing testcase when the font exists (#5679)
+5489db6b | author 2023-09-19T22:02:31+02:00 | commit 2023-09-21T18:55:01+02:00 | motif hints: respect maximum border style in append_layout
+f4959d5d | author 2023-09-19T22:15:04+02:00 | commit 2023-09-21T18:55:01+02:00 | Update to clang-format-15
+bffa4a54 | author 2023-09-13T08:42:52+02:00 | commit 2023-09-13T08:42:52+02:00 | userguide: Add an example for negative lookeaheads (#5665)
+908c8654 | author 2023-09-06T10:56:25+02:00 | commit 2023-09-06T17:24:53+02:00 | remanage_window: Refactor to make clearer when a swallowing happens
+82b98212 | author 2023-09-05T21:59:53+02:00 | commit 2023-09-06T17:24:53+02:00 | Remanage window after urgency flag change
+c1c405f4 | author 2023-09-05T17:18:38+02:00 | commit 2023-09-05T17:18:38+02:00 | Update to actions/checkout@v4 (#5653)
+c6befec0 | author 2023-08-31T14:01:56-04:00 | commit 2023-09-04T16:09:05+02:00 | Fix dead links for Modern Perl book
+c6f62f46 | author 2023-09-03T19:32:42+02:00 | commit 2023-09-03T19:32:42+02:00 | Fix crashes when using machine criterion (#5650)
+d6e2a38b | author 2023-07-22T10:24:13+02:00 | commit 2023-07-22T10:24:13+02:00 | Share graphics context globally (#4376)
+6fe98f78 | author 2023-06-18T11:29:52-04:00 | commit 2023-07-21T13:52:44+02:00 | Remove focus workaround
+99478904 | author 2023-07-15T10:48:11+02:00 | commit 2023-07-15T21:27:11+02:00 | Fix gcc false-positive warning
+cf2ea348 | author 2023-07-15T00:08:34+02:00 | commit 2023-07-15T21:27:11+02:00 | debugging docs: Add note about ptrace
+e6b41172 | author 2023-06-30T08:57:19+02:00 | commit 2023-06-30T08:57:19+02:00 | Regrab buttons on mode change (#5554)
+866e3dd9 | author 2023-06-26T14:43:33+02:00 | commit 2023-06-26T14:43:33+02:00 | Improve documentation regarding tiling drag (#5541)
+3ae5f31d | author 2023-06-15T09:38:35+03:00 | commit 2023-06-15T08:38:35+02:00 | Remove the double forking in start_application (#5510)
+a9587012 | author 2023-05-29T14:08:46+02:00 | commit 2023-05-29T14:08:46+02:00 | fix workspace not being focused on title bar scroll (#5518)
+fde43a07 | author 2023-05-05T14:15:47+02:00 | commit 2023-05-05T14:15:47+02:00 | Merge pull request #5378 from slyshot/next
+a715c03d | author 2023-01-16T13:18:10-05:00 | commit 2023-04-27T20:20:41-04:00 | Fix top border resizing registered on tiled windows
+fae2b637 | author 2023-04-22T18:59:03+02:00 | commit 2023-04-22T18:59:03+02:00 | i3-input: Avoid compiler warning (#5480)
+d06f97c4 | author 2023-04-11T20:11:30+02:00 | commit 2023-04-11T20:11:30+02:00 | GH Actions: Check for gcc before deploying (#5483)
+13474ff7 | author 2023-04-10T18:36:02+02:00 | commit 2023-04-10T18:36:02+02:00 | man page: Update outdated information (#5478)
+74785f47 | author 2023-04-02T18:55:21+02:00 | commit 2023-04-02T18:55:21+02:00 | Allow switching workspaces when in global fullscreen mode (#5398)
+d7583fbc | author 2023-04-02T16:28:06+02:00 | commit 2023-04-02T16:28:06+02:00 | Update some of the hacking docs (#5464)
+fbb6bf66 | author 2023-04-02T16:27:16+02:00 | commit 2023-04-02T16:27:16+02:00 | hacking-howto: Update build instructions for meson (#5463)
+892ae730 | author 2023-04-02T16:24:15+02:00 | commit 2023-04-02T16:24:15+02:00 | Update ubuntu & clang-format in builds (#5467)
+ecb9b895 | author 2023-04-02T15:39:13+02:00 | commit 2023-04-02T15:39:13+02:00 | docker: fix missing address sanitizer dependency (#5466)
+a5da4d54 | author 2023-01-23T19:50:28+01:00 | commit 2023-01-23T19:50:28+01:00 | GitHub Actions: revert changes and use `if` on each step (#5393)
+3702960a | author 2023-01-23T18:57:08+01:00 | commit 2023-01-23T18:57:08+01:00 | Actions: Fix BASENAME env vars (#5392)
+6911c116 | author 2023-01-23T17:39:55+01:00 | commit 2023-01-23T17:39:55+01:00 | GitHub Actions: push artifacts only on next branch (#5388)
+bfbe73f6 | author 2023-01-23T13:20:31+01:00 | commit 2023-01-23T13:20:31+01:00 | Merge pull request #5390 from nikitabobko/bobko/userguide
+0f644202 | author 2023-01-23T11:46:19+01:00 | commit 2023-01-23T11:49:37+01:00 | Fix "default binding" mistake in userguide
+26990d90 | author 2023-01-22T19:05:01+01:00 | commit 2023-01-22T19:05:01+01:00 | Merge pull request #4311 from i3/i3bar-ws-protocol
+ba1f40f4 | author 2023-01-22T18:34:14+01:00 | commit 2023-01-22T18:59:58+01:00 | i3bar: Add protocol for workspace buttons
+c52f1390 | author 2023-01-22T18:33:23+01:00 | commit 2023-01-22T18:33:23+01:00 | Add focus workspace command
+8d649370 | author 2023-01-19T08:37:46+01:00 | commit 2023-01-19T08:37:46+01:00 | Bump -D_FORTIFY_SOURCE=2 to -D_FORTIFY_SOURCE=3 (#5379)
+9c8746c0 | author 2023-01-07T10:02:45+01:00 | commit 2023-01-07T10:02:45+01:00 | Merge pull request #5355 from orestisfl/5346/do-not-canonicalize-nonprimary
+fa25afed | author 2023-01-06T22:24:08+01:00 | commit 2023-01-06T22:30:56+01:00 | Do not canonicalize "nonprimary" output for i3bar
+46de32ee | author 2023-01-02T12:24:54+01:00 | commit 2023-01-02T12:24:54+01:00 | GitHub Actions: remove i386 autobuild packages (#5345)
+944a2626 | author 2023-01-02T12:10:36+01:00 | commit 2023-01-02T12:10:36+01:00 | GitHub Actions: build Ubuntu packages using Ubuntu focal (#5344)
+aaee2b3e | author 2023-01-02T11:33:22+01:00 | commit 2023-01-02T11:36:37+01:00 | free some heap allocations to satisfy LeakSanitizer
+dfb38509 | author 2023-01-02T11:05:55+01:00 | commit 2023-01-02T11:36:37+01:00 | fix reload binding memory issue: copy current_binding_mode
+90d7b976 | author 2023-01-02T10:51:37+01:00 | commit 2023-01-02T11:36:37+01:00 | meson: specify check: false on run_command
+16f83396 | author 2023-01-02T10:46:25+01:00 | commit 2023-01-02T11:36:37+01:00 | GitHub Actions: switch to meson setup subcommand
+8fe28d1a | author 2023-01-02T10:45:35+01:00 | commit 2023-01-02T11:36:37+01:00 | fix -Wmaybe-unused and -Wstringop-truncation warnings
+d06e87eb | author 2023-01-02T10:15:43+01:00 | commit 2023-01-02T11:36:37+01:00 | GitHub Actions: build with -D_FORTIFY_SOURCE=2
+3e184daf | author 2023-01-02T10:07:00+01:00 | commit 2023-01-02T11:36:37+01:00 | release.sh: update after 4.22 release
+7d3a3ae0 | author 2023-01-02T09:49:20+01:00 | commit 2023-01-02T09:49:20+01:00 | clean up old release notes
+6984dff0 | author 2023-01-02T09:46:32+01:00 | commit 2023-01-02T09:46:32+01:00 | debian: update changelog
+47b2caa1 | author 2023-01-02T09:39:12+01:00 | commit 2023-01-02T09:39:12+01:00 | Merge branch 'release-4.22'
+57f984ae | author 2023-01-02T09:39:12+01:00 | commit 2023-01-02T09:39:12+01:00 | Restore non-git version suffix
+b85da284 | author 2023-01-02T09:39:00+01:00 | commit 2023-01-02T09:39:00+01:00 | release i3 4.22
+ab6f1fd1 | author 2022-12-21T08:11:51+01:00 | commit 2022-12-21T08:11:51+01:00 | fix focus <direction> with negative gaps (#5333)
+ed690c7b | author 2022-12-14T14:24:05+01:00 | commit 2022-12-14T14:24:05+01:00 | Merge pull request #5324 from orestisfl/5323/mode-in-binding-event
+d5c8319b | author 2022-12-14T13:19:00+01:00 | commit 2022-12-14T13:23:12+01:00 | Add "mode" field in binding event
+1786b13f | author 2022-12-06T17:23:10+01:00 | commit 2022-12-06T17:23:10+01:00 | i3-dmenu-desktop: Allow more than one --entry-type (#5294)
+fd95a471 | author 2022-12-06T11:06:18+01:00 | commit 2022-12-06T11:06:18+01:00 | Update to clang-format-12 (as 10 is no longer installable) (#5317)
+30131ed6 | author 2022-11-19T18:11:26+01:00 | commit 2022-11-19T18:11:26+01:00 | Support nonprimary output keyword (#5273)
+a1e4b449 | author 2022-11-13T16:22:41+01:00 | commit 2022-11-13T16:22:41+01:00 | command.spec: Put cmd_border stuff together (#5266)
+029cb8af | author 2022-11-13T16:03:58+01:00 | commit 2022-11-13T16:03:58+01:00 | Use mask to determine workspace gaps assignments (#5283)
+60c3fedb | author 2022-11-13T10:48:26+01:00 | commit 2022-11-13T10:48:26+01:00 | window_update_motif_hints: Do not assert that the property will always be there (#5281)
+96614a2f | author 2022-11-12T17:32:30+01:00 | commit 2022-11-12T17:32:30+01:00 | apply updated workspace gap assignments after reload (#5279)
+1ba0eaca | author 2022-11-12T16:44:08+01:00 | commit 2022-11-12T16:44:08+01:00 | Make floating_from and tiling_from criterion work in commands, too (#5278)
+2ac6180b | author 2022-11-12T15:48:07+01:00 | commit 2022-11-12T15:48:07+01:00 | gaps: position graphical resize bar in the middle between windows (#5277)
+170a322c | author 2022-11-12T14:58:13+01:00 | commit 2022-11-12T14:58:13+01:00 | fix: prevent gaps inside floating split containers (#5276)
+d1301262 | author 2022-11-12T14:08:13+01:00 | commit 2022-11-12T14:08:13+01:00 | gaps: fix inner gaps for stacked/tabbed containers in splith/splitv (#5275)
+2b236955 | author 2022-11-12T12:43:55+01:00 | commit 2022-11-12T12:43:55+01:00 | use con_border_style() to fix titles in stacked/tabbed containers (#5274)
+be27a2f5 | author 2022-11-08T17:14:22+01:00 | commit 2022-11-08T17:14:22+01:00 | userguide: gaps: mention minimum version (#5265)
+804bca3a | author 2022-11-07T19:02:57+01:00 | commit 2022-11-07T19:02:57+01:00 | gaps: make workspace gap assignments order-independent (#5259)
+14795c30 | author 2022-11-07T19:01:58+01:00 | commit 2022-11-07T19:01:58+01:00 | fix title bar rendering with hide_edge_borders smart (#5260)
+e6a28b94 | author 2022-11-06T21:22:21+01:00 | commit 2022-11-06T21:22:21+01:00 | gaps: change workspace rendering to fix sizes with large outer gaps (#5252)
+69e13d78 | author 2022-11-06T19:42:30+01:00 | commit 2022-11-06T19:42:30+01:00 | Revert "gaps: use logical_px() to work correctly on hi-dpi monitors" (#5251)
+2a91514a | author 2022-11-06T18:04:13+01:00 | commit 2022-11-06T18:18:23+01:00 | t/548-motif-hints: add missing $x->flush after $x->change_property
+9dcf37b4 | author 2022-09-22T15:16:08+02:00 | commit 2022-11-06T18:18:23+01:00 | Fix motif behavior according to spec
+9e3a9e82 | author 2022-11-06T12:43:37+01:00 | commit 2022-11-06T12:43:37+01:00 | Allow text drawing to use the alpha channel. (#5246)
+c8fd8eff | author 2022-11-05T18:32:46+01:00 | commit 2022-11-06T12:43:01+01:00 | userguide: document smart_borders
+6fe625f4 | author 2022-11-05T18:30:50+01:00 | commit 2022-11-06T12:43:01+01:00 | userguide: document hide_edge_borders smart_no_gaps
+d26ddcbf | author 2022-11-03T23:11:32+01:00 | commit 2022-11-05T15:58:15+01:00 | draw leaf window decorations on ->frame instead of ->parent->frame
+6e6af01b | author 2022-11-03T23:02:19+01:00 | commit 2022-11-05T15:58:15+01:00 | draw_util: refactor surface_initialized macro into function
+a59423df | author 2022-11-05T15:56:36+01:00 | commit 2022-11-05T15:56:36+01:00 | check-spelling: add another false positive (#5247)
+2bfa06b7 | author 2022-11-01T18:26:57+01:00 | commit 2022-11-01T18:26:57+01:00 | meson.build: include new gaps1920.png file in dist tarball (#5242)
+9c9b110e | author 2022-10-31T22:35:09+01:00 | commit 2022-11-01T17:55:46+01:00 | config.spec: add missing smart_gaps inverse_outer comment
+588cc4c7 | author 2022-10-31T22:33:19+01:00 | commit 2022-11-01T17:55:46+01:00 | refactor cmd_gaps to get rid of all #define
+4d0323fa | author 2022-10-31T22:12:23+01:00 | commit 2022-11-01T17:55:46+01:00 | t/319-gaps.t: also test the gaps command
+3f400b8a | author 2022-10-31T19:12:12+01:00 | commit 2022-11-01T17:55:46+01:00 | move gaps-specific logic out of con.c and render.c into gaps.c
+a5791b2e | author 2022-10-31T19:04:14+01:00 | commit 2022-11-01T17:55:46+01:00 | gaps: allow optional px suffix
+b2c696f6 | author 2022-10-31T18:47:04+01:00 | commit 2022-11-01T17:55:46+01:00 | add basic gaps test
+b82b3e85 | author 2022-10-30T18:06:58+01:00 | commit 2022-11-01T17:55:46+01:00 | userguide: document gaps config directive and gaps command
+6b658f88 | author 2022-10-30T17:50:00+01:00 | commit 2022-11-01T17:55:46+01:00 | gaps: use logical_px() to work correctly on hi-dpi monitors
+5b0f848a | author 2022-10-30T17:37:47+01:00 | commit 2022-11-01T17:55:46+01:00 | Fix config.spec comment
+9ac02723 | author 2022-10-30T16:10:12+01:00 | commit 2022-11-01T17:55:46+01:00 | refactor render_con() global parameter into should_inset_con()
+2fbb36b9 | author 2022-10-30T12:49:50+01:00 | commit 2022-11-01T17:55:46+01:00 | remove dead code: window_rect is overwritten a few lines below
+b825dc12 | author 2022-10-30T16:19:04+01:00 | commit 2022-11-01T17:55:46+01:00 | Merge gaps support as-is
+0b89d4b2 | author 2022-10-30T22:04:05+01:00 | commit 2022-10-30T22:22:08+01:00 | implement bar { padding } config directive
+327bca26 | author 2022-10-30T20:28:20+01:00 | commit 2022-10-30T22:22:08+01:00 | add test for bar { height }
+c45342e7 | author 2022-10-30T20:12:02+01:00 | commit 2022-10-30T22:22:08+01:00 | Merge support for the bar { height } option as-is from i3-gaps
+62eb0033 | author 2022-10-30T17:21:29+01:00 | commit 2022-10-30T22:22:08+01:00 | docs/userguide: fix asciidoc block syntax (for asciidoctor)
+a68eb3a7 | author 2022-10-30T19:18:31+01:00 | commit 2022-10-30T22:22:08+01:00 | delete old release notes
+080c73d1 | author 2022-10-29T08:20:09+02:00 | commit 2022-10-29T08:20:09+02:00 | i3-dmenu-desktop: ignore SIGPIPE when writing to dmenu (#5228)
+1f53ae46 | author 2022-10-24T21:33:43+02:00 | commit 2022-10-24T21:33:43+02:00 | debian: update changelog
+23bc3044 | author 2022-10-24T21:23:07+02:00 | commit 2022-10-24T21:23:07+02:00 | Update debian/changelog
+c6bfd052 | author 2022-10-24T21:23:07+02:00 | commit 2022-10-24T21:23:07+02:00 | Merge branch 'stable' into next
+85252a3b | author 2022-10-24T21:23:06+02:00 | commit 2022-10-24T21:23:06+02:00 | Merge branch 'release-4.21.1'
+9ffcc511 | author 2022-10-24T21:23:06+02:00 | commit 2022-10-24T21:23:06+02:00 | Restore non-git version suffix
+39afa033 | author 2022-10-24T21:22:50+02:00 | commit 2022-10-24T21:22:50+02:00 | release i3 4.21.1
+3b9d70af | author 2022-10-18T22:10:03+02:00 | commit 2022-10-24T21:13:03+02:00 | tiling drag: only start when there are drop targets (#5213)
+c55b52a7 | author 2022-10-16T22:12:45+02:00 | commit 2022-10-24T21:13:00+02:00 | tiling drag: ignore scratchpad windows when locating drop targets (#5211)
+131b0c5b | author 2022-10-16T17:42:17+02:00 | commit 2022-10-24T21:12:58+02:00 | make tiling drag configurable
+aa876585 | author 2022-10-16T17:21:01+02:00 | commit 2022-10-24T21:12:56+02:00 | tiling drag: left-click needs threshold, mod-click doesn’t
+f1754e12 | author 2022-10-16T17:19:54+02:00 | commit 2022-10-24T21:12:53+02:00 | increase drag threshold, run it through logical_px()
+e12d2f6a | author 2022-10-16T16:53:15+02:00 | commit 2022-10-24T21:12:51+02:00 | tiling drag: fix cursor (wrong argument passed) (#5207)
+b88ca36a | author 2022-10-16T15:21:22+02:00 | commit 2022-10-24T21:12:48+02:00 | tiling drag: allow click immediately, to focus on decoration click (#5206)
+7abd58ab | author 2022-10-12T03:09:26+11:00 | commit 2022-10-24T21:12:43+02:00 | Escape ~ to prevent interpretation as subscript. (#5168)
+d62183a2 | author 2022-10-10T12:52:55-04:00 | commit 2022-10-24T21:12:38+02:00 | Fix segfault during config validation (#5167) (#5173)
+9d6a8735 | author 2022-10-10T08:22:55-04:00 | commit 2022-10-24T21:12:30+02:00 | Raise floating windows when their border is clicked (#5196)
+decc37eb | author 2022-09-28T18:29:26+02:00 | commit 2022-10-24T21:12:27+02:00 | Fix i3-dmenu-desktop quoting (#5162)
+3f58d51e | author 2022-09-24T20:33:03+02:00 | commit 2022-10-24T21:12:25+02:00 | Fix motif logic for new floats
+304e815e | author 2022-09-24T11:15:12+02:00 | commit 2022-10-24T21:12:23+02:00 | Motif hints: Respect maximum border style configuration set by user
+0af2bac9 | author 2022-09-24T10:47:02+02:00 | commit 2022-10-24T21:12:20+02:00 | Order border_style_t enum according to amount of decoration
+5e4ed2fc | author 2020-01-12T14:52:00-06:00 | commit 2022-10-24T21:12:00+02:00 | Adds sticky field to get_tree reply in ipc doc
+de3fc071 | author 2022-10-24T21:01:23+02:00 | commit 2022-10-24T21:01:23+02:00 | Update actions/checkout to v3 (#5226)
+b18b80ca | author 2022-10-24T19:57:07+02:00 | commit 2022-10-24T19:57:07+02:00 | i3-dmenu-desktop test: Do not autostart i3 (#5224)
+5e759ed4 | author 2022-10-18T22:10:03+02:00 | commit 2022-10-18T22:10:03+02:00 | tiling drag: only start when there are drop targets (#5213)
+941229ee | author 2022-10-16T22:12:45+02:00 | commit 2022-10-16T22:12:45+02:00 | tiling drag: ignore scratchpad windows when locating drop targets (#5211)
+55d400b1 | author 2022-10-16T17:42:17+02:00 | commit 2022-10-16T18:21:08+02:00 | make tiling drag configurable
+2ba393f0 | author 2022-10-16T17:21:01+02:00 | commit 2022-10-16T18:21:08+02:00 | tiling drag: left-click needs threshold, mod-click doesn’t
+6479cb7d | author 2022-10-16T17:19:54+02:00 | commit 2022-10-16T18:21:08+02:00 | increase drag threshold, run it through logical_px()
+81287743 | author 2022-10-16T16:53:15+02:00 | commit 2022-10-16T16:53:15+02:00 | tiling drag: fix cursor (wrong argument passed) (#5207)
+a6c86fd7 | author 2022-10-16T15:21:22+02:00 | commit 2022-10-16T15:21:22+02:00 | tiling drag: allow click immediately, to focus on decoration click (#5206)
+4f3d4c26 | author 2022-10-12T03:09:26+11:00 | commit 2022-10-11T18:09:26+02:00 | Escape ~ to prevent interpretation as subscript. (#5168)
+c5dc0d8c | author 2022-10-10T12:52:55-04:00 | commit 2022-10-10T18:52:55+02:00 | Fix segfault during config validation (#5167) (#5173)
+06e31ece | author 2022-10-10T08:22:55-04:00 | commit 2022-10-10T14:22:55+02:00 | Raise floating windows when their border is clicked (#5196)
+812ec43d | author 2022-09-28T18:29:26+02:00 | commit 2022-09-28T18:29:26+02:00 | Fix i3-dmenu-desktop quoting (#5162)
+8ec41334 | author 2022-09-24T20:33:03+02:00 | commit 2022-09-24T20:46:47+02:00 | Fix motif logic for new floats
+f6097d4a | author 2022-09-24T11:15:12+02:00 | commit 2022-09-24T20:46:47+02:00 | Motif hints: Respect maximum border style configuration set by user
+eddced6b | author 2022-09-24T10:47:02+02:00 | commit 2022-09-24T20:46:47+02:00 | Order border_style_t enum according to amount of decoration
+8e9b2941 | author 2022-09-22T15:37:03+02:00 | commit 2022-09-22T15:37:03+02:00 | Merge pull request #5151 from orestisfl/release-notes
+016d0b5f | author 2022-09-22T15:28:53+02:00 | commit 2022-09-22T15:28:53+02:00 | Clean up 4.21 release notes
+4ab34d50 | author 2022-09-21T22:19:57+02:00 | commit 2022-09-21T22:19:57+02:00 | GitHub Actions: skip build + test steps in meson dist (#5148)
+28671a62 | author 2022-09-21T21:42:40+02:00 | commit 2022-09-21T21:58:41+02:00 | release.sh: re-add warning about debian/changelog changes
+3e434ba0 | author 2022-09-21T21:41:26+02:00 | commit 2022-09-21T21:58:41+02:00 | release.sh: latest released version numbers
+6ae232a3 | author 2022-09-21T21:40:54+02:00 | commit 2022-09-21T21:58:41+02:00 | release.sh: fix Debian source repository configuration
+5caf4932 | author 2022-09-21T21:40:39+02:00 | commit 2022-09-21T21:58:41+02:00 | release.sh: fix regexp for updating version in index.html
+12cdf435 | author 2022-09-21T21:40:30+02:00 | commit 2022-09-21T21:58:41+02:00 | release.sh: update website branch name
+d7b9a45f | author 2022-09-21T21:40:14+02:00 | commit 2022-09-21T21:58:41+02:00 | release.sh: remove dput instruction
+09670218 | author 2020-01-12T14:52:00-06:00 | commit 2022-09-21T19:27:32+02:00 | Adds sticky field to get_tree reply in ipc doc
+f0856c28 | author 2022-09-21T18:38:54+02:00 | commit 2022-09-21T18:38:54+02:00 | debian: update changelog
+ac95dffd | author 2022-09-21T18:26:55+02:00 | commit 2022-09-21T18:26:55+02:00 | Update debian/changelog
+c0ef3cae | author 2022-09-21T18:26:55+02:00 | commit 2022-09-21T18:26:55+02:00 | Merge branch 'next' into stable
+2bdcae81 | author 2022-09-21T18:26:55+02:00 | commit 2022-09-21T18:26:55+02:00 | Merge branch 'release-4.21'
+d7f4707e | author 2022-09-21T18:26:55+02:00 | commit 2022-09-21T18:26:55+02:00 | Restore non-git version suffix
+5bc4280a | author 2022-09-21T18:26:43+02:00 | commit 2022-09-21T18:26:43+02:00 | release i3 4.21
+8ade46bd | author 2022-09-21T17:47:40+02:00 | commit 2022-09-21T17:47:40+02:00 | unflake t/289-ipc-shutdown-event.t (#5144)
+227c1538 | author 2022-09-20T09:13:34+02:00 | commit 2022-09-20T09:13:34+02:00 | Add some release notes (#5138)
+516d442e | author 2022-09-20T09:13:14+02:00 | commit 2022-09-20T09:13:14+02:00 | tiling_drag: Correctly switch to workspace when dragging across outputs (#5141)
+8252144c | author 2022-09-19T12:12:15-06:00 | commit 2022-09-19T20:12:15+02:00 | motif: restore `BS_NORMAL` correctly (#5135)
+0ac5e248 | author 2022-09-17T13:00:29+02:00 | commit 2022-09-17T13:00:29+02:00 | tiling_drag: con_rect_plus_deco_height: Fix underflow (#5129)
+5ce8e324 | author 2022-09-12T10:03:50+03:00 | commit 2022-09-12T09:03:50+02:00 | Fix crash in parse_file() when parsing nested variables (#5003)
+e48b9aa2 | author 2022-09-11T16:22:01+03:00 | commit 2022-09-11T15:22:01+02:00 | Fix segfault with mode "default" key bindings (#5007)
+f795c2c8 | author 2022-09-10T21:29:04+02:00 | commit 2022-09-10T21:29:04+02:00 | testsuite: catch i3 SIGSEGV by installing SIGCHLD handler (#5123)
+4b5ead02 | author 2022-09-09T10:26:17+02:00 | commit 2022-09-09T10:26:17+02:00 | open_logbuffer: avoid overflow by comparing (long long) (#5113)
+ac368e79 | author 2022-09-09T10:23:55+02:00 | commit 2022-09-09T10:23:55+02:00 | config_parser: prevent trailing whitespace in output (string → word) (#5117)
+6fb58eb8 | author 2022-09-09T10:21:33+02:00 | commit 2022-09-09T10:21:33+02:00 | config: set bar block font to i3-wide font *after* parsing (#5118)
+4db383e4 | author 2022-09-06T23:30:23+05:00 | commit 2022-09-06T20:30:23+02:00 | man/i3-input: fix a typo: chose → choose (#5087)
+e9c63d30 | author 2022-09-06T15:23:56-03:00 | commit 2022-09-06T20:23:56+02:00 | Add wezterm to i3-sensible-terminal (#5107)
+b242bceb | author 2022-09-06T16:42:02+10:00 | commit 2022-09-06T08:42:02+02:00 | i3-sensible-pager: sanitize LESS environment variable (#5111)
+ebcd1d43 | author 2022-07-28T12:03:16+02:00 | commit 2022-07-28T12:03:16+02:00 | Allow dragging tiled windows with the mouse. (#3085)
+807e9723 | author 2022-07-28T07:14:36+02:00 | commit 2022-07-28T09:25:55+02:00 | Fix Wbitwise-instead-of-logical warnings
+103dc7b5 | author 2022-07-28T09:01:46+02:00 | commit 2022-07-28T09:25:55+02:00 | fix travis/check-spelling.pl for recent Lintian changes
+ddc58793 | author 2022-07-01T04:21:14+10:00 | commit 2022-06-30T20:21:14+02:00 | Split container parents should be redrawn when swapping child containers (within parent) (#4765)
+458c1489 | author 2022-06-30T02:21:54-04:00 | commit 2022-06-30T08:21:54+02:00 | cleanup-bintray: remove remaining bintray references (#5038)
+3597cc63 | author 2022-01-06T16:56:23+01:00 | commit 2022-06-28T00:25:06+02:00 | highlight the difference between "workspace N" and "workspace number N" commands
+ce2665ca | author 2022-06-08T23:38:21+03:00 | commit 2022-06-08T22:38:21+02:00 | Fix segfault when bindsym command is empty (#5001)
+6ab64aa5 | author 2022-06-01T04:49:05-03:00 | commit 2022-06-01T09:49:05+02:00 | Fix typos (#4989)
+612a9317 | author 2022-05-31T18:29:36+02:00 | commit 2022-05-31T18:29:36+02:00 | GitHub Actions: declare /usr/src/i3 as safe directory (#4992)
+dba30fc9 | author 2022-03-28T09:18:55+01:00 | commit 2022-03-28T10:18:55+02:00 | clear surface on x_push_node (#4577)

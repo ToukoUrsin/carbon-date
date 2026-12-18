@@ -1,0 +1,4 @@
+a77dfb9 | author 2024-01-16T11:13:31-05:00 | commit 2024-01-16T11:16:34-05:00 | Add GPL information
+77735c3 | author 2012-01-31T15:57:38-06:00 | commit 2012-01-31T15:57:38-06:00 | The source for the DOOM serial / model driver.
+73424b6 | author 2012-01-31T15:32:25-06:00 | commit 2012-01-31T15:32:25-06:00 | Adding the release of the DOOM IPX driver.
+4eb368a | author 2012-01-31T15:27:37-06:00 | commit 2012-01-31T15:27:37-06:00 | The DOOM sources as originally released on December 23, 1997

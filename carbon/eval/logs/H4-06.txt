@@ -1,0 +1,159 @@
+33e0546 | author 2026-12-17T22:35:11+03:00 | commit 2026-12-17T22:35:11+03:00 | Merge pull request #152 from tinyfroggy/fix/release-docs-update
+5a2dc8d | author 2026-12-17T22:32:44+03:00 | commit 2026-12-17T22:32:44+03:00 | fix(release): parse npm 12 array output in postflight npm view
+edad1e7 | author 2026-12-17T22:31:16+03:00 | commit 2026-12-17T22:31:16+03:00 | fix(release): update every published-version reference in docs
+83c5eae | author 2026-12-17T22:27:37+03:00 | commit 2026-12-17T22:27:37+03:00 | Merge pull request #151 from tinyfroggy/chore/release-0.10.0
+067454f | author 2026-12-17T22:24:20+03:00 | commit 2026-12-17T22:24:20+03:00 | fix(build): mark dist/cli.js executable after tsc
+a075646 | author 2026-12-17T22:19:34+03:00 | commit 2026-12-17T22:19:34+03:00 | chore: release 0.10.0
+1b0be7a | author 2026-12-17T06:51:59+03:00 | commit 2026-12-17T06:51:59+03:00 | Merge pull request #150 from tinyfroggy/feat/agent-native-remediation
+1136a92 | author 2026-12-17T01:21:22+03:00 | commit 2026-12-17T01:21:22+03:00 | feat: agent-native remediation and reliability hardening
+226defb | author 2026-12-16T17:49:44+03:00 | commit 2026-12-16T17:49:44+03:00 | Merge pull request #149 from tinyfroggy/chore/release-0.9.0
+6cc2a80 | author 2026-12-16T17:46:49+03:00 | commit 2026-12-16T17:46:49+03:00 | chore: release 0.9.0
+9a7ecd1 | author 2026-12-16T17:45:41+03:00 | commit 2026-12-16T17:45:41+03:00 | Merge pull request #148 from tinyfroggy/feat/0.9-rules-and-adoption
+7c2722e | author 2026-12-16T17:42:00+03:00 | commit 2026-12-16T17:42:00+03:00 | docs: document config keys, opt-in rules, and suppression comment forms
+dc89ed4 | author 2026-12-16T17:40:18+03:00 | commit 2026-12-16T17:40:18+03:00 | fix: honor .gitignore, skip HTML inside JS strings, and harden attribute autofix
+5963ed1 | author 2026-12-16T17:29:08+03:00 | commit 2026-12-16T17:29:08+03:00 | feat: add v4 migration and adoption rules for 0.9
+bac5034 | author 2026-12-14T21:29:05+03:00 | commit 2026-12-14T21:29:05+03:00 | Merge pull request #147 from tinyfroggy/fix/v4-css-conflict-and-rule-errors
+10b42c7 | author 2026-12-14T21:25:51+03:00 | commit 2026-12-14T21:25:51+03:00 | test: run oxlint delegation test with --threads=1 to avoid CI fork ENOMEM
+b340c58 | author 2026-12-14T21:22:16+03:00 | commit 2026-12-14T21:22:16+03:00 | fix: check relative paths for ignored segments and capture stderr in oxlint test
+4bddefa | author 2026-12-14T21:18:13+03:00 | commit 2026-12-14T21:18:13+03:00 | fix: surface delegated CLI stderr and mark test dist as ESM
+c3d0b87 | author 2026-12-14T21:13:02+03:00 | commit 2026-12-14T21:13:02+03:00 | fix: wire v4 designSystem.compile, surface rule errors, and release 0.8.3
+4af1d62 | author 2026-12-14T20:51:57+03:00 | commit 2026-12-14T20:51:57+03:00 | Merge pull request #144 from tinyfroggy/dependabot/npm_and_yarn/vitest-5.1.0
+a7ddc01 | author 2026-12-14T20:51:51+03:00 | commit 2026-12-14T20:51:51+03:00 | Merge pull request #143 from tinyfroggy/dependabot/npm_and_yarn/oxlint-1.91.0
+e4d7b88 | author 2026-12-14T20:51:46+03:00 | commit 2026-12-14T20:51:46+03:00 | Merge pull request #142 from tinyfroggy/dependabot/npm_and_yarn/oxfmt-0.76.0
+8cbd36e | author 2026-12-14T20:51:41+03:00 | commit 2026-12-14T20:51:41+03:00 | Merge pull request #141 from tinyfroggy/dependabot/npm_and_yarn/types/node-26.6.6
+f15b539 | author 2026-12-14T20:51:11+03:00 | commit 2026-12-14T20:51:11+03:00 | Merge pull request #140 from tinyfroggy/dependabot/npm_and_yarn/babel/parser-8.1.0
+91e91b2 | author 2026-12-14T20:51:05+03:00 | commit 2026-12-14T20:51:05+03:00 | Merge pull request #145 from tinyfroggy/dependabot/github_actions/actions/setup-node-7.2.0
+e5552e0 | author 2026-12-12T00:41:32+00:00 | commit 2026-12-12T00:41:32+00:00 | chore: bump actions/setup-node from 7.1.0 to 7.2.0
+2da6e7d | author 2026-11-07T00:43:09+00:00 | commit 2026-11-07T00:43:09+00:00 | chore: bump vitest from 5.0.3 to 5.1.0
+928b89f | author 2026-11-07T00:42:59+00:00 | commit 2026-11-07T00:42:59+00:00 | chore: bump oxlint from 1.87.0 to 1.91.0
+d97454a | author 2026-11-07T00:42:52+00:00 | commit 2026-11-07T00:42:52+00:00 | chore: bump oxfmt from 0.68.0 to 0.76.0
+046fd68 | author 2026-11-07T00:42:51+00:00 | commit 2026-11-07T00:42:51+00:00 | chore: bump @types/node from 26.6.5 to 26.6.6
+11d1e94 | author 2026-11-07T00:42:28+00:00 | commit 2026-11-07T00:42:28+00:00 | chore: bump @babel/parser from 8.0.7 to 8.1.0
+5b5b231 | author 2026-10-14T19:51:27+03:00 | commit 2026-10-14T19:51:27+03:00 | Merge pull request #130 from tinyfroggy/chore/version-0.8.2
+58dbe75 | author 2026-10-14T19:49:17+03:00 | commit 2026-10-14T19:49:17+03:00 | chore: pin action to 0.8.2
+2f0edfa | author 2026-10-14T19:48:41+03:00 | commit 2026-10-14T19:48:41+03:00 | chore: version packages to 0.8.2
+6704791 | author 2026-10-14T19:45:18+03:00 | commit 2026-10-14T19:45:18+03:00 | Merge pull request #129 from tinyfroggy/chore/release-workflow-no-env-gate
+82cf998 | author 2026-10-14T19:44:21+03:00 | commit 2026-10-14T19:44:21+03:00 | chore: drop environment gate from release workflow for zero-touch publishing
+7b72342 | author 2026-10-14T19:42:13+03:00 | commit 2026-10-14T19:42:13+03:00 | Merge pull request #127 from tinyfroggy/dependabot/npm_and_yarn/babel/parser-8.0.7
+d3d2fac | author 2026-10-14T16:29:16+00:00 | commit 2026-10-14T19:40:57+03:00 | chore: bump @babel/parser from 7.29.9 to 8.0.7
+b25f3eb | author 2026-10-14T19:40:35+03:00 | commit 2026-10-14T19:40:35+03:00 | Merge pull request #126 from tinyfroggy/dependabot/npm_and_yarn/types/node-26.6.5
+12722eb | author 2026-10-14T19:40:25+03:00 | commit 2026-10-14T19:40:25+03:00 | Merge pull request #125 from tinyfroggy/dependabot/npm_and_yarn/vitest-5.0.3
+732e789 | author 2026-10-14T19:40:15+03:00 | commit 2026-10-14T19:40:15+03:00 | Merge pull request #124 from tinyfroggy/dependabot/npm_and_yarn/oxlint-1.87.0
+2e8e6c1 | author 2026-10-14T19:39:38+03:00 | commit 2026-10-14T19:39:38+03:00 | Merge pull request #123 from tinyfroggy/dependabot/npm_and_yarn/tsx-4.23.15
+4ac373a | author 2026-10-14T19:39:28+03:00 | commit 2026-10-14T19:39:28+03:00 | Merge pull request #122 from tinyfroggy/dependabot/github_actions/actions/setup-node-7.1.0
+a7c10e4 | author 2026-10-14T19:34:44+03:00 | commit 2026-10-14T19:34:44+03:00 | Merge pull request #128 from tinyfroggy/chore/version-0.8.1
+bfd42b8 | author 2026-10-14T19:33:28+03:00 | commit 2026-10-14T19:33:28+03:00 | chore: version packages to 0.8.1
+44e5fbd | author 2026-10-14T16:29:09+00:00 | commit 2026-10-14T16:29:09+00:00 | chore: bump @types/node from 26.6.1 to 26.6.5
+8853d3b | author 2026-10-14T16:29:06+00:00 | commit 2026-10-14T16:29:06+00:00 | chore: bump vitest from 5.0.1 to 5.0.3
+4e2cd46 | author 2026-10-14T16:29:00+00:00 | commit 2026-10-14T16:29:00+00:00 | chore: bump oxlint from 1.83.0 to 1.87.0
+9612369 | author 2026-10-14T16:28:45+00:00 | commit 2026-10-14T16:28:45+00:00 | chore: bump tsx from 4.23.13 to 4.23.15
+5c317ac | author 2026-10-14T16:28:04+00:00 | commit 2026-10-14T16:28:04+00:00 | chore: bump actions/setup-node from 7.0.0 to 7.1.0
+3bb36f9 | author 2026-10-14T19:26:39+03:00 | commit 2026-10-14T19:26:39+03:00 | Merge pull request #121 from tinyfroggy/chore/reduce-deps-harden-supply-chain
+4318eda | author 2026-10-14T19:25:26+03:00 | commit 2026-10-14T19:25:26+03:00 | chore: cut direct deps 6 to 3 and harden supply chain
+0bde4ce | author 2026-09-23T16:38:33+03:00 | commit 2026-09-23T16:38:33+03:00 | docs: sync markdown docs with current rules and code layout (#120)
+f0641b2 | author 2026-09-23T15:49:31+03:00 | commit 2026-09-23T15:49:31+03:00 | feat: add install-twlinter agent skill (#119)
+eb198c4 | author 2026-09-19T17:25:08+03:00 | commit 2026-09-19T17:25:08+03:00 | chore: version packages to 0.8.0 (#118)
+fa12945 | author 2026-09-19T17:23:21+03:00 | commit 2026-09-19T17:23:21+03:00 | ci: remove automatic dependency and release automation, plus launch hardening (#117)
+9186c5f | author 2026-09-19T16:55:25+03:00 | commit 2026-09-19T16:55:25+03:00 | ci: pass NPM_TOKEN to changesets so publishing uses the npm token (#116)
+cdd83ce | author 2026-09-19T16:51:24+03:00 | commit 2026-09-19T16:51:24+03:00 | chore: version packages (#115)
+aec3c84 | author 2026-09-19T16:46:34+03:00 | commit 2026-09-19T16:46:34+03:00 | chore: use npm for releases (drop committed bun.lock) (#114)
+8cffc04 | author 2026-09-19T16:43:00+03:00 | commit 2026-09-19T16:43:00+03:00 | chore: restore the README demo video (only ignore the video/ folder) (#113)
+7d9a85a | author 2026-09-19T16:40:09+03:00 | commit 2026-09-19T16:40:09+03:00 | chore: stop tracking the demo video and ignore mp4 files (#112)
+7d04fc1 | author 2026-09-19T16:38:18+03:00 | commit 2026-09-19T16:38:18+03:00 | chore: bump vitest from 5.0.0 to 5.0.1 (#109)
+dab00e3 | author 2026-09-19T16:38:10+03:00 | commit 2026-09-19T16:38:10+03:00 | chore: bump oxfmt from 0.67.0 to 0.68.0 (#108)
+af0f145 | author 2026-09-19T16:38:03+03:00 | commit 2026-09-19T16:38:03+03:00 | chore: bump @types/node from 26.5.0 to 26.6.1 (#107)
+6cb145f | author 2026-09-19T16:37:56+03:00 | commit 2026-09-19T16:37:56+03:00 | chore: bump oxlint from 1.82.0 to 1.83.0 (#106)
+c8d85bd | author 2026-09-19T16:36:41+03:00 | commit 2026-09-19T16:36:41+03:00 | feat: unify rules behind a registry with config, doctor CLI, and all-rules plugin (#111)
+ad76e25 | author 2026-09-19T15:20:34+03:00 | commit 2026-09-19T15:20:34+03:00 | Add no-raw-colors rule (#110)
+6a8bf1d | author 2026-09-18T22:17:58+03:00 | commit 2026-09-18T22:17:58+03:00 | Add no-unknown-classes rule (#105)
+e1ec584 | author 2026-09-18T20:59:39+03:00 | commit 2026-09-18T20:59:39+03:00 | Add Tailwind CSS v3 support (#104)
+8d7b628 | author 2026-09-18T18:24:27+03:00 | commit 2026-09-18T18:24:27+03:00 | Publish custom rules as an Oxlint/ESLint plugin (#103)
+db445d2 | author 2026-09-18T18:22:11+03:00 | commit 2026-09-18T18:22:11+03:00 | chore: bump vitest from 4.1.11 to 5.0.0 (#100)
+99b1c80 | author 2026-09-18T18:22:00+03:00 | commit 2026-09-18T18:22:00+03:00 | chore: bump oxfmt from 0.64.0 to 0.67.0 (#102)
+4a07397 | author 2026-09-18T18:21:50+03:00 | commit 2026-09-18T18:21:50+03:00 | chore: bump @types/node from 26.2.0 to 26.5.0 (#101)
+9382a4a | author 2026-09-18T18:21:41+03:00 | commit 2026-09-18T18:21:41+03:00 | chore: bump oxlint from 1.79.0 to 1.82.0 (#99)
+cde3f33 | author 2026-09-18T18:21:32+03:00 | commit 2026-09-18T18:21:32+03:00 | chore: bump vscode-languageserver-textdocument from 1.0.12 to 1.0.14 (#98)
+bbf86ac | author 2026-09-18T18:21:22+03:00 | commit 2026-09-18T18:21:22+03:00 | chore: bump tsx from 4.23.12 to 4.23.13 (#97)
+94a1bf8 | author 2026-08-28T15:20:32+03:00 | commit 2026-08-28T15:20:32+03:00 | Simplify zero-config CLI (#89)
+8eadfff | author 2026-08-28T04:01:44+03:00 | commit 2026-08-28T04:01:44+03:00 | Merge pull request #88 from tinyfroggy/chore/sync-bun-lock
+37ae34d | author 2026-08-28T04:00:51+03:00 | commit 2026-08-28T04:00:51+03:00 | Sync 8 dependency updates
+c908bd3 | author 2026-08-28T03:58:16+03:00 | commit 2026-08-28T03:58:16+03:00 | Merge pull request #63 from tinyfroggy/dependabot/npm_and_yarn/typescript-7.0.2
+81647ea | author 2026-08-28T03:58:11+03:00 | commit 2026-08-28T03:58:11+03:00 | Merge pull request #66 from tinyfroggy/dependabot/github_actions/actions/setup-node-7
+1752c0a | author 2026-08-28T03:58:06+03:00 | commit 2026-08-28T03:58:06+03:00 | Merge pull request #67 from tinyfroggy/dependabot/npm_and_yarn/tailwindcss/language-service-0.16.0
+5517680 | author 2026-08-28T03:58:01+03:00 | commit 2026-08-28T03:58:01+03:00 | Merge pull request #69 from tinyfroggy/dependabot/npm_and_yarn/tailwindcss-4.3.3
+09375fc | author 2026-08-28T03:57:56+03:00 | commit 2026-08-28T03:57:56+03:00 | Merge pull request #81 from tinyfroggy/dependabot/npm_and_yarn/tsx-4.23.12
+44a9fae | author 2026-08-28T03:57:51+03:00 | commit 2026-08-28T03:57:51+03:00 | Merge pull request #82 from tinyfroggy/dependabot/npm_and_yarn/types/node-26.2.0
+73a3a05 | author 2026-08-28T03:57:46+03:00 | commit 2026-08-28T03:57:46+03:00 | Merge pull request #84 from tinyfroggy/dependabot/npm_and_yarn/vitest-4.1.11
+f17cc98 | author 2026-08-28T03:57:40+03:00 | commit 2026-08-28T03:57:40+03:00 | Merge pull request #85 from tinyfroggy/dependabot/npm_and_yarn/oxlint-1.79.0
+ac95f50 | author 2026-08-28T03:57:35+03:00 | commit 2026-08-28T03:57:35+03:00 | Merge pull request #86 from tinyfroggy/dependabot/npm_and_yarn/oxfmt-0.64.0
+a9368f6 | author 2026-08-28T03:56:55+03:00 | commit 2026-08-28T03:56:55+03:00 | Merge pull request #87 from tinyfroggy/feat/all-changes
+0f85aa7 | author 2026-08-28T03:56:06+03:00 | commit 2026-08-28T03:56:06+03:00 | Merge remote-tracking branch 'origin/main' into feat/all-changes
+9734b2f | author 2026-08-28T03:54:47+03:00 | commit 2026-08-28T03:54:47+03:00 | Remove noisy lint rules
+d6bbb23 | author 2026-08-22T00:43:11+00:00 | commit 2026-08-22T00:43:11+00:00 | chore: bump oxfmt from 0.55.0 to 0.64.0
+4a77997 | author 2026-08-22T00:43:04+00:00 | commit 2026-08-22T00:43:04+00:00 | chore: bump oxlint from 1.70.0 to 1.79.0
+3e413b3 | author 2026-08-22T00:42:54+00:00 | commit 2026-08-22T00:42:54+00:00 | chore: bump vitest from 4.1.9 to 4.1.11
+f1de93f | author 2026-08-15T00:42:45+00:00 | commit 2026-08-15T00:42:45+00:00 | chore: bump @types/node from 26.0.0 to 26.2.0
+d454262 | author 2026-08-15T00:42:40+00:00 | commit 2026-08-15T00:42:40+00:00 | chore: bump tsx from 4.22.4 to 4.23.12
+e0afbe7 | author 2026-07-18T00:43:16+00:00 | commit 2026-07-18T00:43:16+00:00 | chore: bump tailwindcss from 4.3.1 to 4.3.3
+212fc55 | author 2026-07-18T00:42:58+00:00 | commit 2026-07-18T00:42:58+00:00 | chore: bump @tailwindcss/language-service from 0.14.29 to 0.16.0
+551ca45 | author 2026-07-18T00:42:23+00:00 | commit 2026-07-18T00:42:23+00:00 | chore: bump actions/setup-node from 6 to 7
+f0542d0 | author 2026-07-11T00:43:06+00:00 | commit 2026-07-11T00:43:06+00:00 | chore: bump typescript from 6.0.3 to 7.0.2
+64c0427 | author 2026-07-03T03:58:48+03:00 | commit 2026-07-03T03:58:48+03:00 | 0.2.1
+94ce1e9 | author 2026-07-03T03:57:34+03:00 | commit 2026-07-03T03:57:34+03:00 | fix: correct prefer-theme-scale conversion, remove noisy rules from defaults
+0d79695 | author 2026-06-20T05:50:02+03:00 | commit 2026-06-20T05:50:02+03:00 | Merge pull request #55 from tinyfroggy/chore/bump-0.2.0-and-fix-version
+2f0c424 | author 2026-06-20T05:49:16+03:00 | commit 2026-06-20T05:49:16+03:00 | chore: bump to 0.2.0 and read CLI version from package.json
+1961be2 | author 2026-06-20T05:44:03+03:00 | commit 2026-06-20T05:44:03+03:00 | Merge pull request #54 from tinyfroggy/feat/all-changes
+183c2e9 | author 2026-06-20T05:41:06+03:00 | commit 2026-06-20T05:41:06+03:00 | Merge pull request #44 from tinyfroggy/dependabot/github_actions/actions/checkout-7
+d535470 | author 2026-06-20T05:36:45+03:00 | commit 2026-06-20T05:36:45+03:00 | Merge pull request #49 from tinyfroggy/feat/machine-readable-output
+e2c7698 | author 2026-06-20T05:36:40+03:00 | commit 2026-06-20T05:36:40+03:00 | Merge pull request #53 from tinyfroggy/feat/harden-class-extraction
+8f7a0c6 | author 2026-06-20T05:21:04+03:00 | commit 2026-06-20T05:35:57+03:00 | feat: extract Tailwind classes from cva/clsx/cn and template literals
+717a3f0 | author 2026-06-20T05:35:36+03:00 | commit 2026-06-20T05:35:36+03:00 | Merge pull request #51 from tinyfroggy/chore/registry-single-source
+98dc77a | author 2026-06-20T05:35:33+03:00 | commit 2026-06-20T05:35:33+03:00 | Merge pull request #50 from tinyfroggy/chore/update-dependencies
+68e2bf9 | author 2026-06-20T05:29:10+03:00 | commit 2026-06-20T05:29:10+03:00 | chore: update dependencies
+ee4bbea | author 2026-06-20T05:17:26+03:00 | commit 2026-06-20T05:25:42+03:00 | feat: add JSON/SARIF output, --quiet and --max-warnings
+dcf4d3f | author 2026-06-20T05:19:21+03:00 | commit 2026-06-20T05:19:21+03:00 | refactor: single source of truth for rule registry + fix LS diagnostic-kind mappings
+2d1fc3d | author 2026-06-20T00:42:08+00:00 | commit 2026-06-20T00:42:08+00:00 | chore: bump actions/checkout from 6 to 7
+c33a1bb | author 2026-05-24T00:48:52+03:00 | commit 2026-05-24T00:48:52+03:00 | Merge pull request #31 from tinyfroggy/feat/all-changes
+acd3036 | author 2026-05-24T00:46:38+03:00 | commit 2026-05-24T00:46:38+03:00 | feat: enable all default rules and improve reports
+77e59f4 | author 2026-05-24T00:37:14+03:00 | commit 2026-05-24T00:37:14+03:00 | feat: implement component-aware Tailwind linting
+b2268f4 | author 2026-05-24T00:19:39+03:00 | commit 2026-05-24T00:19:39+03:00 | feat: add shadcn preset with component configurations
+d629d2d | author 2026-05-23T15:50:00+03:00 | commit 2026-05-23T15:50:00+03:00 | feat: remove suggest-reusable-patterns rule and update diagnostics for shorthand classes
+54f7901 | author 2026-05-23T15:39:18+03:00 | commit 2026-05-23T15:39:18+03:00 | feat: add cssEntry option for linting and update default rules
+0d7e995 | author 2026-05-23T05:04:45+03:00 | commit 2026-05-23T05:04:45+03:00 | feat: enhance project discovery and CSS entry resolution
+414a7b8 | author 2026-05-22T21:14:34+03:00 | commit 2026-05-22T21:14:34+03:00 | feat: implement shorthand class diagnostics and update validation logic
+bc53578 | author 2026-04-25T15:44:15+03:00 | commit 2026-04-25T15:44:15+03:00 | ci: add environment to publish job so NPM_TOKEN from env is used
+24888f1 | author 2026-04-25T15:41:46+03:00 | commit 2026-04-25T15:41:46+03:00 | ci: auto-publish to npm on push to main when version changes
+25fbe38 | author 2026-04-25T15:40:37+03:00 | commit 2026-04-25T15:40:37+03:00 | chore: bump version to 0.1.3
+5ae0b28 | author 2026-04-25T15:36:21+03:00 | commit 2026-04-25T15:36:21+03:00 | Merge pull request #14 from tinyfroggy/feat/all-changes
+79f836f | author 2026-04-25T15:35:19+03:00 | commit 2026-04-25T15:35:19+03:00 | chore: merge dependabot PR #8
+a28d0b8 | author 2026-04-25T15:35:14+03:00 | commit 2026-04-25T15:35:14+03:00 | chore: merge dependabot PR #9
+c7ca4b5 | author 2026-04-25T15:35:11+03:00 | commit 2026-04-25T15:35:11+03:00 | chore: merge dependabot PR #10
+59b5470 | author 2026-04-25T15:35:09+03:00 | commit 2026-04-25T15:35:09+03:00 | chore: merge dependabot PR #11
+9d68501 | author 2026-04-25T15:35:06+03:00 | commit 2026-04-25T15:35:06+03:00 | chore: merge dependabot PR #12
+a3e3378 | author 2026-04-25T15:33:32+03:00 | commit 2026-04-25T15:33:32+03:00 | Merge pull request from feat/config-and-worker-parallelism
+c10d488 | author 2026-04-25T15:07:51+03:00 | commit 2026-04-25T15:07:51+03:00 | feat: config system, worker threads, and performance improvements
+79fe3ea | author 2026-04-25T00:43:53+00:00 | commit 2026-04-25T00:43:53+00:00 | chore: bump oxlint from 1.59.0 to 1.61.0
+975e70a | author 2026-04-25T00:43:47+00:00 | commit 2026-04-25T00:43:47+00:00 | chore: bump tailwindcss from 4.2.2 to 4.2.4
+e86eac8 | author 2026-04-25T00:42:59+00:00 | commit 2026-04-25T00:42:59+00:00 | chore: bump oxfmt from 0.44.0 to 0.46.0
+d94a0e3 | author 2026-04-25T00:42:50+00:00 | commit 2026-04-25T00:42:50+00:00 | chore: bump vitest from 4.1.4 to 4.1.5
+ebc79bb | author 2026-04-18T00:43:08+00:00 | commit 2026-04-18T00:43:08+00:00 | chore: bump typescript from 6.0.2 to 6.0.3
+3f98213 | author 2026-04-11T10:59:58+03:00 | commit 2026-04-11T10:59:58+03:00 | Merge pull request #5 from tinyfroggy/rename-twlinter-branding
+24de1d4 | author 2026-04-11T10:55:17+03:00 | commit 2026-04-11T10:55:17+03:00 | refactor: unify twlinter package and cli naming
+685deb5 | author 2026-04-11T08:22:31+03:00 | commit 2026-04-11T08:22:31+03:00 | Merge pull request #4 from tinyfroggy/fix-project-package-resolution
+87f1449 | author 2026-04-11T08:19:43+03:00 | commit 2026-04-11T08:19:43+03:00 | fix: support stylesheet-only package imports
+b89b862 | author 2026-04-11T08:12:25+03:00 | commit 2026-04-11T08:12:25+03:00 | fix: resolve project package imports for published CLI
+895589a | author 2026-04-11T08:04:41+03:00 | commit 2026-04-11T08:04:41+03:00 | Merge pull request #3 from tinyfroggy/rename-package-to-twlinter
+c64614f | author 2026-04-11T08:00:51+03:00 | commit 2026-04-11T08:02:42+03:00 | refactor: rename npm package from @mrfrog/twlint to twlinter
+c52343f | author 2026-04-11T07:50:29+03:00 | commit 2026-04-11T07:50:29+03:00 | Merge pull request #2 from tinyfroggy/dependabot/github_actions/actions/checkout-6
+431334b | author 2026-04-11T07:50:14+03:00 | commit 2026-04-11T07:50:14+03:00 | Merge pull request #1 from tinyfroggy/dependabot/github_actions/actions/setup-node-6
+7bd1e86 | author 2026-04-11T04:38:07+00:00 | commit 2026-04-11T04:38:07+00:00 | chore: bump actions/checkout from 4 to 6
+a93c115 | author 2026-04-11T04:38:04+00:00 | commit 2026-04-11T04:38:04+00:00 | chore: bump actions/setup-node from 4 to 6
+162e040 | author 2026-04-11T07:37:15+03:00 | commit 2026-04-11T07:37:15+03:00 | chore: automate npm maintenance and publishing
+1288183 | author 2026-04-10T23:26:31+03:00 | commit 2026-04-10T23:26:31+03:00 | chore: publish scoped twlint package
+0dd5845 | author 2026-04-10T22:52:09+03:00 | commit 2026-04-10T22:52:09+03:00 | chore: prepare twlint for npm publishing
+17fcaf9 | author 2026-04-10T22:31:39+03:00 | commit 2026-04-10T22:31:39+03:00 | delete prds
+e3c34d0 | author 2026-04-10T21:19:14+03:00 | commit 2026-04-10T21:19:14+03:00 | refactor: update constants and enhance linting functionality with file size checks
+24ff264 | author 2026-04-10T20:57:45+03:00 | commit 2026-04-10T20:57:45+03:00 | docs: rewrite README to match actual CLI surface, add package.json exports map
+eb1a83d | author 2026-04-10T20:48:35+03:00 | commit 2026-04-10T20:48:35+03:00 | feat: rebuild tw as a Tailwind CSS diagnostic CLI with react-doctor-style output
+d1e434f | author 2026-04-10T18:34:52+03:00 | commit 2026-04-10T18:34:52+03:00 | simple tsts
+1a9719b | author 2026-04-10T17:59:22+03:00 | commit 2026-04-10T17:59:22+03:00 | init

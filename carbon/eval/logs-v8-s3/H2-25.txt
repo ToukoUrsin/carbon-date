@@ -1,0 +1,300 @@
+ba37876 | author 2026-11-23T00:53:11+00:00 | commit 2026-11-23T00:53:11+00:00 | Collect multiline values in linear time (#624)
+25dc13b | author 2026-11-23T00:52:58+00:00 | commit 2026-11-23T00:52:58+00:00 | Resolve nested variables without repeated copying (#623)
+9614910 | author 2026-10-25T16:26:19+00:00 | commit 2026-10-25T16:26:19+00:00 | Bump branch alias
+7f5e066 | author 2026-10-25T16:25:32+00:00 | commit 2026-10-25T16:25:32+00:00 | Recognise a multiline closing quote at the start of a line (#622)
+3f7ae97 | author 2026-10-25T15:51:50+00:00 | commit 2026-10-25T15:51:50+00:00 | Report unterminated double-quoted values instead of dropping them (#621)
+d704058 | author 2026-10-25T20:21:04+05:00 | commit 2026-10-25T15:21:04+00:00 | Rename nul.env test fixture to prevent Windows checkout failure (#620)
+301c079 | author 2026-08-24T19:07:49+01:00 | commit 2026-08-24T19:07:49+01:00 | Resolve the remaining static analysis baseline entries (#614)
+5d0bb3b | author 2026-08-24T19:05:58+01:00 | commit 2026-08-24T19:05:58+01:00 | Document the real parsing, nesting, comment, escape and validation rules (#609)
+4426075 | author 2026-08-24T19:04:33+01:00 | commit 2026-08-24T19:04:33+01:00 | Stop comments from starting multiline values (#615)
+eec19ee | author 2026-08-24T19:03:54+01:00 | commit 2026-08-24T19:03:54+01:00 | Add regression tests for existing behaviour (#608)
+226b4ed | author 2026-08-24T19:03:11+01:00 | commit 2026-08-24T19:03:11+01:00 | Improve diagnostics and messages (#607)
+4f84f7e | author 2026-08-24T18:57:26+01:00 | commit 2026-08-24T18:57:26+01:00 | Strip a leading UTF-8 byte order mark from string content (#606)
+4b900c5 | author 2026-08-24T18:50:22+01:00 | commit 2026-08-24T18:50:22+01:00 | Resolve nested variables without re-copying the value prefix (#605)
+dd5b391 | author 2026-08-24T18:49:11+01:00 | commit 2026-08-24T18:49:11+01:00 | Remove quadratic value parsing (#604)
+46d5ce3 | author 2026-08-24T18:47:15+01:00 | commit 2026-08-24T18:47:15+01:00 | Skip environment writes and reads for names or values containing a null byte (#603)
+8bf174e | author 2026-08-24T18:45:34+01:00 | commit 2026-08-24T18:45:34+01:00 | Fix memory-safety crash on invalid UTF-8 variable names (#602)
+979ef26 | author 2026-08-24T18:42:38+01:00 | commit 2026-08-24T18:42:38+01:00 | Improve option and result type precision (#613)
+7056da6 | author 2026-08-24T18:16:41+01:00 | commit 2026-08-24T18:16:41+01:00 | Require the covariant option and result types (#612)
+1741903 | author 2026-08-23T23:35:57+01:00 | commit 2026-08-23T23:35:57+01:00 | PHP 8.6 support (#601)
+c86b8f0 | author 2026-08-23T21:09:58+01:00 | commit 2026-08-23T21:09:58+01:00 | Improve parser and loader performance (#600)
+25ad1e5 | author 2026-08-23T21:15:44+04:00 | commit 2026-08-23T18:15:44+01:00 | Fix formatting of Composer installation command (#589)
+65f931f | author 2026-08-23T18:12:00+01:00 | commit 2026-08-23T18:12:00+01:00 | Fix parsing of export with single character variable names (#599)
+416df70 | author 2026-07-06T20:11:50+01:00 | commit 2026-07-06T20:11:50+01:00 | Pass explicit trim characters ahead of PHP 8.6 (#597)
+2af2719 | author 2025-12-27T19:51:34+00:00 | commit 2025-12-27T19:51:34+00:00 | Update deprecated actions
+955e781 | author 2025-12-27T19:49:13+00:00 | commit 2025-12-27T19:49:13+00:00 | Update composer.json
+db41927 | author 2025-12-27T19:32:57+00:00 | commit 2025-12-27T19:32:57+00:00 | Update README.md
+cd59ef0 | author 2025-12-27T19:31:52+00:00 | commit 2025-12-27T19:31:52+00:00 | Test on PHP 8.5 (#591)
+24ac4c7 | author 2025-05-01T00:37:27+01:00 | commit 2025-05-01T00:37:27+01:00 | Update README.md
+20d6a1b | author 2025-04-16T10:40:23+01:00 | commit 2025-04-16T10:40:23+01:00 | Updates
+a59a137 | author 2024-07-20T22:52:34+01:00 | commit 2024-07-20T22:52:34+01:00 | Upgrade deps
+d31de17 | author 2024-07-20T23:26:17+02:00 | commit 2024-07-20T22:26:17+01:00 | Prepare for PHP 8.4 (#572)
+334f495 | author 2023-11-12T22:51:44+00:00 | commit 2023-11-12T22:52:03+00:00 | Update composer.json
+2cf9fb6 | author 2023-11-13T00:43:29+02:00 | commit 2023-11-12T22:43:29+00:00 | Document why superglobals can appear empty (#558)
+2f323be | author 2023-11-12T22:42:18+00:00 | commit 2023-11-12T22:42:18+00:00 | Fixed handling of array keys in the tests
+f1f4ca5 | author 2023-11-12T22:39:50+00:00 | commit 2023-11-12T22:39:50+00:00 | Drop PHP 7.1 and support PHP 8.3
+1a7ea2a | author 2022-10-16T02:01:54+01:00 | commit 2022-10-16T02:01:54+01:00 | [5.5] Add support for unicode variable names (#546)
+f926695 | author 2022-10-16T01:54:01+01:00 | commit 2022-10-16T01:54:01+01:00 | Merge branch '4.3'
+67a491d | author 2022-10-16T01:51:09+01:00 | commit 2022-10-16T01:51:09+01:00 | [4.3] Fix issue where line ending in `="` is incorrectly marked as a multi-line start (#545)
+a3e69ca | author 2022-10-15T23:57:19+01:00 | commit 2022-10-15T23:57:19+01:00 | Merge branch '4.3'
+afb6dd2 | author 2022-10-15T23:57:03+01:00 | commit 2022-10-15T23:57:03+01:00 | [4.3] Dropped invalid tests (#544)
+b674e23 | author 2022-10-15T23:46:09+01:00 | commit 2022-10-15T23:46:09+01:00 | Merge branch '4.3'
+c349cad | author 2022-10-15T23:28:12+01:00 | commit 2022-10-15T23:28:12+01:00 | [4.3] Support PHP 8.2 (#542)
+888448c | author 2022-10-15T23:24:18+01:00 | commit 2022-10-15T23:26:10+01:00 | Bumped branch alias
+c7e5327 | author 2022-10-15T16:23:59-06:00 | commit 2022-10-15T23:23:59+01:00 | [5.5] Typofixes (#539)
+4c16545 | author 2022-10-15T23:21:51+01:00 | commit 2022-10-15T23:21:51+01:00 | Merge branch '4.3'
+3b56df1 | author 2022-10-15T22:56:13+01:00 | commit 2022-10-15T22:56:13+01:00 | [4.3] Made repository checks a little stricter (#541)
+9f52bcb | author 2022-10-15T22:53:53+01:00 | commit 2022-10-15T22:53:53+01:00 | [4.3] Fixed static analysis runs (#543)
+dd46c26 | author 2021-12-16T16:42:26-08:00 | commit 2021-12-17T00:42:26+00:00 | Reduce confusion (#506)
+d98a988 | author 2021-12-14T15:42:27+00:00 | commit 2021-12-14T15:42:27+00:00 | Merge branch '4.2'
+5fd7cbf | author 2021-12-14T16:42:07+01:00 | commit 2021-12-14T15:42:07+00:00 | Set allow-plugins for Composer 2.2 (#505)
+264dce5 | author 2021-12-12T23:22:04+00:00 | commit 2021-12-12T23:22:04+00:00 | Cleanup
+bb78c37 | author 2021-12-12T23:12:20+00:00 | commit 2021-12-12T23:12:20+00:00 | Merge branch '4.2'
+77e9746 | author 2021-12-12T23:07:53+00:00 | commit 2021-12-12T23:07:53+00:00 | Upgraded static analyzers
+d96be01 | author 2021-12-12T23:02:19+00:00 | commit 2021-12-12T23:02:19+00:00 | Merge branch '3.6' into 4.2
+5b547cd | author 2021-12-12T23:02:06+00:00 | commit 2021-12-12T23:02:06+00:00 | PHP 8.1 compatibility fixes
+b710903 | author 2021-12-12T22:59:57+00:00 | commit 2021-12-12T22:59:57+00:00 | Merge branch '2.6' into 3.6
+2e93cc9 | author 2021-12-12T22:59:22+00:00 | commit 2021-12-12T22:59:22+00:00 | Update composer.json
+d4394d0 | author 2021-11-10T04:38:39+03:30 | commit 2021-11-10T01:08:39+00:00 | Add support for BOM-signed env files (#501)
+7261bb0 | author 2021-11-10T01:08:33+00:00 | commit 2021-11-10T01:08:33+00:00 | Bumped version
+accaddf | author 2021-10-02T20:24:42+01:00 | commit 2021-10-02T20:24:42+01:00 | Update composer.json
+4a4a82c | author 2021-10-02T20:22:21+01:00 | commit 2021-10-02T20:22:21+01:00 | Merge branch '4.2'
+d38f4d1 | author 2021-10-02T20:17:08+01:00 | commit 2021-10-02T20:17:08+01:00 | Upgraded static analyzers
+6854d24 | author 2021-10-02T20:14:42+01:00 | commit 2021-10-02T20:14:42+01:00 | Merge branch '3.6' into 4.2
+a1bf4c9 | author 2021-10-02T20:07:56+01:00 | commit 2021-10-02T20:07:56+01:00 | Fix for PHPUnit 8 compatibility
+51a8a7b | author 2021-10-02T20:06:11+01:00 | commit 2021-10-02T20:06:11+01:00 | Merge branch '2.6' into 3.6
+f1e2a35 | author 2021-10-02T20:02:17+01:00 | commit 2021-10-02T20:02:17+01:00 | Added support for PHP 8.1 (#496)
+3349d8c | author 2021-09-03T00:18:34+01:00 | commit 2021-09-03T00:18:34+01:00 | Update CODE_OF_CONDUCT.md
+622df6a | author 2021-09-03T00:14:42+01:00 | commit 2021-09-03T00:14:42+01:00 | Added support for PHP 8.1
+5f702d0 | author 2021-09-03T00:14:22+01:00 | commit 2021-09-03T00:14:22+01:00 | Updated documentation
+b83be80 | author 2021-05-23T16:53:44+01:00 | commit 2021-05-23T16:53:44+01:00 | Merge branch '4.2'
+3449336 | author 2021-05-23T16:51:07+01:00 | commit 2021-05-23T16:51:07+01:00 | Upgraded static analyzers
+a399cb5 | author 2021-05-23T16:44:55+01:00 | commit 2021-05-23T16:44:55+01:00 | Fixed test names
+b740396 | author 2021-03-24T22:04:11+00:00 | commit 2021-03-24T22:04:11+00:00 | Adding safeLoad() information on README.md file (#478)
+b3eac5c | author 2021-01-20T15:23:13+00:00 | commit 2021-01-20T15:23:13+00:00 | Make Validator::assert and Validator::assertNullable public
+b49e6c4 | author 2021-01-20T15:18:37+00:00 | commit 2021-01-20T15:18:37+00:00 | Merge branch '4.2'
+da64796 | author 2021-01-20T15:11:48+00:00 | commit 2021-01-20T15:11:48+00:00 | Updated static analyzers
+ef736ad | author 2021-01-20T15:01:15+00:00 | commit 2021-01-20T15:01:15+00:00 | Merge branch '4.2'
+b90f49f | author 2021-01-20T14:41:04+00:00 | commit 2021-01-20T14:41:04+00:00 | Revert "Install PHP 8.1 dependencies ignoring php req"
+d009f2e | author 2021-01-20T14:40:31+00:00 | commit 2021-01-20T14:40:31+00:00 | Merge branch '3.6' into 4.2
+5e679f7 | author 2021-01-20T14:39:46+00:00 | commit 2021-01-20T14:39:46+00:00 | Merge branch '2.6' into 3.6
+b786088 | author 2021-01-20T14:39:13+00:00 | commit 2021-01-20T14:39:13+00:00 | Revert "Test on PHP 8.1 too (#467)"
+e9a36be | author 2021-01-20T14:37:38+00:00 | commit 2021-01-20T14:37:38+00:00 | Merge branch '3.6' into 4.2
+04e416a | author 2021-01-20T14:27:26+00:00 | commit 2021-01-20T14:27:26+00:00 | Merge branch '2.6' into 3.6
+7417448 | author 2021-01-20T14:11:08+00:00 | commit 2021-01-20T14:11:08+00:00 | Reject env files with missmatched quotes
+b56a067 | author 2021-01-20T13:24:15+00:00 | commit 2021-01-20T13:24:15+00:00 | Backport Dotenv::parse()
+a9d2cd2 | author 2020-12-03T22:44:43+00:00 | commit 2020-12-03T22:44:43+00:00 | Install PHP 8.1 dependencies ignoring php req
+a3b4718 | author 2020-12-03T22:39:16+00:00 | commit 2020-12-03T22:39:16+00:00 | Improved static analysis
+70d6d9d | author 2020-12-03T22:38:56+00:00 | commit 2020-12-03T22:38:56+00:00 | Remove unused internal function Str::split
+3168771 | author 2020-12-03T22:26:06+00:00 | commit 2020-12-03T22:26:06+00:00 | Merge branch '4.1'
+c1e1038 | author 2020-12-03T22:25:12+00:00 | commit 2020-12-03T22:25:12+00:00 | Upgraded static analyzers
+92fd0c0 | author 2020-12-03T18:27:39+00:00 | commit 2020-12-03T18:27:39+00:00 | Merge branch '4.1'
+4580418 | author 2020-12-03T18:27:09+00:00 | commit 2020-12-03T18:27:09+00:00 | Merge branch '3.6' into 4.1
+e778c8b | author 2020-12-03T18:26:49+00:00 | commit 2020-12-03T18:26:49+00:00 | Fixed typo
+0d01886 | author 2020-12-03T18:26:35+00:00 | commit 2020-12-03T18:26:35+00:00 | Merge branch '3.6' into 4.1
+546124f | author 2020-12-03T18:25:55+00:00 | commit 2020-12-03T18:25:55+00:00 | Merge branch '2.6' into 3.6
+692830c | author 2020-12-03T18:24:55+00:00 | commit 2020-12-03T18:24:55+00:00 | Test on PHP 8.1 too (#467)
+44fec2c | author 2020-11-21T20:32:49+00:00 | commit 2020-11-21T20:32:49+00:00 | Test lowest on PHP 8.0 too
+8f0591d | author 2020-11-21T20:30:56+00:00 | commit 2020-11-21T20:30:56+00:00 | Merge branch '4.1'
+a01150e | author 2020-11-21T20:26:19+00:00 | commit 2020-11-21T20:26:19+00:00 | Merge branch '3.6' into 4.1
+543f87a | author 2020-11-21T20:24:02+00:00 | commit 2020-11-21T20:24:02+00:00 | Merge branch '2.6' into 3.6
+919c01a | author 2020-11-21T20:20:35+00:00 | commit 2020-11-21T20:20:35+00:00 | Test fixes
+565a21a | author 2020-11-21T19:27:16+00:00 | commit 2020-11-21T19:27:16+00:00 | Update .gitattributes
+caabbf0 | author 2020-11-17T10:15:31-05:00 | commit 2020-11-17T15:15:31+00:00 | Fixed typos in the upgrading guide (#465)
+fba6413 | author 2020-09-14T16:57:31+01:00 | commit 2020-09-14T16:57:31+01:00 | Support boolean values in $_ENV and $_SERVER (#457)
+3af4965 | author 2020-09-14T16:51:29+01:00 | commit 2020-09-14T16:51:29+01:00 | Bumped version
+384e511 | author 2020-08-04T14:09:09-03:00 | commit 2020-08-04T18:09:09+01:00 | Fixed wording (#453)
+448c76d | author 2020-07-14T20:26:25+01:00 | commit 2020-07-14T20:26:25+01:00 | Merge branch '5.0'
+7e6837d | author 2020-07-14T20:26:07+01:00 | commit 2020-07-14T20:26:07+01:00 | Apply fixes from StyleCI (#451)
+331dea7 | author 2020-07-14T20:23:28+01:00 | commit 2020-07-14T20:23:28+01:00 | Merge branch '4.1' into 5.0
+572af79 | author 2020-07-14T20:22:52+01:00 | commit 2020-07-14T20:22:52+01:00 | Fixed indentation
+8ef2595 | author 2020-07-14T20:18:11+01:00 | commit 2020-07-14T20:18:11+01:00 | Merge branch '5.0'
+809f161 | author 2020-07-14T20:17:57+01:00 | commit 2020-07-14T20:17:57+01:00 | Fixes
+46702d3 | author 2020-07-14T20:15:30+01:00 | commit 2020-07-14T20:15:30+01:00 | Merge branch '5.0'
+90f2751 | author 2020-07-14T20:15:12+01:00 | commit 2020-07-14T20:15:12+01:00 | Revert "Revert "Update composer.json""
+d6992fc | author 2020-07-14T20:15:03+01:00 | commit 2020-07-14T20:15:03+01:00 | Merge branch '4.1' into 5.0
+99f3e12 | author 2020-07-14T20:14:47+01:00 | commit 2020-07-14T20:14:47+01:00 | Revert "Update composer.json"
+556e60c | author 2020-07-14T20:12:03+01:00 | commit 2020-07-14T20:12:03+01:00 | Added more type information
+40126db | author 2020-07-14T20:07:21+01:00 | commit 2020-07-14T20:07:21+01:00 | Removed unreachable message fallback
+f129fff | author 2020-07-14T20:05:57+01:00 | commit 2020-07-14T20:05:57+01:00 | Merge branch '4.1' into 5.0
+9f032f5 | author 2020-07-14T20:05:42+01:00 | commit 2020-07-14T20:05:42+01:00 | Update composer.json
+a0fe44d | author 2020-07-14T20:05:07+01:00 | commit 2020-07-14T20:05:07+01:00 | Merge branch '3.6' into 4.1
+2065bed | author 2020-07-14T20:04:52+01:00 | commit 2020-07-14T20:04:52+01:00 | Update CONTRIBUTING.md
+70756fb | author 2020-07-14T20:04:16+01:00 | commit 2020-07-14T20:04:16+01:00 | Merge branch '4.1' into 5.0
+d8d60d5 | author 2020-07-14T19:49:35+01:00 | commit 2020-07-14T19:49:35+01:00 | Run the static analyzers on actions
+f24e406 | author 2020-07-14T19:48:06+01:00 | commit 2020-07-14T19:48:06+01:00 | Pin versions and run psalm too
+7da90f2 | author 2020-07-14T19:47:18+01:00 | commit 2020-07-14T19:47:18+01:00 | Added type information to help phpstan
+8e2176f | author 2020-07-14T19:41:55+01:00 | commit 2020-07-14T19:41:55+01:00 | Merge branch '3.6' into 4.1
+d4c24c3 | author 2020-07-14T19:40:43+01:00 | commit 2020-07-14T19:40:43+01:00 | Fixed preg error lookup for all PHP versions
+691a433 | author 2020-07-14T19:07:28+01:00 | commit 2020-07-14T19:07:28+01:00 | Merge branch '3.6' into 4.1
+4e49927 | author 2020-07-14T19:03:51+01:00 | commit 2020-07-14T19:03:51+01:00 | Pin HHVM PHPUnit version
+4cb8faf | author 2020-07-14T18:57:30+01:00 | commit 2020-07-14T18:57:30+01:00 | Merge branch '3.6' into 4.1
+5955b06 | author 2020-07-14T18:56:00+01:00 | commit 2020-07-14T18:56:00+01:00 | Merge branch '2.6' into 3.6
+e1d57f6 | author 2020-07-14T18:54:18+01:00 | commit 2020-07-14T18:54:18+01:00 | Tweaks
+8b75630 | author 2020-07-14T18:52:12+01:00 | commit 2020-07-14T18:52:12+01:00 | Merge branch '3.6' into 4.1
+0cf3ece | author 2020-07-14T18:42:36+01:00 | commit 2020-07-14T18:42:36+01:00 | Pin HHVM PHPUnit version
+17d6adc | author 2020-07-14T18:41:42+01:00 | commit 2020-07-14T18:41:42+01:00 | Merge branch '2.6' into 3.6
+2cf2a5a | author 2020-07-14T18:27:03+01:00 | commit 2020-07-14T18:27:03+01:00 | Use actions for PHP 5.6+ builds
+ad9eb3f | author 2020-07-14T17:37:20+01:00 | commit 2020-07-14T17:37:20+01:00 | Implemented Dotenv::parse()
+2ed1021 | author 2020-07-14T17:28:24+01:00 | commit 2020-07-14T17:28:24+01:00 | Bumped version
+c2da544 | author 2020-07-01T10:38:46+01:00 | commit 2020-07-01T10:38:46+01:00 | Added missing static keyword
+27ddc2c | author 2020-06-25T11:33:16+01:00 | commit 2020-06-25T11:33:16+01:00 | Merge branch '4.1'
+4f75ea0 | author 2020-06-25T11:32:08+01:00 | commit 2020-06-25T11:32:08+01:00 | Merge branch '3.6' into 4.1
+32a35ac | author 2020-06-25T11:31:14+01:00 | commit 2020-06-25T11:31:14+01:00 | Merge branch '2.6' into 3.6
+972fe2c | author 2020-06-25T11:29:46+01:00 | commit 2020-06-25T11:29:46+01:00 | Update .travis.yml
+623b925 | author 2020-06-07T20:37:10+01:00 | commit 2020-06-07T20:37:10+01:00 | Merge branch '4.1'
+dd27e89 | author 2020-06-07T20:35:32+01:00 | commit 2020-06-07T20:35:32+01:00 | Fixed phpstan
+fbb6a5f | author 2020-06-07T20:04:14+01:00 | commit 2020-06-07T20:04:14+01:00 | Replaced whitelists by allow lists
+ca258dc | author 2020-06-07T19:33:26+01:00 | commit 2020-06-07T19:33:26+01:00 | Bumped phpoption
+b5feda8 | author 2020-06-07T19:28:22+01:00 | commit 2020-06-07T19:28:22+01:00 | Merge branch '4.1'
+db63b2e | author 2020-06-07T19:25:35+01:00 | commit 2020-06-07T19:25:35+01:00 | Improved static analysis
+c919687 | author 2020-06-07T16:03:05+01:00 | commit 2020-06-07T16:03:05+01:00 | Tweaks
+9446b1f | author 2020-06-07T11:42:23+01:00 | commit 2020-06-07T11:42:23+01:00 | Bumped minimum versions
+1350cc3 | author 2020-06-07T11:29:45+01:00 | commit 2020-06-07T11:29:45+01:00 | Fixed method signature
+8517c40 | author 2020-06-07T11:28:46+01:00 | commit 2020-06-07T11:28:46+01:00 | CS fix
+3ea1fc4 | author 2020-06-07T11:25:13+01:00 | commit 2020-06-07T11:25:13+01:00 | Static closures
+0a337cd | author 2020-06-07T11:14:25+01:00 | commit 2020-06-07T11:14:25+01:00 | Update phpstan.src.neon.dist
+ee17b02 | author 2020-06-07T11:10:23+01:00 | commit 2020-06-07T11:10:23+01:00 | Renamed internal function
+2d0d4ba | author 2020-06-07T10:52:03+01:00 | commit 2020-06-07T10:52:03+01:00 | Tweaked lexing
+9a97cc4 | author 2020-06-07T00:11:14+01:00 | commit 2020-06-07T00:11:14+01:00 | Improved parsing performance
+4b6632e | author 2020-06-06T19:59:02+01:00 | commit 2020-06-06T19:59:02+01:00 | Fixed phpstan
+e77388c | author 2020-06-06T19:50:22+01:00 | commit 2020-06-06T19:50:22+01:00 | Fixed tests to allow repeat runs
+a271ce7 | author 2020-06-05T19:52:32+01:00 | commit 2020-06-05T19:52:32+01:00 | Update .travis.yml
+7b09281 | author 2020-06-05T19:51:11+01:00 | commit 2020-06-05T19:51:11+01:00 | Added missing heading
+84660e1 | author 2020-06-05T19:50:08+01:00 | commit 2020-06-05T19:50:08+01:00 | Update README.md
+b49b54c | author 2020-06-05T19:47:49+01:00 | commit 2020-06-05T19:47:49+01:00 | Updated docs
+1cc0c2a | author 2020-06-05T18:12:46+01:00 | commit 2020-06-05T18:12:46+01:00 | Robust treatment of "export"
+a06c3dd | author 2020-06-02T15:30:16+01:00 | commit 2020-06-02T15:30:16+01:00 | Merge branch '4.1'
+47f5f6a | author 2020-06-02T15:29:59+01:00 | commit 2020-06-02T15:29:59+01:00 | Merge branch '3.6' into 4.1
+4669484 | author 2020-06-02T15:08:54+01:00 | commit 2020-06-02T15:08:54+01:00 | Merge branch '2.6' into 3.6
+2e97731 | author 2020-06-02T15:06:52+01:00 | commit 2020-06-02T15:06:52+01:00 | Revert "Update .travis.yml"
+4ce7d37 | author 2020-06-02T14:35:56+01:00 | commit 2020-06-02T14:35:56+01:00 | Merge branch '4.1'
+6566020 | author 2020-06-02T14:34:58+01:00 | commit 2020-06-02T14:34:58+01:00 | Merge branch '3.6' into 4.1
+6ffd8a6 | author 2020-06-02T14:33:23+01:00 | commit 2020-06-02T14:33:23+01:00 | Merge branch '2.6' into 3.6
+f52b0a0 | author 2020-06-02T14:32:03+01:00 | commit 2020-06-02T14:32:03+01:00 | Update .travis.yml
+929846b | author 2020-06-02T14:25:23+01:00 | commit 2020-06-02T14:25:23+01:00 | Update .travis.yml
+1a195f4 | author 2020-06-02T14:22:50+01:00 | commit 2020-06-02T14:22:50+01:00 | Update composer.json
+b2e1ec5 | author 2020-06-02T13:54:29+01:00 | commit 2020-06-02T13:54:29+01:00 | Merge branch '4.1'
+333c21d | author 2020-06-02T13:49:09+01:00 | commit 2020-06-02T13:49:09+01:00 | Merge branch '3.6' into 4.1
+471ea86 | author 2020-06-02T13:42:25+01:00 | commit 2020-06-02T13:42:25+01:00 | Merge branch '2.6' into 3.6
+a3af521 | author 2020-01-13T15:24:52+03:00 | commit 2020-06-02T13:35:24+01:00 | Create .editorconfig (#404)
+6e67a04 | author 2020-06-02T13:34:33+01:00 | commit 2020-06-02T13:34:33+01:00 | Update .travis.yml
+0d35282 | author 2020-06-02T13:32:53+01:00 | commit 2020-06-02T13:32:53+01:00 | Update .travis.yml
+96b7204 | author 2020-06-02T13:16:41+01:00 | commit 2020-06-02T13:16:41+01:00 | Update composer.json
+f760d82 | author 2020-05-27T18:24:20+01:00 | commit 2020-05-27T18:24:20+01:00 | Added missing types
+d2a44c2 | author 2020-05-23T16:57:18+01:00 | commit 2020-05-23T16:57:18+01:00 | Update StoreInterface.php
+699bdb9 | author 2020-05-23T16:41:52+01:00 | commit 2020-05-23T16:41:52+01:00 | Escape global function and consant usage
+bda7b3e | author 2020-05-23T10:43:44+01:00 | commit 2020-05-23T10:43:44+01:00 | Merge branch '4.1'
+0b32505 | author 2020-05-23T10:30:04+01:00 | commit 2020-05-23T10:43:32+01:00 | Use best practice for array emptiness check
+d154fe3 | author 2020-05-23T10:42:48+01:00 | commit 2020-05-23T10:42:48+01:00 | Merge branch '4.1'
+a6f9fbb | author 2020-05-23T10:42:34+01:00 | commit 2020-05-23T10:42:34+01:00 | Merge branch '3.6' into 4.1
+8b64814 | author 2020-01-13T15:24:52+03:00 | commit 2020-05-23T10:42:03+01:00 | Create .editorconfig (#404)
+c6cd048 | author 2020-05-23T10:39:11+01:00 | commit 2020-05-23T10:39:11+01:00 | Updated branch alias
+6e46970 | author 2020-05-23T10:31:57+01:00 | commit 2020-05-23T10:31:57+01:00 | Ramped up static analysis
+23e5d8f | author 2020-05-23T10:30:43+01:00 | commit 2020-05-23T10:30:43+01:00 | Reworked validator
+1a4c003 | author 2020-05-23T10:30:04+01:00 | commit 2020-05-23T10:30:04+01:00 | Use best practice for array emptiness check
+c3879ed | author 2020-05-23T00:06:41+01:00 | commit 2020-05-23T00:06:41+01:00 | Test rocket emoji
+68a6a58 | author 2020-05-22T21:48:03+01:00 | commit 2020-05-22T21:48:03+01:00 | Merge pull request #441 from vlucas/multibyte
+d58ea76 | author 2020-05-22T21:45:18+01:00 | commit 2020-05-22T21:45:18+01:00 | Move utf8 file content encoding to the Str class
+c316249 | author 2020-05-22T20:43:49+01:00 | commit 2020-05-22T20:43:49+01:00 | CS fixes
+b7cfbef | author 2020-05-22T20:39:52+01:00 | commit 2020-05-22T20:39:52+01:00 | Added tests
+38c34c2 | author 2020-05-22T20:39:38+01:00 | commit 2020-05-22T20:39:38+01:00 | Support arbitary input file encodings
+c433a3d | author 2020-05-22T17:50:14+01:00 | commit 2020-05-22T17:50:14+01:00 | Handle mb string errors
+b6bf66d | author 2020-05-22T16:34:44+01:00 | commit 2020-05-22T17:49:48+01:00 | Update composer.json
+b27970d | author 2020-05-22T16:31:29+01:00 | commit 2020-05-22T17:49:48+01:00 | Apply fixes from StyleCI (#440)
+8fff75b | author 2020-05-22T17:49:26+01:00 | commit 2020-05-22T17:49:26+01:00 | Merge branch 'master' into develop
+8f71e9a | author 2020-05-22T16:42:23+01:00 | commit 2020-05-22T16:42:23+01:00 | Merge branch '3.6'
+5c8934c | author 2020-05-22T16:40:19+01:00 | commit 2020-05-22T16:40:19+01:00 | Graceful preg error handling when parsing names
+c62d0ba | author 2020-05-14T19:45:17+01:00 | commit 2020-05-14T19:45:17+01:00 | Merge branch 'master' into develop
+763e8e5 | author 2020-05-14T19:41:33+01:00 | commit 2020-05-14T19:41:33+01:00 | Updated phpstan
+ac71f12 | author 2020-05-14T19:40:59+01:00 | commit 2020-05-14T19:40:59+01:00 | Update .travis.yml
+e7aea0d | author 2020-05-14T15:27:50-03:00 | commit 2020-05-14T19:27:50+01:00 | Fixed readme typo (#436)
+c560adf | author 2020-05-02T15:12:41+01:00 | commit 2020-05-02T15:12:41+01:00 | Merge branch 'master' into develop
+539bb69 | author 2020-05-02T15:08:57+01:00 | commit 2020-05-02T15:08:57+01:00 | Update composer.json
+3295f90 | author 2020-05-02T14:50:06+01:00 | commit 2020-05-02T14:50:06+01:00 | Merge branch '3.6'
+10d3f85 | author 2020-05-02T14:46:13+01:00 | commit 2020-05-02T14:46:13+01:00 | Merge branch '2.6' into 3.6
+67d472b | author 2020-05-02T14:38:00+01:00 | commit 2020-05-02T14:38:00+01:00 | Tentative support for PHP 8.0
+5c44cd4 | author 2020-04-12T16:20:38+01:00 | commit 2020-04-12T16:20:38+01:00 | Merge branch 'master' into develop
+feb6dad | author 2020-04-12T16:20:09+01:00 | commit 2020-04-12T16:20:09+01:00 | Merge branch '3.6'
+1b31030 | author 2020-04-12T16:18:03+01:00 | commit 2020-04-12T16:18:03+01:00 | Merge branch '2.6' into 3.6
+df4c4d0 | author 2020-04-12T16:11:38+01:00 | commit 2020-04-12T16:11:38+01:00 | Updated funding information
+4ee9bf8 | author 2020-04-11T11:20:28+01:00 | commit 2020-04-11T11:20:28+01:00 | Apply fixes from StyleCI (#431)
+04822e8 | author 2020-04-11T11:18:55+01:00 | commit 2020-04-11T11:18:55+01:00 | Merge branch 'master' into develop
+f16100e | author 2020-04-11T11:18:22+01:00 | commit 2020-04-11T11:18:22+01:00 | Merge branch '3.6'
+96aeafd | author 2020-04-11T11:17:26+01:00 | commit 2020-04-11T11:17:26+01:00 | Removed --no-suggest from travis
+51b5de8 | author 2020-04-09T11:54:31+01:00 | commit 2020-04-09T11:54:31+01:00 | Reworked parsing and loading
+5400b6c | author 2020-04-04T11:26:31+01:00 | commit 2020-04-04T11:26:31+01:00 | Test on lowest deps too
+0fc380d | author 2020-04-04T11:26:14+01:00 | commit 2020-04-04T11:26:14+01:00 | Tweaked parser
+c9c1a80 | author 2020-03-27T23:41:38+00:00 | commit 2020-03-27T23:41:38+00:00 | Apply fixes from StyleCI (#428)
+085cdd3 | author 2020-03-27T23:39:36+00:00 | commit 2020-03-27T23:39:36+00:00 | Make ext-pcre required
+9fb8f6b | author 2020-03-27T23:39:05+00:00 | commit 2020-03-27T23:39:05+00:00 | Merge branch 'master' into develop
+88f7acc | author 2020-03-27T23:37:15+00:00 | commit 2020-03-27T23:37:15+00:00 | Merge branch '3.6'
+786a947 | author 2020-03-27T23:36:02+00:00 | commit 2020-03-27T23:36:02+00:00 | [3.6] Test on HHVM 3.30 too (#427)
+884ab15 | author 2020-03-27T23:21:19+00:00 | commit 2020-03-27T23:21:19+00:00 | Merge branch '2.6' into 3.6
+c4a653e | author 2020-03-27T23:16:19+00:00 | commit 2020-03-27T23:16:19+00:00 | Revert PHP 5.3 break (#426)
+db354ca | author 2020-03-27T23:14:24+00:00 | commit 2020-03-27T23:14:24+00:00 | [2.6] Support PHP 7.4 (#425)
+8bdc950 | author 2020-03-27T20:47:52+00:00 | commit 2020-03-27T20:47:52+00:00 | [2.6] Apply fixes from StyleCI (#424)
+4f3a400 | author 2020-03-27T20:43:43+00:00 | commit 2020-03-27T20:43:43+00:00 | Added missing extension soft requirements (#423)
+8efcd4c | author 2020-03-27T20:32:13+00:00 | commit 2020-03-27T20:32:13+00:00 | Updated tests for 4.x
+12831c5 | author 2020-03-27T20:28:12+00:00 | commit 2020-03-27T20:28:12+00:00 | Merge branch '3.6'
+e9a7fac | author 2020-03-27T20:24:36+00:00 | commit 2020-03-27T20:24:36+00:00 | Apply fixes from StyleCI (#422)
+eea090d | author 2020-03-27T20:20:49+00:00 | commit 2020-03-27T20:20:49+00:00 | Added names to travis builds (#421)
+0de6841 | author 2020-03-27T20:20:38+00:00 | commit 2020-03-27T20:20:38+00:00 | Fixed allowedValues when not present (#420)
+31621bf | author 2020-03-27T19:28:46+00:00 | commit 2020-03-27T19:28:46+00:00 | Added names to travis builds
+ea3bae5 | author 2020-03-21T21:06:07+00:00 | commit 2020-03-21T21:06:07+00:00 | Tweaks
+4a480d4 | author 2020-03-21T18:18:12+00:00 | commit 2020-03-21T18:18:12+00:00 | Switch to external result type package
+0440f7e | author 2020-03-12T13:46:59+00:00 | commit 2020-03-12T13:46:59+00:00 | Merge branch 'master' into develop
+939dfda | author 2020-03-12T13:44:15+00:00 | commit 2020-03-12T13:44:15+00:00 | Merge branch '3.6'
+8f7961f | author 2020-03-12T13:44:00+00:00 | commit 2020-03-12T13:44:00+00:00 | Updated boolean validation doc
+d400e28 | author 2020-03-12T13:37:34+00:00 | commit 2020-03-12T13:37:34+00:00 | Merge branch '3.6'
+82cccaa | author 2020-03-12T13:34:12+00:00 | commit 2020-03-12T13:34:12+00:00 | Fixed empty variable parsing
+124efcd | author 2020-03-12T13:33:56+00:00 | commit 2020-03-12T13:33:56+00:00 | Recommend the filter extension
+0792e16 | author 2020-03-12T11:28:09+00:00 | commit 2020-03-12T11:28:09+00:00 | More refactoring
+64ca0ac | author 2020-03-09T14:08:51+00:00 | commit 2020-03-09T14:08:51+00:00 | Merge branch 'master' into develop
+2d5bb3b | author 2020-03-09T14:08:47+00:00 | commit 2020-03-09T14:08:47+00:00 | Update README.md
+46b7c72 | author 2020-03-09T12:18:58+00:00 | commit 2020-03-09T12:18:58+00:00 | Adapter changes and refactoring
+0e1d107 | author 2020-03-04T19:08:55+00:00 | commit 2020-03-04T19:08:55+00:00 | Fix wrong namespace (#415)
+8dc1b97 | author 2020-03-02T10:52:42+00:00 | commit 2020-03-02T10:52:42+00:00 | Merge branch 'develop' of https://github.com/vlucas/phpdotenv into develop
+87c2954 | author 2020-03-02T10:52:39+00:00 | commit 2020-03-02T10:52:39+00:00 | Updated docs
+6c04967 | author 2020-03-02T10:33:18+00:00 | commit 2020-03-02T10:33:18+00:00 | Tweaked loader phpdoc
+67a0dde | author 2020-03-02T10:27:59+00:00 | commit 2020-03-02T10:27:59+00:00 | Clarified parser doc
+614652f | author 2020-03-02T10:21:25+00:00 | commit 2020-03-02T10:21:25+00:00 | Refactoring
+aeaf0c9 | author 2020-03-02T10:00:36+00:00 | commit 2020-03-02T10:00:36+00:00 | Moved whitelisting
+16b4a39 | author 2020-03-02T09:17:54+00:00 | commit 2020-03-02T09:17:54+00:00 | Fixed phpdoc
+0da271b | author 2020-03-02T00:07:06+00:00 | commit 2020-03-02T00:07:06+00:00 | Removed old silenced error
+5c2a7fe | author 2020-03-02T00:05:38+00:00 | commit 2020-03-02T00:05:38+00:00 | Apply fixes from StyleCI (#413)
+43f3fd7 | author 2020-03-02T00:02:02+00:00 | commit 2020-03-02T00:02:02+00:00 | Fixed bad merge
+c827311 | author 2020-03-02T00:00:32+00:00 | commit 2020-03-02T00:00:32+00:00 | Use polyfilled preg errors
+af89ec2 | author 2020-03-01T23:58:17+00:00 | commit 2020-03-01T23:58:17+00:00 | Moved ext-filter to require
+8e7c6aa | author 2020-03-01T23:57:49+00:00 | commit 2020-03-01T23:57:49+00:00 | Merge branch 'master' into develop
+32bd5ca | author 2020-03-01T23:56:01+00:00 | commit 2020-03-01T23:56:01+00:00 | Recommend ext-filter
+fd860ad | author 2020-03-01T23:55:43+00:00 | commit 2020-03-01T23:55:43+00:00 | PHPStan tweaks
+fe40858 | author 2020-03-01T21:55:27+00:00 | commit 2020-03-01T21:55:27+00:00 | Fixed typo in phpstan config
+b54dce8 | author 2020-03-01T21:54:48+00:00 | commit 2020-03-01T21:54:48+00:00 | Update .travis.yml
+a4f5ed7 | author 2020-03-01T21:52:54+00:00 | commit 2020-03-01T21:52:54+00:00 | Working on next version
+92c402d | author 2020-01-13T12:50:29+00:00 | commit 2020-01-13T12:50:29+00:00 | Bumped minimum phpstan version (#407)
+53d71b0 | author 2020-01-13T15:24:52+03:00 | commit 2020-01-13T12:24:52+00:00 | Create .editorconfig (#404)
+8d53579 | author 2019-12-30T17:00:43+00:00 | commit 2019-12-30T17:00:43+00:00 | Updated README header (#402)
+420a2a8 | author 2019-12-15T19:38:41+00:00 | commit 2019-12-15T19:38:41+00:00 | Fixed CS
+f61ce48 | author 2019-12-15T19:38:31+00:00 | commit 2019-12-15T19:38:31+00:00 | Fixes for the static analyzer
+fdecd58 | author 2019-12-15T19:38:00+00:00 | commit 2019-12-15T19:38:00+00:00 | Fixed incorrect adapter doc
+0176075 | author 2019-12-14T13:59:29+00:00 | commit 2019-12-14T13:59:29+00:00 | Analyze the tests too
+7ab0ff4 | author 2019-12-14T13:58:46+00:00 | commit 2019-12-14T13:58:46+00:00 | Added missing typehint
+508fd44 | author 2019-12-13T17:24:57+00:00 | commit 2019-12-13T17:24:57+00:00 | Implement variable name whitelist (#398)
+c9af337 | author 2019-12-13T17:24:17+00:00 | commit 2019-12-13T17:24:17+00:00 | PHPStan tweaks
+6cd4f01 | author 2019-12-13T00:19:24+00:00 | commit 2019-12-13T00:19:24+00:00 | Upgraded phpoption
+bfec35e | author 2019-12-12T23:08:11+00:00 | commit 2019-12-12T23:08:11+00:00 | Update .gitignore
+2394634 | author 2019-12-12T22:16:39+00:00 | commit 2019-12-12T22:16:39+00:00 | [4.1] PHPStan Analysis (#399)
+a6142d2 | author 2019-12-12T20:46:02+00:00 | commit 2019-12-12T20:46:02+00:00 | Fixed legacy constructor
+2508028 | author 2019-12-12T20:15:57+00:00 | commit 2019-12-12T20:15:57+00:00 | More phpdoc fixes
+f1d0fb7 | author 2019-12-12T20:12:30+00:00 | commit 2019-12-12T20:12:30+00:00 | Added missing use
+e26c085 | author 2019-12-12T17:23:26+00:00 | commit 2019-12-12T17:23:26+00:00 | Merge pull request #397 from vlucas/store-tweaks
+75a7c42 | author 2019-12-12T17:15:15+00:00 | commit 2019-12-12T17:15:15+00:00 | Fixed typo in phpdoc
+1ceb8d3 | author 2019-12-12T17:12:09+00:00 | commit 2019-12-12T17:12:09+00:00 | Made store builder easier to use
+a909e48 | author 2019-12-12T16:59:41+00:00 | commit 2019-12-12T16:59:41+00:00 | Fixed typos
+6a9494d | author 2019-12-12T16:42:07+00:00 | commit 2019-12-12T16:42:07+00:00 | Merge pull request #395 from vlucas/refactor
+7738fec | author 2019-12-12T16:41:39+00:00 | commit 2019-12-12T16:41:39+00:00 | Apply fixes from StyleCI (#396)
+2b96758 | author 2019-12-12T16:39:49+00:00 | commit 2019-12-12T16:39:49+00:00 | Match 4.0.0
+0ba871d | author 2019-12-12T15:16:32+00:00 | commit 2019-12-12T15:16:32+00:00 | Refactor to use stores
+a6bd169 | author 2019-12-11T14:14:41+00:00 | commit 2019-12-11T14:14:41+00:00 | Merge pull request #394 from vlucas/shortcircuit-config
+a58c32f | author 2019-12-11T13:58:13+00:00 | commit 2019-12-11T13:58:13+00:00 | Moved reading out of the dotenv class

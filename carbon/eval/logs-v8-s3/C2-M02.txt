@@ -1,0 +1,300 @@
+61a3675 | author 2026-03-12T10:48:25+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #296 from matklad/matklad/plfix
+691fcd1 | author 2026-03-10T14:12:56+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #295 from matklad/matklad/plfix
+ac1f75a | author 2026-03-10T14:02:03+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #290 from alexanderkjall/run-tests-with-no-default-features
+87af8de | author 2026-03-10T14:01:27+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #292 from phil-opp/doc-fix
+b41b381 | author 2025-05-24T18:31:03+01:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #287 from AbeZbm/add-tests
+5d5b23b | author 2025-03-28T17:12:09+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #286 from briansmith/b/once-ref-dry
+763babc | author 2025-03-28T15:56:55+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #285 from briansmith/b/once-ref-cold
+54a725a | author 2025-03-28T09:42:56+00:00 | commit 2026-12-16T06:58:51+00:00 | Merge pull request #281 from briansmith/b/init-inner
+e8c3a03 | author 2025-03-28T09:37:32+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #280 from briansmith/b/self
+c48931a | author 2025-03-28T09:15:43+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #283 from briansmith/b/cast_mut
+4b87062 | author 2025-03-28T09:10:44+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #284 from briansmith/b/dry-get
+add3db6 | author 2025-03-27T16:53:08+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #278 from briansmith/b/weaken-release
+4335320 | author 2025-03-13T18:17:28+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #277 from briansmith/b/as-ptr
+1ad2da8 | author 2025-03-10T16:27:00+00:00 | commit 2026-12-16T06:58:50+00:00 | fix tests
+b58edf5 | author 2025-03-10T13:48:28+00:00 | commit 2026-12-16T06:58:50+00:00 | v1.21.0
+0f3523e | author 2025-03-10T13:42:10+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #275 from klkvr/klkvr/once-box-helpers
+e75f42d | author 2025-03-10T13:41:45+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #274 from briansmith/b/get_unchecked
+14d2d57 | author 2025-02-06T21:21:06+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #273 from briansmith/b/cold
+4312738 | author 2024-10-05T17:13:37+01:00 | commit 2026-12-16T06:58:50+00:00 | release 1.20.3
+10e83e0 | author 2024-10-05T17:10:44+01:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #267 from taiki-e/portable-atomic
+81e6b3e | author 2024-09-29T14:54:40+01:00 | commit 2026-12-16T06:58:50+00:00 | release 1.20.1
+9015eb2 | author 2024-09-29T14:40:51+01:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #265 from taiki-e/portable-atomic
+dfdd12f | author 2024-09-13T22:40:31+01:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #260 from brodycj/propagate-critical-section-to-portable-atomic
+ad79380 | author 2023-12-07T11:08:09+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #251 from taks/portable-atomic
+2d3cd57 | author 2023-08-21T18:07:30+01:00 | commit 2026-12-16T06:58:50+00:00 | clarify that MSRV does bump the minor version
+a12def2 | author 2023-07-14T17:01:42+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #245
+45d62d6 | author 2023-06-23T12:57:15+01:00 | commit 2026-12-16T06:58:50+00:00 | remove mention of incorrect msrv
+b62d7d4 | author 2023-06-04T12:17:34+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #241
+d35c38a | author 2023-06-04T12:08:48+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #240
+708688c | author 2023-06-04T11:55:57+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #239
+1d0d7d4 | author 2023-06-04T11:32:47+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #238
+ce8ac37 | author 2023-06-04T10:43:22+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #235
+b604149 | author 2023-06-04T11:30:28+01:00 | commit 2026-12-16T06:58:50+00:00 | reinstall explicit Send impl
+3cd64d3 | author 2023-06-04T11:29:59+01:00 | commit 2026-12-16T06:58:50+00:00 | Merge pull request #237 from Enselic/remove-unneeded-phantomdata
+fa73c71 | author 2023-06-04T00:04:45+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #236
+fd6307f | author 2023-06-03T19:39:49+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #233
+c4b99c8 | author 2023-05-29T10:01:06+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #231
+bb0be32 | author 2023-05-23T12:10:59+01:00 | commit 2026-12-16T06:58:50+00:00 | modernize docs
+cbbe56e | author 2023-05-23T07:43:23+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #228
+30bb1c0 | author 2023-02-14T15:21:55+00:00 | commit 2026-12-16T06:58:50+00:00 | Merge #222
+f5605e0 | author 2023-01-06T12:35:20+00:00 | commit 2026-12-16T06:58:50+00:00 | Fix build
+d6438d3 | author 2023-01-05T12:09:38+00:00 | commit 2026-12-16T06:58:50+00:00 | Bump version
+0a68ab8 | author 2022-11-10T10:39:06+00:00 | commit 2026-12-16T06:58:50+00:00 | Add more tests
+d4b1fd0 | author 2022-10-07T10:15:44+00:00 | commit 2026-12-16T06:58:50+00:00 | Performance tweak
+1b70da7 | author 2022-09-27T09:41:14+00:00 | commit 2026-12-16T06:58:50+00:00 | Handle empty input
+07067f2 | author 2022-09-19T10:10:10+00:00 | commit 2026-12-16T06:58:50+00:00 | Add docs
+1d37a2b | author 2022-08-25T13:28:51+00:00 | commit 2026-12-16T06:58:50+00:00 | Clean up
+7c405a0 | author 2022-07-05T13:15:22+00:00 | commit 2026-12-16T06:58:50+00:00 | Fix typo
+a995ad0 | author 2022-05-10T18:47:51+00:00 | commit 2026-12-16T06:58:50+00:00 | Add CI config
+a97e3cf | author 2022-05-10T14:51:22+00:00 | commit 2026-12-16T06:58:50+00:00 | Improve error handling
+e6b1cb0 | author 2022-03-04T10:58:16+00:00 | commit 2026-12-16T06:58:50+00:00 | Add examples
+89b1d23 | author 2022-02-07T12:35:13+00:00 | commit 2026-12-16T06:58:50+00:00 | Update README
+78ab172 | author 2023-02-14T11:20:34+00:00 | commit 2023-02-14T11:20:34+00:00 | Merge #219
+6e351e5 | author 2023-02-13T22:34:44-05:00 | commit 2023-02-13T22:36:50-05:00 | Use AtomicPtr for race::OnceRef to avoid ptr-int-ptr casts (keeping provenance intact)
+d706539 | author 2023-01-02T17:06:15+00:00 | commit 2023-01-02T17:06:15+00:00 | Merge #214
+cc07949 | author 2023-01-02T16:49:25+01:00 | commit 2023-01-02T16:51:31+01:00 | Explain safety of `unsync::OnceCell::get(&self)` in more detail
+af9d29c | author 2022-12-31T17:17:43+00:00 | commit 2022-12-31T17:18:05+00:00 | drop useless arg
+85e372f | author 2022-12-29T17:24:23+00:00 | commit 2022-12-29T17:24:23+00:00 | Merge #213
+fae9f73 | author 2022-12-24T18:33:19-08:00 | commit 2022-12-28T23:58:56-08:00 | Add once_cell::race::OnceRef
+0d0dae1 | author 2022-12-24T18:11:21+00:00 | commit 2022-12-24T18:11:21+00:00 | Merge #212
+e94003a | author 2022-12-24T16:02:10+00:00 | commit 2022-12-24T16:02:10+00:00 | Removed Debug impls to de-clutter example
+3f750e1 | author 2022-12-23T21:42:59+00:00 | commit 2022-12-23T21:42:59+00:00 | Fixed `LateInit` example stack overflow
+ba8b9fe | author 2022-11-25T15:48:43+00:00 | commit 2022-11-25T15:48:43+00:00 | Merge #209
+ea438d8 | author 2022-11-25T15:42:19+00:00 | commit 2022-11-25T15:42:19+00:00 | Merge #210
+f68835a | author 2022-11-25T15:39:59+00:00 | commit 2022-11-25T15:39:59+00:00 | fix miri tests
+6d46f40 | author 2022-11-10T15:02:43+01:00 | commit 2022-11-10T15:02:43+01:00 | Add references to generic_once_cell
+47bf9ae | author 2022-11-10T14:57:44+01:00 | commit 2022-11-10T14:57:44+01:00 | Readme: Sync related crates to docs
+18e47d7 | author 2022-10-29T08:56:29+00:00 | commit 2022-10-29T08:56:29+00:00 | Merge #206
+06ff1bd | author 2022-10-29T09:32:32+01:00 | commit 2022-10-29T09:32:32+01:00 | publish 1.16.0
+04e1d59 | author 2022-10-22T19:14:56+00:00 | commit 2022-10-22T19:14:56+00:00 | Merge #204
+32ba3f8 | author 2022-10-22T20:13:44+01:00 | commit 2022-10-22T20:13:44+01:00 | clarify MSRV
+0ebafa5 | author 2022-10-22T18:25:57+00:00 | commit 2022-10-22T18:25:57+00:00 | Merge #203
+cb85e6b | author 2022-10-22T19:18:21+01:00 | commit 2022-10-22T19:25:26+01:00 | publish 1.16.0-pre.1
+b56e329 | author 2022-10-22T15:54:11+00:00 | commit 2022-10-22T15:54:11+00:00 | Merge #195
+7d9afdb | author 2022-09-17T05:32:52+02:00 | commit 2022-10-06T03:49:00+02:00 | Add comment explaining `Mutex<unsync::OnceCell>`.
+32dada4 | author 2022-09-17T05:29:27+02:00 | commit 2022-10-06T03:49:00+02:00 | Fix features.
+23d1290 | author 2022-09-17T05:07:43+02:00 | commit 2022-10-06T03:49:00+02:00 | Decrease `critical-section` version.
+3f69187 | author 2022-09-17T05:06:59+02:00 | commit 2022-10-06T03:48:59+02:00 | Clean up code.
+223c247 | author 2022-09-17T04:53:36+02:00 | commit 2022-10-06T03:48:59+02:00 | Use `std` implementation when both `std` and `critical-section` features are enabled.
+fc9fe18 | author 2022-09-17T04:53:11+02:00 | commit 2022-10-06T03:48:59+02:00 | Remove `*` imports.
+5616236 | author 2022-09-17T04:52:52+02:00 | commit 2022-10-06T03:48:59+02:00 | Remove `critical-section` patch.
+1194a69 | author 2022-09-17T05:24:46+02:00 | commit 2022-10-06T03:48:59+02:00 | Add CI task for `critical-section` feature.
+cc0485f | author 2022-09-07T07:24:16+02:00 | commit 2022-10-06T03:48:59+02:00 | Always use `atomic-polyfill` with `critical-section` implementation.
+0496e9d | author 2022-09-07T06:50:24+02:00 | commit 2022-10-06T03:48:59+02:00 | Fix `is_initialized` and use atomics if available.
+16a53bc | author 2022-09-07T06:09:41+02:00 | commit 2022-10-06T03:48:58+02:00 | Reenable some tests.
+fb0fe8c | author 2022-09-07T05:23:40+02:00 | commit 2022-10-06T03:48:58+02:00 | Fix feature.
+94a7114 | author 2022-09-07T04:58:33+02:00 | commit 2022-10-06T03:48:58+02:00 | Change `critical-section` implementation to not use spin-lock.
+51e61f1 | author 2022-09-06T08:52:11+02:00 | commit 2022-10-06T03:48:57+02:00 | Add `no_std` implementation based on `critical-section`.
+97edd07 | author 2022-09-20T20:10:05+00:00 | commit 2022-09-20T20:10:05+00:00 | Merge #200
+f5264bb | author 2022-09-20T21:06:17+01:00 | commit 2022-09-20T21:06:17+01:00 | release 1.15.0
+a0aeb9b | author 2022-09-15T23:31:24+00:00 | commit 2022-09-15T23:31:24+00:00 | Merge #199
+1d8a90d | author 2022-09-16T00:30:57+01:00 | commit 2022-09-16T00:30:57+01:00 | fix token name
+5ca60af | author 2022-09-15T23:15:41+00:00 | commit 2022-09-15T23:15:41+00:00 | Merge #198
+99c67b7 | author 2022-09-16T00:09:56+01:00 | commit 2022-09-16T00:15:03+01:00 | 1.15.0
+b68bee9 | author 2022-09-16T00:09:12+01:00 | commit 2022-09-16T00:10:20+01:00 | edition 2021
+8e47e43 | author 2022-09-16T00:08:41+01:00 | commit 2022-09-16T00:10:20+01:00 | always implement unwind safe
+8ec240e | author 2022-09-16T00:00:37+01:00 | commit 2022-09-16T00:10:20+01:00 | MSRV is 1.56
+2487d34 | author 2022-09-15T22:57:46+00:00 | commit 2022-09-15T22:57:46+00:00 | Merge #197
+8685ed5 | author 2022-09-15T23:44:35+01:00 | commit 2022-09-15T23:57:11+01:00 | modernize CI
+df34da6 | author 2022-09-02T11:48:34+00:00 | commit 2022-09-02T11:48:34+00:00 | Merge #193
+ceff838 | author 2022-09-02T12:48:03+01:00 | commit 2022-09-02T12:48:03+01:00 | Update CHANGELOG.md
+02f8b9f | author 2022-09-02T07:41:19+02:00 | commit 2022-09-02T07:41:19+02:00 | Fix unnecesary mut
+cca53a4 | author 2022-09-02T07:36:24+02:00 | commit 2022-09-02T07:36:24+02:00 | Use force_mut return mut ref in test
+d3e28a5 | author 2022-09-02T07:25:34+02:00 | commit 2022-09-02T07:25:34+02:00 | Formatting tests missing line
+a9fb2d3 | author 2022-09-02T07:22:55+02:00 | commit 2022-09-02T07:22:55+02:00 | Remove changelog oncecell notes
+8f6ca60 | author 2022-09-02T07:22:18+02:00 | commit 2022-09-02T07:22:18+02:00 | Remove oncecell mut extensions tests
+180305a | author 2022-09-02T07:21:15+02:00 | commit 2022-09-02T07:21:15+02:00 | Remove oncecell mut extensions
+8b19199 | author 2022-09-02T07:18:16+02:00 | commit 2022-09-02T07:18:16+02:00 | Remove get_mut_unchecked
+2ff6d0e | author 2022-09-01T16:13:38+02:00 | commit 2022-09-01T16:13:38+02:00 | Fix get_mut_unchecked, used get instead of get_mut
+e68da06 | author 2022-09-01T16:10:33+02:00 | commit 2022-09-01T16:10:33+02:00 | Fix tests
+f8d5f76 | author 2022-09-01T16:10:24+02:00 | commit 2022-09-01T16:10:24+02:00 | Implemented get_mut_unchecked to imp_std
+61346b3 | author 2022-09-01T15:55:49+02:00 | commit 2022-09-01T15:55:49+02:00 | Use &mut for get_mut_unchecked
+59ea68e | author 2022-09-01T15:03:41+02:00 | commit 2022-09-01T15:03:41+02:00 | Added try_insert_mut for sync::OnceCell
+eef42a7 | author 2022-09-01T14:17:31+02:00 | commit 2022-09-01T14:17:31+02:00 | Modify cargo version
+2b0da3e | author 2022-09-01T14:17:09+02:00 | commit 2022-09-01T14:17:09+02:00 | Added changelog notes
+e4f38c1 | author 2022-09-01T14:16:58+02:00 | commit 2022-09-01T14:16:58+02:00 | Added sync::Lazy version of `force_mut` and `get_mut`
+5c75c22 | author 2022-09-01T13:13:52+02:00 | commit 2022-09-01T14:08:20+02:00 | Added force_mut and get_mut tests to it.rs
+fcdf154 | author 2022-09-01T11:28:54+02:00 | commit 2022-09-01T14:08:20+02:00 | Implement force_mut and get_mut for unsync::Lazy
+ef1d848 | author 2022-09-01T14:07:12+02:00 | commit 2022-09-01T14:07:12+02:00 | Add changelog notes
+a7db7ad | author 2022-09-01T14:06:58+02:00 | commit 2022-09-01T14:06:58+02:00 | Add OnceCell extension mut API tests to it.rs
+d353abd | author 2022-09-01T13:44:48+02:00 | commit 2022-09-01T13:44:48+02:00 | Implemented mut api for sync::OnceCell
+7a19949 | author 2022-09-01T12:44:58+02:00 | commit 2022-09-01T12:44:58+02:00 | Implemented get_mut_or_init and get_mut_or_try_init
+14cd81e | author 2022-09-01T12:23:38+02:00 | commit 2022-09-01T12:23:38+02:00 | Implemented try_insert_mut
+932c3ec | author 2022-08-22T10:54:10+00:00 | commit 2022-08-22T10:54:10+00:00 | Merge #192
+2600185 | author 2022-08-22T16:20:14+08:00 | commit 2022-08-22T16:20:14+08:00 | fix lazy_static example bug
+865ab57 | author 2022-08-16T12:59:18+00:00 | commit 2022-08-16T12:59:18+00:00 | Merge #191
+d997723 | author 2022-08-16T13:41:08+01:00 | commit 2022-08-16T13:57:55+01:00 | simplify strict-provenance polyfill
+f4645cb | author 2022-08-16T12:48:11+00:00 | commit 2022-08-16T12:48:11+00:00 | Merge #190
+08b6dc1 | author 2022-08-16T12:10:24+00:00 | commit 2022-08-16T12:10:24+00:00 | Merge #185
+be10103 | author 2022-08-13T10:05:01-04:00 | commit 2022-08-13T10:05:01-04:00 | bump atomic-polyfill from 0.1 to 1
+65dd455 | author 2022-08-13T10:01:35-04:00 | commit 2022-08-13T10:01:35-04:00 | correct minor typo
+dd413a9 | author 2022-07-04T12:44:26-04:00 | commit 2022-07-30T18:06:37-04:00 | Paste in enough of sptr to have a ptr.map_addr
+ed7a1b7 | author 2022-06-10T13:43:55-04:00 | commit 2022-07-30T18:06:37-04:00 | Keep provenance intact by avoiding ptr-int-ptr
+eda22ce | author 2022-07-04T23:45:13+00:00 | commit 2022-07-04T23:45:13+00:00 | Merge #183
+2b0e3e5 | author 2022-07-05T07:25:36+09:00 | commit 2022-07-05T07:25:36+09:00 | Publish 1.13.0
+61e27f9 | author 2022-06-21T12:41:06+09:00 | commit 2022-07-05T07:22:34+09:00 | Add a `Lazy::get` function, similar to `OnceCell::get`
+2be67cc | author 2022-07-04T10:30:00+00:00 | commit 2022-07-04T10:30:00+00:00 | Merge #187
+c2ce5bd | author 2022-07-04T11:28:14+01:00 | commit 2022-07-04T11:28:34+01:00 | remove incorrect debug assert
+2cdfc1e | author 2022-06-26T20:33:15+00:00 | commit 2022-06-26T20:33:15+00:00 | Merge #184
+b7839ed | author 2022-06-26T15:31:23-04:00 | commit 2022-06-26T15:31:23-04:00 | reduce iteration counts for Miri
+c1a3827 | author 2022-06-26T15:25:46-04:00 | commit 2022-06-26T15:25:46-04:00 | Miri has gained some more features
+485aaa8 | author 2022-05-30T08:05:56+00:00 | commit 2022-05-30T08:05:56+00:00 | Merge #180
+a36132d | author 2022-05-30T16:58:29+09:00 | commit 2022-05-30T16:58:29+09:00 | Fix comment of not new but get_mut
+a8fffbb | author 2022-05-30T16:47:24+09:00 | commit 2022-05-30T16:47:24+09:00 | Fix comments
+9879c77 | author 2022-05-23T13:24:25+00:00 | commit 2022-05-23T13:24:25+00:00 | Merge #179
+9f43e04 | author 2022-05-23T14:00:44+01:00 | commit 2022-05-23T14:06:50+01:00 | publish v1.12.0
+62b4579 | author 2022-05-20T15:14:26+00:00 | commit 2022-05-20T15:14:26+00:00 | Merge #177
+c935154 | author 2022-05-18T17:25:40+01:00 | commit 2022-05-20T16:13:15+01:00 | add OnceCell::wait
+12f283f | author 2022-05-19T15:28:28+00:00 | commit 2022-05-19T15:28:28+00:00 | Merge #178
+443d23c | author 2022-05-19T16:24:37+01:00 | commit 2022-05-19T16:24:37+01:00 | readability
+39a47e3 | author 2022-05-19T16:22:40+01:00 | commit 2022-05-19T16:22:40+01:00 | release 1.11.0
+5386606 | author 2022-05-19T16:15:10+01:00 | commit 2022-05-19T16:15:10+01:00 | fix deadlock
+0067580 | author 2022-05-19T14:02:26+01:00 | commit 2022-05-19T14:02:26+01:00 | use exchange_weak
+662fcf9 | author 2022-05-18T18:46:17+01:00 | commit 2022-05-18T18:46:17+01:00 | replace parking_lot with parking_lot_core
+b57c774 | author 2022-03-19T10:06:23+00:00 | commit 2022-03-19T10:06:23+00:00 | Merge #175
+580fb72 | author 2022-03-18T17:07:38+00:00 | commit 2022-03-18T17:07:38+00:00 | Note that Acquire/Release is necessary in OnceBox
+7d45ce0 | author 2022-03-17T19:03:29+00:00 | commit 2022-03-17T19:03:29+00:00 | Explain the atomic orderings used in race
+090caea | author 2022-03-03T21:19:45+00:00 | commit 2022-03-03T21:19:45+00:00 | Merge #170
+f35e353 | author 2022-03-03T22:16:57+01:00 | commit 2022-03-03T22:16:57+01:00 | Update `crossbeam-utils` dev-dependency
+82fd676 | author 2022-03-03T22:12:55+01:00 | commit 2022-03-03T22:13:02+01:00 | Add tests for `OnceCell::with_value`
+65d29b3 | author 2022-02-05T16:39:05+01:00 | commit 2022-03-03T22:06:09+01:00 | Update CHANGELOG
+cef50fd | author 2022-02-05T16:35:16+01:00 | commit 2022-03-03T22:05:01+01:00 | Override `Clone::clone_from` for `OnceCell`
+6c09280 | author 2022-02-05T16:25:23+01:00 | commit 2022-03-03T22:05:01+01:00 | Add `OnceCell::with_value`
+c3a3ede | author 2022-03-03T18:48:31+00:00 | commit 2022-03-03T18:48:31+00:00 | Merge #174
+c3f11bb | author 2022-03-03T10:43:31-08:00 | commit 2022-03-03T10:44:08-08:00 | Bump version and add a changelog entry for parking_lot upgrade.
+8737ec3 | author 2022-03-03T09:31:25-08:00 | commit 2022-03-03T09:31:43-08:00 | Upgrade parking_lot.
+64ef4a0 | author 2022-02-17T10:53:43+00:00 | commit 2022-02-17T10:53:43+00:00 | Merge #172
+99cc25c | author 2022-02-16T23:20:57-08:00 | commit 2022-02-16T23:20:57-08:00 | Switch badge to GitHub Actions and remove outdated file references
+68b2d76 | author 2021-12-25T13:05:34+00:00 | commit 2021-12-25T13:05:34+00:00 | Merge #169
+abd4c78 | author 2021-12-24T18:01:47+03:00 | commit 2021-12-24T18:01:47+03:00 | Fix typo
+dd8ff8a | author 2021-12-17T08:27:41+00:00 | commit 2021-12-17T08:27:41+00:00 | Merge #168
+7a5fca7 | author 2021-12-17T14:20:17+08:00 | commit 2021-12-17T14:20:17+08:00 | doc: fix a typo
+44852cc | author 2021-12-14T13:14:24+00:00 | commit 2021-12-14T13:14:24+00:00 | Merge #165
+12ccfec | author 2021-12-14T13:52:14+01:00 | commit 2021-12-14T13:52:14+01:00 | Bump version and edit Changelog
+133096d | author 2021-12-01T11:42:15+01:00 | commit 2021-12-01T11:42:15+01:00 | Add an atomic-polyfill optional dependancy
+7b2943b | author 2021-09-14T14:08:18+00:00 | commit 2021-09-14T14:08:18+00:00 | Merge #160
+702ff21 | author 2021-09-14T21:58:50+08:00 | commit 2021-09-14T21:58:50+08:00 | Remove an unwrap
+f92720a | author 2021-06-22T18:39:57+00:00 | commit 2021-06-22T18:39:57+00:00 | Merge #154
+c559b03 | author 2021-06-22T11:31:23-07:00 | commit 2021-06-22T11:31:23-07:00 | Document the allowed violation of the "once" invariant for `&mut self` methods.
+8671ffc | author 2021-06-13T09:35:10+00:00 | commit 2021-06-13T09:35:10+00:00 | Merge #152
+75e6877 | author 2021-06-13T12:34:03+03:00 | commit 2021-06-13T12:34:03+03:00 | stabilize try_insert method
+0abfb97 | author 2021-05-29T13:32:20+00:00 | commit 2021-05-29T13:32:20+00:00 | Merge #151
+500dc2a | author 2021-05-28T22:56:27+03:00 | commit 2021-05-29T16:30:23+03:00 | Add try insert
+70200fa | author 2021-05-04T18:37:08+00:00 | commit 2021-05-04T18:37:08+00:00 | Merge #150
+3a839fb | author 2021-05-04T21:36:35+03:00 | commit 2021-05-04T21:36:35+03:00 | minor, clearer name for Cargo.lock.min
+064d047 | author 2021-03-10T09:08:53+00:00 | commit 2021-03-10T09:08:53+00:00 | Merge #147
+ca03191 | author 2021-03-10T12:08:30+03:00 | commit 2021-03-10T12:08:30+03:00 | Cleanup docs
+d5d7332 | author 2021-03-08T09:07:13+00:00 | commit 2021-03-08T09:07:13+00:00 | Merge #146
+113e07a | author 2021-03-08T12:06:10+03:00 | commit 2021-03-08T12:06:10+03:00 | Call attention to a footgun
+f33365a | author 2021-03-06T14:16:05+00:00 | commit 2021-03-06T14:16:05+00:00 | Merge #144
+3597a2a | author 2021-03-06T17:13:10+03:00 | commit 2021-03-06T17:15:32+03:00 | Add TestResource recipe
+6286eac | author 2021-03-02T15:10:31+00:00 | commit 2021-03-02T15:10:31+00:00 | Merge #142
+3872664 | author 2021-03-02T18:09:36+03:00 | commit 2021-03-02T18:09:36+03:00 | publish 1.7.2
+7fcca37 | author 2021-03-02T14:43:57+00:00 | commit 2021-03-02T14:43:57+00:00 | Merge #140
+44ea2f2 | author 2021-03-02T22:17:41+08:00 | commit 2021-03-02T22:34:40+08:00 | Update
+f1272e5 | author 2021-03-02T15:46:39+08:00 | commit 2021-03-02T22:12:42+08:00 | Use initialize_inner
+9623f71 | author 2021-03-02T13:36:11+08:00 | commit 2021-03-02T22:12:42+08:00 | Improve `imp_pl` size
+2a769dd | author 2021-03-02T08:38:58+00:00 | commit 2021-03-02T08:38:58+00:00 | Merge #141
+9f97e64 | author 2021-03-02T00:36:31-08:00 | commit 2021-03-02T00:36:31-08:00 | Bump to v1.7.1
+526ac09 | author 2021-03-01T23:08:47-08:00 | commit 2021-03-01T23:08:47-08:00 | Also run alloc tests in CI.
+a52c8ee | author 2021-03-01T23:04:00-08:00 | commit 2021-03-01T23:04:00-08:00 | Fix race::OnceBox<T>: Default to not require T: Default
+979a68e | author 2021-02-24T16:46:16+00:00 | commit 2021-02-24T16:46:16+00:00 | Merge #138
+024a555 | author 2021-02-24T19:45:40+03:00 | commit 2021-02-24T19:45:40+03:00 | Release 1.7.0
+da01f25 | author 2021-02-24T15:44:07+00:00 | commit 2021-02-24T15:44:07+00:00 | Merge #137
+becaede | author 2021-02-24T09:51:14-05:00 | commit 2021-02-24T10:08:35-05:00 | Convert race to a default-enabled feature for targets without atomics.
+97027d5 | author 2021-02-22T10:29:23+00:00 | commit 2021-02-22T10:29:23+00:00 | Merge #131
+ca1bfa1 | author 2020-12-07T20:30:18+03:00 | commit 2021-02-22T13:28:42+03:00 | publish 1.6.0
+5e836fb | author 2020-12-07T18:20:56+03:00 | commit 2021-02-22T13:28:42+03:00 | Add Lazy::into_value
+1d2ddbb | author 2021-02-22T10:22:14+00:00 | commit 2021-02-22T10:22:14+00:00 | Merge #135
+fb50ede | author 2021-02-21T18:07:05+03:00 | commit 2021-02-22T13:20:08+03:00 | Migrate from deprecated compare_and_swap to compare_exchange
+d8ae94e | author 2021-02-21T17:50:31+03:00 | commit 2021-02-22T13:20:02+03:00 | Stabilize the `race` module
+6e30f21 | author 2020-12-07T17:01:49+00:00 | commit 2020-12-07T17:01:49+00:00 | Merge #130
+e1d5db0 | author 2020-12-07T20:00:53+03:00 | commit 2020-12-07T20:00:53+03:00 | Disable test which gives false positive with miri
+d495f4a | author 2020-12-07T18:06:00+03:00 | commit 2020-12-07T18:06:00+03:00 | Clarify docs regarding parking_lot
+a648913 | author 2020-11-27T11:24:12+01:00 | commit 2020-11-27T11:24:12+01:00 | Merge pull request #128 from arzg/fix-readme-img
+15d4d94 | author 2020-11-27T08:37:33+11:00 | commit 2020-11-27T08:37:33+11:00 | Remove height attribute from logo in README
+a841df8 | author 2020-11-12T12:44:11+00:00 | commit 2020-11-12T12:44:11+00:00 | Merge #126
+15d13b7 | author 2020-11-12T13:43:38+01:00 | commit 2020-11-12T13:43:38+01:00 | publish v1.5.2
+d7abfc9 | author 2020-11-12T10:08:51+00:00 | commit 2020-11-12T10:08:51+00:00 | Merge #125
+6fb5265 | author 2020-11-12T11:08:27+01:00 | commit 2020-11-12T11:08:27+01:00 | Minimize unsafe scope
+4ee14b3 | author 2020-11-11T11:21:53+00:00 | commit 2020-11-11T11:21:53+00:00 | Merge #124
+f5e4d20 | author 2020-11-11T12:21:20+01:00 | commit 2020-11-11T12:21:20+01:00 | Switch doc style
+80e699c | author 2020-11-11T12:20:47+01:00 | commit 2020-11-11T12:20:47+01:00 | Mention unstable APIs in std
+2f3eacc | author 2020-11-11T10:03:09+00:00 | commit 2020-11-11T10:03:09+00:00 | Merge #123
+6ff9073 | author 2020-11-11T10:59:39+01:00 | commit 2020-11-11T11:02:01+01:00 | publish v1.5.1
+c897f61 | author 2020-11-11T10:56:59+01:00 | commit 2020-11-11T11:02:01+01:00 | Some docs
+214340b | author 2020-11-11T10:47:22+01:00 | commit 2020-11-11T11:02:01+01:00 | Fix race set method
+8c9e681 | author 2020-11-11T10:13:12+01:00 | commit 2020-11-11T11:02:01+01:00 | Reduce number of cfg for race
+207fa02 | author 2020-11-11T08:40:39+00:00 | commit 2020-11-11T08:40:39+00:00 | Merge #121
+bf902c7 | author 2020-11-11T08:35:05+00:00 | commit 2020-11-11T08:35:05+00:00 | Merge #122
+b295697 | author 2020-11-11T09:34:23+01:00 | commit 2020-11-11T09:34:23+01:00 | :arrow_up: MSRV
+b596c52 | author 2020-11-10T20:39:26-08:00 | commit 2020-11-10T20:39:26-08:00 | feature gate alloc crate
+dfb0a28 | author 2020-11-10T20:19:51-08:00 | commit 2020-11-10T20:19:51-08:00 | make once_cell::race::OnceBox available in alloc
+b1f2b57 | author 2020-11-11T01:48:04+00:00 | commit 2020-11-11T01:48:04+00:00 | Merge #118
+21120a9 | author 2020-11-11T02:32:23+01:00 | commit 2020-11-11T02:47:40+01:00 | Add "first one wins" no_std-compatible flavor
+63205d5 | author 2020-11-11T01:01:37+00:00 | commit 2020-11-11T01:01:37+00:00 | Merge #119
+308500a | author 2020-11-11T01:07:16+01:00 | commit 2020-11-11T02:00:11+01:00 | Document lateinit pattern
+7f5f231 | author 2020-11-11T00:54:22+00:00 | commit 2020-11-11T00:54:22+00:00 | Merge #120
+abc8bcd | author 2020-11-11T01:29:51+01:00 | commit 2020-11-11T01:38:33+01:00 | Switch to xaction for CI
+0d8a1b9 | author 2020-10-12T22:31:39+00:00 | commit 2020-10-12T22:31:39+00:00 | Merge #116
+2720185 | author 2020-10-13T01:27:46+03:00 | commit 2020-10-13T01:27:46+03:00 | remove fixme
+af70a46 | author 2020-08-19T10:03:41+00:00 | commit 2020-08-19T10:03:41+00:00 | Merge #112
+bdea5a6 | author 2020-08-19T11:46:28+02:00 | commit 2020-08-19T11:47:23+02:00 | enable some thread-using tests on Miri
+f479161 | author 2020-08-19T08:34:44+00:00 | commit 2020-08-19T08:34:44+00:00 | Merge #111
+2efe657 | author 2020-08-19T10:34:19+02:00 | commit 2020-08-19T10:34:19+02:00 | Miri supports threads now
+d6b9907 | author 2020-08-17T23:01:41+02:00 | commit 2020-08-17T23:01:48+02:00 | ignore code
+82b35fe | author 2020-08-17T20:54:54+00:00 | commit 2020-08-17T20:54:54+00:00 | Merge #110
+9c07280 | author 2020-08-17T22:54:17+02:00 | commit 2020-08-17T22:54:17+02:00 | v1.4.1
+d529514 | author 2020-08-17T22:46:27+02:00 | commit 2020-08-17T22:46:27+02:00 | Make OnceCell pass drock
+b340c76 | author 2020-08-17T20:28:19+00:00 | commit 2020-08-17T20:28:19+00:00 | Merge #109
+a4cf20a | author 2020-08-08T14:35:47-05:00 | commit 2020-08-08T14:35:47-05:00 | Update parking_lot to 0.11
+0b65b15 | author 2020-05-28T08:11:39+00:00 | commit 2020-05-28T08:11:39+00:00 | Merge #107
+101f4b0 | author 2020-05-27T13:47:49-04:00 | commit 2020-05-27T13:47:49-04:00 | fix typo
+e5c4a86 | author 2020-05-22T00:40:46+02:00 | commit 2020-05-22T00:40:46+02:00 | Make it clearer that the "core" API is not the whole API
+311c334 | author 2020-05-14T01:41:50+02:00 | commit 2020-05-14T01:42:28+02:00 | Release 1.4.0
+d9e0626 | author 2020-05-13T23:35:58+00:00 | commit 2020-05-13T23:35:58+00:00 | Merge #103
+b968b0b | author 2020-05-14T01:34:59+02:00 | commit 2020-05-14T01:34:59+02:00 | Cleanup std impl
+def06fc | author 2020-05-14T01:25:57+02:00 | commit 2020-05-14T01:25:57+02:00 | Update changelog
+84175e2 | author 2020-05-14T01:25:50+02:00 | commit 2020-05-14T01:25:50+02:00 | Cleanup parking lot impl
+a250eb5 | author 2020-05-13T23:00:05+00:00 | commit 2020-05-13T23:00:05+00:00 | Merge #101
+8f3afd2 | author 2020-05-14T00:59:32+02:00 | commit 2020-05-14T00:59:32+02:00 | Add Changelog entry
+eb4a57a | author 2020-05-14T00:55:45+02:00 | commit 2020-05-14T00:59:24+02:00 | Remove unneded info from docs
+c517b94 | author 2020-05-14T00:55:24+02:00 | commit 2020-05-14T00:55:24+02:00 | Restore compat with 1.31.1
+8a322d0 | author 2020-05-14T00:35:50+02:00 | commit 2020-05-14T00:35:50+02:00 | Merge pull request #100 from sunshowers/reset
+4d8cbfd | author 2020-05-04T15:05:08-07:00 | commit 2020-05-05T13:38:48-07:00 | [once_cell] add a `take` method
+4f974ef | author 2020-04-10T12:56:07+00:00 | commit 2020-04-10T12:56:07+00:00 | Merge #99
+2f0fd3e | author 2020-04-07T23:23:12+02:00 | commit 2020-04-07T23:23:12+02:00 | miri: enable leakcheck
+3835d6e | author 2020-04-01T22:00:25+00:00 | commit 2020-04-01T22:00:25+00:00 | Merge #97
+49e5435 | author 2020-04-01T14:53:27-07:00 | commit 2020-04-01T14:53:27-07:00 | Upgrade crossbeam-utils to 0.7
+ac9bbfa | author 2020-03-23T11:58:19+00:00 | commit 2020-03-23T11:58:19+00:00 | Merge #95
+7c80078 | author 2020-03-21T21:14:21+01:00 | commit 2020-03-21T21:14:21+01:00 | add links & fix grammar mistakes
+5978d18 | author 2020-02-04T16:22:38+00:00 | commit 2020-02-04T16:22:38+00:00 | Merge #91
+0361fb3 | author 2020-02-02T14:22:35+01:00 | commit 2020-02-02T14:22:35+01:00 | Refactor accordingly to feedback
+b9315ef | author 2020-02-02T13:50:06+01:00 | commit 2020-02-02T13:50:06+01:00 | Remove redundant #[inline] attributes
+d7a196a | author 2020-01-29T19:48:59+01:00 | commit 2020-01-29T19:48:59+01:00 | Use MaybeUninit for parking_lot based OnceCell
+ecc9468 | author 2020-01-29T19:45:29+01:00 | commit 2020-01-29T19:45:29+01:00 | Upgrade parking_lot to 0.10 version and bump up MSRV for it to 1.36.0
+2ab9611 | author 2020-01-29T19:42:02+01:00 | commit 2020-01-29T19:42:02+01:00 | Make imp::OnceCell::value private and move accessors implementations to submodules
+171bc60 | author 2020-01-29T19:36:42+01:00 | commit 2020-01-29T19:36:42+01:00 | Fix rustfmt and rustdocs in examples/
+ea4634c | author 2020-01-17T14:20:47+00:00 | commit 2020-01-17T14:20:47+00:00 | Merge #88
+5151557 | author 2020-01-17T15:10:34+01:00 | commit 2020-01-17T15:20:04+01:00 | Don't require Debug bound closure for Lazy
+976b437 | author 2020-01-14T17:35:32+00:00 | commit 2020-01-14T17:35:32+00:00 | Merge #87
+034b9c2 | author 2020-01-14T18:34:48+01:00 | commit 2020-01-14T18:34:48+01:00 | Release 1.3.0
+74d9bf5 | author 2020-01-14T17:28:53+00:00 | commit 2020-01-14T17:28:53+00:00 | Merge #86
+fa5cf7c | author 2020-01-14T18:28:10+01:00 | commit 2020-01-14T18:28:10+01:00 | Implement DerefMut for Lazy
+3353532 | author 2020-01-03T11:09:00+00:00 | commit 2020-01-03T11:09:00+00:00 | Merge #85
+8e4ded0 | author 2020-01-03T12:04:49+01:00 | commit 2020-01-03T12:07:59+01:00 | Document synchronization effects of OnceCell
+35a54df | author 2020-01-03T11:04:43+00:00 | commit 2020-01-03T11:04:43+00:00 | Merge #84
+59dcbb5 | author 2020-01-02T20:38:17-05:00 | commit 2020-01-02T20:38:17-05:00 | Fix typo in docs
+fad2457 | author 2020-01-01T13:29:48+00:00 | commit 2020-01-01T13:29:48+00:00 | Merge #81
+fc5ba2c | author 2020-01-01T14:28:20+01:00 | commit 2020-01-01T14:28:20+01:00 | Incorporate latest changes from std
+de25155 | author 2020-01-01T12:49:39+00:00 | commit 2020-01-01T12:49:39+00:00 | Merge #80
+ae1a2ed | author 2020-01-01T13:46:45+01:00 | commit 2020-01-01T13:48:27+01:00 | Paper over unfortunate --all-targets interaction
+49be61b | author 2019-12-09T17:28:06+00:00 | commit 2019-12-09T17:28:06+00:00 | Merge #78
+d6ea341 | author 2019-12-09T18:11:21+01:00 | commit 2019-12-09T18:13:48+01:00 | Miri: ignore memory leaks so that we can test more things
+b0ad693 | author 2019-12-07T12:18:47+00:00 | commit 2019-12-07T12:18:47+00:00 | Merge #77
+0070be9 | author 2019-12-07T13:04:23+01:00 | commit 2019-12-07T13:04:23+01:00 | Miri now supports panics
+38a89bc | author 2019-11-03T18:12:43+00:00 | commit 2019-11-03T18:12:43+00:00 | Merge #73
+0db5728 | author 2019-11-03T14:18:30+01:00 | commit 2019-11-03T14:25:20+01:00 | Benchmark acquire overhead
+497d356 | author 2019-11-03T14:18:00+01:00 | commit 2019-11-03T14:18:00+01:00 | Add test if a OnceCell properly synchronizes.
+2b58c3e | author 2019-11-01T08:30:44+00:00 | commit 2019-11-01T08:30:44+00:00 | Merge #70

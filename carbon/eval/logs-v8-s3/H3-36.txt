@@ -1,0 +1,49 @@
+dca509f | author 2024-09-18T10:46:55-07:00 | commit 2024-09-18T10:46:55-07:00 | add a more detailed description of SAM 2 in README.md
+2418a1d | author 2024-09-16T21:30:10-07:00 | commit 2024-09-16T21:30:10-07:00 | add a more detailed description of SAM 2 in README.md
+526fd06 | author 2024-09-03T09:20:28-07:00 | commit 2024-09-03T09:20:28-07:00 | add a link to SAM 2 in README.md
+6fdee8f | author 2023-05-02T08:32:18-07:00 | commit 2023-05-02T08:32:18-07:00 | Merge pull request #73 from calebrob6/visualization_speed
+0cfbf7c | author 2023-04-06T22:53:15-07:00 | commit 2023-05-02T03:18:33+00:00 | Speeding up the visualization of masks
+567662b | author 2023-04-15T10:40:48-07:00 | commit 2023-04-15T10:40:48-07:00 | Fix incorrect shape in ResizeLongestSide.apply_image_torch.
+02acff7 | author 2023-04-15T10:34:28-07:00 | commit 2023-04-15T10:34:33-07:00 | Fix lint.
+3518c86 | author 2023-04-13T08:51:39-07:00 | commit 2023-04-13T08:51:39-07:00 | Update demo copyright headers.
+c191083 | author 2023-04-10T22:53:23+09:30 | commit 2023-04-12T11:55:29-07:00 | Corrected docstring typo of class PatchEmbed
+150e581 | author 2023-04-12T16:20:41+05:30 | commit 2023-04-12T11:50:28-07:00 | Fixed Typo
+6abd032 | author 2023-04-06T09:20:31+08:00 | commit 2023-04-12T10:56:02-07:00 | Fix onnxruntime load error for newest onnxruntime
+dec4c12 | author 2023-04-12T09:48:07-07:00 | commit 2023-04-12T09:50:56-07:00 | Fix mypy thinking output of SamPredictor.predict is a tensor.
+d4ecc68 | author 2023-04-07T18:06:10+08:00 | commit 2023-04-12T09:50:19-07:00 | Update return type hint of predict function
+40df6e4 | author 2023-04-12T09:11:15-07:00 | commit 2023-04-12T09:11:15-07:00 | Merge pull request #177 from facebookresearch/minidemo
+bcebf3c | author 2023-04-12T00:45:07-07:00 | commit 2023-04-12T00:45:07-07:00 | Added demo instructions to main readme
+e72b94d | author 2023-04-12T00:22:55-07:00 | commit 2023-04-12T00:22:55-07:00 | Update copyright headers
+9e8f130 | author 2023-04-11T11:55:14-07:00 | commit 2023-04-11T11:55:14-07:00 | Merge pull request #173 from facebookresearch/minidemo
+d398eb1 | author 2023-04-11T11:47:31-07:00 | commit 2023-04-11T11:47:31-07:00 | Update readme instructions for onnx export
+5219f67 | author 2023-04-11T10:59:53-07:00 | commit 2023-04-11T10:59:53-07:00 | cleaned up package.json
+426edb2 | author 2023-04-11T10:37:41-07:00 | commit 2023-04-11T10:37:41-07:00 | Add mini web demo
+7fa17d7 | author 2023-04-10T12:02:02-07:00 | commit 2023-04-10T12:02:02-07:00 | Lint.
+b028d54 | author 2023-04-06T11:12:04+01:00 | commit 2023-04-10T11:58:44-07:00 | Fix another instance of the same bug
+6325eb8 | author 2023-04-06T11:07:51+01:00 | commit 2023-04-10T11:58:44-07:00 | Move batched NMS indices to correct device (closes #17)
+2780a30 | author 2023-04-10T10:50:17-07:00 | commit 2023-04-10T10:50:17-07:00 | Fix typo in notebook 'using_collab'->'using_colab' in other two notebooks.
+2c11ea2 | author 2023-04-06T20:00:04-07:00 | commit 2023-04-10T10:47:18-07:00 | fix parameter name
+06bd20d | author 2023-04-10T09:21:25-07:00 | commit 2023-04-10T09:21:25-07:00 | Fix lint.
+ca981bf | author 2023-04-10T08:54:57-07:00 | commit 2023-04-10T08:54:57-07:00 | Merge pull request #75 from Xrenya/patch-1
+322eebc | author 2023-04-10T08:49:32-07:00 | commit 2023-04-10T08:49:32-07:00 | Merge pull request #57 from Elm-Forest/main
+f3d37bd | author 2023-04-10T08:44:41-07:00 | commit 2023-04-10T08:44:41-07:00 | Merge pull request #37 from eltociear/patch-1
+f58f1d1 | author 2023-04-09T14:40:51-07:00 | commit 2023-04-09T14:40:51-07:00 | Merge pull request #58 from EndingCredits/main
+ea0f68a | author 2023-04-09T19:16:56+08:00 | commit 2023-04-09T19:16:56+08:00 | Merge branch 'facebookresearch:main' into main
+efeab72 | author 2023-04-07T16:59:37-07:00 | commit 2023-04-07T17:14:59-07:00 | Add dataset description to README
+8991c14 | author 2023-04-07T15:13:18-07:00 | commit 2023-04-07T15:18:56-07:00 | remove direct call to build_sam()
+7c52401 | author 2023-04-07T13:10:16-07:00 | commit 2023-04-07T13:10:16-07:00 | update README: add model_type to sam registry
+a77cb1f | author 2023-04-07T16:49:32+09:00 | commit 2023-04-07T16:49:32+09:00 | Update docstring of image_encoder.py
+9e1eb9f | author 2023-04-06T21:15:43-07:00 | commit 2023-04-06T21:16:44-07:00 | update notebooks to specify model_type explicitly
+c3b8a88 | author 2023-04-06T11:20:15-07:00 | commit 2023-04-06T11:20:15-07:00 | Minor simplification in README citation block.
+eeba492 | author 2023-04-06T13:57:55-04:00 | commit 2023-04-06T13:57:55-04:00 | Update BibTeX
+bf51927 | author 2023-04-06T10:21:46-07:00 | commit 2023-04-06T10:21:46-07:00 | Add arXiv BibTeX citation to README.
+e9f2d58 | author 2023-04-06T18:13:24+01:00 | commit 2023-04-06T18:13:24+01:00 | Update onnx.py
+7408767 | author 2023-04-07T00:52:49+08:00 | commit 2023-04-07T00:52:49+08:00 | Merge remote-tracking branch 'origin/main'
+20114f5 | author 2023-04-07T00:50:18+08:00 | commit 2023-04-07T00:50:18+08:00 | Fixed some typos in comments
+f2557f7 | author 2023-04-06T09:45:01-07:00 | commit 2023-04-06T09:45:01-07:00 | Merge pull request #9 from roboAdvay/main
+b7f0bc7 | author 2023-04-06T17:11:56+09:00 | commit 2023-04-06T17:11:56+09:00 | fix typo in mask_decoder.py
+aac76a1 | author 2023-04-05T16:48:35-07:00 | commit 2023-04-05T16:48:35-07:00 | add link to the blog
+f648bd7 | author 2023-04-05T12:06:56-07:00 | commit 2023-04-05T12:06:56-07:00 | Merge pull request #1 from roboAdvay/advay/readmefix
+6b71d90 | author 2023-04-05T12:03:26-07:00 | commit 2023-04-05T12:03:26-07:00 | Sample code in Getting Started has a typo
+b47d02d | author 2023-04-05T06:13:09-07:00 | commit 2023-04-05T06:13:09-07:00 | Fix broken links in notebook Colab setup.
+5717941 | author 2023-04-04T22:25:49-07:00 | commit 2023-04-04T22:25:49-07:00 | Initial commit

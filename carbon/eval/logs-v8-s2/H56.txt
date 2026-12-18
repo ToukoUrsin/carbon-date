@@ -1,0 +1,57 @@
+a2b5c30 | author 2025-07-12T13:32:13+02:00 | commit 2025-07-12T13:32:13+02:00 | Update README.md
+7f3d5c9 | author 2025-07-12T13:30:19+02:00 | commit 2025-07-12T13:30:19+02:00 | Add files via upload
+b05a831 | author 2025-06-28T14:32:57+02:00 | commit 2025-06-28T14:32:57+02:00 | Update README.md
+5237fd3 | author 2025-06-28T14:32:41+02:00 | commit 2025-06-28T14:32:41+02:00 | Update README.md
+9f30039 | author 2025-06-28T14:32:01+02:00 | commit 2025-06-28T14:32:01+02:00 | Add files via upload
+204b5cc | author 2025-06-28T14:31:28+02:00 | commit 2025-06-28T14:31:28+02:00 | Delete eKilo.webp
+6c5c197 | author 2025-06-27T00:24:47+02:00 | commit 2025-06-27T00:24:47+02:00 | Update README.md
+4a243b2 | author 2025-06-27T00:24:22+02:00 | commit 2025-06-27T00:24:22+02:00 | Update README.md
+f317716 | author 2025-06-27T00:23:44+02:00 | commit 2025-06-27T00:23:44+02:00 | Update ekilo.c
+1d24943 | author 2025-06-27T00:23:21+02:00 | commit 2025-06-27T00:23:21+02:00 | Update ekilo.c
+5efb3a0 | author 2025-06-14T10:28:14+02:00 | commit 2025-06-14T10:28:14+02:00 | Update README.md
+2b11165 | author 2025-06-14T10:25:12+02:00 | commit 2025-06-14T10:25:12+02:00 | Add files via upload
+03f5127 | author 2025-06-14T01:01:06+02:00 | commit 2025-06-14T01:01:06+02:00 | Update ekilo.c
+9e6219e | author 2025-06-13T23:37:27+02:00 | commit 2025-06-13T23:37:27+02:00 | Update ekilo.c
+d56dba3 | author 2025-06-13T23:36:57+02:00 | commit 2025-06-13T23:36:57+02:00 | Update README.md
+5ce5d3f | author 2025-06-13T13:02:25+02:00 | commit 2025-06-13T13:02:25+02:00 | Update ekilo.c
+c4ea26d | author 2025-06-13T12:56:33+02:00 | commit 2025-06-13T12:56:33+02:00 | Add files via upload
+427112c | author 2025-06-13T12:07:53+02:00 | commit 2025-06-13T12:07:53+02:00 | Update ekilo.c
+11a7efc | author 2025-06-13T12:05:16+02:00 | commit 2025-06-13T12:05:16+02:00 | Update README.md
+ebee814 | author 2025-06-13T12:02:04+02:00 | commit 2025-06-13T12:02:04+02:00 | Add files via upload
+d63e7fa | author 2025-06-13T11:12:41+02:00 | commit 2025-06-13T11:12:41+02:00 | Update ekilo.c
+761e75c | author 2025-06-13T11:12:14+02:00 | commit 2025-06-13T11:12:14+02:00 | Update README.md
+2d9215d | author 2025-06-13T10:58:50+02:00 | commit 2025-06-13T10:58:50+02:00 | Update README.md
+e6ae439 | author 2025-06-13T10:28:53+02:00 | commit 2025-06-13T10:28:53+02:00 | Update README.md
+2919b6c | author 2025-06-13T00:23:01+02:00 | commit 2025-06-13T00:23:01+02:00 | Add files via upload
+e785c3c | author 2025-06-12T23:47:52+02:00 | commit 2025-06-12T23:47:52+02:00 | Update .gitignore
+0e3617a | author 2025-06-12T23:33:18+02:00 | commit 2025-06-12T23:33:18+02:00 | Update README.md
+a5b8635 | author 2025-06-12T23:31:02+02:00 | commit 2025-06-12T23:31:02+02:00 | Add files via upload
+5412d59 | author 2025-06-12T23:29:10+02:00 | commit 2025-06-12T23:29:10+02:00 | Update README.md
+c75bb47 | author 2025-06-12T12:13:16+02:00 | commit 2025-06-12T12:13:16+02:00 | Add files via upload
+b2ecab3 | author 2025-06-12T12:12:44+02:00 | commit 2025-06-12T12:12:44+02:00 | Update README.md
+55c0ccd | author 2025-06-10T18:57:15+02:00 | commit 2025-06-10T18:57:15+02:00 | Update Makefile
+b058286 | author 2025-06-10T18:54:13+02:00 | commit 2025-06-10T18:54:13+02:00 | Delete kilo.c
+08f4266 | author 2025-06-10T18:53:13+02:00 | commit 2025-06-10T18:53:13+02:00 | Add files via upload
+081e3c7 | author 2025-06-10T18:40:15+02:00 | commit 2025-06-10T18:40:15+02:00 | Update README.md
+986894e | author 2025-06-10T11:30:53+02:00 | commit 2025-06-10T11:30:53+02:00 | Add files via upload
+92c7aa3 | author 2025-06-10T11:02:29+02:00 | commit 2025-06-10T11:02:29+02:00 | Add files via upload
+323d93b | author 2025-01-04T18:31:23+01:00 | commit 2025-01-04T18:31:29+01:00 | Fix function declaration missing void.
+69c3ce6 | author 2020-07-05T11:16:13+02:00 | commit 2020-07-05T11:16:13+02:00 | Merge pull request #68 from unknowntpo/master
+262d556 | author 2020-07-05T11:45:41+08:00 | commit 2020-07-05T11:45:41+08:00 | Fixing the ‘UINT32_MAX’ undeclared problem
+7709a04 | author 2020-07-02T16:44:48+02:00 | commit 2020-07-02T16:44:48+02:00 | Fix integer overflow in row allocation. #60.
+0099562 | author 2020-07-02T13:03:01+02:00 | commit 2020-07-02T13:03:01+02:00 | Simplify features macro.
+22cf54f | author 2020-07-02T12:58:33+02:00 | commit 2020-07-02T12:58:33+02:00 | Make Linux/Macos discoverable by macros.
+806d412 | author 2020-07-02T12:50:34+02:00 | commit 2020-07-02T12:50:39+02:00 | Get rid of non ANSI C strdup().
+e10bc60 | author 2016-07-10T08:05:19-03:00 | commit 2020-07-02T12:44:27+02:00 | Handle SIGWINCH signal to properly resize editor
+c1a27fa | author 2016-07-10T18:37:41-04:00 | commit 2020-07-02T12:26:05+02:00 | Added all C and C++ keywords.
+29aa777 | author 2020-07-02T11:02:53+02:00 | commit 2020-07-02T11:02:53+02:00 | Merge pull request #33 from dayuoba/patch-1
+5375e13 | author 2020-07-02T10:46:46+02:00 | commit 2020-07-02T10:46:46+02:00 | Merge pull request #52 from vuonghv/master
+f12546b | author 2020-07-02T10:42:41+02:00 | commit 2020-07-02T10:42:41+02:00 | Merge pull request #55 from skeeto/master
+d65f4c9 | author 2018-01-23T08:27:30-05:00 | commit 2018-01-23T08:27:30-05:00 | Use _POSIX_C_SOURCE, drop _BSD_SOURCE, _GNU_SOURCE (#5, #12)
+8e9a9bb | author 2017-08-05T20:41:37+07:00 | commit 2017-08-05T20:41:37+07:00 | Fix memory leak
+a2bd567 | author 2016-07-18T13:45:06+08:00 | commit 2016-07-18T13:45:06+08:00 | rm repeat header file
+62b099a | author 2016-07-10T12:59:12+02:00 | commit 2016-07-10T12:59:12+02:00 | Fix README typo.
+a6bbd55 | author 2016-07-10T12:58:09+02:00 | commit 2016-07-10T12:58:09+02:00 | Fix README markdown.
+3ec066e | author 2016-07-10T12:55:47+02:00 | commit 2016-07-10T12:55:47+02:00 | Screencast link added.
+efd541b | author 2016-07-10T12:25:29+02:00 | commit 2016-07-10T12:25:29+02:00 | Be serious with version number.
+a9f98a9 | author 2016-07-10T12:25:07+02:00 | commit 2016-07-10T12:25:07+02:00 | First public alpha version.

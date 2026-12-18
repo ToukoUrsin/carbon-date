@@ -1,0 +1,300 @@
+bd1578b | author 2026-12-09T16:02:36-03:00 | commit 2026-12-09T16:02:36-03:00 | Checking errors when closing file in 'io.lines'
+95398f2 | author 2026-12-09T15:53:51-03:00 | commit 2026-12-09T15:53:51-03:00 | Detail
+8bbc486 | author 2026-12-09T10:33:11-03:00 | commit 2026-12-09T10:33:11-03:00 | Avoid running GC while inspecting other threads
+1ef81bd | author 2026-12-09T10:30:08-03:00 | commit 2026-12-09T10:30:08-03:00 | Table resize limit for array part with empty hash
+02e4ddd | author 2026-12-08T13:09:23-03:00 | commit 2026-12-08T13:09:23-03:00 | Correction in 'allocfailhist' (test library)
+750892d | author 2026-12-08T13:05:56-03:00 | commit 2026-12-08T13:05:56-03:00 | Bug: arith. overflow when reading hexadecimal floats
+4f62027 | author 2026-12-04T14:37:24-03:00 | commit 2026-12-04T14:37:24-03:00 | Bug: Coroutine cannot close itself unrestrictedly
+e92ec2d | author 2026-12-04T10:32:35-03:00 | commit 2026-12-04T10:32:35-03:00 | 'luaL_error' can leave a 'va_start' without a 'va_end'
+3fb6400 | author 2026-12-04T10:28:22-03:00 | commit 2026-12-04T10:28:22-03:00 | 'luaL_getsubtable' used in a wrong way
+84f4a37 | author 2026-12-03T16:50:58-03:00 | commit 2026-12-03T16:50:58-03:00 | Bug: arith. overflow when reading hexadecimal floats
+0accc32 | author 2026-12-02T14:15:34-03:00 | commit 2026-12-02T14:15:34-03:00 | Bug: 'debug.getlocal' can do invalid memory access
+7e5df65 | author 2026-12-02T14:11:29-03:00 | commit 2026-12-02T14:11:29-03:00 | Bug: read-after-free when creating type-error message
+9c85631 | author 2026-11-30T15:26:14-03:00 | commit 2026-11-30T15:26:14-03:00 | Invalid shift in 'luaH_resize'
+cd5e9cb | author 2026-11-27T12:57:33-03:00 | commit 2026-11-27T12:57:33-03:00 | Bug: No memory-error message in lua_pushvfstring
+361c090 | author 2026-11-26T14:53:39-03:00 | commit 2026-11-26T14:53:39-03:00 | New test function 'allocfailhist'
+edb82e9 | author 2026-11-25T14:02:00-03:00 | commit 2026-11-25T14:02:00-03:00 | Bug: tail calls not updating 'extraargs'
+8ce98dd | author 2026-11-23T11:53:24-03:00 | commit 2026-11-23T11:53:24-03:00 | 'callclosemethod' was pushing LUA_VEMPTY on the stack
+6fed017 | author 2026-11-23T11:18:50-03:00 | commit 2026-11-23T11:18:50-03:00 | New internal function 'l_alloc'
+9f5b044 | author 2026-11-20T11:55:46-03:00 | commit 2026-11-20T11:55:46-03:00 | Details
+4848b76 | author 2026-11-19T16:58:39-03:00 | commit 2026-11-19T16:58:39-03:00 | USHRT_MAX changed to SHRT_MAX
+65c3845 | author 2026-11-16T14:49:32-03:00 | commit 2026-11-16T14:49:32-03:00 | New code for table resize
+c42d820 | author 2026-11-06T14:23:05-03:00 | commit 2026-11-06T14:23:05-03:00 | Details
+8cb93ba | author 2026-10-16T11:16:12-03:00 | commit 2026-10-16T11:16:12-03:00 | Cast in 'rl_readline_name'
+15b2a78 | author 2026-10-15T13:53:40-03:00 | commit 2026-10-15T13:53:40-03:00 | Bug: Calling coroutine.close while closing after error
+b35736b | author 2026-10-12T16:27:02-03:00 | commit 2026-10-12T16:27:02-03:00 | Bug: wrong result for (-0.0 - 0)
+6db80b5 | author 2026-10-12T16:25:19-03:00 | commit 2026-10-12T16:25:19-03:00 | Small corrections/improvements in the manual
+e853320 | author 2026-10-12T16:14:08-03:00 | commit 2026-10-12T16:14:08-03:00 | Bug: Wrong semantics in numeric for loop with NaN
+80f3ecc | author 2026-10-12T16:12:40-03:00 | commit 2026-10-12T16:12:40-03:00 | Avoid underflows in 'luaF_getlocalname'
+745b96d | author 2026-10-07T16:02:48-03:00 | commit 2026-10-07T16:02:48-03:00 | Correction of maximum string size in 'lundump'
+0b29f40 | author 2026-09-16T14:18:11-03:00 | commit 2026-09-16T14:18:11-03:00 | Bug: UB when applying GC parameter
+973777c | author 2026-09-16T11:49:35-03:00 | commit 2026-09-16T11:49:35-03:00 | Details
+ceb32fb | author 2026-09-15T10:03:36-03:00 | commit 2026-09-15T10:03:36-03:00 | Another try for silencing MSVS warning C4334
+4c32b2d | author 2026-09-15T09:49:44-03:00 | commit 2026-09-15T09:49:44-03:00 | 'mktime' can return -1
+35a87f8 | author 2026-09-13T14:08:50-03:00 | commit 2026-09-13T14:08:50-03:00 | Added casts to uses of 'sig_atomic'
+c0adc5f | author 2026-08-28T09:27:47-03:00 | commit 2026-08-28T09:27:47-03:00 | Macro 'luaC_condGC' should call pre/pos only once
+7579fc9 | author 2026-07-23T13:58:30-03:00 | commit 2026-07-23T13:58:30-03:00 | Small change in scope of variables in repeat-until
+d5bbe95 | author 2026-07-22T13:43:40-03:00 | commit 2026-07-22T13:43:40-03:00 | Details
+9130ceb | author 2026-07-21T16:51:04-03:00 | commit 2026-07-21T16:51:04-03:00 | Avoid casts to 'union GCUnion*'
+84938a7 | author 2026-07-15T15:39:07-03:00 | commit 2026-07-15T15:39:07-03:00 | MacOS by default uses statically linked readline
+6ca3326 | author 2026-07-13T15:18:37-03:00 | commit 2026-07-13T15:18:37-03:00 | Removed compiler option LUA_COMPAT_LOOPVAR
+b996f8f | author 2026-07-12T14:57:55-03:00 | commit 2026-07-12T14:57:55-03:00 | Bug: Issues with write barrier for __newindex
+bc4bbce | author 2026-06-17T11:20:10-03:00 | commit 2026-06-17T11:20:10-03:00 | Bug: 'luaL_newmetatable' used in a wrong way
+40b76de | author 2026-06-03T11:58:39-03:00 | commit 2026-06-03T11:58:39-03:00 | Removed unused function 'luaD_inctop'
+0465c23 | author 2026-05-28T15:10:17-03:00 | commit 2026-05-28T15:10:17-03:00 | Cleaning 'luaP_isIT' and 'luaP_isOT'
+53b41d0 | author 2026-05-08T15:01:59-03:00 | commit 2026-05-08T15:01:59-03:00 | Avoid warning in some compilers
+36c1f6d | author 2026-04-29T15:17:55-03:00 | commit 2026-04-29T15:17:55-03:00 | Small correction in luaP_opmodes
+0da6d32 | author 2026-04-28T13:44:29-03:00 | commit 2026-04-28T13:44:29-03:00 | Details
+ae23e72 | author 2026-04-23T18:00:23-03:00 | commit 2026-04-23T18:00:23-03:00 | new macro 'setnilvalue2s'
+4c5d506 | author 2026-04-23T17:58:55-03:00 | commit 2026-04-23T17:58:55-03:00 | 'load' reader function doesn't need to preserve stack
+3228a97 | author 2026-04-23T17:57:42-03:00 | commit 2026-04-23T17:57:42-03:00 | Bug: 'lua_load' does not preserve the stack
+0c16a42 | author 2026-04-21T15:27:22-03:00 | commit 2026-04-21T15:27:22-03:00 | Details
+d0bd25d | author 2026-04-13T14:06:23-03:00 | commit 2026-04-13T14:06:23-03:00 | Better error messages for vararg-table fields
+29cf284 | author 2026-04-07T13:42:34-03:00 | commit 2026-04-07T13:42:34-03:00 | Avoid macros luaL_loadbuffer and luaL_loadfile
+c037162 | author 2026-04-01T15:09:07-03:00 | commit 2026-04-01T15:09:07-03:00 | Stricter test for use of '__builtin_expect'
+efddc23 | author 2026-04-01T15:01:58-03:00 | commit 2026-04-01T15:01:58-03:00 | Bug: wrong initialization in result from 'gmatch'
+f1bb277 | author 2026-04-01T14:59:41-03:00 | commit 2026-04-01T14:59:41-03:00 | Bug: Loading a binary chunk does not run the GC
+51269bd | author 2026-03-15T15:14:14-03:00 | commit 2026-03-15T15:14:14-03:00 | Adjustment in useless parameter L in macros luai_num*
+377cbea | author 2026-03-09T16:24:49-03:00 | commit 2026-03-09T16:24:49-03:00 | 'table.tunpack' using 'aux_getn' like the others
+36d5d2b | author 2026-03-09T16:24:06-03:00 | commit 2026-03-09T16:24:06-03:00 | Details
+9e501d9 | author 2026-03-09T16:23:03-03:00 | commit 2026-03-09T16:23:03-03:00 | Slightly better documentation for LUAI_MAXALIGN
+10eb89d | author 2026-02-18T13:24:04-03:00 | commit 2026-02-18T13:24:04-03:00 | BUG: shift overflow in utf-8 decode
+7c40c5e | author 2026-02-10T16:41:02-03:00 | commit 2026-02-10T16:41:02-03:00 | Details
+b60e2bc | author 2026-02-09T13:44:27-03:00 | commit 2026-02-09T13:44:27-03:00 | Avoid an assignment of values that overlap
+c6b4848 | author 2026-01-30T16:47:33-03:00 | commit 2026-01-30T16:47:33-03:00 | Environment variable for readline library name
+efbc297 | author 2026-01-29T14:24:25-03:00 | commit 2026-01-29T14:24:25-03:00 | New year and (eventual) new release
+cfcaa94 | author 2026-01-23T16:25:18-03:00 | commit 2026-01-23T16:25:18-03:00 | Explanation about char* parameters in the C API
+3360710 | author 2026-01-22T13:47:10-03:00 | commit 2026-01-22T13:47:10-03:00 | Another way to handle option -E
+e992c6a | author 2026-01-20T13:06:16-03:00 | commit 2026-01-20T13:06:16-03:00 | Some compilation options configurable from makefile
+f5d1e86 | author 2026-01-16T16:38:44-03:00 | commit 2026-01-16T16:38:44-03:00 | New compile option LUA_COMPAT_LOOPVAR
+2a7cf4f | author 2026-01-11T15:36:03-03:00 | commit 2026-01-11T15:36:03-03:00 | More effort in avoiding errors in finalizers
+5cfc725 | author 2026-01-04T16:39:22-03:00 | commit 2026-01-04T16:39:22-03:00 | Special case for 'string.rep' over an empty string
+45c7ae5 | author 2026-01-04T16:31:17-03:00 | commit 2026-01-04T16:31:17-03:00 | BUG: Possible overflow in 'string.packsize'
+962f444 | author 2026-01-04T16:27:54-03:00 | commit 2026-01-04T16:27:54-03:00 | Details
+c4e2c91 | author 2025-12-30T10:50:49-03:00 | commit 2025-12-30T10:50:49-03:00 | Details
+632a71b | author 2025-12-27T16:22:13-03:00 | commit 2025-12-27T16:22:13-03:00 | BUG: Arithmetic overflow in 'collectgarbage"step"'
+578ae57 | author 2025-12-23T14:44:06-03:00 | commit 2025-12-23T14:44:06-03:00 | Details
+a5522f0 | author 2025-12-13T16:16:59-03:00 | commit 2025-12-13T16:16:59-03:00 | GC checks stack space before running finalizer
+3d03ae5 | author 2025-12-13T11:00:30-03:00 | commit 2025-12-13T11:00:30-03:00 | 'luaL_newstate' starts state with warnings on
+82d721a | author 2025-12-10T10:35:05-03:00 | commit 2025-12-10T10:35:05-03:00 | Format adjust in the manual
+104b0fc | author 2025-12-08T13:09:47-03:00 | commit 2025-12-08T13:09:47-03:00 | Details
+8164d09 | author 2025-12-08T11:08:12-03:00 | commit 2025-12-08T11:08:12-03:00 | Wrong assert in 'luaK_indexed'
+985ef32 | author 2025-12-01T10:25:44-03:00 | commit 2025-12-01T10:25:44-03:00 | In luaB_close, running coroutines do not go to default
+a07f6a8 | author 2025-11-28T15:12:51-03:00 | commit 2025-11-28T15:12:51-03:00 | Functions with vararg tables don't need hidden args.
+f33cc4d | author 2025-11-26T11:18:29-03:00 | commit 2025-11-26T11:18:29-03:00 | New conceptual model for vararg
+d94f7ba | author 2025-11-24T11:39:46-03:00 | commit 2025-11-24T11:39:46-03:00 | Details
+4cf4982 | author 2025-11-11T15:11:06-03:00 | commit 2025-11-11T15:11:06-03:00 | '__pairs' can also return a to-be-closed object
+5b7d998 | author 2025-11-11T14:40:30-03:00 | commit 2025-11-11T14:40:30-03:00 | External strings are as good as internal ones
+81f4def | author 2025-11-11T14:36:16-03:00 | commit 2025-11-11T14:36:16-03:00 | Correction in line info for semantic errors
+e44f3a2 | author 2025-11-08T11:43:42-03:00 | commit 2025-11-08T11:43:42-03:00 | Global initialization checks name conflict
+f791bb6 | author 2025-10-31T14:48:55-03:00 | commit 2025-10-31T14:48:55-03:00 | Details
+d342328 | author 2025-10-30T11:07:01-03:00 | commit 2025-10-30T11:07:01-03:00 | Vertical bar removed from syntax of vararg table
+0149b78 | author 2025-10-30T10:39:55-03:00 | commit 2025-10-30T10:39:55-03:00 | Case VVARGIND added to luaK_storevar
+d4eff00 | author 2025-10-29T13:14:48-03:00 | commit 2025-10-29T13:14:48-03:00 | Fixed initialization of global variables
+fca9744 | author 2025-10-18T10:34:42-03:00 | commit 2025-10-18T10:34:42-03:00 | Small change in 'trymt'
+26755ca | author 2025-10-18T10:30:12-03:00 | commit 2025-10-18T10:30:12-03:00 | Added "attribute internal" to __MACH__ platforms
+b352217 | author 2025-10-17T13:53:35-03:00 | commit 2025-10-17T13:53:35-03:00 | Standard allocator function added to the API
+9c66903 | author 2025-10-14T13:50:24-03:00 | commit 2025-10-14T13:50:24-03:00 | Details
+30a7b93 | author 2025-10-12T15:13:28-03:00 | commit 2025-10-12T15:13:28-03:00 | Two new memory tests
+7a92f3f | author 2025-10-10T15:28:41-03:00 | commit 2025-10-10T15:28:41-03:00 | Change in dumping of NULL strings
+3347c9d | author 2025-10-10T13:22:19-03:00 | commit 2025-10-10T13:22:19-03:00 | Initialization of too many locals break assertion
+25c54fe | author 2025-09-24T18:33:08-03:00 | commit 2025-09-24T18:33:08-03:00 | Optimization for vararg tables
+0cc3c94 | author 2025-09-18T11:03:55-03:00 | commit 2025-09-18T11:03:55-03:00 | Small tweaks in makefile
+8fb1af0 | author 2025-09-17T16:07:48-03:00 | commit 2025-09-17T16:07:48-03:00 | Varag parameter is a new kind of variable
+140b672 | author 2025-09-16T13:26:24-03:00 | commit 2025-09-16T13:26:24-03:00 | Vararg table
+9ea06e6 | author 2025-09-05T15:36:47-03:00 | commit 2025-09-05T15:36:47-03:00 | Details
+ffbcadf | author 2025-09-05T15:29:15-03:00 | commit 2025-09-05T15:29:15-03:00 | In C++, 'throw' must go to the correct handler.
+0b73ed8 | author 2025-08-30T16:16:02-03:00 | commit 2025-08-30T16:16:02-03:00 | Allows LUA_32BITS to be defined externally
+f87416f | author 2025-08-27T10:30:54-03:00 | commit 2025-08-27T10:30:54-03:00 | Added limit to number of elements in a constructor
+03a3473 | author 2025-08-27T10:28:31-03:00 | commit 2025-08-27T10:28:31-03:00 | 'ltests.h' should not use LUAI_FUNC
+9a39403 | author 2025-08-26T12:30:34-03:00 | commit 2025-08-26T12:30:34-03:00 | New compile option LUA_USE_OFF_T
+7118906 | author 2025-08-26T12:30:05-03:00 | commit 2025-08-26T12:30:05-03:00 | update in 'onelua.c'
+13d2326 | author 2025-08-21T10:51:17-03:00 | commit 2025-08-21T10:51:17-03:00 | Some definitions moved from luaconf.h to llimits.h
+06c5d38 | author 2025-08-20T16:10:54-03:00 | commit 2025-08-20T16:10:54-03:00 | Removed code for compatibility with version 5.3
+c345877 | author 2025-08-20T15:29:46-03:00 | commit 2025-08-20T15:29:46-03:00 | Better documentation for LUA_ERRERR
+907d172 | author 2025-08-20T15:00:53-03:00 | commit 2025-08-20T15:00:53-03:00 | Added lock/unlock to API function 'lua_rawlen'
+88aa404 | author 2025-08-20T14:31:07-03:00 | commit 2025-08-20T14:31:07-03:00 | Keep the order left-right in shifts
+c688b00 | author 2025-08-20T14:18:12-03:00 | commit 2025-08-20T14:18:12-03:00 | Detail in 'obj2gco'
+dd09567 | author 2025-08-20T13:59:08-03:00 | commit 2025-08-20T13:59:08-03:00 | Small cleaning services
+53dc5a3 | author 2025-08-09T15:15:20-03:00 | commit 2025-08-09T15:15:20-03:00 | Functions 'frexp'-'ldexp' back to the math library
+5b179ea | author 2025-08-09T15:08:53-03:00 | commit 2025-08-09T15:08:53-03:00 | Details
+8fddca8 | author 2025-07-29T14:35:04-03:00 | commit 2025-07-29T14:35:04-03:00 | 'onelua' can use the test library
+c33bb08 | author 2025-07-29T11:50:20-03:00 | commit 2025-07-29T11:50:20-03:00 | Added some casts for 32-bit machines
+e3716ee | author 2025-07-23T18:12:53-03:00 | commit 2025-07-23T18:12:53-03:00 | Fix in string.rep
+303f415 | author 2025-07-18T16:18:30-03:00 | commit 2025-07-18T16:18:30-03:00 | Randomness added to table length computation
+ccb8b30 | author 2025-07-18T16:10:28-03:00 | commit 2025-07-18T16:10:28-03:00 | Correction in utf8.offset
+60b6599 | author 2025-07-15T14:40:27-03:00 | commit 2025-07-15T14:40:27-03:00 | Short strings can be external, too
+c612685 | author 2025-07-09T14:43:31-03:00 | commit 2025-07-09T14:43:31-03:00 | lua.c doesn't use function pointers with LUA_READLINE
+85a3c16 | author 2025-07-09T14:40:36-03:00 | commit 2025-07-09T14:40:36-03:00 | New method to unload DLLs
+f65d1f9 | author 2025-07-08T15:40:59-03:00 | commit 2025-07-08T15:40:59-03:00 | lua option '--' may not be followed by script
+942c10a | author 2025-07-08T13:33:57-03:00 | commit 2025-07-08T13:33:57-03:00 | Optional initialization for global declarations
+8485687 | author 2025-07-07T15:03:45-03:00 | commit 2025-07-07T15:03:45-03:00 | Correction in definition of CIST_FRESH
+03d672a | author 2025-07-07T15:02:09-03:00 | commit 2025-07-07T15:02:09-03:00 | Details (comments)
+03bf7fd | author 2025-07-01T16:07:03-03:00 | commit 2025-07-01T16:07:03-03:00 | Added missing casts from lua_Unsigned to size_t
+59a1adf | author 2025-07-01T10:57:02-03:00 | commit 2025-07-01T10:57:02-03:00 | LUAI_MAXSTACK defined privately
+cfce6f4 | author 2025-06-27T14:47:11-03:00 | commit 2025-06-27T14:47:11-03:00 | Warning in loslib.c (signed-unsigned comparison)
+1da89da | author 2025-06-27T14:46:41-03:00 | commit 2025-06-27T14:46:41-03:00 | Manual updated to version 5.5
+f6c627a | author 2025-06-26T11:45:42-03:00 | commit 2025-06-26T11:45:42-03:00 | Cast added to 'add_history'
+270a58c | author 2025-06-23T14:36:32-03:00 | commit 2025-06-23T14:36:32-03:00 | Application name for 'readline' is "lua", not "Lua"
+30531c2 | author 2025-06-23T14:00:21-03:00 | commit 2025-06-23T14:00:21-03:00 | Refactoring in the use of 'readline' by 'lua.c'
+07b009c | author 2025-06-18T16:45:55-03:00 | commit 2025-06-18T16:45:55-03:00 | No need to limit variable declarations to 250
+f711567 | author 2025-06-17T11:40:49-03:00 | commit 2025-06-17T11:40:49-03:00 | Check string indices when loading binary chunk
+9386e49 | author 2025-06-16T16:29:32-03:00 | commit 2025-06-16T16:29:32-03:00 | New metatable in an all-weak table can fool the GC
+8cd7ae7 | author 2025-06-16T15:50:12-03:00 | commit 2025-06-16T15:50:12-03:00 | Simpler code for 'traversetable'
+0cecf1a | author 2025-06-13T14:14:50-03:00 | commit 2025-06-13T14:14:50-03:00 | Dump uses varints also for integer constants
+e657a48 | author 2025-06-13T14:08:38-03:00 | commit 2025-06-13T14:08:38-03:00 | The main thread cannot be closed
+fd89702 | author 2025-06-12T11:15:09-03:00 | commit 2025-06-12T11:15:09-03:00 | A coroutine can close itself
+d05fe48 | author 2025-06-04T12:55:43-03:00 | commit 2025-06-04T12:55:43-03:00 | Loading a binary chunk should not break assertions
+519c57d | author 2025-06-04T09:54:31-03:00 | commit 2025-06-04T09:54:31-03:00 | Removed uneeded check in parser
+c15543b | author 2025-05-20T17:50:56-03:00 | commit 2025-05-20T17:50:56-03:00 | Bug: check for constructor overflow in [exp] fields
+be05c44 | author 2025-05-20T17:36:05-03:00 | commit 2025-05-20T17:36:05-03:00 | New way to control preambular declaration
+6d53701 | author 2025-05-18T12:03:54-03:00 | commit 2025-05-18T12:03:54-03:00 | Proper error message when jumping into 'global *'
+abbae57 | author 2025-05-18T11:43:43-03:00 | commit 2025-05-18T11:43:43-03:00 | Variable attributes can prefix name list
+f2c1531 | author 2025-05-16T15:20:32-03:00 | commit 2025-05-16T15:20:32-03:00 | Detail
+ded2ad2 | author 2025-05-16T14:51:07-03:00 | commit 2025-05-16T14:51:07-03:00 | Slightly faster way to check for "global"
+3fb7a77 | author 2025-05-15T12:43:37-03:00 | commit 2025-05-15T12:43:37-03:00 | Internalized string "break" kept by the parser
+fded0b4 | author 2025-05-13T11:50:43-03:00 | commit 2025-05-13T11:50:43-03:00 | Remove compat code in parser when not needed
+3b9dd52 | author 2025-05-13T11:43:10-03:00 | commit 2025-05-13T11:43:10-03:00 | Collective declaration for globals ('global *')
+7dc6aae | author 2025-05-12T11:42:45-03:00 | commit 2025-05-12T11:42:45-03:00 | Correct line in error message for constant function
+5b1ab8e | author 2025-05-11T11:51:58-03:00 | commit 2025-05-11T11:51:58-03:00 | 'expdesc' doesn't depend on 'actvar' for var. info.
+7ade155 | author 2025-05-08T15:18:57-03:00 | commit 2025-05-08T15:18:57-03:00 | Janitorial work on casts
+d827e96 | author 2025-05-08T12:49:39-03:00 | commit 2025-05-08T12:49:39-03:00 | Using 'l_uint32' for unicode codepoints in scanner
+3f0ea90 | author 2025-05-08T11:08:03-03:00 | commit 2025-05-08T11:08:03-03:00 | New syntax 'global function'
+4365a45 | author 2025-05-06T15:54:05-03:00 | commit 2025-05-06T15:54:05-03:00 | Checks for read-only globals
+be81209 | author 2025-05-05T16:24:59-03:00 | commit 2025-05-05T16:24:59-03:00 | First implementation of global declarations
+e055905 | author 2025-04-23T11:55:04-03:00 | commit 2025-04-23T11:55:04-03:00 | New macro 'pushvfstring'
+9b014d4 | author 2025-04-23T11:36:09-03:00 | commit 2025-04-23T11:36:09-03:00 | Details (typos in comments)
+50fd8d0 | author 2025-04-17T14:58:55-03:00 | commit 2025-04-17T14:58:55-03:00 | Function 'luaK_semerror' made vararg
+3dbb1a4 | author 2025-04-15T17:00:30-03:00 | commit 2025-04-15T17:00:30-03:00 | In gen. GC, some gray objects stay in gray lists
+3dd8ea5 | author 2025-04-03T15:31:22-03:00 | commit 2025-04-03T15:31:22-03:00 | Order change in 'pushfuncname'
+620f49a | author 2025-04-03T12:56:52-03:00 | commit 2025-04-03T12:56:52-03:00 | Tiny refactoring in io.flush
+3f4f280 | author 2025-04-03T11:32:49-03:00 | commit 2025-04-03T11:32:49-03:00 | io.write returns number of written bytes on error
+93e347b | author 2025-04-01T10:41:25-03:00 | commit 2025-04-01T10:41:25-03:00 | Corrections of stack addresses back to strict mode
+f4123b2 | author 2025-03-31T13:44:41-03:00 | commit 2025-03-31T13:44:41-03:00 | Growth factor of 1.5 for stack and lexical buffer
+37a1b72 | author 2025-03-27T15:22:40-03:00 | commit 2025-03-27T15:22:40-03:00 | Small optimization in 'project' from math.random
+ef5d171 | author 2025-03-27T12:38:29-03:00 | commit 2025-03-27T12:38:29-03:00 | New macro 'l_numbits'
+b0f3df1 | author 2025-03-25T11:43:03-03:00 | commit 2025-03-25T11:43:03-03:00 | Addition in math.random can overflow
+cad5a4f | author 2025-03-24T15:23:55-03:00 | commit 2025-03-24T15:23:55-03:00 | Details
+fdbb4c2 | author 2025-03-17T16:05:47-03:00 | commit 2025-03-17T16:05:47-03:00 | Detail in the manual
+921832b | author 2025-03-17T14:32:08-03:00 | commit 2025-03-17T14:32:08-03:00 | New function 'resetCI'
+205f9aa | author 2025-03-17T14:30:43-03:00 | commit 2025-03-17T14:30:43-03:00 | New function 'printallstack' in test library
+94d3856 | author 2025-03-14T15:16:09-03:00 | commit 2025-03-14T15:16:09-03:00 | Wrong error message when using "_ENV" fields
+c2dc6e8 | author 2025-03-14T12:37:19-03:00 | commit 2025-03-14T12:37:19-03:00 | Missing GC barrier in 'luaV_finishset'
+2297432 | author 2025-03-13T15:30:52-03:00 | commit 2025-03-13T15:30:52-03:00 | Use after free in 'luaV_finishset'
+c931d86 | author 2025-03-12T15:51:16-03:00 | commit 2025-03-12T15:51:16-03:00 | 'luaD_seterrorobj' should not raise errors
+d9e0f64 | author 2025-03-12T15:45:39-03:00 | commit 2025-03-12T15:45:39-03:00 | Small changes in the manual
+ab66652 | author 2025-03-12T14:00:58-03:00 | commit 2025-03-12T14:00:58-03:00 | Removed copyright notice from 'testes/all.lua'
+4398e48 | author 2025-03-12T13:52:35-03:00 | commit 2025-03-12T13:52:35-03:00 | New test file 'memerr.lua'
+808976b | author 2025-03-12T12:35:36-03:00 | commit 2025-03-12T12:35:36-03:00 | Small correction in 'traverseweakvalue'
+b5b1995 | author 2025-03-10T15:21:32-03:00 | commit 2025-03-10T15:21:32-03:00 | Checks for type 'int' added to binary header
+cb88c1c | author 2025-02-28T15:48:45-03:00 | commit 2025-02-28T15:48:45-03:00 | Detail
+ee99452 | author 2025-02-28T14:53:58-03:00 | commit 2025-02-28T14:53:58-03:00 | Error object cannot be nil
+127a8e8 | author 2025-02-28T10:10:27-03:00 | commit 2025-02-28T10:10:27-03:00 | '__close' gets no error object if there is no error
+f9e3562 | author 2025-02-26T11:31:10-03:00 | commit 2025-02-26T11:31:10-03:00 | 'lua_State.nci' must be an integer
+ceac82f | author 2025-02-26T11:29:54-03:00 | commit 2025-02-26T11:29:54-03:00 | Details
+e5f4927 | author 2025-02-20T10:09:04-03:00 | commit 2025-02-20T10:09:04-03:00 | Array sizes in undump changed from unsigned to int
+cd38fe8 | author 2025-02-18T17:02:32-03:00 | commit 2025-02-18T17:02:32-03:00 | Added macro LUAI_STRICT_ADDRESS
+fa1382b | author 2025-01-31T13:51:38-03:00 | commit 2025-01-31T13:51:38-03:00 | Main thread is a regular field of global_State
+d1e677c | author 2025-01-30T11:41:39-03:00 | commit 2025-01-30T11:41:39-03:00 | New type 'TStatus' for thread status/error codes
+f743911 | author 2025-01-29T14:47:06-03:00 | commit 2025-01-29T14:47:06-03:00 | Details (in test library)
+39a14ea | author 2025-01-28T11:45:45-03:00 | commit 2025-01-28T11:45:45-03:00 | CallInfo bit CIST_CLSRET broken in two
+c4e7cdb | author 2025-01-27T16:09:55-03:00 | commit 2025-01-27T16:09:55-03:00 | Renaming two new functions
+7d7ae87 | author 2025-01-21T13:33:59-03:00 | commit 2025-01-21T13:33:59-03:00 | Parameters for 'lua_createtable' back to int
+724012d | author 2025-01-16T16:11:49-03:00 | commit 2025-01-16T16:11:49-03:00 | Small change in macro 'isvalid'
+664bda0 | author 2025-01-16T16:07:39-03:00 | commit 2025-01-16T16:07:39-03:00 | fixing 'lua_status' in panic.
+2d8d5c7 | author 2025-01-16T11:51:16-03:00 | commit 2025-01-16T11:51:16-03:00 | Details
+3cdd49c | author 2025-01-14T16:24:46-03:00 | commit 2025-01-14T16:24:46-03:00 | Fixed conversion warnings from clang
+10e931d | author 2025-01-13T11:23:07-03:00 | commit 2025-01-13T11:23:07-03:00 | Error "break outside loop" made a syntax error
+4b107a8 | author 2025-01-10T15:27:17-03:00 | commit 2025-01-10T15:27:17-03:00 | Details in lparser.c
+429761d | author 2025-01-10T15:14:01-03:00 | commit 2025-01-10T15:14:01-03:00 | New optimization option for testing
+915c29f | author 2025-01-10T15:11:54-03:00 | commit 2025-01-10T15:11:54-03:00 | Improvements in the manual
+7ca3c40 | author 2025-01-10T13:54:51-03:00 | commit 2025-01-10T13:54:51-03:00 | Another way to compile goto's
+8a3a492 | author 2025-01-06T14:44:06-03:00 | commit 2025-01-06T14:44:06-03:00 | Detail
+1ec251e | author 2025-01-06T12:41:39-03:00 | commit 2025-01-06T12:41:39-03:00 | Detail (debugging aid)
+5894ca7 | author 2024-12-30T16:53:51-03:00 | commit 2024-12-30T16:53:51-03:00 | Scanner doesn't need to anchor reserved words
+abf8b1c | author 2024-12-28T15:05:01-03:00 | commit 2024-12-28T15:05:01-03:00 | Small optimization in 'luaH_psetshortstr'
+2a307f8 | author 2024-12-28T15:03:48-03:00 | commit 2024-12-28T15:03:48-03:00 | When parser reuses constants, only floats can collide
+f81d0bb | author 2024-12-17T13:36:12-03:00 | commit 2024-12-17T13:36:12-03:00 | Detail in 'luaD_inctop'
+1c40ff9 | author 2024-12-17T11:23:22-03:00 | commit 2024-12-17T11:23:22-03:00 | Scanner and parser use different tables for constants
+7538f38 | author 2024-12-16T14:13:49-03:00 | commit 2024-12-16T14:13:49-03:00 | 'addk' broken in two functions
+412e9a4 | author 2024-12-11T15:32:43-03:00 | commit 2024-12-11T15:32:43-03:00 | 'luaH_fastseti' uses 'checknoTM'
+25a491f | author 2024-12-11T13:56:03-03:00 | commit 2024-12-11T13:56:03-03:00 | OP_SELF restricted to constant short strings
+b4b616b | author 2024-12-05T17:34:08-03:00 | commit 2024-12-05T17:34:08-03:00 | Rehash reinserts elements with "lighter" functions
+bb93f04 | author 2024-12-05T14:27:58-03:00 | commit 2024-12-05T14:27:58-03:00 | Refactoring of 'luaH_newkey'
+975d4e0 | author 2024-12-03T10:53:46-03:00 | commit 2024-12-03T10:53:46-03:00 | Fix in the definition of 'sizeLclosure'
+04e4954 | author 2024-12-02T11:19:03-03:00 | commit 2024-12-02T11:19:03-03:00 | New function 'lua_printvalue' for internal debugging
+62afbc6 | author 2024-11-29T17:39:20-03:00 | commit 2024-11-29T17:39:20-03:00 | Details
+002beee | author 2024-11-29T17:26:20-03:00 | commit 2024-11-29T17:26:20-03:00 | New way to keep hints for table length
+9329eea | author 2024-11-27T18:37:29-03:00 | commit 2024-11-27T18:37:29-03:00 | Avoid an extra call to 'concretesize' in 'resizearray'
+682efe2 | author 2024-11-25T15:47:08-03:00 | commit 2024-11-25T15:47:08-03:00 | Change to macro 'LUAI_TRY'
+50c7c91 | author 2024-11-19T14:09:18-03:00 | commit 2024-11-19T14:09:18-03:00 | Debug information about extra arguments from __call
+b117bdb | author 2024-11-16T12:00:28-03:00 | commit 2024-11-16T12:00:28-03:00 | Counter for length of chains of __call metamethods
+f12ce40 | author 2024-11-15T15:25:11-03:00 | commit 2024-11-15T15:25:11-03:00 | More integration of 'nresults' into 'callstatus'
+a4762b6 | author 2024-11-15T12:04:53-03:00 | commit 2024-11-15T12:04:53-03:00 | 'objsize' returns 'l_mem'
+d4247be | author 2024-11-15T11:57:18-03:00 | commit 2024-11-15T11:57:18-03:00 | New macro 'assert_code'
+ee6a4cd | author 2024-11-15T11:43:32-03:00 | commit 2024-11-15T11:43:32-03:00 | Ease slightly making Lua with C89
+8a4419b | author 2024-11-15T10:48:52-03:00 | commit 2024-11-15T10:48:52-03:00 | Dummy node has a non-nil key
+9a91fe1 | author 2024-11-14T11:48:25-03:00 | commit 2024-11-14T11:48:25-03:00 | Add extra size when resizing tables with deleted keys
+2491b87 | author 2024-11-13T13:37:24-03:00 | commit 2024-11-13T13:37:24-03:00 | New rule for size of array part
+0de8191 | author 2024-10-28T14:15:21-03:00 | commit 2024-10-28T14:15:21-03:00 | New structure to count keys in a table for rehashing
+853311e | author 2024-10-28T10:54:36-03:00 | commit 2024-10-28T10:54:36-03:00 | Table rehash can resize only the hash part
+25a2dac | author 2024-10-24T15:33:25-03:00 | commit 2024-10-24T15:33:25-03:00 | Always use unsigned int for indexing table-arrays
+e3ce88c | author 2024-10-23T17:16:17-03:00 | commit 2024-10-23T17:16:17-03:00 | New function 'lua_numbertostrbuff'
+5ffcd45 | author 2024-10-23T17:15:06-03:00 | commit 2024-10-23T17:15:06-03:00 | Some changes in default GC parameters
+9b01da9 | author 2024-10-21T15:30:35-03:00 | commit 2024-10-21T15:30:35-03:00 | Small bug in 'luaE_luaE_statesize'
+2583557 | author 2024-10-21T15:18:20-03:00 | commit 2024-10-21T15:18:20-03:00 | Better support in 'ltests' for tracing the GC
+d081504 | author 2024-10-18T17:10:20-03:00 | commit 2024-10-18T17:10:20-03:00 | Some adjustments in transition minor->major
+3d54b42 | author 2024-09-30T14:01:42-03:00 | commit 2024-09-30T14:01:42-03:00 | 'objsize' broke in smaller pieces
+e4f418f | author 2024-09-27T10:00:35-03:00 | commit 2024-09-27T10:00:35-03:00 | Local declaration in the REPL generates a warning
+20d42cc | author 2024-09-20T15:56:39-03:00 | commit 2024-09-20T15:56:39-03:00 | No errors in 'luaO_pushvfstring'
+70d6975 | author 2024-09-20T12:21:11-03:00 | commit 2024-09-20T12:21:11-03:00 | Towards no errors in 'luaO_pushvfstring'
+00e3437 | author 2024-09-20T10:06:06-03:00 | commit 2024-09-20T10:06:06-03:00 | In 'luaO_pushvfstring', all options use 'addstr2buff'
+45a8f1b | author 2024-09-20T09:43:46-03:00 | commit 2024-09-20T09:43:46-03:00 | Removed 'if' left from commit ddfa1fbccfe
+8fac494 | author 2024-09-19T19:09:35-03:00 | commit 2024-09-19T19:09:35-03:00 | Avoid Microsoft warning
+9b72355 | author 2024-09-19T19:06:16-03:00 | commit 2024-09-19T19:06:16-03:00 | USHRT_MAX changed to SHRT_MAX
+ddfa1fb | author 2024-09-19T19:02:14-03:00 | commit 2024-09-19T19:02:14-03:00 | GC back to controling pace counting bytes
+b443145 | author 2024-09-12T11:08:11-03:00 | commit 2024-09-12T11:08:11-03:00 | Details
+4901853 | author 2024-09-10T17:05:39-03:00 | commit 2024-09-10T17:05:39-03:00 | Parameter for lua_gc/LUA_GCSTEP changed to 'size_t'
+a04e0ff | author 2024-09-06T14:38:39-03:00 | commit 2024-09-06T14:38:39-03:00 | Rename of fields in global state that control GC
+007b8c7 | author 2024-09-06T14:35:04-03:00 | commit 2024-09-06T14:35:04-03:00 | Details
+fd0e1f5 | author 2024-08-22T11:11:00-03:00 | commit 2024-08-22T11:11:00-03:00 | Added option for direct correction of stack pointers
+75620b4 | author 2024-08-20T15:15:23-03:00 | commit 2024-08-20T15:15:23-03:00 | 'lcode.c' can use 'checklimit', too
+3e88b72 | author 2024-08-19T18:39:25-03:00 | commit 2024-08-19T18:39:25-03:00 | A return can have at most 254 values
+8b752dd | author 2024-08-17T12:37:04-03:00 | commit 2024-08-17T12:47:28-03:00 | Bug: wrong code gen. for indices with comparisons
+1bf4b80 | author 2024-08-02T15:09:30-03:00 | commit 2024-08-02T15:09:30-03:00 | Floats formatted with "correct" precision
+4c6afbc | author 2024-07-30T10:16:19-03:00 | commit 2024-07-30T10:16:19-03:00 | Struct 'transferinfo' moved to "lua_State"
+f2206b2 | author 2024-07-27T15:13:21-03:00 | commit 2024-07-27T15:13:21-03:00 | '-Wconversion' extended to all options of Lua numbers
+0acd558 | author 2024-07-27T13:32:59-03:00 | commit 2024-07-27T13:32:59-03:00 | Added gcc option '-Wconversion'
+15231d4 | author 2024-07-21T14:56:59-03:00 | commit 2024-07-21T14:56:59-03:00 | 'nresults' moved into 'callstatus'
+f407b3c | author 2024-07-19T17:34:22-03:00 | commit 2024-07-19T17:34:22-03:00 | Using CIST_CLSRET instead of trick with 'nresults'
+a546138 | author 2024-07-18T14:44:40-03:00 | commit 2024-07-18T14:44:40-03:00 | Explicit limit for number of results in a call
+cd4de92 | author 2024-07-16T11:33:30-03:00 | commit 2024-07-16T11:33:30-03:00 | Maximum stack size may not fit in unsigned short
+6b45ccf | author 2024-07-05T15:19:11-03:00 | commit 2024-07-05T15:19:11-03:00 | Removed compatibility with "= exp" in the REPL
+93fd689 | author 2024-07-05T15:13:46-03:00 | commit 2024-07-05T15:13:46-03:00 | Fixed bug in 'multiline'
+193bf79 | author 2024-07-05T14:57:11-03:00 | commit 2024-07-05T14:57:11-03:00 | 'printstack' (from ltests.c) made public
+366c855 | author 2024-07-04T17:11:58-03:00 | commit 2024-07-04T17:11:58-03:00 | lua.c loads 'readline' dynamically
+781219d | author 2024-07-02T11:09:46-03:00 | commit 2024-07-02T11:09:46-03:00 | Small changes in casts from void* to functions
+d71fbc3 | author 2024-07-01T15:58:07-03:00 | commit 2024-07-01T15:58:07-03:00 | Updated dependencies in the make file
+c403e45 | author 2024-06-28T11:18:14-03:00 | commit 2024-06-28T11:18:14-03:00 | New instruction format for SETLIST/NEWTABLE
+6ac7219 | author 2024-06-27T15:01:57-03:00 | commit 2024-06-27T15:01:57-03:00 | 'isIT'/'isOT' turned from macros to functions
+9904c25 | author 2024-06-27T11:24:27-03:00 | commit 2024-06-27T11:24:27-03:00 | Flexible limit for use of registers by constructors
+fb7e5b7 | author 2024-06-26T14:46:44-03:00 | commit 2024-06-26T14:46:44-03:00 | Clearer code for controlling maximum registers
+c1dc08e | author 2024-06-24T12:03:59-03:00 | commit 2024-06-24T12:03:59-03:00 | Length of external strings must fit in Lua integer
+0f7025d | author 2024-06-21T16:36:24-03:00 | commit 2024-06-21T16:36:24-03:00 | Details in the manual
+ef28e5f | author 2024-06-21T16:26:49-03:00 | commit 2024-06-21T16:26:49-03:00 | Removed 'int' size limit for string.rep
+ec65ab8 | author 2024-06-21T14:55:12-03:00 | commit 2024-06-21T14:55:12-03:00 | Removed 'int' size limit for pack/unpack
+e24ce8c | author 2024-06-21T12:29:08-03:00 | commit 2024-06-21T12:29:08-03:00 | lua_writestring & co. moved to llimits.h
+a08d82e | author 2024-06-20T14:46:06-03:00 | commit 2024-06-20T14:46:06-03:00 | llimits.h being used by all Lua code
+55ac40f | author 2024-06-20T13:43:33-03:00 | commit 2024-06-20T13:43:33-03:00 | Cleaning of llimits.h
+97ef8e7 | author 2024-06-18T17:14:23-03:00 | commit 2024-06-18T17:14:23-03:00 | GC test was not restarting collector after pause
+aaf3533 | author 2024-06-12T16:04:25-03:00 | commit 2024-06-12T16:04:25-03:00 | Tricky _PROMPT may trigger undefined behavior in lua.c
+b529aef | author 2024-06-12T16:02:01-03:00 | commit 2024-06-12T16:02:01-03:00 | Bug: luaL_traceback may need more than 5 stack slots
+d51022b | author 2024-06-12T15:56:13-03:00 | commit 2024-06-12T15:56:13-03:00 | Bug: overlapping assignments
+bb7bb59 | author 2024-06-12T15:50:31-03:00 | commit 2024-06-12T15:50:31-03:00 | More disciplined use of 'errno'
+94b503d | author 2024-06-10T12:09:35-03:00 | commit 2024-06-10T12:09:35-03:00 | Encoding of table indices (hres) must use C indices
+bdc8535 | author 2024-06-04T17:27:13-03:00 | commit 2024-06-04T17:27:13-03:00 | Bug: Active-lines for stripped vararg functions
+b291008 | author 2024-06-04T16:51:31-03:00 | commit 2024-06-04T16:51:31-03:00 | Manual for 'string.format' lists what it accepts
+814213b | author 2024-05-27T11:29:39-03:00 | commit 2024-05-27T11:29:39-03:00 | utf8.offset returns also final position of character
+cbdf496 | author 2024-05-23T09:55:26-03:00 | commit 2024-05-23T09:55:26-03:00 | Manual: errors in lua_toclose are not memory errors
+262dc57 | author 2024-05-08T17:50:10-03:00 | commit 2024-05-08T17:50:10-03:00 | Details
+9d985db | author 2024-05-02T12:03:30-03:00 | commit 2024-05-02T12:03:30-03:00 | New year (2024)

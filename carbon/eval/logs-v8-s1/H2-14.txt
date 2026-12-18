@@ -1,0 +1,263 @@
+26fab70 | author 2026-12-01T08:36:09-05:00 | commit 2026-12-01T08:36:09-05:00 | 1.5.1
+8c0b2df | author 2026-12-01T08:35:22-05:00 | commit 2026-12-01T08:35:22-05:00 | fix: avoid alignment-sensitive cast in `read_f64_into` on AIX (#221)
+5a82625 | author 2024-09-25T16:46:14-04:00 | commit 2024-09-25T16:46:19-04:00 | github: add FUNDING
+18f32ca | author 2024-04-01T20:10:06-07:00 | commit 2024-04-01T23:10:06-04:00 | float: use safe code for floating point endian conversion
+2e17045 | author 2023-10-29T22:02:49+01:00 | commit 2023-10-29T17:59:22-04:00 | Simplify pack_size() and pack_size128()
+ec068ee | author 2023-10-05T20:45:56-04:00 | commit 2023-10-05T20:45:56-04:00 | 1.5.0
+0cfb84d | author 2021-09-15T12:40:18-07:00 | commit 2023-10-05T20:44:53-04:00 | cargo: a few small fixups
+62b0e31 | author 2023-10-05T20:42:35-04:00 | commit 2023-10-05T20:42:35-04:00 | changelog: add a note about it not being updated
+dd41ee2 | author 2023-10-05T18:39:56-04:00 | commit 2023-10-05T20:41:27-04:00 | msrv: bump to Rust 1.60
+52cc70c | author 2023-08-29T19:30:07+00:00 | commit 2023-10-05T20:41:27-04:00 | safety: verify alignment requirements of floats vs ints
+c0b6678 | author 2023-08-21T03:11:48+02:00 | commit 2023-10-05T20:41:27-04:00 | impl: remove unsafe code from read_uint and read_uint128 methods
+1e2d8b0 | author 2023-08-21T02:36:30+02:00 | commit 2023-10-05T20:41:27-04:00 | impl: eliminate unsafe_write_num_bytes
+368cb55 | author 2023-08-21T04:08:59+02:00 | commit 2023-10-05T20:41:27-04:00 | impl: refactor write_slice macro slightly
+c01f0fe | author 2023-08-21T04:05:08+02:00 | commit 2023-10-05T20:41:27-04:00 | impl: eliminate special case checking target_endian
+3409ee1 | author 2023-08-21T03:03:45+02:00 | commit 2023-10-05T20:41:27-04:00 | perf: convert endianess while reading slice in a single pass
+8d02d50 | author 2022-12-05T16:54:27+01:00 | commit 2023-10-05T20:41:27-04:00 | bench: add read/write into benchmarks for u16 and i64
+a5bd7cb | author 2023-10-05T17:14:12-04:00 | commit 2023-10-05T20:41:27-04:00 | ci: polishing and add miri
+8d9f0c0 | author 2023-05-24T07:57:47-04:00 | commit 2023-05-24T07:57:47-04:00 | ci: use latest OS versions and switch to dtolnay
+fc27443 | author 2022-06-15T13:03:36-04:00 | commit 2022-06-15T13:03:36-04:00 | ci: pin cross to v0.2.1
+663358f | author 2021-03-15T19:00:59-04:00 | commit 2021-03-15T19:00:59-04:00 | readme: document MSRV
+abffade | author 2021-03-10T07:33:25-05:00 | commit 2021-03-10T07:33:25-05:00 | 1.4.3
+83f9eea | author 2021-03-10T07:33:22-05:00 | commit 2021-03-10T07:33:22-05:00 | impl: change as_ptr to as_mut_ptr to fix Miri error
+5d9d038 | author 2021-02-24T11:25:37-05:00 | commit 2021-02-24T11:25:37-05:00 | impl: prefix unsafe macros with 'unsafe_'
+2819796 | author 2021-01-08T10:23:22-08:00 | commit 2021-01-08T13:23:22-05:00 | doc: use HTTPS in links
+ca8c10a | author 2021-01-08T11:47:44-05:00 | commit 2021-01-08T11:47:44-05:00 | 1.4.2
+54ca336 | author 2021-01-08T11:47:25-05:00 | commit 2021-01-08T11:47:25-05:00 | crates.io: no_std -> no-std
+5617f23 | author 2021-01-08T11:46:44-05:00 | commit 2021-01-08T11:46:44-05:00 | 1.4.1
+0ead105 | author 2021-01-08T11:45:21-05:00 | commit 2021-01-08T11:45:21-05:00 | impl: fix read implementations
+cf0253a | author 2021-01-08T10:39:51-05:00 | commit 2021-01-08T10:39:51-05:00 | 1.4.0
+37daff6 | author 2021-01-06T15:04:45-05:00 | commit 2021-01-08T10:39:12-05:00 | impl: use std endian conversion routines
+aa7c5b2 | author 2021-01-06T08:10:09-05:00 | commit 2021-01-08T10:39:12-05:00 | msrv: bump to 1.41.1
+8061190 | author 2021-01-06T09:18:24-05:00 | commit 2021-01-08T10:39:12-05:00 | deps: update to quickcheck 0.9 and rand 0.7
+6dac6eb | author 2020-03-11T01:09:54+01:00 | commit 2021-01-08T10:39:12-05:00 | crates.io: add no_std in categories
+74bb29a | author 2020-08-19T20:48:05-07:00 | commit 2021-01-08T10:39:12-05:00 | changelog: backfill to 1.3.4
+f10179b | author 2020-11-22T20:44:52-05:00 | commit 2020-11-22T20:44:52-05:00 | ci: update CI for github changes
+c0143a7 | author 2020-03-26T08:14:44-04:00 | commit 2020-03-26T08:45:39-04:00 | ci: change MSRV back to 1.12.0 in CI
+ce78f43 | author 2020-02-07T23:17:25-05:00 | commit 2020-02-07T23:17:25-05:00 | readme: update CI badge
+f86396e | author 2020-02-07T23:11:07-05:00 | commit 2020-02-07T23:16:05-05:00 | style: use rustfmt
+b1486da | author 2020-02-07T23:06:55-05:00 | commit 2020-02-07T23:16:05-05:00 | ci: switch to GitHub Actions
+eaaad37 | author 2020-02-07T08:17:59-05:00 | commit 2020-02-07T08:17:59-05:00 | 1.3.4
+6014087 | author 2020-02-07T08:17:19-05:00 | commit 2020-02-07T08:17:19-05:00 | tidy: squash deprecation warnings for try! macro
+db7a2e5 | author 2020-02-07T08:15:02-05:00 | commit 2020-02-07T08:15:02-05:00 | 1.3.3
+1f8d40d | author 2020-02-07T08:14:51-05:00 | commit 2020-02-07T08:14:51-05:00 | api: add write_i8_into to ByteOrder trait
+4d0764c | author 2020-01-10T06:43:08-05:00 | commit 2020-01-10T06:43:54-05:00 | tidy: code touchups
+15e9281 | author 2020-01-10T06:41:30-05:00 | commit 2020-01-10T06:43:49-05:00 | safety: ensure that we dereference an aligned pointer
+0582376 | author 2019-06-09T09:41:09-04:00 | commit 2019-06-09T09:41:09-04:00 | 1.3.2
+fd3fb62 | author 2019-05-17T16:40:54-04:00 | commit 2019-06-09T09:40:43-04:00 | doc: list alternatives, as Rust 1.32
+8188942 | author 2019-06-09T09:40:35-04:00 | commit 2019-06-09T09:40:35-04:00 | io: add read_i8_into to ReadBytesExt
+43c4377 | author 2019-05-01T16:53:01+02:00 | commit 2019-05-01T10:53:01-04:00 | test: check examples in README
+c25f0f9 | author 2019-03-04T16:20:42-05:00 | commit 2019-03-04T16:20:42-05:00 | doc: fix overflowing literals in doc tests
+64c03fb | author 2019-01-22T12:15:53-05:00 | commit 2019-01-22T12:15:53-05:00 | 1.3.1
+802bc11 | author 2019-01-21T23:46:25+01:00 | commit 2019-01-22T12:13:53-05:00 | build: add back support for Rust 1.12
+fe8c8ed | author 2019-01-19T09:01:43-05:00 | commit 2019-01-19T09:01:43-05:00 | 1.3.0
+13ed151 | author 2019-01-19T08:48:18-05:00 | commit 2019-01-19T09:01:19-05:00 | changelog: add 1.3 notes and backfill others
+a7dcbd8 | author 2019-01-19T08:36:33-05:00 | commit 2019-01-19T09:01:19-05:00 | api: deprecate ByteOrder::read_{f32,f64}_into_unchecked
+7dab8dd | author 2019-01-19T08:36:25-05:00 | commit 2019-01-19T09:01:19-05:00 | doc: remove overflowing literals
+5b3ffee | author 2019-01-19T08:25:30-05:00 | commit 2019-01-19T09:01:19-05:00 | i128: enable support for 128-bit integers automatically
+ce4489f | author 2019-01-19T08:16:32-05:00 | commit 2019-01-19T09:01:19-05:00 | deps: update quickcheck and rand
+803136c | author 2018-12-05T00:26:23+11:00 | commit 2018-12-04T08:26:23-05:00 | ci: fix [ syntax to run cross CI as cross compilation. (#135)
+bdcc6bf | author 2018-10-26T13:45:20-04:00 | commit 2018-10-26T13:45:20-04:00 | 1.2.7
+ae5be95 | author 2018-10-26T19:45:01+02:00 | commit 2018-10-26T13:45:01-04:00 | ci: exclude CI files
+be4e53a | author 2018-10-08T15:27:17+00:00 | commit 2018-10-08T11:27:17-04:00 | cargo: use OR in the license field
+dade739 | author 2018-08-25T10:34:35-04:00 | commit 2018-08-25T10:34:35-04:00 | 1.2.6
+b22bff6 | author 2018-08-25T10:34:14-04:00 | commit 2018-08-25T10:34:14-04:00 | deps: more updates in test code for rand 0.4 -> 0.5
+915c7c5 | author 2018-08-25T10:19:34-04:00 | commit 2018-08-25T10:19:34-04:00 | 1.2.5
+1ae9a1b | author 2018-08-25T10:18:41-04:00 | commit 2018-08-25T10:18:41-04:00 | deps: update to quickcheck 0.7
+ed8985c | author 2018-07-30T16:07:13-07:00 | commit 2018-07-31T10:41:39-04:00 | byteorder: fix typos in ReadBytesExt docs
+3c69cfd | author 2018-07-30T16:00:18-07:00 | commit 2018-07-31T10:41:19-04:00 | byteorder: add doc tests for WriteBytesExt methods
+820e49c | author 2018-07-30T16:34:05-04:00 | commit 2018-07-30T16:34:05-04:00 | 1.2.4
+5bdd271 | author 2018-07-30T13:33:42-07:00 | commit 2018-07-30T16:33:42-04:00 | byteorder: add {u,i}48 methods
+03bffa3 | author 2018-05-12T19:01:17-04:00 | commit 2018-05-12T19:01:17-04:00 | changelog: updates for 1.2.2 and 1.2.3
+5e1b2a6 | author 2018-05-12T18:58:21-04:00 | commit 2018-05-12T18:58:21-04:00 | 1.2.3
+965103b | author 2018-05-12T16:57:52-06:00 | commit 2018-05-12T18:57:52-04:00 | i128: get rid of i128 Rust feature
+7ecb53d | author 2018-04-04T09:17:32-04:00 | commit 2018-04-04T09:17:32-04:00 | doc: remove unnecessary cfg in examples
+f7cd70a | author 2018-04-04T15:04:07+02:00 | commit 2018-04-04T15:04:07+02:00 | remove unnecessary cfg in examples
+d5186a6 | author 2018-04-01T11:04:25-04:00 | commit 2018-04-01T11:04:25-04:00 | 1.2.2
+f2f7b44 | author 2018-04-01T22:02:09+07:00 | commit 2018-04-01T11:02:09-04:00 | doc: miscellaneous improvements
+deb5886 | author 2018-04-01T10:58:57-04:00 | commit 2018-04-01T10:58:57-04:00 | style: remove all uses of transmute
+e00c233 | author 2018-04-01T10:58:12-04:00 | commit 2018-04-01T10:58:12-04:00 | style: remove unnecessary mut
+46f1664 | author 2018-03-22T22:48:12+07:00 | commit 2018-03-22T11:48:12-04:00 | clippy: fix a couple of markdown warnings
+fd3f15c | author 2017-12-31T18:56:03-05:00 | commit 2017-12-31T20:01:24-05:00 | ci: fix it and reorgnanize
+1f983bf | author 2017-12-05T19:34:32+00:00 | commit 2017-12-31T20:01:24-05:00 | Add MIPS64 cross-compliation target to Travis
+bad7aee | author 2017-12-31T18:37:53+01:00 | commit 2017-12-31T20:01:24-05:00 | deps: bump quickcheck to 0.6 and rand to 0.4
+e81c405 | author 2017-12-08T16:16:24+01:00 | commit 2017-12-08T10:25:31-05:00 | Use depcrated tag instead of pure documentation
+7f84f87 | author 2017-11-30T17:22:13+01:00 | commit 2017-11-30T11:26:23-05:00 | bump quickcheck to 0.5
+610bf24 | author 2017-11-29T16:45:17-05:00 | commit 2017-11-29T16:45:17-05:00 | 1.2.1
+27b9144 | author 2017-11-29T16:41:53-05:00 | commit 2017-11-29T16:41:53-05:00 | remove more unsafe
+cd29ade | author 2017-11-29T16:32:16-05:00 | commit 2017-11-29T16:32:16-05:00 | 1.2.0
+1163111 | author 2017-11-29T16:19:21-05:00 | commit 2017-11-29T16:28:56-05:00 | remove unnecessary unsafe
+fde8463 | author 2017-11-23T20:10:07-05:00 | commit 2017-11-29T16:10:19-05:00 | remove now-irrelevant snan test
+1b1f206 | author 2017-11-15T15:31:22-05:00 | commit 2017-11-29T16:10:19-05:00 | make int->float conversion a transmute
+098064b | author 2017-11-13T11:26:47-08:00 | commit 2017-11-29T16:07:51-05:00 | Fix prop_ext_[u]int_*::native_endian on BE targets
+fef2055 | author 2017-10-29T10:42:27-04:00 | commit 2017-10-29T11:58:17-04:00 | Use SVG for Travis badge
+2dfff19 | author 2017-07-25T00:24:30+02:00 | commit 2017-07-25T09:11:09-04:00 | Cleanup CI badge
+88f0b98 | author 2017-07-09T14:29:28-04:00 | commit 2017-07-09T14:29:28-04:00 | 1.1.0
+ccbd47f | author 2017-07-09T14:27:56-04:00 | commit 2017-07-09T14:27:56-04:00 | do not run benchmarks
+e7c4176 | author 2017-07-09T13:13:58-04:00 | commit 2017-07-09T14:26:40-04:00 | fix travis
+b4f0c21 | author 2017-07-09T13:11:14-04:00 | commit 2017-07-09T14:26:40-04:00 | changelog: byteorder 1.1.0
+ef7f257 | author 2017-07-09T13:10:55-04:00 | commit 2017-07-09T14:26:40-04:00 | slices: add slice methods for ReadBytesExt
+3477a8c | author 2017-07-08T21:42:25-04:00 | commit 2017-07-09T14:26:40-04:00 | rename new.rs to io.rs
+2f0eb5f | author 2017-07-08T21:42:06-04:00 | commit 2017-07-09T14:26:40-04:00 | add benchmarks for slice serialization
+f3433f4 | author 2017-07-08T21:41:56-04:00 | commit 2017-07-09T14:26:40-04:00 | add slice methods
+f1df84c | author 2017-07-08T21:40:45-04:00 | commit 2017-07-09T14:26:40-04:00 | add BE and LE type aliases
+ef6d19e | author 2017-07-08T21:40:22-04:00 | commit 2017-07-09T14:26:40-04:00 | fix formatting
+39aee20 | author 2017-06-05T18:50:02+03:00 | commit 2017-07-09T14:26:40-04:00 | Slice methods addition
+ee399d5 | author 2017-07-08T10:03:15-04:00 | commit 2017-07-08T10:03:15-04:00 | floats: remove unnecessary transmute
+6136293 | author 2017-02-28T23:14:28-06:00 | commit 2017-07-08T09:47:14-04:00 | floats: make reading floats safe
+4a4f640 | author 2017-07-08T08:50:29-04:00 | commit 2017-07-08T08:50:43-04:00 | Cargo.toml: disable quickcheck's default features
+9a09b5e | author 2017-03-29T10:02:13-05:00 | commit 2017-07-08T08:41:07-04:00 | Add more examples for {u,i}128 methods
+d36d4ce | author 2017-04-23T13:34:57+01:00 | commit 2017-07-08T08:40:02-04:00 | Fix some typos in the docs
+30b20c0 | author 2017-04-23T13:35:25+01:00 | commit 2017-07-08T08:39:37-04:00 | Add 24 bit integer read/write functions
+f8e7685 | author 2017-03-29T09:41:07-05:00 | commit 2017-03-29T10:53:45-04:00 | Add examples for {u,i}128 methods
+cac7fc4 | author 2017-01-03T12:55:58+08:00 | commit 2017-03-29T07:47:05-04:00 | Add i128 support
+6dd2f2d | author 2017-03-28T16:15:55-05:00 | commit 2017-03-28T19:09:49-04:00 | Add example to Read methods
+aab9955 | author 2017-03-28T13:20:28-05:00 | commit 2017-03-28T19:09:49-04:00 | Add examples to most methods
+3ec105c | author 2017-03-28T11:57:12-05:00 | commit 2017-03-28T13:40:45-04:00 | Seal ByteOrder trait against external implementations
+e7cb5ab | author 2017-03-28T11:40:27-05:00 | commit 2017-03-28T12:57:52-04:00 | Add travis-ci shield to manifest
+ea9fbbc | author 2017-03-04T13:19:17-08:00 | commit 2017-03-28T11:53:06-04:00 | Add 'Errors' headers. Fixes #72
+1f23c0b | author 2017-03-03T20:52:45-08:00 | commit 2017-03-28T11:53:06-04:00 | Add html_root_url to lib.rs. Fixes #77
+0856113 | author 2017-03-03T20:46:35-08:00 | commit 2017-03-28T11:53:06-04:00 | Add 'Panics' headers. Fixes #72
+6eb15de | author 2017-03-03T20:41:16-08:00 | commit 2017-03-28T11:53:06-04:00 | Panic in default methods. Fixes #68
+b9bffe7 | author 2017-03-22T21:45:56-05:00 | commit 2017-03-28T11:48:53-04:00 | Add categories.
+7f90e28 | author 2016-12-30T13:15:40-05:00 | commit 2016-12-30T13:15:40-05:00 | 1.0.0
+16b8eb5 | author 2016-12-30T13:12:04-05:00 | commit 2016-12-30T13:12:04-05:00 | fix tests
+d942689 | author 2016-12-30T13:08:55-05:00 | commit 2016-12-30T13:09:06-05:00 | fix tests again
+d9b9537 | author 2016-11-05T16:57:31-07:00 | commit 2016-12-30T13:04:47-05:00 | Require impls for all derive-able traits for ByteOrder
+a2efdd9 | author 2016-12-30T13:02:49-05:00 | commit 2016-12-30T13:02:49-05:00 | fix tests
+1a92393 | author 2016-12-30T12:55:31-05:00 | commit 2016-12-30T12:55:31-05:00 | Fix up CI, test no_std.
+1ee962d | author 2016-12-30T12:12:22-05:00 | commit 2016-12-30T12:12:22-05:00 | Prepare for 1.0, switch to docs.rs.
+d0df2d0 | author 2016-06-01T09:16:00-04:00 | commit 2016-06-01T09:16:00-04:00 | 0.5.3
+95c05f1 | author 2016-06-01T09:15:38-04:00 | commit 2016-06-01T09:15:38-04:00 | Merge pull request #49 from dtulig/master
+cfdedf1 | author 2016-05-30T16:04:03-05:00 | commit 2016-05-30T16:04:03-05:00 | Replacing std size_of with core size_of.
+e3ce851 | author 2016-05-22T14:19:39-04:00 | commit 2016-05-22T14:19:39-04:00 | 0.5.2
+03f60e9 | author 2016-05-22T14:19:17-04:00 | commit 2016-05-22T14:19:17-04:00 | Merge pull request #48 from BurntSushi/fix-47
+f863c9e | author 2016-05-21T09:53:57-04:00 | commit 2016-05-21T09:53:57-04:00 | Fixes undefined behavior reported in #47.
+d17987c | author 2016-05-02T06:51:28-04:00 | commit 2016-05-02T06:51:28-04:00 | Merge pull request #46 from cmr/master
+0eeafb2 | author 2016-05-02T14:39:11+10:00 | commit 2016-05-02T14:39:11+10:00 | Enable usage in no_std contexts
+77b7a09 | author 2016-04-02T08:29:55-04:00 | commit 2016-04-02T08:29:55-04:00 | Merge pull request #45 from tillarnold/master
+6ca3679 | author 2016-04-02T12:15:05+02:00 | commit 2016-04-02T12:15:05+02:00 | bump version in README
+ea6a2ed | author 2016-03-24T18:57:17-04:00 | commit 2016-03-24T18:57:17-04:00 | 0.5.1
+3708ed3 | author 2016-03-24T18:56:29-04:00 | commit 2016-03-24T18:56:29-04:00 | Merge pull request #44 from lambda/network-byte-order
+49f5882 | author 2016-03-24T16:43:53-04:00 | commit 2016-03-24T18:45:22-04:00 | Add NetworkEndian alias
+86b8253 | author 2016-03-11T13:41:52-05:00 | commit 2016-03-11T13:41:52-05:00 | 0.5.0
+77617d0 | author 2016-03-11T13:41:12-05:00 | commit 2016-03-11T13:41:12-05:00 | Merge pull request #40 from lukesteensen/read_exact
+e8e4c87 | author 2016-01-21T21:08:14-06:00 | commit 2016-03-11T12:24:40-06:00 | remove unnecessary write_all implementation
+e429dfb | author 2016-01-21T20:55:43-06:00 | commit 2016-03-11T12:21:45-06:00 | remove custom error type and read_full
+1d40ec0 | author 2015-11-08T09:11:01-05:00 | commit 2015-11-08T09:11:01-05:00 | bump version in README
+37573b7 | author 2015-11-07T18:31:44-05:00 | commit 2015-11-07T18:31:44-05:00 | 0.4.2
+4eccab0 | author 2015-11-07T18:31:43-05:00 | commit 2015-11-07T18:31:43-05:00 | Fix bug.
+77a0528 | author 2015-11-07T18:27:02-05:00 | commit 2015-11-07T18:27:02-05:00 | 0.4.1
+7f30baf | author 2015-11-07T18:27:00-05:00 | commit 2015-11-07T18:27:00-05:00 | Add write_{int,uint} to WriteBytesExt trait.
+3a5cfea | author 2015-11-07T18:23:14-05:00 | commit 2015-11-07T18:23:14-05:00 | 0.4.0
+ab9fabf | author 2015-11-07T18:23:03-05:00 | commit 2015-11-07T18:23:03-05:00 | 0.4
+75d33fe | author 2015-11-07T18:22:53-05:00 | commit 2015-11-07T18:22:53-05:00 | Add write_{int,uint}.
+58bcaa8 | author 2015-11-06T06:28:22-05:00 | commit 2015-11-06T06:28:22-05:00 | Merge pull request #39 from libOctavo/no-std
+52520a2 | author 2015-11-06T11:36:03+01:00 | commit 2015-11-06T11:36:03+01:00 | Allow builds without std dependency
+3653c8b | author 2015-09-09T22:49:39-04:00 | commit 2015-09-09T22:49:39-04:00 | update readme
+842f956 | author 2015-08-30T11:04:21-04:00 | commit 2015-08-30T11:04:21-04:00 | 0.3.13
+40c10a6 | author 2015-08-30T11:03:57-04:00 | commit 2015-08-30T11:03:57-04:00 | Merge branch 'master' of github.com:BurntSushi/byteorder
+ab8b7d8 | author 2015-08-30T11:03:48-04:00 | commit 2015-08-30T11:03:48-04:00 | 0.3.12
+20c1bff | author 2015-08-30T11:03:03-04:00 | commit 2015-08-30T11:03:03-04:00 | remove * deps
+36d13be | author 2015-08-24T09:14:15-04:00 | commit 2015-08-24T09:14:15-04:00 | Merge pull request #36 from pshendry/master
+caaf247 | author 2015-08-23T15:55:18-04:00 | commit 2015-08-24T09:12:18-04:00 | Change README version pattern from * to 0.3
+bd189dd | author 2015-07-05T20:07:20-04:00 | commit 2015-07-05T20:07:20-04:00 | 0.3.11
+78d304f | author 2015-07-05T20:06:44-04:00 | commit 2015-07-05T20:06:44-04:00 | Merge pull request #33 from cesarb/master
+1cbf90d | author 2015-07-05T20:18:23-03:00 | commit 2015-07-05T20:18:23-03:00 | Add #[inline] to allow for cross-crate inlining
+2358ace | author 2015-05-20T17:27:04-04:00 | commit 2015-05-20T17:27:04-04:00 | 0.3.10
+945b6cf | author 2015-05-20T17:26:54-04:00 | commit 2015-05-20T17:26:54-04:00 | Remove old message about old_io.
+f1f6189 | author 2015-05-20T17:26:44-04:00 | commit 2015-05-20T17:26:44-04:00 | Add 'binary' keyword.
+49c107d | author 2015-05-20T17:26:37-04:00 | commit 2015-05-20T17:26:37-04:00 | Move benchmarks to separate directory.
+3afa64b | author 2015-05-20T17:26:09-04:00 | commit 2015-05-20T17:26:09-04:00 | Update travis to test nightly, beta and stable.
+fd56d8a | author 2015-05-20T06:46:01-04:00 | commit 2015-05-20T06:46:01-04:00 | Merge pull request #32 from geofft/master
+303c86d | author 2015-05-20T02:14:33-04:00 | commit 2015-05-20T02:14:33-04:00 | Change "Task failure occurs when" to "Panics when"
+5ee48d5 | author 2015-04-24T23:20:23-04:00 | commit 2015-04-24T23:20:23-04:00 | 0.3.9
+d9c9ee3 | author 2015-04-24T23:20:18-04:00 | commit 2015-04-24T23:20:18-04:00 | Improvements after being poked by @joshtriplett. Thanks!
+3fd22fd | author 2015-04-22T07:01:23-04:00 | commit 2015-04-22T07:01:23-04:00 | 0.3.8
+b8d1224 | author 2015-04-22T07:01:02-04:00 | commit 2015-04-22T07:01:02-04:00 | Fix weird ARM bug for @romanb.
+e5cb8ba | author 2015-04-16T17:49:32-04:00 | commit 2015-04-16T17:49:32-04:00 | crates.io merit badge
+e630747 | author 2015-04-15T18:30:48-04:00 | commit 2015-04-15T18:30:48-04:00 | 0.3.7
+f5a19cb | author 2015-04-15T18:30:44-04:00 | commit 2015-04-15T18:30:44-04:00 | Merge branch 'master' of github.com:BurntSushi/byteorder
+dc34f6b | author 2015-04-15T18:30:32-04:00 | commit 2015-04-15T18:30:32-04:00 | 0.3.6
+eb4486b | author 2015-04-15T18:30:30-04:00 | commit 2015-04-15T18:30:30-04:00 | dual licensed under MIT and UNLICENSE
+281622b | author 2015-04-10T16:21:31-04:00 | commit 2015-04-10T16:21:31-04:00 | Merge pull request #25 from apoelstra/patch-1
+07d85e3 | author 2015-04-10T13:17:56-05:00 | commit 2015-04-10T13:17:56-05:00 | Update README.md
+4bab6ee | author 2015-04-02T14:09:41-04:00 | commit 2015-04-02T14:09:41-04:00 | 0.3.5
+2d433d8 | author 2015-04-02T13:35:21-04:00 | commit 2015-04-02T13:35:21-04:00 | Merge pull request #24 from andersk/io-error
+a9328f3 | author 2015-04-02T05:47:13-04:00 | commit 2015-04-02T05:51:11-04:00 | Update for stabilized io::Error
+331cfa6 | author 2015-04-02T05:45:01-04:00 | commit 2015-04-02T05:51:08-04:00 | Replace FromError with From
+a645c6d | author 2015-04-01T12:43:58-04:00 | commit 2015-04-01T12:43:58-04:00 | 0.3.4
+95a217b | author 2015-04-01T09:46:11-04:00 | commit 2015-04-01T09:46:34-04:00 | rustup
+ff6d500 | author 2015-03-25T19:34:19-04:00 | commit 2015-03-25T19:34:19-04:00 | 0.3.3
+14b1b08 | author 2015-03-25T19:33:38-04:00 | commit 2015-03-25T19:33:38-04:00 | rustup. Unfortunately, revert the dependency on bswap because I need a working crate.
+59426de | author 2015-03-24T20:17:22-04:00 | commit 2015-03-24T20:17:22-04:00 | 0.3.2
+6807c32 | author 2015-03-24T20:17:19-04:00 | commit 2015-03-24T20:17:19-04:00 | Fix quickcheck ranges.
+e234a52 | author 2015-03-19T17:08:16-04:00 | commit 2015-03-19T17:08:16-04:00 | 0.3.1
+c19b127 | author 2015-03-19T17:07:16-04:00 | commit 2015-03-19T17:07:16-04:00 | Merge pull request #19 from Dr-Emann/native-endian
+0aa9ca4 | author 2015-03-19T16:38:56-04:00 | commit 2015-03-19T16:38:56-04:00 | Add NativeEndian type
+c777a22 | author 2015-03-15T10:32:00-04:00 | commit 2015-03-15T10:32:00-04:00 | 0.3.0
+c94cdb1 | author 2015-03-15T10:31:21-04:00 | commit 2015-03-15T10:31:21-04:00 | rustup
+7036b08 | author 2015-03-15T09:30:50-04:00 | commit 2015-03-15T09:30:50-04:00 | Merge pull request #17 from rkjnsn/patch-1
+f22289d | author 2015-03-14T12:27:57-07:00 | commit 2015-03-14T12:27:57-07:00 | Expand impl for unsized readers and writers
+0f6d142 | author 2015-03-10T17:28:57-04:00 | commit 2015-03-10T17:28:57-04:00 | rustup and 80 cols
+052a236 | author 2015-03-08T00:04:37-05:00 | commit 2015-03-08T00:04:37-05:00 | 0.2.14
+38b7e8b | author 2015-03-08T00:04:35-05:00 | commit 2015-03-08T00:04:35-05:00 | rustup
+192c3e0 | author 2015-03-07T10:07:10-05:00 | commit 2015-03-07T10:07:10-05:00 | 0.2.13
+f4d373e | author 2015-03-07T10:07:03-05:00 | commit 2015-03-07T10:07:03-05:00 | Merge remote-tracking branch 'andydude/master'
+f47b810 | author 2015-03-07T10:03:34-05:00 | commit 2015-03-07T10:03:34-05:00 | Disable debug for testing because of bug in rustc. Grrr.
+0543d45 | author 2015-03-07T10:01:51-05:00 | commit 2015-03-07T10:01:51-05:00 | Merge pull request #16 from Stebalien/master
+0c6ca19 | author 2015-03-06T22:24:39-05:00 | commit 2015-03-06T22:24:39-05:00 | Merge branch 'BurntSushi-master'
+b4ddabb | author 2015-03-06T22:24:24-05:00 | commit 2015-03-06T22:24:24-05:00 | Merged
+3e12a23 | author 2015-03-06T20:55:53-05:00 | commit 2015-03-06T20:55:53-05:00 | Retry on interrupt.
+028fd4a | author 2015-03-04T11:10:24-05:00 | commit 2015-03-04T11:10:24-05:00 | Published bswap to crates.io
+c93902b | author 2015-02-28T11:07:28-05:00 | commit 2015-02-28T11:07:28-05:00 | 0.2.12
+3197ef3 | author 2015-02-28T11:03:20-05:00 | commit 2015-02-28T11:03:20-05:00 | Merge pull request #14 from blackbeam/master
+4f79af1 | author 2015-02-28T14:09:22+03:00 | commit 2015-02-28T14:09:22+03:00 | Remove Sized bound. Close #13
+dc28fbd | author 2015-02-26T22:43:14-05:00 | commit 2015-02-26T22:43:14-05:00 | Removed Sized requirement
+6f77df5 | author 2015-02-26T22:03:05-05:00 | commit 2015-02-26T22:03:05-05:00 | Fixed tests for strict assertions
+9ab693b | author 2015-02-26T13:15:07-05:00 | commit 2015-02-26T13:15:07-05:00 | 0.2.11
+63a6c97 | author 2015-02-26T13:15:02-05:00 | commit 2015-02-26T13:15:02-05:00 | Merge branch 'rust-22776' of git://github.com/romanb/byteorder
+2c4bd76 | author 2015-02-26T12:50:34-05:00 | commit 2015-02-26T12:50:34-05:00 | 0.2.10
+2f16ac8 | author 2015-02-26T12:50:33-05:00 | commit 2015-02-26T12:50:33-05:00 | rustup
+23294d5 | author 2015-02-25T09:58:49+01:00 | commit 2015-02-25T09:58:49+01:00 | Unintrusive workaround for rust-lang/rust#22776.
+718f3a8 | author 2015-02-25T02:48:32-05:00 | commit 2015-02-25T02:48:32-05:00 | Replaced read_num_bytes!/write_num_bytes! with rust-bswap decode/encode functions.
+d9259c1 | author 2015-02-23T07:17:25-05:00 | commit 2015-02-23T07:17:25-05:00 | Merge pull request #9 from blackbeam/master
+dc6a867 | author 2015-02-23T10:00:44+03:00 | commit 2015-02-23T10:00:44+03:00 | Implement `std::error::FromError<byteorder::Error>` for `std::io::Error`
+6d56896 | author 2015-02-22T15:14:15-05:00 | commit 2015-02-22T15:14:15-05:00 | Merge pull request #8 from fenhl/patch-1
+ea6b269 | author 2015-02-22T19:46:26+00:00 | commit 2015-02-22T19:46:26+00:00 | Update crate documentation
+8fab030 | author 2015-02-21T11:07:40-05:00 | commit 2015-02-21T11:07:40-05:00 | 0.2.9
+c35fc7c | author 2015-02-21T11:07:32-05:00 | commit 2015-02-21T11:07:32-05:00 | Adds an `Error` type for handling unexpected EOF.
+78eb535 | author 2015-02-21T00:14:30-05:00 | commit 2015-02-21T00:14:30-05:00 | tweak
+265b260 | author 2015-02-20T23:16:31-05:00 | commit 2015-02-20T23:16:31-05:00 | Add note about module support in README.
+001a41a | author 2015-02-20T23:15:38-05:00 | commit 2015-02-20T23:15:38-05:00 | Hint at which trait is which.
+ab5a4d1 | author 2015-02-20T23:12:54-05:00 | commit 2015-02-20T23:12:54-05:00 | 0.2.8
+d3f22dc | author 2015-02-20T23:12:52-05:00 | commit 2015-02-20T23:12:52-05:00 | Support std::io.
+0737bd0 | author 2015-02-20T22:55:05-05:00 | commit 2015-02-20T22:55:05-05:00 | 0.2.7
+a736ee4 | author 2015-02-20T22:53:17-05:00 | commit 2015-02-20T22:53:17-05:00 | Merge pull request #7 from jmesmon/master-phanomfn
+973fbea | author 2015-02-20T17:03:07-05:00 | commit 2015-02-20T17:03:07-05:00 | Add feature old_io to silence warnings
+eeb9b67 | author 2015-02-20T14:54:01-05:00 | commit 2015-02-20T16:57:32-05:00 | mark ByteOrder trait with MarkerTrait
+6dc1d33 | author 2015-02-20T13:30:04-05:00 | commit 2015-02-20T16:57:29-05:00 | The "us" suffix was changed to "usize"
+9d68e6a | author 2015-02-19T08:38:47-05:00 | commit 2015-02-19T08:38:47-05:00 | 0.2.6
+e8b570a | author 2015-02-19T08:38:45-05:00 | commit 2015-02-19T08:38:45-05:00 | rustup
+98a93dc | author 2015-02-15T10:26:16-05:00 | commit 2015-02-15T10:26:16-05:00 | 0.2.5
+6d8e458 | author 2015-02-15T10:25:24-05:00 | commit 2015-02-15T10:25:24-05:00 | Merge pull request #5 from blackbeam/master
+c9e4e31 | author 2015-02-15T18:16:13+03:00 | commit 2015-02-15T18:16:13+03:00 | Add `read_uint` and `read_int`
+ce96d84 | author 2015-02-05T19:02:03-05:00 | commit 2015-02-05T19:02:03-05:00 | 0.2.4
+4119281 | author 2015-02-05T19:02:01-05:00 | commit 2015-02-05T19:02:01-05:00 | slight style tweak
+002daba | author 2015-02-05T18:43:54-05:00 | commit 2015-02-05T18:43:54-05:00 | 0.2.3
+d3f5180 | author 2015-02-05T18:43:53-05:00 | commit 2015-02-05T18:43:53-05:00 | remove 'rand' feature
+6767a73 | author 2015-02-05T18:40:33-05:00 | commit 2015-02-05T18:40:33-05:00 | 0.2.2
+1c5bfc8 | author 2015-02-05T18:40:31-05:00 | commit 2015-02-05T18:40:31-05:00 | Flesh out the README.
+24d51df | author 2015-02-05T18:40:25-05:00 | commit 2015-02-05T18:40:25-05:00 | Floating point, docs and more tests.
+5c58ca0 | author 2015-02-05T17:13:01-05:00 | commit 2015-02-05T17:13:01-05:00 | 0.2.1
+2e91c36 | author 2015-02-05T17:12:59-05:00 | commit 2015-02-05T17:12:59-05:00 | rustup
+926f7c8 | author 2015-02-04T20:58:18-05:00 | commit 2015-02-04T20:58:18-05:00 | too big!
+5be2045 | author 2015-02-04T20:57:56-05:00 | commit 2015-02-04T20:57:56-05:00 | Leave some breadcrumbs.
+3163305 | author 2015-02-04T20:53:16-05:00 | commit 2015-02-04T20:53:16-05:00 | 0.2.0
+9f9e4c6 | author 2015-02-04T20:53:03-05:00 | commit 2015-02-04T20:53:03-05:00 | Merge branch 'master' of github.com:BurntSushi/byteorder
+9d3c94e | author 2015-02-04T20:50:58-05:00 | commit 2015-02-04T20:50:58-05:00 | Docs. Tests. Benchmarks.
+d9d658f | author 2015-02-04T06:56:04-05:00 | commit 2015-02-04T06:56:04-05:00 | Merge pull request #1 from sfackler/master
+77dcefd | author 2015-02-03T23:29:08-08:00 | commit 2015-02-03T23:29:08-08:00 | Make order markers uninstantiable
+d3f52eb | author 2015-02-03T20:56:13-05:00 | commit 2015-02-03T20:56:13-05:00 | 0.1.1
+b55399d | author 2015-02-03T20:56:08-05:00 | commit 2015-02-03T20:56:08-05:00 | First draft. No docs and testing could be better.
+cba5055 | author 2015-02-03T18:30:01-05:00 | commit 2015-02-03T18:30:01-05:00 | initial commit

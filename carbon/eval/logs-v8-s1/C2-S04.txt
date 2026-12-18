@@ -1,0 +1,179 @@
+05c674b | author 2025-12-12T08:11:15+13:00 | commit 2025-12-12T08:11:41+13:00 | Add note that only collaborators can open PRs (at least for now)
+ed609a0 | author 2025-12-07T14:32:48+05:30 | commit 2025-12-07T22:02:48+13:00 | Skip truncated line when INI_STOP_ON_FIRST_ERROR is set (#233)
+2815aef | author 2025-11-18T23:33:19+13:00 | commit 2025-11-18T23:33:19+13:00 | Pass truncated name to handler consistently when multiline is enabled (#230)
+2b41f66 | author 2025-11-18T23:25:37+13:00 | commit 2025-11-18T23:25:37+13:00 | make test scripts fail early correctly (#229)
+8a5442d | author 2025-11-01T15:35:31-05:00 | commit 2025-11-02T09:35:31+13:00 | Bump meson.build version to 63 for release (#224)
+6bd95b0 | author 2025-10-25T18:56:37-07:00 | commit 2025-10-26T14:56:37+13:00 | Report file read errors (#213)
+5b25d11 | author 2025-10-25T16:00:25-05:00 | commit 2025-10-26T10:00:25+13:00 | Normalize CR LF line endings to just LF in test file (#222)
+a3e7d89 | author 2025-10-25T15:36:28-05:00 | commit 2025-10-26T09:36:28+13:00 | Fix multiline continuation names after no-value keys (#221)
+faab074 | author 2025-10-26T01:16:29+05:30 | commit 2025-10-26T08:46:29+13:00 | Avoid versioned shared libraries on Android (#217)
+2409318 | author 2025-09-27T21:45:56+02:00 | commit 2025-09-28T08:45:56+13:00 | Expose INI_MAX_SECTION and INI_MAX_NAME in ini.h (#215)
+e4393dd | author 2025-01-30T23:29:05+01:00 | commit 2025-01-31T11:29:05+13:00 | Assert on NULL arguments (#210)
+c4d2c19 | author 2024-10-24T15:06:14+02:00 | commit 2024-10-25T02:06:14+13:00 | Bug Fix: OOB Read in ini_parse_stream() (#206)
+2002441 | author 2024-09-12T08:47:04+12:00 | commit 2024-09-12T08:47:04+12:00 | Bump meson.build version to 62 for release
+6935182 | author 2024-09-10T21:41:53+01:00 | commit 2024-09-11T08:41:53+12:00 | Add INIReader::ParseErrorMessage() to provide brief textual error messages (#205)
+22738a4 | author 2024-08-30T12:47:23+03:00 | commit 2024-08-30T21:47:23+12:00 | Minor tweaks (#204)
+da8288a | author 2024-08-30T01:17:41+03:00 | commit 2024-08-30T10:17:41+12:00 | Better handle INI_MAX_LINE <= INI_INITIAL_ALLOC (#203)
+9742ccd | author 2024-08-29T09:47:42+12:00 | commit 2024-08-29T09:47:42+12:00 | Fix broken Conan link
+a57ca90 | author 2024-07-25T20:33:07+12:00 | commit 2024-07-25T20:33:07+12:00 | Bump version to 61 for release
+12333c1 | author 2024-07-25T20:31:45+12:00 | commit 2024-07-25T20:31:45+12:00 | Avoid // comment in C file
+c252856 | author 2024-07-25T09:30:07+01:00 | commit 2024-07-25T20:30:07+12:00 | Optimise ini_rstrip() (#198)
+1307501 | author 2024-07-09T22:25:28+01:00 | commit 2024-07-10T09:25:28+12:00 | Fix bug when INI_ALLOW_NO_VALUE is set where name only options are not (#197)
+0f0eabd | author 2024-06-10T07:00:26+08:00 | commit 2024-06-10T11:00:26+12:00 | add ini_parse_string_length() that avoids internal strlen(), and ease… (#196)
+9783b4f | author 2024-05-13T17:13:39-04:00 | commit 2024-05-13T23:13:39+02:00 | meson - add option to disable the test suite (#195)
+5123bca | author 2024-04-08T09:53:22+12:00 | commit 2024-04-08T09:53:22+12:00 | chore: bump meson.build version number to 60
+561d8c9 | author 2024-04-06T15:04:37-07:00 | commit 2024-04-07T10:04:37+12:00 | meson: fix tests under Windows (#192)
+de1d338 | author 2024-04-03T13:39:01-04:00 | commit 2024-04-04T06:39:01+13:00 | Require C++ only for the host machine; bump project version to 59 (#191)
+d991b8c | author 2024-03-30T19:18:00+02:00 | commit 2024-03-31T06:18:00+13:00 | test long lines (#190)
+d1fd230 | author 2024-03-30T13:08:22+13:00 | commit 2024-03-30T13:08:22+13:00 | If a line is longer than INI_MAX_LINE, consume input up to next newline (#188)
+1619980 | author 2024-03-17T14:28:26+13:00 | commit 2024-03-17T14:28:26+13:00 | Mention that ini_handler "section" and "name" can't be modified
+651fcee | author 2024-03-17T12:41:23+13:00 | commit 2024-03-17T12:41:23+13:00 | Add comment about ini_handler's value parameter being modifiable
+d037f84 | author 2024-03-02T01:20:44+05:30 | commit 2024-03-02T08:50:44+13:00 | Add INIReader Sections and Keys methods (#186)
+6871545 | author 2023-10-28T10:15:33+01:00 | commit 2023-10-28T10:15:33+01:00 | Comment tweaks; Subversion -> Git (about time!)
+ff5bd50 | author 2023-10-28T09:52:11+01:00 | commit 2023-10-28T09:52:11+01:00 | Test that long sections are truncated (#180)
+9c42f0b | author 2023-10-25T07:21:07+02:00 | commit 2023-10-25T07:21:07+02:00 | tests: define only once the compiler and flag (#179)
+290c91b | author 2023-10-25T07:17:02+02:00 | commit 2023-10-25T07:17:02+02:00 | Add preprocessor exclusions when INI_ALLOW_MULTILINE=0 (#178)
+4ff411e | author 2023-10-21T15:14:44+02:00 | commit 2023-10-21T15:14:44+02:00 | swap rstrip and lskip to reduce execution time of strlen() (#177)
+fc6a4ba | author 2023-06-12T17:47:53-04:00 | commit 2023-06-13T09:47:53+12:00 | Add meson support for tests (#170)
+3b75baa | author 2023-04-26T08:48:16+12:00 | commit 2023-04-26T08:48:16+12:00 | Merge pull request #169 from benhoyt/remove-ossfuzz
+17cc06e | author 2023-04-26T08:44:06+12:00 | commit 2023-04-26T08:44:06+12:00 | Revert "[oss-fuzz] fuzzing support (#153)"
+1943493 | author 2023-04-26T08:41:10+12:00 | commit 2023-04-26T08:41:10+12:00 | Revert "[Fuzzing] using cifuzz for PR (#154)"
+71af77a | author 2023-04-07T11:47:29+09:00 | commit 2023-04-07T03:47:29+01:00 | INIReader: change variable visibility from private to protected (#165)
+7b39de7 | author 2023-01-25T06:05:02+13:00 | commit 2023-01-25T06:05:02+13:00 | Merge pull request #164 from benhoyt/ini-prefix
+e764541 | author 2023-01-25T05:58:14+13:00 | commit 2023-01-25T05:58:14+13:00 | Bump up version for release r58
+38d24e6 | author 2023-01-25T05:54:17+13:00 | commit 2023-01-25T05:54:17+13:00 | Add ini_ prefix even to static names so inih can be used as an #include
+ca6d2da | author 2022-08-06T21:43:46+01:00 | commit 2022-08-06T21:43:46+01:00 | Specify C++11 std in meson build (#157)
+3c7f4be | author 2022-07-27T22:37:22+05:30 | commit 2022-07-27T18:07:22+01:00 | [Fuzzing] using cifuzz for PR (#154)
+246054b | author 2022-07-27T22:36:07+05:30 | commit 2022-07-27T18:06:07+01:00 | [Fuzzing] fix harness (#156)
+d095356 | author 2022-07-27T11:59:38+05:30 | commit 2022-07-27T07:29:38+01:00 | [oss-fuzz] fuzzing support (#153)
+799ff18 | author 2022-07-06T22:00:45-04:00 | commit 2022-07-07T03:00:45+01:00 | Allow INIReader to read 64-bit integers (#151)
+89587d8 | author 2021-12-02T16:39:43-05:00 | commit 2021-12-02T21:39:43+00:00 | meson.build: fix start-of-line_comment_prefix variable name (#149)
+829438b | author 2021-11-28T11:25:32-08:00 | commit 2021-11-28T19:25:32+00:00 | Added a GetUnsigned function for getting unsigned integer values. (#147)
+4f23805 | author 2021-11-10T23:54:13+01:00 | commit 2021-11-10T22:54:13+00:00 | Fix MSVC warning C4244: conversion from 'int' to 'char' (#142)
+57974a2 | author 2021-07-12T21:20:53+12:00 | commit 2021-07-12T21:20:53+12:00 | Bump up version to r56 for release
+96cdeb5 | author 2021-07-12T21:20:05+12:00 | commit 2021-07-12T21:20:05+12:00 | Make inline comments work on subsequent lines of multiline values (#140)
+c3d39dd | author 2021-07-12T21:11:30+12:00 | commit 2021-07-12T21:11:30+12:00 | Use "gcc -Wall" when running tests (#139)
+76e60ee | author 2021-06-29T22:24:28+02:00 | commit 2021-06-30T08:24:28+12:00 | Fix redundant cast-to-int when INI_USE_STACK!=0 (#137)
+0f44e90 | author 2021-04-15T15:03:14+12:00 | commit 2021-04-15T15:03:45+12:00 | Keep tipi.build message in README but delete other files
+4e4dc79 | author 2021-03-26T10:31:24+13:00 | commit 2021-03-26T10:31:24+13:00 | Bump up version number to r55 for release
+ef10df8 | author 2021-03-25T21:30:50+00:00 | commit 2021-03-26T10:30:50+13:00 | meson.build: define version (#135)
+9012125 | author 2021-03-23T20:30:27+01:00 | commit 2021-03-24T08:30:27+13:00 | Add visibility symbols (#134)
+c05c034 | author 2021-01-21T11:04:24+13:00 | commit 2021-01-21T11:04:24+13:00 | Add FUNDING.yml
+f8ad5c7 | author 2020-04-23T08:19:07+12:00 | commit 2020-04-23T08:19:07+12:00 | Fix uninitialized field issues in ini_example.c
+c71c0ca | author 2020-02-28T17:22:53+13:00 | commit 2020-02-28T17:22:53+13:00 | Revert test baseline tweak
+ca8c596 | author 2020-02-28T17:21:58+13:00 | commit 2020-02-28T17:21:58+13:00 | Modify test baseline to ensure GH Actions fails
+fd8d6d5 | author 2020-02-28T17:21:05+13:00 | commit 2020-02-28T17:21:05+13:00 | Update readme to GitHub Actions badge
+8ba24e4 | author 2020-02-28T17:18:45+13:00 | commit 2020-02-28T17:18:45+13:00 | Travis -> GitHub Actions
+36c54ca | author 2020-02-25T11:47:12+13:00 | commit 2020-02-25T11:47:12+13:00 | Fuzzing support via AFL
+2bc57aa | author 2020-02-10T15:56:28+13:00 | commit 2020-02-10T15:56:28+13:00 | Ensure value passed to strcmp is non-NULL in unittest.c
+0be7a1a | author 2020-02-08T21:35:56+01:00 | commit 2020-02-09T09:35:56+13:00 | meson: add static compile args to inih_dep (#126)
+5f0fd57 | author 2020-02-08T02:08:34+01:00 | commit 2020-02-08T14:08:34+13:00 | enable distro settings by default (#125)
+53b9b83 | author 2020-01-11T21:56:56+01:00 | commit 2020-01-12T09:56:56+13:00 | meson: optionally depend on c++ (#124)
+455a4b2 | author 2019-11-28T00:20:48+05:30 | commit 2019-11-28T07:50:48+13:00 | Add architecture ppc64le to travis build (#122)
+1c8461e | author 2019-10-14T21:25:18+13:00 | commit 2019-10-14T21:25:18+13:00 | Add INI_CUSTOM_ALLOCATOR to allow using a custom memory allocator (#119)
+5b9e60f | author 2019-08-04T23:03:26+02:00 | commit 2019-08-05T09:03:26+12:00 | Meson: fix the integer conversions (#113)
+c8d3fe9 | author 2019-07-20T14:57:51+12:00 | commit 2019-07-20T14:57:51+12:00 | Don't use __ reserved identifiers (fixes issue #111)
+a7fa80c | author 2019-06-22T07:01:28+02:00 | commit 2019-06-22T17:01:28+12:00 | meson: remove project version (#109)
+f931d56 | author 2019-06-19T19:32:52+12:00 | commit 2019-06-19T19:32:52+12:00 | Fix #107 (ugh, I thought changing from strncpy was a bad idea)
+8895e54 | author 2019-06-05T18:12:17+12:00 | commit 2019-06-05T18:13:04+12:00 | Use memcpy instead of strncpy to avoid gcc warnings (issue #104 and #91)
+cda50a9 | author 2019-04-23T04:49:24+02:00 | commit 2019-04-23T14:49:24+12:00 | Add options for Meson (#103)
+5a9dc78 | author 2019-04-02T16:27:33+08:00 | commit 2019-04-02T21:27:33+13:00 | Add vcpkg installation instructions (#102)
+f4dd426 | author 2019-03-02T07:31:28+01:00 | commit 2019-03-02T19:31:28+13:00 | r48 release (#100)
+bc575dd | author 2019-02-27T21:28:12+01:00 | commit 2019-02-28T09:28:12+13:00 | meson: use include directories (#99)
+3ac4484 | author 2019-02-26T21:02:16+01:00 | commit 2019-02-27T09:02:16+13:00 | more meson stuff (#98)
+69d5273 | author 2019-02-25T23:59:18+01:00 | commit 2019-02-26T11:59:18+13:00 | add meson for system installation (#97)
+2557971 | author 2019-02-01T12:54:41+05:30 | commit 2019-02-01T20:24:41+13:00 | Freed memory before exiting in examples/ini_example.c (#95)
+681acc7 | author 2018-12-13T21:45:53-05:00 | commit 2018-12-13T21:45:53-05:00 | Make INIReader not crash when INI_CALL_HANDLER_ON_NEW_SECTION enabled (name NULL)
+eabe27f | author 2018-12-13T21:41:12-05:00 | commit 2018-12-13T21:41:12-05:00 | Make INIReader not crash when INI_ALLOW_NO_VALUE enabled (with value NULL)
+de8eeec | author 2018-12-11T14:47:41+01:00 | commit 2018-12-11T08:47:41-05:00 | INIReader: add constructor accepting a buffer (#92)
+ad66f17 | author 2018-10-08T19:54:08+02:00 | commit 2018-10-08T13:54:08-04:00 | Fix possible int overflow in reader cb (#88)
+3b5e864 | author 2018-10-05T16:09:33-04:00 | commit 2018-10-05T16:09:33-04:00 | Tweak formatting of NULL in README for consistency
+b3d9fc8 | author 2018-10-05T16:08:26-04:00 | commit 2018-10-05T16:08:26-04:00 | Update README to mention INI_ALLOW_NO_VALUE
+b764e22 | author 2018-10-05T16:27:07+02:00 | commit 2018-10-05T10:27:07-04:00 | Allow handler to be called on a key without '=' or ':' (#87)
+d5ad727 | author 2018-07-30T16:51:50+02:00 | commit 2018-07-30T10:51:50-04:00 | Make sure INI_CALL_HANDLER_ON_NEW_SECTION is defined (#86)
+598ba92 | author 2018-07-29T19:40:02+02:00 | commit 2018-07-29T13:40:02-04:00 | 2019 07 add copyright and spdx (#85)
+7b51d9e | author 2018-05-29T08:29:12-04:00 | commit 2018-05-29T08:29:12-04:00 | Update README.md
+d89c8cf | author 2018-05-24T00:55:02-07:00 | commit 2018-05-24T00:55:02-07:00 | Tweaks and basics tests for C++ version
+2bf63e6 | author 2018-05-24T08:41:21+01:00 | commit 2018-05-24T00:41:21-07:00 | Add HasSection to C++ API (#81)
+82ab8a9 | author 2018-04-08T20:58:26-04:00 | commit 2018-04-08T20:58:26-04:00 | Add TravisCI badge at top of README
+239fed2 | author 2018-04-08T20:53:44-04:00 | commit 2018-04-08T20:53:44-04:00 | Fix Travis config to language: C
+f7a9ca9 | author 2018-04-08T20:52:36-04:00 | commit 2018-04-08T20:52:36-04:00 | Test
+b088b78 | author 2018-04-08T20:50:20-04:00 | commit 2018-04-08T20:50:20-04:00 | Test tests
+34f724e | author 2018-04-08T20:49:20-04:00 | commit 2018-04-08T20:49:20-04:00 | Add test Travis config
+64b12e0 | author 2018-04-08T20:42:16-04:00 | commit 2018-04-08T20:42:16-04:00 | README tweaks; unittest.c spacing tweaks
+7e44086 | author 2018-04-08T20:44:21+08:00 | commit 2018-04-08T08:44:21-04:00 | Add option to call handler when a new section is encountered (#79)
+a4e46c9 | author 2017-10-12T16:58:40+03:00 | commit 2017-10-12T09:58:40-04:00 | Add INIReader::GetString to get nicer default_value behavior (#72)
+f6be4d0 | author 2017-09-10T09:19:19-04:00 | commit 2017-09-10T09:19:19-04:00 | Fix HasValue compile error
+5e50b30 | author 2017-09-05T00:51:41+02:00 | commit 2017-09-04T18:51:41-04:00 | Add HasValue method to INIReader (#69)
+9259ad7 | author 2017-07-22T23:35:08+01:00 | commit 2017-07-22T18:35:08-04:00 | Avoid cppcheck free() error (#67)
+896d4fb | author 2017-07-10T14:32:03+02:00 | commit 2017-07-10T08:32:03-04:00 | Fixed cppcheck warnings (#65)
+2dd3810 | author 2017-07-09T21:35:40+02:00 | commit 2017-07-09T15:35:40-04:00 | Resolve HTTP 301 redirect in comment (#66)
+b351cfc | author 2017-05-15T03:48:24+02:00 | commit 2017-05-14T21:48:24-04:00 | Silence -Wstringop-truncation (#64)
+c00461b | author 2017-02-09T11:21:00-05:00 | commit 2017-02-09T11:21:00-05:00 | Add support for changing start-of-line comment characters. Fixes #62
+b4f05c6 | author 2016-12-14T16:01:30-05:00 | commit 2016-12-14T16:01:30-05:00 | Add support for realloc for very long lines (fixes #61)
+8abe520 | author 2016-07-10T11:52:55-04:00 | commit 2016-07-10T11:52:55-04:00 | Fix typo in Windows/Unicode note
+705c7ca | author 2016-07-10T11:52:14-04:00 | commit 2016-07-10T11:52:14-04:00 | Add note about Unicode filenames on Windows (thanks @WilliamFeely)
+9e2839c | author 2016-05-31T08:52:42-04:00 | commit 2016-05-31T08:52:42-04:00 | Add ini_parse_string() function for issue #57, initially suggested in PR #38
+052473c | author 2015-12-30T11:01:10-05:00 | commit 2015-12-30T11:01:10-05:00 | Document INI_HANDLER_LINENO compile-time option
+32427d3 | author 2015-12-30T10:53:49-05:00 | commit 2015-12-30T10:53:49-05:00 | Support for reporting current line
+9e24eaa | author 2015-10-12T09:33:33-04:00 | commit 2015-10-12T09:33:33-04:00 | Fix \r\n EOLs in baseline_stop_on_first_error.txt
+df7fe09 | author 2015-10-12T09:33:13-04:00 | commit 2015-10-12T09:33:13-04:00 | Delete unittest binaries after use
+e5ceb64 | author 2015-10-12T09:31:22-04:00 | commit 2015-10-12T09:31:22-04:00 | Issue #55: handle empty value immediately followed by comment
+1fd6329 | author 2015-09-16T13:23:49-04:00 | commit 2015-09-16T13:23:49-04:00 | Move INIReaderTest.cpp to examples/ for consistency (#54)
+8775d35 | author 2015-09-13T17:07:46-04:00 | commit 2015-09-13T17:07:46-04:00 | Merge pull request #53 from TheVice/INIReader
+2f4605b | author 2015-09-13T23:50:11+03:00 | commit 2015-09-13T23:50:11+03:00 | [INIReader] according to comment https://github.com/benhoyt/inih/pull/53#issuecomment-246465765 Get method should not return constant reference to std::sting storage in the class.
+e357492 | author 2015-09-11T18:50:29+03:00 | commit 2015-09-11T18:50:29+03:00 | [INIReader] class now using constant reference as method arguments instead of using direct type for non primitive type string. Return of Get method can be safe switch to constant reference.
+d6e4643 | author 2015-06-18T11:10:45-04:00 | commit 2015-06-18T11:10:45-04:00 | Merge pull request #50 from jinstrong/master
+25b9723 | author 2015-06-18T14:18:55+08:00 | commit 2015-06-18T14:18:55+08:00 | Update INIReader.cpp file
+1bb4d3e | author 2015-06-16T10:47:27+08:00 | commit 2015-06-16T10:47:27+08:00 | Update INIReader.cpp file
+d07061f | author 2015-04-19T08:45:43-04:00 | commit 2015-04-19T08:45:43-04:00 | Merge pull request #48 from artemShelest/constCorrectness
+837497b | author 2015-04-18T08:33:48+03:00 | commit 2015-04-18T08:33:48+03:00 | Make INIReader const correct.
+a6aeab5 | author 2015-01-02T13:00:21-05:00 | commit 2015-01-02T13:00:30-05:00 | Only define INI_INLINE_COMMENT_PREFIXES if it's not already defined
+012c83d | author 2015-01-02T12:56:31-05:00 | commit 2015-01-02T12:56:31-05:00 | Small tweak for inline comments
+ca746a4 | author 2015-01-02T12:55:25-05:00 | commit 2015-01-02T12:55:25-05:00 | Add docs for inline comment handling
+e25628f | author 2015-01-02T12:43:09-05:00 | commit 2015-01-02T12:43:09-05:00 | Add option to disable inline comments and to specify which inline comment character are allowed: https://github.com/benhoyt/inih/issues/40
+32125be | author 2015-01-02T11:51:57-05:00 | commit 2015-01-02T11:51:57-05:00 | Remove impossible code path
+d80c42d | author 2015-01-02T11:50:24-05:00 | commit 2015-01-02T11:50:24-05:00 | Shrink variable name
+00f5968 | author 2015-01-02T11:29:40-05:00 | commit 2015-01-02T11:29:40-05:00 | Fix issue noted by @jgroffen where if both : and = were used on a line, = would take precedence ( https://github.com/benhoyt/inih/pull/44)
+03b5274 | author 2014-12-13T22:17:25-05:00 | commit 2014-12-13T22:17:25-05:00 | Merge pull request #41 from cosmy1/patch-1
+672c274 | author 2014-12-13T22:45:20+01:00 | commit 2014-12-13T22:45:20+01:00 | Fix MSVC Warning
+983f717 | author 2014-07-30T18:37:30-04:00 | commit 2014-07-30T18:37:30-04:00 | Add note about ini_parse_file and ini_parse_stream, including example link
+eebd70a | author 2014-07-30T18:33:01-04:00 | commit 2014-07-30T18:33:01-04:00 | Add ini_parse_stream() function for custom I/O, for example string I/O. Add ini_handler typedef to simplify function prototypes, and take the same approach for ini_reader. See https://github.com/benhoyt/inih/pull/38
+230b575 | author 2014-04-16T21:29:39-04:00 | commit 2014-04-16T21:29:39-04:00 | Prevent silly strncpy security warning in MSVC. https://github.com/benhoyt/inih/issues/34
+0c9f06f | author 2014-03-21T20:04:19-04:00 | commit 2014-03-21T20:04:19-04:00 | Add license and project link
+e1dd681 | author 2014-03-21T20:04:00-04:00 | commit 2014-03-21T20:04:00-04:00 | Update project link
+8d04808 | author 2014-03-21T20:03:04-04:00 | commit 2014-03-21T20:03:04-04:00 | Update project link
+b87243a | author 2014-03-21T20:02:47-04:00 | commit 2014-03-21T20:02:47-04:00 | Update project link
+1c4623b | author 2014-03-21T20:01:58-04:00 | commit 2014-03-21T20:01:58-04:00 | Update link to INIReader.h from Google Code to GitHub
+abf68b0 | author 2014-03-12T16:32:41-04:00 | commit 2014-03-12T16:32:41-04:00 | fix links, fix langs
+a3e5464 | author 2014-03-12T16:31:20-04:00 | commit 2014-03-12T16:31:20-04:00 | Brush Technology -> Ben Hoyt
+4268ff8 | author 2014-03-12T16:28:30-04:00 | commit 2014-03-12T16:28:30-04:00 | Add "differences from ConfigParser" section
+ba3121a | author 2014-03-12T16:28:14-04:00 | commit 2014-03-12T16:28:14-04:00 | Add "differences from ConfigParser
+ae86bb4 | author 2014-03-12T16:25:23-04:00 | commit 2014-03-12T16:25:23-04:00 | Delete README.txt
+cebbbde | author 2014-03-12T16:25:13-04:00 | commit 2014-03-12T16:25:13-04:00 | Copy README.md from Google Code page
+f177510 | author 2013-08-19T16:18:42+00:00 | commit 2013-08-19T16:18:42+00:00 | Issue 30: Change MakeKey separator from "." to "=" as section names/keys can contain dots (but not equals signs).
+d7b011c | author 2012-12-19T19:38:21+00:00 | commit 2012-12-19T19:38:21+00:00 | Add INI_STOP_ON_FIRST_ERROR per Robin Getz (defaults to off). Add unit test baseline with this option on. See also https://github.com/analogdevicesinc/iio-oscilloscope/commit/f4b25de0399fc811cc1bae974909ee4dd2cb50fa
+f59ee4f | author 2012-08-14T21:58:41+00:00 | commit 2012-08-14T21:58:41+00:00 | Added GetReal() to parse a floating point number (double) in C++ INIReader interface. See: http://blog.brush.co.nz/2009/02/inih/#comment-160441
+b44fa60 | author 2012-01-07T08:40:00+00:00 | commit 2012-01-07T08:40:00+00:00 | Fix issue 25: Be sure to call isspace() with unsigned char -- nasty things happen when char type is "signed char" like MSVC's default. Add unit tests including some non-ASCII UTF-8 chars to repro with MSVC.
+66e688b | author 2011-10-10T20:35:58+00:00 | commit 2011-10-10T20:35:58+00:00 | Couple of tweaks to static lib makefile: * ".cpp.o" -> ".c.o" to get it to work * removed unused LDFLAGS and .SUFFIXES
+534a2f3 | author 2011-10-10T20:24:37+00:00 | commit 2011-10-10T20:24:37+00:00 | Fixed tabs from copy-n-paste.
+a86edfa | author 2011-10-10T20:23:31+00:00 | commit 2011-10-10T20:23:31+00:00 | Commit lukas' version of Makefile for building inih as a static library (before I tweak it).
+7fed76a | author 2011-10-02T09:32:12+00:00 | commit 2011-10-02T09:32:12+00:00 | Per Ben Hiett, add support for heap (malloc) allocation for INI files with very long lines.
+2ce2e9f | author 2011-08-27T21:27:06+00:00 | commit 2011-08-27T21:27:06+00:00 | Fixed issue 20: Replaced use of non-portable stricmp() in examples with strcmp().
+bbfa433 | author 2011-06-20T13:48:44+00:00 | commit 2011-06-20T13:48:44+00:00 | Fixed char/unsigned char issue with r20. Added unit test for BOM handling.
+20a19de | author 2011-06-19T17:51:23+00:00 | commit 2011-06-19T17:51:23+00:00 | Allow UTF-8 BOM char sequence at start of file.
+6243ef6 | author 2011-03-08T02:02:37+00:00 | commit 2011-03-08T02:02:37+00:00 | Issue 18: Fixed multi-line handling in C++ wrapper, per jeffhawke77.
+593c454 | author 2011-01-02T20:15:12+00:00 | commit 2011-01-02T20:15:12+00:00 | Fixed issue 16: properly handle comments on multi-line values. Added batch file to run unit tests.
+9b0398a | author 2010-10-29T17:20:11+00:00 | commit 2010-10-29T17:20:11+00:00 | Per issue 13, return error status from handler() in example.
+eb56e1a | author 2010-06-27T19:44:29+00:00 | commit 2010-06-27T19:44:29+00:00 | Issue 11: changed Subversion eol-style to native.
+4653e3b | author 2010-06-27T19:35:59+00:00 | commit 2010-06-27T19:35:59+00:00 | Fixed issue 11: #include <stdio.h> in ini.h now that FILE is used in it.
+6a61c55 | author 2010-06-24T18:48:58+00:00 | commit 2010-06-24T18:48:58+00:00 | Issue 7: Factored out ini_parse_file() so users can parse INI file with just a FILE* instead of a filename, and use fmemopen. Forgot to commit examples/test.ini in previous commit. Fix strncmp redefine warning when compiling tests/unittest.c.
+aa87459 | author 2010-06-24T18:23:13+00:00 | commit 2010-06-24T18:23:13+00:00 | Added GetBoolean() to C++ API. Used std::transform() to convert strings to lower instead of for loop.
+0c1b94e | author 2010-03-10T02:58:58+00:00 | commit 2010-03-10T02:58:58+00:00 | Added kerrigan29a's patch to allow name:value style lines as per Python's ConfigParser. Added tests for the above and updated baselines.
+3923408 | author 2009-09-27T14:11:29+00:00 | commit 2009-09-27T14:11:29+00:00 | As per issue 4, document more explicitly that ini_parse() doesn't stop on first error.
+6815b55 | author 2009-09-27T13:56:09+00:00 | commit 2009-09-27T13:56:09+00:00 | Fix issue 5: * ';' comments must have ';' preceded by whitespace char * add '#' comments as per Python's ConfigParser * added unit tests for the above
+5d4d67b | author 2008-09-30T09:10:38+00:00 | commit 2008-09-30T09:10:38+00:00 | Fixed Issue 3: INIReader::GetInteger() was buggy because the scope of the string Get() returned was too temporary for how I was using it's c_str(). Thanks, dreamer.dead for the bug report. Included <cstdlib> in INIReader.cpp to get strtol(). Make ini.h have extern "C" wrapper in it so it's easier to include from C++ code (gcc seemed to do this automagically, but MSVC not so much).
+6c1ccde | author 2008-08-20T23:32:33+00:00 | commit 2008-08-20T23:32:33+00:00 | Added X-Macros example. Simplified INIReaderTest.cpp.
+7874f52 | author 2008-08-20T21:59:32+00:00 | commit 2008-08-20T21:59:32+00:00 | Moved examples to their own examples/ dir. Only define INI_ALLOW_MULTILINE if it's not already defined. Added C++ INIReader class. Moved license into LICENSE.txt, added README.txt. Added unit tests and checked in baseline files. Made line lengths < 80 chars.
+4e5f81e | author 2008-07-10T10:11:38+00:00 | commit 2008-07-10T10:11:38+00:00 | Committing simple config file example as per project home page.
+d485d84 | author 2008-07-10T09:48:46+00:00 | commit 2008-07-10T09:48:46+00:00 | First commit. Basically just committing what I published in the blog entry.

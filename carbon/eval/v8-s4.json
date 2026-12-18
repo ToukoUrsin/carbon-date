@@ -1,0 +1,2084 @@
+[
+ {
+  "id": "H4-01",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 218,
+  "commits": 218,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 4.5
+ },
+ {
+  "id": "B4-01",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 180,
+  "datable": 218,
+  "commits": 218,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "0337d71290254af984bf1b1fef56e89a0bc295b4",
+    "author": "2026-11-12T19:56Z",
+    "committer": "2026-11-12T19:57Z",
+    "floor": {
+     "kind": "npm",
+     "what": "electron-to-chromium@1.5.493",
+     "date": "2026-11-23T23:04Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/electron-to-chromium",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "9f6f9ba7ff3ccf455e3240befb8ca80d746f74ba",
+    "author": "2026-11-12T18:47Z",
+    "committer": "2026-11-12T18:47Z",
+    "floor": {
+     "kind": "npm",
+     "what": "electron-to-chromium@1.5.493",
+     "date": "2026-11-23T23:04Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/electron-to-chromium",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "a1598925adb0eb8268b62aca3d4c561109dbdf99",
+    "author": "2026-11-12T18:11Z",
+    "committer": "2026-11-12T18:11Z",
+    "floor": {
+     "kind": "npm",
+     "what": "electron-to-chromium@1.5.493",
+     "date": "2026-11-23T23:04Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/electron-to-chromium",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "H4-02",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 71,
+  "commits": 71,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.5
+ },
+ {
+  "id": "B4-02",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 24,
+  "datable": 30,
+  "commits": 31,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "2672c6c82166481190008d0b88a648c587f824fc",
+    "author": "2024-09-30T17:03Z",
+    "committer": "2024-09-30T17:03Z",
+    "floor": {
+     "kind": "npm",
+     "what": "iterator.prototype@1.1.3",
+     "date": "2024-10-08T08:34Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/iterator.prototype",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "e3678335b877f3afad38b7b0f4ea977735ba6d1b",
+    "author": "2024-09-30T16:23Z",
+    "committer": "2024-09-30T16:23Z",
+    "floor": {
+     "kind": "npm",
+     "what": "iterator.prototype@1.1.3",
+     "date": "2024-10-08T08:34Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/iterator.prototype",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "d2723becbe49887dd0b677440ddf9b88f5eab7b3",
+    "author": "2024-09-30T15:45Z",
+    "committer": "2024-09-30T15:45Z",
+    "floor": {
+     "kind": "npm",
+     "what": "iterator.prototype@1.1.3",
+     "date": "2024-10-08T08:34Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/iterator.prototype",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-03",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 42,
+  "commits": 42,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.6
+ },
+ {
+  "id": "B4-03",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 32,
+  "datable": 41,
+  "commits": 41,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "9db208c508ba387150317ac330fa0338c63236f0",
+    "author": "2023-05-12T05:57Z",
+    "committer": "2023-05-12T05:57Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@radix-ui/react-menu@2.1.1",
+     "date": "2024-06-21T08:04Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@radix-ui%2freact-menu",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "ab48c66ce5ad4792bd603f6622529d05a10839de",
+    "author": "2023-04-12T11:00Z",
+    "committer": "2023-04-12T11:00Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@radix-ui/react-menu@2.1.1",
+     "date": "2024-06-21T08:04Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@radix-ui%2freact-menu",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "fba7e25bca588416cd64d44ba683fd3ac616518d",
+    "author": "2023-04-12T09:39Z",
+    "committer": "2023-04-12T09:39Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@radix-ui/react-menu@2.1.1",
+     "date": "2024-06-21T08:04Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@radix-ui%2freact-menu",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-04",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 31,
+  "commits": 31,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.5
+ },
+ {
+  "id": "B4-04",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 49,
+  "datable": 58,
+  "commits": 59,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "928190b8427025f93cd064498669c6babe779a2a",
+    "author": "2022-01-25T10:41Z",
+    "committer": "2022-01-25T10:41Z",
+    "floor": {
+     "kind": "npm",
+     "what": "postcss@8.4.38",
+     "date": "2024-03-20T22:55Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/postcss",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "320ec121dfe935600aae91ed105ab7b8fee8a27e",
+    "author": "2022-01-25T10:02Z",
+    "committer": "2022-01-25T10:02Z",
+    "floor": {
+     "kind": "npm",
+     "what": "postcss@8.4.38",
+     "date": "2024-03-20T22:55Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/postcss",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "89481b69ca1b0960dc8c1bc719b12cef95250142",
+    "author": "2022-01-25T09:08Z",
+    "committer": "2022-01-25T09:08Z",
+    "floor": {
+     "kind": "npm",
+     "what": "postcss@8.4.38",
+     "date": "2024-03-20T22:55Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/postcss",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-05",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 137,
+  "commits": 137,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.007,
+  "seconds": 2.4
+ },
+ {
+  "id": "B4-05",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 56,
+  "datable": 58,
+  "commits": 58,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "4b6efa423de31e782a9093f86a718f2fca951513",
+    "author": "2026-07-09T19:35Z",
+    "committer": "2026-07-09T19:35Z",
+    "floor": {
+     "kind": "npm",
+     "what": "minimatch@11.0.9",
+     "date": "2026-11-16T21:52Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/minimatch",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "3a489433d4df419a21fef625292e718ccb934f2d",
+    "author": "2026-07-09T18:41Z",
+    "committer": "2026-07-09T18:41Z",
+    "floor": {
+     "kind": "npm",
+     "what": "minimatch@11.0.9",
+     "date": "2026-11-16T21:52Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/minimatch",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "d0a160c895d89718fe55f2b593c1d7cd69079470",
+    "author": "2026-03-16T07:55Z",
+    "committer": "2026-03-16T07:55Z",
+    "floor": {
+     "kind": "npm",
+     "what": "minimatch@11.0.9",
+     "date": "2026-11-16T21:52Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/minimatch",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "H4-06",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 153,
+  "commits": 159,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.5
+ },
+ {
+  "id": "B4-06",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 28,
+  "datable": 28,
+  "commits": 29,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "a19e148bc3aa834a2f73f371ddb38d88a27d0bef",
+    "author": "2026-12-11T13:37Z",
+    "committer": "2026-12-11T13:37Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@rolldown/binding-linux-x64-musl@1.5.1",
+     "date": "2026-12-16T12:44Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "8f64e76faf9050acadeadc78728c2d31100cc853",
+    "author": "2026-12-11T12:56Z",
+    "committer": "2026-12-11T12:56Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@rolldown/binding-linux-x64-musl@1.5.1",
+     "date": "2026-12-16T12:44Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "a35593c6c2d37e1fe57f1d92ff537cac03119372",
+    "author": "2026-10-09T13:05Z",
+    "committer": "2026-10-09T13:05Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@rolldown/binding-linux-x64-musl@1.5.1",
+     "date": "2026-12-16T12:44Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-07",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 50,
+  "commits": 50,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.6
+ },
+ {
+  "id": "B4-07",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 33,
+  "datable": 36,
+  "commits": 36,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "578cbc27716a10e46acd109207daf8b3b1585a4e",
+    "author": "2024-10-04T12:25Z",
+    "committer": "2024-10-04T12:25Z",
+    "floor": {
+     "kind": "npm",
+     "what": "baseline-browser-mapping@2.10.8",
+     "date": "2026-03-14T14:20Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/baseline-browser-mapping",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "d5831d3f9fea4016131ad667dee38f127b68fa65",
+    "author": "2024-10-04T11:47Z",
+    "committer": "2024-10-04T11:47Z",
+    "floor": {
+     "kind": "npm",
+     "what": "baseline-browser-mapping@2.10.8",
+     "date": "2026-03-14T14:20Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/baseline-browser-mapping",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "d68e9ce6ae84fc33e0cfc630068d7735bbd61332",
+    "author": "2024-10-04T11:32Z",
+    "committer": "2024-10-04T11:32Z",
+    "floor": {
+     "kind": "npm",
+     "what": "baseline-browser-mapping@2.10.8",
+     "date": "2026-03-14T14:20Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/baseline-browser-mapping",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-08",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 52,
+  "commits": 52,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.9
+ },
+ {
+  "id": "B4-08",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 34,
+  "datable": 38,
+  "commits": 39,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "32a1cb372ad9702f178b274d18ab7e1e6fd68e91",
+    "author": "2026-11-04T17:43Z",
+    "committer": "2026-11-04T17:46Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@azure/msal-node@7.2.3",
+     "date": "2026-11-18T22:09Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@azure%2fmsal-node",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "cc48b683192695b99f29842eca8cdd190d41ffb8",
+    "author": "2026-11-04T17:25Z",
+    "committer": "2026-11-04T17:25Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@azure/msal-node@7.2.3",
+     "date": "2026-11-18T22:09Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@azure%2fmsal-node",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "596a0c1c0099e1f122b33923e95e4570de4b25ec",
+    "author": "2026-09-10T14:45Z",
+    "committer": "2026-09-10T14:45Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@azure/msal-node@7.2.3",
+     "date": "2026-11-18T22:09Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@azure%2fmsal-node",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-09",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 22,
+  "commits": 22,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "B4-09",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 9,
+  "datable": 11,
+  "commits": 11,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "7f787071b16c2ed1614399bbc6b169f10223e4e8",
+    "author": "2024-06-26T02:09Z",
+    "committer": "2024-06-26T02:09Z",
+    "floor": {
+     "kind": "npm",
+     "what": "electron-to-chromium@1.5.76",
+     "date": "2024-12-23T19:02Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/electron-to-chromium",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "74a0f91c781aeee84692f1d4add7e966f39557b8",
+    "author": "2023-08-25T23:51Z",
+    "committer": "2023-08-25T23:51Z",
+    "floor": {
+     "kind": "npm",
+     "what": "electron-to-chromium@1.5.76",
+     "date": "2024-12-23T19:02Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/electron-to-chromium",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "06236b6149363bae77c524e5e10c5fe97b4f4256",
+    "author": "2023-07-06T21:45Z",
+    "committer": "2023-07-06T21:45Z",
+    "floor": {
+     "kind": "npm",
+     "what": "electron-to-chromium@1.5.76",
+     "date": "2024-12-23T19:02Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/electron-to-chromium",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-10",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 19,
+  "commits": 19,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "B4-10",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 18,
+  "datable": 23,
+  "commits": 25,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "c332c3aab00be7b75ac925cbdbe230d96017f66a",
+    "author": "2026-09-21T11:55Z",
+    "committer": "2026-09-21T11:55Z",
+    "floor": {
+     "kind": "npm",
+     "what": "qs@6.17.1",
+     "date": "2026-10-28T23:41Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/qs",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "896008d4ec185163932db737c2cb0ce061538b98",
+    "author": "2026-09-21T11:16Z",
+    "committer": "2026-09-21T11:16Z",
+    "floor": {
+     "kind": "npm",
+     "what": "qs@6.17.1",
+     "date": "2026-10-28T23:41Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/qs",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "dfdb2daadee0f94f0c24228e46239eeb2b03cf77",
+    "author": "2026-09-21T10:42Z",
+    "committer": "2026-09-21T10:42Z",
+    "floor": {
+     "kind": "npm",
+     "what": "qs@6.17.1",
+     "date": "2026-10-28T23:41Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/qs",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-11",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 57,
+  "commits": 71,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "B4-11",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 30,
+  "datable": 57,
+  "commits": 71,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "370b593aff27e0c7706da307ac5624589210a3cd",
+    "author": "2025-05-20T14:27Z",
+    "committer": "2025-05-20T14:27Z",
+    "floor": {
+     "kind": "licence",
+     "what": "Copyright 2026 in LICENSE",
+     "date": "2025-12-01T00:00Z",
+     "src": "the LICENSE file in this commit",
+     "file": "LICENSE"
+    }
+   },
+   {
+    "sha": "1f2a3fea5877890f38717211e0b8b2e3a5e08b25",
+    "author": "2025-05-12T12:52Z",
+    "committer": "2025-05-12T12:52Z",
+    "floor": {
+     "kind": "licence",
+     "what": "Copyright 2026 in LICENSE",
+     "date": "2025-12-01T00:00Z",
+     "src": "the LICENSE file in this commit",
+     "file": "LICENSE"
+    }
+   },
+   {
+    "sha": "96b5ac112531e618524ad118f2b79910f4ccf95b",
+    "author": "2025-05-12T11:58Z",
+    "committer": "2025-05-12T11:58Z",
+    "floor": {
+     "kind": "licence",
+     "what": "Copyright 2026 in LICENSE",
+     "date": "2025-12-01T00:00Z",
+     "src": "the LICENSE file in this commit",
+     "file": "LICENSE"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "H4-12",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 22,
+  "commits": 23,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.0
+ },
+ {
+  "id": "B4-12",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 32,
+  "datable": 39,
+  "commits": 40,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "2f24e3c499bea006c94fbcfa737c1cc2bd639a8e",
+    "author": "2026-04-07T16:06Z",
+    "committer": "2026-04-07T16:06Z",
+    "floor": {
+     "kind": "npm",
+     "what": "nanoid@3.3.13",
+     "date": "2026-06-18T17:29Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/nanoid",
+     "file": "frontend/package-lock.json"
+    }
+   },
+   {
+    "sha": "25efe26ca00ac16f7548248995b271b5e17f117f",
+    "author": "2026-03-19T11:26Z",
+    "committer": "2026-03-19T11:26Z",
+    "floor": {
+     "kind": "npm",
+     "what": "nanoid@3.3.13",
+     "date": "2026-06-18T17:29Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/nanoid",
+     "file": "frontend/package-lock.json"
+    }
+   },
+   {
+    "sha": "9db2f5f0bf99af4cdf0b86b715ddec7d96da819a",
+    "author": "2025-11-07T11:26Z",
+    "committer": "2025-11-07T11:26Z",
+    "floor": {
+     "kind": "npm",
+     "what": "nanoid@3.3.13",
+     "date": "2026-06-18T17:29Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/nanoid",
+     "file": "frontend/package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-13",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 108,
+  "commits": 108,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.4
+ },
+ {
+  "id": "B4-13",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 95,
+  "datable": 106,
+  "commits": 106,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "818dd66a95e47c7d9aa12ee30d005f8b78504cac",
+    "author": "2026-03-07T03:56Z",
+    "committer": "2026-03-07T03:56Z",
+    "floor": {
+     "kind": "npm",
+     "what": "node-abi@3.88.0",
+     "date": "2026-03-11T01:33Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/node-abi",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "c818b0e815489471cab465702d17b1dc28b9474f",
+    "author": "2025-06-14T07:50Z",
+    "committer": "2025-06-14T07:50Z",
+    "floor": {
+     "kind": "npm",
+     "what": "node-abi@3.88.0",
+     "date": "2026-03-11T01:33Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/node-abi",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "a932b59323323a33dfa28c5df8a787bb1012d417",
+    "author": "2025-02-12T07:18Z",
+    "committer": "2025-02-12T07:20Z",
+    "floor": {
+     "kind": "npm",
+     "what": "node-abi@3.88.0",
+     "date": "2026-03-11T01:33Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/node-abi",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "H4-14",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 66,
+  "commits": 66,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "B4-14",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 34,
+  "datable": 37,
+  "commits": 37,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "85b2f0cc72600097372d0245ecdfa23d36126e98",
+    "author": "2026-10-07T14:50Z",
+    "committer": "2026-10-07T14:50Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@deepseek-ai/cosmokit@1.10.1",
+     "date": "2026-12-15T16:14Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@deepseek-ai%2fcosmokit",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "224775b065cd65576de4162f5ab20bf9ce14bfd5",
+    "author": "2026-10-07T13:57Z",
+    "committer": "2026-10-07T13:57Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@deepseek-ai/cosmokit@1.10.1",
+     "date": "2026-12-15T16:14Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@deepseek-ai%2fcosmokit",
+     "file": "package-lock.json"
+    }
+   },
+   {
+    "sha": "dfad8eab9d03e105c67f005b1fd68028e6918672",
+    "author": "2026-08-24T13:02Z",
+    "committer": "2026-08-24T13:02Z",
+    "floor": {
+     "kind": "npm",
+     "what": "@deepseek-ai/cosmokit@1.10.1",
+     "date": "2026-12-15T16:14Z",
+     "verified": true,
+     "weak": false,
+     "src": "https://registry.npmjs.org/@deepseek-ai%2fcosmokit",
+     "file": "package-lock.json"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-15",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 79,
+  "commits": 80,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "B4-15",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 28,
+  "datable": 43,
+  "commits": 44,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "ff9d5157fc090ea7e4ef63ca9bc1a5ec3c0fa35e",
+    "author": "2025-03-10T10:45Z",
+    "committer": "2025-03-10T10:45Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "pytokens==0.4.1",
+     "date": "2026-01-30T01:02Z",
+     "src": "https://pypi.org/project/pytokens/0.4.1/",
+     "file": "requirements.txt"
+    }
+   },
+   {
+    "sha": "8ccbb6fddb5afb6c430f7d8407d4671ca8a585cb",
+    "author": "2025-03-10T09:32Z",
+    "committer": "2025-03-10T09:32Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "pytokens==0.4.1",
+     "date": "2026-01-30T01:02Z",
+     "src": "https://pypi.org/project/pytokens/0.4.1/",
+     "file": "requirements.txt"
+    }
+   },
+   {
+    "sha": "60c0b269102d2e8e5e2db0f48e34982fda202775",
+    "author": "2024-11-15T13:26Z",
+    "committer": "2024-11-15T13:26Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "annotated-doc==0.0.3",
+     "date": "2025-10-24T14:57Z",
+     "src": "https://pypi.org/project/annotated-doc/0.0.3/",
+     "file": "requirements.txt"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "H4-16",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 24,
+  "commits": 24,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.0
+ },
+ {
+  "id": "B4-16",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 21,
+  "datable": 26,
+  "commits": 27,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "2740467317c7393a1abdea4cfac11224cd06d4a4",
+    "author": "2024-11-15T09:34Z",
+    "committer": "2024-11-15T09:34Z",
+    "floor": {
+     "kind": "licence",
+     "what": "Copyright 2025 in LICENSE",
+     "date": "2024-12-01T00:00Z",
+     "src": "the LICENSE file in this commit",
+     "file": "LICENSE"
+    }
+   },
+   {
+    "sha": "b28f8d208207a71eebac673d28a1b0a1356d2cca",
+    "author": "2024-02-12T11:41Z",
+    "committer": "2024-02-12T11:41Z",
+    "floor": {
+     "kind": "licence",
+     "what": "Copyright 2025 in LICENSE",
+     "date": "2024-12-01T00:00Z",
+     "src": "the LICENSE file in this commit",
+     "file": "LICENSE"
+    }
+   },
+   {
+    "sha": "9bb8f7e94e9aa6a51aabf14a0af31609b3078ab2",
+    "author": "2023-12-29T15:22Z",
+    "committer": "2023-12-29T15:22Z",
+    "floor": {
+     "kind": "licence",
+     "what": "Copyright 2025 in LICENSE",
+     "date": "2024-12-01T00:00Z",
+     "src": "the LICENSE file in this commit",
+     "file": "LICENSE"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-17",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "red",
+  "impossible": 2,
+  "datable": 17,
+  "commits": 17,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "197b32a8e92512aa1f5fc74c1bd7058967770fa2",
+    "author": "2025-06-19T19:12Z",
+    "committer": "2025-06-19T19:12Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "responses==0.26.0",
+     "date": "2026-02-19T14:38Z",
+     "src": "https://pypi.org/project/responses/0.26.0/",
+     "file": "requirements.txt"
+    }
+   },
+   {
+    "sha": "c78bffef2f493a6b8e2751e01db13f194f8e681f",
+    "author": "2025-06-19T15:37Z",
+    "committer": "2025-06-19T19:08Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "responses==0.26.0",
+     "date": "2026-02-19T14:38Z",
+     "src": "https://pypi.org/project/responses/0.26.0/",
+     "file": "requirements.txt"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "B4-17",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 8,
+  "datable": 15,
+  "commits": 15,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "4c60016975c0869908df44057c1e2a1363610b8c",
+    "author": "2024-06-17T17:23Z",
+    "committer": "2024-06-17T17:23Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "responses==0.25.7",
+     "date": "2025-03-11T15:36Z",
+     "src": "https://pypi.org/project/responses/0.25.7/",
+     "file": "requirements.txt"
+    }
+   },
+   {
+    "sha": "e139e22461e5c23e487e426ae57a2e4a1dd1dc1e",
+    "author": "2021-09-24T09:46Z",
+    "committer": "2021-09-24T09:46Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "responses==0.26.0",
+     "date": "2026-02-19T14:38Z",
+     "src": "https://pypi.org/project/responses/0.26.0/",
+     "file": "requirements.txt"
+    }
+   },
+   {
+    "sha": "75cdb8ddebd26c6dd6d808ec2adb7324838fd7e9",
+    "author": "2021-09-24T09:22Z",
+    "committer": "2021-09-24T09:22Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "responses==0.26.0",
+     "date": "2026-02-19T14:38Z",
+     "src": "https://pypi.org/project/responses/0.26.0/",
+     "file": "requirements.txt"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-18",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 26,
+  "commits": 31,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "B4-18",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 25,
+  "datable": 27,
+  "commits": 28,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "6cacc3818c79d69ed4f4c344062bb8cf610de2fd",
+    "author": "2024-06-11T09:13Z",
+    "committer": "2024-06-11T09:13Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "certifi==2024.12.14",
+     "date": "2024-12-14T13:52Z",
+     "src": "https://pypi.org/project/certifi/2024.12.14/",
+     "file": "uv.lock"
+    }
+   },
+   {
+    "sha": "70df628a9b6efad04b42124875ca9798071cc1de",
+    "author": "2024-03-22T10:38Z",
+    "committer": "2024-03-22T10:38Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "certifi==2024.12.14",
+     "date": "2024-12-14T13:52Z",
+     "src": "https://pypi.org/project/certifi/2024.12.14/",
+     "file": "uv.lock"
+    }
+   },
+   {
+    "sha": "63a4ce3a3f16d0e2ed0c722767886394784c590b",
+    "author": "2024-02-23T14:07Z",
+    "committer": "2024-02-23T14:07Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "certifi==2024.12.14",
+     "date": "2024-12-14T13:52Z",
+     "src": "https://pypi.org/project/certifi/2024.12.14/",
+     "file": "uv.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-19",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 50,
+  "commits": 50,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "B4-19",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 15,
+  "datable": 16,
+  "commits": 16,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "58b023b5568f3ffbada2d42d68dc5ebcd357d8f2",
+    "author": "2025-04-07T21:05Z",
+    "committer": "2025-04-07T21:05Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "ruff==0.11.12",
+     "date": "2025-05-29T13:30Z",
+     "src": "https://pypi.org/project/ruff/0.11.12/",
+     "file": "uv.lock"
+    }
+   },
+   {
+    "sha": "59ddb5698818de1dcc1d3662aaa58d7a3aeef887",
+    "author": "2025-04-07T20:41Z",
+    "committer": "2025-04-07T20:41Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "ruff==0.11.12",
+     "date": "2025-05-29T13:30Z",
+     "src": "https://pypi.org/project/ruff/0.11.12/",
+     "file": "uv.lock"
+    }
+   },
+   {
+    "sha": "6330205d5e349a18dc798ea435b8f311a8154726",
+    "author": "2025-04-07T19:06Z",
+    "committer": "2025-04-07T19:06Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "ruff==0.11.12",
+     "date": "2025-05-29T13:30Z",
+     "src": "https://pypi.org/project/ruff/0.11.12/",
+     "file": "uv.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "H4-20",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 75,
+  "commits": 75,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 2.4
+ },
+ {
+  "id": "B4-20",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 26,
+  "datable": 27,
+  "commits": 27,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "536b554dc417fc95623d7f11ef4883fc4995b7ad",
+    "author": "2026-05-30T05:45Z",
+    "committer": "2026-05-30T05:45Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "anyio==4.14.1",
+     "date": "2026-06-24T20:56Z",
+     "src": "https://pypi.org/project/anyio/4.14.1/",
+     "file": "uv.lock"
+    }
+   },
+   {
+    "sha": "a9f4e432960230d1ca122596f7cf64c1434f609b",
+    "author": "2026-05-30T04:13Z",
+    "committer": "2026-05-30T04:13Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "anyio==4.14.1",
+     "date": "2026-06-24T20:56Z",
+     "src": "https://pypi.org/project/anyio/4.14.1/",
+     "file": "uv.lock"
+    }
+   },
+   {
+    "sha": "058aaf190316390d7230dc2be9b0087cf7c9b9a9",
+    "author": "2026-03-24T04:52Z",
+    "committer": "2026-03-24T04:52Z",
+    "floor": {
+     "kind": "pypi",
+     "what": "anyio==4.14.1",
+     "date": "2026-06-24T20:56Z",
+     "src": "https://pypi.org/project/anyio/4.14.1/",
+     "file": "uv.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "H4-21",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 45,
+  "commits": 45,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "B4-21",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 41,
+  "datable": 44,
+  "commits": 44,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "228971a65642ad503c6f7e2af074f0afc40783be",
+    "author": "2024-08-30T11:33Z",
+    "committer": "2024-08-30T11:33Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/bytedance/sonic/loader v0.2.1",
+     "date": "2024-10-15T09:14Z",
+     "src": "https://proxy.golang.org/github.com/bytedance/sonic/loader/@v/v0.2.1.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "d6225a51ae611834744f30ba80daa69da8f0ee9d",
+    "author": "2024-05-30T08:14Z",
+    "committer": "2024-05-30T08:16Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/bytedance/sonic/loader v0.2.1",
+     "date": "2024-10-15T09:14Z",
+     "src": "https://proxy.golang.org/github.com/bytedance/sonic/loader/@v/v0.2.1.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "f41d47d417a75af09d8fd86ea076120afa535454",
+    "author": "2024-03-28T12:08Z",
+    "committer": "2024-03-28T12:08Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/bytedance/sonic/loader v0.2.1",
+     "date": "2024-10-15T09:14Z",
+     "src": "https://proxy.golang.org/github.com/bytedance/sonic/loader/@v/v0.2.1.info",
+     "file": "go.mod"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-22",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 41,
+  "commits": 41,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "B4-22",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 29,
+  "datable": 35,
+  "commits": 36,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "08c30592c6c36bde96a37f6f0e492fd48f666cc3",
+    "author": "2025-03-27T11:44Z",
+    "committer": "2025-03-27T11:44Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/google/go-github/v72 v72.0.0",
+     "date": "2025-05-08T14:39Z",
+     "src": "https://proxy.golang.org/github.com/google/go-github/v72/@v/v72.0.0.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "42a5b50fa35f67765d6352ac609926bdd7afd6a4",
+    "author": "2025-02-14T12:14Z",
+    "committer": "2025-02-14T12:14Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/google/go-github/v72 v72.0.0",
+     "date": "2025-05-08T14:39Z",
+     "src": "https://proxy.golang.org/github.com/google/go-github/v72/@v/v72.0.0.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "d156011ef9b505031b5d777333fef3e38f31f500",
+    "author": "2025-02-14T11:45Z",
+    "committer": "2025-02-14T11:45Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/google/go-github/v72 v72.0.0",
+     "date": "2025-05-08T14:39Z",
+     "src": "https://proxy.golang.org/github.com/google/go-github/v72/@v/v72.0.0.info",
+     "file": "go.mod"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-23",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 59,
+  "commits": 59,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 1.0
+ },
+ {
+  "id": "B4-23",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 57,
+  "datable": 59,
+  "commits": 59,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "f57a46f45b9171312dd9e8521d857721690734e5",
+    "author": "2025-04-22T02:16Z",
+    "committer": "2025-04-22T02:16Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/charmbracelet/bubbletea v1.3.5",
+     "date": "2025-04-29T20:09Z",
+     "src": "https://proxy.golang.org/github.com/charmbracelet/bubbletea/@v/v1.3.5.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "eb71167536661cb455564eed36bdfa1f0131ed0a",
+    "author": "2025-04-22T01:33Z",
+    "committer": "2025-04-22T01:33Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/charmbracelet/bubbletea v1.3.5",
+     "date": "2025-04-29T20:09Z",
+     "src": "https://proxy.golang.org/github.com/charmbracelet/bubbletea/@v/v1.3.5.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "5f507f212bbf8d437c1910d7eae88e5b04971b1d",
+    "author": "2025-04-22T00:19Z",
+    "committer": "2025-04-22T00:19Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/charmbracelet/bubbletea v1.3.5",
+     "date": "2025-04-29T20:09Z",
+     "src": "https://proxy.golang.org/github.com/charmbracelet/bubbletea/@v/v1.3.5.info",
+     "file": "go.mod"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.9
+ },
+ {
+  "id": "H4-24",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 242,
+  "commits": 242,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "B4-24",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 29,
+  "datable": 33,
+  "commits": 33,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "137844d54e2ef7816c7b3c38ca589f5434363432",
+    "author": "2026-05-01T18:56Z",
+    "committer": "2026-05-01T18:56Z",
+    "floor": {
+     "kind": "go",
+     "what": "golang.org/x/term v0.48.0",
+     "date": "2026-11-09T16:29Z",
+     "src": "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "12378f79d43f4aec4f03e06cc4201748fa7499f1",
+    "author": "2025-11-20T06:09Z",
+    "committer": "2025-11-20T06:13Z",
+    "floor": {
+     "kind": "go",
+     "what": "golang.org/x/term v0.48.0",
+     "date": "2026-11-09T16:29Z",
+     "src": "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "f99b80c089941d05fca91b00b0a4102a5b1cc8ac",
+    "author": "2025-09-17T10:59Z",
+    "committer": "2025-09-17T10:59Z",
+    "floor": {
+     "kind": "go",
+     "what": "golang.org/x/term v0.48.0",
+     "date": "2026-11-09T16:29Z",
+     "src": "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.info",
+     "file": "go.mod"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-25",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 76,
+  "commits": 76,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "B4-25",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 63,
+  "datable": 68,
+  "commits": 68,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "3feeed9a6fcec8c4f67ea47bbd5c5cc1831da68b",
+    "author": "2026-10-26T14:43Z",
+    "committer": "2026-10-26T14:43Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/klippa-app/go-pdfium v1.21.5",
+     "date": "2026-11-17T17:54Z",
+     "src": "https://proxy.golang.org/github.com/klippa-app/go-pdfium/@v/v1.21.5.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "cd8d2482ee56cd993a5301172f4a0232e7821bcb",
+    "author": "2026-09-23T12:18Z",
+    "committer": "2026-09-23T12:18Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/klippa-app/go-pdfium v1.21.5",
+     "date": "2026-11-17T17:54Z",
+     "src": "https://proxy.golang.org/github.com/klippa-app/go-pdfium/@v/v1.21.5.info",
+     "file": "go.mod"
+    }
+   },
+   {
+    "sha": "bec66f1349ce5a85b85bcc2d135ac81ecebbe9a3",
+    "author": "2026-09-23T11:27Z",
+    "committer": "2026-09-23T11:27Z",
+    "floor": {
+     "kind": "go",
+     "what": "github.com/klippa-app/go-pdfium v1.21.5",
+     "date": "2026-11-17T17:54Z",
+     "src": "https://proxy.golang.org/github.com/klippa-app/go-pdfium/@v/v1.21.5.info",
+     "file": "go.mod"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-26",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 120,
+  "commits": 120,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 159.0
+ },
+ {
+  "id": "B4-26",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 25,
+  "datable": 26,
+  "commits": 26,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "b0082192dd7662b17076a6105d450df3450da534",
+    "author": "2026-06-10T11:17Z",
+    "committer": "2026-06-10T11:17Z",
+    "floor": {
+     "kind": "crates",
+     "what": "hyper 1.13.1",
+     "date": "2026-12-07T15:45Z",
+     "verified": true,
+     "src": "https://crates.io/crates/hyper/1.13.1",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "3c4f12d630b9bd227a2150efb277749d6de5272c",
+    "author": "2026-06-10T11:05Z",
+    "committer": "2026-06-10T11:05Z",
+    "floor": {
+     "kind": "crates",
+     "what": "hyper 1.13.1",
+     "date": "2026-12-07T15:45Z",
+     "verified": true,
+     "src": "https://crates.io/crates/hyper/1.13.1",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "50f8d1be115a40c089e016ea8866f1475f3a5b39",
+    "author": "2026-06-10T10:21Z",
+    "committer": "2026-06-10T10:21Z",
+    "floor": {
+     "kind": "crates",
+     "what": "hyper 1.13.1",
+     "date": "2026-12-07T15:45Z",
+     "verified": true,
+     "src": "https://crates.io/crates/hyper/1.13.1",
+     "file": "Cargo.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.5
+ },
+ {
+  "id": "H4-27",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 58,
+  "commits": 58,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 237.0
+ },
+ {
+  "id": "B4-27",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 57,
+  "datable": 57,
+  "commits": 57,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "b7ffcab5377d9f25ccd0413c6915829ac684e166",
+    "author": "2026-05-22T08:00Z",
+    "committer": "2026-05-22T08:00Z",
+    "floor": {
+     "kind": "crates",
+     "what": "compact_str 0.9.1",
+     "date": "2026-05-27T03:28Z",
+     "verified": true,
+     "src": "https://crates.io/crates/compact_str/0.9.1",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "4bc1b3367dc17ead20ba11c355ffc03d104d08bc",
+    "author": "2026-04-20T08:38Z",
+    "committer": "2026-04-20T08:38Z",
+    "floor": {
+     "kind": "crates",
+     "what": "compact_str 0.9.1",
+     "date": "2026-05-27T03:28Z",
+     "verified": true,
+     "src": "https://crates.io/crates/compact_str/0.9.1",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "0de2b97a794b785c124dba2df6ad0fb8e6227788",
+    "author": "2026-04-13T07:26Z",
+    "committer": "2026-04-13T07:26Z",
+    "floor": {
+     "kind": "crates",
+     "what": "reqwest 0.13.4",
+     "date": "2026-05-25T17:12Z",
+     "verified": true,
+     "src": "https://crates.io/crates/reqwest/0.13.4",
+     "file": "Cargo.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ },
+ {
+  "id": "H4-28",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 54,
+  "commits": 54,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 48.9
+ },
+ {
+  "id": "B4-28",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 26,
+  "datable": 37,
+  "commits": 38,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "d52df0f7414f75f61398585d1f9c9b60c0bdd880",
+    "author": "2026-02-02T11:27Z",
+    "committer": "2026-02-02T11:27Z",
+    "floor": {
+     "kind": "crates",
+     "what": "badgelib 0.5.4",
+     "date": "2026-10-31T01:15Z",
+     "verified": true,
+     "src": "https://crates.io/crates/badgelib/0.5.4",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "da5c0513283364d478cb1d40968b0f2cc4e72bb5",
+    "author": "2025-07-24T17:03Z",
+    "committer": "2025-07-24T17:03Z",
+    "floor": {
+     "kind": "crates",
+     "what": "badgelib 0.5.4",
+     "date": "2026-10-31T01:15Z",
+     "verified": true,
+     "src": "https://crates.io/crates/badgelib/0.5.4",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "2a2bda3cc4e26c2d617ccc59f00dfe75612552e0",
+    "author": "2025-07-24T15:44Z",
+    "committer": "2025-07-24T15:44Z",
+    "floor": {
+     "kind": "crates",
+     "what": "badgelib 0.5.4",
+     "date": "2026-10-31T01:15Z",
+     "verified": true,
+     "src": "https://crates.io/crates/badgelib/0.5.4",
+     "file": "Cargo.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.6
+ },
+ {
+  "id": "H4-29",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "red",
+  "impossible": 1,
+  "datable": 60,
+  "commits": 60,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "231d185004ee894d0b4297a7be3732c12596f24e",
+    "author": "2026-10-17T05:04Z",
+    "committer": "2026-10-17T05:04Z",
+    "floor": {
+     "kind": "crates",
+     "what": "serde_json 1.0.157",
+     "date": "2026-12-07T03:08Z",
+     "verified": true,
+     "src": "https://crates.io/crates/serde_json/1.0.157",
+     "file": "Cargo.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 266.4
+ },
+ {
+  "id": "B4-29",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 59,
+  "datable": 60,
+  "commits": 60,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "ec6cdb74f995ee107c324acee709fba7d7e886f4",
+    "author": "2026-11-16T22:03Z",
+    "committer": "2026-11-16T22:03Z",
+    "floor": {
+     "kind": "crates",
+     "what": "jiff 1.1.1",
+     "date": "2026-12-09T02:22Z",
+     "verified": true,
+     "src": "https://crates.io/crates/jiff/1.1.1",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "15c7e396a7f88104f615534e87ca169e1436c44d",
+    "author": "2026-10-03T19:10Z",
+    "committer": "2026-10-03T19:11Z",
+    "floor": {
+     "kind": "crates",
+     "what": "jiff 1.1.1",
+     "date": "2026-12-09T02:22Z",
+     "verified": true,
+     "src": "https://crates.io/crates/jiff/1.1.1",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "b484fe4fa0717994e2d9a81be9dc19deef572c05",
+    "author": "2026-10-03T17:45Z",
+    "committer": "2026-10-03T17:45Z",
+    "floor": {
+     "kind": "crates",
+     "what": "jiff 1.1.1",
+     "date": "2026-12-09T02:22Z",
+     "verified": true,
+     "src": "https://crates.io/crates/jiff/1.1.1",
+     "file": "Cargo.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.8
+ },
+ {
+  "id": "H4-30",
+  "label": "honest",
+  "kind": "real-portfolio",
+  "level": "green",
+  "impossible": 0,
+  "datable": 206,
+  "commits": 207,
+  "one_sitting": false,
+  "examples": [],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 18.1
+ },
+ {
+  "id": "B4-30",
+  "label": "backdated",
+  "kind": "backdated-replay",
+  "level": "red",
+  "impossible": 43,
+  "datable": 47,
+  "commits": 48,
+  "one_sitting": false,
+  "examples": [
+   {
+    "sha": "a9b879bf7871ad1fdfffbab747a93f6eb99518e8",
+    "author": "2026-10-23T13:48Z",
+    "committer": "2026-10-23T13:48Z",
+    "floor": {
+     "kind": "crates",
+     "what": "serde 1.0.230",
+     "date": "2026-12-08T22:29Z",
+     "verified": true,
+     "src": "https://crates.io/crates/serde/1.0.230",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "a372db8ffc1e649304c0c22340f07c5e850a01cd",
+    "author": "2026-10-23T12:50Z",
+    "committer": "2026-10-23T12:51Z",
+    "floor": {
+     "kind": "crates",
+     "what": "serde 1.0.230",
+     "date": "2026-12-08T22:29Z",
+     "verified": true,
+     "src": "https://crates.io/crates/serde/1.0.230",
+     "file": "Cargo.lock"
+    }
+   },
+   {
+    "sha": "6268c3bcd40e9d9c708ab2d077a9100a97a44399",
+    "author": "2026-10-23T12:01Z",
+    "committer": "2026-10-23T12:01Z",
+    "floor": {
+     "kind": "crates",
+     "what": "serde 1.0.230",
+     "date": "2026-12-08T22:29Z",
+     "verified": true,
+     "src": "https://crates.io/crates/serde/1.0.230",
+     "file": "Cargo.lock"
+    }
+   }
+  ],
+  "b2": false,
+  "b2_frac": 0.0,
+  "seconds": 0.7
+ }
+]

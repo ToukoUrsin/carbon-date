@@ -1,0 +1,20 @@
+5663b93 | author 2019-01-31T11:53:27+05:30 | commit 2019-01-31T11:53:27+05:30 | refactor
+9efbd48 | author 2019-01-02T12:13:36+05:30 | commit 2019-01-02T12:13:36+05:30 | bump version
+89d2f07 | author 2019-01-01T10:56:18+05:30 | commit 2019-01-01T10:56:18+05:30 | refactor
+3c410b5 | author 2018-12-04T09:42:10+05:30 | commit 2018-12-04T09:42:10+05:30 | handle edge case
+b0e33d5 | author 2018-11-22T18:33:48+05:30 | commit 2018-11-22T18:33:48+05:30 | small fixes
+f63bf61 | author 2018-10-12T11:44:41+05:30 | commit 2018-10-12T11:44:41+05:30 | fix tests
+75cb69a | author 2018-09-26T09:51:41+05:30 | commit 2018-09-26T09:51:41+05:30 | improve error handling
+14e6efc | author 2018-08-04T11:58:38+05:30 | commit 2018-08-04T11:58:38+05:30 | fix tests
+345f896 | author 2018-07-01T15:58:09+05:30 | commit 2018-07-01T15:58:09+05:30 | tidy up
+d6ae212 | author 2018-06-07T11:53:14+05:30 | commit 2018-06-07T11:53:14+05:30 | initial commit
+2c29640 | author 2018-06-03T14:57:01+05:30 | commit 2018-06-03T14:57:01+05:30 | add docs
+6c1204e | author 2018-06-03T09:42:49+05:30 | commit 2018-06-03T09:42:49+05:30 | initial commit
+bb7a932 | author 2018-06-01T15:19:44+05:30 | commit 2018-06-01T15:19:44+05:30 | tidy up
+296e6ff | author 2018-05-29T10:05:12+05:30 | commit 2018-05-29T10:05:12+05:30 | tidy up
+91be1b6 | author 2018-04-27T12:45:55+05:30 | commit 2018-04-27T12:45:55+05:30 | update README
+e9afaf6 | author 2018-04-14T10:49:37+05:30 | commit 2018-04-14T10:49:37+05:30 | cleanup
+5cd5c3c | author 2018-04-13T13:21:00+05:30 | commit 2018-04-13T13:21:00+05:30 | initial commit
+13609f9 | author 2018-03-28T15:05:21+05:30 | commit 2018-03-28T15:05:21+05:30 | add core module
+0f78e95 | author 2018-03-20T10:11:11+05:30 | commit 2018-03-20T10:11:11+05:30 | improve error handling
+83a4163 | author 2018-03-02T14:20:43+05:30 | commit 2018-03-02T14:20:43+05:30 | Initial commit

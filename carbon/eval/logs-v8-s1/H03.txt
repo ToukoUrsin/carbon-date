@@ -1,0 +1,11 @@
+3b314a2 | author 2024-08-17T08:34:00-04:00 | commit 2024-08-17T08:34:14-04:00 | README: update go get -> go install
+a3704ca | author 2021-01-15T16:07:19-05:00 | commit 2021-01-15T16:07:42-05:00 | 2fa: add go.mod
+de5e8c7 | author 2018-01-03T07:23:11-05:00 | commit 2018-01-04T11:17:54-05:00 | 2fa: add -clip flag to copy code to clipboard
+3f62f54 | author 2018-01-04T11:12:17-05:00 | commit 2018-01-04T11:12:45-05:00 | vendor: add github.com/atotto/clipboard
+4053b61 | author 2018-01-04T11:07:59-05:00 | commit 2018-01-04T11:07:59-05:00 | 2fa: add padding to short key texts
+1a6d836 | author 2017-12-27T13:07:23-05:00 | commit 2018-01-04T11:01:47-05:00 | 2fa: align varying-length codes correctly
+8e6a1a7 | author 2017-11-28T20:56:10-05:00 | commit 2017-11-28T20:56:10-05:00 | 2fa: drop spaces from key text before decoding
+c9558c5 | author 2017-11-22T11:02:38-05:00 | commit 2017-11-22T11:03:13-05:00 | 2fa: fix missing Fatalfs not found by vet
+9a742ef | author 2017-11-21T20:54:17-05:00 | commit 2017-11-21T20:54:54-05:00 | 2fa: narrow 6-digit code lists
+c4db842 | author 2017-11-21T20:51:36-05:00 | commit 2017-11-21T20:51:36-05:00 | 2fa: print all time codes by default
+34c6bbe | author 2017-11-21T20:39:42-05:00 | commit 2017-11-21T20:39:42-05:00 | 2fa: initial commit

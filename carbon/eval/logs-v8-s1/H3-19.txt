@@ -1,0 +1,300 @@
+6154477 | author 2026-12-15T18:36:09+05:30 | commit 2026-12-15T07:06:09-06:00 | Add nested_expr parse-action regression test (#697)
+c5c6fbf | author 2026-12-15T02:36:56-05:00 | commit 2026-12-15T01:36:56-06:00 | Add parser test cases adapted from apache/iceberg-python (#760)
+2b41a32 | author 2026-12-01T21:21:38+05:30 | commit 2026-12-01T09:51:38-06:00 | Escape parser element names in generated railroad diagram HTML (#730)
+850e787 | author 2026-11-23T22:19:44+08:00 | commit 2026-11-23T08:19:44-06:00 | Keep a single optional repetition as Opt (#682)
+683f428 | author 2026-11-23T19:49:21+05:30 | commit 2026-11-23T08:19:21-06:00 | fix: QuotedString octal, \x and \u escape translation broken by f-string bug (#684)
+cd15b71 | author 2026-11-23T19:44:28+05:30 | commit 2026-11-23T08:14:28-06:00 | Fix QuotedString octal, hex, and \\u escape translation (#696)
+d979037 | author 2026-11-23T22:13:25+08:00 | commit 2026-11-23T08:13:25-06:00 | Handle single-use iterables in make_compressed_re (#710)
+733170c | author 2026-11-23T22:12:23+08:00 | commit 2026-11-23T08:12:23-06:00 | Honor bounded repetition limits in Each (#715)
+1e7d5bc | author 2026-11-23T19:41:43+05:30 | commit 2026-11-23T08:11:43-06:00 | Fix exponential backtracking in quoted string regexes (#725)
+810199f | author 2026-10-18T02:26:19-05:00 | commit 2026-10-18T02:26:19-05:00 | Update CONTRIBUTING.md to add note on how to submit a CHANGES blurb without updating the CHANGES file (which generates merge conflicts with other PRs)
+f803ae8 | author 2026-09-20T21:48:11+02:00 | commit 2026-09-20T14:48:11-05:00 | Allow building this package with flit-core 4 (#654)
+07deae2 | author 2026-09-20T11:41:13-05:00 | commit 2026-09-20T11:41:13-05:00 | Merge branch 'master' of https://github.com/pyparsing/pyparsing
+98b4e74 | author 2026-09-20T06:51:44+08:00 | commit 2026-09-19T17:51:44-05:00 | Fix CI unit jobs selecting an empty tox environment (#663)
+3e041a6 | author 2026-08-19T23:08:06-05:00 | commit 2026-08-19T23:08:06-05:00 | Update unit test and add CHANGES note for parse action return types to handle tuple values
+65d5035 | author 2026-06-24T07:51:33+02:00 | commit 2026-08-19T23:05:25-05:00 | When a parse action returns a non-ParseResults, non-list value (e.g. a tuple, set, or defaultdict), the named result was being set to only the first element (tokens[0]) instead of the full return value. This happened because the value was passed directly to ParseResults(), which indexes into it with 'toklist[0]' for the named result.
+efd56db | author 2026-08-18T09:55:14+05:30 | commit 2026-08-17T23:25:14-05:00 | Fix match_previous_expr to match nested and repeated expressions (#653)
+038ff39 | author 2026-08-12T00:45:57-05:00 | commit 2026-08-12T00:45:57-05:00 | Add resetting_recursion_limit context manager to test_unit.py; removed find_all_re_matches (duplicates re.finditer)
+51560ca | author 2026-08-12T13:31:05+08:00 | commit 2026-08-12T00:31:05-05:00 | Fix RecursionError for bounded repetition with large upper bound (issue #332) (#652)
+b6dccc8 | author 2026-08-10T03:03:01-05:00 | commit 2026-08-10T03:03:01-05:00 | Some cleanup of CHANGES file
+90c3025 | author 2026-08-09T22:30:39-05:00 | commit 2026-08-09T22:31:19-05:00 | Blackening
+25a1f95 | author 2026-08-09T22:30:25-05:00 | commit 2026-08-09T22:30:25-05:00 | Optimized version of ParseResults.__delitem__ - delete items in reverse index order, and break when at end of index range
+89575de | author 2026-08-09T22:27:50-05:00 | commit 2026-08-09T22:27:50-05:00 | Add unit tests for ParseResults.__delitem__ when deleting various slices; include tests to confirm a copy is not updated
+f62df01 | author 2026-08-09T21:54:51-05:00 | commit 2026-08-09T21:54:51-05:00 | Add unit test for ParseResults.__delitem__ when deleting a slice
+ecf9357 | author 2026-08-09T16:52:24-05:00 | commit 2026-08-09T16:52:24-05:00 | Re-enable running matplotlib unit tests
+a6ae98b | author 2026-08-09T16:51:44-05:00 | commit 2026-08-09T16:51:44-05:00 | Fix Dict returning an empty nested ParseResults.as_dict() as [] instead of {}; remove vestigial ParseResults._modal attribute; fix incidental bug when Dict tries to create a dict with a ParseResults value for a key (not hashable); incorporated partial solution submitted in PR #635
+6f2fbcb | author 2026-08-06T11:05:58+08:00 | commit 2026-08-09T01:06:17-05:00 | Copy the occurrence lists when renumbering, not when copying
+94842d0 | author 2026-07-17T13:39:01+08:00 | commit 2026-08-09T01:06:17-05:00 | Give ParseResults.copy() its own results-name bookkeeping
+dd391e8 | author 2026-08-08T14:44:00-05:00 | commit 2026-08-08T14:44:00-05:00 | Redo regex for builtin quoted string expressions
+b2142a8 | author 2026-08-08T14:38:14-05:00 | commit 2026-08-08T14:38:14-05:00 | Update Trove classifiers: Production/Stable -> Mature; add 3.15
+7232ce0 | author 2026-08-08T14:21:16-05:00 | commit 2026-08-08T14:21:16-05:00 | Fix _tokdict type annotation
+9671184 | author 2026-08-08T14:17:58-05:00 | commit 2026-08-08T14:17:58-05:00 | Optimized ParseResults.__setitem__ to avoid creating new toklist list when we just need to append to it; inspired by work proposed in PR #650, submitted by Justin Zhang
+7804631 | author 2026-08-08T14:10:26-05:00 | commit 2026-08-08T14:10:26-05:00 | Better definition of keywords and RESERVED expression in Tiny language parser
+895eec2 | author 2026-08-08T12:11:23-05:00 | commit 2026-08-08T12:11:23-05:00 | Add performance test around building up results names
+13eaf76 | author 2026-08-08T12:04:39-05:00 | commit 2026-08-08T12:04:39-05:00 | PR #646 attribution to Andrew Chen
+4fb4aa0 | author 2026-08-08T12:00:51-05:00 | commit 2026-08-08T12:00:51-05:00 | Remove exception raised when a Word(max) match is followed by more body chars, makes regex and non-regex matching in Word consistent
+86fac1d | author 2026-08-02T21:15:01-05:00 | commit 2026-08-02T21:15:01-05:00 | Merge branch 'master' into fix/issue492-quotedstring-whitespace-delimiter
+3cf8281 | author 2026-08-01T16:35:19-05:00 | commit 2026-08-01T16:35:19-05:00 | Formatting changes in CONTRIBUTING.md, and attribution note when using AI
+b0e2777 | author 2026-07-20T06:34:36+08:00 | commit 2026-08-01T15:56:56-05:00 | Guard ParseResults.__iadd__ against non-ParseResults operands
+59b167d | author 2026-07-25T17:56:54+05:30 | commit 2026-07-25T17:56:54+05:30 | Preserve whitespace in QuotedString multi-char delimiters (fixes #492)
+d3388aa | author 2026-07-20T02:12:11+08:00 | commit 2026-07-19T17:19:09-05:00 | Carry a rounded-up fractional second in as_datetime instead of overflowing
+181babf | author 2026-07-15T19:41:22-05:00 | commit 2026-07-15T19:41:22-05:00 | Fix detection of free-threaded Python in conftest.py; update tox.ini to use env vars to disable GIL
+b4175cf | author 2026-07-15T19:39:25-05:00 | commit 2026-07-15T19:39:25-05:00 | Simplified ParseResults.deepcopy, replaced calls to copy_value with memo.get
+92f52e2 | author 2026-06-30T12:57:04-04:00 | commit 2026-07-14T22:19:44-05:00 | fix: deepcopy results names referencing nested ParseResults
+8ea81b5 | author 2026-07-05T05:49:13-05:00 | commit 2026-07-05T05:49:13-05:00 | Add pytest report header for JIT and GIL status
+a5e0807 | author 2026-07-03T03:15:47+05:30 | commit 2026-07-04T17:00:44-05:00 | Escape control characters in set_debug() debug output
+9b728b8 | author 2026-06-26T14:09:47+02:00 | commit 2026-07-04T16:01:40-05:00 | fix: revert unrelated as_datetime formatting changes
+e378aaf | author 2026-06-24T11:59:36+02:00 | commit 2026-07-04T16:01:40-05:00 | fix: as_datetime passes ParseResults instead of input string to ParseException
+ecb1b14 | author 2026-06-30T03:22:18-05:00 | commit 2026-06-30T03:22:18-05:00 | Add CHANGES blurb for ParseResults.__add__ and __radd__ fixes
+16f3486 | author 2026-06-24T12:55:20+02:00 | commit 2026-06-30T03:10:16-05:00 | fix: ParseResults.__add__ and __radd__ arithmetic contract violations
+73a8b55 | author 2026-06-20T22:00:32+02:00 | commit 2026-06-21T14:42:49-05:00 | Fix as_datetime mis-scaling fractional seconds into microsecond field
+49dbf49 | author 2026-06-20T14:37:56+01:00 | commit 2026-06-21T13:44:38-05:00 | CI: bump actions/upload-artifact v3 -> v4 in CIFuzz workflow
+21bd661 | author 2026-06-20T14:37:55+01:00 | commit 2026-06-21T13:44:38-05:00 | Pare back comments on the Located whitespace fix
+0a2d906 | author 2026-06-19T22:10:56+01:00 | commit 2026-06-21T13:44:38-05:00 | Fix Located capturing leading whitespace in its location (#621)
+057a2e6 | author 2026-06-01T03:02:11-05:00 | commit 2026-06-01T03:02:11-05:00 | Refactor http_server_log_parser.py, to remove duplication of pp.common.as_datetime, and attach parse actions at more narrowly-localized expressions
+6d107d3 | author 2026-05-31T16:55:02-05:00 | commit 2026-05-31T16:55:02-05:00 | Update compatibility code for mypy compliance by using token_map
+c47f5c7 | author 2026-05-31T04:35:23-05:00 | commit 2026-05-31T04:35:23-05:00 | Updated the http_server_log_parser.py example, PEP8 naming, datetime and timezone parsing, and railroad diagram
+4f52ba7 | author 2026-04-30T08:14:05-05:00 | commit 2026-04-30T08:14:05-05:00 | Revert "mypy cleanup for lambda usages"
+540aef8 | author 2026-04-29T23:24:44-05:00 | commit 2026-04-29T23:24:44-05:00 | optimization in results.py, convert _ParseResultsWithOffset to NamedTuple
+0c54301 | author 2026-04-29T07:15:19-05:00 | commit 2026-04-29T07:15:19-05:00 | mypy cleanup for lambda usages
+e3d11c7 | author 2026-04-29T06:57:38-05:00 | commit 2026-04-29T06:57:38-05:00 | Update GitHub actions actions/checkout and actions/setup-python
+12e597d | author 2022-11-20T10:08:02-08:00 | commit 2026-04-29T02:31:35-05:00 | Add CIFuzz to Github actions
+60854c0 | author 2026-04-24T01:04:37-05:00 | commit 2026-04-24T01:05:21-05:00 | Some cleanup of docs and code for Tiny examples; added quadratic_formula.tiny example
+f126239 | author 2026-04-24T00:09:52-05:00 | commit 2026-04-24T00:09:52-05:00 | Fix typo in TinyNode.from_statement_type docstring
+9716be2 | author 2026-04-23T23:52:40-05:00 | commit 2026-04-23T23:52:40-05:00 | Update TinyNode class to use __init_subclass__ for subclass registry by statement_type
+0f46383 | author 2026-04-09T22:57:49-05:00 | commit 2026-04-09T22:57:49-05:00 | Replace indexing and list addition with unpacking and slice assignments
+f35d669 | author 2026-04-09T12:58:19-05:00 | commit 2026-04-09T12:58:19-05:00 | Leftover test packrat parsing cleanup
+99e8f24 | author 2026-04-09T12:45:20-05:00 | commit 2026-04-09T12:45:20-05:00 | Better tests for match_previous_expr(); revert match_previous_expr, fix using smaller change
+c491599 | author 2026-04-09T11:37:22-05:00 | commit 2026-04-09T12:09:09-05:00 | Add pyparsing_classes.md, and some cleanup in the CHANGES doc.
+0bae33c | author 2026-04-08T14:44:13-04:00 | commit 2026-04-09T12:08:35-05:00 | deleteing old file
+ce95432 | author 2026-04-08T14:41:06-04:00 | commit 2026-04-09T12:08:35-05:00 | update tests to proper format
+d067348 | author 2026-04-07T20:32:40-04:00 | commit 2026-04-09T12:08:35-05:00 | fix issue #633
+77c50a8 | author 2026-04-08T08:59:30-05:00 | commit 2026-04-08T08:59:30-05:00 | Remove # type: ignore[misc] comments, mypy no longer expects type annotations on lambdas
+8c79083 | author 2026-01-31T11:14:40-05:00 | commit 2026-02-22T11:57:48-06:00 | Tox: Move doctest output dir to docs/_build
+9c01808 | author 2026-02-16T18:08:13-06:00 | commit 2026-02-16T18:08:13-06:00 | Minor perf enhancement in ParseResults.copy() (inspired by similar changes in https://github.com/evhub/cpyparsing)
+ef50789 | author 2026-02-16T17:53:49-06:00 | commit 2026-02-16T17:53:49-06:00 | Update for 3.3.3 development
+84470ce | author 2026-01-29T12:58:37-06:00 | commit 2026-01-29T12:58:37-06:00 | Delete Github Action workflow for now
+5492075 | author 2026-01-22T10:05:42-06:00 | commit 2026-01-22T10:19:13-06:00 | Add link icon to create a URL to this page adding the current regex as a 'r' query argument, and copy it to the clipboard
+f879b17 | author 2026-01-22T09:55:47-06:00 | commit 2026-01-22T09:55:47-06:00 | Fix missing cancel button; add use of r query arg so that a link can include a regex that could be shared with someone else
+11cd4e4 | author 2026-01-21T12:47:52-06:00 | commit 2026-01-21T12:47:52-06:00 | Update sync-regex-inverter.yml Github Action workflow to name specific paths that will cause the action to run.
+32e3aa9 | author 2026-01-21T12:43:48-06:00 | commit 2026-01-21T12:44:10-06:00 | Update sync-regex-inverter.yml Github Action workflow to add persist-credentials: false, and set remote origin
+d80d58a | author 2026-01-21T12:42:06-06:00 | commit 2026-01-21T12:44:10-06:00 | Update tox.ini to start running Python 3.15
+fa24016 | author 2026-01-21T03:05:22+00:00 | commit 2026-01-21T03:05:22+00:00 | Sync regex_inverter example from pyparsing
+ea22046 | author 2026-01-20T21:05:09-06:00 | commit 2026-01-20T21:05:09-06:00 | Updates to regex_inverter example: handle cancel during long max_results interval; add chemical symbols example; update README to include link to Github Pages repo
+7df5c09 | author 2026-01-20T00:16:38+00:00 | commit 2026-01-20T00:16:38+00:00 | Sync regex_inverter example from pyparsing
+e862afa | author 2026-01-19T18:16:09-06:00 | commit 2026-01-19T18:16:30-06:00 | Add Regular Expressions Quick Reference to regex_inverter/index.html
+6fdbd88 | author 2026-01-19T21:37:17+00:00 | commit 2026-01-19T21:37:17+00:00 | Sync regex_inverter example from pyparsing
+5b33045 | author 2026-01-19T15:37:05-06:00 | commit 2026-01-19T15:37:05-06:00 | Add note in the regex inverter that only the 7-bit ASCII characters are used to generate strings from the given regex, while when matching, Python will match Unicode characters by default
+e403f2c | author 2026-01-19T10:04:10-06:00 | commit 2026-01-19T10:04:10-06:00 | Merge branch 'master' of https://github.com/pyparsing/pyparsing
+e7b5f1c | author 2026-01-19T10:03:24-06:00 | commit 2026-01-19T10:03:24-06:00 | Fix repo sync action in sync-regex-inverter.yml
+ea463fa | author 2026-01-19T15:54:16+00:00 | commit 2026-01-19T15:54:16+00:00 | Sync regex_inverter example from pyparsing
+afcbdac | author 2026-01-19T09:53:44-06:00 | commit 2026-01-19T09:53:44-06:00 | Change repetition instructions to use {,4} instead of {,10}
+ac17b42 | author 2026-01-19T09:46:06-06:00 | commit 2026-01-19T09:46:06-06:00 | Set up GitHub action to auto-copy changes to the regex_inverter files to the demonstration repo.
+7381937 | author 2026-01-19T09:40:45-06:00 | commit 2026-01-19T09:40:45-06:00 | Updates from regex-inverter repo: update PyScript version; add Paul McGuire subtitle; maximum allowed num changes at 100,000,000; more regex examples; add footer
+e6065d2 | author 2026-01-18T22:14:53-06:00 | commit 2026-01-18T22:14:53-06:00 | Some examples and improved table formatting in the regex inverter tool
+f2c422d | author 2026-01-18T11:22:06-06:00 | commit 2026-01-18T11:22:06-06:00 | Added README.md for the Regex Inverter tool
+75e75eb | author 2026-01-18T11:11:16-06:00 | commit 2026-01-18T11:11:16-06:00 | Added as_datetime parse action and iso8601_date_validated/iso8601_datetime_validated expressions to pyparsing.common
+aaaf9c6 | author 2026-01-18T10:38:53-06:00 | commit 2026-01-18T10:38:53-06:00 | Better error messages in inv_regex.py (mostly by adding set_name() calls)
+7b97243 | author 2026-01-17T20:38:51-06:00 | commit 2026-01-17T20:38:51-06:00 | Prep for 3.3.2 release
+3c5db7d | author 2026-01-17T20:35:50-06:00 | commit 2026-01-17T20:35:50-06:00 | Update inv_regex.py to handle \D, \W, and \S macros and [^...] macros
+5871b1e | author 2026-01-17T19:14:21-06:00 | commit 2026-01-17T19:14:21-06:00 | Update examples README.md to include regex inverter
+1564d3c | author 2026-01-17T17:45:34-06:00 | commit 2026-01-17T17:45:34-06:00 | Update regex_inverter/index.html change update frequency from every 1000 to every 100,000
+f32f0ee | author 2026-01-17T17:35:07-06:00 | commit 2026-01-17T17:35:07-06:00 | Update regex_inverter/index.html to update the count of strings found while counting strings beyond those displayed, with an optional Cancel button.
+ea2e1b1 | author 2026-01-17T17:23:23-06:00 | commit 2026-01-17T17:23:23-06:00 | Update regex_inverter/index.html to display the initial contents while still counting the remaining matching strings.
+23a80d8 | author 2026-01-17T17:02:29-06:00 | commit 2026-01-17T17:02:29-06:00 | Update inv_regex.py to handle {,N} repetition
+7c0c5be | author 2026-01-17T15:52:14-06:00 | commit 2026-01-17T16:36:20-06:00 | Add example web page using PyScript to demonstrate the inv_regex invert() function
+d8fecfa | author 2026-01-17T15:49:46-06:00 | commit 2026-01-17T15:50:25-06:00 | Convert various string addition expressions to use f-strings
+7a5c969 | author 2026-01-16T23:12:10-06:00 | commit 2026-01-16T23:12:10-06:00 | Update perf testing to also test the current development environment
+15d52d1 | author 2026-01-06T03:53:25-06:00 | commit 2026-01-06T03:53:25-06:00 | Update versions for perf testing
+21a4b14 | author 2026-01-06T03:52:44-06:00 | commit 2026-01-06T03:52:44-06:00 | Some micro-optimizations: unnest nested functions; use re result[1] instead of result.group(1); move some local constructed constants out of functions; remove keywords for args that could be resolved positionally (hotspots only)
+b3f3e23 | author 2025-12-29T04:23:30-06:00 | commit 2025-12-29T04:32:17-06:00 | Update unit tests to test new warning types (plus blackening)
+1cfe565 | author 2025-12-29T04:02:00-06:00 | commit 2025-12-29T04:02:00-06:00 | Add SPy (Simplified Python) example and diagrams
+a0055d3 | author 2025-12-29T03:53:56-06:00 | commit 2025-12-29T03:53:56-06:00 | Add PNG files for railroad diagrams and examples
+1c1a8dc | author 2025-12-25T21:34:14-06:00 | commit 2025-12-25T21:37:33-06:00 | Update whats_new_in_3_3.rst doc to reflect new pyparsing-specific warning types
+3f64e4b | author 2025-12-25T21:29:09-06:00 | commit 2025-12-25T21:29:09-06:00 | Add documentation and source URLs to project metadata
+aa86797 | author 2025-12-25T21:28:48-06:00 | commit 2025-12-25T21:28:48-06:00 | Update Python versions in Github CI config
+65ddbbe | author 2025-12-23T14:35:39-06:00 | commit 2025-12-23T14:35:39-06:00 | Define pyparsing-specific warning classes
+9557384 | author 2025-12-23T14:31:24-06:00 | commit 2025-12-23T14:31:24-06:00 | Define pyparsing-specific warning classes
+fabb21c | author 2025-12-23T10:38:38-06:00 | commit 2025-12-23T10:38:38-06:00 | Add omitted doc references to TINY language examples
+38f6f15 | author 2025-12-23T10:37:54-06:00 | commit 2025-12-23T10:37:54-06:00 | Fix some markup typos in README.rst
+49e605b | author 2025-12-23T10:32:47-06:00 | commit 2025-12-23T10:32:47-06:00 | Update version info and CHANGES for 3.3.2 development
+d73ce7a | author 2025-12-22T18:20:30-06:00 | commit 2025-12-22T18:20:30-06:00 | Update CHANGES file to reflect PR 627
+1089724 | author 2025-12-22T18:14:54-06:00 | commit 2025-12-22T18:14:54-06:00 | Mark for 3.3.1 dev/release
+421d20a | author 2025-12-22T23:37:49+01:00 | commit 2025-12-22T18:00:05-06:00 | Update license metadata to follow PEP 639
+e4895d3 | author 2025-12-22T08:46:00-06:00 | commit 2025-12-22T08:46:00-06:00 | Reduced recursive grammar in tiny_parser.py to avoid
+b6b0111 | author 2025-12-22T02:12:10-06:00 | commit 2025-12-22T02:12:10-06:00 | Blackening before releasing
+7fbbcbd | author 2025-12-22T02:10:24-06:00 | commit 2025-12-22T02:10:24-06:00 | Revert transform_string perf penalty in _flatten (introduced in 3.2.0b2)
+336647a | author 2025-12-21T17:13:07-06:00 | commit 2025-12-21T17:13:07-06:00 | Update perf scripts to run additional 3.2.x releases
+6413afc | author 2025-12-21T09:56:00-06:00 | commit 2025-12-21T09:56:00-06:00 | Prep for 3.3.0 release
+9223660 | author 2025-12-21T09:55:37-06:00 | commit 2025-12-21T09:55:37-06:00 | Added copyright line to LICENSE file
+92d8368 | author 2025-12-08T17:56:10-06:00 | commit 2025-12-08T17:56:10-06:00 | Remove obsolete comment
+6de7bfe | author 2025-12-07T23:46:29-06:00 | commit 2025-12-07T23:46:29-06:00 | Less messy exception report from tiny_run
+e39932c | author 2025-12-06T01:47:21-06:00 | commit 2025-12-06T01:50:46-06:00 | TINY code and examples cleanup; update TINY parser diagrams
+70feefd | author 2025-12-03T20:48:05-06:00 | commit 2025-12-03T22:39:37-06:00 | Slightly nicer detection of primes in prime_numbers.tiny, makes it easier to extend is_prime() with larger initial known primes
+0b908ad | author 2025-12-03T11:28:51-06:00 | commit 2025-12-03T11:29:59-06:00 | Revert change to core.py handling of ignoreExprs - save for 3.3.1 release
+ed8ba52 | author 2025-12-02T19:26:01-06:00 | commit 2025-12-02T19:37:27-06:00 | core.py - remove extra layers of Suppress wrappers on ignorables; change ignoreExprs from list to set
+80ed92b | author 2025-12-02T19:23:31-06:00 | commit 2025-12-02T19:23:31-06:00 | TINY parser cleanup - | operator expressions instead of MatchFirst; remove all keyword .suppress() calls
+d9aa0f7 | author 2025-12-02T19:21:12-06:00 | commit 2025-12-02T19:21:12-06:00 | More TINY cleanup - simplify IfStmtNode from_parsed and execute methods; remove all isinstance(item, pp.ParseResults) checks added by AI; remove duplicate code for displaying exceptions; remove dead code (_try_execute, and separate signature extraction)
+5c6bf58 | author 2025-12-02T10:18:46-06:00 | commit 2025-12-02T10:18:46-06:00 | Rename transcripts in TINY example to clarify implementation order
+92a07e4 | author 2025-12-01T18:33:14-06:00 | commit 2025-12-01T18:33:14-06:00 | Minor code changes: add comment to tiny_parser.py explaining function_call expression optimization, and reformat listed functions to easily read them in sorted name order; general rewrite/reword of sections of the TINY README.md
+508e041 | author 2025-12-01T18:31:08-06:00 | commit 2025-12-01T18:31:08-06:00 | Code cleanup in tiny_ast.py - remove old-style type annotations; refactor duplicated code that builds AST nodes for contained code bodies
+4023390 | author 2025-12-01T18:28:42-06:00 | commit 2025-12-01T18:28:42-06:00 | Increase precision on math_functions.tiny functions that use a Taylor series
+b86d353 | author 2025-12-01T02:45:46-06:00 | commit 2025-12-01T02:45:46-06:00 | Undo tox.ini workaround for infinite recursion on empty parameter list in function call; implemented optimization in tiny_parser.py
+575e7ff | author 2025-11-30T21:40:57-06:00 | commit 2025-11-30T21:40:57-06:00 | Update matplotlib regression tests, now compatible with Python 3.14 (but probably not with 3.15 yet)
+f7fd24b | author 2025-11-30T19:16:16-06:00 | commit 2025-11-30T19:16:16-06:00 | Workaround test order dependency (test_unit.py sets a global pyparsing state that conflicts with TINY tests, so move it to run last)
+49ed2e0 | author 2025-11-30T19:15:24-06:00 | commit 2025-11-30T19:15:24-06:00 | Replace explicit packrat reset in test_unit.py to call disable_memoization instead
+52586d0 | author 2025-11-30T19:13:20-06:00 | commit 2025-11-30T19:15:07-06:00 | Clear debug flags on all pyparsing builtin expressions when restoring pyparsing test context
+8228029 | author 2025-11-30T19:11:14-06:00 | commit 2025-11-30T19:11:14-06:00 | Clarify setting debug based on presence of non-None debug action
+5cf2c66 | author 2025-11-30T13:45:55-06:00 | commit 2025-11-30T13:45:55-06:00 | Merge register_function_signature with register_function
+b267540 | author 2025-11-30T10:45:22-06:00 | commit 2025-11-30T10:45:22-06:00 | Better output in math_functions.tiny main() function (shows expressions being evaluated)
+ec232cd | author 2025-11-29T21:08:15-06:00 | commit 2025-11-29T21:08:15-06:00 | Add TinyEngine.get_functions and get_function_signatures() so that repl does not to peek into private vars; refactor repl to pull meta-command handling out to its own function (to keep down the size of the repl loop)
+0bfab4a | author 2025-11-29T08:45:57-06:00 | commit 2025-11-29T08:45:57-06:00 | Move call to create_diagram to __main__, so it does not get run when imported
+d8ccaa5 | author 2025-11-29T05:29:40-06:00 | commit 2025-11-29T05:29:40-06:00 | Add tiny_parser_diagram.png - screen capture of tiny_parser_diagram.html
+2c18522 | author 2025-11-29T05:04:28-06:00 | commit 2025-11-29T05:04:28-06:00 | Slight TINY parser restructure/renaming for improved diagramming; rename prime numbers example
+ed0e421 | author 2025-11-28T10:46:51-06:00 | commit 2025-11-28T10:46:51-06:00 | When evaluating arithmetic expressions, preserve int type for operations that always return ints when between two ints (+, -, and *)
+6154160 | author 2025-11-28T09:58:42-06:00 | commit 2025-11-28T09:58:42-06:00 | Update REPL to accept function declarations, and ignore comments
+b0dd94d | author 2025-11-28T07:21:02-06:00 | commit 2025-11-28T08:22:10-06:00 | Add REPL to TINY commands
+2dd1c20 | author 2025-11-28T06:55:03-06:00 | commit 2025-11-28T06:55:03-06:00 | Fix mod handling of negative value in TINY
+44e620d | author 2025-11-28T01:18:17-06:00 | commit 2025-11-28T01:18:17-06:00 | Add some basic algebra and trig functions in TINY
+ac943ed | author 2025-11-28T01:16:35-06:00 | commit 2025-11-28T01:16:35-06:00 | Some format cleanup in tiny_parser.py
+d8f152e | author 2025-11-26T20:10:13-06:00 | commit 2025-11-26T20:10:13-06:00 | Fix line numbering error in listing source of parse exceptions
+30d2f35 | author 2025-11-26T15:26:11-06:00 | commit 2025-11-26T15:26:11-06:00 | Minor updates to CHANGES file
+8e5dcbe | author 2025-11-26T15:11:10-06:00 | commit 2025-11-26T15:11:10-06:00 | Add more "-" error stops for better error messaging
+083bf47 | author 2025-11-26T15:10:30-06:00 | commit 2025-11-26T15:10:30-06:00 | Minor changes to tiny_run.py, make the error source snippet more useful by adding line numbering and a ">" pointer to the erroneous line, and skip a line before the exception explanation
+20b3455 | author 2025-11-26T14:45:43-06:00 | commit 2025-11-26T14:45:43-06:00 | Add 2 new TINY sample files: calculate_areas.tiny and fizzbuzz.tiny
+87f52a9 | author 2025-11-26T03:01:47-06:00 | commit 2025-11-26T03:01:47-06:00 | Added whats_new_in_3_3.rst file to docs
+b704f3b | author 2025-11-26T02:56:18-06:00 | commit 2025-11-26T02:56:18-06:00 | Update version and timestamp for final release
+1dd1579 | author 2025-11-25T20:49:24-06:00 | commit 2025-11-25T20:49:24-06:00 | Update notes in best_practices.md
+9c9fc6e | author 2025-11-25T20:24:44-06:00 | commit 2025-11-25T20:24:44-06:00 | Add perf test venvs and output files to .gitignore
+0ea6580 | author 2025-11-25T19:55:05-06:00 | commit 2025-11-25T19:55:05-06:00 | Added performance test suite, plus scripts to run the perf test across multiple pyparsing and Python versions
+cfdf9f5 | author 2025-11-25T19:52:39-06:00 | commit 2025-11-25T19:52:39-06:00 | Update version timestamp, change version to 3.3.0b1
+2d8433b | author 2025-11-24T17:20:12-06:00 | commit 2025-11-24T17:20:12-06:00 | Update version timestamp, change version to 3.3.0a2
+45d24f2 | author 2025-11-24T17:19:38-06:00 | commit 2025-11-24T17:19:38-06:00 | Flesh out TinyNode subclass docstrings; clean out more unused code and cruft variables; remove references to actions taken during refactoring; remove parse_all parameter on parse_tiny() method; remove _truthy method, and just use the bool() builtin;
+64fdc61 | author 2025-11-24T03:45:05-06:00 | commit 2025-11-24T03:45:05-06:00 | Clean up vestigial comments; factor out engine initialization to separate method
+5a843a6 | author 2025-11-24T03:28:13-06:00 | commit 2025-11-24T03:28:13-06:00 | Remove transitional logic when converting engine function registry from ParseResults to TinyNodes
+9636e83 | author 2025-11-24T03:22:30-06:00 | commit 2025-11-24T03:22:30-06:00 | Remove unused method in TinyEngine
+150ea0b | author 2025-11-24T03:14:04-06:00 | commit 2025-11-24T03:14:04-06:00 | Tighten up variable scoping - only look in current frame or globals
+99c2ccc | author 2025-11-24T03:00:43-06:00 | commit 2025-11-24T03:00:43-06:00 | Tighten up type annotations for TinyEngine._functions
+38e0e2d | author 2025-11-24T02:56:43-06:00 | commit 2025-11-24T02:56:43-06:00 | Add function name to FunctionDeclStmtNode
+07cbac2 | author 2025-11-24T02:09:29-06:00 | commit 2025-11-24T02:09:29-06:00 | Remove _build_nodes function, redundant with from_parsed()
+3275cef | author 2025-11-24T02:08:08-06:00 | commit 2025-11-24T02:08:08-06:00 | Refactor function definition AST nodes to be created at interpret time, not at execute time.
+e1e247c | author 2025-11-23T20:25:37-06:00 | commit 2025-11-23T21:14:27-06:00 | Refactor function definition AST nodes to be created at interpret time, not at execute time.
+498cefc | author 2025-11-23T19:52:03-06:00 | commit 2025-11-23T20:17:44-06:00 | Refactor TinyNode subclasses to be dataclasses
+4540121 | author 2025-11-23T18:11:17-06:00 | commit 2025-11-23T18:11:17-06:00 | Flesh out TINY project README.md
+539730c | author 2025-11-23T13:52:53-06:00 | commit 2025-11-23T13:52:53-06:00 | Add primes_to_100.tiny sample file
+650e110 | author 2025-11-23T12:43:46-06:00 | commit 2025-11-23T12:43:46-06:00 | Use _op_map to do operator symbol to operator function mapping, gets rid of several if-elif statements; fix use of bool_expr as a comprehensive infix notation expression
+ad1056a | author 2025-11-23T10:27:53-06:00 | commit 2025-11-23T10:27:53-06:00 | Some code cleanup, simplification, and removal of guardrail code from earlier AI steps that no longer apply
+08a10b5 | author 2025-11-23T10:27:10-06:00 | commit 2025-11-23T10:27:10-06:00 | Add unit test for case when a function takes no arguments
+24b8a6f | author 2025-11-23T10:09:32-06:00 | commit 2025-11-23T10:09:32-06:00 | Use exception propagation to ensure handling of early returns from within nested statements
+e83fe2c | author 2025-11-23T10:02:41-06:00 | commit 2025-11-23T10:02:41-06:00 | Add unit tests for early returns in nested statements (if and repeat)
+0b2c971 | author 2025-11-23T09:31:34-06:00 | commit 2025-11-23T09:31:34-06:00 | Improved error messages using "-" operators for ErrorStop
+9c06ffa | author 2025-11-23T05:06:06-06:00 | commit 2025-11-23T05:06:06-06:00 | Add CHANGES notes on addition of TINY language example.
+9c21e7a | author 2025-11-23T04:56:37-06:00 | commit 2025-11-23T04:56:37-06:00 | Improve input of negative numbers by TINY read statement; add negative number check in factorial.tiny
+2354ce3 | author 2025-11-23T04:45:15-06:00 | commit 2025-11-23T04:45:15-06:00 | Move .md files to new docs directory; update README.md to include a Project Structure section describing the 4 Python files that implement the parser/interpreter, and related directories
+2bd9bc4 | author 2025-11-23T04:22:38-06:00 | commit 2025-11-23T04:22:38-06:00 | Mark TinyNode as abstract base class, and change TinyNode.execute to raise NotImplementedError
+766f40b | author 2025-11-23T03:51:46-06:00 | commit 2025-11-23T03:51:46-06:00 | Implemented IfStmtNode; added relational operators <= and >=
+6f8509c | author 2025-11-23T01:21:10-06:00 | commit 2025-11-23T01:21:10-06:00 | Add support for function calls, either as part of an expression, or as a standalone statement
+d218f8d | author 2025-11-23T00:41:22-06:00 | commit 2025-11-23T00:41:22-06:00 | Add support for ReadStmtNode, plus unit test
+971ac7c | author 2025-11-23T00:26:55-06:00 | commit 2025-11-23T00:26:55-06:00 | Add unit tests for new AST classes
+effd763 | author 2025-11-23T00:09:20-06:00 | commit 2025-11-23T00:09:20-06:00 | Another test script to demonstrate Repeat, Assign, and integer and variable lookups and arithmetic
+ca22c35 | author 2025-11-23T00:00:45-06:00 | commit 2025-11-23T00:00:45-06:00 | Refactored MainDeclNode to remove ParseResults->AST conversion from execute() method; added implementation for DeclStmtNode, AssignStmtNode, and RepeatStmtNode
+8d05f08 | author 2025-11-23T00:00:26-06:00 | commit 2025-11-23T00:00:26-06:00 | Fixed TinyEngine._to_number to convert variable names to their underlying values, and return ints as ints, not coercing them to floats
+fa73539 | author 2025-11-22T23:09:19-06:00 | commit 2025-11-22T23:09:19-06:00 | First pass implementation to support "Hello World" in TINY language
+377132c | author 2025-11-22T22:15:45-06:00 | commit 2025-11-22T22:15:45-06:00 | Some simple .tiny programs for testing
+1931556 | author 2025-11-22T22:15:28-06:00 | commit 2025-11-22T22:15:28-06:00 | Implement skeleton interpreter in tiny_run.py, with interpreter state kept in TinyEngine class, and parsed code to be formed into executable TinyNode AST nodes
+7c422ef | author 2025-11-22T22:13:17-06:00 | commit 2025-11-22T22:13:17-06:00 | Parse numeric strings as ints or floats, don't force all to be floats; add "Hello, World" example to mini_tests()
+cb54aa8 | author 2025-11-22T16:45:30-06:00 | commit 2025-11-22T16:45:30-06:00 | Merge branch 'tiny_language_work' of https://github.com/pyparsing/pyparsing into tiny_language_work
+c9fa1d8 | author 2025-11-22T04:11:08-06:00 | commit 2025-11-22T16:45:11-06:00 | Cleanup in TINY README.md and grammar.md, and added transcript.md to capture major steps in using AI to create this parser
+c98332b | author 2025-11-22T03:38:28-06:00 | commit 2025-11-22T16:45:11-06:00 | Fix semicolon handling in TINY parser; add overall grammar tests; add TINY tests to tox.ini
+21066e6 | author 2025-10-19T11:41:07-05:00 | commit 2025-11-22T16:45:11-06:00 | Reduce expression grouping, some general cleanup for better diagramming
+b9d10de | author 2025-10-12T22:35:22-05:00 | commit 2025-11-22T16:45:11-06:00 | Converted to use infix_notation method, removed "op" results names, and added call to create a railroad diagarm
+6d87531 | author 2025-10-12T20:03:53-05:00 | commit 2025-11-22T16:45:11-06:00 | First pass, AI generated TINY parser files
+9181707 | author 2025-11-22T16:44:28-06:00 | commit 2025-11-22T16:44:28-06:00 | Cleanup tests that compensated for line numbering bug
+afe04a1 | author 2025-11-22T03:21:43-06:00 | commit 2025-11-22T16:28:16-06:00 | Fix erroneous start and end lines in with_line_numbers
+6afbeaf | author 2025-11-22T04:11:08-06:00 | commit 2025-11-22T04:11:08-06:00 | Cleanup in TINY README.md and grammar.md, and added transcript.md to capture major steps in using AI to create this parser
+9db5b51 | author 2025-11-22T03:38:28-06:00 | commit 2025-11-22T03:38:28-06:00 | Fix semicolon handling in TINY parser; add overall grammar tests; add TINY tests to tox.ini
+a38f889 | author 2025-11-22T03:21:43-06:00 | commit 2025-11-22T03:21:43-06:00 | Fix erroneous start and end lines in with_line_numbers
+faffe68 | author 2025-11-21T03:41:59-06:00 | commit 2025-11-21T03:41:59-06:00 | Add unit tests for testing.py (with_line_numbers)
+fe800c0 | author 2025-11-21T03:26:35-06:00 | commit 2025-11-21T03:26:35-06:00 | CHANGES file cleanup
+2563a4c | author 2025-11-01T09:16:09-05:00 | commit 2025-11-01T09:16:09-05:00 | Update CHANGES to reflect fixing suppressed suppresses
+38dbf76 | author 2025-10-19T11:47:50-05:00 | commit 2025-10-19T11:47:50-05:00 | Prevent unneeded Suppress of delimiter exprs in DelimitedList and nested_expr if they are already wrapped in Suppress; fix some minor docstring/doctest issues in the AI instructions
+333dab7 | author 2025-10-19T11:41:07-05:00 | commit 2025-10-19T11:41:07-05:00 | Reduce expression grouping, some general cleanup for better diagramming
+f617721 | author 2025-10-12T22:35:22-05:00 | commit 2025-10-12T22:35:22-05:00 | Converted to use infix_notation method, removed "op" results names, and added call to create a railroad diagarm
+09e27fe | author 2025-10-12T20:03:53-05:00 | commit 2025-10-12T20:03:53-05:00 | First pass, AI generated TINY parser files
+cd081ef | author 2025-10-09T02:57:26-05:00 | commit 2025-10-09T02:57:26-05:00 | Merge branch '3.3.0'
+9d192ab | author 2025-09-29T00:34:04-05:00 | commit 2025-09-29T00:34:04-05:00 | Add AI instruction for command-line form for running show_best_practices
+489be0f | author 2025-09-27T21:57:07-05:00 | commit 2025-09-27T21:57:57-05:00 | Add needed __init__.py files for ai and show_best_practices packages.
+b14b550 | author 2025-09-27T15:39:57-05:00 | commit 2025-09-27T15:39:57-05:00 | Add AI instructions section to the README, so they get included in project and PyPI docs.
+085fa0d | author 2025-09-27T14:19:15-05:00 | commit 2025-09-27T14:19:15-05:00 | Update license expression to conform to latest packaging requirements
+df6cc14 | author 2025-09-27T13:24:20-05:00 | commit 2025-09-27T13:24:20-05:00 | Repackaged AI instructions so they can be easily reached from the command line. Renumbered release to 3.3.0a1 to support pre-releasing.
+2d96abf | author 2025-09-27T02:37:29-05:00 | commit 2025-09-27T03:27:26-05:00 | Add AI instructions
+5a7da06 | author 2025-09-27T01:42:30-05:00 | commit 2025-09-27T01:42:30-05:00 | blackening
+42195da | author 2025-09-27T01:05:27-05:00 | commit 2025-09-27T01:05:27-05:00 | Internal tweak to diagram/__init__.py,
+d9da8d6 | author 2025-09-26T14:45:09-05:00 | commit 2025-09-26T14:45:09-05:00 | Update tox.ini to add Python 3.14t to the list of versions
+906c74a | author 2025-09-22T17:54:32-05:00 | commit 2025-09-22T17:54:32-05:00 | Update all examples to use PEP8 names; added railroad diagrams for some examples
+d4872ce | author 2025-09-22T02:02:02-05:00 | commit 2025-09-22T02:02:02-05:00 | Minor changes to testReCatastrophicBacktrackingInQuotedStringParsers
+ca8a879 | author 2025-09-21T19:07:25-05:00 | commit 2025-09-21T19:07:25-05:00 | Update list of items in 3.2.x releases in whats_new_in_3_2.rst; some cosmetic changes in CHANGES
+7b0e5ef | author 2025-09-21T18:39:40-05:00 | commit 2025-09-21T18:39:40-05:00 | Enhanced docstrings; extended examples for And.streamline and IndentedBlock
+c924ef3 | author 2025-09-21T18:27:08-05:00 | commit 2025-09-21T18:27:08-05:00 | Fix minimum Python version in CONTRIBUTING.md
+d2176bd | author 2025-09-21T17:52:59-05:00 | commit 2025-09-21T17:52:59-05:00 | Added more names of primarily internal use methods to :exclude-members:
+b2ca430 | author 2025-09-21T15:29:19-05:00 | commit 2025-09-21T15:31:15-05:00 | Handle exceptions in ParseBaseException.__str__ raised when calling formatted_message() - ensures we return _something_ even if there is a glitch in a customized formatted_message() override
+ee57143 | author 2025-09-20T13:02:48-05:00 | commit 2025-09-20T13:02:48-05:00 | Merge changes from 3.2.5
+cc03a3d | author 2025-09-20T12:54:31-05:00 | commit 2025-09-20T12:54:31-05:00 | Add DeprecationWarnings in indentedBlock and locatedExpr; clean up pre-PEP8 method references in test_unit.py
+dbbd53a | author 2025-09-17T18:21:04-05:00 | commit 2025-09-17T18:21:04-05:00 | More unit tests and some comments for traceability to Issue #618
+f5bdb2d | author 2025-09-16T18:28:40-05:00 | commit 2025-09-16T18:28:40-05:00 | Issue #618 - fix reference to re_match attribute in copy of Word object to first check with hasattr
+8c61893 | author 2025-09-16T17:23:31-05:00 | commit 2025-09-16T17:23:31-05:00 | Prep for 3.2.5 release
+cba6c92 | author 2025-09-13T18:24:40-05:00 | commit 2025-09-13T18:24:40-05:00 | Python 3.9 workaround for staticmethod handling (can't use locally defined convert_to_integer and convert_to_float for some reason, so just hard-code a lambda until we don't support 3.9 any more)
+10179ee | author 2025-09-13T18:05:49-05:00 | commit 2025-09-13T18:05:49-05:00 | Fix common convert_to_integer and convert_to_float to be staticmethods (and remove no-longer-necessary mypy ignores)
+6ed30c3 | author 2025-09-13T17:54:27-05:00 | commit 2025-09-13T17:54:27-05:00 | Restored unit test for locatedExpr, since it may require users to make additional code changes before converting; removed legacy testIndentedBlockExample, since this is now handled by doctesting
+b9cd1be | author 2025-09-13T17:32:27-05:00 | commit 2025-09-13T17:32:27-05:00 | Temporary type annotations fixes in common.py
+6fa6fbe | author 2025-09-13T17:31:31-05:00 | commit 2025-09-13T17:31:31-05:00 | Substantial changes in test_unit.py, converting pre-PEP8 names to new names
+e47e705 | author 2025-09-13T17:30:43-05:00 | commit 2025-09-13T17:30:43-05:00 | Fix remnant parseAll usage in testing.py
+1045f6b | author 2025-09-13T17:30:21-05:00 | commit 2025-09-13T17:30:21-05:00 | Fix asList -> aslist conversion of ParseResults kwarg
+3dafc7d | author 2025-09-13T17:29:18-05:00 | commit 2025-09-13T17:29:18-05:00 | Restore legacy locatedExpr method to helpers.py, since there is a potential incompatibility between it and the new PEP8 Located class; added tests for new UserWarnings emitted when converting indentedBlock and locatedExpr code
+d6fa346 | author 2025-09-13T17:03:52-05:00 | commit 2025-09-13T17:03:52-05:00 | Update test to handle asList -> aslist when it occurs as a keyword argument
+581fc9c | author 2025-09-13T17:02:53-05:00 | commit 2025-09-13T17:02:53-05:00 | Updated CHANGES to add caveats about conversion of indentedBlock and locatedExpr parser elements
+e94b9dd | author 2025-09-13T16:56:06-05:00 | commit 2025-09-13T16:56:06-05:00 | Fix remnant parseAll arg and initChars, identChars, and stopOn attributes
+2f64701 | author 2025-09-13T16:52:26-05:00 | commit 2025-09-13T16:52:26-05:00 | Update to PEP8 names in examples directory
+4b10052 | author 2025-09-13T16:45:03-05:00 | commit 2025-09-13T16:45:03-05:00 | Slightly better warning message for indentedBlock and locatedExpr
+1596c62 | author 2025-09-13T16:43:05-05:00 | commit 2025-09-13T16:43:05-05:00 | Add special handling and warnings for indentedBlock and locatedExpr, and handling of asList as an argument
+383dc3a | author 2025-09-13T03:14:18-05:00 | commit 2025-09-13T03:14:18-05:00 | Add unit tests to verify DeprecationWarnings are emitted for common.py methods
+48df704 | author 2025-09-13T03:06:54-05:00 | commit 2025-09-13T03:06:54-05:00 | Fix type annotations
+f1a74a0 | author 2025-09-13T02:43:37-05:00 | commit 2025-09-13T02:43:37-05:00 | Add unit tests to verify DeprecationWarnings are emitted for results.py methods
+6b31782 | author 2025-09-13T02:33:20-05:00 | commit 2025-09-13T02:33:20-05:00 | Add unit tests to verify DeprecationWarnings are emitted for actions.py methods
+b34efe6 | author 2025-09-13T02:07:44-05:00 | commit 2025-09-13T02:07:44-05:00 | Add unit tests to verify DeprecationWarnings are emitted for helpers.py methods; clean up deprecated argument usages in helpers.py
+93077e3 | author 2025-09-13T01:44:03-05:00 | commit 2025-09-13T01:44:03-05:00 | Add unit tests to verify DeprecationWarnings are emitted for core ParserElement methods
+4364314 | author 2025-09-13T00:59:16-05:00 | commit 2025-09-13T00:59:16-05:00 | Merge branch 'master' into 3.3.x
+57923cd | author 2025-09-13T00:34:48-05:00 | commit 2025-09-13T00:34:48-05:00 | Enable matplotlib unit tests for Python 3.14
+fad1505 | author 2025-09-06T19:48:03-05:00 | commit 2025-09-06T19:48:03-05:00 | Update CHANGES file with thanks to FeRD for making the docstring examples doctestable, and added note that this will be the last 3.2.x release, before the 3.3.0 release that will begin to emit DeprecationWarnings
+6622151 | author 2025-09-06T19:47:08-05:00 | commit 2025-09-06T19:47:08-05:00 | Update tox.ini to add doctest testing for all Python versions 3.10 and later
+e6ed66b | author 2025-09-06T19:46:42-05:00 | commit 2025-09-06T19:46:42-05:00 | Change doctest for LineStart to reflect latest implementation of "is this token at the start of the line?"
+23092da | author 2025-07-10T15:35:49-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.exceptions
+0bae3cd | author 2025-07-10T15:33:02-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.common
+98ec165 | author 2025-07-07T17:41:00-04:00 | commit 2025-09-06T19:42:19-05:00 | Docs: Add doctest-wrtiting documentation
+0b46bcd | author 2025-07-02T20:45:06-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.core
+9a898f5 | author 2025-07-03T21:57:46-04:00 | commit 2025-09-06T19:42:19-05:00 | Docs: Update API definition
+45fd972 | author 2025-07-02T20:42:30-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.helpers
+3ad8a4d | author 2025-07-02T20:41:58-04:00 | commit 2025-09-06T19:42:19-05:00 | Fix some docstrings
+9de40e2 | author 2025-07-02T20:39:31-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.testing
+f1b07bd | author 2025-07-02T20:38:51-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.util
+b462ea2 | author 2025-07-02T20:37:18-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctest for pyparsing.__init__ example
+60062c1 | author 2025-07-02T20:36:29-04:00 | commit 2025-09-06T19:42:19-05:00 | Docs: Add pyparsing.diagram to API docs
+fb125ae | author 2025-06-30T19:37:46-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.actions examples
+6fd13bb | author 2025-06-30T19:37:24-04:00 | commit 2025-09-06T19:42:19-05:00 | Import 'math' into doctest global setup
+ebb4119 | author 2025-06-30T19:09:44-04:00 | commit 2025-09-06T19:42:19-05:00 | Fix docstrings for ParseResults method aliases
+6f9bab2 | author 2025-06-30T19:08:40-04:00 | commit 2025-09-06T19:42:19-05:00 | Docs: Configure doctest's REPORT_NDIFF mode
+c3ceec8 | author 2025-06-30T04:04:42-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for pyparsing.results examples
+4db64c1 | author 2025-06-30T06:29:39-04:00 | commit 2025-09-06T19:42:19-05:00 | Doctests for What's New docs
+5c845cb | author 2025-06-30T04:01:58-04:00 | commit 2025-09-06T19:42:19-05:00 | Docs: Return to Alabaster theme
+9408700 | author 2025-06-30T06:04:51-04:00 | commit 2025-09-06T19:42:19-05:00 | Docs: Doctest global setup
+82ab3bb | author 2025-08-09T11:58:18-05:00 | commit 2025-08-09T11:58:18-05:00 | Adding quotes on literals in one_of generated names, and add "_expression" to the nested_expr in infix_notation, to match the generated name of the overall expression
+bc85843 | author 2025-07-06T18:29:09-04:00 | commit 2025-07-20T21:49:25-05:00 | Add CONTRIBUTING doc to documentation
+6afe750 | author 2025-07-19T13:37:27-05:00 | commit 2025-07-19T13:37:27-05:00 | Issue #612 also applied to Regex when as_match or as_group_list were set to True.
+5554fbf | author 2025-07-19T13:21:40-05:00 | commit 2025-07-19T13:21:40-05:00 | Fixed bug when copying a Word expr, that the reported exception message still used the original expression's name, not one set on the copy. Fixes #612.
+a447103 | author 2025-07-02T21:09:25-04:00 | commit 2025-07-03T05:04:43-05:00 | Docs: Account for wrapping in CSS
+b751840 | author 2025-06-30T00:31:05-05:00 | commit 2025-06-30T00:32:24-05:00 | Fix typo (too many ")"s) in core.py, CHANGES, and whats_new_in_3_1.rst - found by doctesting done by FeRD
+7dc9d34 | author 2025-06-29T20:13:29-04:00 | commit 2025-06-30T00:22:27-05:00 | ReadTheDocs: Pin sphinx to versions < 8.2
+7420e06 | author 2025-06-28T01:47:48-05:00 | commit 2025-06-28T01:47:48-05:00 | Merge branch 'master' into 3.3.x
+4752d13 | author 2025-06-26T00:37:22-05:00 | commit 2025-06-26T00:37:22-05:00 | Add CHANGES note for doc updates
+1a7a97f | author 2025-06-24T17:03:53-04:00 | commit 2025-06-26T00:25:57-05:00 | Docs: Typo correction
+a50fd54 | author 2025-06-24T17:03:39-04:00 | commit 2025-06-26T00:25:57-05:00 | Docs: Add change notes for (some) 3.2.0 changes

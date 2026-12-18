@@ -1,0 +1,75 @@
+ef9911f | author 2026-12-17T12:03:40-08:00 | commit 2026-12-17T12:03:40-08:00 | release: 0.17.1
+e7a24ca | author 2026-12-09T14:26:35-08:00 | commit 2026-12-09T14:26:35-08:00 | release: 0.17.0
+8696326 | author 2026-10-31T14:40:01-07:00 | commit 2026-10-31T14:40:01-07:00 | release: 0.16.0
+3ee4c8f | author 2026-10-30T18:34:20-07:00 | commit 2026-10-30T18:34:20-07:00 | release: 0.15.0
+80ecead | author 2026-10-18T15:46:39-07:00 | commit 2026-10-18T15:46:39-07:00 | release: 0.14.3
+8fb782f | author 2026-09-27T16:33:00-07:00 | commit 2026-09-27T16:33:00-07:00 | release: 0.14.2
+b3dfc76 | author 2026-09-17T07:51:23-07:00 | commit 2026-09-17T07:51:23-07:00 | release: 0.14.1
+6e75297 | author 2026-09-17T07:44:46-07:00 | commit 2026-09-17T07:44:46-07:00 | formatting: count ASCII "--" as a dash
+7f10e46 | author 2026-09-14T09:29:06-07:00 | commit 2026-09-14T09:29:06-07:00 | release: ship metadiscourse with documented limits instead of a guarantee
+293719b | author 2026-09-14T08:35:22-07:00 | commit 2026-09-14T08:35:22-07:00 | review round 9: line-structured paragraphs never form a run
+64f7840 | author 2026-09-14T08:12:58-07:00 | commit 2026-09-14T08:12:58-07:00 | review round 8: judge hard-wrapped prose conservatively instead of invariantly
+f1599b9 | author 2026-09-14T07:46:02-07:00 | commit 2026-09-14T07:46:02-07:00 | review round 7: flatten the text instead of repairing fragments, and put six 0.13.0 rules back
+99a3964 | author 2026-09-13T23:29:31-07:00 | commit 2026-09-13T23:29:31-07:00 | review round 6: one clause anchor, whole sentences on wrapped prose, runs that leave with their licence
+0afefb4 | author 2026-09-10T21:08:57-07:00 | commit 2026-09-10T21:08:57-07:00 | review round 5: fix the MULTILINE anchor, and the gate that missed it
+0f47cc9 | author 2026-09-10T20:47:53-07:00 | commit 2026-09-10T20:47:53-07:00 | eval: sweep every document through every ingester
+82d5d1e | author 2026-09-10T19:53:55-07:00 | commit 2026-09-10T19:53:55-07:00 | review round 4: make the structural guard work outside Markdown
+01ed3e5 | author 2026-09-10T19:36:49-07:00 | commit 2026-09-10T19:36:49-07:00 | review round 3: revert the global density floor, fix nine defects
+4b9bf4f | author 2026-09-10T19:17:56-07:00 | commit 2026-09-10T19:17:56-07:00 | release: 0.14.0 metadata, refreshed numbers, and the honest measurement
+ca80307 | author 2026-09-10T19:15:03-07:00 | commit 2026-09-10T19:15:03-07:00 | scoring: floor the density denominator at 100 words
+b5aeb17 | author 2026-09-10T18:35:55-07:00 | commit 2026-09-10T18:35:55-07:00 | review round 2: drop the recap term, stop runs crossing sections
+22bb97e | author 2026-09-10T10:59:18-07:00 | commit 2026-09-10T10:59:18-07:00 | review: fix the corroboration blow-up and eight smaller defects
+2e61dc1 | author 2026-09-10T10:38:06-07:00 | commit 2026-09-10T10:38:06-07:00 | docs: v0.14.0, and skip quoted markers
+241a248 | author 2026-09-10T10:34:26-07:00 | commit 2026-09-10T10:34:26-07:00 | eval: metadiscourse negatives, and the two defects they found
+056cf91 | author 2026-09-10T10:25:36-07:00 | commit 2026-09-10T10:25:36-07:00 | metadiscourse: flag a closing section that restates the body
+893ee3c | author 2026-09-10T10:23:33-07:00 | commit 2026-09-10T10:23:33-07:00 | metadiscourse: score concentration, not just rate
+9b40855 | author 2026-09-10T10:19:17-07:00 | commit 2026-09-10T10:19:17-07:00 | metadiscourse: a dimension for writing about the writing
+594438c | author 2026-09-10T10:14:40-07:00 | commit 2026-09-10T10:18:58-07:00 | insight_signaling: match predicative "load-bearing"
+e9ec7e0 | author 2026-09-02T22:46:41-07:00 | commit 2026-09-02T22:46:41-07:00 | v0.13.0: structure tells, quote awareness, phrase coverage, human-signal cap
+a637184 | author 2026-09-02T22:34:55-07:00 | commit 2026-09-02T22:34:55-07:00 | v0.12.0: thresholds from long-form corpora and a committed 300+-word evaluation set
+01a5ec8 | author 2026-09-02T22:23:49-07:00 | commit 2026-09-02T22:23:49-07:00 | v0.11.0: score breakdown, summary evidence, and a score-aware CI gate
+86bf067 | author 2026-09-02T18:46:37-07:00 | commit 2026-09-02T18:46:37-07:00 | tests: the no-sklearn-at-scan-time check applies to the default install only
+56f0461 | author 2026-09-02T18:45:02-07:00 | commit 2026-09-02T18:45:02-07:00 | CI: make the extras job and the usage-error test pass on the runner
+387ad54 | author 2026-09-02T18:42:12-07:00 | commit 2026-09-02T18:42:12-07:00 | v0.10.0: score correctness from the adversarial review (+ v0.9.2 hotfixes)
+4552482 | author 2026-08-25T13:24:13-07:00 | commit 2026-08-25T13:24:13-07:00 | Update portal URL to slopscore.mountsilabs.com
+8170ae8 | author 2026-08-03T21:54:07-07:00 | commit 2026-08-03T21:54:07-07:00 | v0.9.1: read __version__ from distribution metadata
+ae42cc4 | author 2026-08-03T17:49:06-07:00 | commit 2026-08-03T17:49:06-07:00 | v0.9.0: performative_candor dimension for manufactured sincerity
+a6c113b | author 2026-07-22T21:05:00-07:00 | commit 2026-07-22T21:05:00-07:00 | v0.8.1: flag structural-metaphor tell in insight_signaling
+5988982 | author 2026-07-18T01:04:38-07:00 | commit 2026-07-18T01:04:38-07:00 | v0.8.0: insight_signaling dimension + weasel expansion + --broad
+ef8a3f5 | author 2026-07-18T00:23:32-07:00 | commit 2026-07-18T01:02:18-07:00 | feat: expand weasel_attribution + generalize --broad to all phrase packs
+3049d7c | author 2026-07-17T23:57:39-07:00 | commit 2026-07-18T01:02:18-07:00 | feat: add insight_signaling dimension for pseudo-profundity AI tells
+320912b | author 2026-06-27T10:25:28-07:00 | commit 2026-06-27T10:25:28-07:00 | README: link the hosted web tool
+3cf74ad | author 2026-06-26T23:36:19-07:00 | commit 2026-06-26T23:36:19-07:00 | chore: set copyright holder / author to Mount Si Labs LLC
+56793e2 | author 2026-06-26T22:31:51-07:00 | commit 2026-06-26T22:31:51-07:00 | docs: Mount Si Labs LLC footer attribution + Signs of AI writing link
+4edbed3 | author 2026-06-26T20:54:57-07:00 | commit 2026-06-26T20:54:57-07:00 | v0.7.3: flag the "X, not Y" slogan; surface a visible em-dash metric
+6966820 | author 2026-06-25T22:27:54-07:00 | commit 2026-06-25T22:27:54-07:00 | docs: add GitHub Marketplace badge to the README
+5b9cb07 | author 2026-06-25T22:17:12-07:00 | commit 2026-06-25T22:17:12-07:00 | ci: skip-existing on PyPI publish (moving v0 tag also matches v*)
+6a2bc81 | author 2026-06-25T22:15:06-07:00 | commit 2026-06-25T22:15:06-07:00 | v0.7.2: make the GitHub Action Marketplace-ready
+556afc0 | author 2026-06-25T09:22:33-07:00 | commit 2026-06-25T09:22:33-07:00 | v0.7.1: fix inline suppression in Markdown
+210f4ce | author 2026-06-25T08:14:10-07:00 | commit 2026-06-25T08:14:10-07:00 | docs: expand README with verified, adoption-focused usage examples
+20080e9 | author 2026-06-25T07:46:58-07:00 | commit 2026-06-25T07:46:58-07:00 | ci: deploy docs via official GitHub Pages Actions (fix 404)
+a25498d | author 2026-06-25T00:06:11-07:00 | commit 2026-06-25T00:06:11-07:00 | ci: disable PyPI attestations (Sigstore rekor outages block publishing)
+ce1a7ff | author 2026-06-25T00:02:43-07:00 | commit 2026-06-25T00:02:43-07:00 | v0.7.0: code-fence fix + interpretable [nlp] feature upgrades
+fb5271a | author 2026-06-25T00:00:09-07:00 | commit 2026-06-25T00:00:09-07:00 | v0.7: semantic redundancy via sentence-transformers (validated)
+fcffac5 | author 2026-06-24T23:53:10-07:00 | commit 2026-06-24T23:53:10-07:00 | v0.7: fix code-fence false positive; spaCy NER genericity (validated)
+fca184c | author 2026-06-24T23:42:36-07:00 | commit 2026-06-24T23:42:36-07:00 | v0.7 groundwork: `explain` command (per-dimension reference)
+6947b9d | author 2026-06-24T23:41:04-07:00 | commit 2026-06-24T23:41:04-07:00 | v0.7 groundwork: rhetorical-Q&A structural tells (fairness-validated)
+dd89ef4 | author 2026-06-24T23:27:44-07:00 | commit 2026-06-24T23:27:44-07:00 | v0.6.1: ship eval datasets in the wheel so `fairness`/`eval` work installed
+2cbe0ad | author 2026-06-24T23:21:02-07:00 | commit 2026-06-24T23:21:02-07:00 | v0.6.0: prose-in-code linting, fairness audit, paragraph triage
+7fef2b4 | author 2026-06-24T22:40:21-07:00 | commit 2026-06-24T22:40:21-07:00 | v0.5.0: real slop-labeled benchmark, gated retrain, docs/badges
+b190bc8 | author 2026-06-24T21:57:23-07:00 | commit 2026-06-24T21:57:23-07:00 | v0.4.2: release-readiness fixes (dogfood prose, config/CLI hardening)
+128e1d6 | author 2026-06-24T21:08:05-07:00 | commit 2026-06-24T21:08:05-07:00 | v0.4.1: rename PyPI distribution + CLI to slopscore-lint
+fba6550 | author 2026-06-24T20:54:26-07:00 | commit 2026-06-24T20:54:26-07:00 | v0.4.0: linter maturity & adoption
+d690c5c | author 2026-06-24T20:49:59-07:00 | commit 2026-06-24T20:49:59-07:00 | v0.4 W6: authorship adapter interface (no bundled detector)
+195712b | author 2026-06-24T20:47:02-07:00 | commit 2026-06-24T20:47:02-07:00 | v0.4 W3+W5: findings baseline + opt-in suggestions
+5fcdbb4 | author 2026-06-24T20:41:45-07:00 | commit 2026-06-24T20:41:45-07:00 | v0.4 W1+W4+W2: config, unsupported_claims, suppression
+fe75417 | author 2026-06-24T19:10:40-07:00 | commit 2026-06-24T19:10:40-07:00 | v0.3.1: real-corpus eval (MAGE) + LightGBM experiment
+c2acbcb | author 2026-06-24T18:39:58-07:00 | commit 2026-06-24T18:39:58-07:00 | v0.3: evaluation harness + transparent learned scorer
+c2fdc15 | author 2026-06-24T18:19:20-07:00 | commit 2026-06-24T18:19:20-07:00 | fix(ci): make gate pass without optional [report] extra
+c28638f | author 2026-06-24T18:11:39-07:00 | commit 2026-06-24T18:11:39-07:00 | v0.2.1: productionization — SARIF, HTML, batch, CI
+4dd3b99 | author 2026-06-24T17:48:09-07:00 | commit 2026-06-24T17:48:09-07:00 | chore: ignore parallel coverage artifacts
+d68aeab | author 2026-06-24T15:17:51-07:00 | commit 2026-06-24T15:17:51-07:00 | v0.2 step 7: docs, model card, version bump
+2134e1f | author 2026-06-24T15:13:09-07:00 | commit 2026-06-24T15:13:09-07:00 | v0.2 step 6: personal baseline calibration
+51dfb67 | author 2026-06-24T15:07:24-07:00 | commit 2026-06-24T15:07:24-07:00 | v0.2 steps 4-5: negative signals + conservative scoring
+5a94296 | author 2026-06-24T14:57:34-07:00 | commit 2026-06-24T14:57:34-07:00 | v0.2 steps 1-3: dimensions, phrase packs, syntactic tells
+502273a | author 2026-06-24T14:49:29-07:00 | commit 2026-06-24T14:49:29-07:00 | v0.1: transparent rule-based AI-slop linter

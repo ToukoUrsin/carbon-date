@@ -23,7 +23,15 @@ Three labelled test sets were written by separate agents from the challenge brie
 | A strong AI model reading the same git log (claude-sonnet-4-6) | 15 of 15 | 1 of 43 |
 | Rule of thumb: author and commit dates 7+ days apart | 9 of 15 | 4 of 43 |
 
-Held-out set of 58 real public repositories chosen and labelled by a separate agent from the challenge brief alone (testset3/ in the repository), run once with the method frozen in the commit before. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 38 of 59, with 1 of 61 and 1 of 65 honest histories flagged.
+Held-out set of 58 real public repositories chosen and labelled by a separate agent from the challenge brief alone (testset3/ in the repository), run once with the method frozen in the commit before. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 37 of 59, with 1 of 61 and 1 of 65 honest histories flagged.
+
+| Method (careful backdated portfolios, 60 histories) | Backdated portfolios caught | Honest portfolios flagged |
+|---|---|---|
+| Carbon Date | 30 of 30 | 2 of 30 |
+| A strong AI model reading the same git log (claude-sonnet-4-6) | 4 of 30 | 0 of 30 |
+| Rule of thumb: author and commit dates 7+ days apart | 0 of 30 | 0 of 30 |
+
+Test set 4 (testset4/): 30 real portfolio repositories created in 2024-2026, each with a lock file, and for each a copy re-dated 3-5 years older with ordinary-looking author and commit dates, built by a separate agent with a fixed seed. The lead specified the recipe (lock files kept, both dates moved), so this measures the proof check on the case it is built for, not how common that case is. The 2 honest repositories flagged were checked by hand: their commits really contain package versions published after the commit date (their owners rewrote the history and kept the old dates).
 
 Reproduce the held-out numbers: `cd carbon && python3 eval/run_eval.py ../testset3 eval/final-s3.json` (clones the pinned repositories), then `python3 eval/score.py eval/final-s3.json eval/llm-h3.json` and `python3 eval/make_numbers.py`. Development sets: build their bundles with the scripts in testset*/ first. Every number in the app, this README, the film and the submission text comes from [numbers.json](numbers.json).
 

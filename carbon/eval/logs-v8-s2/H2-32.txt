@@ -1,0 +1,300 @@
+5d58397 | author 2026-12-13T11:23:39-08:00 | commit 2026-12-13T11:24:40-08:00 | proxy: restrict startup protocol more.
+0f8c174 | author 2026-12-12T12:54:30-08:00 | commit 2026-12-12T12:54:30-08:00 | tests: drop misbehave.t for now
+d104a29 | author 2026-12-12T12:13:44-08:00 | commit 2026-12-12T12:13:44-08:00 | proxy: fix crash if mutator has empty run
+c76d47b | author 2026-12-12T11:47:09-08:00 | commit 2026-12-12T11:49:30-08:00 | auth: close on fail, disallow empty user/pass
+849942c | author 2026-12-12T11:26:52-08:00 | commit 2026-12-12T11:28:50-08:00 | proxy: fix flaky GC test
+3ab2008 | author 2026-12-12T11:10:47-08:00 | commit 2026-12-12T11:10:47-08:00 | proxy: Allow backend source IP binding
+932e752 | author 2026-12-12T10:56:17-08:00 | commit 2026-12-12T10:56:27-08:00 | mcmc: upstream updates
+5d31be7 | author 2026-12-08T13:15:06-08:00 | commit 2026-12-08T13:15:06-08:00 | core: dont slab reassign if disabled
+bbd7bb7 | author 2026-12-08T13:11:13-08:00 | commit 2026-12-08T13:11:13-08:00 | proxy: fix dequeueing of writes during validation
+8f2b4c7 | author 2026-12-08T12:06:03-08:00 | commit 2026-12-08T12:06:03-08:00 | proxy: don't exit on config reload failures
+c21e026 | author 2024-12-26T13:45:30+08:00 | commit 2026-12-08T11:21:52-08:00 | tls: enable TLS support in memcached-tool
+737dccb | author 2026-12-07T20:30:01-08:00 | commit 2026-12-07T20:30:01-08:00 | core: fix crc32c hw accel on graviton
+327e587 | author 2026-12-07T20:22:50-08:00 | commit 2026-12-07T20:22:50-08:00 | proxy: ensure blank requests have newlines
+949ebea | author 2025-03-18T19:00:52-04:00 | commit 2026-12-07T20:16:31-08:00 | Release memory in function proxy_init_startfiles
+d7469e5 | author 2026-11-15T19:09:52+01:00 | commit 2026-12-07T20:14:36-08:00 | tests: print start command if T_MEMD_PRINT_CMD set
+37f92b8 | author 2026-03-21T21:55:42+01:00 | commit 2026-12-07T20:14:09-08:00 | Add environment variable TEST_CMD to print the memcached command executed during tests
+d278375 | author 2026-12-07T20:07:39-08:00 | commit 2026-12-07T20:07:39-08:00 | logger.c: fix overflow in uri encoder
+1a476d4 | author 2026-12-07T19:21:19-08:00 | commit 2026-12-07T19:21:19-08:00 | logger: avoid missing thread shutdown signal
+03e8c3d | author 2026-12-07T15:27:28-08:00 | commit 2026-12-07T15:27:28-08:00 | core: reject empty -I
+973048d | author 2026-12-07T12:47:40-08:00 | commit 2026-12-07T12:47:40-08:00 | proxy: use tcp_keepalive setting correctly
+a5548be | author 2026-12-07T12:25:33-08:00 | commit 2026-12-07T12:25:33-08:00 | proxy: avoid connection thread for sub requests
+96e166f | author 2024-10-18T21:24:40+01:00 | commit 2026-12-07T11:02:11-08:00 | util: fix shift overflow in unit-tested scenario
+b605fc8 | author 2026-12-07T10:56:57-08:00 | commit 2026-12-07T10:56:57-08:00 | proxy: fix building without extstore
+2c5e139 | author 2026-12-07T10:36:52-08:00 | commit 2026-12-07T10:36:52-08:00 | core: don't crash on shutdown with no_hashexpand
+e669609 | author 2026-12-07T10:31:25-08:00 | commit 2026-12-07T10:31:25-08:00 | core: only pause slab threads if they exist
+6b38725 | author 2026-12-07T10:25:45-08:00 | commit 2026-12-07T10:25:45-08:00 | proxy: fix stack leak on reload failure
+0cd9a41 | author 2024-11-08T15:38:31+09:00 | commit 2026-12-07T10:11:34-08:00 | udp: Do conn_release_items on UDP error
+8ae714f | author 2026-12-06T15:20:47-08:00 | commit 2026-12-06T15:20:47-08:00 | tests: remove redundant tests from testapp
+0356a9d | author 2026-12-06T14:57:24-08:00 | commit 2026-12-06T14:57:24-08:00 | crawler: tune the reclaim algo slightly
+3505b00 | author 2026-10-16T21:41:16+00:00 | commit 2026-12-06T13:40:56-08:00 | proxy: fix req:token(n) fetch returning the key token
+d9f06f9 | author 2026-08-11T06:01:03+00:00 | commit 2026-12-06T13:36:04-08:00 | stats: validate append_stat format arguments
+3043370 | author 2026-09-16T03:04:04+00:00 | commit 2026-12-06T13:27:01-08:00 | configure: use a Clang-specific optimization pragma
+5b90279 | author 2026-09-16T03:04:04+00:00 | commit 2026-12-06T13:14:18-08:00 | logger: calculate minimal NEED_ALIGN padding
+1eca3e9 | author 2026-08-11T06:32:34+00:00 | commit 2026-12-06T13:09:34-08:00 | util: enable format attributes for GCC and Clang
+0790251 | author 2026-08-03T21:46:53+02:00 | commit 2026-12-06T13:02:33-08:00 | proxy: fix off-by-one in null-termination in mcplib_pool
+4b8d9e2 | author 2026-12-06T10:58:57-08:00 | commit 2026-12-06T10:58:57-08:00 | proto: valgrind fixes
+556ac1c | author 2026-12-06T10:38:13-08:00 | commit 2026-12-06T10:38:13-08:00 | tests: make VALGRIND_TEST=1 work + fix hangs
+05fad5d | author 2026-12-06T10:37:07-08:00 | commit 2026-12-06T10:37:07-08:00 | watcher: stay open on half closed connections
+4e9383f | author 2026-12-04T23:07:26-08:00 | commit 2026-12-04T23:16:33-08:00 | build: fix autogen.sh deprecation warnings
+ac23d5b | author 2026-12-04T22:48:25-08:00 | commit 2026-12-04T22:48:25-08:00 | all: 2038 fixes
+6897645 | author 2026-12-03T22:44:25-08:00 | commit 2026-12-03T22:44:25-08:00 | tests: add `make test_2038`
+00b9fe4 | author 2026-12-03T12:45:28-08:00 | commit 2026-12-03T12:45:28-08:00 | proto: segfault on failed set with logs enabled
+ea9b63e | author 2026-12-02T23:10:29-08:00 | commit 2026-12-02T23:10:29-08:00 | scripts: minor fixes to start-memcached
+9169bca | author 2026-11-28T14:43:15-08:00 | commit 2026-11-28T14:43:15-08:00 | proto: incr on all-space value leaks old mem
+1928458 | author 2026-11-28T13:40:58-08:00 | commit 2026-11-28T13:40:58-08:00 | proto: close conn on invalid set lengths
+79ae247 | author 2026-11-25T17:32:16-08:00 | commit 2026-11-25T17:32:16-08:00 | crawler: fix accidental multiple crawler threads
+63a7f58 | author 2026-11-25T15:31:41-08:00 | commit 2026-11-25T15:31:41-08:00 | tls: restrict session resumption contexts
+4ec3652 | author 2026-11-25T14:41:52-08:00 | commit 2026-11-25T14:41:52-08:00 | proto: fix cases where binkeys are unescaped
+1f2fb74 | author 2026-11-25T14:12:48-08:00 | commit 2026-11-25T14:12:48-08:00 | core: restrict protocols more when auth is in use
+bc08ae1 | author 2026-11-23T21:40:28-08:00 | commit 2026-11-23T21:40:28-08:00 | Update issue template.
+f1a863a | author 2026-11-23T20:17:53-08:00 | commit 2026-11-23T20:17:53-08:00 | Clean CONTRIBUTING.md
+ebd77b2 | author 2026-11-02T19:12:09-08:00 | commit 2026-11-02T19:12:09-08:00 | mutator: add encoder to combiner
+f10e2dd | author 2026-10-20T16:02:27-07:00 | commit 2026-10-20T16:02:27-07:00 | proxy: fix mutator request vlen accounting
+30d9a95 | author 2026-10-01T22:13:18-07:00 | commit 2026-10-02T10:11:09-07:00 | proxy: mutator combine step
+4d63000 | author 2026-09-20T15:53:34-07:00 | commit 2026-09-20T15:53:34-07:00 | proxy: `rctx:tls_peer_ext(nid)`
+582472d | author 2026-09-17T20:35:56-07:00 | commit 2026-09-17T20:35:56-07:00 | tls: use noref method for peer cert
+853112d | author 2026-07-20T20:52:57-07:00 | commit 2026-07-20T20:52:57-07:00 | slabs: minor cleanup
+2d51e36 | author 2026-07-09T18:40:40-07:00 | commit 2026-07-09T21:11:54-07:00 | tests: getset.t portability issue
+3c89930 | author 2026-07-09T16:52:55-07:00 | commit 2026-07-09T19:48:05-07:00 | proxy: extra warning for user config error
+7d8ef8f | author 2026-07-09T16:24:25-07:00 | commit 2026-07-09T16:24:25-07:00 | proto: convert more strto calls
+7c5f1bb | author 2026-07-09T13:28:00-07:00 | commit 2026-07-09T13:41:11-07:00 | proto: meta preparse F flag fix
+b700e70 | author 2026-07-09T12:59:20-07:00 | commit 2026-07-09T13:38:20-07:00 | proxy: fix `res:line()` returning wrong response
+14189cf | author 2026-07-09T11:22:43-07:00 | commit 2026-07-09T11:22:43-07:00 | proxy: fix overread of spaces for large gets
+17684bf | author 2026-07-09T11:08:45-07:00 | commit 2026-07-09T11:08:45-07:00 | ascii: safely convert flag args to numerics
+cc36a72 | author 2026-07-09T11:08:29-07:00 | commit 2026-07-09T11:08:29-07:00 | upstream mcmc updates
+152ddb6 | author 2026-07-09T10:07:05-07:00 | commit 2026-07-09T10:07:05-07:00 | ascii: fix unlocked refcount-- on error path
+3a66ebe | author 2026-07-08T15:55:52-07:00 | commit 2026-07-08T15:55:52-07:00 | logger: fix null watcher more.
+3099be2 | author 2026-07-08T15:15:26-07:00 | commit 2026-07-08T15:15:26-07:00 | proxy: key filter null byte written to wrong place
+a372e0d | author 2026-07-08T15:14:33-07:00 | commit 2026-07-08T15:14:33-07:00 | slabs: clarify grow page list realloc failure case
+96327ff | author 2026-07-08T11:35:29-07:00 | commit 2026-07-08T11:35:29-07:00 | proxy: fix detail len clamp in request logging
+42fb381 | author 2026-07-08T11:33:32-07:00 | commit 2026-07-08T11:33:32-07:00 | proxy: enforce minimum rate limit
+93b5e10 | author 2026-07-08T11:32:00-07:00 | commit 2026-07-08T11:32:00-07:00 | ascii: fix refcount leak on `ms` parse error
+5f2b61a | author 2026-07-08T11:22:28-07:00 | commit 2026-07-08T11:22:28-07:00 | proxy: reserve enough space for proxy BE_EVENT
+8b852b6 | author 2026-07-08T11:16:58-07:00 | commit 2026-07-08T11:16:58-07:00 | network: fix segfault on OOM during net read
+665d8cb | author 2026-07-08T11:04:36-07:00 | commit 2026-07-08T11:04:36-07:00 | proxy: fix missing default handler in resnull
+76dc58c | author 2026-07-08T11:01:39-07:00 | commit 2026-07-08T11:01:39-07:00 | stats: cap stats prefix count at 2^16
+7aa08ac | author 2026-07-08T10:48:08-07:00 | commit 2026-07-08T10:48:08-07:00 | binprot: GETK against extore can hang worker
+46ba417 | author 2026-07-08T10:11:21-07:00 | commit 2026-07-08T10:11:21-07:00 | proxy: fix memory leak after failed request render
+212c382 | author 2026-07-08T09:58:20-07:00 | commit 2026-07-08T09:58:20-07:00 | proxy: fix underflow in key hash filters
+3bc58f6 | author 2026-07-08T09:37:06-07:00 | commit 2026-07-08T09:37:06-07:00 | logger: closed worker fix again
+6ab74b5 | author 2026-07-08T09:30:38-07:00 | commit 2026-07-08T09:30:38-07:00 | ascii: fix crash with invalid automove windows
+98df965 | author 2026-07-07T21:35:48-07:00 | commit 2026-07-07T21:35:48-07:00 | proxy: fix footgun when excessive backend labels
+08474d8 | author 2026-07-07T21:31:21-07:00 | commit 2026-07-07T21:31:21-07:00 | slabs: fix off by one in slab picker loop
+e8364b5 | author 2026-07-07T21:22:21-07:00 | commit 2026-07-07T21:22:21-07:00 | ascii: fix potential overrun when given all spaces
+2c2e85b | author 2026-07-07T21:06:41-07:00 | commit 2026-07-07T21:06:41-07:00 | proxy: fix mutator crash in flagcopyall
+0d77dc6 | author 2026-07-07T21:00:06-07:00 | commit 2026-07-07T21:00:06-07:00 | restart: avoid runaway read with corrupt file
+9dcfdef | author 2026-07-07T20:56:25-07:00 | commit 2026-07-07T20:56:25-07:00 | proxy: fix ring hash default mode
+8a34f07 | author 2026-07-07T20:55:10-07:00 | commit 2026-07-07T20:55:10-07:00 | tls: uninitialized string can be used in error
+1b7d78d | author 2026-07-07T20:51:47-07:00 | commit 2026-07-07T20:51:47-07:00 | proxy: fix off by one in request_append
+e779381 | author 2026-07-07T20:45:26-07:00 | commit 2026-07-07T20:45:26-07:00 | logger: fix use-after-free of closed watcher
+e44dd0b | author 2026-07-06T20:30:10-07:00 | commit 2026-07-06T20:38:28-07:00 | proxy: backends with large values cause overflows
+af05c93 | author 2026-07-06T20:12:27-07:00 | commit 2026-07-06T20:12:27-07:00 | ascii: crash with auth enabled and empty newlines
+ea35f44 | author 2026-07-06T18:43:17-07:00 | commit 2026-07-06T18:43:17-07:00 | crawler: fix potential unlock of unlocked mutex
+7eeac6e | author 2026-07-06T18:28:57-07:00 | commit 2026-07-06T18:28:57-07:00 | crawler: fix buffer overflow on idle client
+aa35238 | author 2026-07-06T17:22:27-07:00 | commit 2026-07-06T17:22:27-07:00 | binprot: allow disabling stats detail
+e3b7d33 | author 2026-07-02T17:11:33-07:00 | commit 2026-07-02T17:11:33-07:00 | binprot: avoid item refcount overflows
+f83e319 | author 2026-07-02T17:01:33-07:00 | commit 2026-07-02T17:01:33-07:00 | proxy: test coverage for bad backends
+cb2aacc | author 2026-07-02T17:01:15-07:00 | commit 2026-07-02T17:01:15-07:00 | mcmc: upstream bump for security issue
+170d787 | author 2026-07-01T01:24:42+08:00 | commit 2026-07-02T16:17:01-07:00 | tests: cap polling backoff in slabs-mover wait helpers
+822fa94 | author 2026-07-01T00:42:43+08:00 | commit 2026-07-02T16:12:30-07:00 | seccomp: allow ppoll in worker sandbox
+6266733 | author 2026-06-30T12:20:53+10:00 | commit 2026-07-02T16:09:33-07:00 | core: avoid slab reassignment while holding locks
+e311571 | author 2026-05-24T23:33:23+03:00 | commit 2026-07-02T14:49:17-07:00 | lru_crawler: add missing OK\r\n prefix to dumps
+1f1d030 | author 2026-05-21T16:23:40+02:00 | commit 2026-07-02T14:20:22-07:00 | Avoid unaligned accesses on NEED_ALIGN builds
+3791d9e | author 2026-07-02T14:11:41-07:00 | commit 2026-07-02T14:14:17-07:00 | core: enforce ascii auth more when enabled
+f1674f0 | author 2026-03-21T21:09:35+01:00 | commit 2026-05-18T14:43:09-07:00 | vendor: Instructively warn if vendor blob missing
+5436292 | author 2026-04-10T14:44:05+02:00 | commit 2026-05-18T14:38:27-07:00 | proxy: fix write length in extstore miss
+d13f282 | author 2026-03-21T15:20:25-07:00 | commit 2026-05-18T14:27:30-07:00 | Fix timing side-channel in SASL password database authentication
+229cf41 | author 2026-05-12T15:40:46-07:00 | commit 2026-05-12T15:40:46-07:00 | proto: fix signed overflow in bodylen for binprot
+5e26fb6 | author 2026-05-01T18:54:53-07:00 | commit 2026-05-04T12:31:13-07:00 | proxy: fix underflow with 0 length values
+57934a1 | author 2026-05-01T14:23:34-07:00 | commit 2026-05-04T12:31:13-07:00 | auth: fix data race during reload
+9981d74 | author 2026-05-01T14:15:19-07:00 | commit 2026-05-04T12:31:13-07:00 | auth: fix crash when given huge token
+32ea7d8 | author 2026-05-01T13:48:44-07:00 | commit 2026-05-04T12:31:13-07:00 | proto: fix crash in binary protocol
+0240dde | author 2026-05-01T13:43:42-07:00 | commit 2026-05-04T12:31:13-07:00 | core: fix crashes from `slabs reassign`
+3b39bd5 | author 2026-05-01T11:17:45-07:00 | commit 2026-05-04T12:31:13-07:00 | proxy: check result of buffer parse in match_res
+876d25a | author 2026-04-30T16:19:58-07:00 | commit 2026-05-04T12:31:13-07:00 | proxy: fix memory underread when nulling requests
+7278bde | author 2026-05-04T04:42:18-04:00 | commit 2026-05-04T04:42:18-04:00 | update data block protocol description to no longer reference obsolete S flag
+3824603 | author 2026-03-06T12:18:36-08:00 | commit 2026-03-06T12:18:36-08:00 | tests: make slabs-reassign2 test more resilient
+2c04bc8 | author 2026-03-06T11:42:55-08:00 | commit 2026-03-06T11:42:55-08:00 | proxy: reduce flakiness in t/proxyunits.t
+11b5f9b | author 2026-03-05T15:19:07-08:00 | commit 2026-03-05T15:19:07-08:00 | proxy: fix off by one in temp string with 250b key
+53db2ba | author 2026-03-05T23:54:18+01:00 | commit 2026-03-05T15:11:16-08:00 | proxy: DEBUG code update for iop_read
+221c521 | author 2026-03-05T14:41:15-08:00 | commit 2026-03-05T14:41:15-08:00 | slabs: fix han gand crash.
+0b09db7 | author 2026-01-13T00:22:08+01:00 | commit 2026-03-04T14:11:18-08:00 | Fix failing proxy*.t tests on some systems like OL8
+22aae98 | author 2026-01-14T18:00:42+01:00 | commit 2026-03-04T14:09:16-08:00 | devtools/clean-whitespace ignore list update
+127dffb | author 2026-01-12T18:34:58+01:00 | commit 2026-03-04T14:01:21-08:00 | Account for absent 'ssl_proto_errors' in stats during SSL tests
+d28a817 | author 2026-01-12T18:05:48+01:00 | commit 2026-03-04T13:33:50-08:00 | Fix test compatibility on IPv6-only systems.
+cd60d6d | author 2026-01-12T18:40:56+01:00 | commit 2026-03-04T13:31:13-08:00 | Use SSLv23 method when TLSv1.3 is unsupported (e.g., macOS)
+2037c5f | author 2026-03-03T17:38:21-08:00 | commit 2026-03-03T17:38:21-08:00 | extstore: more compaction write patience
+5f366cc | author 2026-03-03T16:35:41-08:00 | commit 2026-03-03T16:35:41-08:00 | parser: fix `lru` command regression
+2048983 | author 2026-03-03T16:25:55-08:00 | commit 2026-03-03T16:25:55-08:00 | Fix: avoid null print for slab busy reason
+a5f0fda | author 2026-03-03T15:58:57-08:00 | commit 2026-03-03T16:05:04-08:00 | extstore: testing around rescued compaction items
+04a8bef | author 2026-02-27T04:22:01-08:00 | commit 2026-03-03T16:02:19-08:00 | extstore: fix compaction checks wrong refcount
+d4fd459 | author 2026-03-02T19:07:21-08:00 | commit 2026-03-02T19:07:21-08:00 | proto: armor against empty commands
+591fba9 | author 2026-03-02T18:39:31-08:00 | commit 2026-03-02T18:39:31-08:00 | mcmc: upstream update
+4b9e619 | author 2025-09-29T12:42:15+02:00 | commit 2025-12-16T15:59:35-08:00 | Reload TLS certificates on SIGHUP
+cd5510f | author 2025-12-16T15:29:12-08:00 | commit 2025-12-16T15:29:12-08:00 | tests: fix race condition in slab mover test
+1bcbfc0 | author 2025-10-09T14:56:03-07:00 | commit 2025-10-09T14:56:03-07:00 | extstore: fix internal item flag loss on flush
+112797f | author 2025-10-02T12:51:16-07:00 | commit 2025-10-02T12:51:16-07:00 | core: fix worker_logbuf_size start option
+31176ee | author 2025-09-04T13:07:33-07:00 | commit 2025-09-04T13:07:33-07:00 | proxy: remove buffer memory limit lock
+5a46455 | author 2025-08-22T14:14:02-07:00 | commit 2025-08-22T14:14:02-07:00 | proxy: update be logging options on reload
+8c02ee8 | author 2025-08-21T15:34:56-07:00 | commit 2025-08-21T15:38:46-07:00 | slabs: fix busy sleep backoff, add counter
+d9e560c | author 2025-08-05T17:36:08-07:00 | commit 2025-08-05T17:39:06-07:00 | tests: tweak t/getset.t
+ea214bb | author 2025-08-05T16:55:11-07:00 | commit 2025-08-05T16:55:11-07:00 | proxy: rename debug line commands
+3e4845d | author 2025-04-21T10:47:51-04:00 | commit 2025-08-05T16:33:34-07:00 | Adds info for listeners to help string
+69da564 | author 2025-04-09T22:49:55-07:00 | commit 2025-08-05T16:32:19-07:00 | Removing proxy_req_await from protocol.txt
+e07ae69 | author 2025-08-05T16:21:42-07:00 | commit 2025-08-05T16:22:26-07:00 | core: refactor verbose logging in `item_get`
+77e3e2f | author 2025-04-10T18:35:23+05:30 | commit 2025-08-05T16:00:41-07:00 | Fix format specifier for nums_napi_id
+5bd97c6 | author 2025-08-05T15:16:33-07:00 | commit 2025-08-05T15:16:33-07:00 | tests: explicitly test ascii early close
+8a9ab3e | author 2025-08-05T12:06:17-07:00 | commit 2025-08-05T12:06:17-07:00 | extstore: fix start arg issue with page size
+0274435 | author 2025-08-04T16:17:16-07:00 | commit 2025-08-04T16:17:16-07:00 | proxy: add some inspection commands for req/res
+bbf6fd0 | author 2025-07-30T15:05:40-07:00 | commit 2025-08-01T15:43:18-07:00 | proxy: add tracebacks to lua errors in some cases
+836d736 | author 2025-07-29T12:45:14-07:00 | commit 2025-07-29T12:53:47-07:00 | meta: mg conditional value fetch
+778cfd6 | author 2025-02-18T18:28:00-08:00 | commit 2025-07-28T19:04:56-07:00 | proxy: deduplicate protocol processing code
+62b3447 | author 2025-07-28T18:02:35-07:00 | commit 2025-07-28T18:02:35-07:00 | tests: improve extstore-tiered2 reliability
+dcdae52 | author 2025-07-24T22:04:21-07:00 | commit 2025-07-28T17:07:52-07:00 | proxy: very limited flagcopyall function
+da93938 | author 2025-07-24T17:32:08-07:00 | commit 2025-07-24T17:32:08-07:00 | proxy: flagcopy removes flag if source is nil
+37c9467 | author 2025-07-23T12:48:53-07:00 | commit 2025-07-23T12:48:53-07:00 | Fix typecast on setting stop_time during restart
+b37f6e5 | author 2025-07-18T14:08:30-07:00 | commit 2025-07-18T14:08:30-07:00 | tests: make slabs-mover test more resilient
+bb01954 | author 2025-07-18T13:39:34-07:00 | commit 2025-07-18T13:39:34-07:00 | tests: fix low TTL test on slow systems
+cff9e68 | author 2025-07-15T16:54:07-07:00 | commit 2025-07-15T16:54:07-07:00 | mcmc: upstream updates
+a9fdca2 | author 2025-07-11T14:12:11-07:00 | commit 2025-07-11T14:12:11-07:00 | proxy: add test for corruption fault
+5267f14 | author 2025-07-11T13:39:48-07:00 | commit 2025-07-11T13:39:48-07:00 | proxy: fix memory corruption from bad set uploads
+28f4abf | author 2025-07-10T12:21:23-07:00 | commit 2025-07-11T13:36:19-07:00 | core: fix pipelined set failures on pending reads
+a5b3ce9 | author 2025-07-03T11:16:40-07:00 | commit 2025-07-03T11:16:40-07:00 | mcmc: upstream updates
+750a7d1 | author 2025-06-25T15:59:33-07:00 | commit 2025-06-25T15:59:33-07:00 | proxy: more inspector tests
+4c5b1e9 | author 2025-05-22T18:32:51-07:00 | commit 2025-05-22T18:32:51-07:00 | proxy: fix subrctx issues during error handling
+c25ddfe | author 2025-05-19T15:42:59-07:00 | commit 2025-05-19T15:42:59-07:00 | proxy: repair proxy_req_active counter
+f47aa28 | author 2025-05-16T17:38:40-07:00 | commit 2025-05-16T17:38:40-07:00 | tls: minor fix when tls disabled
+53163d9 | author 2025-05-16T17:26:08-07:00 | commit 2025-05-16T17:26:08-07:00 | proxy: improvements for proxy_req_active
+96e05b7 | author 2025-05-16T11:47:57-07:00 | commit 2025-05-16T14:02:40-07:00 | tls: fix potential hang when pipelining sets
+94026ef | author 2025-04-01T20:15:47-07:00 | commit 2025-04-01T20:15:47-07:00 | proxy: fix idiot bug
+3047889 | author 2025-04-01T16:18:10-07:00 | commit 2025-04-01T16:18:10-07:00 | proxy: missing OR for error flag
+e895b82 | author 2025-03-31T16:01:29-07:00 | commit 2025-03-31T16:01:29-07:00 | proxy: fix double logging with subrctx's
+a2e47b5 | author 2025-03-28T18:14:21-07:00 | commit 2025-03-28T18:14:21-07:00 | tests: attempt to make extstore tests less flaky
+9f9d286 | author 2025-03-27T14:59:02-07:00 | commit 2025-03-27T14:59:02-07:00 | crawler: fix issue with strict alignment (ARM)
+1a0a0b2 | author 2025-03-24T17:00:10-07:00 | commit 2025-03-27T13:34:31-07:00 | proxy: fix `time_*_millis` overflow on 32bit sys
+c464311 | author 2025-03-24T12:56:42-07:00 | commit 2025-03-25T13:12:06-07:00 | crawler: speedup and extstore info
+efac473 | author 2025-03-19T19:41:09-07:00 | commit 2025-03-19T19:41:09-07:00 | mcmc: upstream updates
+db6cc06 | author 2025-03-19T14:49:00-07:00 | commit 2025-03-19T14:49:00-07:00 | docs: clean up README more
+7c8b7f2 | author 2025-03-19T14:44:46-07:00 | commit 2025-03-19T14:44:46-07:00 | proxy: extra test for subrctx code
+7ae9de6 | author 2025-03-19T10:09:16-07:00 | commit 2025-03-19T10:09:16-07:00 | proxy: wait for all possible responses on errors
+2ae1b4e | author 2025-03-18T19:06:08-04:00 | commit 2025-03-18T19:18:41-07:00 | Release memory in function restart_get_kv
+f9fc4e4 | author 2025-03-18T18:31:47-04:00 | commit 2025-03-18T19:10:41-07:00 | Release memory in function _evict_page
+a3f9fed | author 2025-03-07T11:48:50-06:00 | commit 2025-03-18T19:05:48-07:00 | assoc.c: fix leak in assoc_get_iterator
+91de5e8 | author 2025-02-26T12:34:29-05:00 | commit 2025-03-18T18:58:41-07:00 | Free `subopts_orig` in function main
+e505574 | author 2025-02-26T12:15:58-05:00 | commit 2025-03-18T18:52:50-07:00 | Free `temp_portnumber_filename` before exits
+6fb5ef7 | author 2025-03-18T17:27:32-07:00 | commit 2025-03-18T17:27:32-07:00 | proxy: flag error res objects properly
+d0341eb | author 2025-03-18T15:19:52-07:00 | commit 2025-03-18T15:19:52-07:00 | proxy: fix wait_cond with subrctx errors
+1396d75 | author 2025-03-17T17:58:43-07:00 | commit 2025-03-17T17:58:43-07:00 | docs: move build instructions to README.md
+8280485 | author 2025-03-17T17:48:11-07:00 | commit 2025-03-17T17:48:11-07:00 | proxy: rctx:best_result fix for missed responses
+dfe439d | author 2025-03-03T16:43:42-08:00 | commit 2025-03-03T16:43:42-08:00 | proxy: add tests for best/worst result API
+ffe8d03 | author 2025-03-03T12:33:31-08:00 | commit 2025-03-03T12:33:31-08:00 | extstore: multiple tunings for small values
+d918990 | author 2025-02-26T15:21:23-08:00 | commit 2025-02-26T15:21:23-08:00 | slabs: wait before adjusting memory watermark
+0e6ba4d | author 2025-02-20T12:44:19-08:00 | commit 2025-02-20T12:44:19-08:00 | proto: -X disables `stats detail` as well
+3d8bda4 | author 2025-02-18T16:44:18-08:00 | commit 2025-02-18T16:44:18-08:00 | mcmc: upstream updates
+bb964f4 | author 2025-02-10T13:15:52-08:00 | commit 2025-02-10T13:15:52-08:00 | proxy: build mcmc directly
+1b981b0 | author 2025-02-04T16:10:49-08:00 | commit 2025-02-04T16:10:49-08:00 | proxy: antiflap tests are flappy. sigh.
+d315f07 | author 2025-02-04T14:43:19-08:00 | commit 2025-02-04T14:43:19-08:00 | proxy: fix mcp.internal memory corruption
+e433644 | author 2025-02-01T17:56:34-08:00 | commit 2025-02-01T17:56:34-08:00 | vendor: bump vendor sha
+5d17f8f | author 2025-01-15T13:33:04+00:00 | commit 2025-02-01T17:33:08-08:00 | docs: update -I in manpage
+0c5733b | author 2025-01-29T21:36:31-08:00 | commit 2025-01-29T21:36:31-08:00 | core: link to proxy docs from help
+d5bff03 | author 2025-01-29T21:05:08-08:00 | commit 2025-01-29T21:05:08-08:00 | core: improve msg when starting as root without -u
+650a42b | author 2025-01-29T20:49:21-08:00 | commit 2025-01-29T20:49:21-08:00 | proxy: null mutator, best_result, log fix
+fc354ee | author 2025-01-27T13:49:29-08:00 | commit 2025-01-27T13:49:29-08:00 | core: tweak batch IO submission
+4a04d84 | author 2025-01-21T16:09:33-08:00 | commit 2025-01-21T16:09:33-08:00 | core: allow batch submission to IO subsystem
+c0f01ef | author 2025-01-21T15:43:19-08:00 | commit 2025-01-21T15:43:19-08:00 | proto: allow bare 'get' cmd to autobatch
+3365189 | author 2025-01-15T18:46:20-08:00 | commit 2025-01-21T14:08:02-08:00 | proxy: per-backend automatic logging
+5fe01d0 | author 2025-01-17T20:04:25-08:00 | commit 2025-01-17T20:04:25-08:00 | proxy: speed up coro recycling
+33cf4cc | author 2024-12-26T21:54:13-08:00 | commit 2025-01-15T11:17:56-08:00 | proxy: internal backend for V2 API
+83425f3 | author 2025-01-14T12:03:10-08:00 | commit 2025-01-14T12:03:10-08:00 | proxy: speed up per-worker backend IO
+ec1fb56 | author 2024-12-29T18:36:08-08:00 | commit 2025-01-13T11:10:16-08:00 | core: IO subsystem refactoring
+7d6bc7b | author 2024-12-22T16:57:30-08:00 | commit 2024-12-22T17:02:23-08:00 | core: more dtrace fixes
+dc68c54 | author 2024-12-22T15:40:51-08:00 | commit 2024-12-22T15:40:51-08:00 | core: fix compilation when extstore disabled
+550b0fa | author 2024-12-22T15:33:32-08:00 | commit 2024-12-22T15:33:32-08:00 | core: dtrace fixes.
+f392de2 | author 2024-12-22T15:24:49-08:00 | commit 2024-12-22T15:24:49-08:00 | core: restore automove == 2 mode
+c360ce8 | author 2024-12-20T11:37:26-08:00 | commit 2024-12-20T11:37:26-08:00 | extstore: refresh automove on ext_item_size change
+a2dac19 | author 2024-12-17T14:36:23-08:00 | commit 2024-12-17T15:57:11-08:00 | proxy: fix issue with waiting on subreqs
+4c56c8d | author 2024-11-14T15:58:26-08:00 | commit 2024-12-04T22:46:36-08:00 | core: slabs automover improvements
+5b84e42 | author 2024-12-02T17:04:56-08:00 | commit 2024-12-02T17:04:56-08:00 | proxy: fix mutator reserr err messages
+a19c07b | author 2024-12-02T16:39:26-08:00 | commit 2024-12-02T16:39:26-08:00 | proxy: set result object status from mutator
+b4a061c | author 2024-11-25T10:21:16-08:00 | commit 2024-11-25T10:21:16-08:00 | Changing the proxy GC default ratio from 1.9 to 2.0
+08b0057 | author 2024-11-14T10:04:12-08:00 | commit 2024-11-14T10:04:12-08:00 | proxy: fix compilation issue on beta RHEL/GCC
+d164eb1 | author 2024-11-11T14:58:27-08:00 | commit 2024-11-11T15:09:51-08:00 | proxy: simplify lua GC logic
+998e18c | author 2024-11-08T15:04:31-08:00 | commit 2024-11-08T15:04:31-08:00 | proxy: add mcp.luagc_ratio(float)
+65b570b | author 2024-10-31T14:54:42-07:00 | commit 2024-10-31T14:54:42-07:00 | proxy: update mutator header warning
+b2e4515 | author 2024-10-31T14:50:26-07:00 | commit 2024-10-31T14:50:26-07:00 | proxy: fix mutator reserr step
+49850fb | author 2024-10-31T14:03:28-07:00 | commit 2024-10-31T14:03:28-07:00 | proxy: mutator code cleanups
+d44c8f0 | author 2024-10-31T13:34:50-07:00 | commit 2024-10-31T13:34:50-07:00 | proxy: improve various mutator copy steps
+bdc8c68 | author 2024-10-30T14:46:19-07:00 | commit 2024-10-30T14:46:19-07:00 | proxy: update TODO/FIXME notes inside mutator
+8cfaf31 | author 2024-10-30T13:38:19-07:00 | commit 2024-10-30T13:38:19-07:00 | proxy: don't allow mutating mutated objects
+e887658 | author 2024-10-30T13:31:44-07:00 | commit 2024-10-30T13:31:44-07:00 | proxy: fix for result value buffers
+e368cd2 | author 2024-10-30T12:00:45-07:00 | commit 2024-10-30T12:00:45-07:00 | proxy: improve mutator constructor consistency
+1c8f59f | author 2024-10-30T11:44:43-07:00 | commit 2024-10-30T11:44:43-07:00 | proxy: make mutator user args start at 1 not 2
+b038067 | author 2024-10-30T11:24:20-07:00 | commit 2024-10-30T11:24:20-07:00 | proxy: internally track rctx:*_new objects
+5c225c2 | author 2024-10-29T16:07:02-07:00 | commit 2024-10-29T16:07:02-07:00 | proxy: fix mutator with dynamic arguments
+937d130 | author 2024-10-28T18:21:48-07:00 | commit 2024-10-28T18:21:48-07:00 | proxy: assert -> errors in mutator
+5d4b309 | author 2024-10-28T18:00:12-07:00 | commit 2024-10-28T18:00:12-07:00 | proxy: handle mutator errors in totalling phase
+a0f288b | author 2024-10-27T21:12:30-07:00 | commit 2024-10-27T21:12:30-07:00 | proxy: fixes to request object
+76f40c6 | author 2024-10-24T12:27:43-07:00 | commit 2024-10-24T12:51:18-07:00 | proxy: embed routelib
+85bbc93 | author 2024-10-24T12:43:04-07:00 | commit 2024-10-24T12:43:04-07:00 | vendor: bump sha
+8203c93 | author 2024-10-20T14:52:54-07:00 | commit 2024-10-20T14:58:41-07:00 | core: fix ascii auth bug with missing newlines
+30f302f | author 2024-10-13T13:22:30-07:00 | commit 2024-10-13T13:22:30-07:00 | proxy: tune slot cache freeing algorithm
+bc7ef4a | author 2024-10-07T21:03:28-07:00 | commit 2024-10-09T23:05:13-07:00 | proxy: add mcp.internal() tests on watch deletions
+7c47610 | author 2024-10-09T17:11:14-07:00 | commit 2024-10-09T17:11:14-07:00 | proxy: add missing delete logs to mcp.internal
+1da0e29 | author 2024-10-09T15:00:34-07:00 | commit 2024-10-09T17:01:23-07:00 | proxy: more inspector unit tests
+0ccaf43 | author 2024-10-04T15:01:00-07:00 | commit 2024-10-09T17:01:23-07:00 | proxy: add inspector tests for res with values
+04e123a | author 2024-10-09T17:01:04-07:00 | commit 2024-10-09T17:01:04-07:00 | mcmc: upstream updates
+c71868a | author 2024-10-04T15:30:05-07:00 | commit 2024-10-04T15:30:05-07:00 | proxy: fix crash in router code
+3c03f2f | author 2024-10-02T19:24:33-07:00 | commit 2024-10-02T19:24:33-07:00 | core: fix quoted start arguments
+af53ab8 | author 2024-09-25T15:27:05-07:00 | commit 2024-09-25T16:45:25-07:00 | core: fix some potential crash with libevent code
+18b189b | author 2024-09-23T17:19:23-07:00 | commit 2024-09-24T23:26:10-07:00 | proxy: fix potential crash under high write load
+7a4fb19 | author 2024-09-23T15:09:58-07:00 | commit 2024-09-23T15:09:58-07:00 | proxy: internal debug functions
+5609673 | author 2024-09-06T14:33:32-07:00 | commit 2024-09-06T14:33:32-07:00 | tls: fix logging crash
+b8b872a | author 2024-09-04T21:47:55-07:00 | commit 2024-09-04T21:47:55-07:00 | proxy: fix proxy_req_active accounting
+707594d | author 2024-08-23T14:17:14-07:00 | commit 2024-09-04T16:48:15-07:00 | proxy: remove V1 API
+2395a2d | author 2024-08-27T16:40:12-07:00 | commit 2024-08-27T16:40:12-07:00 | core: fix usleep not working on NetBSD
+852f648 | author 2024-08-27T15:54:03-07:00 | commit 2024-08-27T15:54:03-07:00 | tls: fix compile error when tls not built in
+9c81709 | author 2024-08-24T18:11:47-07:00 | commit 2024-08-24T18:11:47-07:00 | tls: fix another conn flag leading to crash
+461d873 | author 2024-08-23T17:39:12-07:00 | commit 2024-08-23T17:39:12-07:00 | tls: crash fix: clear c->ssl on new
+dbe1819 | author 2024-08-11T11:44:31-07:00 | commit 2024-08-23T10:28:51-07:00 | proxy: [EXPERIMENTAL] mutator framework
+de26646 | author 2024-08-20T15:03:05-07:00 | commit 2024-08-20T15:03:05-07:00 | proxy: test changes
+cf21aae | author 2024-08-20T12:37:04-07:00 | commit 2024-08-20T12:37:04-07:00 | proxy: improve test
+e078242 | author 2024-05-31T20:21:55-07:00 | commit 2024-08-19T17:42:08-07:00 | proxy: str = rctx:tls_peer_cn()
+41db678 | author 2024-08-19T16:26:28-07:00 | commit 2024-08-19T16:26:28-07:00 | proxy: fix inspector with mcp.internal() responses
+b2fb23d | author 2024-08-09T14:10:15-07:00 | commit 2024-08-09T14:10:15-07:00 | mcmc: upstream update
+3ef3b76 | author 2024-08-06T19:07:10-07:00 | commit 2024-08-09T14:01:18-07:00 | proxy: req/res inspector objects
+c237556 | author 2024-08-06T19:06:07-07:00 | commit 2024-08-09T14:01:18-07:00 | mcmc: upstream update
+e6970b9 | author 2024-07-25T14:58:16-07:00 | commit 2024-08-09T14:01:18-07:00 | proxy: r:token_int()
+f5fe7d1 | author 2024-07-25T12:37:28-07:00 | commit 2024-08-09T14:01:18-07:00 | proxy: req:flag_token_int("f")
+05320c9 | author 2024-08-08T14:53:31-07:00 | commit 2024-08-09T12:24:05-07:00 | tls: per-listener cert validation
+a4bc538 | author 2024-06-24T14:25:18-07:00 | commit 2024-08-07T17:33:06-07:00 | tls: actually look at TLS errors
+999912e | author 2024-06-22T16:33:03-07:00 | commit 2024-08-07T17:21:49-07:00 | tls: update min OpenSSL to 1.1.1
+27ee1bc | author 2024-06-22T16:02:24-07:00 | commit 2024-08-07T17:21:49-07:00 | tls: quarantine openssl headers
+73669eb | author 2024-08-05T15:57:44-07:00 | commit 2024-08-05T15:57:44-07:00 | proxy: fix potential mcp.match false negative
+6b10771 | author 2024-07-09T13:29:14+04:00 | commit 2024-07-30T21:44:39-07:00 | Update doc/protocol.txt for watch/automove
+33ee3f9 | author 2024-06-24T11:13:37+09:00 | commit 2024-07-30T20:35:02-07:00 | actions/checkout update
+3031e79 | author 2024-07-23T11:19:51-07:00 | commit 2024-07-23T11:19:51-07:00 | mcmc: upstream update
+bc15562 | author 2024-07-16T12:32:47-07:00 | commit 2024-07-16T12:32:47-07:00 | proxy: fix O token for some mcp.internal calls
+2793cd3 | author 2024-07-16T09:11:24-07:00 | commit 2024-07-16T09:11:24-07:00 | proxy: fix router regression with cmaps
+b1aefcd | author 2024-06-19T15:52:52-07:00 | commit 2024-06-26T13:00:17-07:00 | proxy: ustats internal refactor
+82ac525 | author 2024-06-18T17:37:02-07:00 | commit 2024-06-26T13:00:17-07:00 | proxy: router refactor and cmap fallback
+a36ea4d | author 2024-06-10T16:59:34-07:00 | commit 2024-06-26T13:00:17-07:00 | proxy: match, token = req:match_res(res)
+05f5d56 | author 2024-06-25T17:52:47-07:00 | commit 2024-06-25T17:52:47-07:00 | proxy: ensure resp.elapsed gets set
+aeb1ea1 | author 2024-06-17T09:38:31-07:00 | commit 2024-06-17T09:38:31-07:00 | proxy: let proxy build without openssl installed
+90f1d91 | author 2024-05-25T16:06:19+02:00 | commit 2024-05-31T08:55:25-07:00 | memcached-tool: add -u flag to unescape special chars in keys names
+68d0b9e | author 2024-05-15T03:46:21+00:00 | commit 2024-05-31T08:52:02-07:00 | core: Reorder r/w for itemstats aggregation
+6fdc1e6 | author 2024-05-30T22:14:02-07:00 | commit 2024-05-30T22:14:02-07:00 | proxy: add counters for VM memory and GC runs
+f370037 | author 2024-05-29T18:15:23-07:00 | commit 2024-05-29T18:15:23-07:00 | proxy: make iov limit bugs easier to see
+5d97fda | author 2024-05-29T10:56:37-07:00 | commit 2024-05-29T10:56:37-07:00 | proxy: `res:close()`
+33c00b4 | author 2024-05-28T16:45:11-07:00 | commit 2024-05-28T16:45:11-07:00 | proxy: fix stupid write flush bug
+8a9b709 | author 2024-05-21T15:39:42-07:00 | commit 2024-05-24T13:35:41-07:00 | proxy: backend TLS support [EXPERIMENTAL]
+788f592 | author 2024-05-24T13:18:48-07:00 | commit 2024-05-24T13:18:48-07:00 | crawler: don't block during hash expansion
+0954b53 | author 2024-05-24T12:22:53-07:00 | commit 2024-05-24T12:26:49-07:00 | proxy: support to-be-closed for result objects
+4a75ac2 | author 2024-05-15T17:25:52-07:00 | commit 2024-05-20T09:35:17-07:00 | proxy: add mcp.backend_depth_limit(int)
+14ad193 | author 2024-05-10T13:12:52-07:00 | commit 2024-05-10T13:12:52-07:00 | proxy: fix refcount leak in mcp.internal()
+9dc8b14 | author 2024-05-05T20:58:37-07:00 | commit 2024-05-05T20:58:37-07:00 | proxy: fix backend depth counter
+a4d8324 | author 2024-05-03T14:48:59-07:00 | commit 2024-05-03T14:48:59-07:00 | proxy: fix short writes caused by mcp.internal
+8a188a0 | author 2024-05-03T10:58:48-07:00 | commit 2024-05-03T13:34:52-07:00 | proxy: fix IO backlog softlock
+38ac376 | author 2024-05-02T15:20:55-07:00 | commit 2024-05-02T15:20:55-07:00 | proxy: even more GC tuning
+4d9b0e0 | author 2024-05-01T18:11:14-07:00 | commit 2024-05-01T18:11:14-07:00 | proxy: fix race condition leading to hang
+cf132f5 | author 2024-04-28T15:06:25-07:00 | commit 2024-04-28T15:06:25-07:00 | proxy: fix possible corruption with global objects

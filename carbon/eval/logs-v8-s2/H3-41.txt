@@ -1,0 +1,300 @@
+d2474c7 | author 2026-12-08T21:03:47+05:00 | commit 2026-12-08T16:03:47+00:00 | Fix minor mistakes in Translations/README.ru.md (#1011)
+3c1395a | author 2026-12-08T21:32:33+05:30 | commit 2026-12-08T16:02:33+00:00 | Fix typos in comments and docs (#1013)
+e7576d5 | author 2026-10-28T23:37:53-04:00 | commit 2026-10-28T23:37:53-04:00 | Add bots section to README
+911e5c0 | author 2026-07-14T22:29:53-04:00 | commit 2026-07-14T22:29:53-04:00 | Merge pull request #976 from Brianmanden/patch-1
+5e7492f | author 2026-05-25T18:24:34+02:00 | commit 2026-05-25T18:24:34+02:00 | Fix grammar in Translations/README.da.md
+247dd7d | author 2026-01-22T07:10:28+01:00 | commit 2026-01-22T06:10:28+00:00 | chore: Update outdated GitHub Actions version (#963)
+0e40f9d | author 2025-10-22T17:12:18+03:00 | commit 2025-10-22T15:12:18+01:00 | Add Finnish README (#957)
+5c4ca48 | author 2025-10-14T11:57:40+05:30 | commit 2025-10-14T15:27:40+09:00 | docs: add Sinhala (si) translation of README (#954)
+3b0e09c | author 2025-10-14T13:24:07+07:00 | commit 2025-10-14T15:24:07+09:00 |  Add Basa Jawa README & fix alphabetical order on CONTRIBUTING (#953)
+958fdcf | author 2025-10-06T07:57:06+07:00 | commit 2025-10-06T09:57:06+09:00 | Add [Basa Jawa] [CONTRIBUTING] (#951)
+86044a8 | author 2025-10-03T09:44:51+05:30 | commit 2025-10-03T05:14:51+01:00 | Add Malayalam README (#946)
+e9a3003 | author 2025-08-07T21:45:50+02:00 | commit 2025-08-07T20:45:50+01:00 | Scan error in Comanche055/ERASABLE_ASSIGNMENTS.agc (#928)
+3921245 | author 2025-08-07T14:44:19-05:00 | commit 2025-08-07T20:44:19+01:00 | Proof Luminary099/UPDATE_PROGRAM.agc (pg: 1386-1396) #650 (#937)
+e4182c5 | author 2025-08-07T14:42:36-05:00 | commit 2025-08-07T20:42:36+01:00 | Proof Comanche055/PINBALL_GAME_BUTTONS_AND_LIGHTS.agc (pg: 0318-0328) (#939)
+1a03c11 | author 2025-08-07T14:41:42-05:00 | commit 2025-08-07T20:41:42+01:00 | Proof Comanche055/PINBALL_GAME_BUTTONS_AND_LIGHTS.agc (pg: 0329-0349) (#941)
+492368c | author 2025-08-07T15:40:28-04:00 | commit 2025-08-07T20:40:28+01:00 | Proof EXTENDED_VERBS #580 - Pages 262-272 (#943)
+ae15bd8 | author 2025-08-07T21:39:36+02:00 | commit 2025-08-07T20:39:36+01:00 | Update CONTRIBUTING.cz.md (#944)
+2cbe82d | author 2025-04-05T18:05:08+02:00 | commit 2025-04-05T17:05:08+01:00 | Swedish language translation (#936)
+54c64bc | author 2025-03-16T10:32:52-03:00 | commit 2025-03-16T13:32:52+00:00 | docs: Fix translation contribution links in README files (#933)
+71d22f8 | author 2025-01-04T20:14:08+00:00 | commit 2025-01-04T20:14:08+00:00 | docs: fix link to ukrainian readme after language code was fixed
+2872cf4 | author 2025-01-04T20:12:45+00:00 | commit 2025-01-04T20:12:45+00:00 | docs: update language links in azerbaijani files
+a2d69c0 | author 2025-01-04T20:11:01+00:00 | commit 2025-01-04T20:11:01+00:00 | docs: update language name
+3a1014f | author 2025-01-04T20:04:21+00:00 | commit 2025-01-04T20:08:20+00:00 | docs: add azerbaijani language
+3a16948 | author 2025-01-04T20:03:18+00:00 | commit 2025-01-04T20:03:18+00:00 | docs: add azerbaijani language
+3ece63f | author 2025-01-04T19:53:41+00:00 | commit 2025-01-04T19:53:41+00:00 | Proof Luminary099/PINBALL_GAME_BUTTONS_AND_LIGHTS.agc page 392 (#931)
+d4305fb | author 2025-01-04T20:51:46+01:00 | commit 2025-01-04T19:51:46+00:00 | Corrected translation for README.no.md|CONTRIBUTING.no.md (#923)
+725483d | author 2024-12-30T23:40:50+00:00 | commit 2024-12-30T23:40:50+00:00 | chore: update case of translations folder for consistency
+6380f14 | author 2024-12-30T23:40:27+00:00 | commit 2024-12-30T23:40:27+00:00 | chore: update case of translations folder for consistency
+77a6d1d | author 2024-12-30T23:35:43+00:00 | commit 2024-12-30T23:35:43+00:00 | chore: replace deprecated mdl action with an actively supported action
+386c732 | author 2024-12-30T23:21:06+00:00 | commit 2024-12-30T23:21:06+00:00 | chore: update contributing guidelines
+a146a70 | author 2024-12-30T23:06:51+00:00 | commit 2024-12-30T23:06:51+00:00 | chore: move translated readme/contributing pages into translations folder
+59be8b1 | author 2024-12-30T20:19:11+00:00 | commit 2024-12-30T20:19:11+00:00 | chore: fix markdown linting issues
+7c39a5a | author 2024-12-30T13:10:33-06:00 | commit 2024-12-30T19:10:33+00:00 | Added Nepali (#718)
+24b27a5 | author 2024-12-30T20:10:11+01:00 | commit 2024-12-30T19:10:11+00:00 | Add [Catalan] [CONTRIBUTING] (#760)
+93cf79d | author 2024-12-30T20:05:44+01:00 | commit 2024-12-30T19:05:44+00:00 | Added galician CONTRIBUTING and README files (#811)
+6454cb5 | author 2024-12-30T20:03:50+01:00 | commit 2024-12-30T19:03:50+00:00 | transcription error update (#909)
+b91bdc1 | author 2024-12-31T03:02:38+08:00 | commit 2024-12-30T19:02:38+00:00 | mongolian language translation (#919)
+32d084f | author 2024-12-30T14:00:58-05:00 | commit 2024-12-30T19:00:58+00:00 | Add Lithuanian README. (#787)
+37cff55 | author 2024-12-31T00:27:39+05:30 | commit 2024-12-30T18:57:39+00:00 | enhance Bengali translation and adjust formatting for readability README.as_in.md (#926)
+54d7628 | author 2024-12-30T19:57:05+01:00 | commit 2024-12-30T18:57:05+00:00 | Språkvask (#922)
+81a886f | author 2024-12-30T19:56:32+01:00 | commit 2024-12-30T18:56:32+00:00 | Språkvask (#921)
+4f4069e | author 2024-12-31T01:54:42+07:00 | commit 2024-12-30T18:54:42+00:00 | Update Vietnamese translation (#918)
+4d15e4d | author 2024-07-11T14:37:04-04:00 | commit 2024-07-11T14:37:04-04:00 | Merge pull request #915 from hwahyeon/master
+da2a558 | author 2024-07-11T18:15:52+02:00 | commit 2024-07-11T18:15:52+02:00 | docs: Fix spacing issues in Korean
+9c5454c | author 2024-04-25T11:11:35+01:00 | commit 2024-04-25T11:11:35+01:00 | chore: fix typo in luminary099 readme
+dcc2964 | author 2024-04-25T11:10:55+01:00 | commit 2024-04-25T11:10:55+01:00 | chore: fix typo in luminary099 readme
+337bb1c | author 2024-03-09T22:46:04-05:00 | commit 2024-03-09T22:46:04-05:00 | Merge pull request #911 from shvydky/master
+4e8d585 | author 2024-03-09T22:40:55-05:00 | commit 2024-03-09T22:40:55-05:00 | Merge pull request #906 from letohx/master
+aad6faa | author 2024-03-05T09:35:32+02:00 | commit 2024-03-05T09:35:32+02:00 | Fixed typo in README.ua.md
+806f537 | author 2023-10-17T00:32:01+03:00 | commit 2023-10-17T00:32:01+03:00 | Create README.by.md
+2b5f967 | author 2023-10-02T20:41:01+02:00 | commit 2023-10-02T19:41:01+01:00 | Update some things (#859)
+495a563 | author 2023-10-02T21:40:05+03:00 | commit 2023-10-02T19:40:05+01:00 | Add Ukrainian README and CONTRIBUTING (#903)
+dd28b7b | author 2023-10-02T20:39:08+02:00 | commit 2023-10-02T19:39:08+01:00 | Arabic: Fix, improve, and update the translation (#899)
+b56b8c3 | author 2023-06-05T22:22:53+01:00 | commit 2023-06-05T22:22:53+01:00 | Update README.ar.md (#898)
+670d20f | author 2022-11-03T20:08:47+00:00 | commit 2022-11-03T20:08:47+00:00 | ci: ignore MD007
+368d6cc | author 2022-11-03T21:08:02+01:00 | commit 2022-11-03T20:08:02+00:00 | Update `CONTRIBUTING.de.md` (#891)
+a8c25a5 | author 2022-11-03T21:07:38+01:00 | commit 2022-11-03T20:07:38+00:00 | Update `README.de.md` (#890)
+81310be | author 2022-11-03T21:06:53+01:00 | commit 2022-11-03T20:06:53+00:00 | Add Danish README & CONTRIBUTION (#812)
+d3e71f7 | author 2022-11-01T12:51:01-03:00 | commit 2022-11-01T15:51:01+00:00 | Small tweak on spanish readme (#882)
+1f515fc | author 2022-10-20T18:23:09+02:00 | commit 2022-10-20T17:23:09+01:00 | Add Danish README (#885)
+fe99d6f | author 2022-10-20T18:22:22+02:00 | commit 2022-10-20T17:22:22+01:00 | Update CONTRIBUTING.pl.md (#888)
+bb078ad | author 2022-10-20T03:14:59+09:00 | commit 2022-10-19T19:14:59+01:00 | docs: update README.ja.md (#887)
+2616f2a | author 2022-10-14T23:01:17+05:30 | commit 2022-10-14T18:31:17+01:00 | fix: typos and grammmer mistakes (#884)
+d5e4a99 | author 2022-10-11T10:49:37-05:00 | commit 2022-10-11T16:49:37+01:00 | fix: grammar mistake (#872)
+9d284ae | author 2022-10-11T22:35:35+07:00 | commit 2022-10-11T16:35:35+01:00 | Add Bahasa Indonesia CONTRIBUTING (#879)
+a59376f | author 2022-10-11T20:59:15+05:30 | commit 2022-10-11T16:29:15+01:00 | Add Hindi CONTRIBUTING (#881)
+770f4a9 | author 2022-10-03T15:40:30+02:00 | commit 2022-10-03T14:40:30+01:00 | Small french improvements (#875)
+dd6d738 | author 2022-10-03T15:40:17+02:00 | commit 2022-10-03T14:40:17+01:00 | ci(markdownlint): upgrade actions/checkout to v3 (#877)
+8b249ef | author 2022-10-03T15:40:00+02:00 | commit 2022-10-03T14:40:00+01:00 | Update Italian translation (#878)
+ecc91c0 | author 2022-09-13T21:10:23+06:00 | commit 2022-09-13T16:10:23+01:00 | Fix grammar and spelling mistakes (#871)
+858e43e | author 2022-09-12T19:45:49+08:00 | commit 2022-09-12T12:45:49+01:00 | Update README.zh_cn.md (#869)
+846a15b | author 2022-09-07T20:55:29+08:00 | commit 2022-09-07T13:55:29+01:00 | Update README.zh_tw.md (#868)
+bfab64b | author 2022-07-22T23:04:24+04:30 | commit 2022-07-22T19:34:24+01:00 | Update Persian (Farsi) Translation (#865)
+b222aaa | author 2022-02-02T11:47:21+01:00 | commit 2022-02-02T10:47:21+00:00 | Update CONTRIBUTING.it.md (#858)
+8ae80a0 | author 2022-01-31T11:12:53+01:00 | commit 2022-01-31T10:12:53+00:00 | Update Italian README (#857)
+dd9b5e3 | author 2021-12-10T11:50:24+00:00 | commit 2021-12-10T11:50:24+00:00 | docs: fix page range for TJET_LAW
+4ed1904 | author 2021-11-15T13:03:57+03:00 | commit 2021-11-15T10:03:57+00:00 | Minor fixes to Turkish readme (#849)
+1094b8d | author 2021-11-01T11:01:30+01:00 | commit 2021-11-01T10:01:30+00:00 | Improved french translation of the contributing file (#847)
+c3ba960 | author 2021-10-18T12:17:37+03:00 | commit 2021-10-18T10:17:37+01:00 | Update CONTRIBUTING.gr.md (#831)
+60d9cea | author 2021-10-07T00:36:49+09:00 | commit 2021-10-06T16:36:49+01:00 | docs: Spelling corrections in Korean README (#826)
+343e5bc | author 2021-07-09T22:37:14+01:00 | commit 2021-07-09T22:37:14+01:00 | ci: add missing character from version tag
+1a08887 | author 2021-07-09T13:06:39+01:00 | commit 2021-07-09T13:06:39+01:00 | ci: update action versions
+6824928 | author 2021-07-08T18:38:22+02:00 | commit 2021-07-08T17:38:22+01:00 | Update README.pl.md (#816)
+a49d8e7 | author 2021-04-13T11:28:35-04:00 | commit 2021-04-13T16:28:35+01:00 | Improved french translation of readme (#814)
+7e28d0f | author 2021-04-13T11:28:14-04:00 | commit 2021-04-13T16:28:14+01:00 | Improved french translation of the contributing md file (#813)
+d70d860 | author 2021-04-13T17:27:21+02:00 | commit 2021-04-13T16:27:21+01:00 | Updated CONTRIBUTING.it.md (#809)
+a13539c | author 2021-03-09T06:31:41+09:00 | commit 2021-03-08T21:31:41+00:00 | fix: GitHub format (#810)
+1277126 | author 2021-01-06T20:32:24+01:00 | commit 2021-01-06T19:32:24+00:00 | Proof P30_P37 (#709)
+5933082 | author 2020-12-23T02:02:38+09:00 | commit 2020-12-22T17:02:38+00:00 | update CONTRIBUTING.ja.md (#806)
+0049073 | author 2020-11-11T08:30:57+05:30 | commit 2020-11-11T03:00:57+00:00 | PROOF R60_62 ISSUE # (#743)
+717a643 | author 2020-11-06T19:03:32+00:00 | commit 2020-11-06T19:03:32+00:00 | Proof R30 (#626) Page: 0712—0722 (#706)
+bcb96e6 | author 2020-10-31T23:39:42-04:00 | commit 2020-11-01T03:39:42+00:00 | PROOF AOSTASK_AND_AODJOB #565 (#798)
+7019d48 | author 2020-10-27T04:25:43+02:00 | commit 2020-10-27T02:25:43+00:00 | Improved existing Lithuanian contribution file. (#766)
+9e1bed1 | author 2020-10-27T07:54:12+05:30 | commit 2020-10-27T02:24:12+00:00 | Update README.as_in.md (#765)
+0c61368 | author 2020-10-24T20:59:27+03:00 | commit 2020-10-24T18:59:27+01:00 | Proof LEM_GEOMETRY #604 (#725)
+9f58155 | author 2020-10-24T22:41:53+05:00 | commit 2020-10-24T18:41:53+01:00 | Proof LANDING_ANALOG_DISPLAYS #602 (#742)
+90e37c5 | author 2020-10-24T22:30:38+05:30 | commit 2020-10-24T18:00:38+01:00 | Fix typo in বাংলা README md file (#783)
+91c2a8d | author 2020-10-20T08:26:58-07:00 | commit 2020-10-20T16:26:58+01:00 | Proof KEYRUPT_UPRUPT #600 (#737)
+e4daadc | author 2020-10-20T11:16:59-04:00 | commit 2020-10-20T16:16:59+01:00 | Proofread LATITUDE_LONGITUDE_SUBROUTINES.agc (#736)
+f2522c9 | author 2020-10-20T17:56:00+03:00 | commit 2020-10-20T15:56:00+01:00 | Proof KALCMANU_STEERING #598 (#735)
+8c1ce8e | author 2020-10-19T15:32:07-04:00 | commit 2020-10-19T20:32:07+01:00 | Proof DAPIDLER_PROGRAM #573 (#734)
+fbb3cc0 | author 2020-10-20T00:11:18+05:00 | commit 2020-10-19T20:11:18+01:00 | Proof INTERRUPT_LEAD_INS #597 (#732)
+2e4f341 | author 2020-10-19T20:07:54+01:00 | commit 2020-10-19T20:07:54+01:00 | Rename LAMBERT_AIMPOINT_GUIDANCE to GENERAL_LAMBERT_AIMPOINT_GUIDANCE
+518969d | author 2020-10-19T13:04:36-06:00 | commit 2020-10-19T20:04:36+01:00 | Proof LAMBERT_AIMPOINT_GUIDANCE #601 (#731)
+936eedd | author 2020-10-19T20:39:30+02:00 | commit 2020-10-19T19:39:30+01:00 | Proof INTER-BANK_COMMUNICATION #594 (#730)
+b696f96 | author 2020-10-19T19:19:30+01:00 | commit 2020-10-19T19:19:30+01:00 | Add Polish to CONTRIBUTING language list
+9c14162 | author 2020-10-19T20:16:40+02:00 | commit 2020-10-19T19:16:40+01:00 | Polish CONTRIBUTING (#727)
+4727e92 | author 2020-10-19T20:39:08+03:00 | commit 2020-10-19T18:39:08+01:00 | Proof P70-P71 #618 (#719)
+c6cee02 | author 2020-10-15T19:26:52+03:00 | commit 2020-10-15T17:26:52+01:00 | Update README.gr.md (#761)
+6f7d132 | author 2020-10-14T15:49:40-03:00 | commit 2020-10-14T19:49:40+01:00 | Proof PLANETARY_INERTIAL_ORIENTATION #623 (#717)
+7c7680f | author 2020-10-14T18:07:59+01:00 | commit 2020-10-14T18:07:59+01:00 | Revert a few commas to fullstops
+65bef40 | author 2020-10-14T18:55:46+02:00 | commit 2020-10-14T17:55:46+01:00 | Proof IMU_COMPENSATION_PACKAGE #587 (#707)
+aa4a674 | author 2020-10-13T12:13:17-07:00 | commit 2020-10-13T20:13:17+01:00 | Poof RESTARTS_ROUTINE #632 (#715)
+39c2ae8 | author 2020-10-13T19:59:52+01:00 | commit 2020-10-13T19:59:52+01:00 | Proof RESTART_TABLES #633 (#714)
+0d6c2b1 | author 2020-10-13T20:41:18+02:00 | commit 2020-10-13T19:41:18+01:00 | Proof LUNAR_AND_SOLAR_EPHEMERIDES_SUBROUTINES #605 (#713)
+ce43358 | author 2020-10-13T21:12:44+03:00 | commit 2020-10-13T19:12:44+01:00 | Proof FIXED_FIXED_CONSTANT_POOL #582 (#712)
+33db89d | author 2020-10-14T02:53:32+09:00 | commit 2020-10-13T18:53:32+01:00 | Proof RCS_FAILURE_MONITOR #631 (#711)
+3b9f706 | author 2020-10-13T17:59:47+01:00 | commit 2020-10-13T17:59:47+01:00 | docs: add Assamese to language list
+fc2fa3e | author 2020-10-13T22:24:06+05:30 | commit 2020-10-13T17:54:06+01:00 | Add Assamese README (#745)
+1e743eb | author 2020-10-13T19:51:59+03:00 | commit 2020-10-13T17:51:59+01:00 | Update CONTRIBUTING.tr.md (#740)
+0549b53 | author 2020-10-13T17:40:29+01:00 | commit 2020-10-13T17:40:29+01:00 | Code review of #756
+124275c | author 2020-10-13T16:58:43+01:00 | commit 2020-10-13T16:58:43+01:00 | Revert "Proof POWERED_FLIGHT_SUBROUTINES #624" (#758)
+6b3d6ce | author 2020-10-13T14:19:21+09:00 | commit 2020-10-13T14:19:21+09:00 | Merge pull request #754 from serialhex/POWERED_FLIGHT_SUBROUTINES-proofread
+5c10b6e | author 2020-10-13T12:19:36+09:00 | commit 2020-10-13T12:19:36+09:00 | Merge pull request #756 from zpeters/649-TRIM_GIMBAL_CNTROL_SYSTEM
+ba01094 | author 2020-10-13T02:06:15+01:00 | commit 2020-10-13T02:06:15+01:00 | docs: fix Latvian links
+cf78550 | author 2020-10-12T20:06:06-05:00 | commit 2020-10-12T20:06:06-05:00 | Typo corrections and renamed file
+c48529f | author 2020-10-13T02:04:16+01:00 | commit 2020-10-13T02:04:16+01:00 | Update README.zh_cn.md
+86b1817 | author 2020-10-13T02:03:36+01:00 | commit 2020-10-13T02:03:36+01:00 | docs: restore comma in code samples with Arabic/Persian scripts
+9da91b2 | author 2020-10-13T01:59:03+01:00 | commit 2020-10-13T01:59:03+01:00 | docs: update language lists
+55e3023 | author 2020-10-13T02:31:52+02:00 | commit 2020-10-13T01:31:52+01:00 | Add Italian CONTRIBUTING (#747)
+9ee1ed5 | author 2020-10-13T03:31:34+03:00 | commit 2020-10-13T01:31:34+01:00 | Add Lithuanian Contributing file (#728)
+8a0fb67 | author 2020-10-13T03:31:09+03:00 | commit 2020-10-13T01:31:09+01:00 | Add Greek (Ελληνικά) README && CONTRIBUTING (#720)
+e6fd134 | author 2020-10-13T02:31:02+02:00 | commit 2020-10-13T01:31:02+01:00 | Added Norwegian README and CONTRIBUTING (#716)
+445f000 | author 2020-10-13T02:01:29+02:00 | commit 2020-10-13T01:01:29+01:00 | Update FR CONTRIBUTING (#755)
+b00a073 | author 2020-10-13T07:58:11+08:00 | commit 2020-10-13T00:58:11+01:00 | Update CONTRIBUTING.zh_tw.md (#753)
+e654913 | author 2020-10-12T12:27:15-04:00 | commit 2020-10-12T12:27:15-04:00 | finished proofreading
+4220509 | author 2020-10-10T22:01:06-04:00 | commit 2020-10-11T03:01:06+01:00 | Proof INPUT_OUTPUT_CHANNEL_BIT_DESCRIPTIONS.acg #592 (#708)
+147aeaa | author 2020-10-09T19:55:22+01:00 | commit 2020-10-09T19:55:22+01:00 | fix: markdown linting errors
+16aa215 | author 2020-10-09T19:45:56+01:00 | commit 2020-10-09T19:45:56+01:00 | Update CONTRIBUTING.md
+cdf8b2c | author 2020-10-09T04:32:35+06:00 | commit 2020-10-08T23:32:35+01:00 | Update README.bd_bn.md (#710)
+497515d | author 2020-10-08T23:00:42+01:00 | commit 2020-10-08T23:00:42+01:00 | proof: VNP00H to VNPOOH
+3570f3f | author 2020-10-08T21:24:21+01:00 | commit 2020-10-08T21:24:21+01:00 | Proof KALMAN_FILTER
+595b20c | author 2020-10-07T22:24:45+02:00 | commit 2020-10-07T21:24:45+01:00 | Proof Luminary099/RADAR_LEADIN_ROUTINES.agc (#705)
+1c31c32 | author 2020-10-07T03:14:08+02:00 | commit 2020-10-07T02:14:08+01:00 | Proof R31 #627 (#703)
+9de167e | author 2020-10-04T16:52:43+01:00 | commit 2020-10-04T16:52:43+01:00 | docs: add Czech to README language list
+bbbbc1f | author 2020-10-04T16:47:13+01:00 | commit 2020-10-04T16:47:13+01:00 | docs: link to Czech translations
+cb0da99 | author 2020-10-04T17:40:39+02:00 | commit 2020-10-04T16:40:39+01:00 | Create Czech README and CONTRIBUTING (#702)
+41dd43f | author 2020-09-20T17:43:35-04:00 | commit 2020-09-20T22:43:35+01:00 | Proof GROUND_TRACKING_DETERMINATION_PROGRAM #586 (#701)
+a713d94 | author 2020-09-19T17:16:44-04:00 | commit 2020-09-19T22:16:44+01:00 | Proof GIMBAL_LOCK_AVOIDANCE #585 (#700)
+01dafc1 | author 2020-09-16T17:09:28+02:00 | commit 2020-09-16T16:09:28+01:00 | [DE] [CONTRIBUTING] Fixed various typos and simplified sentences (#699)
+ca5dd7b | author 2020-09-04T23:13:42+01:00 | commit 2020-09-04T23:13:42+01:00 | proof(luminary099): SERVICE_ROUTINES.agc (#695)
+8056927 | author 2020-09-02T16:21:58+01:00 | commit 2020-09-02T16:21:58+01:00 | proof(luminary): S-BAND_ANTENNA_FOR_LM (#696)
+05e8a67 | author 2020-09-02T16:21:41+01:00 | commit 2020-09-02T16:21:41+01:00 | proof(luminary099): RTP_OP_CODES (#697)
+3676b43 | author 2020-09-01T16:17:52+01:00 | commit 2020-09-01T16:17:52+01:00 | Convert MAIN into Markdown source code indices (#666)
+9df8cbd | author 2020-08-18T03:19:05+09:00 | commit 2020-08-17T19:19:05+01:00 | Add Japanese translated CONTRIBUTING.md (#694)
+755e658 | author 2020-08-04T02:09:29+01:00 | commit 2020-08-04T02:09:29+01:00 | Common fixes (#691)
+0b16aa9 | author 2020-08-03T21:51:26+01:00 | commit 2020-08-03T21:51:26+01:00 | Update comments in Luminary099/AGC_BLOCK_TWO_SELF_CHECK.agc (#686)
+3f886f7 | author 2020-08-03T21:50:52+01:00 | commit 2020-08-03T21:50:52+01:00 | Typos in Luminary099/ASSEMBLY_AND_OPERATION_INFORMATION.agc (#688)
+64f3084 | author 2020-08-03T20:51:59+01:00 | commit 2020-08-03T20:51:59+01:00 | Typo in Comanche055/ASSEMBLY_AND_OPERATION_INFORMATION.agc (#687)
+3003c77 | author 2020-08-03T02:39:21+03:00 | commit 2020-08-03T00:39:21+01:00 | Update README.ku.md (#689)
+fd08783 | author 2020-08-01T02:03:24+01:00 | commit 2020-08-01T02:03:24+01:00 | docs: link to Kurdish README and CONTRIBUTING
+29a3784 | author 2020-08-01T01:57:43+01:00 | commit 2020-08-01T01:57:48+01:00 | chore: ignore yaYUL executables
+2e0fd6c | author 2020-08-01T03:55:50+03:00 | commit 2020-08-01T01:55:50+01:00 | Add Kurdish README and CONTRIBUTING (#685)
+0f52ddf | author 2020-07-24T03:45:11+03:00 | commit 2020-07-24T01:45:11+01:00 | Fix typo in README.ru.md (#684)
+c3170be | author 2020-07-09T18:37:00+01:00 | commit 2020-07-09T18:37:00+01:00 | Update label.yml
+5652633 | author 2020-07-09T18:36:06+01:00 | commit 2020-07-09T18:36:06+01:00 | Update labeler.yml
+3b0fe95 | author 2020-07-09T13:34:39-04:00 | commit 2020-07-09T18:34:39+01:00 | Proof DAP_INTERFACE_SUBROUTINES #574 (#683)
+be99069 | author 2020-07-08T20:39:06-04:00 | commit 2020-07-09T01:39:06+01:00 | Proof ALARM_AND_ABORT #564 (#682)
+5b34677 | author 2020-07-06T13:11:33-03:00 | commit 2020-07-06T17:11:33+01:00 | Changed charset in .editorconfig (#681)
+fd31389 | author 2020-06-25T22:54:39+09:00 | commit 2020-06-25T14:54:39+01:00 | chore: Change translation (JA link name) (#678)
+653a4af | author 2020-06-23T20:02:27+08:00 | commit 2020-06-23T13:02:27+01:00 | Update ZH_CN README (#677)
+a7077ec | author 2020-06-14T20:47:40+01:00 | commit 2020-06-14T20:47:40+01:00 | Delete markdownlinks.yml
+51ff02b | author 2020-06-14T20:41:58+01:00 | commit 2020-06-14T20:41:58+01:00 | Rename markdownlint.yaml to markdownlint.yml
+eddccc7 | author 2020-06-14T20:41:48+01:00 | commit 2020-06-14T20:41:48+01:00 | Rename markdownlinks.yaml to markdownlinks.yml
+279c4df | author 2020-06-14T20:41:35+01:00 | commit 2020-06-14T20:41:35+01:00 | ci: check links in markdown are not dead
+5682c0f | author 2020-06-14T20:38:32+01:00 | commit 2020-06-14T20:38:32+01:00 | ci: update action job name
+790d74d | author 2020-06-14T20:38:15+01:00 | commit 2020-06-14T20:38:15+01:00 | ci: don't use my fork of markdownlint
+c9e66ba | author 2020-06-14T20:37:26+01:00 | commit 2020-06-14T20:37:26+01:00 | ci: add markdownlint configuration
+0a123d3 | author 2020-06-10T20:00:14+01:00 | commit 2020-06-10T20:00:14+01:00 | Update labeler.yml
+d1b3a20 | author 2020-06-10T01:52:13+05:30 | commit 2020-06-09T21:22:13+01:00 | Proof STABLE_ORBIT #640 (#674)
+497aef4 | author 2020-06-09T21:57:03+02:00 | commit 2020-06-09T20:57:03+01:00 | Proof INFLIGHT_ALIGNMENT_ROUTINES (#673)
+c380fb2 | author 2020-06-09T20:43:15+01:00 | commit 2020-06-09T20:43:15+01:00 | Update labeler.yml
+0b93a9b | author 2020-06-02T15:02:37-04:00 | commit 2020-06-02T20:02:37+01:00 | Proof P12 #611 (#672)
+8c3f025 | author 2020-06-02T02:10:24+01:00 | commit 2020-06-02T02:10:24+01:00 | Update labeler.yml
+a3d877b | author 2020-06-02T01:13:46+01:00 | commit 2020-06-02T01:13:46+01:00 | docs: replace :crossed_flags: with native emoji symbol
+d24347c | author 2020-06-02T01:06:31+01:00 | commit 2020-06-02T01:06:31+01:00 | docs: switch NASA and Software Heritage badges to badgen.net
+214f61e | author 2020-06-02T00:36:38+01:00 | commit 2020-06-02T00:36:38+01:00 | docs: cleanup comanche index tables
+ecf68cd | author 2020-06-02T00:29:19+01:00 | commit 2020-06-02T00:29:19+01:00 | ci(mdl): add markdown linter
+8e19292 | author 2020-06-01T23:07:36+01:00 | commit 2020-06-01T23:07:36+01:00 | ci(labeler): check every 6 hours instead of every 5 minutes
+3af1ab0 | author 2020-06-01T23:03:03+01:00 | commit 2020-06-01T23:03:03+01:00 | ci(labeler): escape strings starting with * and !
+9391e4a | author 2020-06-01T22:58:28+01:00 | commit 2020-06-01T22:58:28+01:00 | ci: don't mark edits to the meta MAIN.agc as proofing PRs
+a7ba305 | author 2020-05-21T08:42:47+01:00 | commit 2020-05-21T08:42:47+01:00 | Proof AGS_INITIALIZATION #563 (#670)
+249fc3e | author 2020-05-09T19:37:05+09:00 | commit 2020-05-09T11:37:05+01:00 | Fix JAPAN README (#669)
+49110be | author 2020-05-05T19:30:37+02:00 | commit 2020-05-05T18:30:37+01:00 | Add German CONTRIBUTING (#668)
+96fcbf7 | author 2020-04-26T22:04:12-05:00 | commit 2020-04-27T04:04:12+01:00 | Proof SYSTEM_TEST_STANDARD_LEAD_INS #641 (#667)
+47d20df | author 2020-03-04T18:23:03+00:00 | commit 2020-03-04T18:23:03+00:00 | Create PULL_REQUEST_TEMPLATE.md
+07fc46b | author 2020-03-04T17:58:26+00:00 | commit 2020-03-04T17:58:26+00:00 | Rename Discussion to Discussion.md
+e2c3f85 | author 2020-03-04T17:57:58+00:00 | commit 2020-03-04T17:57:58+00:00 | Create Discussion
+a69a05f | author 2020-03-04T17:56:26+00:00 | commit 2020-03-04T17:56:26+00:00 | Rename 1-Humour.md to Humour.md
+f5e4ce9 | author 2020-03-04T17:56:15+00:00 | commit 2020-03-04T17:56:15+00:00 | Rename 2-Proof_Comanche.md to Proof_Comanche.md
+5bd984d | author 2020-03-04T17:56:01+00:00 | commit 2020-03-04T17:56:01+00:00 | Rename 3_Proof_Luminary.md to Proof_Luminary.md
+54ce45c | author 2020-03-04T17:54:55+00:00 | commit 2020-03-04T17:54:55+00:00 | Update 1-Humour.md
+2e651fb | author 2020-03-04T17:52:59+00:00 | commit 2020-03-04T17:52:59+00:00 | Update 3_Proof_Luminary.md
+69725d5 | author 2020-03-04T17:52:47+00:00 | commit 2020-03-04T17:52:47+00:00 | Update 2-Proof_Comanche.md
+9ca90b9 | author 2020-03-04T17:52:31+00:00 | commit 2020-03-04T17:52:31+00:00 | Create 3_Proof_Luminary.md
+ec71e6b | author 2020-03-04T17:49:26+00:00 | commit 2020-03-04T17:49:26+00:00 | Create 2-Proof_Comanche.md
+d443c7e | author 2020-03-04T17:48:17+00:00 | commit 2020-03-04T17:48:17+00:00 | Create issue template
+1b8c7fb | author 2020-03-04T18:33:10+01:00 | commit 2020-03-04T17:33:10+00:00 | Proof THE_LUNAR_LANDING #645 (#663)
+fe25f9d | author 2020-03-04T17:17:16+00:00 | commit 2020-03-04T17:17:16+00:00 | Fix YaYUL Fatal Errors in Luminary099 (#665)
+8b2fca3 | author 2020-03-04T17:17:07+00:00 | commit 2020-03-04T17:17:07+00:00 | Fix YaYUL Fatal Errors in Comanche055 (#664)
+ded312a | author 2020-03-01T22:09:33+01:00 | commit 2020-03-01T21:09:33+00:00 | Proof P76 #619 (#662)
+d38ba4d | author 2020-03-01T17:39:54-03:00 | commit 2020-03-01T20:39:54+00:00 | Minor changes to Spanish CONTRIBUTING (#660)
+132a62c | author 2020-03-01T20:32:10+00:00 | commit 2020-03-01T20:32:21+00:00 | Add missing cedilla to Français in CONTRIBUTING.*.md
+8cfc0ca | author 2020-03-01T21:28:08+01:00 | commit 2020-03-01T20:28:08+00:00 | contributing nl -> CONTRIBUTING.es.md is missing (#661)
+969b3ce | author 2020-02-27T18:49:06+00:00 | commit 2020-02-27T18:49:06+00:00 | Link to localised CONTRIBUTING on Spanish/French READMEs
+df69238 | author 2020-02-27T18:36:35+00:00 | commit 2020-02-27T18:36:35+00:00 | Add milestone progress badges to non-English READMEs
+5141a13 | author 2020-02-27T18:31:08+00:00 | commit 2020-02-27T18:31:08+00:00 | Add missing language links to CONTRIBUTING
+2fe8f48 | author 2020-02-27T19:21:57+01:00 | commit 2020-02-27T18:21:57+00:00 | Add CONTRIBUTING.fr.md (#658)
+94de60c | author 2020-02-27T10:15:01-08:00 | commit 2020-02-27T18:15:01+00:00 | Translate roles in Spanish README (#659)
+3521c0c | author 2020-02-26T12:38:18-08:00 | commit 2020-02-26T20:38:18+00:00 | Translate 'CONTRIBUTING' file to Spanish (#607)
+cc7f13a | author 2020-02-26T21:31:27+01:00 | commit 2020-02-26T20:31:27+00:00 | Proof SINGLE_PRECEISION_SUBROUTINES (#657)
+e943902 | author 2020-02-26T11:18:07+01:00 | commit 2020-02-26T10:18:07+00:00 | Initial dutch translation (#561)
+05ccbdc | author 2020-02-25T14:50:06+03:00 | commit 2020-02-25T11:50:06+00:00 | turkish language changes (#558)
+48f6bc9 | author 2020-02-25T11:48:51+00:00 | commit 2020-02-25T11:48:51+00:00 | Remove "Status: Review Needed" from autolabeler
+3ca1256 | author 2020-02-21T11:29:09+00:00 | commit 2020-02-21T11:29:09+00:00 | Add milestone progress to README
+dd17a92 | author 2020-02-21T10:50:25+08:00 | commit 2020-02-21T02:50:25+00:00 | Translate text mentioned in issue #553 (#655)
+82431b2 | author 2020-02-21T01:40:19+00:00 | commit 2020-02-21T01:40:29+00:00 | Contributing: Add more text editors with AGC syntax support
+95b9c25 | author 2020-02-20T17:36:36-08:00 | commit 2020-02-21T01:36:36+00:00 | Proof THROTTLE_CONTROL_ROUTINES (#646) (#653)
+ca536c4 | author 2020-02-21T00:38:59+00:00 | commit 2020-02-21T00:38:59+00:00 | Add Software Heritage archive badge
+35ac8aa | author 2020-02-21T00:22:00+00:00 | commit 2020-02-21T00:22:00+00:00 | Add Public Domain Mark (closes #324)
+890d9e3 | author 2020-02-20T23:33:24+00:00 | commit 2020-02-20T23:33:24+00:00 | chore: add readme/contributing to review label
+1d07a6d | author 2020-02-20T23:32:22+00:00 | commit 2020-02-20T23:32:22+00:00 | chore: fix labeler routes for PRs
+1dbfa78 | author 2020-02-20T15:30:50-08:00 | commit 2020-02-20T23:30:50+00:00 | Proof R63 #629 (#652)
+3df2a28 | author 2020-02-20T00:31:42+00:00 | commit 2020-02-20T00:31:42+00:00 | Delete HeaderTemplate.agc
+4bdf1ff | author 2020-02-20T00:45:36+01:00 | commit 2020-02-19T23:45:36+00:00 | Proof P32-P33_P72-P73 (#530)
+614ddd7 | author 2020-02-20T00:34:58+01:00 | commit 2020-02-19T23:34:58+00:00 | Fixed typo. (#559)
+eb6bc89 | author 2020-02-19T05:25:00+00:00 | commit 2020-02-19T05:25:00+00:00 | Contributing: Add more text editors with AGC syntax support (#553)
+a084af2 | author 2020-01-09T18:28:37+00:00 | commit 2020-01-09T18:28:37+00:00 | Update label.yml
+51f4f5f | author 2020-01-09T18:27:06+00:00 | commit 2020-01-09T18:27:06+00:00 | Update label.yml
+b138583 | author 2020-01-09T18:24:10+00:00 | commit 2020-01-09T18:24:10+00:00 | Add Bangla (#534) and Burmese (#415) README and use correct comm… (#556)
+110466d | author 2020-01-08T21:20:09+00:00 | commit 2020-01-08T21:20:09+00:00 | fix: use periodic-labeler instead of labeler
+392ec2a | author 2020-01-09T00:10:57+03:00 | commit 2020-01-08T21:10:57+00:00 | Change Latin commas to Arabic commas (#555)
+ee70f08 | author 2020-01-07T17:51:35+00:00 | commit 2020-01-07T17:51:35+00:00 | Add Chinese CONTRIBUTING.md links to TR and PT_BR (#554)
+f3d3081 | author 2020-01-08T01:48:10+08:00 | commit 2020-01-07T17:48:10+00:00 | Add Simplified Chinese CONTRIBUTING.md (#500)
+6037b95 | author 2020-01-08T01:42:10+08:00 | commit 2020-01-07T17:42:10+00:00 | Add Traditional Chinese CONTRIBUTING.md (#531)
+12fd69e | author 2020-01-05T17:48:55+00:00 | commit 2020-01-05T17:48:55+00:00 | Update labeler.yml
+74850e5 | author 2020-01-05T17:39:14+00:00 | commit 2020-01-05T17:39:14+00:00 | Localisation updates (#552)
+01ab7ce | author 2020-01-05T13:02:02-04:00 | commit 2020-01-05T17:02:02+00:00 | Add Portuguese-BR translation on CONTRIBUTING (#538)
+a47c0d5 | author 2020-01-06T00:00:27+07:00 | commit 2020-01-05T17:00:27+00:00 | Add Vietnamese README.vi.md (#475)
+428367d | author 2020-01-05T20:29:13+03:30 | commit 2020-01-05T16:59:13+00:00 | Persian ReadMe (#513)
+e17fce7 | author 2020-01-05T16:58:33+00:00 | commit 2020-01-05T16:58:33+00:00 | ci: auto-label README and CONTRIBUTING PRs
+808b3a1 | author 2020-01-06T00:54:18+08:00 | commit 2020-01-05T16:54:18+00:00 | Correct a misleading translation in README.zh_cn.md (#550)
+5191e77 | author 2020-01-05T16:50:47+00:00 | commit 2020-01-05T16:50:47+00:00 | Delete greetings.yml
+b321642 | author 2019-12-13T13:55:27+01:00 | commit 2019-12-13T12:55:27+00:00 | Update README.pl.md (#546)
+10ffbd7 | author 2019-12-05T18:02:58+01:00 | commit 2019-12-05T17:02:58+00:00 | Proof P37_P70 (Page 890 and 981) (#525)
+060e8fd | author 2019-12-05T16:59:12+00:00 | commit 2019-12-05T16:59:12+00:00 | Proof INTEGRATION_INITIALIZATION (#509)
+10bb1a6 | author 2019-11-20T02:32:09+00:00 | commit 2019-11-20T02:32:09+00:00 | GitHub actions (#544)
+b0a1539 | author 2019-11-19T19:58:00-06:00 | commit 2019-11-20T01:58:00+00:00 | P00DOO to POODOO (#540)
+34b6201 | author 2019-11-20T02:49:05+01:00 | commit 2019-11-20T01:49:05+00:00 | Spelling (#535)
+4a81f82 | author 2019-11-20T09:48:01+08:00 | commit 2019-11-20T01:48:01+00:00 | Update README.zh_cn.md (#532)
+23af0c8 | author 2019-11-20T10:45:12+09:00 | commit 2019-11-20T01:45:12+00:00 | Proof INTERPRETER.agc (#508)
+a1c04d4 | author 2019-11-19T17:41:56-08:00 | commit 2019-11-20T01:41:56+00:00 | Improve hi_in translation (#486)
+70472c0 | author 2019-11-20T02:41:27+01:00 | commit 2019-11-20T01:41:27+00:00 | Add polish README (#477)
+e7bf183 | author 2019-10-14T23:10:11+03:00 | commit 2019-10-14T21:10:11+01:00 | add Turkish README.tr.md (#423)
+6fc2636 | author 2019-10-14T22:07:54+02:00 | commit 2019-10-14T21:07:54+01:00 | Proof IMU_MODE_SWITCHING_ROUTINES #213 (#403)
+84a2142 | author 2019-10-06T12:55:23+09:00 | commit 2019-10-06T12:55:23+09:00 | Merge pull request #541 from JRaiden16/patch-3
+a7589a3 | author 2019-10-04T12:24:02-05:00 | commit 2019-10-04T12:24:02-05:00 | Changes to improve the translation
+2de1a33 | author 2019-09-16T02:04:12+07:00 | commit 2019-09-15T20:04:12+01:00 | Proof EXTENDED_VERBS #206 (#400)
+e113d1c | author 2019-09-11T22:03:32+03:00 | commit 2019-09-11T20:03:32+01:00 | Add Romanian README (#422)
+5de7ff6 | author 2019-09-11T21:00:39+02:00 | commit 2019-09-11T20:00:39+01:00 | Proof TIME_OF_FREE_FALL #264 (#396)
+68c072a | author 2019-09-11T19:22:23+02:00 | commit 2019-09-11T18:22:23+01:00 | Proof IMU_CALIBRATION_AND_ALIGNMENT #211 (#402)
+73de5c1 | author 2019-09-02T17:11:25+02:00 | commit 2019-09-02T16:11:25+01:00 | Proof FRESH_START_AND_RESTART #208 (#401)
+8bad6a0 | author 2019-08-06T18:09:19+08:00 | commit 2019-08-06T11:09:19+01:00 | Improve translation for contribution part in README.zh_cn (#493)
+01b6ba1 | author 2019-08-05T22:52:09+02:00 | commit 2019-08-05T21:52:09+01:00 | Add some corrections on README.fr.md (#417)
+b0e6374 | author 2019-08-05T23:50:37+03:00 | commit 2019-08-05T21:50:37+01:00 | Update README.ru.md (#510)
+101c7f1 | author 2019-08-05T23:49:55+03:00 | commit 2019-08-05T21:49:55+01:00 | Fix typo in README.ru.md (#512)
+f1719ed | author 2019-08-05T22:49:02+02:00 | commit 2019-08-05T21:49:02+01:00 | Update README.it.md (#514)
+a2c6d28 | author 2019-08-05T15:41:08-05:00 | commit 2019-08-05T21:41:08+01:00 | Update grammar README.es.md (#526)
+55c31d2 | author 2019-08-05T23:40:26+03:00 | commit 2019-08-05T21:40:26+01:00 | Fix small typo in Russian README (#425)
+5c46c96 | author 2019-08-05T22:39:39+02:00 | commit 2019-08-05T21:39:39+01:00 | Fix small typos on Italian README (#424)
+97d971a | author 2019-08-06T04:38:30+08:00 | commit 2019-08-05T21:38:30+01:00 | Translate Contract & Approvals in Chinese README (#483)
+ae67ff1 | author 2019-08-06T04:36:22+08:00 | commit 2019-08-05T21:36:22+01:00 | fix typo in zh_cn readme (#430)
+e339b42 | author 2019-08-03T08:47:05-04:00 | commit 2019-08-03T13:47:05+01:00 | Use Hindi date format in README.hi_in.md (#492)
+bb960ae | author 2019-07-21T19:04:41+02:00 | commit 2019-07-21T18:04:41+01:00 | Proof P11 #230 (#390)
+16ffeae | author 2019-07-20T00:18:51+02:00 | commit 2019-07-19T23:18:51+01:00 | Proof TVCROLLDAP #271 (#398)
+f2be2c6 | author 2019-07-20T00:11:31+02:00 | commit 2019-07-19T23:11:31+01:00 | FR README : translations and corrections of typos (#473)
+55bff79 | author 2019-07-19T12:18:31+02:00 | commit 2019-07-19T11:18:31+01:00 | Proof P30-P37 #232 (#391)
+3913f19 | author 2019-07-18T10:38:20-03:00 | commit 2019-07-18T14:38:20+01:00 | P61 mismatch with scan on page 789 (#413)
+6f65e0f | author 2019-07-18T16:27:17+03:00 | commit 2019-07-18T14:27:17+01:00 | Fix gender for Deborah Douglas in Russian README (#419)
+c8fee58 | author 2019-07-18T11:38:37+03:00 | commit 2019-07-18T09:38:37+01:00 | Fix Japanese README language selection (#416)
+e9b0030 | author 2019-07-18T04:37:04-04:00 | commit 2019-07-18T09:37:04+01:00 | Fixed typos for french README (#410)
+8a16947 | author 2019-07-17T15:25:55-07:00 | commit 2019-07-17T23:25:55+01:00 | Updated minor fixes on pt-br README.md (#409)
+ad543a5 | author 2019-07-18T00:24:55+02:00 | commit 2019-07-17T23:24:55+01:00 | Fix small typo on Italian README (#408)
+caab199 | author 2019-07-15T22:37:51+02:00 | commit 2019-07-15T21:37:51+01:00 | Proof PINBALL_NOUN_TABLES #242 (#392)
+5fac70b | author 2019-07-15T22:37:08+02:00 | commit 2019-07-15T21:37:08+01:00 | Proof RCS-CSM_DIGITAL_AUTOPILOT #249 (#393)
+aba87ac | author 2019-07-16T05:36:16+09:00 | commit 2019-07-15T21:36:16+01:00 | Add Japanese README (#405)
+48db070 | author 2019-07-16T04:34:43+08:00 | commit 2019-07-15T21:34:42+01:00 | Revise Traditional Chinese translations (#406)
+e0faaad | author 2019-06-16T16:48:57+01:00 | commit 2019-06-16T16:48:57+01:00 | Add Arabic link to Catalan README
+c286514 | author 2019-06-16T18:47:45+03:00 | commit 2019-06-16T16:47:45+01:00 | Add Arabic README and CONTRIBUTING (#404)
+0bef24d | author 2019-06-16T17:18:49+02:00 | commit 2019-06-16T16:18:49+01:00 | Add Catalan README (#399)

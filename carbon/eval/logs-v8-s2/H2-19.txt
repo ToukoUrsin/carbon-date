@@ -1,0 +1,300 @@
+ca08cb0 | author 2026-12-12T03:00:27+05:00 | commit 2026-12-11T23:00:27+01:00 | fix cli alphabet validation (#631)
+ad8bc48 | author 2026-11-25T08:04:12-07:00 | commit 2026-11-25T16:04:12+01:00 | add link to D port to README files (#629)
+055d170 | author 2026-11-06T03:33:59+07:00 | commit 2026-11-05T21:33:59+01:00 | Remove redundant Math.min in node.js version (#624)
+35ea7d0 | author 2026-10-16T13:01:47+00:00 | commit 2026-10-16T13:01:47+00:00 | Update dependencies
+7b1f9a0 | author 2026-10-16T13:01:16+00:00 | commit 2026-10-16T13:01:16+00:00 | Update benchmark results from CI
+779ceb7 | author 2026-10-16T15:59:33+03:00 | commit 2026-10-16T14:59:33+02:00 | Fix benchmark for fast functions (#620)
+c0d01e3 | author 2026-10-10T15:34:26+00:00 | commit 2026-10-10T15:34:34+00:00 | Remove JSR since Deno is dead
+58193a1 | author 2026-10-10T09:31:43+03:00 | commit 2026-10-10T08:31:43+02:00 | Fix CLI validation of fractional and infinite ID sizes (#618)
+3167e10 | author 2026-10-05T21:16:44+00:00 | commit 2026-10-05T21:16:44+00:00 | Release 6.0.2 version
+05057d8 | author 2026-10-05T22:12:52+01:00 | commit 2026-10-05T23:12:52+02:00 | Reduce Nano ID size to 117 bytes (#613)
+85f50f1 | author 2026-10-05T21:11:36+00:00 | commit 2026-10-05T21:11:36+00:00 | Update size limit
+0b2cec5 | author 2026-10-06T01:10:11+04:00 | commit 2026-10-05T23:10:11+02:00 | Fix non-integer size in customRandom() (#616)
+ccb0e6e | author 2026-10-05T22:49:11+02:00 | commit 2026-10-05T22:49:11+02:00 | fix: size customRandom's byte request from the ID length (#612)
+ac313f9 | author 2026-10-05T09:43:56+00:00 | commit 2026-10-05T09:43:56+00:00 | Update dependencies
+5a33c04 | author 2026-10-05T09:41:25+00:00 | commit 2026-10-05T09:41:25+00:00 | Backport changelog changes from v3
+bb68abc | author 2026-09-24T07:58:22+10:00 | commit 2026-09-23T23:58:22+02:00 | docs: fix custom generator JSDoc examples (#610)
+57009b5 | author 2026-09-16T16:42:22+02:00 | commit 2026-09-16T16:42:22+02:00 | Update Size Limit
+8041d7d | author 2026-09-14T09:21:11+00:00 | commit 2026-09-14T09:21:11+00:00 | Update dependencies
+b8918c5 | author 2026-09-14T09:20:49+00:00 | commit 2026-09-14T09:20:49+00:00 | Reduce dependencies by moving to Rolldown instead of Webpack for Size Limit
+056d1f0 | author 2026-09-10T18:09:41+00:00 | commit 2026-09-10T18:09:41+00:00 | Backport v3 changes
+45aa324 | author 2026-09-10T17:11:13+00:00 | commit 2026-09-10T17:11:13+00:00 | Stabilize tests
+6268077 | author 2026-09-10T16:57:14+00:00 | commit 2026-09-10T16:57:20+00:00 | Update dependencies
+f7bad1a | author 2026-09-10T16:56:34+00:00 | commit 2026-09-10T16:57:20+00:00 | Use pnpm 12 on CI
+8588e3a | author 2026-09-01T08:46:44-04:00 | commit 2026-09-01T14:46:44+02:00 | Document the alphabet bounds instead of guarding them at runtime (#609)
+07a39d6 | author 2026-08-10T20:13:54+00:00 | commit 2026-08-10T20:13:54+00:00 | Update dependencies
+9247b6d | author 2026-08-03T10:43:20+00:00 | commit 2026-08-03T10:43:20+00:00 | Release 6.0.1 version
+880b117 | author 2026-08-03T10:42:00+00:00 | commit 2026-08-03T10:42:00+00:00 | Update dependencies
+2ea9d64 | author 2026-08-03T10:25:25+00:00 | commit 2026-08-03T10:25:25+00:00 | Backport release in ChangeLog
+1a1fee4 | author 2026-07-29T10:02:20+02:00 | commit 2026-07-29T10:02:20+02:00 | Update dependencies (#604)
+41aceb1 | author 2026-07-29T03:57:59-04:00 | commit 2026-07-29T09:57:59+02:00 | simplify (#603)
+b49a237 | author 2026-07-23T11:33:57+00:00 | commit 2026-07-23T11:33:57+00:00 | Update EM banner
+c6246e0 | author 2026-07-16T09:03:13+00:00 | commit 2026-07-16T09:03:13+00:00 | Move back to latest pnpm 11
+2b7d22e | author 2026-07-15T08:44:48+00:00 | commit 2026-07-15T08:44:48+00:00 | Update CI actions
+a3d2eda | author 2026-07-15T08:44:10+00:00 | commit 2026-07-15T08:44:10+00:00 | Fix step name
+0e570ee | author 2026-07-14T18:22:20+00:00 | commit 2026-07-14T18:22:20+00:00 | Make CI actions a little safer
+c0779bd | author 2026-07-14T17:01:40+00:00 | commit 2026-07-14T17:01:40+00:00 | Update docs
+dbdf1f9 | author 2026-07-14T16:55:44+00:00 | commit 2026-07-14T16:55:44+00:00 | Fix pnpm on CI
+34032ab | author 2026-07-14T16:46:35+00:00 | commit 2026-07-14T16:46:35+00:00 | Remove benchmark env note since we are now using CI
+4dacb10 | author 2026-07-12T15:10:36+00:00 | commit 2026-07-12T15:10:36+00:00 | Release 6.0.0 version
+09545ea | author 2026-07-12T14:26:38+00:00 | commit 2026-07-12T14:26:38+00:00 | Simplify CLI for modern Node.js
+0966ccb | author 2026-07-12T14:20:20+00:00 | commit 2026-07-12T14:20:20+00:00 | Remove obvious comment
+b5a0590 | author 2026-07-12T14:18:26+00:00 | commit 2026-07-12T14:18:26+00:00 | Update docs
+0501d9c | author 2026-07-12T14:18:22+00:00 | commit 2026-07-12T14:18:22+00:00 | Fix alphabet duplication
+87f2821 | author 2026-07-12T08:45:10+00:00 | commit 2026-07-12T08:45:10+00:00 | Remove unnecessary import for modern Node.js
+6a73bf8 | author 2026-07-12T08:43:15+00:00 | commit 2026-07-12T08:43:15+00:00 | Simplfy strings
+57a250c | author 2026-07-12T08:42:37+00:00 | commit 2026-07-12T08:42:37+00:00 | Simplify code
+1a97659 | author 2026-07-12T08:37:59+00:00 | commit 2026-07-12T08:37:59+00:00 | Fix formatting
+1fda937 | author 2026-07-12T08:37:22+00:00 | commit 2026-07-12T08:37:22+00:00 | Remove build files
+abe8796 | author 2026-07-12T08:32:54+00:00 | commit 2026-07-12T08:32:54+00:00 | Backport 3.x changes
+ee764af | author 2026-07-12T08:25:39+00:00 | commit 2026-07-12T08:25:39+00:00 | Update supported versions
+86a13b6 | author 2026-07-12T08:11:08+00:00 | commit 2026-07-12T08:11:08+00:00 | Remove Node.js 18 and 20 support
+b1bb75f | author 2026-07-12T10:08:14+02:00 | commit 2026-07-12T10:08:14+02:00 | Port amazing nope-id optimizations (#602)
+a83bf65 | author 2026-07-11T19:30:57+00:00 | commit 2026-07-11T19:30:57+00:00 | Update dependencies
+44d5b46 | author 2026-06-27T08:09:58+00:00 | commit 2026-06-27T08:09:58+00:00 | Update pnpm install command
+ec6c2dc | author 2026-06-25T01:36:54+02:00 | commit 2026-06-25T01:36:54+02:00 | Remove default arg
+117f6d5 | author 2026-06-25T01:23:03+02:00 | commit 2026-06-25T01:23:03+02:00 | Move to public Dev Container
+6ccc67b | author 2026-06-24T13:33:23+00:00 | commit 2026-06-24T13:33:23+00:00 | Release 5.1.16 version
+6de05d7 | author 2026-06-24T14:32:39+01:00 | commit 2026-06-24T15:32:39+02:00 | fix(non-secure): clamp negative size with a smaller guard (#600)
+3925903 | author 2026-06-21T21:32:08+00:00 | commit 2026-06-21T21:32:08+00:00 | Update dependencies
+0b69554 | author 2026-06-20T13:40:00+00:00 | commit 2026-06-20T13:40:00+00:00 | Release 5.1.15 version
+333c5a0 | author 2026-06-20T13:38:58+00:00 | commit 2026-06-20T13:38:58+00:00 | Backport changelog changes for 3.x
+266eb63 | author 2026-06-20T12:56:45+00:00 | commit 2026-06-20T12:56:45+00:00 | Remove debug code
+a6a94d3 | author 2026-06-20T12:56:31+00:00 | commit 2026-06-20T12:56:31+00:00 | Do not allow to pollute pool
+93fe197 | author 2026-06-20T09:11:23+00:00 | commit 2026-06-20T09:11:23+00:00 | Reduce ID size
+e4b7a9a | author 2026-06-18T19:16:53+00:00 | commit 2026-06-18T19:16:53+00:00 | Release 5.1.14 version
+6bf3469 | author 2026-06-18T19:16:34+00:00 | commit 2026-06-18T19:16:34+00:00 | Update release action
+b2f1cb6 | author 2026-06-18T19:02:51+00:00 | commit 2026-06-18T19:02:51+00:00 | Release 5.1.13 version
+c04e254 | author 2026-06-18T19:01:08+00:00 | commit 2026-06-18T19:01:08+00:00 | Update release action
+625a539 | author 2026-06-18T18:35:19+00:00 | commit 2026-06-18T18:35:19+00:00 | Typo
+e5583b7 | author 2026-06-18T18:31:57+00:00 | commit 2026-06-18T18:31:57+00:00 | Release 5.1.12 version
+77f133b | author 2026-06-18T18:31:48+00:00 | commit 2026-06-18T18:31:48+00:00 | Fix release workflows
+a55f2d0 | author 2026-06-18T17:34:54+00:00 | commit 2026-06-18T17:34:54+00:00 | Copy changes from v3 branch
+4eab463 | author 2026-06-18T17:20:10+00:00 | commit 2026-06-18T17:20:10+00:00 | Typo
+261ac05 | author 2026-06-18T17:19:40+00:00 | commit 2026-06-18T17:19:40+00:00 | Clean up dev dependencies
+eabcade | author 2026-06-18T17:14:46+00:00 | commit 2026-06-18T17:14:46+00:00 | Move to new publish process
+a626ca4 | author 2026-06-16T21:15:22+00:00 | commit 2026-06-16T21:15:22+00:00 | Update dependencies
+59823d9 | author 2026-06-16T21:13:33+00:00 | commit 2026-06-16T21:13:33+00:00 | Typo
+e71d1e3 | author 2026-06-16T21:12:37+00:00 | commit 2026-06-16T21:12:37+00:00 | Use one action to install both Node.js and pnpm
+78f4a02 | author 2026-05-25T22:10:01+02:00 | commit 2026-05-25T22:10:01+02:00 | Update nope-id for benchmark (#593)
+3ceeb59 | author 2026-05-23T22:48:30+02:00 | commit 2026-05-23T22:48:30+02:00 | Remove old husky dir
+e7d205b | author 2026-05-23T18:18:21+02:00 | commit 2026-05-23T18:18:21+02:00 | Add nope-id to benchmark (#591)
+ecd9b6a | author 2026-05-23T16:18:09+00:00 | commit 2026-05-23T16:18:09+00:00 | Update benchmark in docs
+5e0ec55 | author 2026-05-22T21:15:24+00:00 | commit 2026-05-22T21:15:24+00:00 | Update dependencies
+964d1e0 | author 2026-05-09T11:34:29+02:00 | commit 2026-05-09T11:34:29+02:00 | Bump fast-uri from 3.1.0 to 3.1.2 (#588)
+5423cf5 | author 2026-04-30T22:06:17+00:00 | commit 2026-04-30T22:06:17+00:00 | Release 5.1.11 version
+2183894 | author 2026-04-30T22:06:08+00:00 | commit 2026-04-30T22:06:08+00:00 | Backport 3.3.12 changelog
+7087969 | author 2026-04-30T21:21:49+00:00 | commit 2026-04-30T21:21:49+00:00 | Limit ID even more
+013517b | author 2026-04-30T21:20:56+00:00 | commit 2026-04-30T21:20:56+00:00 | Temporary add pnpm-workspace.yaml to npm ignore
+5db09ee | author 2026-04-30T20:47:26+00:00 | commit 2026-04-30T20:47:26+00:00 | Release 5.1.10 version
+be7901a | author 2026-04-30T20:45:27+00:00 | commit 2026-04-30T20:45:27+00:00 | Fix random pool break
+974f73b | author 2026-04-30T20:30:05+00:00 | commit 2026-04-30T20:30:05+00:00 | Structure tests with describe() instead of prefix
+fe3e7ec | author 2026-04-30T20:23:15+00:00 | commit 2026-04-30T20:23:15+00:00 | Update dependencies
+043a7c1 | author 2026-04-30T20:22:17+00:00 | commit 2026-04-30T20:22:17+00:00 | Move to pnpm 11
+e52d946 | author 2026-04-15T14:09:58+00:00 | commit 2026-04-15T14:09:58+00:00 | Release 5.1.9 version
+2c0eec6 | author 2026-04-15T14:09:25+00:00 | commit 2026-04-15T14:09:25+00:00 | Remove docs from npm package
+11c05dc | author 2026-04-15T16:06:55+02:00 | commit 2026-04-15T16:06:55+02:00 | Release 5.1.8 version (#586)
+94953df | author 2026-04-15T15:59:44+02:00 | commit 2026-04-15T15:59:44+02:00 | Fix comment 80 columsn limit (#585)
+e646618 | author 2026-04-15T15:54:52+02:00 | commit 2026-04-15T15:54:52+02:00 | Update benchmark (#584)
+d3030b7 | author 2026-04-15T15:49:18+02:00 | commit 2026-04-15T15:49:18+02:00 | Improve comments (#583)
+e1acf37 | author 2026-04-15T21:37:02+08:00 | commit 2026-04-15T15:37:02+02:00 | Use full byte range in customAlphabet (+ ~75% ops / sec optimisation) (#582)
+f4e7fbe | author 2026-04-12T13:39:03+02:00 | commit 2026-04-12T13:39:03+02:00 | Re-use var in the price of extra 4 bytes of JS bundle size (#581)
+234a6c3 | author 2026-04-12T19:36:39+08:00 | commit 2026-04-12T13:36:39+02:00 | Remove redundant browser step cast (#578)
+7720742 | author 2026-04-12T13:32:46+02:00 | commit 2026-04-12T13:32:46+02:00 | Do not calculate expression twice in Node.js where size is not important (#580)
+f3cb594 | author 2026-04-12T13:30:08+02:00 | commit 2026-04-12T13:30:08+02:00 | Temporary fix oxlint in Zed (#579)
+8c12513 | author 2026-04-12T19:28:18+08:00 | commit 2026-04-12T13:28:18+02:00 | Optimize customAlphabet rejected-byte handling (#577)
+c8c8215 | author 2026-04-12T00:42:40+02:00 | commit 2026-04-12T00:42:40+02:00 | Fix oxlint config (#576)
+6004712 | author 2026-04-12T01:38:57+08:00 | commit 2026-04-11T19:38:57+02:00 | Fix 0-size browser customAlphabet (#575)
+5f43491 | author 2026-04-07T22:00:15+00:00 | commit 2026-04-07T22:00:15+00:00 | Update email
+3574115 | author 2026-04-07T21:59:25+00:00 | commit 2026-04-07T21:59:25+00:00 | Remove shortid from HTML demo to reduce dependencies
+4bf7b85 | author 2026-04-07T21:55:00+00:00 | commit 2026-04-07T21:55:00+00:00 | Move from Prettier and ESLint to oxfmt and oxlint
+7427146 | author 2026-04-07T21:49:41+00:00 | commit 2026-04-07T21:49:41+00:00 | Move to Node.js coverage
+8e822d7 | author 2026-04-07T21:48:23+00:00 | commit 2026-04-07T21:48:23+00:00 | Update dependencies
+780e841 | author 2026-04-07T18:56:00+02:00 | commit 2026-04-07T18:56:00+02:00 | Add SECURITY.txt
+e0f90b4 | author 2026-03-22T23:49:41+00:00 | commit 2026-03-22T23:49:41+00:00 | Update dependencies
+9262a1a | author 2026-03-22T23:49:10+00:00 | commit 2026-03-22T23:49:16+00:00 | Run benchmark only on releases
+0232bae | author 2026-03-15T22:41:26+02:00 | commit 2026-03-15T21:41:26+01:00 | Fix outdated size and links in README translations (#570)
+90f047e | author 2026-03-15T20:12:29+00:00 | commit 2026-03-15T20:12:29+00:00 | Release 5.1.7 version
+7071a42 | author 2026-03-15T18:42:55+00:00 | commit 2026-03-15T18:42:55+00:00 | Fix Node.js 18 support in CLI in another way
+8239c4b | author 2026-03-15T18:40:12+00:00 | commit 2026-03-15T18:40:12+00:00 | Fix CLI support for Node.js 18
+2db7c6b | author 2026-03-15T18:34:37+00:00 | commit 2026-03-15T18:34:37+00:00 | Fix ESLint warnings
+1231ca7 | author 2026-03-15T18:24:35+00:00 | commit 2026-03-15T18:24:41+00:00 | Update clean-publish and ESLint config
+c7ca9e9 | author 2026-03-15T20:06:06+02:00 | commit 2026-03-15T19:06:06+01:00 | Fix outdated info and links in README (#566)
+e0a3080 | author 2026-03-15T18:05:55+00:00 | commit 2026-03-15T18:05:55+00:00 | Clean up code
+e9be4aa | author 2026-03-15T20:05:11+02:00 | commit 2026-03-15T19:05:11+01:00 | Add --version flag to CLI (#563)
+1d6f2ff | author 2026-03-15T18:03:04+00:00 | commit 2026-03-15T18:03:41+00:00 | Improve prebuild control
+d8fba79 | author 2026-03-15T19:57:48+02:00 | commit 2026-03-15T18:57:48+01:00 | Update collision calculator URL in all README translations (#568)
+a1873f7 | author 2026-03-15T19:56:59+02:00 | commit 2026-03-15T18:56:59+01:00 | Fix incorrect import paths in JSDoc examples (#567)
+2cb5255 | author 2026-03-15T19:05:05+02:00 | commit 2026-03-15T18:05:05+01:00 | Clean up config files (#564)
+0d9f226 | author 2026-03-15T19:03:41+02:00 | commit 2026-03-15T18:03:41+01:00 | Fix benchmark for tinybench v6 (#565)
+0e0ab5d | author 2026-03-15T18:33:21+02:00 | commit 2026-03-15T17:33:21+01:00 | Add edge case tests for large IDs and zero-size generation (#562)
+96869c7 | author 2026-03-15T18:28:39+02:00 | commit 2026-03-15T17:28:39+01:00 | fix: update prebuild script and regenerate nanoid.js (#558)
+b31cb61 | author 2026-03-15T16:26:34+00:00 | commit 2026-03-15T16:26:34+00:00 | Add script to check JSR version
+508528f | author 2026-03-15T16:13:17+00:00 | commit 2026-03-15T16:13:17+00:00 | Update nanoid.js
+9188fd5 | author 2026-03-15T16:12:21+00:00 | commit 2026-03-15T16:12:21+00:00 | Add Node.js 24 and 25 to CI
+a3c8cc2 | author 2026-03-15T16:11:47+00:00 | commit 2026-03-15T16:11:54+00:00 | Update dependencies
+7b7b98c | author 2026-03-15T18:09:26+02:00 | commit 2026-03-15T17:09:26+01:00 | chore: use pnpm 10 in benchmark CI job (#560)
+8393408 | author 2026-03-15T18:03:26+02:00 | commit 2026-03-15T17:03:26+01:00 | fix: add explicit types condition to non-secure export (#559)
+47cde3d | author 2026-03-15T18:00:02+02:00 | commit 2026-03-15T17:00:02+01:00 | fix: quote bin path in CLI tests to support paths with spaces (#557)
+dc629c5 | author 2026-03-15T17:57:34+02:00 | commit 2026-03-15T16:57:34+01:00 | docs: add Arabic README translation (#556)
+10914a5 | author 2026-02-24T15:51:09+08:00 | commit 2026-02-24T08:51:09+01:00 | [misc] Replace Swift Implementation in README (#553)
+787a511 | author 2026-02-13T17:57:49+01:00 | commit 2026-02-13T17:57:49+01:00 | Change customRandom signature to accept optional size (#551)
+9d574d2 | author 2025-10-21T08:07:32+02:00 | commit 2025-10-21T08:07:32+02:00 | Bump vite from 7.1.6 to 7.1.11 (#542)
+c6532db | author 2025-09-22T09:45:33+00:00 | commit 2025-09-22T09:45:33+00:00 | Release 5.1.6 version
+8f2fcc6 | author 2025-09-22T09:43:46+00:00 | commit 2025-09-22T09:43:46+00:00 | Pin and update CI actions
+71c042b | author 2025-09-22T09:42:50+00:00 | commit 2025-09-22T09:42:50+00:00 | Update dependencies
+9abd691 | author 2025-09-20T16:48:29+00:00 | commit 2025-09-20T16:48:29+00:00 | Fix benchmark regression
+70bc11f | author 2025-09-20T16:46:32+00:00 | commit 2025-09-20T16:46:32+00:00 | Fix tests
+464d36b | author 2025-09-20T16:43:56+00:00 | commit 2025-09-20T16:43:56+00:00 | Normalize behaviour
+191414f | author 2025-09-17T13:25:29+00:00 | commit 2025-09-17T13:25:29+00:00 | Fix test coverage
+cb3626d | author 2025-09-17T13:18:17+00:00 | commit 2025-09-17T13:18:31+00:00 | Do not allow tose size=0 on Node.js
+095b73d | author 2025-09-17T13:17:41+00:00 | commit 2025-09-17T13:18:31+00:00 | Fix Dev Container support
+3e7d645 | author 2025-09-10T11:19:26+02:00 | commit 2025-09-10T11:19:26+02:00 | Bump vite from 6.2.7 to 6.3.6 (#538)
+713213e | author 2025-08-25T17:40:14+08:00 | commit 2025-08-25T11:40:14+02:00 | fix: `types` should be added into `exports` field (#534)
+6414870 | author 2025-04-30T21:37:24+02:00 | commit 2025-04-30T21:37:24+02:00 | Bump vite from 6.2.6 to 6.2.7 (#532)
+de4dba0 | author 2025-04-18T18:13:48+09:00 | commit 2025-04-18T11:13:48+02:00 | Added Korean version of README.md and links from other files (#531)
+6d48913 | author 2025-04-14T02:41:58+09:00 | commit 2025-04-13T19:41:58+02:00 | Add Japanese README and language selector options (#530)
+6cd9a9b | author 2025-04-11T17:49:00+02:00 | commit 2025-04-11T17:49:00+02:00 | Bump vite from 6.2.5 to 6.2.6 (#529)
+d7cbb0e | author 2025-04-04T17:59:39+02:00 | commit 2025-04-04T17:59:39+02:00 | Bump vite from 6.2.4 to 6.2.5 (#527)
+c49cc11 | author 2025-03-31T21:07:26+02:00 | commit 2025-03-31T21:07:26+02:00 | Bump vite from 6.2.3 to 6.2.4 (#526)
+614eca7 | author 2025-03-25T18:48:14+01:00 | commit 2025-03-25T18:48:14+01:00 | Bump vite from 6.2.2 to 6.2.3 (#525)
+5b1220d | author 2025-03-19T00:09:09+01:00 | commit 2025-03-19T00:09:09+01:00 | Release 5.1.5 version
+e62fd22 | author 2025-03-19T00:08:38+01:00 | commit 2025-03-19T00:08:38+01:00 | Backport changes from 3.x
+991dc53 | author 2025-03-18T22:43:12+00:00 | commit 2025-03-18T22:43:12+00:00 | Update benchmark
+523a74e | author 2025-03-15T22:36:05+01:00 | commit 2025-03-15T22:36:05+01:00 | Release 5.1.4 version
+7772155 | author 2025-03-15T22:34:21+01:00 | commit 2025-03-15T22:34:21+01:00 | Backport Changelog changes from v3
+8e456c2 | author 2025-03-15T21:29:12+00:00 | commit 2025-03-15T21:29:12+00:00 | Update dependencies
+29025b2 | author 2025-03-07T12:34:01+01:00 | commit 2025-03-07T12:34:01+01:00 | Add the first PR author
+2839aac | author 2025-03-07T12:33:30+01:00 | commit 2025-03-07T12:33:30+01:00 | Fix merge conflict
+50b6d96 | author 2025-03-07T12:32:20+01:00 | commit 2025-03-07T12:32:20+01:00 | Fix Expo, #468 (#515)
+32bc9bf | author 2025-03-07T12:31:51+01:00 | commit 2025-03-07T12:31:51+01:00 | Release 5.1.3 version
+fdf72e9 | author 2025-03-07T12:31:04+01:00 | commit 2025-03-07T12:31:04+01:00 | Add 3.x release note
+8754817 | author 2025-03-07T09:26:32+00:00 | commit 2025-03-07T09:26:32+00:00 | Update dependencies
+27ee2c4 | author 2025-03-07T09:25:34+00:00 | commit 2025-03-07T09:25:34+00:00 | Fix React Native with Metro
+c0b7b0c | author 2025-03-02T23:15:11+01:00 | commit 2025-03-02T23:15:11+01:00 | JSR release only for ESM-only branch
+4c1e6b0 | author 2025-02-22T20:47:53+01:00 | commit 2025-02-22T20:47:53+01:00 | Release 5.1.2 version
+d4fb377 | author 2025-02-22T20:46:07+01:00 | commit 2025-02-22T20:46:07+01:00 | Move module docs to .d.ts
+a0a1c85 | author 2025-02-22T20:40:06+01:00 | commit 2025-02-22T20:40:06+01:00 | Rename job
+b66602e | author 2025-02-22T20:39:29+01:00 | commit 2025-02-22T20:39:29+01:00 | Release 5.1.1 version
+6f27f1e | author 2025-02-22T20:31:16+01:00 | commit 2025-02-22T20:31:16+01:00 | Remove Deno since we support it by JSR
+6ed8f57 | author 2025-02-22T20:30:31+01:00 | commit 2025-02-22T20:30:31+01:00 | Add JSR docs
+1e24963 | author 2025-02-22T19:56:47+01:00 | commit 2025-02-22T19:56:47+01:00 | Add opaque type for non-secure generator
+2905bdc | author 2025-02-22T19:47:33+01:00 | commit 2025-02-22T19:47:33+01:00 | Add main module docs
+91fd469 | author 2025-02-22T19:43:57+01:00 | commit 2025-02-22T19:43:57+01:00 | Add JSR release by CI
+0a15f19 | author 2025-02-22T19:08:09+01:00 | commit 2025-02-22T19:08:09+01:00 | Fix JSR docs and size
+5014f1e | author 2025-02-22T18:58:28+01:00 | commit 2025-02-22T18:58:28+01:00 | Add JSR support
+029e8c1 | author 2025-02-22T17:35:52+00:00 | commit 2025-02-22T17:35:52+00:00 | Update ESLint config
+be66774 | author 2025-02-16T22:23:08+01:00 | commit 2025-02-16T22:23:08+01:00 | Remove Web Worker note since it is widly avaiable
+e0f79c9 | author 2025-02-14T22:03:02+01:00 | commit 2025-02-14T22:03:02+01:00 | Release 5.1.0 version
+f7862cb | author 2025-02-14T21:02:02+00:00 | commit 2025-02-14T21:02:02+00:00 | Clean up docs
+8bba7ad | author 2025-02-14T21:00:30+00:00 | commit 2025-02-14T21:00:30+00:00 | Update dependencies
+ea64dc7 | author 2025-02-15T04:51:16+08:00 | commit 2025-02-14T21:51:16+01:00 | Make functions generic so it can cast to opaque (branded) types (#521)
+89f0ab4 | author 2025-01-22T22:39:51+01:00 | commit 2025-01-22T22:39:51+01:00 | chore(readme): updated java library link (#520)
+c44cd52 | author 2025-01-21T21:05:26+01:00 | commit 2025-01-21T21:05:26+01:00 | Bump vite from 6.0.2 to 6.0.9 (#519)
+80e803c | author 2025-01-14T15:29:15+07:00 | commit 2025-01-14T09:29:15+01:00 | Add gleam port (#517)
+90bb934 | author 2025-01-08T21:21:41+01:00 | commit 2025-01-08T21:21:41+01:00 | Clean up docs
+9dcbd55 | author 2025-01-08T21:06:19+01:00 | commit 2025-01-08T21:15:50+01:00 | Move to pnpm 10 on CI
+5681219 | author 2025-01-08T21:59:23+02:00 | commit 2025-01-08T20:59:23+01:00 | Add instructions for dynamic import in README.md (#516)
+078b605 | author 2024-12-09T08:32:02-03:00 | commit 2024-12-09T12:32:02+01:00 | Add a C port to the README (#511)
+20a5910 | author 2024-12-05T09:01:18+00:00 | commit 2024-12-05T09:01:18+00:00 | Update dependencies
+a456c40 | author 2024-12-05T09:58:38+01:00 | commit 2024-12-05T09:58:38+01:00 | Fix Install guide
+f4cf2bc | author 2024-11-26T16:17:42+01:00 | commit 2024-11-26T16:17:42+01:00 | Typo
+00f2a38 | author 2024-11-26T13:02:01+01:00 | commit 2024-11-26T13:02:01+01:00 | Update dependencies
+65a38ac | author 2024-11-26T12:59:31+01:00 | commit 2024-11-26T12:59:31+01:00 | Release 5.0.9 version
+b00d120 | author 2024-11-26T12:58:04+01:00 | commit 2024-11-26T12:58:04+01:00 | Merge after 3.3.8 release
+3044cd5 | author 2024-11-26T12:53:29+01:00 | commit 2024-11-26T12:53:29+01:00 | Release 3.3.8 version
+cdc3edc | author 2024-11-26T12:34:51+01:00 | commit 2024-11-26T12:34:51+01:00 | Update size limit
+4fe3495 | author 2024-11-26T12:34:15+01:00 | commit 2024-11-26T12:34:15+01:00 | Update size limit
+d643045 | author 2024-11-26T03:31:28-08:00 | commit 2024-11-26T12:31:28+01:00 | Fix pool pollution, infinite loop (#510)
+0daa00f | author 2024-11-26T02:54:36-08:00 | commit 2024-11-26T11:54:36+01:00 | Additional fixes and tests for #508 (#509)
+313a14e | author 2024-11-25T20:27:33+00:00 | commit 2024-11-25T20:27:33+00:00 | Update dependencies
+eb2db95 | author 2024-11-25T20:27:05+00:00 | commit 2024-11-25T20:27:05+00:00 | Fix size limit and linting
+9da8f60 | author 2024-11-25T12:25:45-08:00 | commit 2024-11-25T21:25:45+01:00 | Fix pool pollution, infinite loop (#508)
+009b5f4 | author 2024-11-21T10:43:55+01:00 | commit 2024-11-21T10:43:55+01:00 | Bump cross-spawn from 7.0.3 to 7.0.6 (#506)
+6f5b507 | author 2024-11-15T22:48:14+01:00 | commit 2024-11-15T22:48:14+01:00 | Bump @eslint/plugin-kit from 0.2.1 to 0.2.3 (#505)
+55cd90d | author 2024-10-28T12:28:55+01:00 | commit 2024-10-28T12:28:55+01:00 | Release 5.0.8 version
+9fbb8c1 | author 2024-10-28T11:27:36+00:00 | commit 2024-10-28T11:27:36+00:00 | Update dependencies
+6aaafb8 | author 2024-10-28T11:26:33+00:00 | commit 2024-10-28T11:26:33+00:00 | Update size limit
+d6f0d53 | author 2024-10-28T12:24:10+01:00 | commit 2024-10-28T12:24:10+01:00 | use Math.log2 (#504)
+d0548a4 | author 2024-10-24T14:31:59+00:00 | commit 2024-10-24T14:31:59+00:00 | Update dependencies
+41e84d8 | author 2024-08-28T23:30:52+02:00 | commit 2024-08-28T23:30:52+02:00 | Bump webpack from 5.92.1 to 5.94.0 (#493)
+423b229 | author 2024-08-21T21:21:19+00:00 | commit 2024-08-21T21:21:19+00:00 | Add Node.js 20 support
+bacb11b | author 2024-06-25T14:30:12+00:00 | commit 2024-06-25T14:30:12+00:00 | Fix code style
+4bc4dd0 | author 2024-06-25T17:29:15+03:00 | commit 2024-06-25T16:29:15+02:00 | Benchmark refactor (#488)
+69995ab | author 2024-06-25T13:32:43+00:00 | commit 2024-06-25T13:32:43+00:00 | Update benchmark
+e3dfef9 | author 2024-06-25T13:30:44+00:00 | commit 2024-06-25T13:30:44+00:00 | Update dependencies
+1eb7a36 | author 2024-06-25T18:26:55+05:00 | commit 2024-06-25T15:26:55+02:00 | moved benchmark to tibybench (#486)
+51659b4 | author 2024-06-24T17:25:19+03:00 | commit 2024-06-25T13:22:22+00:00 | typo in readme
+235d347 | author 2024-06-25T17:18:06+04:00 | commit 2024-06-25T15:18:06+02:00 | change benchmark to the tinybench (#483)
+2b18fea | author 2024-06-22T17:35:55+02:00 | commit 2024-06-22T17:35:55+02:00 | Typo
+3e281cc | author 2024-06-22T17:34:52+02:00 | commit 2024-06-22T17:34:52+02:00 | Typo
+de33015 | author 2024-06-20T10:25:14+00:00 | commit 2024-06-20T10:25:14+00:00 | Update dependencies
+383cf87 | author 2024-06-11T12:13:59+02:00 | commit 2024-06-11T12:13:59+02:00 | Fix CI
+7ba8d44 | author 2024-06-11T12:10:36+02:00 | commit 2024-06-11T12:10:36+02:00 | Fix test command
+9074361 | author 2024-06-11T12:09:34+02:00 | commit 2024-06-11T12:09:34+02:00 | Update dependencies
+475c1f7 | author 2024-06-11T12:06:04+02:00 | commit 2024-06-11T12:06:04+02:00 | Update lock file
+4ac92e8 | author 2024-06-11T12:05:19+02:00 | commit 2024-06-11T12:05:19+02:00 | Update CI actions
+8bd380f | author 2024-06-11T12:04:41+02:00 | commit 2024-06-11T12:04:41+02:00 | Bump braces from 3.0.2 to 3.0.3 (#479)
+81b5315 | author 2024-06-10T10:43:49+01:00 | commit 2024-06-10T11:43:49+02:00 | Add python fastnanoid (#478)
+36b05dd | author 2024-05-01T01:51:44+02:00 | commit 2024-05-01T01:51:44+02:00 | Update java library (#474)
+2936e81 | author 2024-04-25T12:29:11+02:00 | commit 2024-04-25T12:29:11+02:00 | Move to Node.js 22
+03a6b96 | author 2024-04-25T12:28:55+02:00 | commit 2024-04-25T12:28:55+02:00 | Move to pnpm 9
+a3d7dc5 | author 2024-04-25T12:28:25+02:00 | commit 2024-04-25T12:28:25+02:00 | Add Node.js 22 recommendation
+4d0036f | author 2024-04-07T18:43:29+02:00 | commit 2024-04-07T18:43:29+02:00 | Release 5.0.7 version
+131d4d0 | author 2024-04-07T18:43:01+02:00 | commit 2024-04-07T18:43:01+02:00 | Sort imports
+596a8b2 | author 2024-04-07T18:40:58+02:00 | commit 2024-04-07T18:40:58+02:00 | Move to console colors from Node.js
+df9bb34 | author 2024-04-07T18:39:16+02:00 | commit 2024-04-07T18:39:16+02:00 | Move to flat ESLint config
+d40c8e6 | author 2024-04-07T18:39:02+02:00 | commit 2024-04-07T18:39:02+02:00 | Sort imports
+04727e4 | author 2024-04-07T18:37:12+02:00 | commit 2024-04-07T18:37:12+02:00 | Update dependencies
+ff346fc | author 2024-04-07T19:34:57+03:00 | commit 2024-04-07T18:34:57+02:00 | add scoped name of urlAlphabet which is in export and import in one file (#473)
+5bb460c | author 2024-04-03T20:06:03+02:00 | commit 2024-04-03T20:06:03+02:00 | Bump vite from 5.1.6 to 5.1.7 (#472)
+9244d1c | author 2024-03-11T19:24:02+01:00 | commit 2024-03-11T19:24:02+01:00 | Update dependencies
+4443103 | author 2024-02-21T02:25:49+01:00 | commit 2024-02-21T02:25:49+01:00 | Update translations
+25bbffb | author 2024-02-21T02:23:40+01:00 | commit 2024-02-21T02:23:40+01:00 | Update benchmark
+5f5c5b0 | author 2024-02-20T14:56:13+01:00 | commit 2024-02-20T14:56:13+01:00 | Release 5.0.6 version
+cea4beb | author 2024-02-20T14:55:29+01:00 | commit 2024-02-20T14:55:29+01:00 | Use Github Releases
+97c7eb6 | author 2024-02-20T14:55:11+01:00 | commit 2024-02-20T14:55:11+01:00 | Update CI actions
+7f66920 | author 2024-02-20T14:54:35+01:00 | commit 2024-02-20T14:54:35+01:00 | Update dependencies
+c42b9b7 | author 2024-02-20T14:53:17+01:00 | commit 2024-02-20T14:53:17+01:00 | Try to fix Expo support
+61a0877 | author 2024-02-01T21:06:58+01:00 | commit 2024-02-01T21:06:58+01:00 | Release 5.0.5 version
+4db3464 | author 2024-02-01T21:05:30+01:00 | commit 2024-02-01T21:05:30+01:00 | Reduce size
+7863ce5 | author 2024-02-01T21:01:14+01:00 | commit 2024-02-01T21:01:14+01:00 | Update size
+3d4b9f0 | author 2024-02-01T21:01:11+01:00 | commit 2024-02-01T21:01:11+01:00 | Update pre-build
+78e405c | author 2024-02-01T20:52:04+01:00 | commit 2024-02-01T20:52:04+01:00 | Clean up code style
+70409a3 | author 2024-02-01T21:50:32+02:00 | commit 2024-02-01T20:50:32+01:00 | Much faster implementation (#466)
+dfcfcc6 | author 2024-02-01T20:41:23+01:00 | commit 2024-02-01T20:41:23+01:00 | Add browser nanoid to benchmark
+9591181 | author 2024-02-01T20:37:03+01:00 | commit 2024-02-01T20:37:03+01:00 | Update dependencies
+f908102 | author 2024-01-20T02:33:49+01:00 | commit 2024-01-20T02:33:49+01:00 | Bump vite from 5.0.5 to 5.0.12 (#463)
+5483e22 | author 2023-12-06T06:38:07+01:00 | commit 2023-12-06T06:38:07+01:00 | Update dependencies
+86c706b | author 2023-12-06T06:37:27+01:00 | commit 2023-12-06T06:37:27+01:00 | Bump vite from 5.0.4 to 5.0.5 (#460)
+bad777f | author 2023-12-02T04:11:43+01:00 | commit 2023-12-02T04:11:43+01:00 | Release 5.0.4 version
+7e4d3d3 | author 2023-12-02T04:11:06+01:00 | commit 2023-12-02T04:11:06+01:00 | Update dependencies
+1a56af6 | author 2023-12-02T07:10:10+04:00 | commit 2023-12-02T04:10:10+01:00 | Fixed formating for cli --help message (#459)
+56e8ef9 | author 2023-11-13T02:17:18+01:00 | commit 2023-11-13T02:17:18+01:00 | Update Size Limit
+0452313 | author 2023-11-06T06:21:50+01:00 | commit 2023-11-06T06:21:50+01:00 | Release 5.0.3 version
+cb73426 | author 2023-11-06T06:21:16+01:00 | commit 2023-11-06T06:21:16+01:00 | Update dependencies
+6300c88 | author 2023-11-06T06:19:50+01:00 | commit 2023-11-06T06:19:50+01:00 | Merge v3 changelog
+89d82d2 | author 2023-11-06T06:14:03+01:00 | commit 2023-11-06T06:14:03+01:00 | Release 3.3.7 version
+5022c35 | author 2023-11-06T06:05:16+01:00 | commit 2023-11-06T06:05:16+01:00 | Update dual-publish
+3e7a8e5 | author 2023-11-06T06:05:03+01:00 | commit 2023-11-06T06:05:03+01:00 | Remove benchmark from CI for v3
+d356144 | author 2023-11-06T06:03:40+01:00 | commit 2023-11-06T06:03:40+01:00 | Fix CI for v3
+37b25df | author 2023-11-06T06:02:43+01:00 | commit 2023-11-06T06:02:43+01:00 | Move to pnpm 8
+fd693fb | author 2023-11-06T06:00:33+01:00 | commit 2023-11-06T06:00:33+01:00 | Fix header paddings
+1791b8a | author 2023-11-04T16:54:37-05:00 | commit 2023-11-04T22:54:37+01:00 | Fix command-line usage example. (#457)
+2e6330d | author 2023-11-03T17:52:14+01:00 | commit 2023-11-03T17:52:14+01:00 | docs: add a new port for Kotlin in the section 'Other Programming Languages (#456)
+88af1ee | author 2023-10-23T16:48:54+02:00 | commit 2023-10-23T16:48:54+02:00 | Add Node.js 21 to CI
+5ac6b04 | author 2023-10-23T16:48:37+02:00 | commit 2023-10-23T16:48:37+02:00 | Update Size Limit
+45fd836 | author 2023-10-15T14:15:17+02:00 | commit 2023-10-15T14:15:17+02:00 | Try to fix Node.js 18 on CI
+87de3c5 | author 2023-10-15T14:12:14+02:00 | commit 2023-10-15T14:12:14+02:00 | Release 5.0.2 version
+7b6241a | author 2023-10-15T14:10:42+02:00 | commit 2023-10-15T14:10:42+02:00 | Update tests
+67b316a | author 2023-10-15T13:59:55+02:00 | commit 2023-10-15T13:59:55+02:00 | Update dependencies
+4823585 | author 2023-10-15T17:28:18+05:30 | commit 2023-10-15T13:58:18+02:00 | fix(node): use webcrypto export from `node:crypto` (#448)
+d3cf9ad | author 2023-10-15T13:53:46+02:00 | commit 2023-10-15T13:53:54+02:00 | Remove unneceessary flag for npm
+d054efc | author 2023-10-04T00:33:02+02:00 | commit 2023-10-04T00:33:02+02:00 | Bump postcss from 8.4.29 to 8.4.31 (#446)
+e2175e7 | author 2023-09-29T16:43:48+02:00 | commit 2023-09-29T16:43:48+02:00 | Update EM banner
+51005ef | author 2023-09-25T18:49:51+02:00 | commit 2023-09-25T18:49:51+02:00 | Fix docs TOC
+11db353 | author 2023-09-12T21:57:25+02:00 | commit 2023-09-12T21:57:25+02:00 | Return language switcher
+1f3d610 | author 2023-09-12T21:56:43+02:00 | commit 2023-09-12T21:56:43+02:00 | Fix version in docs
+c6c8e33 | author 2023-09-12T21:53:59+02:00 | commit 2023-09-12T21:53:59+02:00 | Release 5.0.1 version
+1fa0a3d | author 2023-09-12T21:53:09+02:00 | commit 2023-09-12T21:53:09+02:00 | Fix Node.js 18 support
+cf151a7 | author 2023-09-12T21:40:42+02:00 | commit 2023-09-12T21:40:42+02:00 | Release 5.0 version

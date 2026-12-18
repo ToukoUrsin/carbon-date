@@ -1,0 +1,20 @@
+a70431b | author 2026-07-29T18:05:46-04:00 | commit 2026-07-29T18:05:46-04:00 | update
+5c98449 | author 2021-03-22T16:54:09-04:00 | commit 2021-03-22T16:54:09-04:00 | Update README.md
+9d275a2 | author 2020-10-28T09:13:57-04:00 | commit 2020-10-28T09:13:57-04:00 | Update README.md
+bb05993 | author 2019-10-08T14:43:46-04:00 | commit 2019-10-08T14:43:46-04:00 | Merge pull request #2 from codemonger11/master
+bb5c996 | author 2019-10-09T00:11:58+05:30 | commit 2019-10-09T00:11:58+05:30 | Update README.md
+b8ea24e | author 2019-02-25T21:08:34-05:00 | commit 2019-02-25T21:08:34-05:00 | Bad repo
+e45511d | author 2019-02-25T21:01:19-05:00 | commit 2019-02-25T21:01:19-05:00 | Will probably not work, but who knows?
+bdcb2c0 | author 2018-05-28T21:38:07-04:00 | commit 2018-05-28T21:38:07-04:00 | adding ref
+11bb5c1 | author 2017-05-15T20:06:37-04:00 | commit 2017-05-15T20:06:37-04:00 | updating faulty function
+746fb2d | author 2017-05-15T20:06:12-04:00 | commit 2017-05-15T20:06:12-04:00 | updating faulty function
+988ab2a | author 2017-05-15T17:03:59-04:00 | commit 2017-05-15T17:03:59-04:00 | elaborating
+a69cc73 | author 2017-05-15T16:58:52-04:00 | commit 2017-05-15T16:58:52-04:00 | https://github.com/lemire/fastrange/issues/1
+b929baf | author 2016-11-29T10:38:35-05:00 | commit 2016-11-29T10:38:35-05:00 | Documenting fast random range.
+3def943 | author 2016-10-17T15:57:43-04:00 | commit 2016-10-17T15:57:43-04:00 | adding extra explanation
+67f53fe | author 2016-10-14T10:49:06-04:00 | commit 2016-10-14T10:49:06-04:00 | marking as c code
+f6e712b | author 2016-10-14T10:38:30-04:00 | commit 2016-10-14T10:38:30-04:00 | Extra doc
+500bdf0 | author 2016-10-14T10:33:46-04:00 | commit 2016-10-14T10:33:46-04:00 | Simplifying the logic
+3ff9574 | author 2016-10-14T10:21:27-04:00 | commit 2016-10-14T10:21:27-04:00 | Minor fixes
+d317c32 | author 2016-10-14T09:57:37-04:00 | commit 2016-10-14T09:57:37-04:00 | Saving....
+5f5e7a4 | author 2016-10-14T08:41:39-04:00 | commit 2016-10-14T08:41:39-04:00 | Initial commit

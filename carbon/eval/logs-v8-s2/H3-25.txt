@@ -1,0 +1,300 @@
+2021810 | author 2025-08-10T09:36:45-07:00 | commit 2025-08-10T11:06:54-07:00 | Added a heartbet kernel module
+a94ea04 | author 2024-12-16T23:21:54-08:00 | commit 2024-12-16T23:21:54-08:00 | Added Mark III schematics
+0c71e74 | author 2024-07-06T07:44:50-07:00 | commit 2024-07-06T07:45:37-07:00 | Added Manual for AVR programmer
+9648364 | author 2024-02-12T12:53:01-08:00 | commit 2024-02-12T12:53:01-08:00 | Added support for Pico and the WaveShare RP2040-Zero
+d2c5a23 | author 2024-02-12T09:05:23-08:00 | commit 2024-02-12T11:14:23-08:00 | Initial version of Bioloid UART for RP2040
+10cc849 | author 2022-02-27T12:17:27-08:00 | commit 2022-02-27T12:17:27-08:00 | Cleaned up style and lint make rules
+69d2fb2 | author 2022-02-27T12:04:36-08:00 | commit 2022-02-27T12:15:34-08:00 | Styleized, linted, updated to match Bioloid namespace
+84c1b5d | author 2022-02-27T10:37:07-08:00 | commit 2022-02-27T10:37:07-08:00 | Stylized
+ed35506 | author 2022-02-25T09:19:30-08:00 | commit 2022-02-25T09:19:30-08:00 | WIP: Started to create a Maze-Runner bioloid gadget
+55509cf | author 2022-02-25T09:15:42-08:00 | commit 2022-02-25T09:17:00-08:00 | Did some cleanup
+760a6b6 | author 2022-01-02T16:29:04-08:00 | commit 2022-01-02T16:29:04-08:00 | Added Exercise Room TV
+09ba233 | author 2021-08-19T17:45:33-07:00 | commit 2021-08-19T17:45:33-07:00 | Added patch panel labels
+98acf72 | author 2021-01-19T08:41:04-08:00 | commit 2021-01-19T08:41:04-08:00 | Updated MakePages.pl
+7b86db7 | author 2020-03-30T15:01:10-07:00 | commit 2020-03-30T15:01:10-07:00 | Added tab count to CountLineEndings
+4bb2a85 | author 2019-11-28T20:56:30-08:00 | commit 2019-11-28T20:56:30-08:00 | Added Darwin support
+945e3c5 | author 2019-02-09T10:59:25-08:00 | commit 2019-02-09T11:00:09-08:00 | Fixed typo in C++ version of CBUF.h
+3dc57db | author 2017-05-09T22:10:24-07:00 | commit 2017-05-09T22:10:24-07:00 | Fixed an issue in CBUF_Push/CBUF_Pop
+2a5de1b | author 2017-05-09T00:05:11-07:00 | commit 2017-05-09T00:05:11-07:00 | Fixed a side-effect bug in CBUF_Push/CBUF_Pop
+cdbf7f7 | author 2017-03-07T14:09:09-08:00 | commit 2017-03-07T14:09:09-08:00 | StrPrintf: fix a couple typos, replace tabs with spaces
+76d9472 | author 2017-01-23T10:35:18-08:00 | commit 2017-01-23T10:35:18-08:00 | Removed volatile from the CBUF instance.
+8de4fbe | author 2016-10-01T22:51:11-07:00 | commit 2016-10-01T22:51:11-07:00 | Added flasher-m328p
+1052128 | author 2016-10-01T22:42:45-07:00 | commit 2016-10-01T22:42:45-07:00 | Added 55-avrisp.rules
+0e69cf9 | author 2014-10-29T13:00:15-07:00 | commit 2014-10-29T13:03:05-07:00 | Added some notes about 14.04 customizations
+b46283e | author 2014-09-03T08:41:04-07:00 | commit 2014-09-03T08:41:04-07:00 | Removed some extraneous prototypes.
+8ade8a6 | author 2014-07-12T11:17:15-07:00 | commit 2014-07-12T11:17:59-07:00 | Added some documentation on how to use the Switch module.
+6714143 | author 2014-05-28T13:31:49-07:00 | commit 2014-05-28T13:31:49-07:00 | Updates to default environment
+fbe3f10 | author 2014-05-22T22:13:52-07:00 | commit 2014-05-22T22:14:08-07:00 | Fix bioloid uart
+302d39c | author 2014-05-21T18:22:03-07:00 | commit 2014-05-21T18:22:03-07:00 | Move kcalloc outside spinlock.
+2778d14 | author 2014-05-21T17:59:27-07:00 | commit 2014-05-21T18:07:40-07:00 | Apply patch from Jonathan Herbst re change from create_proc_entry to proc_create
+62dd310 | author 2014-05-03T10:20:25-07:00 | commit 2014-05-03T10:20:25-07:00 | Fixed CountLineEndings usage comment.
+05e05f0 | author 2013-12-16T20:36:08-08:00 | commit 2013-12-16T20:37:57-08:00 | Made default bootloader baud rate for uno board be 115200
+f444bb1 | author 2013-12-16T19:03:27-08:00 | commit 2013-12-16T19:03:27-08:00 | Converted to linux line endings. Removed trailing spaces.
+2136848 | author 2013-12-16T18:58:48-08:00 | commit 2013-12-16T18:58:48-08:00 | Updated auxPower to use LED_xxx macros, and to use correct pins.
+8572079 | author 2013-12-15T23:48:19-08:00 | commit 2013-12-15T23:49:14-08:00 | Added support for Arduino Uno
+9f9ccb1 | author 2013-12-02T18:07:22-08:00 | commit 2013-12-02T18:07:22-08:00 | Added resize.c - a tool for setting up COLUMNS and ROWS
+e14f528 | author 2013-11-28T11:14:41-08:00 | commit 2013-11-28T11:15:35-08:00 | Tweaked my git-setup.sh and fixed .gitignore to not ignore bash/bin
+3115b68 | author 2013-11-23T20:58:38-08:00 | commit 2013-11-23T20:58:38-08:00 | Removed references to prog_char since the new avr compiler doesn't support it any more.
+495a913 | author 2013-11-23T20:40:46-08:00 | commit 2013-11-23T20:41:10-08:00 | Updated copyright date in the template.
+a40ca6b | author 2013-11-18T12:47:39-08:00 | commit 2013-11-18T12:47:39-08:00 | Added note about removing brltty and modemmanager since they conflict with various USB devices I use.
+afa5937 | author 2013-11-05T15:24:18-05:00 | commit 2013-11-05T14:11:00-08:00 | Added bioloid-auxPower from Jon.
+82424c3 | author 2013-10-26T22:15:48-07:00 | commit 2013-10-26T22:15:48-07:00 | Added BootHost.log to .gitignore
+831eac1 | author 2013-10-26T22:14:28-07:00 | commit 2013-10-26T22:14:28-07:00 | Updated lcd-test
+ef7e04a | author 2013-10-26T22:13:23-07:00 | commit 2013-10-26T22:13:23-07:00 | Added some LCD supprt to the bootloader on 3pi
+59804d7 | author 2013-10-26T22:11:02-07:00 | commit 2013-10-26T22:11:02-07:00 | Make boothost flush stdin after reseting the target, so that we don't pick up characters sent just before the reset.
+efd3890 | author 2013-10-26T22:10:11-07:00 | commit 2013-10-26T22:10:11-07:00 | Added support for multiplexing inputs on the LCD data lines (the 3pi does this)
+da27020 | author 2013-10-26T10:22:04-07:00 | commit 2013-10-26T10:22:04-07:00 | Updated the LCD API to work with the new toolchain.
+cea6939 | author 2013-10-25T09:44:24-07:00 | commit 2013-10-25T09:44:24-07:00 | Updated avrisp rules for ubuntu 12.04
+4bef0c7 | author 2013-10-25T09:43:38-07:00 | commit 2013-10-25T09:43:38-07:00 | Updated 3pi-rules.mk now that BootHost seems to be working again.
+b08e625 | author 2013-10-25T09:42:26-07:00 | commit 2013-10-25T09:42:51-07:00 | Fixed bug in .cod rule
+1982e52 | author 2013-10-25T09:41:19-07:00 | commit 2013-10-25T09:41:19-07:00 | Updated to use AvrInfo. Added error report if signature isn't found.
+a98a9ae | author 2013-10-25T09:40:09-07:00 | commit 2013-10-25T09:40:09-07:00 | Added ATMega328 and ATMega328P. Sorted by signatire. Removed trailing spaces.
+7f5b1b4 | author 2013-10-25T09:38:31-07:00 | commit 2013-10-25T09:38:31-07:00 | Changed to linux line endings. Updated defaults to match bootloader.
+60a9a7c | author 2013-10-25T09:37:08-07:00 | commit 2013-10-25T09:37:08-07:00 | Updated to work with new toolchain. Verified that 3pi (ATMega328P) works.
+a4789c4 | author 2013-10-24T23:30:05-07:00 | commit 2013-10-24T23:30:05-07:00 | Changed line endings to linux.
+bbcd69a | author 2013-10-24T23:26:35-07:00 | commit 2013-10-24T23:26:35-07:00 | Removed -Wimplicit from C++
+57b69d1 | author 2013-10-24T23:24:10-07:00 | commit 2013-10-24T23:24:10-07:00 | Switch line endings to linux. Cleaned up a couple of compile warnings.
+7927ea6 | author 2013-10-24T23:17:33-07:00 | commit 2013-10-24T23:17:33-07:00 | Support timer frequencies >= 16.384 MHz
+cce90ef | author 2013-09-16T18:14:08-07:00 | commit 2013-09-16T18:15:18-07:00 | Added bin/ and obj/ directories
+ac22ab3 | author 2013-09-16T17:56:57-07:00 | commit 2013-09-16T17:56:57-07:00 | Merge pull request #1 from JonHylands/jhylands-fix-for-atmega32u4
+31ab585 | author 2013-09-16T20:48:30-04:00 | commit 2013-09-16T20:48:30-04:00 | Fix for Timer support for ATmega32u4, plus remove svn rule
+1943f60 | author 2013-08-19T07:51:58-07:00 | commit 2013-08-19T07:54:19-07:00 | Fix seg fault intoduced by the last patch.
+fdfdc87 | author 2013-08-18T22:33:59-07:00 | commit 2013-08-18T22:33:59-07:00 | Added gpio_request
+eb29113 | author 2013-08-18T08:54:31-07:00 | commit 2013-08-18T08:57:23-07:00 | Apparently, calling request_irq doesn't always do a gpio_direction_input.
+a2fb1c2 | author 2013-08-18T08:49:56-07:00 | commit 2013-08-18T08:57:23-07:00 | Added args-env, a variant of arg  which also shows the environment variables.
+a02ef05 | author 2013-04-12T15:20:01-07:00 | commit 2013-04-12T15:20:01-07:00 | Added ~/.startup.d/50-nserror.sh for converting NS_xxx error code constants
+3630610 | author 2013-04-08T10:10:49-07:00 | commit 2013-04-08T10:11:30-07:00 | Added speedtest script for getting daily internet speed data
+8b80553 | author 2012-11-26T00:03:35-08:00 | commit 2012-11-26T00:03:35-08:00 | Started a file about customizations for ZaReason UltraLap430
+5cc8cfc | author 2012-11-23T10:20:43-08:00 | commit 2012-11-23T10:20:43-08:00 | Removed executable permission from all source files in the tree
+1f2e774 | author 2012-11-23T10:09:07-08:00 | commit 2012-11-23T10:09:07-08:00 | Add dave-za to backup script
+fbbb473 | author 2012-11-23T10:08:08-08:00 | commit 2012-11-23T10:08:08-08:00 | Fix size of short opts array to allow for each short option to have a colon
+142e552 | author 2012-06-18T09:41:59-07:00 | commit 2012-06-18T09:41:59-07:00 | Made gpio-lib stuff compatable with C++
+1657c9f | author 2012-06-14T16:51:10-07:00 | commit 2012-06-14T16:51:10-07:00 | CLI for stripping trailing spaces from a file
+f2895a6 | author 2012-06-14T16:50:40-07:00 | commit 2012-06-14T16:50:40-07:00 | Utility for calculating checksum for LPC vectors
+a580163 | author 2012-06-14T16:49:48-07:00 | commit 2012-06-14T16:49:48-07:00 | Simple editline library
+d7c0790 | author 2012-06-14T16:24:25-07:00 | commit 2012-06-14T16:24:25-07:00 | Added .gitignore
+c87365b | author 2012-06-14T15:30:54-07:00 | commit 2012-06-14T15:32:17-07:00 | Old fix to bioloid code to make it endian independent
+b05866c | author 2012-06-14T15:29:52-07:00 | commit 2012-06-14T15:32:17-07:00 | Fixed git setup script to use my gmail account since that's what I use on github
+8f36bdd | author 2012-06-14T15:28:12-07:00 | commit 2012-06-14T15:31:18-07:00 | Fixed gpio-event-drv.c to #include <linux/gpio.h>
+4a56a9d | author 2012-06-14T15:27:16-07:00 | commit 2012-06-14T15:31:18-07:00 | Fixed ssh agent script to check that private key actually exists
+ec11724 | author 2012-06-08T08:43:26-07:00 | commit 2012-06-08T08:43:26-07:00 | Added dave and dave-moz to the backup script
+6757439 | author 2012-06-08T08:42:59-07:00 | commit 2012-06-08T08:42:59-07:00 | Added System Monitor
+5d43b98 | author 2012-06-08T08:42:35-07:00 | commit 2012-06-08T08:42:35-07:00 | Converted to linux line-endings.
+ac1bfdb | author 2012-05-14T17:25:20-07:00 | commit 2012-05-14T17:25:20-07:00 | Added installation of Gnome 3
+2bd9d7e | author 2012-04-27T22:38:14-07:00 | commit 2012-04-27T22:39:19-07:00 | Added dave-moz to backup script
+2639ccf | author 2012-04-27T22:36:34-07:00 | commit 2012-04-27T22:36:34-07:00 | Added version of sertest which uses select
+18f0b18 | author 2012-04-22T12:16:45-07:00 | commit 2012-04-22T12:16:45-07:00 | Added customizations for ubuntu 12.04
+59d6d82 | author 2012-03-27T23:55:43-07:00 | commit 2012-03-27T23:55:43-07:00 | Changed default key to be rsa
+7b21489 | author 2012-03-27T12:26:06-07:00 | commit 2012-03-27T12:26:06-07:00 | Various cleanups
+999a844 | author 2012-02-11T18:18:17+00:00 | commit 2012-02-11T18:18:17+00:00 | Added some checks to validate FREE_RTOS variable
+219e30b | author 2012-02-08T08:40:18+00:00 | commit 2012-02-08T08:40:18+00:00 | Added mbed LED flasher
+f31e0c6 | author 2012-02-03T07:54:47+00:00 | commit 2012-02-03T07:54:47+00:00 | Added -g option for building robovero images
+9cea13b | author 2012-02-02T16:02:32+00:00 | commit 2012-02-02T16:02:32+00:00 | Initial checkin of robovero led flasher using Free-RTOS
+3eebc67 | author 2012-01-27T21:06:50+00:00 | commit 2012-01-27T21:06:50+00:00 | Added script for performing the customizations I like in ubuntu terminal
+a08ebdb | author 2012-01-19T03:17:06+00:00 | commit 2012-01-19T03:17:06+00:00 | Fixed sertest serial port open to not hang waiting for carrier detect when opening the serial port.
+ff84448 | author 2012-01-08T06:34:40+00:00 | commit 2012-01-08T06:34:40+00:00 | Added hello-module example kernel module.
+4598d0a | author 2011-09-25T19:13:49+00:00 | commit 2011-09-25T19:13:49+00:00 | Updated backup so that stdout will get sent to root user
+e91aaa2 | author 2011-09-23T19:54:21+00:00 | commit 2011-09-23T19:54:21+00:00 | Cleanedup startup scripts (executable bits)
+6a4d279 | author 2011-09-21T19:05:58+00:00 | commit 2011-09-21T19:05:58+00:00 | Fixed escaping/quoting on git-setup.sh
+f438c9f | author 2011-09-21T18:54:10+00:00 | commit 2011-09-21T18:54:10+00:00 | Moved some scripts around - added git-setup.sh
+fbe954c | author 2011-09-21T17:38:58+00:00 | commit 2011-09-21T17:38:58+00:00 | Added new script for checking if on wireless network at home
+44601f3 | author 2011-09-21T17:35:29+00:00 | commit 2011-09-21T17:35:29+00:00 | Improved backup.sh checking for wireless network
+59b433a | author 2011-09-21T17:33:38+00:00 | commit 2011-09-21T17:33:38+00:00 | Added trailing white space count to CountLineEndings
+c0990fa | author 2011-09-02T17:42:53+00:00 | commit 2011-09-02T17:42:53+00:00 | Added YELLOW and DARK_YELLOw colors
+c5f4390 | author 2011-09-02T17:02:17+00:00 | commit 2011-09-02T17:02:17+00:00 | Merged in git branch in the prompt
+98bef8c | author 2011-09-02T16:25:13+00:00 | commit 2011-09-02T16:25:13+00:00 | Fixed bug in the aliases startup script
+04e66c6 | author 2011-09-01T22:57:03+00:00 | commit 2011-09-01T22:57:03+00:00 | Added ssh-agent script, useful when ssh'ing from the command line
+b362daf | author 2011-09-01T22:03:12+00:00 | commit 2011-09-01T22:03:12+00:00 | Updated startup scripts
+a8bc183 | author 2011-08-16T22:39:57+00:00 | commit 2011-08-16T22:39:57+00:00 | Moade improvements to AddPath in 02-path.sh
+0671beb | author 2011-08-09T06:14:32+00:00 | commit 2011-08-09T06:14:32+00:00 | Added udev rules for avrisp with avrdude
+16825c0 | author 2011-07-21T15:33:55+00:00 | commit 2011-07-21T15:33:55+00:00 | Apply patch by Philipp Lutz
+4b18185 | author 2011-07-19T08:29:33+00:00 | commit 2011-07-19T08:29:33+00:00 | Updated comments in teensy heartbeat Makefile
+e25b003 | author 2011-07-19T08:28:25+00:00 | commit 2011-07-19T08:28:25+00:00 | Started working on bootloader support for 3pi
+ff4ccfa | author 2011-07-19T08:23:07+00:00 | commit 2011-07-19T08:23:07+00:00 | Updates to support 3pi
+8793afb | author 2011-07-19T08:22:38+00:00 | commit 2011-07-19T08:22:38+00:00 | Updates to LCD code to support scattered data pins. Logging support for teensy
+485a355 | author 2011-07-19T08:21:22+00:00 | commit 2011-07-19T08:21:22+00:00 | New files created for my 3pi robot
+cdd18b4 | author 2011-07-19T04:11:58+00:00 | commit 2011-07-19T04:11:58+00:00 | Fixed spinlock declarations to use DEFINE_SPINLOCK
+e26e3a5 | author 2011-07-14T03:27:31+00:00 | commit 2011-07-14T03:27:31+00:00 | Script from Linux Journal for archiving a CD as an ISO image
+23f0001 | author 2011-06-20T08:30:41+00:00 | commit 2011-06-20T08:30:41+00:00 | Added disassembled code for CONFIG_SMP disabled
+81f2e24 | author 2011-06-20T06:27:13+00:00 | commit 2011-06-20T06:27:13+00:00 | Updated to test mutexes, semaphores, and atomic increment
+9ae4ff7 | author 2011-06-19T06:56:21+00:00 | commit 2011-06-19T06:56:21+00:00 | Fixed gpio makefiles for new gumstix environment Added test-mutex code
+2ed2bc9 | author 2011-05-28T04:25:41+00:00 | commit 2011-05-28T04:25:41+00:00 | Changed shell from sh to bash so that echo works properly
+ab54578 | author 2011-05-27T23:53:52+00:00 | commit 2011-05-27T23:53:52+00:00 | Reverted to build linux app
+c126038 | author 2011-05-27T23:48:46+00:00 | commit 2011-05-27T23:48:46+00:00 | Converted line endings to linux
+ed78cf1 | author 2011-03-29T20:49:36+00:00 | commit 2011-03-29T20:49:36+00:00 | Added UDP client and server samepl programs from http://www.abc.se/~m6695/udp.html
+cd73fe5 | author 2011-02-27T00:51:11+00:00 | commit 2011-02-27T00:51:11+00:00 | Fixed the ioctl and to use unlocked_ioctl insated, for the gpio and gpio_event modules
+1172fc7 | author 2010-12-17T21:57:53+00:00 | commit 2010-12-17T21:57:53+00:00 | Now test for existance of directories before adding to PATH
+eb253fa | author 2010-12-17T21:48:46+00:00 | commit 2010-12-17T21:48:46+00:00 | Now tests for precence of the directory before adding VCStudio to the path
+7074aa3 | author 2010-11-17T08:11:51+00:00 | commit 2010-11-17T08:11:51+00:00 | Checked in some menuing code before I lose it.
+febdfec | author 2010-11-17T08:07:28+00:00 | commit 2010-11-17T08:07:28+00:00 | Added support for Teensy board, along with a heartbeat program. Checked in a few misc changes that haven't yet been checked in (win32 support, and some alias changes)
+2b71273 | author 2010-08-30T15:50:49+00:00 | commit 2010-08-30T15:50:49+00:00 | Doh - removed decimal point from monthStamp as well.
+2088d91 | author 2010-08-01T17:12:52+00:00 | commit 2010-08-01T17:12:52+00:00 | Removed decimal from weekStamp
+e1a22ba | author 2010-07-31T18:30:36+00:00 | commit 2010-07-31T18:30:36+00:00 | Added SRS-Sample code
+4cab0b8 | author 2010-07-31T18:09:13+00:00 | commit 2010-07-31T18:09:13+00:00 | Added Phantom
+1e784bc | author 2010-07-31T18:06:52+00:00 | commit 2010-07-31T18:06:52+00:00 | Added Pulse-Stretcher
+e3bc15a | author 2010-07-31T18:04:10+00:00 | commit 2010-07-31T18:04:10+00:00 | Added code for MRM Loader
+96ee4be | author 2010-07-31T18:00:22+00:00 | commit 2010-07-31T18:00:22+00:00 | Added code for Twister
+b90cf77 | author 2010-07-31T17:56:51+00:00 | commit 2010-07-31T17:56:51+00:00 | Added code for Wedgy
+de8ed48 | author 2010-07-28T20:41:10+00:00 | commit 2010-07-28T20:41:10+00:00 | Bumped revisions
+f74c628 | author 2010-07-28T20:36:18+00:00 | commit 2010-07-28T20:36:18+00:00 | Updates to reflect changes in 2.6.34 kernel
+68b84fd | author 2010-07-28T18:03:25+00:00 | commit 2010-07-28T18:03:25+00:00 | Added #include for slab.h
+139c9f0 | author 2010-07-20T06:15:21+00:00 | commit 2010-07-20T06:15:21+00:00 | Test program which prints its arguments to stdout
+288c618 | author 2010-07-02T04:59:28+00:00 | commit 2010-07-02T04:59:28+00:00 | Fixed bug where missing /dev/gpio-event wasn't being reported properly.
+9f1c755 | author 2010-06-17T06:07:04+00:00 | commit 2010-06-17T06:07:04+00:00 | Added ISR based ADC routines for Arduino
+bd8baea | author 2010-06-09T06:27:02+00:00 | commit 2010-06-09T06:27:02+00:00 | Initial version of Razor 9DOF IMU parser
+09063f5 | author 2010-05-15T17:04:14+00:00 | commit 2010-05-15T17:04:14+00:00 | Cleaned up the header comment for Switch.h
+aba49b7 | author 2010-05-02T06:10:02+00:00 | commit 2010-05-02T06:10:02+00:00 | Added packet parser support for SYNC_WRITE. It can now filter out IDs which it isn't interested in.
+a1768bf | author 2010-04-28T16:24:11+00:00 | commit 2010-04-28T16:24:11+00:00 | Fixed STOP bit definition for 1 stop bit
+c968609 | author 2010-04-09T05:02:05+00:00 | commit 2010-04-09T05:02:05+00:00 | Added gen-dev-type utility (still in progress)
+d4d65e2 | author 2010-03-15T01:20:12+00:00 | commit 2010-03-15T01:20:12+00:00 | Added misc directory
+793e030 | author 2010-03-07T18:53:37+00:00 | commit 2010-03-07T18:53:37+00:00 | Fixed mingw preprocessor .pp file generation
+ffbbc0d | author 2010-03-07T18:52:44+00:00 | commit 2010-03-07T18:52:44+00:00 | Added comment about fuses
+c805d34 | author 2010-03-07T18:52:18+00:00 | commit 2010-03-07T18:52:18+00:00 | Minor improvements to bioloid stuff
+c8255e3 | author 2010-03-07T18:28:16+00:00 | commit 2010-03-07T18:28:16+00:00 | Added fuse settings
+a407d34 | author 2010-03-07T18:25:15+00:00 | commit 2010-03-07T18:25:15+00:00 | Added mingw versions of opendir/readdir/closedir
+207916f | author 2010-03-07T18:24:40+00:00 | commit 2010-03-07T18:24:40+00:00 | Minor improvements to bioloid routines
+bb7b205 | author 2010-03-04T07:55:14+00:00 | commit 2010-03-04T07:55:14+00:00 | Added test program for opendir/readdir/closedir
+fcb37d3 | author 2010-02-11T17:34:52+00:00 | commit 2010-02-11T17:34:52+00:00 | Removed some stale files
+6deb505 | author 2010-02-11T09:37:12+00:00 | commit 2010-02-11T09:37:12+00:00 | Some minor tweaks to get the user-gpio module to work
+411af69 | author 2010-02-11T08:56:05+00:00 | commit 2010-02-11T08:56:05+00:00 | Changed gpio range to be 0-255
+812a1e8 | author 2010-02-11T01:32:29+00:00 | commit 2010-02-11T01:32:29+00:00 | Minor updates
+b35ec2e | author 2010-02-11T01:30:54+00:00 | commit 2010-02-11T01:30:54+00:00 | Added OE recipes for GPIO stuff, etc
+1c5b953 | author 2010-02-10T07:40:42+00:00 | commit 2010-02-10T07:40:42+00:00 | Added initialization script for loading the gpio driver
+a2f4d91 | author 2010-02-10T05:33:56+00:00 | commit 2010-02-10T05:33:56+00:00 | Added /etc/init.d file for gpio-event
+0021c29 | author 2010-02-10T04:59:27+00:00 | commit 2010-02-10T04:59:27+00:00 | Added gpio driver and friends, and gpio-event and friends
+42c0a2d | author 2010-01-22T03:32:51+00:00 | commit 2010-01-22T03:32:51+00:00 | Now enabled irqs if UART is configured to use irq mode
+a6123a9 | author 2010-01-13T19:00:29+00:00 | commit 2010-01-13T19:00:29+00:00 | Initial version of a number formatting routine
+39b2223 | author 2010-01-10T17:52:35+00:00 | commit 2010-01-10T17:52:35+00:00 | Added build instructions
+d4c3835 | author 2010-01-10T17:36:25+00:00 | commit 2010-01-10T17:36:25+00:00 | Removed some compiler warnings
+ca152da | author 2010-01-10T17:34:40+00:00 | commit 2010-01-10T17:34:40+00:00 | Fixed warning flags for C++
+278ef65 | author 2010-01-10T17:16:23+00:00 | commit 2010-01-10T17:16:23+00:00 | Fixed C++ warnings now that warning levels have been enabled
+61f6265 | author 2010-01-10T17:15:24+00:00 | commit 2010-01-10T17:15:24+00:00 | Initial version of sensor device type
+d595f91 | author 2010-01-10T16:56:29+00:00 | commit 2010-01-10T16:56:29+00:00 | Minor cleanup
+f04c673 | author 2010-01-10T16:54:56+00:00 | commit 2010-01-10T16:54:56+00:00 | Turned on warning flags for C++ compiles
+f235b3d | author 2010-01-08T21:27:20+00:00 | commit 2010-01-08T21:27:20+00:00 | Fixed line endings to be linux - updated gumstix support
+693fe21 | author 2010-01-08T21:26:41+00:00 | commit 2010-01-08T21:26:41+00:00 | Updated for gumstix build
+30ec48d | author 2010-01-08T17:37:00+00:00 | commit 2010-01-08T17:37:00+00:00 | Now compiles under linux
+bb173e2 | author 2010-01-08T17:36:18+00:00 | commit 2010-01-08T17:36:18+00:00 | Now compiles under linux
+1f6d9fb | author 2010-01-08T17:27:44+00:00 | commit 2010-01-08T17:27:44+00:00 | Converted files to linux line endings
+8f953d2 | author 2010-01-08T17:26:48+00:00 | commit 2010-01-08T17:26:48+00:00 | Converted files to linux line endings
+a5918eb | author 2010-01-08T17:24:16+00:00 | commit 2010-01-08T17:24:16+00:00 | Added Error.h/cpp support for posix platforms
+1bb9194 | author 2010-01-08T17:23:32+00:00 | commit 2010-01-08T17:23:32+00:00 | Started to add support for NetBus
+67aa0b2 | author 2010-01-03T17:13:48+00:00 | commit 2010-01-03T17:13:48+00:00 | added icon file, minor fix to help file
+2ac15b7 | author 2010-01-03T08:24:20+00:00 | commit 2010-01-03T08:24:20+00:00 | Added missing file
+d1e705f | author 2010-01-03T08:23:05+00:00 | commit 2010-01-03T08:23:05+00:00 | Now adds the bioloid directory to the PATH
+7258b3a | author 2010-01-03T07:42:55+00:00 | commit 2010-01-03T07:42:55+00:00 | Added an installer for the bioloid utility
+4c907d9 | author 2010-01-02T07:09:19+00:00 | commit 2010-01-02T07:09:19+00:00 | Improved the scan command, and fixed the get all to report an error for non-existant devices
+5377b16 | author 2010-01-02T02:42:47+00:00 | commit 2010-01-02T02:42:47+00:00 | Added another missing file, and deleted some errant text that got in.
+4473b99 | author 2010-01-02T02:40:57+00:00 | commit 2010-01-02T02:40:57+00:00 | Added some missing files
+9e022a6 | author 2010-01-01T22:10:50+00:00 | commit 2010-01-01T22:10:50+00:00 | Added documentation
+4ca4e76 | author 2010-01-01T06:31:51+00:00 | commit 2010-01-01T06:31:51+00:00 | bioloid command line utility can now parse reg-*.bld files to get register definitions.
+8bff891 | author 2009-12-27T20:47:54+00:00 | commit 2009-12-27T20:47:54+00:00 | Added set and set-raw commands
+c607c95 | author 2009-12-27T01:09:10+00:00 | commit 2009-12-27T01:09:10+00:00 | Added support for mingw version of bioloid command line tool
+5d9ab23 | author 2009-12-25T06:16:05+00:00 | commit 2009-12-25T06:16:05+00:00 | Removed -rdynamic from cygwin make rules
+22574e9 | author 2009-12-25T06:09:16+00:00 | commit 2009-12-25T06:09:16+00:00 | Added missing file
+ef90bfc | author 2009-12-25T04:28:43+00:00 | commit 2009-12-25T04:28:43+00:00 | Added bioloid command line utility Minor cleanup
+899d714 | author 2009-12-16T01:52:51+00:00 | commit 2009-12-16T01:52:51+00:00 | Added some old Comm software so I don't lose it again
+03c44cc | author 2009-12-04T19:55:18+00:00 | commit 2009-12-04T19:55:18+00:00 | Added work done so far on bioloid command line interface
+30c0119 | author 2009-11-26T20:23:54+00:00 | commit 2009-11-26T20:23:54+00:00 | Added note about being obsolete
+5d7f98c | author 2009-11-26T20:10:53+00:00 | commit 2009-11-26T20:10:53+00:00 | Added backtrace .so file (for linux only)
+616f685 | author 2009-11-26T20:06:17+00:00 | commit 2009-11-26T20:06:17+00:00 | Updated to work with ATMega164P
+46c8140 | author 2009-11-26T20:05:16+00:00 | commit 2009-11-26T20:05:16+00:00 | Updates for hoist stuff and avr-gcc
+2055b64 | author 2009-11-26T20:04:31+00:00 | commit 2009-11-26T20:04:31+00:00 | Added support for ATMega164P
+2927799 | author 2009-11-03T05:26:15+00:00 | commit 2009-11-03T05:26:15+00:00 |  Added routine to convert flash addresses into 32-bit address
+ee067a1 | author 2009-11-03T05:18:35+00:00 | commit 2009-11-03T05:18:35+00:00 | Routine to copy memory from flash using a 32-bit pointer
+656cddc | author 2009-10-30T16:18:29+00:00 | commit 2009-10-30T16:18:29+00:00 | Updated to avrisp mkii rules to work under ubuntu 9.04
+10fca01 | author 2009-10-27T00:37:26+00:00 | commit 2009-10-27T00:37:26+00:00 | Added missing license files and updated the ReadMe
+26f883a | author 2009-10-06T06:14:14+00:00 | commit 2009-10-06T06:14:14+00:00 | Add parsing for --rts-reset option
+6e3cff9 | author 2009-10-01T22:38:45+00:00 | commit 2009-10-01T22:38:45+00:00 | Added backtrace utility, which seems to work under ubuntu
+022e3a7 | author 2009-09-26T19:32:48+00:00 | commit 2009-09-26T19:32:48+00:00 | Removed SIG_USART_xxx macros
+af060bd | author 2009-09-26T18:09:24+00:00 | commit 2009-09-26T18:09:24+00:00 | Checking in modified files so they don't get lost
+3cd0341 | author 2009-09-26T18:08:45+00:00 | commit 2009-09-26T18:08:45+00:00 | Doing some cleanup - checking files which haven't been checked in yet
+390552a | author 2009-09-26T18:08:06+00:00 | commit 2009-09-26T18:08:06+00:00 | Added what I've coded on the 1-wire stuff - not tested yet
+56586f0 | author 2009-09-26T17:45:34+00:00 | commit 2009-09-26T17:45:34+00:00 | Updated SIGNAL macro to the newer ISR macro
+3a96aae | author 2009-09-26T17:40:47+00:00 | commit 2009-09-26T17:40:47+00:00 | Updated to use the ISR macro rather than the SIGNAL macro
+21820aa | author 2009-02-13T17:42:47+00:00 | commit 2009-02-13T17:42:47+00:00 | Added qd-test test app for QD.c and QD.h
+4a8ccde | author 2009-02-12T21:32:58+00:00 | commit 2009-02-12T21:32:58+00:00 | Copied QD.c & QD.h from robostix repository
+da25165 | author 2009-01-14T17:45:07+00:00 | commit 2009-01-14T17:45:07+00:00 | Added volatile to C++ example
+6a5ae92 | author 2009-01-14T17:44:48+00:00 | commit 2009-01-14T17:44:48+00:00 | Fixed a problem where the packet scanner might get confused by 0xFF's in the packet
+8fe685f | author 2008-12-24T03:54:16+00:00 | commit 2008-12-24T03:54:16+00:00 | Added script to replace the copyright notice in a source file
+b63ca0a | author 2008-12-24T03:49:13+00:00 | commit 2008-12-24T03:49:13+00:00 | Updated the copyright notice
+04bfbc5 | author 2008-11-19T03:10:56+00:00 | commit 2008-11-19T03:10:56+00:00 | Added BLD_SendStatus function
+89e9240 | author 2008-09-09T18:05:28+00:00 | commit 2008-09-09T18:05:28+00:00 | Bioloid General I/O Board
+2a99fc4 | author 2008-09-09T18:04:06+00:00 | commit 2008-09-09T18:04:06+00:00 | Update for new fuse settings
+27a865f | author 2008-09-09T18:02:54+00:00 | commit 2008-09-09T18:02:54+00:00 | Update for new board layout
+c05fe44 | author 2008-09-09T18:00:52+00:00 | commit 2008-09-09T18:00:52+00:00 | Simple example for HMC-6343 I2C compass.
+63ab3d2 | author 2008-09-09T17:57:45+00:00 | commit 2008-09-09T17:57:45+00:00 | General I2C hardware interface routines
+eeb633f | author 2008-09-05T19:34:06+00:00 | commit 2008-09-05T19:34:06+00:00 | added ping command
+2ceaf8f | author 2008-09-05T18:57:38+00:00 | commit 2008-09-05T18:57:38+00:00 | Added support for 250k, 500k, and 1M baud.
+f82f34f | author 2008-08-19T14:26:49+00:00 | commit 2008-08-19T14:26:49+00:00 | Changed the name of my HOME WLAN
+44c05bc | author 2008-07-25T04:57:17+00:00 | commit 2008-07-25T04:57:17+00:00 | Added implementation of cfmakeraw for cygwin
+89389d3 | author 2008-05-01T14:19:28+00:00 | commit 2008-05-01T14:19:28+00:00 | New board revision
+eddf7b4 | author 2008-05-01T14:17:33+00:00 | commit 2008-05-01T14:17:33+00:00 | 
+6fc9f27 | author 2008-04-08T22:50:35+00:00 | commit 2008-04-08T22:50:35+00:00 | Added InitUART to the list of functions offered by the API
+6732df2 | author 2008-04-02T05:56:01+00:00 | commit 2008-04-02T05:56:01+00:00 | Added a super simple flasher program
+e1f50f2 | author 2008-03-16T22:02:47+00:00 | commit 2008-03-16T22:02:47+00:00 | Moved alias of open into linux-specific file
+f218fe3 | author 2008-03-11T06:23:11+00:00 | commit 2008-03-11T06:23:11+00:00 | Replaces isn't with isnt to get rid of compiler warnings
+ab46572 | author 2008-03-10T06:07:01+00:00 | commit 2008-03-10T06:07:01+00:00 | Added target for robostix
+ebb6716 | author 2008-03-05T22:00:06+00:00 | commit 2008-03-05T22:00:06+00:00 | Added support for MINGW. Shouldn't produce any error messages if svnversion isn't available
+91cdc93 | author 2008-01-11T08:34:55+00:00 | commit 2008-01-11T08:34:55+00:00 | Added squeak buildroot package
+fbbc32b | author 2008-01-11T05:37:54+00:00 | commit 2008-01-11T05:37:54+00:00 | Added scripts for creating patch files
+ddd0f5f | author 2007-12-24T01:21:04+00:00 | commit 2007-12-24T01:21:04+00:00 | Added code to BootHost to ignore null characters while syncing with bootloader
+2f761b8 | author 2007-12-14T15:01:21+00:00 | commit 2007-12-14T15:01:21+00:00 | Enabled syntax highlighting in dot-vimrc
+7531765 | author 2007-12-08T17:20:06+00:00 | commit 2007-12-08T17:20:06+00:00 | Checked in utility for recovering photos from CF card on Canon Rebel XTi
+2c7c7ab | author 2007-12-05T04:22:32+00:00 | commit 2007-12-05T04:22:32+00:00 | Removed extraneous echo from the log for backup.sh
+1052c37 | author 2007-11-30T15:20:28+00:00 | commit 2007-11-30T15:20:28+00:00 | Backup script I use for backing up my computer
+5dcca22 | author 2007-11-23T05:04:03+00:00 | commit 2007-11-23T05:04:03+00:00 | Updated MakePages.pl to work with linux
+b4d0357 | author 2007-11-22T20:10:52+00:00 | commit 2007-11-22T20:10:52+00:00 | Removed compiler warning from hd.c - updated Makefile
+74a693c | author 2007-11-18T16:57:17+00:00 | commit 2007-11-18T16:57:17+00:00 | Minor changes to reflect my ubuntu setup
+e0e9304 | author 2007-11-14T02:27:59+00:00 | commit 2007-11-14T02:27:59+00:00 | Minor update of temperature profile
+1312c07 | author 2007-11-14T02:25:50+00:00 | commit 2007-11-14T02:25:50+00:00 | Initial version
+9869edb | author 2007-11-14T02:24:16+00:00 | commit 2007-11-14T02:24:16+00:00 | 
+cbb4c2f | author 2007-11-03T07:58:52+00:00 | commit 2007-11-03T07:58:52+00:00 | Minor updates to make things build properly
+3f04477 | author 2007-11-03T07:57:59+00:00 | commit 2007-11-03T07:57:59+00:00 | Allow read-fuses to be used whether fuses are defined or not
+9d6cda7 | author 2007-10-24T14:36:14+00:00 | commit 2007-10-24T14:36:14+00:00 | Added support for mingw build environment
+1837ff3 | author 2007-07-06T14:02:16+00:00 | commit 2007-07-06T14:02:16+00:00 | Added configuration file used by OpenOCD
+3f779b8 | author 2007-07-06T08:19:46+00:00 | commit 2007-07-06T08:19:46+00:00 | Added printf call
+9d2c1d2 | author 2007-07-06T08:19:11+00:00 | commit 2007-07-06T08:19:11+00:00 | Now uses -ggdb all the time, and -O0 when debug=1
+ca783d1 | author 2007-07-04T14:43:48+00:00 | commit 2007-07-04T14:43:48+00:00 | Now assembles crt0.s, if needed
+18f7d12 | author 2007-07-03T18:27:40+00:00 | commit 2007-07-03T18:27:40+00:00 | Added toolchain modifications
+58fd516 | author 2007-07-03T18:13:59+00:00 | commit 2007-07-03T18:13:59+00:00 | Added lpc sample app
+8f29618 | author 2007-07-03T18:03:11+00:00 | commit 2007-07-03T18:03:11+00:00 | Added lpc support
+18bc360 | author 2007-07-03T18:02:11+00:00 | commit 2007-07-03T18:02:11+00:00 | Added lpc support
+47e378e | author 2007-06-23T12:39:48+00:00 | commit 2007-06-23T12:39:48+00:00 | Release Revision 1 Code
+d6fa1a2 | author 2007-06-09T22:38:41+00:00 | commit 2007-06-09T22:38:41+00:00 | Fixed UART1_Write to call UART1_PutChar
+80c75bd | author 2007-05-27T02:55:25+00:00 | commit 2007-05-27T02:55:25+00:00 | fixed and working
+edd6c55 | author 2007-05-26T11:28:26+00:00 | commit 2007-05-26T11:28:26+00:00 | PWM Test using vishay h-bridge
+d85acc4 | author 2007-05-26T11:27:31+00:00 | commit 2007-05-26T11:27:31+00:00 | minor updates
+ffd3238 | author 2007-05-23T07:03:49+00:00 | commit 2007-05-23T07:03:49+00:00 | Fixed DelayMS routine to work with 4.x compiler
+1eb9634 | author 2007-05-23T06:48:45+00:00 | commit 2007-05-23T06:48:45+00:00 | Fixed to work under cygwin
+2154c63 | author 2007-05-23T06:47:00+00:00 | commit 2007-05-23T06:47:00+00:00 | Fixed some checks for LED_ and SW_
+848740c | author 2007-05-22T23:18:17+00:00 | commit 2007-05-22T23:18:17+00:00 | Renamed smc.l to smc_lex.l
+83efc75 | author 2007-05-22T23:11:17+00:00 | commit 2007-05-22T23:11:17+00:00 | Updated to use smc_tab.y rather than smc.y
+d85b0e3 | author 2007-05-22T22:50:19+00:00 | commit 2007-05-22T22:50:19+00:00 | Added missing files for the state machine compiler
+b29b70a | author 2007-05-22T07:07:04+00:00 | commit 2007-05-22T07:07:04+00:00 | Added some doxygen comments
+8aca461 | author 2007-05-22T07:05:02+00:00 | commit 2007-05-22T07:05:02+00:00 | Switched to using boothost
+80e6160 | author 2007-05-22T07:04:10+00:00 | commit 2007-05-22T07:04:10+00:00 | Using avrdude since I moved to linux
+27fb6d8 | author 2007-05-22T07:01:29+00:00 | commit 2007-05-22T07:01:29+00:00 | Added support for assert failure logging
+e50efab | author 2007-05-21T09:23:45+00:00 | commit 2007-05-21T09:23:45+00:00 | Updated to work with the new UART code
+9bbc09a | author 2007-05-21T09:22:46+00:00 | commit 2007-05-21T09:22:46+00:00 | Found some bugs in 8-bit ISR mode. Now samples all 8 channels
+d64133c | author 2007-05-21T09:21:24+00:00 | commit 2007-05-21T09:21:24+00:00 | Trying to figure out why Stinger doesn't detect the white line
+5f1146c | author 2007-05-21T09:20:12+00:00 | commit 2007-05-21T09:20:12+00:00 | Enhanced to allow target specific bootloaders
+18936b6 | author 2007-05-21T07:32:10+00:00 | commit 2007-05-21T07:32:10+00:00 | Improvments - still doesn't work completely
+aaa6c46 | author 2007-05-21T07:31:21+00:00 | commit 2007-05-21T07:31:21+00:00 | Added support for deferred newline
+6ff3c2a | author 2007-05-21T07:29:13+00:00 | commit 2007-05-21T07:29:13+00:00 | Fixed problem with UART code on ATMega8 Fixed problem with 8-bit int ADC code
+b27dd47 | author 2007-05-21T05:51:42+00:00 | commit 2007-05-21T05:51:42+00:00 | Allowd obj & bin dir to be set by the original Makefile
+ebdc052 | author 2007-05-19T07:21:26+00:00 | commit 2007-05-19T07:21:26+00:00 | Added Stinger's source, even though it's not in a working state yet
+96072a1 | author 2007-05-19T07:19:10+00:00 | commit 2007-05-19T07:19:10+00:00 | Added ability to build bootloader for a specific target
+b2372c5 | author 2007-05-04T02:38:35+00:00 | commit 2007-05-04T02:38:35+00:00 | State Machine Compiler works.
+fe8f1e8 | author 2007-04-30T15:42:23+00:00 | commit 2007-04-30T15:42:23+00:00 | Initial version - compiles clean - doesn't work
+5adb3c6 | author 2007-04-02T20:55:18+00:00 | commit 2007-04-02T20:55:18+00:00 | Now disabled RXCIE when disabling the Rx
+49d53fc | author 2007-04-01T08:23:32+00:00 | commit 2007-04-01T08:23:32+00:00 | Latest version of code
+6235f2d | author 2007-04-01T01:32:05+00:00 | commit 2007-04-01T01:32:05+00:00 | Added nettest program for sending data across the network
+8540984 | author 2007-03-31T20:46:28+00:00 | commit 2007-03-31T20:46:28+00:00 | Added SPI bit bang
+78966a8 | author 2007-03-31T19:35:17+00:00 | commit 2007-03-31T19:35:17+00:00 | Added option to use the RTS line to reset the target
+3994ce3 | author 2007-03-30T06:17:08+00:00 | commit 2007-03-30T06:17:08+00:00 | Added serial port RTS test program
+95a90f2 | author 2007-03-29T09:58:43+00:00 | commit 2007-03-29T09:58:43+00:00 | PCB version
+98841db | author 2007-03-29T04:02:57+00:00 | commit 2007-03-29T04:02:57+00:00 | Some miscellaneous PostScript snippets I didn't want to lose
+91c7df5 | author 2007-03-29T04:02:09+00:00 | commit 2007-03-29T04:02:09+00:00 | Fixed to use boothost from the host directory Updated to use the avr-size syntax from 4.1.1
+799ae63 | author 2007-03-29T04:01:02+00:00 | commit 2007-03-29T04:01:02+00:00 | udev rules file for the AVRISP mkII
+85ddb60 | author 2007-03-29T03:59:17+00:00 | commit 2007-03-29T03:59:17+00:00 | Added optional banner Fixed up flags to make work for avr-gcc 4.1.1

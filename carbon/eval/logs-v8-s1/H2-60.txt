@@ -1,0 +1,300 @@
+4cc5576 | author 2026-12-09T17:52:51+00:00 | commit 2026-12-09T17:52:51+00:00 | Merge pull request #2155 from rudy-07/fix-unsigned-uid-formatting
+042936f | author 2026-11-12T13:02:59+05:30 | commit 2026-12-09T23:14:58+05:30 | Process: print UID as unsigned integer in USER and ST_UID columns
+4b114c3 | author 2026-12-08T19:33:04+00:00 | commit 2026-12-08T19:33:04+00:00 | Merge pull request #2184 from BenBE/process-debugger
+15bbdef | author 2026-12-07T19:29:10+01:00 | commit 2026-12-08T20:24:30+01:00 | Collect process tracer information on Darwin
+beb15be | author 2026-12-08T20:24:15+01:00 | commit 2026-12-08T20:24:30+01:00 | Cache collection of process tracing information on Solaris
+c412297 | author 2026-12-07T19:29:00+01:00 | commit 2026-12-07T23:01:20+01:00 | Collect process tracer information on Solaris
+cd3ae7a | author 2026-12-07T19:27:33+01:00 | commit 2026-12-07T22:18:00+01:00 | Collect process tracer information on OpenBSD
+4627a2d | author 2026-12-07T19:27:08+01:00 | commit 2026-12-07T22:18:00+01:00 | Collect process tracer information on NetBSD
+6e4e979 | author 2026-12-07T19:26:25+01:00 | commit 2026-12-07T22:17:59+01:00 | Collect process tracer information on FreeBSD
+9554379 | author 2026-12-07T19:26:03+01:00 | commit 2026-12-07T22:17:59+01:00 | Collect process tracer information on DragonFly BSD
+292bd37 | author 2026-12-07T19:24:17+01:00 | commit 2026-12-07T22:17:59+01:00 | Collect process tracer information on Linux
+0a713d4 | author 2026-12-07T18:16:29+01:00 | commit 2026-12-07T19:29:19+01:00 | Add column to denote processes being debugged
+1a9a496 | author 2026-12-07T15:47:46+01:00 | commit 2026-12-07T15:47:46+01:00 | Merge branch 'fix/tracescreen-pipe-read' of HelloItsJustin/htop
+a78fa0f | author 2026-12-07T17:05:01+05:30 | commit 2026-12-07T19:59:45+05:30 | TraceScreen: keep the tracer pipe as a file descriptor
+3775edd | author 2026-11-30T19:47:08+05:30 | commit 2026-12-07T19:59:31+05:30 | TraceScreen: drain tracer output independently of child exit.
+0eb61f3 | author 2026-12-06T17:15:33+01:00 | commit 2026-12-06T17:15:33+01:00 | Merge branch 'fix/meters-panel-empty-column' of syokensyo/htop
+110b8d7 | author 2026-12-06T17:01:03+01:00 | commit 2026-12-06T17:01:03+01:00 | Improve new Screen creation to overwrite the "New" marker when typing
+6a87110 | author 2026-12-06T16:59:47+01:00 | commit 2026-12-06T16:59:47+01:00 | Add another guard to make new Screen
+4f824b0 | author 2026-12-06T15:44:12+01:00 | commit 2026-12-06T15:44:12+01:00 | Merge branch 'fix/screens-panel-focus-after-cancel' of compiler-segfault/htop
+cf3267a | author 2026-12-06T14:51:58+01:00 | commit 2026-12-06T14:51:58+01:00 | Merge branch 'negated-search-and-filter-terms' of fasterit/htop
+57bf8bb | author 2026-12-06T12:25:20+00:00 | commit 2026-12-06T12:25:20+00:00 | Merge pull request #2182 from cemaliplt/fix-linux-thread-shared-fields
+d33531b | author 2026-12-06T14:46:47+03:00 | commit 2026-12-06T14:46:47+03:00 | Linux: show process-wide values on userland thread rows
+134b4da | author 2026-12-05T12:42:22+00:00 | commit 2026-12-05T12:42:22+00:00 | Merge pull request #2177 from natoscott/ci/ubuntu-2604-glibc
+83ef65b | author 2026-11-30T12:04:12+11:00 | commit 2026-12-05T13:10:05+01:00 | Fix build with glibc 2.43 and newer (const correctness)
+676ecc2 | author 2026-11-30T12:04:12+11:00 | commit 2026-12-05T13:09:45+01:00 | Fix build with glibc 2.43 and newer (C11 extensions)
+411d3ea | author 2026-11-30T12:04:12+11:00 | commit 2026-12-05T13:08:59+01:00 | Fix build with glibc 2.43 and newer (float compare)
+eb2219c | author 2026-11-27T13:35:27+08:00 | commit 2026-11-28T10:04:26+08:00 | ScreensPanel: keep the focus bookkeeping valid after a list change
+a45ef63 | author 2026-11-27T15:38:53+08:00 | commit 2026-11-27T15:38:53+08:00 | MetersPanel: don't move meters in an empty column
+b9dc8aa | author 2026-11-20T20:02:59+00:00 | commit 2026-11-20T20:02:59+00:00 | Merge pull request #2162 from syokensyo/fix/alt-hjkl-child-screens
+8c99e8f | author 2026-11-19T16:30:51+08:00 | commit 2026-11-19T16:30:51+08:00 | Panel: translate Alt-{h,j,k,l} when reading panel input
+21bbc80 | author 2026-11-13T16:12:22+01:00 | commit 2026-11-13T16:13:01+01:00 | Try to work around Dragonfly build CI failure due to git / pcre2 version inconsistency
+adadce1 | author 2026-11-13T15:06:51+01:00 | commit 2026-11-13T15:08:46+01:00 | Negated search and filter terms (prefix with !)
+6655b88 | author 2026-11-11T10:47:26+01:00 | commit 2026-11-11T10:47:26+01:00 | XUtils: add NULL pointer guard to String_contains_i
+5091900 | author 2026-11-05T09:12:30+11:00 | commit 2026-11-05T09:12:30+11:00 | Merge branch 'gpu-percent-after-skip' of github.com:ViderStar/htop into ViderStar-gpu-percent-after-skip
+6a6a474 | author 2026-11-02T21:28:35+00:00 | commit 2026-11-02T21:28:35+00:00 | Merge pull request #2141 from cabhinaba3/darwin-update-process-names
+400e9ea | author 2026-10-25T22:20:10+03:00 | commit 2026-10-25T22:20:35+03:00 | linux: compute GPU% over the time since the last fdinfo scan
+f0e10f3 | author 2026-10-25T02:34:53+01:00 | commit 2026-10-25T02:34:53+01:00 | darwin: respect the update_process_names setting
+394b4a3 | author 2026-10-19T18:03:01+00:00 | commit 2026-10-19T18:03:01+00:00 | Merge pull request #2138 from ravi-arnan/fix-1704-smaps-unknown
+cfe7fe6 | author 2026-10-19T15:57:33+08:00 | commit 2026-10-19T15:57:33+08:00 | pcp: render N/A instead of 0 for unavailable smaps metrics
+2dab1ba | author 2026-10-19T15:57:25+08:00 | commit 2026-10-19T15:57:25+08:00 | linux: render N/A instead of 0 for unreadable smaps metrics
+2cea6c6 | author 2026-10-19T15:57:19+08:00 | commit 2026-10-19T15:57:19+08:00 | general: add SPACESHIP_NUMBER_NA macro to sort unavailable metrics lowest
+05c0af5 | author 2026-10-17T17:06:59+00:00 | commit 2026-10-17T17:06:59+00:00 | Merge pull request #2133 from samm-git/darwin-io-tab
+eb99367 | author 2026-10-17T18:22:05+02:00 | commit 2026-10-17T18:22:05+02:00 | darwin: add I/O screen tab
+19201a8 | author 2026-10-17T18:22:04+02:00 | commit 2026-10-17T18:22:04+02:00 | darwin: add per-process disk I/O columns
+cb613e6 | author 2026-10-16T20:02:17+02:00 | commit 2026-10-16T20:10:12+02:00 | Remove stdlib file I/O overhead when reading environment
+44a59cf | author 2026-10-06T16:23:26-07:00 | commit 2026-10-07T09:48:02+02:00 | docs: fix typo in manual page
+d76b23e | author 2026-10-02T22:45:41+02:00 | commit 2026-10-02T22:45:41+02:00 | Merge branch 'hide-offline-cpus' of Edznux/htop
+bb3ee0a | author 2026-09-27T18:30:55+02:00 | commit 2026-09-27T18:30:55+02:00 | Merge pull request #2123 from jheanlee/freebsd-swap-undercount
+1ec61ed | author 2026-09-27T01:37:09+08:00 | commit 2026-09-27T16:43:32+02:00 | Fix potential swap undercount on FreeBSD
+4bcc8d7 | author 2026-09-27T11:10:01+02:00 | commit 2026-09-27T11:10:54+02:00 | CPUMeter: guard against a NULL first sub-meter when computing the height
+1daf6d9 | author 2026-09-22T10:07:01+02:00 | commit 2026-09-22T10:07:01+02:00 | Merge branch 'jhrcek/manpage' of jhrcek/htop
+2bc145d | author 2026-09-22T08:07:32+02:00 | commit 2026-09-22T08:12:35+02:00 | man: update synopsis
+27b3a59 | author 2026-09-22T08:07:32+02:00 | commit 2026-09-22T08:12:35+02:00 | man: document missing options, consistency fixes
+8ff043d | author 2026-09-20T11:37:27+02:00 | commit 2026-09-20T11:37:27+02:00 | Merge pull request #2115 from prownd/CPUMeter-handle-a-CPU-index-that-does-not-exist-s01
+cbe86e4 | author 2026-09-20T10:51:35+02:00 | commit 2026-09-20T10:51:35+02:00 | Merge pull request #2114 from prownd/settings-always-NUL-terminate-the-per-screen-field-list-s01
+ef9d177 | author 2026-09-20T10:47:14+02:00 | commit 2026-09-20T10:47:14+02:00 | Merge pull request #2116 from prownd/screens-ScreenTabs-do-not-pass-event-codes-to-isalpha-s01
+4e826b9 | author 2026-09-20T10:41:38+02:00 | commit 2026-09-20T10:41:38+02:00 | Merge pull request #2117 from prownd/linux-pcp-cast-to-unsigned-char-for-ctype-functions-s01
+70fc15d | author 2026-09-16T08:20:07-04:00 | commit 2026-09-20T10:16:21+02:00 | RichString: avoid a zero-length VLA in appendnWideColumns
+3082f1e | author 2026-09-20T08:40:27+02:00 | commit 2026-09-20T08:40:27+02:00 | Merge pull request #2120 from prownd/fix-typos-in-comments-and-the-man-page-s01
+4a6a7c9 | author 2026-09-16T08:20:21-04:00 | commit 2026-09-20T00:00:20-04:00 | Fix typos in comments and the man page
+a6e35d3 | author 2026-09-16T08:20:07-04:00 | commit 2026-09-19T23:52:15-04:00 | linux, pcp: cast to unsigned char for ctype functions
+0003295 | author 2026-09-16T08:20:07-04:00 | commit 2026-09-19T23:50:08-04:00 | Screens/ScreenTabs: do not pass event codes to isalpha()
+65c954b | author 2026-09-16T08:19:32-04:00 | commit 2026-09-19T23:37:35-04:00 | Settings: always NUL-terminate the per-screen field list
+57d8fb3 | author 2026-09-16T08:19:50-04:00 | commit 2026-09-19T23:13:25-04:00 | CPUMeter: handle a CPU index that does not exist
+763e498 | author 2026-09-17T09:19:46+02:00 | commit 2026-09-17T09:19:46+02:00 | Harden left horizontal scrolling
+ddc9962 | author 2026-09-16T19:55:45+02:00 | commit 2026-09-16T19:55:45+02:00 | Merge pull request #2109 from fasterit/support-plus-minus-star-on-numpad-for-tree-view
+52f769a | author 2026-09-15T21:51:21+02:00 | commit 2026-09-15T21:51:21+02:00 | Support + / - (toggle tree expand and collapse) and * (same for all branches) on NumPad
+ea817e2 | author 2026-09-15T19:48:29+02:00 | commit 2026-09-15T19:48:29+02:00 | Merge branch 'code-refactor' of GermanAizek/htop
+332ec24 | author 2026-09-15T19:41:25+03:00 | commit 2026-09-15T19:41:25+03:00 | Action/InfoScreen: replace octal character literals with key constants
+2f98336 | author 2026-09-15T19:38:22+03:00 | commit 2026-09-15T19:38:22+03:00 | Action: drop outdated actionCollapseIntoParent keybinding
+90d27d2 | author 2026-09-15T09:50:29+02:00 | commit 2026-09-15T09:50:29+02:00 | Merge branch 'docs/man-max-iterations' of rawsun007/htop
+201cecd | author 2026-09-15T09:26:21+05:30 | commit 2026-09-15T09:26:21+05:30 | Document -n/--max-iterations in the man page
+f0ea593 | author 2026-09-12T01:18:16+02:00 | commit 2026-09-12T01:18:16+02:00 | CPUMeter: name the shared multi-CPU helpers Module_function style
+8fae1fc | author 2026-09-08T21:53:52+02:00 | commit 2026-09-12T00:03:50+02:00 | Add hide_offline_cpus setting to hide offline CPUs in the CPU meters
+07fbb8d | author 2026-09-11T17:20:01+02:00 | commit 2026-09-11T17:20:01+02:00 | Merge pull request #2097 from fasterit/move-htop_history-and-harden-access
+c83c657 | author 2026-09-11T17:18:44+02:00 | commit 2026-09-11T17:18:44+02:00 | Merge pull request #2090 from fasterit/stable-fallback-to-previously-shown-process
+0ddbd1b | author 2026-08-30T14:33:40+02:00 | commit 2026-09-11T17:10:30+02:00 | Make htop_history reside in $XDG_STATE_HOME and harden accessing the file against symlink attacks
+bfbf97a | author 2026-09-11T17:09:56+02:00 | commit 2026-09-11T17:09:56+02:00 | Fix handling of supplied fixed columns argument
+17eb297 | author 2026-08-27T15:36:27+02:00 | commit 2026-09-11T15:01:58+00:00 | Apply review fix from the rabbit (calc out the screenTabs line from header_height)
+166b502 | author 2026-08-27T14:33:32+02:00 | commit 2026-09-11T15:01:56+00:00 | Keep the previously shown process in view when switching threads / kthreads / container visibility
+aefc011 | author 2026-09-11T16:46:29+02:00 | commit 2026-09-11T16:46:29+02:00 | Merge pull request #2085 from fasterit/header-meter-clicks
+f575168 | author 2026-08-27T14:51:39+02:00 | commit 2026-09-11T16:37:16+02:00 | Cover a multi-column text meter click case
+87f0465 | author 2026-08-27T13:28:51+02:00 | commit 2026-09-11T16:37:16+02:00 | Factor out HeaderLayout_getColumnDimensions
+61125b9 | author 2026-08-23T13:14:18+02:00 | commit 2026-09-11T16:37:16+02:00 | Make thr/kthr counters in TasksMeter toggle thread visibility when clicked
+d37a08e | author 2026-08-23T12:09:04+02:00 | commit 2026-09-11T16:37:16+02:00 | Implement click handling for Meters
+f4d3519 | author 2026-08-27T12:52:06+02:00 | commit 2026-09-11T16:37:16+02:00 | Always colour "," in teal, not just when element after (thr/kthr) is active
+4321871 | author 2026-08-23T13:11:28+02:00 | commit 2026-09-11T16:25:40+02:00 | Consistent code comment style
+207b5c1 | author 2026-09-11T15:33:22+02:00 | commit 2026-09-11T15:33:22+02:00 | Merge pull request #2099 from fasterit/keep-N-columns-visible
+12fb25a | author 2026-09-10T17:04:17+02:00 | commit 2026-09-11T15:26:51+02:00 | Keep the first N columns visible
+b9a2a63 | author 2026-09-05T20:38:25+05:30 | commit 2026-09-07T19:00:47+02:00 | XUtils: ignore empty needles in a multi-term filter
+a3dd8ad | author 2026-09-05T11:41:20+02:00 | commit 2026-09-05T11:41:20+02:00 | Fix missing NULL check while parsing /proc/<pid>/stat files
+e0dd9db | author 2026-08-30T13:32:33+02:00 | commit 2026-08-30T13:32:33+02:00 | Merge branch 'merge-dupl-switch-cases' of GermanAizek/htop
+39a084f | author 2026-08-30T13:29:41+02:00 | commit 2026-08-30T13:29:41+02:00 | Merge branch 'remove-redunant-check' of GermanAizek/htop
+19af9bc | author 2026-08-30T13:53:27+03:00 | commit 2026-08-30T13:53:27+03:00 | ScreensPanel: merge duplicate switch case branches
+be899d3 | author 2026-08-30T13:39:00+03:00 | commit 2026-08-30T13:39:00+03:00 | Panel: remove duplicate vertical scroll bounds check
+19fc8c1 | author 2026-08-27T09:41:34+10:00 | commit 2026-08-27T09:41:34+10:00 | Merge branch 'massimomazzariol-fix/vector-count-size-t'
+6d675c5 | author 2026-08-27T09:39:59+10:00 | commit 2026-08-27T09:39:59+10:00 | Merge branch 'fix/vector-count-size-t' of github.com:massimomazzariol/htop into massimomazzariol-fix/vector-count-size-t
+f890110 | author 2026-08-27T09:38:18+10:00 | commit 2026-08-27T09:38:18+10:00 | Merge branch 'darwin-memory-class-order' of github.com:ravi-arnan/htop into ravi-arnan-darwin-memory-class-order
+d58cf3b | author 2026-08-24T19:59:09+02:00 | commit 2026-08-24T19:59:09+02:00 | Merge pull request #2051 from lilu5458/fix/cgroup-column-crash-1913
+a3c0579 | author 2026-08-19T13:15:58+08:00 | commit 2026-08-24T20:39:50+08:00 | darwin: order the memory classes so the used ones come first
+99023d2 | author 2026-08-24T21:26:15+10:00 | commit 2026-08-24T21:26:15+10:00 | Merge branch 'ravi-arnan-pcp-memory-classes'
+9d81938 | author 2026-08-24T21:25:44+10:00 | commit 2026-08-24T21:25:44+10:00 | Merge branch 'pcp-memory-classes' of github.com:ravi-arnan/htop into ravi-arnan-pcp-memory-classes
+1a4504c | author 2026-08-22T17:49:09+02:00 | commit 2026-08-22T17:49:09+02:00 | Merge branch 'config-defaults-hide-threads' of BenBE/htop
+11ded9b | author 2026-08-22T09:13:05+02:00 | commit 2026-08-22T16:41:34+02:00 | Update wording about hide kernel/userland thread toggle keys
+f86fbec | author 2026-08-22T08:55:05+02:00 | commit 2026-08-22T08:55:05+02:00 | Default change: Hide userland threads by default
+96af941 | author 2026-08-21T19:51:28+02:00 | commit 2026-08-21T19:51:28+02:00 | Re-sort immediately on P (sort by CPU), M (sort by memory), N (sort by PID), T (sort by time) hotkeys
+a394ad1 | author 2026-08-21T17:17:35+08:00 | commit 2026-08-21T17:17:35+08:00 | pcp: do not subtract SReclaimable twice from used memory
+cc82463 | author 2026-08-21T17:17:22+08:00 | commit 2026-08-21T17:17:22+08:00 | pcp: match the native order and labels of the Linux memory classes
+3a5f3ee | author 2026-08-20T11:01:24+08:00 | commit 2026-08-20T11:01:24+08:00 | Fix SIGABRT crash when CGROUP column encounters long cgroup paths
+5f17f25 | author 2026-08-19T12:14:04+02:00 | commit 2026-08-19T12:14:04+02:00 | Vector: use size_t for count comparison
+6f33ddd | author 2026-08-16T18:08:17+02:00 | commit 2026-08-16T18:08:17+02:00 | Update version to 3.6.0-dev. Again, again.
+20882b8 | author 2026-08-16T18:00:25+02:00 | commit 2026-08-16T18:02:37+02:00 | Update Changelog, Release 3.5.3
+aa70d01 | author 2026-08-16T14:42:20+02:00 | commit 2026-08-16T14:42:20+02:00 | Merge branch 'docs/man-cpu-meter-legend' of locker95/htop
+a4a5235 | author 2026-08-16T17:37:21+05:00 | commit 2026-08-16T17:37:21+05:00 | docs: document CPU meter segments in the man page
+f32a8c8 | author 2026-08-16T12:33:22+02:00 | commit 2026-08-16T12:33:22+02:00 | Merge branch 'fix-cpu-hotunplug-count' of ravi-arnan/htop
+530de1e | author 2026-08-15T13:47:11+02:00 | commit 2026-08-15T23:42:42+02:00 | Free hColumns before updating header layout
+8da1d45 | author 2026-08-12T19:41:31+02:00 | commit 2026-08-12T19:41:31+02:00 | Merge pull request #2067 from natoscott/fix-coverity-null-hcolumns
+d6ef403 | author 2026-08-12T20:15:38+10:00 | commit 2026-08-12T19:32:09+02:00 | Settings: guard against NULL hColumns in Settings_validateMeters
+936b39d | author 2026-08-12T01:08:45+02:00 | commit 2026-08-12T01:08:45+02:00 | Merge pull request #2066 from GermanAizek/fix-msan-clang-issue
+56d828e | author 2026-08-11T22:55:49+03:00 | commit 2026-08-11T22:55:49+03:00 | Fix Clang MSan sanitizer security issue
+5af0e11 | author 2026-08-11T18:27:44+02:00 | commit 2026-08-11T18:27:44+02:00 | Merge branch 'config-hardening'
+ac6649c | author 2026-08-11T18:26:58+02:00 | commit 2026-08-11T18:26:58+02:00 | Merge pull request #2065 from lilu5458/fix-battery-type-oob
+f0af026 | author 2026-08-11T00:33:05+02:00 | commit 2026-08-11T18:24:45+02:00 | Validate configuration invariants
+f5375a3 | author 2026-08-11T00:31:55+02:00 | commit 2026-08-11T18:24:45+02:00 | Ensure proper state of Header columns
+248fd65 | author 2026-08-11T00:29:28+02:00 | commit 2026-08-11T18:24:45+02:00 | NULL safety when cleaning up screens
+e58c3f0 | author 2026-08-11T00:27:58+02:00 | commit 2026-08-11T18:24:45+02:00 | NULL safety when managing Header columns
+660b253 | author 2026-08-07T21:53:25+02:00 | commit 2026-08-11T18:24:01+02:00 | Ensure sort_key/tree_sort_key read from config is sanitized
+4329f54 | author 2026-08-11T14:54:47+08:00 | commit 2026-08-11T18:05:43+02:00 | linux: fix out-of-bounds access when parsing power supply type
+067ca4d | author 2026-08-11T23:09:02+08:00 | commit 2026-08-11T23:09:02+08:00 | linux: mark a CPU offline when it is unplugged from the middle
+d175f5b | author 2026-08-10T15:20:21+08:00 | commit 2026-08-10T15:20:21+08:00 | linux: release CPU data when a CPU is hot-unplugged
+39a66ba | author 2026-08-07T21:52:03+02:00 | commit 2026-08-07T21:52:03+02:00 | Minor code style optimization
+443a414 | author 2026-08-04T07:32:41+02:00 | commit 2026-08-04T07:32:41+02:00 | Merge pull request #2055 from GermanAizek/strchr
+ffc12c6 | author 2026-08-04T02:41:23+03:00 | commit 2026-08-04T02:41:23+03:00 | XUtils: use strchr instead strstr
+c616dd6 | author 2026-08-03T10:20:20+10:00 | commit 2026-08-03T10:20:20+10:00 | darwin: fix blank STARTTIME and wrong ELAPSED for threads
+7ba14f6 | author 2026-08-02T19:06:58+02:00 | commit 2026-08-02T19:06:58+02:00 | Merge branch 'search-unfollow-fix' of OldUser101/htop
+56eb257 | author 2026-07-25T09:31:27+01:00 | commit 2026-07-25T09:31:27+01:00 | exit follow mode when search or filter is cancelled
+d4297a4 | author 2026-07-19T16:34:25+02:00 | commit 2026-07-19T16:39:25+02:00 | Extend man page to include a External Libraries section on libnl-3 / libnl-genl-3
+255b014 | author 2026-07-19T16:24:32+02:00 | commit 2026-07-19T16:24:32+02:00 | Merge pull request #2047 from ABHIRAMSHIBU/feature/zswap-meters
+fdf6309 | author 2026-07-19T13:43:32+05:30 | commit 2026-07-19T13:44:03+05:30 | Add zswap pool usage meters
+53207de | author 2026-07-18T17:27:16+02:00 | commit 2026-07-18T17:27:16+02:00 | Disable NetBSD build for now as their cdn sends partial files breaking the build consistently
+671df79 | author 2026-07-18T17:15:21+02:00 | commit 2026-07-18T17:15:21+02:00 | Update version to 3.6.0-dev. Again.
+393b224 | author 2026-07-18T17:03:18+02:00 | commit 2026-07-18T17:03:18+02:00 | Update Changelog, Release 3.5.2
+d0c5072 | author 2026-07-18T15:52:32+02:00 | commit 2026-07-18T15:52:32+02:00 | Merge branch 'fix/issue-1982-systemdmeter-newline' of dengzhongyuan365-dev/htop
+eb9859a | author 2026-07-18T10:58:08+02:00 | commit 2026-07-18T10:58:08+02:00 | Merge pull request #2046 from winklemad/fix-reset-on-fork-flag
+4dc18e7 | author 2026-07-18T09:28:45+05:30 | commit 2026-07-18T09:28:45+05:30 | Scheduling: OR in SCHED_RESET_ON_FORK instead of ANDing it
+a97ad96 | author 2026-07-17T17:47:16+02:00 | commit 2026-07-17T17:47:16+02:00 | Add comment on why snprintf instead of xSnprintf (omit error handling)
+5d87093 | author 2026-07-17T17:44:49+02:00 | commit 2026-07-17T17:44:49+02:00 | Merge branch 'fix/issue-1991-trace-fork-error-feedback' of re2zero/htop
+f7e79f9 | author 2026-07-15T17:02:40+02:00 | commit 2026-07-15T17:02:40+02:00 | Merge branch 'fix-cpumeter-segfault' of fasterit/htop
+bf8cc6e | author 2026-07-15T17:01:18+02:00 | commit 2026-07-15T17:01:18+02:00 | Merge branch 'linux-zram' of eworm-de/htop
+bdf4ffc | author 2026-07-15T10:12:58+02:00 | commit 2026-07-15T10:12:58+02:00 | linux: fix reading zram values
+5839bca | author 2026-07-01T15:12:52+08:00 | commit 2026-07-01T15:12:52+08:00 | systemd: fix SystemdMeter parsing when falling back to systemctl show
+1ef4226 | author 2026-06-28T11:57:41+02:00 | commit 2026-06-28T11:57:41+02:00 | Merge pull request #2034 from BenBE/ci-sec-fix
+81ed8c1 | author 2026-06-24T21:15:36+02:00 | commit 2026-06-24T21:15:36+02:00 | Merge pull request #2033 from crocidb/main
+73cf23c | author 2026-06-24T20:38:39+02:00 | commit 2026-06-24T20:38:39+02:00 | Address review feedback from @Explorer09
+bf9d40f | author 2026-06-24T20:19:43+02:00 | commit 2026-06-24T20:23:47+02:00 | Don't persist credentials when cloning the repository for CI
+afd5974 | author 2026-06-24T19:10:47+02:00 | commit 2026-06-24T20:23:47+02:00 | Unified indentation style
+ede50e5 | author 2026-06-24T19:05:46+02:00 | commit 2026-06-24T20:23:47+02:00 | Replace apt-key by signed-by repo spec for clang
+b174af9 | author 2026-06-24T15:55:58+02:00 | commit 2026-06-24T20:11:26+02:00 | freebsd: unifying buffer/cache memory usage for all filesystem cache
+080461b | author 2026-06-24T18:59:47+02:00 | commit 2026-06-24T20:02:52+02:00 | Use consistent CI job naming
+b233e88 | author 2026-06-24T18:52:57+02:00 | commit 2026-06-24T20:02:41+02:00 | Update CI to use $(...) subshell syntax
+f137d5a | author 2026-06-24T07:40:23+02:00 | commit 2026-06-24T07:40:23+02:00 | Merge pull request #2028 from add-uos/main
+bcbebfe | author 2026-06-22T11:36:52+08:00 | commit 2026-06-24T08:53:40+08:00 | desktop: add trailing semicolon to Keywords and expand keyword list
+7ff5716 | author 2026-06-23T22:56:16+02:00 | commit 2026-06-23T22:56:16+02:00 | Merge pull request #2010 from BenBE/remove-openvz
+90369a4 | author 2026-05-25T20:21:54+02:00 | commit 2026-06-23T22:29:54+02:00 | Remove obsolete OpenVZ and VServer support
+287df38 | author 2026-05-26T07:37:21+02:00 | commit 2026-06-23T22:29:54+02:00 | Reduce default token permissions
+254da55 | author 2026-06-22T23:31:22+02:00 | commit 2026-06-22T23:31:22+02:00 | Merge pull request #2027 from htop-dev/dependabot/github_actions/actions/checkout-7
+978b76e | author 2026-06-22T00:32:26+00:00 | commit 2026-06-22T00:32:26+00:00 | Bump actions/checkout from 6 to 7
+f85df09 | author 2026-06-21T23:49:30+02:00 | commit 2026-06-21T23:49:30+02:00 | Merge pull request #2026 from ugolnikovE/issue-1992
+f0d2b7e | author 2026-06-18T23:26:01+03:00 | commit 2026-06-21T20:57:27+03:00 | linux: add M_EPSS column (effective proportional set size)
+6f86c5f | author 2026-06-17T04:14:41+02:00 | commit 2026-06-17T04:29:46+02:00 | Housekeeping: Make count, start, ncol unsigned, removes lots of casting
+143147e | author 2026-06-17T03:42:19+02:00 | commit 2026-06-17T04:29:28+02:00 | Fix segfault when vCPUs are hot-added: resize AllCPUsMeter data->meters array on CPU count change
+e9518b3 | author 2026-06-14T23:56:35+02:00 | commit 2026-06-14T23:56:35+02:00 | PgDown -> PgDn for consistency (introduced in 87c2f29a)
+3896cb8 | author 2026-06-12T00:07:46+02:00 | commit 2026-06-12T00:07:46+02:00 | Merge pull request #2021 from BenBE/sticky-follow
+87c2f29 | author 2026-06-03T23:44:19+02:00 | commit 2026-06-11T23:54:28+02:00 | Introduce sticky_follow setting
+c05187c | author 2026-06-03T23:33:33+02:00 | commit 2026-06-04T15:55:34+02:00 | Unfollow when moving cursor
+d66df1f | author 2026-06-03T16:33:32+08:00 | commit 2026-06-03T16:33:32+08:00 | Show error message when trace feature fails on fork
+98be31b | author 2026-06-03T10:17:31+02:00 | commit 2026-06-03T10:17:31+02:00 | Merge pull request #2020 from BenBE/fork-exit-fixes
+99f456b | author 2026-06-03T10:16:29+02:00 | commit 2026-06-03T10:16:29+02:00 | Merge pull request #2019 from BenBE/openrc-bugfix
+dcee86f | author 2026-06-01T14:50:28+02:00 | commit 2026-06-01T15:01:00+02:00 | Avoid memory leak on error when listing open files
+81fcd80 | author 2026-06-01T13:23:52+02:00 | commit 2026-06-01T15:00:54+02:00 | Simplify interrupted waitpid handling
+6e833bc | author 2026-06-01T12:27:26+02:00 | commit 2026-06-01T15:00:49+02:00 | Properly terminate forked process for TraceScreen
+1dc64b5 | author 2026-06-01T12:22:11+02:00 | commit 2026-06-01T15:00:30+02:00 | Avoid running atexit handlers for forked children
+ca8e1c8 | author 2026-05-31T22:53:32+02:00 | commit 2026-06-01T13:41:07+02:00 | Split runlevel and service count queries
+2247486 | author 2026-06-01T11:21:44+02:00 | commit 2026-06-01T11:21:44+02:00 | Merge pull request #2017 from BenBE/security-process
+3a00221 | author 2026-06-01T11:19:43+02:00 | commit 2026-06-01T11:19:43+02:00 | Merge pull request #1976 from natoscott/fix/macos-memory-used-calculation
+e7409e8 | author 2026-05-31T22:50:40+02:00 | commit 2026-05-31T22:50:40+02:00 | Skip displaying service counts if both values are missing
+b9f4aa0 | author 2026-05-31T22:49:57+02:00 | commit 2026-05-31T22:49:57+02:00 | Use size_t for count tracking
+af14509 | author 2026-05-25T03:25:29-07:00 | commit 2026-05-31T09:19:31+02:00 | Refactor Row_printRate to scale units with a loop
+7709c12 | author 2026-05-30T19:59:28+02:00 | commit 2026-05-30T19:59:28+02:00 | Formalize security process
+3af3426 | author 2026-05-30T12:25:50+02:00 | commit 2026-05-30T12:25:50+02:00 | Merge pull request #2015 from natoscott/fix/darwin-mach-port-leak
+76a0c21 | author 2026-05-29T14:27:33+10:00 | commit 2026-05-29T14:48:18+10:00 | darwin: fix Mach port leak in DarwinProcess_scanThreads()
+ac2cdee | author 2026-05-25T19:22:05+02:00 | commit 2026-05-25T19:22:05+02:00 | Merge pull request #1999 from MatthewLavine/main
+2cc9321 | author 2026-05-17T08:15:20-04:00 | commit 2026-05-25T19:13:57+02:00 | linux: resolve actual executable path for Flatpak processes
+008c621 | author 2026-05-25T15:24:37+02:00 | commit 2026-05-25T15:24:37+02:00 | Merge pull request #2008 from nikhilwankhedee/main
+a75e901 | author 2026-05-24T21:08:33+05:30 | commit 2026-05-25T11:59:56+05:30 | Handle unavailable OOM scores as N/A
+1579d02 | author 2026-05-20T14:07:48+10:00 | commit 2026-05-20T14:07:48+10:00 | Merge branch 'corygabrielsen-docs-dco-signoff'
+0e7cd33 | author 2026-05-20T14:07:43+10:00 | commit 2026-05-20T14:07:43+10:00 | Merge branch 'docs-dco-signoff' of github.com:corygabrielsen/htop into corygabrielsen-docs-dco-signoff
+4f27b9d | author 2026-05-20T12:55:40+10:00 | commit 2026-05-20T12:55:40+10:00 | Merge branch 'coryt push origin maingabrielsen-pcp-metric-null-guard'
+a152b60 | author 2026-05-19T19:32:47-07:00 | commit 2026-05-19T19:53:15-07:00 | Document DCO commit sign-off in AGENTS.md
+c2f1537 | author 2026-05-19T19:13:26-07:00 | commit 2026-05-19T19:28:12-07:00 | pcp: NULL-guard Metric_instanceCount/Offset
+e797e9c | author 2026-05-20T01:27:49+02:00 | commit 2026-05-20T01:27:49+02:00 | Merge branch 'security/c1-control-hardening' of natoscott/htop
+991ab83 | author 2026-05-19T22:54:03+02:00 | commit 2026-05-19T22:54:03+02:00 | Merge pull request #2003 from Komzpa/fix/search-enter-preserve-selection
+7d7baeb | author 2026-05-18T16:06:55+04:00 | commit 2026-05-19T22:48:12+02:00 | Keep search selection followed on confirm
+76b2e01 | author 2026-05-18T16:04:34+10:00 | commit 2026-05-19T17:10:09+10:00 | Filter C1 control characters in addition to C0 and DEL
+af53de4 | author 2026-05-18T10:02:59+10:00 | commit 2026-05-18T11:49:26+10:00 | darwin: fix used memory calculation to match Activity Monitor
+b83a55b | author 2026-05-18T11:05:09+10:00 | commit 2026-05-18T11:05:09+10:00 | Use Char_isControl() in non-wide RichString rendering
+001eb63 | author 2026-05-18T11:03:16+10:00 | commit 2026-05-18T11:03:16+10:00 | Strip control characters from info screen titles
+6d7b439 | author 2026-05-18T10:35:16+10:00 | commit 2026-05-18T10:35:16+10:00 | Guard title truncation against narrow terminal widths
+544880e | author 2026-05-18T10:33:40+10:00 | commit 2026-05-18T10:33:40+10:00 | Cap VLA length in RichString wide-character functions
+b7f9df9 | author 2026-05-15T11:04:29+02:00 | commit 2026-05-15T11:04:29+02:00 | Merge pull request #1996 from BenBE/optarg-asserts
+18fcb1a | author 2026-05-15T01:58:41+02:00 | commit 2026-05-15T02:11:59+02:00 | Force NULL-values in optarg to bail as error
+ddd50bd | author 2026-05-11T00:16:32+02:00 | commit 2026-05-15T02:11:59+02:00 | Add missing asserts for command line argument cases
+086fd8e | author 2026-05-13T15:21:13+10:00 | commit 2026-05-14T09:53:11+10:00 | Add AGENTS.md and CLAUDE.md for AI coding agents
+affc210 | author 2026-05-11T00:23:40+02:00 | commit 2026-05-11T00:23:40+02:00 | Merge pull request #1981 from Explorer09/configure-builtin-ctz
+d30e735 | author 2026-05-04T02:04:40+08:00 | commit 2026-05-09T22:04:15+08:00 | build: Simplify __builtin_ctz check code
+656f9ea | author 2026-05-09T09:12:30-04:00 | commit 2026-05-09T09:12:30-04:00 | Merge branch 'corygabrielsen-htop-wordmark-icons'
+a8366fc | author 2026-05-09T09:11:40-04:00 | commit 2026-05-09T09:11:40-04:00 | Merge branch 'htop-wordmark-icons' of github.com:corygabrielsen/htop into corygabrielsen-htop-wordmark-icons
+60d096f | author 2026-05-09T14:15:13+02:00 | commit 2026-05-09T14:15:13+02:00 | Merge branch 'work/fix-core-id-normalization' of intelfx/htop
+7f1e1b7 | author 2026-05-08T10:33:06+02:00 | commit 2026-05-08T10:33:06+02:00 | Merge branch 'screen-tab-bounds' of Explorer09/htop-1
+64fce83 | author 2026-05-06T13:33:11+08:00 | commit 2026-05-07T23:42:20+08:00 | Prevent another integer overflow in drawScreenTab()
+e8bcf46 | author 2026-05-07T00:29:07+03:00 | commit 2026-05-07T11:49:00+03:00 | linux: fix core ID normalization
+e92007b | author 2026-05-07T09:50:01+02:00 | commit 2026-05-07T09:50:01+02:00 | Document paning the process view in the man page (Shift OR Alt plus Up OR Down)
+2c50a93 | author 2026-05-07T09:13:21+02:00 | commit 2026-05-07T09:13:21+02:00 | Merge branch 'extend-tree-panning-keybindings-for-urxvt' of fasterit/htop
+62c11ba | author 2026-05-07T00:27:54+03:00 | commit 2026-05-07T00:27:54+03:00 | linux: fix comment regarding core ID normalization
+0f86fd3 | author 2026-05-06T17:54:11+02:00 | commit 2026-05-06T17:54:11+02:00 | Extend the keybindings to pan the main tree panel to support urxvt
+5fdb8f5 | author 2026-05-05T18:13:35-07:00 | commit 2026-05-05T23:25:37-07:00 | Add htop-logo.png and use it as the README header
+31b1a15 | author 2026-05-03T20:09:27+02:00 | commit 2026-05-03T20:09:27+02:00 | Merge pull request #1957 from fasterit/stable-tree-view
+06849fd | author 2026-05-03T16:04:07+02:00 | commit 2026-05-03T18:00:02+02:00 | Make Shift-UP / Shift-DOWN scroll the Panel without changing the selection
+d585b83 | author 2026-04-16T11:02:41+02:00 | commit 2026-05-03T17:59:57+02:00 | Add optional stable tree mode argument to -t, document in man page
+265b734 | author 2026-04-12T20:29:35+02:00 | commit 2026-05-03T17:57:35+02:00 | Implement stable tree view
+d061937 | author 2026-05-03T17:46:03+02:00 | commit 2026-05-03T17:46:03+02:00 | Merge pull request #1980 from Theldus/selinuxmeter
+bbec22d | author 2026-04-12T20:24:57+02:00 | commit 2026-05-03T10:58:59+02:00 | Improve following function to work across screens and to be reset with F on an already followed process
+7497016 | author 2026-05-02T18:02:59-03:00 | commit 2026-05-02T18:18:08-03:00 | SELinuxMeter: improve SELinux detection in constrained environments
+c9e594d | author 2026-05-02T11:00:52+02:00 | commit 2026-05-02T11:00:52+02:00 | Merge pull request #1978 from GermanAizek/tcc-compiler
+7f463b0 | author 2026-05-02T11:21:15+03:00 | commit 2026-05-02T11:21:15+03:00 | htop: fix building htop for TCC compiler
+24731bc | author 2026-05-01T16:42:20+02:00 | commit 2026-05-01T16:42:20+02:00 | Merge pull request #1977 from Komzpa/fixer-zram-enoent-probes
+9fe974b | author 2026-05-01T17:22:43+04:00 | commit 2026-05-01T18:04:11+04:00 | linux: avoid repeated zram ENOENT probes
+2618d33 | author 2026-04-29T11:59:34-04:00 | commit 2026-04-29T11:59:34-04:00 | Merge branch 'main' of github.com:htop-dev/htop
+ae424de | author 2026-04-28T16:13:04+02:00 | commit 2026-04-28T16:13:04+02:00 | Update version to 3.6.0-dev
+8284101 | author 2026-04-28T15:55:47+02:00 | commit 2026-04-28T15:55:47+02:00 | Amend Changelog, Release 3.5.1
+7f66716 | author 2026-04-28T15:52:26+02:00 | commit 2026-04-28T15:52:26+02:00 | Merge branch 'date-time-meter-merge' of Explorer09/htop-1
+b9af536 | author 2026-04-24T20:22:55-04:00 | commit 2026-04-28T09:20:47-04:00 | Switch primary timekeeping from struct timeval to struct timespec
+907db44 | author 2026-04-27T07:16:44+02:00 | commit 2026-04-27T07:16:44+02:00 | Merge pull request #1973 from Explorer09/ci-pkg-update
+86b1ad4 | author 2026-04-25T19:41:55+08:00 | commit 2026-04-25T19:41:55+08:00 | CI: Force update package lists in Ubuntu
+27e9353 | author 2026-04-25T09:53:08+10:00 | commit 2026-04-25T09:53:08+10:00 | Add 3.5.1 release notes to ChangeLog
+a8ffde5 | author 2026-04-24T09:47:37-04:00 | commit 2026-04-24T09:47:37-04:00 | Merge branch 'fix-inst-compare'
+cd8f89d | author 2026-04-24T06:44:22-04:00 | commit 2026-04-24T06:44:22-04:00 | pcp: fix dynamic screen column (instance) sorting
+1f7bffa | author 2026-04-23T16:30:46-04:00 | commit 2026-04-23T16:30:46-04:00 | pcp: add Darwin swap metric values and a fallback on Linux
+fb642b0 | author 2026-04-20T05:41:45+08:00 | commit 2026-04-20T05:41:45+08:00 | Merge Date & Time meters' updateValues() functions
+3e9e8c3 | author 2026-04-20T00:25:07+08:00 | commit 2026-04-20T00:25:07+08:00 | Consolidate ClockMeter code with DateTimeMeter code
+dd9d7b1 | author 2026-04-19T17:04:13+02:00 | commit 2026-04-19T17:04:13+02:00 | Merge branch 'backtrace-nullptr' of Explorer09/htop-1
+9692f7f | author 2026-04-19T21:52:21+08:00 | commit 2026-04-19T21:52:21+08:00 | Guard against null pointers in actionBacktrace()
+25460fb | author 2026-04-18T16:59:21+02:00 | commit 2026-04-18T16:59:21+02:00 | Merge pull request #1956 from fasterit/fix-search-function
+39a922c | author 2026-04-12T18:59:51+02:00 | commit 2026-04-17T07:24:30+02:00 | Make search function activate following on find consistently
+93fe4ca | author 2026-04-17T07:23:07+02:00 | commit 2026-04-17T07:24:30+02:00 | Make a panel click abort the search function
+13187f2 | author 2026-04-16T08:51:31+10:00 | commit 2026-04-16T08:51:31+10:00 | Merge branches 'ugolnikovE-issue-492' and 'fix-priv-units'
+2695822 | author 2026-04-16T08:51:17+10:00 | commit 2026-04-16T08:51:17+10:00 | Merge branch 'issue-492' of github.com:ugolnikovE/htop into ugolnikovE-issue-492
+4b86c2f | author 2026-04-16T07:18:07+10:00 | commit 2026-04-16T07:18:07+10:00 | pcp: fix units used when printing M_PRIV memory column values
+d5005f0 | author 2026-04-15T22:36:52+03:00 | commit 2026-04-15T22:36:52+03:00 | pcp: show M_PRIV instead of M_SHARE by default
+eeeeaca | author 2026-04-13T00:36:25+02:00 | commit 2026-04-13T00:36:25+02:00 | Merge pull request #1951 from fasterit/document-version-scheme
+87b09c2 | author 2026-04-12T14:14:52+03:00 | commit 2026-04-12T14:19:37+03:00 | linux: show M_PRIV instead of M_SHARE in default columns
+c5343ae | author 2026-04-11T16:27:42+02:00 | commit 2026-04-11T16:27:42+02:00 | Merge pull request #1952 from EsDmitrii/fix/darwin-memory-unsigned-underflow
+b3826b5 | author 2026-04-10T16:19:57+03:00 | commit 2026-04-11T09:39:00+03:00 | darwin: fix unsigned underflow in memory meter on ARM64
+78b7bb5 | author 2026-04-09T14:00:35+02:00 | commit 2026-04-10T06:51:11+02:00 | Add documentation for the versioning scheme
+ec95a5f | author 2026-04-09T12:42:52+02:00 | commit 2026-04-09T12:42:52+02:00 | Update version to 3.5.1-dev
+a21f043 | author 2026-04-09T12:33:02+02:00 | commit 2026-04-09T12:33:02+02:00 | Release 3.5.0
+6b15bd7 | author 2026-04-07T11:59:46+02:00 | commit 2026-04-07T11:59:46+02:00 | Merge branch 'NetworkIOMeter-label' of eworm-de/htop
+1c53fa0 | author 2026-04-06T05:38:28+08:00 | commit 2026-04-07T11:53:41+02:00 | AvailableMeters: Allow KEY_RECLICK to add a meter
+319d16a | author 2026-04-06T05:19:58+08:00 | commit 2026-04-07T11:48:43+02:00 | Change AvailableMeters function bar to same as AvailableColumns
+d00dc70 | author 2026-04-07T11:00:15+10:00 | commit 2026-04-07T11:00:15+10:00 | Merge branch 'fasterit-fix-cpu-numbering'
+951a87d | author 2026-04-06T19:38:27+02:00 | commit 2026-04-06T19:38:27+02:00 | Make SMT-labeling respect the "Count CPUs from 1 instead of 0" setting, too
+99d903d | author 2026-04-06T19:35:35+02:00 | commit 2026-04-06T19:35:35+02:00 | Fix CPU labeling in MetersPanel depending on "Count CPUs from 1 instead of 0" setting
+270414a | author 2026-04-06T11:51:55+10:00 | commit 2026-04-06T11:51:55+10:00 | ChangeLog entries for salient changes in upcoming 3.5.0 release
+c616371 | author 2026-04-05T18:29:03-04:00 | commit 2026-04-05T19:42:53-04:00 | optimize coreIndex enumeration
+0724863 | author 2026-04-05T16:50:01-04:00 | commit 2026-04-05T16:50:01-04:00 | zero-out cpu0 indices
+772da75 | author 2026-04-05T15:02:02-04:00 | commit 2026-04-05T15:02:02-04:00 | Normalize physical core ID used when showCPUSMTLabels is set
+1ebab17 | author 2026-04-05T19:20:31+02:00 | commit 2026-04-05T19:20:31+02:00 | Merge branch 'line-editor'
+b1cdd93 | author 2026-04-05T12:41:46+02:00 | commit 2026-04-05T19:18:27+02:00 | Cancel move mode on rename
+a6c0734 | author 2026-04-05T12:14:17+02:00 | commit 2026-04-05T19:18:27+02:00 | Fix blinking red cursor on Search and stale yellow highlight bar on Filter
+138df95 | author 2026-04-05T11:34:32+02:00 | commit 2026-04-05T19:18:27+02:00 | Add fix for empty search string handling spotted in BenBE's review
+090cae1 | author 2026-04-05T13:54:02+02:00 | commit 2026-04-05T13:54:02+02:00 | Merge branch 'print-time-format' of Explorer09/htop-1
+60c0f6b | author 2026-04-05T13:47:17+02:00 | commit 2026-04-05T13:47:17+02:00 | Merge branch 'reuse-richstr-panel' of GermanAizek/htop
+73ddf5b | author 2026-04-05T13:13:57+02:00 | commit 2026-04-05T13:13:57+02:00 | Merge pull request #1933 from fasterit/line-editor
+19fc20c | author 2026-03-28T13:32:15+01:00 | commit 2026-04-05T13:06:33+02:00 | Implement line editor for Search, Filter and (re)naming Screens
+b3c8f55 | author 2026-04-05T12:56:23+02:00 | commit 2026-04-05T12:56:23+02:00 | Merge pull request #1935 from fasterit/numberitem-editor
+2e28615 | author 2026-04-05T12:55:28+02:00 | commit 2026-04-05T12:55:28+02:00 | Merge pull request #1938 from fasterit/move-prevSelected-to-panel-class
+708a5cb | author 2026-04-04T14:47:14+02:00 | commit 2026-04-04T14:47:14+02:00 | Work with indices for panel selection updates only
+e4b17ea | author 2026-04-04T14:42:16+02:00 | commit 2026-04-04T14:42:16+02:00 | Determine selected index where needed
+afcee3f | author 2026-04-04T14:06:32+02:00 | commit 2026-04-04T14:06:32+02:00 | Other minor code style changes
+84fb8ad | author 2026-04-04T14:06:14+02:00 | commit 2026-04-04T14:06:14+02:00 | Code style changes for asserts (no space before parens)
+8d482ee | author 2026-04-04T14:05:21+03:00 | commit 2026-04-04T14:05:21+03:00 | panel: reuse single rich str instead two alloc rich str
+43a7fd3 | author 2025-05-10T00:31:18+08:00 | commit 2026-04-02T00:28:08+08:00 | Add a new printing format to Row_printNanoseconds()
+d976903 | author 2025-05-10T00:30:36+08:00 | commit 2026-04-02T00:28:08+08:00 | Row_printNanoseconds() code shrink
+b36021a | author 2025-01-02T05:13:14+08:00 | commit 2026-04-02T00:28:08+08:00 | Row_printTime() code shrink
+29c2885 | author 2025-01-02T02:47:37+08:00 | commit 2026-04-02T00:28:08+08:00 | Row_printKBytes() code shrink
+58f5870 | author 2026-03-31T19:44:21+02:00 | commit 2026-03-31T19:44:21+02:00 | Fix assert in Meter.c
+c030026 | author 2026-03-31T14:24:46+02:00 | commit 2026-03-31T14:24:46+02:00 | NetworkIOMeter: shorten the label
+d9384bf | author 2026-03-31T11:25:39+02:00 | commit 2026-03-31T11:25:39+02:00 | Address review feedback from BenBE
+7d7b164 | author 2026-03-31T11:02:48+02:00 | commit 2026-03-31T11:02:48+02:00 | Move prevSelected from ScreensPanel to Panel
+0462fc5 | author 2026-03-30T14:22:27+02:00 | commit 2026-03-30T14:22:27+02:00 | Merge branch 'readme-arch' of eworm-de/htop

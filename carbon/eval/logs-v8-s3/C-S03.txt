@@ -1,0 +1,221 @@
+a059e89 | author 2019-11-14T21:11:26+00:00 | commit 2019-11-14T21:11:41+00:00 | Updated copyright year; 2018 => 2020
+3af6603 | author 2019-11-14T21:09:33+00:00 | commit 2019-11-14T21:09:33+00:00 | Made lume.reduce check initial value for `nil` instead of `non-truthy`
+5bc2191 | author 2018-12-14T23:10:46+00:00 | commit 2018-12-14T23:10:46+00:00 | Merge pull request #30 from jaythomas/cleanup
+131f9e5 | author 2018-12-08T09:58:40-05:00 | commit 2018-12-08T09:58:40-05:00 | Remove unnecessary expression; Add test First half of the expression returns a boolean already so the second half is redundant
+54ec84b | author 2018-01-08T15:22:13+01:00 | commit 2018-01-08T15:22:13+01:00 | Fixed lume.ripairs() for falsey values; added test
+fc99afa | author 2017-12-10T15:30:04+00:00 | commit 2017-12-10T15:30:04+00:00 | Updated copyright year, moved full license to lume.lua
+f547efc | author 2017-12-10T14:57:56+00:00 | commit 2017-12-10T14:57:56+00:00 | Fixed README punctuation for lume.reduce
+4b9a72d | author 2017-12-10T14:54:27+00:00 | commit 2017-12-10T14:54:27+00:00 | Renamed `lume.set` -> `lume.unique`
+53b5c03 | author 2017-12-10T14:52:02+00:00 | commit 2017-12-10T14:52:02+00:00 | Removed `lume.rgba` (superseded by `lume.color`)
+5dbf5fd | author 2017-02-05T08:20:35+01:00 | commit 2017-02-05T08:20:35+01:00 | Version 2.3.0
+8f40afb | author 2017-02-05T08:11:21+01:00 | commit 2017-02-05T08:11:21+01:00 | Changed header type used on function names in README
+6652e62 | author 2017-02-05T08:09:19+01:00 | commit 2017-02-05T08:09:19+01:00 | Added clearer example for `lume.array()` in README
+afc8886 | author 2017-02-05T08:05:54+01:00 | commit 2017-02-05T08:06:14+01:00 | Updated copyright year: 2016 -> 2017
+d9ed8da | author 2016-09-05T14:13:10+00:00 | commit 2016-09-05T14:13:39+00:00 | Updated copyright year: 2015 -> 2016
+85f61d6 | author 2016-09-05T14:08:49+00:00 | commit 2016-09-05T14:09:58+00:00 | Removed local reference to math.random()
+e057a42 | author 2016-06-21T21:55:59+01:00 | commit 2016-06-21T21:56:24+01:00 | Added `lume.vector()`, updated README and tests
+39abf3f | author 2015-11-23T16:43:18+00:00 | commit 2015-11-23T16:43:18+00:00 | Added `lume.isarray()` to README
+0ef1b8e | author 2015-11-23T16:32:44+00:00 | commit 2015-11-23T16:33:21+00:00 | Exposed internal `isarray()` function as `lume.isarray()`
+d3b65db | author 2015-08-30T10:40:50+00:00 | commit 2015-08-30T10:40:50+00:00 | Version 2.2.3
+3fb4ffc | author 2015-07-23T19:10:53+01:00 | commit 2015-07-23T19:10:53+01:00 | Removed some unused iterator vars
+3e6864c | author 2015-07-23T19:05:56+01:00 | commit 2015-07-23T19:05:56+01:00 | Merge pull request #8 from technomancy/luacheck
+28b4ca2 | author 2015-07-21T07:21:37+07:00 | commit 2015-07-21T07:21:47+07:00 | Pacify Luacheck.
+82c744e | author 2015-06-30T21:45:14+01:00 | commit 2015-06-30T21:45:14+01:00 | Version 2.2.2
+00d7c96 | author 2015-06-25T19:32:25+01:00 | commit 2015-06-25T19:32:25+01:00 | Added support for NaN, inf and -inf to lume.serialize; updated tests
+dbdf9f4 | author 2015-06-06T18:59:59+01:00 | commit 2015-06-06T18:59:59+01:00 | Updated README for lume.serialize changes
+69598f4 | author 2015-06-01T19:47:53+01:00 | commit 2015-06-01T19:47:53+01:00 | Version 2.2.1
+e1c346b | author 2015-05-17T11:37:32+01:00 | commit 2015-05-17T11:37:32+01:00 | Fixed number printing in lume.trace for Lua5.3
+4c6e99c | author 2015-05-17T11:32:37+01:00 | commit 2015-05-17T11:32:37+01:00 | Removed .gitignore file
+3084b07 | author 2015-05-17T11:31:50+01:00 | commit 2015-05-17T11:31:50+01:00 | Renaming of internal serialize func map
+6e3e484 | author 2015-05-16T20:56:41+01:00 | commit 2015-05-16T20:56:41+01:00 | Updated README example for lume.trace()
+42df996 | author 2015-05-16T20:50:42+01:00 | commit 2015-05-16T20:50:42+01:00 | Lots of tweaks to lume.serialize(); circular reference detection
+bdab82d | author 2015-05-16T20:32:00+01:00 | commit 2015-05-16T20:32:00+01:00 | Moved some stuff around in "test" directory
+80a6a6b | author 2015-05-16T20:27:31+01:00 | commit 2015-05-16T20:29:29+01:00 | Changed lume.trace() to output in a nicer format, updated test
+560d3e0 | author 2015-05-02T18:58:24+01:00 | commit 2015-05-02T18:58:24+01:00 | Version 2.2.0
+5b352a4 | author 2015-02-11T20:30:05+01:00 | commit 2015-02-11T20:30:05+01:00 | Changed lume.round() such that 0 results in 0 rather than -0
+5804f23 | author 2015-02-08T15:44:52+01:00 | commit 2015-02-08T15:44:52+01:00 | Missing '.' in README
+d39a40a | author 2015-02-08T15:42:38+01:00 | commit 2015-02-08T15:42:38+01:00 | Added `lume.pick()` to README
+c703c49 | author 2015-02-08T15:39:12+01:00 | commit 2015-02-08T15:40:53+01:00 | Added lume.pick() and tests
+fb95be7 | author 2015-02-08T15:21:08+01:00 | commit 2015-02-08T15:21:08+01:00 | Fixed lume.color example in README
+5201868 | author 2015-02-08T15:18:16+01:00 | commit 2015-02-08T15:19:38+01:00 | Added README section for lume.color()
+d27c16d | author 2015-02-08T15:12:52+01:00 | commit 2015-02-08T15:12:52+01:00 | Added function lume.color() and tests
+fc6316e | author 2015-02-08T14:30:32+01:00 | commit 2015-02-08T14:30:32+01:00 | Removed unused function `iternil()`
+fde8dd8 | author 2015-02-08T14:29:56+01:00 | commit 2015-02-08T14:29:56+01:00 | Removed support of `nil` in lume.ripairs(), updated tests
+721b896 | author 2015-02-08T14:27:38+01:00 | commit 2015-02-08T14:27:38+01:00 | Improved description of `lume.extend()` in README
+12fc7ee | author 2015-02-04T19:37:52+01:00 | commit 2015-02-04T19:37:52+01:00 | Missing language hint on lume.extend's README example
+43b8773 | author 2015-02-04T19:21:56+01:00 | commit 2015-02-04T19:32:46+01:00 | Added function `lume.extend()`, updated README and tests
+a402cd3 | author 2015-02-04T19:13:38+01:00 | commit 2015-02-04T19:13:38+01:00 | Updated test for lume.wordwrap()
+bf3dd8d | author 2015-02-04T19:12:41+01:00 | commit 2015-02-04T19:12:41+01:00 | Changed lume.wordwrap() to better retain existing whitespace
+2a77db4 | author 2014-11-30T21:03:42+00:00 | commit 2014-11-30T21:03:42+00:00 | Version 2.1.0
+8b8b5f7 | author 2014-11-26T21:01:03+00:00 | commit 2014-11-26T21:02:04+00:00 | Changed lume.reduce() to support non-array tables, updated tests
+9819f4a | author 2014-11-26T20:42:44+00:00 | commit 2014-11-26T20:42:44+00:00 | Changed getiter() to disallow `nil` values
+28e59e5 | author 2014-11-22T19:51:45+00:00 | commit 2014-11-22T19:52:10+00:00 | Fixed example mistake in reject()'s README section
+d8bdee6 | author 2014-11-22T19:27:34+00:00 | commit 2014-11-22T19:27:34+00:00 | Updated `Iteratee functions` part of README for lume.reject()
+1d1e7d1 | author 2014-11-22T19:24:48+00:00 | commit 2014-11-22T19:24:48+00:00 | Changed lume.filter()'s implementation to mimic lume.reject()
+f63576c | author 2014-11-22T19:22:42+00:00 | commit 2014-11-22T19:22:42+00:00 | Added lume.reject(), updated tests and README.md
+ea2f2d0 | author 2014-11-16T16:09:43+00:00 | commit 2014-11-16T16:09:43+00:00 | Small fix to `iteratee functions` README section
+926242e | author 2014-11-16T16:02:40+00:00 | commit 2014-11-16T16:02:40+00:00 | Added `iteratee functions` section to README
+f3c161d | author 2014-11-10T15:12:57+00:00 | commit 2014-11-10T15:13:05+00:00 | Changed lume.clear() to return the table, updated doc & tests
+b1f1c02 | author 2014-11-10T15:01:17+00:00 | commit 2014-11-10T15:01:17+00:00 | Fixed internal func isarray()
+530208b | author 2014-11-09T23:04:23+00:00 | commit 2014-11-09T23:04:23+00:00 | Updated lume.push()'s README section
+929f917 | author 2014-11-09T22:59:38+00:00 | commit 2014-11-09T22:59:38+00:00 | Added tests for lume.remove()/lume.push() return values
+81bdd13 | author 2014-11-09T22:56:13+00:00 | commit 2014-11-09T22:57:49+00:00 | Updated README.md with new functions
+b038a6a | author 2014-11-09T22:51:28+00:00 | commit 2014-11-09T22:51:28+00:00 | Added lume.clear() and tests
+0555992 | author 2014-11-09T22:48:58+00:00 | commit 2014-11-09T22:48:58+00:00 | Added lume.remove() and tests
+a29be93 | author 2014-11-09T22:38:08+00:00 | commit 2014-11-09T22:38:08+00:00 | Added lume.push(), updated tests
+b7ce69e | author 2014-11-07T21:29:38+00:00 | commit 2014-11-07T21:32:21+00:00 | Minor optimisations to lume.combine(), updated tests
+f9d6454 | author 2014-10-26T15:21:35+00:00 | commit 2014-10-26T15:21:35+00:00 | Version 2.0.0
+569e01a | author 2014-10-26T15:20:17+00:00 | commit 2014-10-26T15:20:58+00:00 | Updated license copyright year
+f6eacad | author 2014-10-14T19:51:24+00:00 | commit 2014-10-14T19:51:24+00:00 | Lua 5.3 compatibility fixes
+825915f | author 2014-10-13T15:27:06+00:00 | commit 2014-10-13T15:27:06+00:00 | Fixed typo in lume.sort()'s README section
+21e803e | author 2014-10-13T14:58:12+00:00 | commit 2014-10-13T14:58:57+00:00 | Added lume.ripairs() function, updated README and tests
+13fef31 | author 2014-10-13T14:33:56+00:00 | commit 2014-10-13T14:33:56+00:00 | Removed `retainkeys` argument from lume.set()
+44843a4 | author 2014-10-12T20:26:19+00:00 | commit 2014-10-12T21:53:52+00:00 | Added lume.wordwrap(); updated README.md and tests
+5c6b453 | author 2014-10-12T17:29:12+00:00 | commit 2014-10-12T17:31:35+00:00 | Changed lume.merge() functionality, updated README and doc
+da4f011 | author 2014-10-12T17:13:15+00:00 | commit 2014-10-12T17:13:15+00:00 | Added lume.concat(), updated README and tests
+49ac725 | author 2014-10-12T17:08:14+00:00 | commit 2014-10-12T17:08:14+00:00 | Fixed nil iterator in internal getiter()
+6be204b | author 2014-10-12T16:55:17+00:00 | commit 2014-10-12T16:56:32+00:00 | Fixed lume.call() section of README.md
+53893de | author 2014-10-12T16:54:23+00:00 | commit 2014-10-12T16:54:23+00:00 | Added lume.sort(), updated tests & README
+7c5a9b6 | author 2014-10-12T16:29:13+00:00 | commit 2014-10-12T16:29:13+00:00 | Added lume.call(), updated tests and README
+7a13102 | author 2014-10-12T16:21:57+00:00 | commit 2014-10-12T16:24:31+00:00 | Changed lume.shuffle() to not operate in-place, updated doc + tests
+b988b1e | author 2014-10-12T14:32:29+00:00 | commit 2014-10-12T14:32:58+00:00 | Changed internal func isarray() to handle nil
+ade25d9 | author 2014-10-12T14:31:55+00:00 | commit 2014-10-12T14:31:55+00:00 | Changed lume.count() to return length if table is array
+6f8943d | author 2014-10-12T14:19:29+00:00 | commit 2014-10-12T14:23:25+00:00 | Changed all applicable functions to use iter func based on table
+2d41856 | author 2014-10-12T14:13:07+00:00 | commit 2014-10-12T14:13:07+00:00 | Updated lume.each() to use iter func based on table type
+ad01031 | author 2014-09-22T12:25:38+00:00 | commit 2014-09-22T12:25:38+00:00 | Version 1.5.0
+93053c9 | author 2014-09-14T01:00:47+00:00 | commit 2014-09-14T01:00:47+00:00 | Added explanation of calling lume() to the README
+aa6a889 | author 2014-09-13T21:33:41+00:00 | commit 2014-09-13T21:33:41+00:00 | Added lume.first() and .last(), updated README.md and tests
+b33a2c1 | author 2014-09-13T20:37:07+00:00 | commit 2014-09-13T20:40:25+00:00 | Added lume.keys() and tests, updated docs
+d3912b2 | author 2014-09-13T20:28:48+00:00 | commit 2014-09-13T20:28:48+00:00 | Fixed lume.invert test name
+4c14abf | author 2014-09-13T20:25:54+00:00 | commit 2014-09-13T20:25:54+00:00 | Made calling lume table an alias to calling lume.chain()
+d64d9c1 | author 2014-09-13T20:22:29+00:00 | commit 2014-09-13T20:22:29+00:00 | Added tests for funcitons which now use iteratee()
+1ad1953 | author 2014-09-13T19:45:22+00:00 | commit 2014-09-13T19:45:22+00:00 | Changed all applicable functions to use iteratee() internally
+986c151 | author 2014-09-13T18:56:13+00:00 | commit 2014-09-13T18:56:13+00:00 | Added identity() and iteratee() local funcs
+562bf56 | author 2014-04-18T22:02:39+01:00 | commit 2014-04-18T22:02:39+01:00 | Version 1.4.1
+7d326fc | author 2014-03-18T21:07:40+01:00 | commit 2014-03-18T21:07:40+01:00 | Removed unnecessary pack & unpack from lume.array()
+7cfa485 | author 2014-02-17T08:46:28+01:00 | commit 2014-02-17T08:46:28+01:00 | Version 1.4.0
+d311ada | author 2014-02-06T08:21:36+01:00 | commit 2014-02-06T08:21:36+01:00 | Made some minor formatting changes
+54ef960 | author 2014-02-06T08:18:22+01:00 | commit 2014-02-06T08:18:22+01:00 | Merge pull request #3 from icrawler/Dev2
+3411b67 | author 2014-02-05T09:41:02+08:00 | commit 2014-02-06T12:11:29+08:00 | Pre-computed powers of two in lume.rgba
+7136f08 | author 2014-02-05T09:39:53+08:00 | commit 2014-02-06T12:11:26+08:00 | Changed ease function from cosine to cubic
+5a0163e | author 2014-02-05T09:36:51+08:00 | commit 2014-02-06T12:11:15+08:00 | Stripped all trailing whitespace
+1e20ab7 | author 2014-01-31T21:27:57+01:00 | commit 2014-01-31T21:27:57+01:00 | Renamed local memoize_nilkey -> memoize_nil
+4027238 | author 2014-01-31T19:23:44+01:00 | commit 2014-01-31T19:23:44+01:00 | Changed position of lume.time() function
+adc6148 | author 2014-01-31T18:58:29+01:00 | commit 2014-01-31T18:58:29+01:00 | Added lume.memoize(), updated README.md and tests
+a92a406 | author 2014-01-28T12:52:29+01:00 | commit 2014-01-28T12:52:29+01:00 | Fixed iscallable() to handle the lack of metatable properly
+de737be | author 2014-01-28T12:47:42+01:00 | commit 2014-01-28T12:48:44+01:00 | Updated README.md and tests for lume.combine()
+5ccb871 | author 2014-01-28T12:46:58+01:00 | commit 2014-01-28T12:46:58+01:00 | Changed lume.combine() to ignore nil args
+9da415d | author 2014-01-23T20:11:00+01:00 | commit 2014-01-23T20:11:00+01:00 | Version 1.3.1
+c3a37b7 | author 2014-01-19T09:05:04+01:00 | commit 2014-01-19T09:06:33+01:00 | Added missing tostring() call on args in lume.trace()
+b7f04d8 | author 2014-01-18T19:15:21+01:00 | commit 2014-01-18T19:16:33+01:00 | Updated test for lume.trace()
+d572480 | author 2014-01-18T19:09:59+01:00 | commit 2014-01-18T19:15:13+01:00 | Fixed lume.trace() to handle and print `nil` argument
+34249e7 | author 2014-01-17T20:52:54+01:00 | commit 2014-01-17T20:52:54+01:00 | Version 1.3.0
+67ad559 | author 2014-01-17T12:30:19+01:00 | commit 2014-01-17T12:30:19+01:00 | Added another test for lume.slice()
+7a7d7d9 | author 2014-01-17T12:13:50+01:00 | commit 2014-01-17T12:13:50+01:00 | Made callable tables be accepted as functions
+e0f805f | author 2014-01-17T12:07:59+01:00 | commit 2014-01-17T12:07:59+01:00 | Removed use of math.min and math.max in lume.slice()
+4a790a5 | author 2014-01-05T23:08:03+01:00 | commit 2014-01-05T23:08:03+01:00 | Changed lume.uuid() to use local math_random()
+d30d103 | author 2014-01-05T16:37:05+01:00 | commit 2014-01-05T16:37:05+01:00 | Added missing comment for lume.uuid func in test_lua.lua
+961ad06 | author 2014-01-05T16:35:53+01:00 | commit 2014-01-05T16:35:53+01:00 | Added tests for lume.chain()
+5f0e7ae | author 2014-01-05T16:30:10+01:00 | commit 2014-01-05T16:30:10+01:00 | Added lume.chain(), added section to README.md
+7a0fed7 | author 2014-01-05T14:41:31+01:00 | commit 2014-01-05T14:41:31+01:00 | Added lume.uuid(), tests and README.md section
+912bf1b | author 2014-01-05T12:21:36+01:00 | commit 2014-01-05T12:21:36+01:00 | Added lume.count() to README.md
+df9dd80 | author 2014-01-05T12:11:13+01:00 | commit 2014-01-05T12:11:41+01:00 | Added lume.count() function and tests
+89dfde8 | author 2014-01-04T18:30:24+01:00 | commit 2014-01-04T18:38:36+01:00 | Added type check in lume.fn() and additional tests
+ac7e056 | author 2014-01-04T18:21:21+01:00 | commit 2014-01-04T18:21:21+01:00 | Added lume.match() to README.md
+e2c55d5 | author 2014-01-04T18:09:23+01:00 | commit 2014-01-04T18:09:23+01:00 | Added tests for lume.match()
+3509ae5 | author 2014-01-04T18:08:39+01:00 | commit 2014-01-04T18:08:39+01:00 | Added lume.match()
+44c68fc | author 2014-01-03T20:17:31+01:00 | commit 2014-01-03T20:17:31+01:00 | Moved position of lume.combine() in readme and other files
+43103dc | author 2014-01-03T20:10:08+01:00 | commit 2014-01-03T20:10:08+01:00 | Added test for lume.combine() to test_lume.lua
+06d428b | author 2014-01-03T20:09:56+01:00 | commit 2014-01-03T20:09:56+01:00 | Added lume.combine() to README.md
+b2ec4dc | author 2014-01-03T20:09:40+01:00 | commit 2014-01-03T20:09:40+01:00 | Added lume.combine() function
+9304a6d | author 2014-01-01T12:17:55+01:00 | commit 2014-01-01T20:16:39+01:00 | Removed function in lume.slice()
+fc4d9aa | author 2013-12-30T18:38:09+01:00 | commit 2013-12-30T18:38:45+01:00 | Updated test for lume.trace()
+0c833fd | author 2013-12-30T18:31:14+01:00 | commit 2013-12-30T18:31:14+01:00 | Changed lume.trace() to round numbers to 2 decimal places
+880fd7e | author 2013-12-29T00:18:56+00:00 | commit 2013-12-29T10:02:48+00:00 | table.unpack() is now used if unpack() is not available.
+bdb2dbf | author 2013-12-27T17:57:19+00:00 | commit 2013-12-27T17:57:19+00:00 | Version 1.2.1
+9dd18ab | author 2013-12-19T21:05:34+00:00 | commit 2013-12-19T21:05:34+00:00 | Moved shared code of lume.split/trim() to local func
+08885f0 | author 2013-12-19T20:18:32+00:00 | commit 2013-12-19T20:18:32+00:00 | Added more tests for lume.trim()
+7c50b60 | author 2013-12-19T20:14:48+00:00 | commit 2013-12-19T20:14:48+00:00 | Fixed use of pattern special chars in lume.trim()
+9eb0243 | author 2013-12-19T19:26:55+00:00 | commit 2013-12-19T19:49:50+00:00 | Improved lume.split()'s README.md section for clarity
+b824357 | author 2013-12-19T13:02:31+00:00 | commit 2013-12-19T13:02:55+00:00 | Updated lume.split() in README.md
+4d80545 | author 2013-12-19T12:54:14+00:00 | commit 2013-12-19T12:54:14+00:00 | Fixed minor error in lume.set()'s README.md example
+7ce8728 | author 2013-12-19T12:53:01+00:00 | commit 2013-12-19T12:53:01+00:00 | Added new tests and updated some others for lume.split()
+5e1b9a3 | author 2013-12-19T12:51:35+00:00 | commit 2013-12-19T12:51:35+00:00 | Changed lume.split() to mimic python's str.split()
+e164085 | author 2013-12-18T18:01:12+00:00 | commit 2013-12-18T18:01:12+00:00 | Fixed spelling mistake in README.md
+754d387 | author 2013-12-18T12:12:38+00:00 | commit 2013-12-18T12:12:38+00:00 | Version 1.2.0
+9037be7 | author 2013-12-18T12:07:53+00:00 | commit 2013-12-18T12:07:53+00:00 | Localised global funcs/variables
+8f773be | author 2013-12-18T12:04:36+00:00 | commit 2013-12-18T12:04:36+00:00 | Added type tests for lume.random()
+169daa0 | author 2013-12-15T21:58:35+00:00 | commit 2013-12-15T21:58:35+00:00 | Added test for lume.lambda() caching
+6b3a8f3 | author 2013-12-15T21:20:53+00:00 | commit 2013-12-15T21:58:26+00:00 | Added caching to lume.lambda()
+3c18228 | author 2013-12-13T21:41:15+00:00 | commit 2013-12-13T21:53:07+00:00 | Added more tests for lume.slice()
+8bc38ed | author 2013-12-13T21:26:36+00:00 | commit 2013-12-13T21:32:22+00:00 | Fixed behaviour for negative i argument on lume.slice()
+b3beb70 | author 2013-12-12T21:12:16+00:00 | commit 2013-12-12T21:16:32+00:00 | Added "unsupported type" error to lume.serialize()
+1dabfb9 | author 2013-12-12T13:16:14+00:00 | commit 2013-12-12T13:16:36+00:00 | Reworded description of lume.weightedchoice() in README
+5b7bc41 | author 2013-12-12T13:12:55+00:00 | commit 2013-12-12T13:12:55+00:00 | Added some tests for lume.weightedchoice()
+e39d8f3 | author 2013-12-12T13:12:45+00:00 | commit 2013-12-12T13:12:45+00:00 | Added lume.weightedchoice()
+85495a0 | author 2013-12-08T23:10:12+00:00 | commit 2013-12-09T00:11:06+00:00 | Added tests for lume.lambda()
+10ce3fb | author 2013-12-08T23:00:47+00:00 | commit 2013-12-08T23:00:47+00:00 | Added tester.test.error() to tester.lua script
+d29bcff | author 2013-12-08T22:15:08+00:00 | commit 2013-12-08T22:19:55+00:00 | Replaced table concat with str concat in lume.lambda()
+917620c | author 2013-12-08T21:10:24+00:00 | commit 2013-12-08T21:18:05+00:00 | Added lume.lambda() to README.md
+ffb210d | author 2013-12-08T20:21:44+00:00 | commit 2013-12-08T21:08:56+00:00 | Added lume.lambda()
+4959674 | author 2013-12-08T16:19:31+00:00 | commit 2013-12-08T16:19:31+00:00 | Added another test for lume.reduce()
+a150751 | author 2013-12-08T16:10:16+00:00 | commit 2013-12-08T16:10:16+00:00 | Version 1.1.2
+6c5eae9 | author 2013-12-08T16:08:58+00:00 | commit 2013-12-08T16:08:58+00:00 | Fixed empty-table test for lume.invert()
+38564ac | author 2013-12-08T15:47:28+00:00 | commit 2013-12-08T15:47:28+00:00 | Moved lume.invert()'s test func to match order in lume.lua
+b0b4417 | author 2013-12-08T15:18:46+00:00 | commit 2013-12-08T15:23:13+00:00 | Moved lume.invert() to be near lume.clone()
+37317ea | author 2013-12-08T14:48:04+00:00 | commit 2013-12-08T14:48:04+00:00 | Added empty-table test for lume.set()
+205d583 | author 2013-12-08T14:47:27+00:00 | commit 2013-12-08T14:47:27+00:00 | Changed lume.set() to make use of lume.invert()
+1ea1aaa | author 2013-12-08T14:45:18+00:00 | commit 2013-12-08T14:45:18+00:00 | Added tests for lume.invert()
+c33dea2 | author 2013-12-08T14:45:08+00:00 | commit 2013-12-08T14:45:08+00:00 | Added lume.invert()
+ae4944d | author 2013-12-06T19:33:33+00:00 | commit 2013-12-06T19:41:14+00:00 | Added new tests for lume.reduce()
+6e9879d | author 2013-12-06T19:33:13+00:00 | commit 2013-12-06T19:33:13+00:00 | Made `first` argument in lume.reduce() optional
+7b59f2c | author 2013-12-05T21:52:28+00:00 | commit 2013-12-05T21:52:28+00:00 | Increased version to 1.1.1
+c512f2e | author 2013-12-05T19:11:14+00:00 | commit 2013-12-05T19:11:14+00:00 | Fixed module's table not updating in lume.hotswap()
+ebbfd50 | author 2013-12-05T12:41:40+00:00 | commit 2013-12-05T12:44:19+00:00 | Improved lume.clamp()'s performance on non-JIT
+bd26407 | author 2013-12-05T12:22:05+00:00 | commit 2013-12-05T12:22:05+00:00 | Added better tests for lume.distance()
+0971a7e | author 2013-12-05T12:18:49+00:00 | commit 2013-12-05T12:18:49+00:00 | Improved lume.distance()'s performance on non-JIT
+5516506 | author 2013-12-04T23:12:50+00:00 | commit 2013-12-04T23:12:50+00:00 | Increased version to 1.1.0
+722c2ca | author 2013-12-04T23:10:34+00:00 | commit 2013-12-04T23:10:34+00:00 | Added tester.lua script and tests in test_lume.lua
+19c2bec | author 2013-12-04T22:53:31+00:00 | commit 2013-12-04T22:53:31+00:00 | Added optional arg `squared` to lume.distance()
+9afe6d8 | author 2013-12-04T21:21:50+00:00 | commit 2013-12-04T21:21:50+00:00 | Updated README.md on lume.randomchoice()'s behaviour
+0f54d2b | author 2013-12-04T12:35:35+00:00 | commit 2013-12-04T12:35:35+00:00 | Fixed lume.hotswap() to handle nonexistent modules properly
+d4f62a2 | author 2013-12-04T12:18:50+00:00 | commit 2013-12-04T12:18:50+00:00 | Added support for numerical keys to lume.format()
+292d307 | author 2013-12-03T22:10:58+00:00 | commit 2013-12-03T22:10:58+00:00 | Made lume.dostring() use load() if no loadstring()
+33b3120 | author 2013-12-03T21:08:19+00:00 | commit 2013-12-03T21:08:19+00:00 | Changed lume.format() to abort early if `vars` is nil
+a356acc | author 2013-12-03T21:01:39+00:00 | commit 2013-12-03T21:01:39+00:00 | Substituted use of var name "arg" in lume.fn()
+b28b86a | author 2013-12-03T20:36:42+00:00 | commit 2013-12-03T20:37:15+00:00 | Changed 'vars' arg in lume.format() to be optional
+076d79b | author 2013-12-03T20:29:11+00:00 | commit 2013-12-03T20:33:39+00:00 | Fixed lume.format() where missing keys were not ignored
+ce119d7 | author 2013-12-03T18:56:12+00:00 | commit 2013-12-03T18:56:12+00:00 | Fixed bug with negative j index in lume.slice()
+206d9f1 | author 2013-12-03T13:34:27+00:00 | commit 2013-12-03T13:35:20+00:00 | Updated README.md for changes in lume.fn()
+7074fa9 | author 2013-12-03T13:25:53+00:00 | commit 2013-12-03T13:25:53+00:00 | Changed lume.once()'s return fn to handle args
+51853c4 | author 2013-12-03T13:20:51+00:00 | commit 2013-12-03T13:20:51+00:00 | Changed lume.fn()'s returned fn to handle args
+ed2bf48 | author 2013-12-03T12:11:57+00:00 | commit 2013-12-03T12:11:57+00:00 | Fixed typos and improved for clarity in README.md
+0047838 | author 2013-12-03T12:08:11+00:00 | commit 2013-12-03T12:08:11+00:00 | Added lume.each() function
+29a78ca | author 2013-12-02T21:31:33+00:00 | commit 2013-12-02T21:32:57+00:00 | Increased version to 1.0.9
+ea07974 | author 2013-12-02T21:29:23+00:00 | commit 2013-12-02T21:30:15+00:00 | Added increment rounding to lume.round()
+0053303 | author 2013-12-02T20:59:32+00:00 | commit 2013-12-02T20:59:32+00:00 | Added some more examples to README.md
+ea279b9 | author 2013-12-02T20:48:21+00:00 | commit 2013-12-02T20:48:21+00:00 | Added lume.trace() function
+98c1f3c | author 2013-12-02T17:13:18+00:00 | commit 2013-12-02T17:15:39+00:00 | Added error handling to lume.hotswap()
+10aaff6 | author 2013-12-02T01:55:27+00:00 | commit 2013-12-02T01:56:52+00:00 | Fixed typo in README.md on lume.angle()'s args
+8f5259e | author 2013-12-02T00:09:24+00:00 | commit 2013-12-02T00:33:55+00:00 | Changed lume.fn/once's returned func return, v1.0.8
+f1071b5 | author 2013-12-01T20:27:33+00:00 | commit 2013-12-01T20:27:33+00:00 | Fixed formerly broken lume.angle(), version 1.0.7
+bd08ada | author 2013-12-01T15:34:40+00:00 | commit 2013-12-01T15:45:12+00:00 | Changed README.md to link to raw module, reworded
+db28732 | author 2013-12-01T15:05:51+00:00 | commit 2013-12-01T15:18:40+00:00 | Added lume.hotswap() fn, updated version to 1.0.6
+9c58c67 | author 2013-11-30T19:39:29+00:00 | commit 2013-11-30T19:40:16+00:00 | Added lume.time(), incremented version revision
+051e5ba | author 2013-11-30T13:05:34+00:00 | commit 2013-11-30T13:50:05+00:00 | Fixed typos and improved clarity in README.md
+0b94688 | author 2013-11-30T12:51:50+00:00 | commit 2013-11-30T12:51:50+00:00 | Changed args for lume.any/all(), fixed README.md
+0d5956c | author 2013-11-30T00:26:35+00:00 | commit 2013-11-30T00:30:01+00:00 | Changed `first` arg of lume.reduce to non-optional
+421a4fc | author 2013-11-29T23:40:40+00:00 | commit 2013-11-29T23:40:40+00:00 | Fixed error in lume.random()'s description
+50062ce | author 2013-11-29T23:35:07+00:00 | commit 2013-11-29T23:35:07+00:00 | Removed "len" argument from lume.pingpong()
+b5abfc2 | author 2013-11-29T23:23:07+00:00 | commit 2013-11-29T23:23:28+00:00 | Fixed lume.filter() example in README.md
+2bee403 | author 2013-11-29T23:20:38+00:00 | commit 2013-11-29T23:20:38+00:00 | Fixed incorrect lume.merge() example in README.md
+c50554a | author 2013-11-29T22:55:19+00:00 | commit 2013-11-29T22:55:19+00:00 | Updated version number
+81433d2 | author 2013-11-29T22:51:22+00:00 | commit 2013-11-29T22:53:31+00:00 | Fixed even more typos in README.md
+fdfd132 | author 2013-11-29T22:39:09+00:00 | commit 2013-11-29T22:42:42+00:00 | Changed funcs to treat tables as arrays by default
+7aed8ab | author 2013-11-29T22:17:36+00:00 | commit 2013-11-29T22:17:36+00:00 | Added `isarray` argument to lume.set
+9c5ca22 | author 2013-11-29T22:03:00+00:00 | commit 2013-11-29T22:03:00+00:00 | Fixed incorrect description of lume.round()
+6a31d5c | author 2013-11-29T21:31:26+00:00 | commit 2013-11-29T21:31:26+00:00 | Fixed accidental use of global in lume.clone()
+a807b61 | author 2013-11-29T21:11:31+00:00 | commit 2013-11-29T21:11:31+00:00 | Fixed typos/errors and reworded things in README.md
+06b2cf3 | author 2013-11-29T20:29:44+00:00 | commit 2013-11-29T20:29:44+00:00 | Fixed more typos in README.md
+44b32d9 | author 2013-11-29T20:22:49+00:00 | commit 2013-11-29T20:22:49+00:00 | Removed stray bracket in README.md
+fd79ab0 | author 2013-11-29T20:19:10+00:00 | commit 2013-11-29T20:19:10+00:00 | First commit

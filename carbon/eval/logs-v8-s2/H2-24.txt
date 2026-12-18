@@ -1,0 +1,207 @@
+abc4379 | author 2026-12-14T10:27:26-08:00 | commit 2026-12-14T10:27:26-08:00 | Bump to 0.6.1, updaet changelog.
+bf52b91 | author 2026-12-14T10:27:11-08:00 | commit 2026-12-14T10:27:11-08:00 | Use tasty-bench instead of criterion for benchmark.
+cbd42d2 | author 2026-12-11T08:52:36+01:00 | commit 2026-12-11T08:53:00-08:00 | Render plain stretches of text in a tight loop
+8c4d97d | author 2026-12-11T08:31:32+01:00 | commit 2026-12-11T08:53:00-08:00 | Keep the state updated for each piece of output small
+ed822a4 | author 2026-12-11T07:34:21+01:00 | commit 2026-12-11T08:53:00-08:00 | Make column and newlines strict
+e3cb3f3 | author 2026-12-11T07:31:24+01:00 | commit 2026-12-11T08:53:00-08:00 | Join runs of pieces with the same attributes as they are added
+0bd9cbc | author 2026-12-11T07:14:34+01:00 | commit 2026-12-11T08:53:00-08:00 | Render with less work per piece
+d62a161 | author 2026-12-05T17:14:28+01:00 | commit 2026-12-11T08:53:00-08:00 | Specialize to Text, and add a fast path to literal
+ffec402 | author 2026-12-05T20:24:46+01:00 | commit 2026-12-06T09:27:37-08:00 | Use less memory when rendering
+6349330 | author 2026-11-01T18:23:19-08:00 | commit 2026-11-01T18:23:19-08:00 | Don't warn on deprecations in test suite.
+44c7370 | author 2026-11-01T18:18:33-08:00 | commit 2026-11-01T18:18:33-08:00 | Use CPP to avoid warnings for foldl'.
+8e50873 | author 2026-11-01T18:10:20-08:00 | commit 2026-11-01T18:10:20-08:00 | Remove rendundant derive Typeable
+adeb932 | author 2026-11-01T17:51:35-08:00 | commit 2026-11-01T17:51:35-08:00 | Use reusable ci workflow.
+4e1d8fe | author 2026-11-01T16:47:27-08:00 | commit 2026-11-01T16:47:27-08:00 | Improve CI.
+6a7890a | author 2026-09-21T21:21:13-07:00 | commit 2026-09-21T21:21:13-07:00 | CI: just test last 4 ghc versions.
+7d0fd76 | author 2026-09-21T21:20:59-07:00 | commit 2026-09-21T21:20:59-07:00 | Bump to 0.6, update changelog.
+d98289d | author 2026-09-04T22:33:14-07:00 | commit 2026-09-04T22:38:07-07:00 | Update sources with latest EastAsianWidths.
+ddd7c6f | author 2026-09-04T22:18:24-07:00 | commit 2026-09-04T22:38:07-07:00 | Make update.hs a cabal script and fix it for recent EastAsianWidths.
+3f63982 | author 2026-09-04T20:36:15-07:00 | commit 2026-09-04T22:38:07-07:00 | Remove stack.yaml.
+a60b125 | author 2026-09-04T20:36:01-07:00 | commit 2026-09-04T22:38:07-07:00 | Add gitignore.
+8cf6095 | author 2026-09-04T20:35:02-07:00 | commit 2026-09-04T22:38:07-07:00 | Update EastAsianWidth.txt to Unicode 17.0.
+18109b5 | author 2026-09-05T03:31:32+00:00 | commit 2026-09-04T22:38:07-07:00 | Small performance improvements and cleanups.
+5129bbb | author 2026-09-05T03:28:52+00:00 | commit 2026-09-05T03:28:52+00:00 | Make startsBlank' inspect only the first character.
+2d8ea63 | author 2026-09-05T03:28:10+00:00 | commit 2026-09-05T03:28:10+00:00 | Fix offset/minOffset/updateColumn for mid-line Prefixed.
+77744c8 | author 2026-09-05T03:24:04+00:00 | commit 2026-09-05T03:24:29+00:00 | Bind the unicode width tables to top-level CAFs.
+0defa82 | author 2026-09-05T03:21:18+00:00 | commit 2026-09-05T03:21:18+00:00 | Fix chop: preserve attributes, keep combining marks with base, fill left.
+3ae91c7 | author 2026-09-05T03:17:23+00:00 | commit 2026-09-05T03:17:23+00:00 | Make flatten linear in the size of the Doc.
+7269eca | author 2026-09-05T03:15:24+00:00 | commit 2026-09-05T03:15:24+00:00 | Remove deprecated unfoldD [API change].
+2dddf79 | author 2026-09-05T03:12:36+00:00 | commit 2026-09-05T03:12:36+00:00 | Fix nowrap to descend into nested Doc structures.
+aa2e9d8 | author 2026-06-03T00:20:50+02:00 | commit 2026-06-03T00:20:50+02:00 | Bump to 0.5.0.3, update changelog.
+e6f0f69 | author 2026-06-03T00:17:18+02:00 | commit 2026-06-03T00:17:18+02:00 | Test: use withMaxSuccess instead of withNumTests.
+e376974 | author 2026-06-01T09:58:24+02:00 | commit 2026-06-01T09:58:24+02:00 | CI: remove macos, add ghc 9.12
+b30790e | author 2026-06-01T09:37:34+02:00 | commit 2026-06-01T09:37:34+02:00 | Remove redundant stanza from doclayout.cabal.
+a261a78 | author 2026-06-01T09:36:36+02:00 | commit 2026-06-01T09:36:36+02:00 | Bump to 0.5.0.2, update changelog.
+b61a02d | author 2026-06-01T09:35:09+02:00 | commit 2026-06-01T09:35:09+02:00 | Use withNumTests instead of deprecated withMaxSuccess.
+ef7f183 | author 2026-04-09T11:13:19+00:00 | commit 2026-04-09T11:13:19+00:00 | Fuse double modify calls in outp, newline, and FCookedText handler.
+a854723 | author 2026-04-09T11:13:04+00:00 | commit 2026-04-09T11:13:04+00:00 | Cache polymorphic prefix in RenderState.
+7393dae | author 2026-04-09T11:12:49+00:00 | commit 2026-04-09T11:12:49+00:00 | Avoid redundant realLength calls in mergeBlocks padding.
+826cc45 | author 2026-04-09T11:12:36+00:00 | commit 2026-04-09T11:12:36+00:00 | Remove redundant normalize in flatten for Prefixed.
+e3aae73 | author 2026-04-09T11:12:24+00:00 | commit 2026-04-09T11:12:24+00:00 | Use strict foldl' in Attributed foldlChar instance.
+59d770d | author 2026-04-09T09:59:08+00:00 | commit 2026-04-09T09:59:08+00:00 | Add shortcuts for Thai, emoji modifiers, CJK, and fullwidth chars.
+9dd21a6 | author 2025-09-03T19:29:50+02:00 | commit 2025-09-03T19:29:50+02:00 | Bump to 0.5.0.1, update changelog.
+eeb5397 | author 2025-06-18T17:37:06-07:00 | commit 2025-06-18T17:37:06-07:00 | Have `nestle` remove leading CarriageReturn.
+916cea4 | author 2024-09-08T22:42:00-07:00 | commit 2024-09-08T22:42:00-07:00 | Drop CI tests for ghc < 8.10, add ghc 9.6, 9.8, 9.10.
+55ddc3b | author 2024-09-08T22:40:38-07:00 | commit 2024-09-08T22:40:38-07:00 | Fix changelog.
+c49b565 | author 2024-09-08T22:40:24-07:00 | commit 2024-09-08T22:40:24-07:00 | Don't export Attribute internals, just the opaque type.
+ff8a7d5 | author 2024-09-08T22:40:00-07:00 | commit 2024-09-08T22:40:00-07:00 | Add some haddock comments for exported functions and types.
+44a44f0 | author 2024-09-08T22:23:32-07:00 | commit 2024-09-08T22:23:32-07:00 | Improve changelog.
+689dca0 | author 2024-09-08T22:23:24-07:00 | commit 2024-09-08T22:23:24-07:00 | Export Attributed(..).
+d83cb74 | author 2024-09-08T22:15:01-07:00 | commit 2024-09-08T22:15:01-07:00 | Move changelog.md to extra-source-files.
+ca2e2bd | author 2024-03-22T21:51:31-07:00 | commit 2024-03-22T21:51:31-07:00 | Deprecate unfoldD.
+fc29e45 | author 2024-03-17T20:24:48-07:00 | commit 2024-03-22T16:48:46-07:00 | Introduce FlatDocs and use them for rendering
+6e185ef | author 2024-03-22T10:32:41-07:00 | commit 2024-03-22T16:48:46-07:00 | Add test for breaking space in styled text
+796c5c8 | author 2024-03-12T11:00:55-07:00 | commit 2024-03-16T10:21:22-07:00 | Add strikeout support
+86e9e9d | author 2024-03-12T10:11:11-07:00 | commit 2024-03-16T10:21:22-07:00 | Introduce ANSI link support
+3d06346 | author 2024-03-11T15:34:13-07:00 | commit 2024-03-16T10:21:22-07:00 | Add initial external API for colored docs
+625482f | author 2024-03-13T19:48:58-07:00 | commit 2024-03-13T19:48:58-07:00 | Use Data.Text.Lazy.Builder in ANSI rendering (#29)
+af65639 | author 2024-03-06T19:42:35-08:00 | commit 2024-03-06T23:40:06-08:00 | Don't print out excessive ANSI codes
+6a65ff0 | author 2024-03-05T22:33:25-08:00 | commit 2024-03-06T16:38:44-08:00 | Improve Attributed string performance
+68d9180 | author 2024-03-06T08:47:57-08:00 | commit 2024-03-06T16:38:44-08:00 | Remove unused copy-pasted LANGUAGE pragmas
+6bd5b83 | author 2024-03-05T11:27:48-08:00 | commit 2024-03-05T19:50:08-08:00 | Introduce support for ANSI-styled output
+54101c9 | author 2024-03-05T11:22:08-08:00 | commit 2024-03-05T19:50:08-08:00 | Extract HasChars module
+b121dbd | author 2023-10-16T23:48:32-07:00 | commit 2023-10-16T23:48:32-07:00 | Revert "Fix charWidth for combining characters."
+01d52b4 | author 2023-10-16T23:39:35-07:00 | commit 2023-10-16T23:39:35-07:00 | Fix charWidth for combining characters.
+668e374 | author 2023-10-16T23:39:18-07:00 | commit 2023-10-16T23:39:18-07:00 | Makefile - use cabal.
+1d801a3 | author 2023-03-25T20:30:38-07:00 | commit 2023-03-25T20:30:38-07:00 | Add CI testing with ghc 9.4
+fe3b153 | author 2023-03-25T20:26:02-07:00 | commit 2023-03-25T20:26:02-07:00 | Bump to 0.4.0.1, update changelog.
+3381903 | author 2023-03-20T15:04:32-07:00 | commit 2023-03-20T15:04:32-07:00 | Add clause for Empty to renderList.
+a37d565 | author 2023-03-20T15:03:19-07:00 | commit 2023-03-20T15:03:19-07:00 | Add test for #8711
+d06ada0 | author 2023-03-20T15:00:13-07:00 | commit 2023-03-20T15:00:13-07:00 | Test: fix compiler warning.
+621dcce | author 2022-08-13T10:41:14-07:00 | commit 2022-08-13T10:41:14-07:00 | Remove upper bound for criterion
+159683f | author 2022-04-02T15:17:48-07:00 | commit 2022-04-02T15:17:48-07:00 | Revert "Add type annotation to avoid warning on test.hs."
+8a76a83 | author 2022-04-02T15:08:07-07:00 | commit 2022-04-02T15:08:07-07:00 | Add type annotation to avoid warning on test.hs.
+716560b | author 2022-04-02T14:31:35-07:00 | commit 2022-04-02T14:31:35-07:00 | Reduce iterations for shortcut property test to 10k.
+ec0cddd | author 2022-04-02T14:30:03-07:00 | commit 2022-04-02T14:30:03-07:00 | Revert "Inline the realLength... functions exported just for testing."
+d7e0f4e | author 2022-04-02T14:00:35-07:00 | commit 2022-04-02T14:00:35-07:00 | Inline the realLength... functions exported just for testing.
+70bd11d | author 2022-04-02T13:57:17-07:00 | commit 2022-04-02T13:57:17-07:00 | 8 min timeout on tests
+c2d5678 | author 2022-04-02T13:39:43-07:00 | commit 2022-04-02T13:39:43-07:00 | Reduce number of iterations on property tests.
+8bd959a | author 2022-04-02T11:19:07-07:00 | commit 2022-04-02T11:19:07-07:00 | Put 60s timeout on tests.
+77de82c | author 2022-04-02T10:41:37-07:00 | commit 2022-04-02T10:41:37-07:00 | CI: separate build and test phases.
+a2b7578 | author 2022-04-02T10:11:02-07:00 | commit 2022-04-02T10:11:02-07:00 | Tests: add a timeout of 1ms to realLength tests.
+86d5de3 | author 2022-04-01T23:30:47-07:00 | commit 2022-04-01T23:30:47-07:00 | CI tests: don't show details.
+b5dda67 | author 2022-04-01T23:11:15-07:00 | commit 2022-04-01T23:11:15-07:00 | Tweak CI test settings.
+7a9981c | author 2022-04-01T22:46:19-07:00 | commit 2022-04-01T22:46:19-07:00 | Small CI adjustments.
+43b7919 | author 2022-04-01T21:58:21-07:00 | commit 2022-04-01T21:58:21-07:00 | Fix benchmark which used realLengthWith.
+25061c1 | author 2022-04-01T21:45:04-07:00 | commit 2022-04-01T21:45:04-07:00 | Update changelog.
+db779cc | author 2022-04-01T21:42:11-07:00 | commit 2022-04-01T21:42:11-07:00 | Instead of exposing `realLengthWith`, plus...
+df24195 | author 2022-04-01T21:20:47-07:00 | commit 2022-04-01T21:20:47-07:00 | Bump to 0.4, update changelog.md.
+b274a56 | author 2022-03-30T11:09:47-07:00 | commit 2022-03-30T11:09:47-07:00 | Better version of previous strictness fix.
+17fedfc | author 2022-03-30T10:53:37-07:00 | commit 2022-03-30T10:53:37-07:00 | Compute realLength strictly.
+d73ff8d | author 2022-03-23T22:36:38-07:00 | commit 2022-03-23T22:36:38-07:00 | Remove support for ghc 8.4.
+134ecdf | author 2022-03-23T17:08:02-07:00 | commit 2022-03-23T17:10:14-07:00 | Drop support for ghc < 8.4, add test for ghc 9.2.
+e30d98b | author 2022-03-23T13:07:04-07:00 | commit 2022-03-23T13:07:04-07:00 | Don't collapse CarriageReturn + Newline combination.
+4150d70 | author 2022-02-26T10:56:39-08:00 | commit 2022-02-26T10:56:39-08:00 | Fix CI to install haskell stuff properly.
+5ac8ab1 | author 2021-10-29T16:25:33+11:00 | commit 2021-10-29T08:37:30-07:00 | Improve performance of NoShortcut code.
+7f8a2f1 | author 2021-10-29T14:12:11+11:00 | commit 2021-10-29T08:37:30-07:00 | Simplify emoji processing.
+846f0fb | author 2021-10-25T23:48:50+11:00 | commit 2021-10-29T08:37:30-07:00 | Add benchmarking for code with no shortcuts.
+2b9e6f7 | author 2021-10-28T23:26:39-07:00 | commit 2021-10-28T23:26:39-07:00 | Make getOffset stricter.
+428cb58 | author 2021-10-28T23:10:36-07:00 | commit 2021-10-28T23:10:36-07:00 | Add unicodeWidth.inc to cabal file.
+654ba38 | author 2021-10-28T22:53:19-07:00 | commit 2021-10-28T22:53:19-07:00 | Fix offset, minOffset, updateColumn so they don't re-render.
+b56ae0b | author 2021-10-28T21:45:55-07:00 | commit 2021-10-28T21:45:55-07:00 | Makefile: don't force download of unicode data
+f2d031b | author 2021-10-28T21:44:51-07:00 | commit 2021-10-28T21:44:51-07:00 | Hide successes on tests.
+bf1cb3a | author 2021-10-28T21:35:04-07:00 | commit 2021-10-28T21:35:26-07:00 | Fix location of extra-source-files in cabal.
+46434d4 | author 2021-10-28T21:22:32-07:00 | commit 2021-10-28T21:23:02-07:00 | update.hs: require text package
+393d497 | author 2021-10-24T23:35:23+11:00 | commit 2021-10-24T08:08:55-07:00 | Spacing marks should have nonzero width, even though they are combining characters.
+f06dc0b | author 2021-10-23T11:41:46-07:00 | commit 2021-10-23T11:41:46-07:00 | Expose `unfoldD`.
+6ba3187 | author 2021-10-23T21:36:46+11:00 | commit 2021-10-23T11:30:10-07:00 | Add shortcuts for Korean, Telugu, and Tamil.
+5d3d5cb | author 2021-10-23T21:04:49+11:00 | commit 2021-10-23T11:30:10-07:00 | Add shortcuts for Devanagari and Bengali.
+932505b | author 2021-10-23T00:49:41+11:00 | commit 2021-10-23T11:30:10-07:00 | Add shortcuts for extended Latin, Arabic, Cyrillic, and Greek.
+ee376cf | author 2021-10-23T00:32:26+11:00 | commit 2021-10-23T11:30:10-07:00 | Split apart updateMatchState into updateMatchStateNarrow and updateMatchStateWide.
+22b5b61 | author 2021-10-23T22:29:25+11:00 | commit 2021-10-23T11:13:56-07:00 | Change the Arabic benchmark to one using a modern unicode encoding, rather than a legacy encoding.
+05cbc3d | author 2021-10-22T18:53:02+11:00 | commit 2021-10-22T08:36:31-07:00 | Test that taking shortcuts in realLength works in a wide context as well as a narrow context.
+4582af2 | author 2021-10-22T16:55:55+11:00 | commit 2021-10-22T08:36:31-07:00 | Handle emoji variation modifiers specially, so the keypad emoji can be ignored.
+bb732e0 | author 2021-10-23T01:02:00+11:00 | commit 2021-10-22T08:33:46-07:00 | Perform benchmarks in the context usual for that language.
+2bbee7f | author 2021-10-21T19:09:52-07:00 | commit 2021-10-21T19:09:52-07:00 | Ensure that flowed text benchmarks use constant number of code points.
+0c49f12 | author 2021-10-22T12:51:17+11:00 | commit 2021-10-21T19:04:20-07:00 | Fix benchmark syntax, use longer test text, since it's been truncated.
+2961fb1 | author 2021-10-21T17:03:37-07:00 | commit 2021-10-21T17:04:38-07:00 | Add Greek versions of the reflow and tabular benchmarks.
+ca26ad3 | author 2021-10-22T09:20:19+11:00 | commit 2021-10-21T16:25:15-07:00 | Add links detailing where language data was found.
+8141944 | author 2021-10-21T12:59:30-07:00 | commit 2021-10-21T12:59:30-07:00 | Add benchmark udhp files to cabal.
+b248611 | author 2021-10-21T11:47:05+11:00 | commit 2021-10-21T12:43:36-07:00 | Get unicode block widths directly from the Unicode specification, rather than writing it out ourselves.
+2ba5530 | author 2021-10-20T17:38:24+11:00 | commit 2021-10-21T12:43:36-07:00 | Resolve the width of ambiguous characters based on their context.
+1013442 | author 2021-10-21T10:40:11-07:00 | commit 2021-10-21T10:40:11-07:00 | Shorten udhr benchmarks and remove newlines.
+b278b5e | author 2021-10-22T04:24:55+11:00 | commit 2021-10-21T10:24:55-07:00 | Add benchmarks for all scripts used by more than 50 million people, plus a couple more. (#9)
+c3ebaeb | author 2021-10-11T20:54:22-07:00 | commit 2021-10-11T20:54:22-07:00 | Bump to 0.3.1.1, update changelog.
+6fd791d | author 2021-10-12T14:43:56+11:00 | commit 2021-10-11T20:43:56-07:00 | Fix the end of the block of zero width characters which contains the (#6)
+8443863 | author 2021-10-10T13:49:25-07:00 | commit 2021-10-10T13:49:25-07:00 | Bump to 0.3.1, update changelog
+b804028 | author 2021-10-10T13:43:06-07:00 | commit 2021-10-10T13:43:06-07:00 | Use emojis 0.1.2 in stack.yaml
+1f8e2fd | author 2021-10-09T00:15:57+11:00 | commit 2021-10-10T13:41:25-07:00 | Use the complete list of emoji from emojis, and treat variation modifier separately. Also recognise more Unicode combining characters.
+328cd8a | author 2021-10-07T17:11:38+11:00 | commit 2021-10-10T13:41:25-07:00 | Handle skin tone modifiers and zero-width joiners, so they do not need to be stored in the emoji map.
+cabf240 | author 2021-10-07T14:04:58+11:00 | commit 2021-10-10T13:41:25-07:00 | Add shortcuts to realLength to improve performance in the basic multilingual plane.
+aaa0f19 | author 2021-10-06T13:02:21+11:00 | commit 2021-10-10T13:41:25-07:00 | Detect emoji properly when calculating realLength.
+5fcc743 | author 2021-10-05T21:49:15-07:00 | commit 2021-10-05T21:49:15-07:00 | Update to lts-18.10 resolver
+7cf6f35 | author 2021-03-15T14:21:03-07:00 | commit 2021-03-15T14:21:03-07:00 | Bump to 0.3.0.2 and update changelog.
+a5f10f5 | author 2021-03-14T16:13:13-07:00 | commit 2021-03-15T14:19:23-07:00 | Use lts-17.5 resolver.
+db23bbc | author 2021-03-15T22:18:10+01:00 | commit 2021-03-15T14:18:10-07:00 | NOINLINE `literal` instead of `fromString` (#2)
+a957b76 | author 2021-03-14T15:43:07-07:00 | commit 2021-03-14T15:43:07-07:00 | Bump to 0.3.0.1, update changelog.
+7a23715 | author 2021-03-14T08:38:53+01:00 | commit 2021-03-13T23:38:53-08:00 | NOINLINE fromString (#1)
+7454b04 | author 2020-01-12T23:15:50-08:00 | commit 2020-01-12T23:15:50-08:00 | Update changelog.
+5b58d60 | author 2020-01-12T23:01:31-08:00 | commit 2020-01-12T23:01:31-08:00 | Replace isBlank with isBreakable and improved startsWithBlank.
+35daed4 | author 2020-01-12T23:01:03-08:00 | commit 2020-01-12T23:01:03-08:00 | Avoid unnecessary calculation in updateColumns.
+faaeb7e | author 2020-01-12T23:00:18-08:00 | commit 2020-01-12T23:00:18-08:00 | Replace a right fold with a strict left fold.
+17bf061 | author 2020-01-12T22:59:11-08:00 | commit 2020-01-12T22:59:11-08:00 | Add foldlChar to signature of HasChars.
+66b904b | author 2020-01-12T22:58:24-08:00 | commit 2020-01-12T22:58:24-08:00 | Bump to 0.3.
+eb91580 | author 2020-01-12T18:29:58-08:00 | commit 2020-01-12T18:29:58-08:00 | More strictness in realLength.
+e8ca51d | author 2020-01-12T17:38:29-08:00 | commit 2020-01-12T17:38:29-08:00 | Make updateColumn  stricter.
+7e2c7a6 | author 2020-01-12T16:07:06-08:00 | commit 2020-01-12T16:07:06-08:00 | Use lts-14 resolver
+072df7a | author 2020-01-06T14:29:20-08:00 | commit 2020-01-06T14:29:20-08:00 | Revert "Fix stack overflow on big literals."
+fcc46c3 | author 2020-01-06T14:29:03-08:00 | commit 2020-01-06T14:29:03-08:00 | Revert "Revert "Revert "Bump version to 0.2.0.2."""
+a2962ba | author 2020-01-06T14:28:40-08:00 | commit 2020-01-06T14:28:40-08:00 | Revert "Revert "Bump version to 0.2.0.2.""
+8181905 | author 2020-01-06T14:28:37-08:00 | commit 2020-01-06T14:28:37-08:00 | Revert "Bump version to 0.2.0.2."
+2d9b5dd | author 2020-01-06T14:12:56-08:00 | commit 2020-01-06T14:13:08-08:00 | Bump version to 0.2.0.2.
+f86c114 | author 2020-01-06T14:12:07-08:00 | commit 2020-01-06T14:12:07-08:00 | Fix stack overflow on big literals.
+e10df93 | author 2019-10-30T19:17:49-07:00 | commit 2019-10-30T19:17:49-07:00 | Add GitHub CI.
+9b60e96 | author 2019-10-30T19:15:13-07:00 | commit 2019-10-30T19:15:13-07:00 | Bump to 0.2.0.1, update changelog.
+a3036d6 | author 2019-10-30T19:08:57-07:00 | commit 2019-10-30T19:08:57-07:00 | Add combining character width test.
+3279cdd | author 2019-10-30T19:05:55-07:00 | commit 2019-10-30T19:05:55-07:00 | Made realLength smarter about combining characters.
+baa2d57 | author 2019-10-30T09:37:27-07:00 | commit 2019-10-30T09:37:27-07:00 | Improve isBlank, re-use in rendering code for BreakingSpace.
+c8939fc | author 2019-10-30T09:12:03-07:00 | commit 2019-10-30T09:12:03-07:00 | Fixed incorrect Text width in renderig blocks.
+e1aaf86 | author 2019-10-22T19:57:54-07:00 | commit 2019-10-22T19:57:54-07:00 | Update changelog.
+4e27465 | author 2019-10-22T19:51:40-07:00 | commit 2019-10-22T19:52:01-07:00 | Bump to 0.2.
+6dc075a | author 2019-10-22T00:29:55-07:00 | commit 2019-10-22T00:29:55-07:00 | More conservative method for offset.
+dc5c06d | author 2019-10-22T00:02:12-07:00 | commit 2019-10-22T00:02:12-07:00 | Improve offset, minOffset.
+b0e2726 | author 2019-10-21T09:38:13-07:00 | commit 2019-10-21T09:38:13-07:00 | Add test for nesting and wrap.
+363ca22 | author 2019-10-20T23:16:02-07:00 | commit 2019-10-20T23:16:02-07:00 | Removed a debugging comment.
+ab772b7 | author 2019-10-20T23:13:10-07:00 | commit 2019-10-20T23:13:10-07:00 | Fix problem with lblocx/chop.
+38c0910 | author 2019-10-20T23:10:18-07:00 | commit 2019-10-20T23:10:18-07:00 | Add failing test for lblock with chop.
+bf6cc1b | author 2019-10-20T12:18:41-07:00 | commit 2019-10-20T12:18:41-07:00 | Fix updateColumn.
+06d8fd4 | author 2019-10-20T08:40:23-07:00 | commit 2019-10-20T08:40:23-07:00 | Add updateColumn.
+c77fc91 | author 2019-10-19T22:40:22-07:00 | commit 2019-10-19T22:40:22-07:00 | Change offset and minOffset to be more efficient.
+1c8b27b | author 2019-10-19T21:17:13-07:00 | commit 2019-10-19T21:17:13-07:00 | Add some default definitions for methods in HasChars.
+d643b6d | author 2019-10-19T19:16:20-07:00 | commit 2019-10-19T19:16:20-07:00 | Rename toDoc -> literal.
+5d97420 | author 2019-10-19T19:11:26-07:00 | commit 2019-10-19T19:11:26-07:00 | Add toDoc (like text, but works for any underlying type).
+fb2a20f | author 2019-10-18T21:05:12-07:00 | commit 2019-10-18T21:05:57-07:00 | Add instances for Doc:
+b4ad64b | author 2019-08-23T11:21:53-07:00 | commit 2019-08-23T11:22:07-07:00 | Update copyright.
+e1e4c05 | author 2019-08-22T23:35:28-07:00 | commit 2019-08-22T23:35:28-07:00 | Improve README.
+392793b | author 2019-08-22T23:21:45-07:00 | commit 2019-08-22T23:21:45-07:00 | More CPP (bench).
+d936383 | author 2019-08-22T23:11:42-07:00 | commit 2019-08-22T23:11:42-07:00 | More CPP.
+12afced | author 2019-08-22T23:09:37-07:00 | commit 2019-08-22T23:09:37-07:00 | More CPP for older ghc.
+0e9656f | author 2019-08-22T23:05:30-07:00 | commit 2019-08-22T23:05:30-07:00 | Revert "More fixes for earlier ghc versions."
+f64013b | author 2019-08-22T23:00:42-07:00 | commit 2019-08-22T23:00:42-07:00 | More fixes for earlier ghc versions.
+b1d5871 | author 2019-08-22T22:12:28-07:00 | commit 2019-08-22T22:12:28-07:00 | Fix for older compiler versions.
+e3f1152 | author 2019-08-22T22:08:15-07:00 | commit 2019-08-22T22:08:15-07:00 | CPP around Semigroup import.
+7071962 | author 2019-08-22T22:04:58-07:00 | commit 2019-08-22T22:04:58-07:00 | More haddock improvements.
+ef4510a | author 2019-08-22T22:00:40-07:00 | commit 2019-08-22T22:01:38-07:00 | Improved haddocks.
+9f55e63 | author 2019-08-22T21:56:09-07:00 | commit 2019-08-22T21:56:09-07:00 | Removed superfluous height param from Block.
+6d99ced | author 2019-08-22T21:51:06-07:00 | commit 2019-08-22T21:51:06-07:00 | Minor haddock changes.
+b7aeaec | author 2019-08-22T21:24:15-07:00 | commit 2019-08-22T21:24:15-07:00 | Remove 'cat'; improve haddock coverage.
+a2b1114 | author 2019-08-22T17:18:42-07:00 | commit 2019-08-22T17:18:42-07:00 | Simplify vfill so it just takes one string.
+8e339c1 | author 2019-08-22T16:15:24-07:00 | commit 2019-08-22T16:15:24-07:00 | Fix vfill.
+7c72a4c | author 2019-08-22T15:18:47-07:00 | commit 2019-08-22T15:18:47-07:00 | Added failing vfill test.
+1ff8a48 | author 2019-08-22T14:59:33-07:00 | commit 2019-08-22T14:59:33-07:00 | Fix bug in vfill merge.
+7404aeb | author 2019-08-22T14:42:40-07:00 | commit 2019-08-22T14:42:40-07:00 | Add vfill, to make vertical table borders easy.
+541164d | author 2019-08-22T11:14:57-07:00 | commit 2019-08-22T11:14:57-07:00 | Add separate normalize pass for clarity.
+2de3ee0 | author 2019-08-22T10:58:15-07:00 | commit 2019-08-22T10:58:15-07:00 | Fixed beforeNonBlank and added test.
+5cb0d40 | author 2019-08-22T10:49:55-07:00 | commit 2019-08-22T10:49:55-07:00 | hlint suggestions.
+e90512e | author 2019-08-22T10:44:09-07:00 | commit 2019-08-22T10:44:09-07:00 | Add HasChars instance for Lazy Text.
+412d3b2 | author 2019-08-22T10:39:50-07:00 | commit 2019-08-22T10:39:50-07:00 | Remove doctemplates dependency.
+6ed0ec9 | author 2019-08-22T10:34:55-07:00 | commit 2019-08-22T10:34:55-07:00 | Removed unnecessary build-depends.
+1a009b4 | author 2019-08-22T09:00:35-07:00 | commit 2019-08-22T09:00:35-07:00 | FIx hang with empty content.
+3744e7d | author 2019-08-22T08:59:30-07:00 | commit 2019-08-22T08:59:30-07:00 | Add failing test.
+45d9111 | author 2019-08-22T08:12:25-07:00 | commit 2019-08-22T08:12:25-07:00 | Restore old behavior for blank lines at beginning.
+e2497a3 | author 2019-08-22T08:10:34-07:00 | commit 2019-08-22T08:10:34-07:00 | Change doctemplates commit.
+d234981 | author 2019-08-22T08:03:29-07:00 | commit 2019-08-22T08:03:29-07:00 | Treat Text as a Block when merging blocks.
+dad788d | author 2019-08-22T07:58:31-07:00 | commit 2019-08-22T07:58:31-07:00 | Adjusted some test outputs.
+ef058ca | author 2019-08-21T17:45:20-07:00 | commit 2019-08-21T17:45:20-07:00 | Remove Debug.Trace import
+4c37094 | author 2019-07-30T17:05:00-07:00 | commit 2019-08-21T17:44:35-07:00 | Added readme, benchmark, updated DocLayout from old T.P.Pretty.
+af3372b | author 2019-07-30T17:02:19-07:00 | commit 2019-07-30T17:02:19-07:00 | Initial commit

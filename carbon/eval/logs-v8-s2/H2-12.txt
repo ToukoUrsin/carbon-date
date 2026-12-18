@@ -1,0 +1,61 @@
+e700581 | author 2024-09-15T22:08:31+02:00 | commit 2024-09-15T22:08:31+02:00 | Merge pull request #26 from jonasgeiler/patch-1
+0c16839 | author 2024-09-15T22:08:09+02:00 | commit 2024-09-15T22:08:09+02:00 | Merge pull request #31 from dacto/main
+c016897 | author 2024-09-14T18:38:01-07:00 | commit 2024-09-14T21:47:55-07:00 | minimal-zig: update for Zig 0.13.0
+6b80f8c | author 2024-05-27T13:07:00+02:00 | commit 2024-05-27T13:07:00+02:00 | docs: added lua-fenster link
+92aa0ec | author 2023-11-13T15:43:38+01:00 | commit 2023-11-13T15:43:38+01:00 | Merge pull request #23 from roccoblues/strict-prototypes
+509a2ea | author 2023-10-21T17:38:14+02:00 | commit 2023-10-21T17:38:14+02:00 | fix obsolete fenster_time() declaration
+d41e734 | author 2023-05-01T21:04:18+02:00 | commit 2023-05-01T21:04:18+02:00 | Merge pull request #19 from recidivism5/recidivism5-fix-BITMAPINFO-out-of-bounds
+5a005ec | author 2023-04-26T19:20:16-04:00 | commit 2023-04-26T19:20:16-04:00 | revert to BI_BITFIELDS
+3441e17 | author 2023-04-26T19:15:01-04:00 | commit 2023-04-26T19:15:01-04:00 | Fix BITMAPINFO out of bounds access. Revert to BI_BITFIELDS.
+2adefcb | author 2023-03-30T08:34:48+02:00 | commit 2023-03-30T08:34:48+02:00 | Merge pull request #16 from dartvader316/use-bi-rgb-for-bitmap
+7685eb9 | author 2023-03-13T20:59:26+03:00 | commit 2023-03-13T20:59:26+03:00 | use BI_RGB for bitmap and fix _WIN32
+63e84e0 | author 2023-02-10T15:51:44+01:00 | commit 2023-02-10T15:51:44+01:00 | actually, make cxx bindings part of the main header
+959d3ce | author 2023-02-10T11:06:31+01:00 | commit 2023-02-10T11:06:31+01:00 | add c++ bindings
+90392e6 | author 2023-02-09T10:10:24+01:00 | commit 2023-02-09T10:10:24+01:00 | Merge pull request #13 from grauho/main
+ad01c34 | author 2023-02-08T10:56:42-05:00 | commit 2023-02-08T10:56:42-05:00 | Fixed the window closing issue on MacOS
+63217b2 | author 2023-01-23T18:52:27+01:00 | commit 2023-01-23T18:52:27+01:00 | change readme link
+0d159c1 | author 2023-01-23T18:51:52+01:00 | commit 2023-01-23T18:51:52+01:00 | add doom port
+ec622e2 | author 2023-01-23T18:44:45+01:00 | commit 2023-01-23T18:44:45+01:00 | add doom port
+e71d493 | author 2023-01-23T17:46:02+01:00 | commit 2023-01-23T17:54:55+01:00 | update gitignore
+13da70d | author 2023-01-23T09:44:58+01:00 | commit 2023-01-23T17:54:55+01:00 | edit readme
+2497ce1 | author 2023-01-23T09:36:30+01:00 | commit 2023-01-23T17:54:55+01:00 | formatting
+5eb2251 | author 2023-01-23T09:36:14+01:00 | commit 2023-01-23T17:54:55+01:00 | formatting
+69fc4fd | author 2023-01-21T11:22:19+01:00 | commit 2023-01-21T11:22:19+01:00 | Merge pull request #5 from dim13/sound
+c98568f | author 2023-01-19T21:33:06+01:00 | commit 2023-01-19T21:33:06+01:00 | Minor fixes to audio code
+2442c22 | author 2023-01-19T13:52:35+01:00 | commit 2023-01-19T13:52:35+01:00 | implement mouse on linux
+c6e4f84 | author 2023-01-19T10:08:34+01:00 | commit 2023-01-19T10:08:34+01:00 | rename keyboard example to input
+d117c1d | author 2023-01-19T10:08:15+01:00 | commit 2023-01-19T10:08:15+01:00 | implement mouse input for windows
+b98d64e | author 2023-01-18T19:35:27+01:00 | commit 2023-01-18T19:35:27+01:00 | add mouse support for macos
+eb5e567 | author 2023-01-18T15:00:08+01:00 | commit 2023-01-18T15:00:08+01:00 | 16-bit sound for winmm
+6defe57 | author 2023-01-18T14:08:23+01:00 | commit 2023-01-18T14:08:23+01:00 | add audio for winmm (8bit for now)
+6ba8e02 | author 2023-01-18T13:17:12+01:00 | commit 2023-01-18T13:17:12+01:00 | formatting
+01b96ea | author 2023-01-18T13:13:42+01:00 | commit 2023-01-18T13:13:42+01:00 | add audio for alsa/linux
+b2ee60e | author 2023-01-18T12:34:32+01:00 | commit 2023-01-18T12:34:32+01:00 | add audio example
+2a5bb89 | author 2023-01-18T11:56:48+01:00 | commit 2023-01-18T11:56:48+01:00 | add minimal audio for macos
+6f0e5ab | author 2023-01-17T11:21:08+01:00 | commit 2023-01-17T11:21:08+01:00 | Merge pull request #4 from dim13/main
+5cbf91d | author 2023-01-16T19:19:47+01:00 | commit 2023-01-16T19:19:47+01:00 | Less psychodelic image example; add some snow to TV screen, embed BG image
+1105389 | author 2023-01-16T19:10:47+01:00 | commit 2023-01-16T19:10:47+01:00 | Remove build constraint
+31d49cc | author 2023-01-16T18:47:52+01:00 | commit 2023-01-16T18:47:52+01:00 | add another link to readme
+7f509ec | author 2023-01-16T18:44:15+01:00 | commit 2023-01-16T18:44:15+01:00 | add link to godoc
+4b47c6a | author 2023-01-16T18:42:49+01:00 | commit 2023-01-16T18:42:49+01:00 | edit readme
+3a3b4d6 | author 2023-01-16T15:50:39+01:00 | commit 2023-01-16T15:50:39+01:00 | add zig example
+b58fe8c | author 2023-01-16T15:50:23+01:00 | commit 2023-01-16T15:50:23+01:00 | move examples into individual subfolders
+de93297 | author 2023-01-14T13:51:14+01:00 | commit 2023-01-16T11:51:31+01:00 | edit readme about bindings
+3dca8ba | author 2023-01-16T08:14:07+01:00 | commit 2023-01-16T08:14:07+01:00 | Merge pull request #3 from dim13/main
+0ad3dd9 | author 2023-01-15T22:30:34+01:00 | commit 2023-01-15T23:00:20+01:00 | Add doom fire example
+4b25db9 | author 2023-01-15T22:29:50+01:00 | commit 2023-01-15T22:29:50+01:00 | Pass delay to Loop
+2d54429 | author 2023-01-15T21:09:31+01:00 | commit 2023-01-15T21:09:31+01:00 | Replace Open with New
+24e42e4 | author 2023-01-15T13:48:52+01:00 | commit 2023-01-15T13:48:52+01:00 | Merge pull request #2 from dim13/main
+77cfc2a | author 2023-01-14T22:23:28+01:00 | commit 2023-01-14T22:23:28+01:00 | Create go.yml
+d3f81f4 | author 2023-01-14T22:20:31+01:00 | commit 2023-01-14T22:20:31+01:00 | Set build tag
+c33b7ee | author 2023-01-14T22:15:27+01:00 | commit 2023-01-14T22:15:27+01:00 | Implement draw.Image
+f8e663f | author 2023-01-14T13:39:10+01:00 | commit 2023-01-14T13:39:10+01:00 | add Go bindings
+aabb62c | author 2023-01-14T13:38:58+01:00 | commit 2023-01-14T13:38:58+01:00 | use int64_t for time
+bf5bb17 | author 2023-01-14T13:38:25+01:00 | commit 2023-01-14T13:38:25+01:00 | move example into a subfolder
+0e2cf19 | author 2023-01-14T13:09:29+01:00 | commit 2023-01-14T13:09:29+01:00 | apply formatting
+c862923 | author 2023-01-14T13:09:13+01:00 | commit 2023-01-14T13:09:13+01:00 | add clang-format
+dc0e292 | author 2023-01-13T17:14:08+01:00 | commit 2023-01-13T17:14:08+01:00 | add gitignore
+d6dc2bd | author 2023-01-13T17:09:59+01:00 | commit 2023-01-13T17:09:59+01:00 | use constants in example
+eb497f7 | author 2023-01-13T17:02:02+01:00 | commit 2023-01-13T17:02:02+01:00 | add fenster_pixel
+6530c11 | author 2023-01-13T17:00:31+01:00 | commit 2023-01-13T17:00:31+01:00 | fix typos
+c7ee833 | author 2023-01-13T16:47:22+01:00 | commit 2023-01-13T16:47:22+01:00 | initial commit

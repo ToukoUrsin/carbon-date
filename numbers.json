@@ -61,22 +61,22 @@
  "set2": {
   "cases": 124,
   "carbon_date": {
-   "caught": 38,
+   "caught": 37,
    "faked": 59,
    "false_flags": 1,
    "honest": 65,
-   "tpr": 0.644,
+   "tpr": 0.627,
    "fpr": 0.015,
-   "bal_acc": 0.814
+   "bal_acc": 0.806
   },
   "carbon_date_proof_only": {
-   "caught": 11,
+   "caught": 10,
    "faked": 59,
    "false_flags": 0,
    "honest": 65,
-   "tpr": 0.186,
+   "tpr": 0.169,
    "fpr": 0.0,
-   "bal_acc": 0.593
+   "bal_acc": 0.585
   },
   "date_gap_heuristic": {
    "caught": 28,
@@ -98,13 +98,13 @@
   },
   "model": "claude-sonnet-4-6",
   "together": {
-   "caught": 47,
+   "caught": 46,
    "faked": 59,
    "false_flags": 1,
    "honest": 65,
-   "tpr": 0.797,
+   "tpr": 0.78,
    "fpr": 0.015,
-   "bal_acc": 0.891
+   "bal_acc": 0.882
   },
   "honest_kinds": [
    "fork",
@@ -175,6 +175,78 @@
    "renamed-transferred"
   ]
  },
+ "set4": {
+  "cases": 60,
+  "carbon_date": {
+   "caught": 30,
+   "faked": 30,
+   "false_flags": 2,
+   "honest": 30,
+   "tpr": 1.0,
+   "fpr": 0.067,
+   "bal_acc": 0.967
+  },
+  "carbon_date_proof_only": {
+   "caught": 30,
+   "faked": 30,
+   "false_flags": 2,
+   "honest": 30,
+   "tpr": 1.0,
+   "fpr": 0.067,
+   "bal_acc": 0.967
+  },
+  "date_gap_heuristic": {
+   "caught": 0,
+   "faked": 30,
+   "false_flags": 0,
+   "honest": 30,
+   "tpr": 0.0,
+   "fpr": 0.0,
+   "bal_acc": 0.5
+  },
+  "model_reading_log": {
+   "caught": 4,
+   "faked": 30,
+   "false_flags": 0,
+   "honest": 30,
+   "tpr": 0.133,
+   "fpr": 0.0,
+   "bal_acc": 0.567
+  },
+  "model": "claude-sonnet-4-6",
+  "together": {
+   "caught": 30,
+   "faked": 30,
+   "false_flags": 2,
+   "honest": 30,
+   "tpr": 1.0,
+   "fpr": 0.067,
+   "bal_acc": 0.967
+  },
+  "honest_kinds": [
+   "real-portfolio"
+  ]
+ },
+ "eval4": {
+  "rows": [
+   {
+    "name": "Carbon Date",
+    "caught": "30 of 30",
+    "false_flags": "2 of 30"
+   },
+   {
+    "name": "A strong AI model reading the same git log (claude-sonnet-4-6)",
+    "caught": "4 of 30",
+    "false_flags": "0 of 30"
+   },
+   {
+    "name": "Rule of thumb: author and commit dates 7+ days apart",
+    "caught": "0 of 30",
+    "false_flags": "0 of 30"
+   }
+  ],
+  "note": "Test set 4 (testset4/): 30 real portfolio repositories created in 2024-2026, each with a lock file, and for each a copy re-dated 3-5 years older with ordinary-looking author and commit dates, built by a separate agent with a fixed seed. The lead specified the recipe (lock files kept, both dates moved), so this measures the proof check on the case it is built for, not how common that case is. The 2 honest repositories flagged were checked by hand: their commits really contain package versions published after the commit date (their owners rewrote the history and kept the old dates)."
+ },
  "eval": {
   "rows": [
    {
@@ -198,7 +270,7 @@
     "false_flags": "4 of 43"
    }
   ],
-  "note": "Held-out set of 58 real public repositories chosen and labelled by a separate agent from the challenge brief alone (testset3/ in the repository), run once with the method frozen in the commit before. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 38 of 59, with 1 of 61 and 1 of 65 honest histories flagged."
+  "note": "Held-out set of 58 real public repositories chosen and labelled by a separate agent from the challenge brief alone (testset3/ in the repository), run once with the method frozen in the commit before. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 37 of 59, with 1 of 61 and 1 of 65 honest histories flagged."
  },
  "persona_case": {
   "commits": 976,

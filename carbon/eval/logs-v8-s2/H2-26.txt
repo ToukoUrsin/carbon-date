@@ -1,0 +1,300 @@
+ccd5d9f | author 2021-12-10T08:41:55+02:00 | commit 2021-12-10T08:41:55+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+644f9d2 | author 2021-12-10T08:41:28+02:00 | commit 2021-12-10T08:41:28+02:00 | neofetch: Fix #1989
+3eaac2d | author 2021-12-08T02:11:14-06:00 | commit 2021-12-08T10:11:14+02:00 | Add pacstall to package managers (#1979)
+7b1f0c2 | author 2021-12-06T06:36:44+02:00 | commit 2021-12-06T06:36:44+02:00 | neofetch: Fix windows detection
+aab631c | author 2021-12-06T05:31:15+02:00 | commit 2021-12-06T05:31:15+02:00 | neofetch: Fix WSL windows version. Closes #1848
+c4fba8b | author 2021-11-30T04:12:04+01:00 | commit 2021-11-30T05:12:04+02:00 | add CBL Mariner ascii art (#1972)
+c1c6993 | author 2021-11-27T05:00:54+01:00 | commit 2021-11-27T06:00:54+02:00 | Added Qubyt OS Logo (#1969)
+d4070d5 | author 2021-11-25T04:17:34+01:00 | commit 2021-11-25T05:17:34+02:00 | Update openEuler logo (#1966)
+24b1281 | author 2021-11-14T10:53:00+01:00 | commit 2021-11-14T11:53:00+02:00 | docs: update (#1956)
+e784522 | author 2021-11-11T06:10:54+02:00 | commit 2021-11-11T06:10:54+02:00 | neofetch: minor cleanup
+0d08c13 | author 2021-11-09T19:41:10-08:00 | commit 2021-11-10T05:41:10+02:00 | Add support for nushell (#1878)
+3eb7e13 | author 2021-11-08T11:35:52+07:00 | commit 2021-11-08T06:35:52+02:00 | Added VNux GNU/Linux Neofetch Logo (#1937)
+222b1cd | author 2021-11-04T05:20:01+02:00 | commit 2021-11-04T05:20:01+02:00 | /sys/devices/virtual/dmi/id/board_*  for motherboard identification (#1943)
+4b91c94 | author 2021-09-24T08:35:23+03:00 | commit 2021-09-24T08:35:23+03:00 | Improve GPU Reading on Linux (#1916)
+429499e | author 2021-09-13T04:37:06+01:00 | commit 2021-09-13T06:37:06+03:00 | CrystalUX to Crystal Linux rebrand (#1907)
+1c62849 | author 2021-09-11T02:34:30+00:00 | commit 2021-09-11T05:34:30+03:00 | added pkgin to BSD case (#1906)
+77f2afc | author 2021-09-04T18:06:53+03:00 | commit 2021-09-04T18:06:53+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+47f4683 | author 2021-09-04T18:06:43+03:00 | commit 2021-09-04T18:06:43+03:00 | misc: nits
+7f7d824 | author 2021-09-01T15:14:10-04:00 | commit 2021-09-01T22:14:10+03:00 | Fix Haiku logo (#1812) (#1898)
+b3e21d8 | author 2021-08-29T18:21:15+08:00 | commit 2021-08-29T13:21:15+03:00 | Modify the two "Darwin" Apple logos (#1892)
+aa02654 | author 2021-08-25T12:42:08+08:00 | commit 2021-08-25T07:42:08+03:00 | packages: fix dpkg (#1888)
+5dc9a2f | author 2021-08-15T11:14:57+02:00 | commit 2021-08-15T12:14:57+03:00 | song: Switch cmus to get_song_dbus (#1875)
+547acd8 | author 2021-08-11T03:07:03+00:00 | commit 2021-08-11T03:07:03+00:00 | RiverWM support (#1870)
+5db2127 | author 2021-08-06T23:00:17-04:00 | commit 2021-08-07T06:00:17+03:00 | fix issue #1757 (#1863)
+733a729 | author 2021-08-07T08:29:50+05:30 | commit 2021-08-07T05:59:50+03:00 | Update CelOS (#1864)
+bb272ac | author 2021-08-05T16:02:29+02:00 | commit 2021-08-05T17:02:29+03:00 | Add Kaisen Linux (#1859)
+3a16cf3 | author 2021-08-05T10:15:54+03:00 | commit 2021-08-05T10:15:54+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+cf928f3 | author 2021-08-05T10:15:12+03:00 | commit 2021-08-05T10:15:12+03:00 | meta: fix makefile, closes #1858
+07822a3 | author 2021-08-05T11:06:06+07:00 | commit 2021-08-05T07:06:06+03:00 | Add LangitKetujuh OS (#1824)
+0ce03cf | author 2021-07-26T10:01:10+02:00 | commit 2021-07-26T11:01:10+03:00 | Update CyberOS logo to match downstream (#1846)
+017aa04 | author 2021-07-19T18:00:49+03:00 | commit 2021-07-19T18:00:49+03:00 | neofetch: Only try pkg if on a BSD. Closes #1834
+139b722 | author 2021-07-19T16:57:41+03:00 | commit 2021-07-19T16:57:41+03:00 | neofetch: fix #1832
+7913ad3 | author 2021-07-14T14:37:30+03:00 | commit 2021-07-14T14:37:30+03:00 | Revert "Update manjaro logo (#1825)"
+38cbfec | author 2021-07-14T14:37:28+03:00 | commit 2021-07-14T14:37:28+03:00 | Revert "Fix manjaro logo (#1826)"
+c2c1cfb | author 2021-07-14T18:22:33+08:00 | commit 2021-07-14T13:22:33+03:00 | Fix manjaro logo (#1826)
+65e01ab | author 2021-07-14T18:12:04+08:00 | commit 2021-07-14T13:12:04+03:00 | Update manjaro logo (#1825)
+9e8ed74 | author 2021-07-09T10:52:10+03:00 | commit 2021-07-09T10:52:10+03:00 | neofetch: add -L to curl. Closes #1823
+798d587 | author 2021-07-05T14:14:42-04:00 | commit 2021-07-05T21:14:42+03:00 | minor ascii edit (#1816)
+095fd04 | author 2021-07-05T01:00:13-04:00 | commit 2021-07-05T08:00:13+03:00 | fix macos big sur and monterey not showing codenames (#1815)
+e649967 | author 2021-07-02T15:41:35-06:00 | commit 2021-07-02T21:41:35+00:00 | Add ascii art for glaucus (#1809)
+0777063 | author 2021-07-02T00:27:26-03:00 | commit 2021-07-02T03:27:26+00:00 | Modified small Fedora ASCII art (#1807)
+5a436bd | author 2021-07-01T01:10:34-03:00 | commit 2021-07-01T04:10:34+00:00 | Added new small Fedora ASCII art (#1806)
+dcd180c | author 2021-06-27T00:10:19-04:00 | commit 2021-06-27T04:10:19+00:00 | Update neofetch (#1801)
+1096b22 | author 2021-06-26T00:39:07-04:00 | commit 2021-06-26T04:39:07+00:00 | Fixes GPU info read error on MINGW64 (#1799)
+cc39539 | author 2021-06-25T15:10:22+08:00 | commit 2021-06-25T07:10:22+00:00 | Better kitty terminal font detection (#1795)
+8fc31ac | author 2021-06-23T12:01:53-04:00 | commit 2021-06-23T16:01:53+00:00 | add windows 11 ascii art (#1793)
+bbbb68f | author 2021-06-22T07:00:27+03:00 | commit 2021-06-22T04:00:27+00:00 | Added Pisi Linux support for Neofetch. (#1723)
+bc71e73 | author 2021-06-17T15:29:19+08:00 | commit 2021-06-17T07:29:19+00:00 | Add macOS 12 to version name list (#1783)
+a980dc8 | author 2021-06-15T01:18:02-03:00 | commit 2021-06-15T04:18:02+00:00 | Add Aperio GNU/Linux information. (#1778)
+55cce2d | author 2021-06-15T06:15:36+02:00 | commit 2021-06-15T04:15:36+00:00 | Update ubuntu logo. Closes #1750 (#1779)
+73ad76a | author 2021-06-12T10:48:38+03:00 | commit 2021-06-12T07:48:38+00:00 | Added iglunix to ascii art distros (#1775)
+25127b7 | author 2021-06-12T03:47:27-04:00 | commit 2021-06-12T07:47:27+00:00 | fix package count not including brew casks (#1777)
+5e54a5e | author 2021-06-11T13:11:43+02:00 | commit 2021-06-11T11:11:43+00:00 | Add distribution AmogOS (#1773)
+bb974c7 | author 2021-06-11T12:28:24+02:00 | commit 2021-06-11T10:28:24+00:00 | Fix a wrong multiple line spanning (#1774)
+370a50c | author 2021-06-11T09:25:11+00:00 | commit 2021-06-11T09:25:11+00:00 | term: ignore bwrap
+77cac59 | author 2021-06-11T09:23:37+00:00 | commit 2021-06-11T09:23:37+00:00 | neofetch: Fix syntax error
+010e376 | author 2021-06-11T07:48:16+00:00 | commit 2021-06-11T07:48:16+00:00 | packages: use dpkg
+c55cfc0 | author 2021-06-11T07:45:27+00:00 | commit 2021-06-11T07:45:27+00:00 | Merge branch 'master' of https://github.com/dylanaraps/neofetch
+77f0efe | author 2021-06-11T07:45:19+00:00 | commit 2021-06-11T07:45:19+00:00 | packages: Fix apt. Closes #1620
+70ad34e | author 2021-06-11T14:42:46+07:00 | commit 2021-06-11T07:42:46+00:00 | Fix CPU core/frequency reading on Linux/SPARC systems (#1643)
+07ae574 | author 2021-06-11T10:41:32+03:00 | commit 2021-06-11T07:41:32+00:00 | Fix nix mistkae on darwin (#1628)
+219714c | author 2021-06-11T03:39:07-04:00 | commit 2021-06-11T07:39:07+00:00 | Show GPU subsystem name if possible. Fixes #1490 (#1648)
+9b11081 | author 2021-06-11T09:37:57+02:00 | commit 2021-06-11T07:37:57+00:00 | OpenBSD: change cpu count (#1650)
+0bbd6bf | author 2021-06-11T09:37:20+02:00 | commit 2021-06-11T07:37:20+00:00 | fixes spelling mistake (#1654)
+4b93d68 | author 2021-06-11T16:36:31+09:00 | commit 2021-06-11T07:36:31+00:00 | Fix Homebrew's Cellar path for brew package counts (#1656)
+4fbf8df | author 2021-06-11T09:34:26+02:00 | commit 2021-06-11T07:34:26+00:00 | Edited PCLinuxOS logo for proper alignment. (#1685)
+bcc8d98 | author 2021-06-11T07:05:57+00:00 | commit 2021-06-11T07:05:57+00:00 | os: Fix ubuntu studio. Closes #1733
+06b1c77 | author 2021-06-11T07:03:16+00:00 | commit 2021-06-11T07:03:16+00:00 | gpu: Fix windows issue. See: #1759
+1c954ec | author 2021-06-10T23:19:21-07:00 | commit 2021-06-11T06:19:21+00:00 | Added support for SkiffOS (#1664)
+27277ea | author 2021-06-10T23:18:31-07:00 | commit 2021-06-11T06:18:31+00:00 | os: fix syntax error introduced by celos logo (#1772)
+ab839cb | author 2021-06-11T06:14:10+00:00 | commit 2021-06-11T06:14:10+00:00 | os: Fix Chrome OS issue. Closes #1653
+7de6bb8 | author 2021-06-11T05:56:42+00:00 | commit 2021-06-11T05:56:42+00:00 | resolution: Fix truncation of drm modes. Closes #1639
+64dd7b6 | author 2021-06-11T05:47:20+00:00 | commit 2021-06-11T05:47:20+00:00 | term: Add newgrp to blacklist. Closes #1635
+2491af5 | author 2021-06-11T05:41:19+00:00 | commit 2021-06-11T05:41:19+00:00 | os: Add support for Mandrake. Closes #1625
+0a0a505 | author 2021-06-11T05:39:34+00:00 | commit 2021-06-11T05:39:34+00:00 | Merge branch 'master' of https://github.com/dylanaraps/neofetch
+ec1fb32 | author 2021-06-11T05:39:31+00:00 | commit 2021-06-11T05:39:31+00:00 | misc: fix typo. Closes #1623
+13cda3f | author 2021-06-10T22:30:28-07:00 | commit 2021-06-11T05:30:28+00:00 | neofetch: Fix Terminal Font for mintty (#1641)
+9b708d6 | author 2021-06-11T05:25:57+00:00 | commit 2021-06-11T05:25:57+00:00 | fix:The main version file of GNU/Deepin Linux has been moved from /etc/deepin-version to /etc/os-version (#1667)
+3514e02 | author 2021-06-11T07:25:40+02:00 | commit 2021-06-11T05:25:40+00:00 | add AsteroidOS (#1676)
+6b755b7 | author 2021-06-11T07:24:51+02:00 | commit 2021-06-11T05:24:51+00:00 | Added 'hikari' to supported WMs (#1669)
+f572fb3 | author 2021-06-11T08:24:32+03:00 | commit 2021-06-11T05:24:32+00:00 | Added PuffOS successfuly instead of #1659 (#1678)
+55beea7 | author 2021-06-11T05:19:46+00:00 | commit 2021-06-11T05:19:46+00:00 | os: Add CyberOS. Closes #1690
+611117f | author 2021-06-11T05:16:43+00:00 | commit 2021-06-11T05:16:43+00:00 | general: Fix indentation
+df453e4 | author 2021-06-11T08:17:02+03:00 | commit 2021-06-11T05:17:02+00:00 | added PNM Linux ascii art (#1695)
+d16e6e3 | author 2021-06-11T05:15:37+00:00 | commit 2021-06-11T05:15:37+00:00 | packages: use crew prefix. Closes #1697
+097e60b | author 2021-06-11T05:14:33+00:00 | commit 2021-06-11T05:14:33+00:00 | general: Fix conflicts
+528010e | author 2021-06-11T07:13:36+02:00 | commit 2021-06-11T05:13:36+00:00 | Add AlmaLinux logo (#1715)
+7519850 | author 2021-06-11T01:12:37-04:00 | commit 2021-06-11T05:12:37+00:00 | Bedrock Linux fixes (#1675)
+c0ceffb | author 2021-06-11T05:11:00+00:00 | commit 2021-06-11T05:11:00+00:00 | general: fix indentation
+0dd28db | author 2021-06-11T05:07:44+00:00 | commit 2021-06-11T05:07:44+00:00 | Added APT/Debian Packager to package managers for MacOS and combined PR #1702 (#1762)
+96d9d3c | author 2021-06-11T05:05:46+00:00 | commit 2021-06-11T05:05:46+00:00 | just removes any quotes from around the Alacritty font name, if any (#1708)
+34d55b8 | author 2021-06-11T12:04:16+07:00 | commit 2021-06-11T05:04:16+00:00 | Fixes #1636 (#1727)
+50a8bd2 | author 2021-06-11T05:02:17+00:00 | commit 2021-06-11T05:02:17+00:00 | packages: Use dnf cache if available. Closes #1730
+41f75b7 | author 2021-06-11T05:56:10+01:00 | commit 2021-06-11T04:56:10+00:00 | Update neofetch (#1732)
+21c9c5f | author 2021-06-11T00:55:56-04:00 | commit 2021-06-11T04:55:56+00:00 | New ASCII logo for Fedora (#1736)
+d8b58a1 | author 2021-06-11T06:55:35+02:00 | commit 2021-06-11T04:55:35+00:00 | Only use DNS if public_ip_host option is empty (#1737)
+cd6c433 | author 2021-06-11T07:55:06+03:00 | commit 2021-06-11T04:55:06+00:00 | Add TeArch Linux. (#1741)
+b7abdba | author 2021-06-11T06:54:26+02:00 | commit 2021-06-11T04:54:26+00:00 | Add Rocky Linux (#1743)
+87753c5 | author 2021-06-11T00:53:33-04:00 | commit 2021-06-11T04:53:33+00:00 | fix neofetch not recognizing brew package count on M1 macs (#1747)
+22b97f9 | author 2021-06-11T05:52:52+01:00 | commit 2021-06-11T04:52:52+00:00 | Update neofetch (#1749)
+4d7ec21 | author 2021-06-11T06:51:48+02:00 | commit 2021-06-11T04:51:48+00:00 | Rework macOS memory calculation to work on Apple Silicon (#1752)
+19fefa6 | author 2021-06-11T11:48:46+07:00 | commit 2021-06-11T04:48:46+00:00 | Add HydroOS distro support (#1767)
+b0a654f | author 2021-06-11T11:48:39+07:00 | commit 2021-06-11T04:48:39+00:00 | Add HydroOS distro support (#1766)
+6dd85d6 | author 2020-11-26T07:15:22+02:00 | commit 2020-11-26T07:15:22+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+dc8a834 | author 2020-11-26T07:15:09+02:00 | commit 2020-11-26T07:15:09+02:00 | neofetch: Fix naming conflict with mine. See #1616
+bec3918 | author 2020-11-26T07:11:09+02:00 | commit 2020-11-26T07:11:09+02:00 | NixOS - squash logo, add new package location. (#1617)
+80174ea | author 2020-11-25T14:09:31+02:00 | commit 2020-11-25T14:09:31+02:00 | neofetch: swap to apt for packages. Possible fix for #1616
+2b559cb | author 2020-11-25T01:09:10-08:00 | commit 2020-11-25T11:09:10+02:00 | Add Apple Music (#1611)
+df61458 | author 2020-11-25T13:22:45+08:00 | commit 2020-11-25T07:22:45+02:00 | Fix font support for yakuake (#1615)
+d4f6abf | author 2020-11-24T17:30:55+02:00 | commit 2020-11-24T17:30:55+02:00 | Refactor ueberzug (#1614)
+d76d92f | author 2020-11-24T04:47:07+01:00 | commit 2020-11-24T05:47:07+02:00 | New Garuda Neofetch Logo (#1613)
+494a7d8 | author 2020-11-21T17:34:34+01:00 | commit 2020-11-21T18:34:34+02:00 | Add support for `swupd` package manager (#1610)
+2b39f58 | author 2020-11-17T18:43:32+02:00 | commit 2020-11-17T18:43:32+02:00 | disk: Fix bash 3.2 incompatibility. Closes #1586
+cb6f10d | author 2020-11-17T18:35:33+02:00 | commit 2020-11-17T18:35:33+02:00 | fix whitespace
+2a1788a | author 2020-11-17T11:49:46+02:00 | commit 2020-11-17T11:49:46+02:00 | fix macOS issue. See #1607
+0c1a799 | author 2020-11-10T13:56:23+01:00 | commit 2020-11-10T14:56:23+02:00 | update man page (#1600)
+56c8d7e | author 2020-11-04T22:06:28-06:00 | commit 2020-11-05T06:06:28+02:00 | Support multiple displays under wayland (#1596)
+ac6f6a1 | author 2020-11-03T21:21:00-06:00 | commit 2020-11-04T05:21:00+02:00 | Update SEMC logo (#1593)
+dbe7810 | author 2020-11-03T12:11:00+01:00 | commit 2020-11-03T13:11:00+02:00 | feat(backend): add viu image backend (#1592)
+9818199 | author 2020-11-03T05:39:05+02:00 | commit 2020-11-03T05:39:05+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+106a53c | author 2020-11-03T05:38:45+02:00 | commit 2020-11-03T05:38:45+02:00 | neofetch: Use MemAvailable for memory on Linux if supported. Closes #1591
+5dfce0f | author 2020-11-02T16:20:02+02:00 | commit 2020-11-02T16:20:02+02:00 | Update NixOS Logo (#1590)
+f0b16b6 | author 2020-10-16T16:36:55+00:00 | commit 2020-10-16T19:36:55+03:00 | update garuda linux logo (#1579)
+53d938c | author 2020-10-16T07:11:28+01:00 | commit 2020-10-16T09:11:28+03:00 | Adding support for Pengwin (#1578)
+4660ae7 | author 2020-10-04T19:05:03+03:00 | commit 2020-10-04T19:05:03+03:00 | various: fix windows issues
+7bf2ece | author 2020-10-04T18:46:04+03:00 | commit 2020-10-04T18:46:04+03:00 | fix ci
+c93f3da | author 2020-10-04T18:26:26+03:00 | commit 2020-10-04T18:26:26+03:00 | gpu: Fix blank line in output on Windows.
+71d8914 | author 2020-10-04T18:05:18+03:00 | commit 2020-10-04T18:05:18+03:00 | windows: Fix gpu output
+c511bcb | author 2020-10-04T19:07:50+05:30 | commit 2020-10-04T16:37:50+03:00 | Display charging status in Windows (#1575)
+075eb43 | author 2020-10-04T15:18:28+03:00 | commit 2020-10-04T15:18:28+03:00 | neofetch: clean up
+9ca24ea | author 2020-10-04T23:09:36+11:00 | commit 2020-10-04T15:09:36+03:00 | local_ip: Add interface selection (#1327)
+d76815d | author 2020-10-04T14:06:25+02:00 | commit 2020-10-04T15:06:25+03:00 | Add Armbian Linux (#1417)
+6b26a4d | author 2020-10-04T23:05:59+11:00 | commit 2020-10-04T15:05:59+03:00 | Update raspbian_small ascii art (#1483)
+d8e957c | author 2020-10-04T14:05:34+02:00 | commit 2020-10-04T15:05:34+03:00 | Improve glxinfo call, OpenBSD sensors fix (#1494)
+60d0901 | author 2020-10-04T14:03:57+02:00 | commit 2020-10-04T15:03:57+03:00 | Update neofetch (#1537)
+f3991ad | author 2020-10-04T17:03:28+05:00 | commit 2020-10-04T15:03:28+03:00 | add LaxerOS (#1541)
+314a0bc | author 2020-10-04T13:00:26+01:00 | commit 2020-10-04T15:00:26+03:00 | Überzug image support (#1562)
+19af3ab | author 2020-10-04T17:27:24+05:30 | commit 2020-10-04T14:57:24+03:00 | Added Archcraft OS (#1547)
+1cd67b9 | author 2020-10-04T06:57:09-05:00 | commit 2020-10-04T14:57:09+03:00 | Add semcOS (#1567)
+6dca2c4 | author 2020-10-04T13:56:51+02:00 | commit 2020-10-04T14:56:51+03:00 | os: Add Univention (#1572)
+f730fc6 | author 2020-10-04T13:53:30+02:00 | commit 2020-10-04T14:53:30+03:00 | Wrong number of packages reported for some package managers (#1556)
+c155bde | author 2020-10-04T14:50:26+03:00 | commit 2020-10-04T14:50:26+03:00 | wm: Fix issue with dwm. Closes #1433
+566c809 | author 2020-10-04T14:44:04+03:00 | commit 2020-10-04T14:44:04+03:00 | term_font: Fix st font2 issue. Closes #1446
+1c468b4 | author 2020-10-04T14:34:57+03:00 | commit 2020-10-04T14:34:57+03:00 | neofetch: Fix cursor placement issue
+a4d9c55 | author 2020-10-04T07:26:51-04:00 | commit 2020-10-04T14:26:51+03:00 | Remove extra newlines from get_cols (#1449)
+bc4c3bc | author 2020-10-04T14:12:09+03:00 | commit 2020-10-04T14:12:09+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch into master
+a6137b2 | author 2020-10-04T14:11:56+03:00 | commit 2020-10-04T14:11:56+03:00 | de: Display Wayland if detected. Closes #1471
+fb57277 | author 2020-10-04T12:04:48+01:00 | commit 2020-10-04T14:04:48+03:00 | Better handling of Wayland compositors (#1539)
+77bac34 | author 2020-10-04T13:53:30+03:00 | commit 2020-10-04T13:53:30+03:00 | general: drop cpu_usage. Always been unreliable. Never worked well. Closes #1551
+d6cd1c1 | author 2020-10-04T13:42:18+03:00 | commit 2020-10-04T13:42:18+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch into master
+4b5f4e3 | author 2020-10-04T13:42:05+03:00 | commit 2020-10-04T13:42:05+03:00 | de/wm: Fix Windows 10 issues. Closes #1571, #1573
+1a4fdc3 | author 2020-09-29T21:44:09-07:00 | commit 2020-09-30T07:44:09+03:00 | Images: Reimplement catimg support (#1570)
+6f8d365 | author 2020-09-27T06:39:11+02:00 | commit 2020-09-27T07:39:11+03:00 | Fix CPU Temp. not showing up on Raspberry Pi (#1566)
+b83a48a | author 2020-09-25T13:36:46+02:00 | commit 2020-09-25T14:36:46+03:00 | uptime: Fix shorthand off (#1564)
+f74746d | author 2020-09-20T18:28:17+02:00 | commit 2020-09-20T19:28:17+03:00 | os: Add Quibian (#1561)
+8a9eacb | author 2020-09-19T23:47:15+02:00 | commit 2020-09-20T00:47:15+03:00 | os: Add Live Raizo (#1560)
+af4cf16 | author 2020-09-17T21:58:37+10:00 | commit 2020-09-17T14:58:37+03:00 | add song= support for MellowPlayer using get_song_dbus (#1558)
+5f8ce9b | author 2020-09-17T08:27:48+03:00 | commit 2020-09-17T08:27:48+03:00 | packages: Add support for carbs
+bfbefc7 | author 2020-08-19T08:54:41+02:00 | commit 2020-08-19T09:54:41+03:00 | docs: update (#1538)
+d96ed38 | author 2020-08-17T20:03:35+02:00 | commit 2020-08-17T21:03:35+03:00 | term_font: fix alacritty (#1535)
+e33625b | author 2020-08-07T18:16:34+02:00 | commit 2020-08-07T19:16:34+03:00 | song: Switch Exaile to get_song_dbus (#1528)
+286ef32 | author 2020-08-07T17:17:28+02:00 | commit 2020-08-07T18:17:28+03:00 | Add LibreELEC logo (#1526)
+db6fa4c | author 2020-08-04T19:17:22+02:00 | commit 2020-08-04T20:17:22+03:00 | Update Ubuntu Mate logo (#1522)
+9a82c8c | author 2020-08-04T16:27:58+02:00 | commit 2020-08-04T17:27:58+03:00 | Update Ubuntu Cinnamon logo (#1521)
+bed4e9a | author 2020-08-03T21:38:38+02:00 | commit 2020-08-03T22:38:38+03:00 | ascii: revert colors (#1519)
+a8c9214 | author 2020-08-03T18:22:39+02:00 | commit 2020-08-03T19:22:39+03:00 | ascii: Update Lubuntu and Xubuntu (#1518)
+60d07de | author 2020-08-02T21:37:41+03:00 | commit 2020-08-02T21:37:41+03:00 | neofetch: 7.0.0
+efa79f9 | author 2020-08-01T10:31:33+03:00 | commit 2020-08-01T10:31:33+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch into master
+fe921d7 | author 2020-08-01T10:31:23+03:00 | commit 2020-08-01T10:31:23+03:00 | docs: update
+5413aff | author 2020-08-01T09:30:01+02:00 | commit 2020-08-01T10:30:01+03:00 | wallpaper: Add LXQt desktop (#1516)
+0435dcd | author 2020-07-26T09:33:16+03:00 | commit 2020-07-26T09:35:00+03:00 | neofetch: Added support for --memory_unit to change memory output unit.
+46b2942 | author 2020-07-25T08:36:15+03:00 | commit 2020-07-25T08:36:15+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+b19d2b3 | author 2020-07-25T08:35:21+03:00 | commit 2020-07-25T08:35:21+03:00 | term: Add support for Windows Terminal. Related to #1513
+96da408 | author 2020-07-23T16:55:00+08:00 | commit 2020-07-23T11:55:00+03:00 | Add openEuler (#1510)
+3c63ac1 | author 2020-07-20T07:57:30+02:00 | commit 2020-07-20T08:57:30+03:00 | Add Ubuntu Cinnamon (#1508)
+47d8dbc | author 2020-07-17T21:05:58+02:00 | commit 2020-07-17T22:05:58+03:00 | Detect Ubuntu flavors (#1507)
+a4bf721 | author 2020-07-17T16:56:13+03:00 | commit 2020-07-17T16:56:13+03:00 | neofetch: Fix CI (long lines)
+f954cba | author 2020-07-12T19:12:22+09:00 | commit 2020-07-12T13:12:22+03:00 | Add latest macOS support and fix issue (#1487)
+af2c02c | author 2020-07-08T01:23:53+02:00 | commit 2020-07-08T02:23:53+03:00 | Repair ITC distro show (#1499)
+59335d3 | author 2020-07-07T11:47:51-05:00 | commit 2020-07-07T19:47:51+03:00 | pot argument fix (#1498)
+77a34f8 | author 2020-07-07T11:26:23-05:00 | commit 2020-07-07T19:26:23+03:00 | Adding pot terminal image backend (#1482)
+0e44816 | author 2020-07-06T23:54:25+03:00 | commit 2020-07-06T23:54:25+03:00 | resolution: Fix output when monitor is turned off.
+f4a83d6 | author 2020-07-06T23:53:51+03:00 | commit 2020-07-06T23:53:51+03:00 | neofetch: Fix trailing whitespace
+0343552 | author 2020-07-06T15:36:39+02:00 | commit 2020-07-06T16:36:39+03:00 | Add ITC distro logo (#1496)
+e00afa6 | author 2020-07-04T17:11:24+02:00 | commit 2020-07-04T18:11:24+03:00 | song: Add olivia player (#1495)
+7805b2c | author 2020-06-30T18:34:15+01:00 | commit 2020-06-30T20:34:15+03:00 | Added DarkOs Logo (#1491)
+824866e | author 2020-06-28T19:19:52+02:00 | commit 2020-06-28T20:19:52+03:00 | song: Add Tauon Music Box (#1489)
+726d9b8 | author 2020-06-28T01:08:39+03:00 | commit 2020-06-28T01:08:39+03:00 | wm: Added support for x11fs
+5b8eea9 | author 2020-06-13T01:23:26+03:00 | commit 2020-06-13T01:23:26+03:00 | docs: update
+7b71025 | author 2020-06-12T22:19:29+00:00 | commit 2020-06-13T01:19:29+03:00 | add garuda linux (#1479)
+c8e08cd | author 2020-06-09T03:05:59-04:00 | commit 2020-06-09T10:05:59+03:00 | Added Hash Linux Ascii (#1477)
+298d756 | author 2020-06-07T15:31:39+02:00 | commit 2020-06-07T16:31:39+03:00 | Add playerctl support (#1475)
+d14dc2d | author 2020-06-06T18:56:23+08:00 | commit 2020-06-06T13:56:23+03:00 | Add more device support (#1473)
+488ceb7 | author 2020-05-29T16:06:50+02:00 | commit 2020-05-29T17:06:50+03:00 | Add Venom Linux (#1468)
+241ac6c | author 2020-05-22T10:37:01+03:00 | commit 2020-05-22T10:37:01+03:00 | neofetch: Windows multi GPI support. Closes #1462
+5e377cd | author 2020-05-22T10:28:09+03:00 | commit 2020-05-22T10:28:09+03:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+c160c07 | author 2020-05-22T10:27:36+03:00 | commit 2020-05-22T10:27:36+03:00 | disk: Fix paths with spaces in names. Closes #1445
+027c80c | author 2020-05-15T21:27:35+03:00 | commit 2020-05-15T21:27:35+03:00 | Add OS Elbrus support (#1459)
+564ee21 | author 2020-05-10T13:58:26+03:00 | commit 2020-05-10T13:58:26+03:00 | Added SambaBOX logo (#1455)
+58e90e8 | author 2020-05-10T12:58:11+02:00 | commit 2020-05-10T13:58:11+03:00 | es shell support (no shell version) (#1456)
+6a5dfb8 | author 2020-05-03T22:53:53+03:00 | commit 2020-05-03T22:53:53+03:00 | neofetch: Fix CI
+51e0237 | author 2020-05-03T22:53:20+03:00 | commit 2020-05-03T22:53:20+03:00 | neofetch: Fix CI
+1c2b5ff | author 2020-05-03T12:48:38-07:00 | commit 2020-05-03T22:48:38+03:00 | Update neofetch (#1454)
+a1f80c3 | author 2020-05-01T14:25:05-05:00 | commit 2020-05-01T22:25:05+03:00 | distro: speed up guix lookup (#1452)
+c85509f | author 2020-04-24T22:06:33+05:30 | commit 2020-04-24T19:36:33+03:00 | WM: Add support for xmonad (#1451)
+a61724f | author 2020-04-19T21:02:20+09:00 | commit 2020-04-19T15:02:20+03:00 | Added support for Alter Linux and Serene Linux (#1447)
+2eae510 | author 2020-04-19T12:01:41+03:00 | commit 2020-04-19T12:01:41+03:00 | docs: update
+5d11302 | author 2020-04-17T08:36:55+03:00 | commit 2020-04-17T08:36:55+03:00 | Merge pull request #1444 from Morgaux/master
+ff5600a | author 2020-04-17T05:21:01+12:00 | commit 2020-04-17T05:21:01+12:00 | Correct spelling
+d2ca250 | author 2020-04-16T07:05:15+00:00 | commit 2020-04-16T07:05:15+00:00 | Merge pull request #1442 from Crestwave/osh
+d0d6d20 | author 2020-04-16T15:00:12+08:00 | commit 2020-04-16T15:00:12+08:00 | neofetch: clean up
+b441c57 | author 2020-04-16T14:56:45+08:00 | commit 2020-04-16T14:56:45+08:00 | neofetch: add comments
+2943116 | author 2020-04-16T14:47:13+08:00 | commit 2020-04-16T14:47:13+08:00 | neofetch: clean up
+7685662 | author 2020-04-16T06:33:11+00:00 | commit 2020-04-16T06:33:11+00:00 | Merge pull request #1441 from ignapk/gnomeos
+8e56495 | author 2020-04-16T09:57:39+08:00 | commit 2020-04-16T09:57:39+08:00 | neofetch: remove unnecessary(?) parameter expansion and BASH_VERSINFO
+c2fcf35 | author 2020-04-16T09:52:25+08:00 | commit 2020-04-16T09:52:25+08:00 | neofetch: only fork for {BASH,OIL}_VERSION when necessary
+ff6d59e | author 2020-04-16T08:01:16+08:00 | commit 2020-04-16T08:01:16+08:00 | neofetch: add support for OSH
+fbe6666 | author 2020-04-14T20:18:18+02:00 | commit 2020-04-15T15:21:56+02:00 | Update man page
+12f8cb9 | author 2020-04-14T20:17:58+02:00 | commit 2020-04-15T15:21:56+02:00 | os: Add GNOME OS
+e1af688 | author 2020-04-15T15:25:20+03:00 | commit 2020-04-15T15:25:20+03:00 | neofetch: Fix incorrect variable name
+23c445d | author 2020-04-15T15:21:53+03:00 | commit 2020-04-15T15:21:53+03:00 | neofetch: Drop . outside of iOS for oil shell
+c374ee2 | author 2020-04-14T11:14:00+00:00 | commit 2020-04-14T11:14:00+00:00 | Merge pull request #1436 from AOSC-Dev/master
+b485d09 | author 2020-04-14T11:13:09+00:00 | commit 2020-04-14T11:13:09+00:00 | Merge pull request #1439 from arisinfenix/openmamba
+d7b37b4 | author 2020-04-10T21:20:44+02:00 | commit 2020-04-10T21:20:44+02:00 | docs: update
+a24fa71 | author 2020-04-10T21:09:07+02:00 | commit 2020-04-10T21:19:55+02:00 | os: Add openmamba
+f2baf51 | author 2020-04-01T20:21:55-05:00 | commit 2020-04-01T20:21:55-05:00 | neofetch: add AOSC OS/Retro logo
+16cf4fd | author 2020-04-01T20:21:26-05:00 | commit 2020-04-01T20:21:26-05:00 | neofetch/aosc: split AOSC OS and AOSC OS/Retro
+178c4db | author 2020-03-30T12:44:45+03:00 | commit 2020-03-30T12:44:45+03:00 | Merge pull request #1432 from mb64/master
+d9389a1 | author 2020-03-30T04:26:13-04:00 | commit 2020-03-30T04:26:13-04:00 | Change order GTK3 settings.ini files are read
+7e9d499 | author 2020-03-29T22:11:13+03:00 | commit 2020-03-29T22:11:13+03:00 | Merge pull request #1430 from arisinfenix/openstage
+b9ca399 | author 2020-03-29T14:04:30+02:00 | commit 2020-03-29T14:04:30+02:00 | os: Add OpenStage Linux
+1778941 | author 2020-03-12T12:32:26+02:00 | commit 2020-03-12T12:32:26+02:00 | Merge pull request #1426 from mitchweaver/detect_current
+07a9bcd | author 2020-03-12T03:39:35-05:00 | commit 2020-03-12T04:45:49-05:00 | detect whether using -current on OpenBSD
+5241b24 | author 2020-03-09T10:58:31+02:00 | commit 2020-03-09T10:58:31+02:00 | neofetch: Enable DE version by default
+e091461 | author 2020-03-08T17:42:00+02:00 | commit 2020-03-08T17:42:00+02:00 | neofetch: Prefer lsb-release
+e960c51 | author 2020-03-08T16:13:19+02:00 | commit 2020-03-08T16:13:19+02:00 | neofetch: Fix uptime seconds on Linux. Closes #1422
+87827df | author 2020-03-08T12:23:36+02:00 | commit 2020-03-08T12:23:36+02:00 | docs: update
+bafbb71 | author 2020-03-08T12:21:10+02:00 | commit 2020-03-08T12:21:10+02:00 | docs: update
+ba92ae7 | author 2020-03-08T12:06:22+02:00 | commit 2020-03-08T12:06:22+02:00 | docs: update
+fb9d4d2 | author 2020-03-06T21:51:30+02:00 | commit 2020-03-06T21:51:30+02:00 | neofetch: Fix yash shell. Closes #1421
+f372d71 | author 2020-03-06T21:49:26+02:00 | commit 2020-03-06T21:49:26+02:00 | neofetch: Fix yash shell. Closes #1421
+ede5c1e | author 2020-03-04T21:52:42+02:00 | commit 2020-03-04T21:52:42+02:00 | neofetch: Drop kitty win size func. Related to #1418
+59af9f0 | author 2020-02-19T11:44:36+02:00 | commit 2020-02-19T11:44:36+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+3d80383 | author 2020-02-19T11:43:01+02:00 | commit 2020-02-19T11:43:01+02:00 | neofetch: Fix GPU driver error. Closes #1411
+d29abf1 | author 2020-02-15T10:55:23+02:00 | commit 2020-02-15T10:55:23+02:00 | Merge pull request #1410 from ArmstrongJ/freemint-fixes
+bb88318 | author 2020-02-13T07:15:43-05:00 | commit 2020-02-13T07:15:43-05:00 | Removal of special cases for FreeMiNT color settings.  Added blocking of X11 queries on FreeMiNT.
+29714e1 | author 2020-02-12T12:23:15-05:00 | commit 2020-02-12T12:23:15-05:00 | Minor fixes for machine model, wm, and memory on FreeMiNT
+9459ca3 | author 2020-02-09T08:11:02+02:00 | commit 2020-02-09T08:11:02+02:00 | docs: update
+45b3813 | author 2020-02-09T08:12:27+02:00 | commit 2020-02-09T08:12:27+02:00 | Merge pull request #1408 from Gamegenorator/Larger-Mint-Logo-Slim
+0593302 | author 2020-02-08T22:04:33-08:00 | commit 2020-02-08T22:04:33-08:00 | Updated archive tags
+1c319f2 | author 2020-02-08T17:04:06-08:00 | commit 2020-02-08T17:04:06-08:00 | Updated Linux Mint Ascii Logo
+8c51f2e | author 2020-02-07T21:32:19+02:00 | commit 2020-02-07T21:32:19+02:00 | Merge pull request #1406 from rxrbln/master
+83a92ca | author 2020-02-07T19:36:21+01:00 | commit 2020-02-07T19:36:21+01:00 | initial t2 support
+64a207d | author 2020-02-06T22:09:07+02:00 | commit 2020-02-06T22:09:07+02:00 | Merge pull request #1404 from lawzava/regolith-linux-support
+a1d001d | author 2020-02-06T20:59:46+01:00 | commit 2020-02-06T20:59:46+01:00 | remove regolith from distro discovery
+88723ac | author 2020-02-06T20:29:17+01:00 | commit 2020-02-06T20:29:17+01:00 | handle regolith as DE
+55ded9d | author 2020-02-06T20:05:30+01:00 | commit 2020-02-06T20:05:30+01:00 | Merge branch 'master' into regolith-linux-support
+e9e70ae | author 2020-02-06T20:02:57+01:00 | commit 2020-02-06T20:02:57+01:00 | regolith
+77f06d9 | author 2020-02-06T20:01:23+01:00 | commit 2020-02-06T20:01:23+01:00 | Merge pull request #1 from dylanaraps/master
+eabdbcd | author 2020-02-06T20:51:53+02:00 | commit 2020-02-06T20:51:53+02:00 | de: Temporary support for Regolith.
+652c4ec | author 2020-02-06T19:22:16+01:00 | commit 2020-02-06T19:22:16+01:00 | Regolith linux support
+997b7dd | author 2020-02-05T00:15:58+02:00 | commit 2020-02-05T00:15:58+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+ab7c6ca | author 2020-02-05T00:15:22+02:00 | commit 2020-02-05T00:15:22+02:00 | neofetch: Appimage support. Closes #1403
+6d7c628 | author 2020-02-04T13:59:18+02:00 | commit 2020-02-04T13:59:18+02:00 | Merge pull request #1402 from arisinfenix/doc
+f6fde7c | author 2020-02-04T12:45:36+01:00 | commit 2020-02-04T12:58:38+01:00 | docs: update
+9d23eae | author 2020-02-02T17:57:41+02:00 | commit 2020-02-02T17:57:41+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+d2ff375 | author 2020-02-02T17:57:24+02:00 | commit 2020-02-02T17:57:24+02:00 | docs: update
+a9fc761 | author 2020-02-02T17:54:57+02:00 | commit 2020-02-02T17:54:57+02:00 | Merge pull request #1400 from dgurney/master
+e0e0033 | author 2020-02-02T17:19:49+02:00 | commit 2020-02-02T17:34:23+02:00 | Add patterns for AMD CPUs with numeric core counts
+388ba9c | author 2020-02-01T16:25:14+02:00 | commit 2020-02-01T16:25:14+02:00 | neofetch: Fix window size issue in gnome terminal
+c2a3cda | author 2020-01-28T12:24:37+02:00 | commit 2020-01-28T12:24:37+02:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+eaa4b35 | author 2020-01-28T12:24:22+02:00 | commit 2020-01-28T12:24:22+02:00 | neofetch: Added --title_fqdn. Closes #1397
+0f7d4be | author 2020-01-23T23:03:20+02:00 | commit 2020-01-23T23:03:20+02:00 | Merge pull request #1393 from arisinfenix/endeavour
+6b84f0e | author 2020-01-23T21:46:20+01:00 | commit 2020-01-23T21:46:20+01:00 | Update man page
+74be40b | author 2020-01-21T21:44:41+01:00 | commit 2020-01-23T21:44:19+01:00 | os: Add EndeavourOS
+8f03e70 | author 2020-01-23T19:30:51+02:00 | commit 2020-01-23T19:30:51+02:00 | neofetch: Fix windows issue. Closes #1297
+bf0eef3 | author 2020-01-23T19:17:23+02:00 | commit 2020-01-23T19:17:23+02:00 | neofetch: Fix windows issue. Closes #1297
+492af34 | author 2020-01-23T19:11:17+02:00 | commit 2020-01-23T19:11:17+02:00 | neofetch: Fix windows issue. Closes #1297
+c11f149 | author 2020-01-23T19:04:14+02:00 | commit 2020-01-23T19:04:14+02:00 | neofetch: Fix windows issue. Closes #1297
+3dd3f7f | author 2020-01-23T18:48:52+02:00 | commit 2020-01-23T18:48:52+02:00 | neofetch: Fix windows resolution. Closes #1297
+1588155 | author 2020-01-23T17:54:24+02:00 | commit 2020-01-23T17:54:24+02:00 | resolution: Multi monitor support for Windows. Closes #1297
+155fe13 | author 2020-01-23T10:56:38+02:00 | commit 2020-01-23T10:56:38+02:00 | docs: update
+ef54ba4 | author 2020-01-23T10:58:10+02:00 | commit 2020-01-23T10:58:10+02:00 | Merge pull request #1321 from VonJagdstrumel/conemu_font
+c323470 | author 2020-01-23T10:49:47+02:00 | commit 2020-01-23T10:49:47+02:00 | neofetch: Add support for resolution in Wayland and TTY. Closes #1304 and #1301
+0636706 | author 2020-01-23T10:44:33+02:00 | commit 2020-01-23T10:44:33+02:00 | neofetch: Fix CPU temp on some systems
+7fdaed2 | author 2020-01-23T01:47:14+02:00 | commit 2020-01-23T01:47:14+02:00 | packages: Count nix-default. Closes #1317
+6ae64c5 | author 2020-01-23T01:20:01+02:00 | commit 2020-01-23T01:20:01+02:00 | neofetch: Fix resolution issue. Closes #1347
+f526317 | author 2020-01-23T01:18:15+02:00 | commit 2020-01-23T01:18:15+02:00 | neofetch: Added --disk_percent. Closes #1378
+b699d75 | author 2020-01-23T01:04:39+02:00 | commit 2020-01-23T01:04:39+02:00 | neofetch: Fix Chrome OS detection. Closes #1384
+39d7188 | author 2020-01-23T01:00:16+02:00 | commit 2020-01-23T01:00:16+02:00 | disk: Added --disk_subtitle=none. Closes #1386
+7491489 | author 2020-01-03T08:57:33+02:00 | commit 2020-01-03T08:57:33+02:00 | wm_theme: clean up
+62e52b8 | author 2019-12-29T23:46:51+00:00 | commit 2019-12-29T23:46:51+00:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+0315276 | author 2019-12-29T23:46:29+00:00 | commit 2019-12-29T23:46:29+00:00 | cols: Fix issues
+0b3e3a5 | author 2019-12-29T21:41:47+00:00 | commit 2019-12-29T21:41:47+00:00 | Merge pull request #1382 from arisinfenix/song
+92246e7 | author 2019-12-29T11:02:30+01:00 | commit 2019-12-29T11:02:30+01:00 | song: simplify cmus
+541322b | author 2019-12-29T11:00:13+01:00 | commit 2019-12-29T11:00:13+01:00 | song: print empty tags correctly
+5c7ad91 | author 2019-12-28T22:58:06+00:00 | commit 2019-12-28T22:58:06+00:00 | docs: update
+f9ddc9f | author 2019-12-28T22:54:38+00:00 | commit 2019-12-28T22:54:38+00:00 | model: Remove ASUS OEM string
+f8305a1 | author 2019-12-28T22:53:20+00:00 | commit 2019-12-28T22:53:20+00:00 | Merge branch 'master' of github.com:dylanaraps/neofetch
+4a41413 | author 2019-12-28T22:53:10+00:00 | commit 2019-12-28T22:53:10+00:00 | disk: clean up

@@ -1,0 +1,295 @@
+1bbf3ca | author 2024-07-23T11:02:57+01:00 | commit 2024-07-23T11:02:57+01:00 | Merge pull request #294 from fatih/dependabot/go_modules/golang.org/x/sys-0.47.0
+b0e72d7 | author 2024-07-23T10:01:30+00:00 | commit 2024-07-23T10:01:30+00:00 | Bump golang.org/x/sys from 0.46.0 to 0.47.0
+82abc0f | author 2024-07-23T11:01:04+01:00 | commit 2024-07-23T11:01:04+01:00 | Merge pull request #297 from fatih/dependabot/github_actions/actions/setup-go-7
+939edda | author 2024-07-23T10:59:51+01:00 | commit 2024-07-23T10:59:51+01:00 | Merge branch 'main' into dependabot/github_actions/actions/setup-go-7
+537c75a | author 2024-07-23T10:59:31+01:00 | commit 2024-07-23T10:59:31+01:00 | Merge pull request #296 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.23
+94bad54 | author 2024-07-20T03:04:47+00:00 | commit 2024-07-20T03:04:47+00:00 | Bump actions/setup-go from 6 to 7
+949e1ed | author 2024-07-17T01:02:27+00:00 | commit 2024-07-17T01:02:27+00:00 | Bump github.com/mattn/go-isatty from 0.0.22 to 0.0.23
+eb3684b | author 2024-06-22T12:27:34+03:00 | commit 2024-06-22T12:27:34+03:00 | Merge pull request #285 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.22
+49605ae | author 2024-06-22T06:24:26+00:00 | commit 2024-06-22T06:24:26+00:00 | Bump github.com/mattn/go-isatty from 0.0.20 to 0.0.22
+95c9b01 | author 2024-06-22T09:22:07+03:00 | commit 2024-06-22T09:22:07+03:00 | Merge pull request #292 from fatih/dependabot/go_modules/golang.org/x/sys-0.46.0
+4f3c852 | author 2024-06-22T05:57:29+00:00 | commit 2024-06-22T05:57:29+00:00 | Bump golang.org/x/sys from 0.45.0 to 0.46.0
+5dbfd58 | author 2024-06-22T08:55:58+03:00 | commit 2024-06-22T08:55:58+03:00 | Merge pull request #293 from fatih/dependabot/github_actions/actions/checkout-7
+34a41f8 | author 2024-06-22T01:02:49+00:00 | commit 2024-06-22T01:02:49+00:00 | Bump actions/checkout from 6 to 7
+4701ac3 | author 2024-06-01T12:02:19+03:00 | commit 2024-06-01T12:02:19+03:00 | Merge pull request #289 from fatih/dependabot/go_modules/golang.org/x/sys-0.45.0
+15c404f | author 2024-06-01T08:58:35+00:00 | commit 2024-06-01T08:58:35+00:00 | Bump golang.org/x/sys from 0.42.0 to 0.45.0
+a84fdf3 | author 2024-06-01T11:56:39+03:00 | commit 2024-06-01T11:56:39+03:00 | Merge pull request #291 from fatih/dependabot/go_modules/github.com/mattn/go-colorable-0.1.15
+c18ce6d | author 2024-06-01T01:47:32+00:00 | commit 2024-06-01T01:47:32+00:00 | Bump github.com/mattn/go-colorable from 0.1.14 to 0.1.15
+aefa90b | author 2024-03-20T11:53:23+03:00 | commit 2024-03-20T11:53:23+03:00 | Merge pull request #266 from fatih/dependabot/github_actions/actions/setup-go-6
+b67aacf | author 2024-03-20T08:51:08+00:00 | commit 2024-03-20T08:51:08+00:00 | Bump actions/setup-go from 5 to 6
+d6023c8 | author 2024-03-20T11:49:56+03:00 | commit 2024-03-20T11:49:56+03:00 | Merge pull request #269 from UnSubble/main
+b75361d | author 2024-03-20T11:47:12+03:00 | commit 2024-03-20T11:47:12+03:00 | Merge branch 'main' into main
+4d5521a | author 2024-03-20T11:45:09+03:00 | commit 2024-03-20T11:45:09+03:00 | Merge pull request #273 from fatih/dependabot/github_actions/actions/checkout-6
+b3ed398 | author 2024-03-20T11:44:53+03:00 | commit 2024-03-20T11:44:53+03:00 | Merge branch 'main' into main
+58129d5 | author 2024-03-20T11:44:17+03:00 | commit 2024-03-20T11:44:17+03:00 | Add tests
+0d0ec2b | author 2024-03-20T08:36:57+00:00 | commit 2024-03-20T08:36:57+00:00 | Bump actions/checkout from 4 to 6
+8fa2be1 | author 2024-03-20T11:34:48+03:00 | commit 2024-03-20T11:34:48+03:00 | Merge pull request #259 from fatih/dependabot/github_actions/dominikh/staticcheck-action-1.4.0
+021ad3b | author 2024-03-20T08:33:55+00:00 | commit 2024-03-20T08:33:55+00:00 | Bump dominikh/staticcheck-action from 1.3.1 to 1.4.0
+c5a0414 | author 2024-03-20T11:32:27+03:00 | commit 2024-03-20T11:32:27+03:00 | Merge pull request #275 from majiayu000/fix-250-need-a-method-to-avoid-the-pan-0101-1659
+057fde9 | author 2024-03-20T11:30:37+03:00 | commit 2024-03-20T11:31:00+03:00 | color: rename std stream helpers
+70dff1f | author 2024-03-20T11:19:33+03:00 | commit 2024-03-20T11:19:33+03:00 | Merge branch 'main' into fix-250-need-a-method-to-avoid-the-pan-0101-1659
+f945aa3 | author 2024-03-20T11:15:07+03:00 | commit 2024-03-20T11:15:07+03:00 | Merge pull request #277 from fatih/dependabot/go_modules/golang.org/x/sys-0.40.0
+8031187 | author 2024-03-20T08:13:56+00:00 | commit 2024-03-20T08:13:56+00:00 | Bump golang.org/x/sys from 0.37.0 to 0.40.0
+726b0a5 | author 2024-03-10T10:17:23+03:00 | commit 2024-03-10T10:17:23+03:00 | Merge pull request #282 from qualidafial/fprint-bytes-written
+af4025d | author 2024-03-04T17:49:09-07:00 | commit 2024-03-04T18:09:10-07:00 | fix: include escape codes in byte counts from `Fprint`, `Fprintf`
+3e9f74f | author 2024-01-02T17:05:41+08:00 | commit 2024-01-02T17:05:41+08:00 | fix: add nil check for os.Stdout to prevent panic on Windows services
+4f017e5 | author 2023-10-11T10:27:30+03:00 | commit 2023-10-11T10:27:30+03:00 | Merge pull request #268 from fatih/dependabot/go_modules/golang.org/x/sys-0.37.0
+c6bdcb3 | author 2023-10-10T18:03:40+03:00 | commit 2023-10-10T18:03:40+03:00 | Improve Color.Equals performance from O(n²) to O(n)
+c4e276e | author 2023-10-10T01:01:18+00:00 | commit 2023-10-10T01:01:18+00:00 | Bump golang.org/x/sys from 0.31.0 to 0.37.0
+26ae675 | author 2023-03-28T09:01:24+03:00 | commit 2023-03-28T09:01:24+03:00 | Merge pull request #254 from fatih/update-deps
+ac49bc5 | author 2023-03-28T08:54:03+03:00 | commit 2023-03-28T08:58:44+03:00 | Update CI and go deps
+b3632bc | author 2023-02-06T07:48:03+03:00 | commit 2023-02-06T07:48:03+03:00 | Merge pull request #248 from fatih/dependabot/go_modules/github.com/mattn/go-colorable-0.1.14
+469fbcd | author 2023-02-06T04:43:51+00:00 | commit 2023-02-06T04:43:51+00:00 | Bump github.com/mattn/go-colorable from 0.1.13 to 0.1.14
+03bbdb1 | author 2023-02-06T07:42:56+03:00 | commit 2023-02-06T07:42:56+03:00 | Merge pull request #249 from fatih/dependabot/go_modules/golang.org/x/sys-0.30.0
+f440b0d | author 2023-02-06T01:27:02+00:00 | commit 2023-02-06T01:27:02+00:00 | Bump golang.org/x/sys from 0.28.0 to 0.30.0
+3b461e5 | author 2022-12-10T14:15:58+03:00 | commit 2022-12-10T14:15:58+03:00 | Merge pull request #244 from sashamelentyev/gomoddeps
+e47a9c7 | author 2022-12-10T09:53:53+03:00 | commit 2022-12-10T09:53:53+03:00 | Merge branch 'main' into gomoddeps
+094f83d | author 2022-12-10T09:13:52+03:00 | commit 2022-12-10T09:13:52+03:00 | Merge pull request #243 from ataypamart/main
+4dd478b | author 2022-12-08T08:38:45+01:00 | commit 2022-12-08T08:38:45+01:00 | Merge branch 'main' into main
+3445a41 | author 2022-12-06T15:37:13+03:00 | commit 2022-12-06T15:37:13+03:00 | Merge pull request #246 from fatih/dependabot/go_modules/golang.org/x/sys-0.28.0
+ef6d379 | author 2022-12-06T01:06:40+00:00 | commit 2022-12-06T01:06:40+00:00 | Bump golang.org/x/sys from 0.25.0 to 0.28.0
+3ee0396 | author 2022-10-28T11:32:39+03:00 | commit 2022-10-28T11:32:39+03:00 | chore: go mod cleanup
+ddd350a | author 2022-10-09T09:04:14+01:00 | commit 2022-10-09T09:04:14+01:00 | Fix for issue #230 now set/unsetwriter behave in a symmetric manner wrt color support detection
+1d86645 | author 2022-10-04T10:06:28+03:00 | commit 2022-10-04T10:06:28+03:00 | Update README.md
+61468b4 | author 2022-10-04T10:03:15+03:00 | commit 2022-10-04T10:03:15+03:00 | Merge pull request #225 from fatih/add-rgb-api
+3ccd7c7 | author 2022-03-28T10:28:56+03:00 | commit 2022-10-04T10:00:15+03:00 | Apply suggestions from code review
+99cbad3 | author 2022-03-10T12:09:21+03:00 | commit 2022-10-04T10:00:13+03:00 | Add RGB API support
+ad8a079 | author 2022-10-04T09:58:20+03:00 | commit 2022-10-04T09:58:20+03:00 | Merge pull request #237 from fatih/dependabot/go_modules/golang.org/x/sys-0.25.0
+dca8c02 | author 2022-09-06T01:40:21+00:00 | commit 2022-09-06T01:40:21+00:00 | Bump golang.org/x/sys from 0.24.0 to 0.25.0
+490ec8b | author 2022-08-16T09:28:33+03:00 | commit 2022-08-16T09:28:33+03:00 | Merge pull request #236 from fatih/dependabot/go_modules/golang.org/x/sys-0.24.0
+aab49f3 | author 2022-08-16T06:27:26+00:00 | commit 2022-08-16T06:27:26+00:00 | Bump golang.org/x/sys from 0.18.0 to 0.24.0
+5806666 | author 2022-08-16T09:26:24+03:00 | commit 2022-08-16T09:26:24+03:00 | Merge pull request #235 from deining/fix-typo
+69360cd | author 2022-08-15T22:47:40+02:00 | commit 2022-08-15T22:47:40+02:00 | Bump GitHub workflow actions
+3dba7b5 | author 2022-04-09T15:08:58+03:00 | commit 2022-04-09T15:08:58+03:00 | Merge pull request #228 from klauspost/fix-println-issue-218
+7da94a7 | author 2022-04-09T13:10:58+02:00 | commit 2022-04-09T13:10:58+02:00 | Fix multi-parameter println spacing
+4919003 | author 2022-03-10T09:52:53+03:00 | commit 2022-03-10T09:52:53+03:00 | Merge pull request #224 from fatih/dependabot/go_modules/golang.org/x/sys-0.18.0
+645765f | author 2022-03-10T09:52:05+03:00 | commit 2022-03-10T09:52:05+03:00 | Merge branch 'main' into dependabot/go_modules/golang.org/x/sys-0.18.0
+5b8a713 | author 2022-03-10T09:51:08+03:00 | commit 2022-03-10T09:51:08+03:00 | Merge pull request #222 from fatih/ci-updates
+9bb626a | author 2022-03-06T01:41:57+00:00 | commit 2022-03-06T01:41:57+00:00 | Bump golang.org/x/sys from 0.17.0 to 0.18.0
+a60e46d | author 2022-02-22T10:43:12+03:00 | commit 2022-02-22T16:39:26+03:00 | ci: update Go and Staticcheck versions
+26c9a56 | author 2022-02-22T10:39:28+03:00 | commit 2022-02-22T10:39:28+03:00 | Merge pull request #217 from fatih/dependabot/github_actions/actions/setup-go-5
+079d1ec | author 2022-02-08T11:05:59+03:00 | commit 2022-02-08T11:05:59+03:00 | Merge branch 'main' into dependabot/github_actions/actions/setup-go-5
+0764e6d | author 2022-02-08T11:05:35+03:00 | commit 2022-02-08T11:05:35+03:00 | Merge pull request #221 from fatih/dependabot/go_modules/golang.org/x/sys-0.17.0
+54ac0a3 | author 2022-02-08T01:11:15+00:00 | commit 2022-02-08T01:11:15+00:00 | Bump golang.org/x/sys from 0.14.0 to 0.17.0
+ae84d02 | author 2021-12-11T01:19:24+00:00 | commit 2021-12-11T01:19:24+00:00 | Bump actions/setup-go from 4 to 5
+81ff651 | author 2021-11-06T11:25:55+03:00 | commit 2021-11-06T11:25:55+03:00 | Merge pull request #213 from fatih/dependabot/go_modules/golang.org/x/sys-0.14.0
+fe3f3c2 | author 2021-11-06T01:23:30+00:00 | commit 2021-11-06T01:23:30+00:00 | Bump golang.org/x/sys from 0.13.0 to 0.14.0
+8707b8f | author 2021-10-18T10:57:09+03:00 | commit 2021-10-18T10:57:09+03:00 | Merge pull request #208 from fatih/dependabot/github_actions/actions/checkout-4
+73ea8bb | author 2021-10-18T07:54:40+00:00 | commit 2021-10-18T07:54:40+00:00 | Bump actions/checkout from 3 to 4
+23530aa | author 2021-10-18T10:53:58+03:00 | commit 2021-10-18T10:53:58+03:00 | Merge pull request #202 from fatih/dependabot/github_actions/actions/setup-go-4
+a0767b5 | author 2021-10-18T07:47:56+00:00 | commit 2021-10-18T07:47:56+00:00 | Bump actions/setup-go from 3 to 4
+80f2d6a | author 2021-10-18T10:43:33+03:00 | commit 2021-10-18T10:43:33+03:00 | Merge pull request #209 from fatih/dependabot/go_modules/golang.org/x/sys-0.13.0
+1cee233 | author 2021-10-18T07:37:58+00:00 | commit 2021-10-18T07:37:58+00:00 | Bump golang.org/x/sys from 0.10.0 to 0.13.0
+4fadd82 | author 2021-10-18T10:37:16+03:00 | commit 2021-10-18T10:37:16+03:00 | Merge pull request #212 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.20
+a333a43 | author 2021-10-18T10:17:27+03:00 | commit 2021-10-18T10:17:27+03:00 | Merge branch 'main' into dependabot/go_modules/github.com/mattn/go-isatty-0.0.20
+0bb4a29 | author 2021-10-18T10:16:48+03:00 | commit 2021-10-18T10:16:48+03:00 | Merge pull request #210 from gregpoirson/main
+8e41013 | author 2021-10-18T10:07:36+03:00 | commit 2021-10-18T10:07:36+03:00 | Apply suggestions from code review
+df491f4 | author 2021-10-18T01:29:47+00:00 | commit 2021-10-18T01:29:47+00:00 | Bump github.com/mattn/go-isatty from 0.0.19 to 0.0.20
+3873a5f | author 2021-10-17T21:52:56-03:00 | commit 2021-10-17T21:52:56-03:00 | deleting manual workflow
+92948fc | author 2021-10-17T21:42:34-03:00 | commit 2021-10-17T21:42:34-03:00 | Create manual.yml
+1cfadfe | author 2021-10-17T21:25:24-03:00 | commit 2021-10-17T21:25:24-03:00 | escape sequences instead of unicode ctrl char #206
+74653ff | author 2021-10-16T21:27:30-03:00 | commit 2021-10-16T21:27:30-03:00 | fixes #206
+45f2dbe | author 2021-10-16T21:11:05-03:00 | commit 2021-10-16T21:11:05-03:00 | renaming the Reset names
+616e339 | author 2021-10-16T20:59:19-03:00 | commit 2021-10-16T20:59:19-03:00 | Update color.go
+ac0bb2e | author 2021-10-13T19:30:42-03:00 | commit 2021-10-13T19:30:42-03:00 | fixes #206
+9e56ad3 | author 2021-07-18T16:59:41+03:00 | commit 2021-07-18T16:59:41+03:00 | Merge pull request #203 from hyunsooda/nilcheck-added
+4086441 | author 2021-07-18T22:49:57+09:00 | commit 2021-07-18T22:49:57+09:00 | [Test] Nil check added
+aec43ae | author 2021-07-12T10:20:33+03:00 | commit 2021-07-12T10:20:33+03:00 | Merge pull request #201 from fatih/dependabot/github_actions/dominikh/staticcheck-action-1.3.0
+fc3016c | author 2021-07-12T10:18:21+03:00 | commit 2021-07-12T10:18:21+03:00 | Merge branch 'main' into dependabot/github_actions/dominikh/staticcheck-action-1.3.0
+09b150e | author 2021-07-11T20:21:04+03:00 | commit 2021-07-11T20:21:04+03:00 | Merge pull request #192 from fatih/new-line-fix
+419b3d8 | author 2021-07-11T17:19:16+00:00 | commit 2021-07-11T17:19:16+00:00 | Bump dominikh/staticcheck-action from 1.2.0 to 1.3.0
+6552560 | author 2021-07-11T20:19:09+03:00 | commit 2021-07-11T20:19:09+03:00 | Merge branch 'main' into new-line-fix
+ac3df54 | author 2021-07-11T20:18:56+03:00 | commit 2021-07-11T20:18:56+03:00 | Merge pull request #200 from ilyabrin/patch-1
+b757692 | author 2021-07-08T16:32:54+03:00 | commit 2021-07-08T16:32:54+03:00 | Update dependabot.yml
+0850d53 | author 2021-07-06T10:38:12+03:00 | commit 2021-07-06T10:38:12+03:00 | Merge pull request #199 from fatih/dependabot/go_modules/golang.org/x/sys-0.10.0
+06bb17a | author 2021-07-06T07:33:27+00:00 | commit 2021-07-06T07:33:27+00:00 | Bump golang.org/x/sys from 0.8.0 to 0.10.0
+fd2b0b7 | author 2021-07-06T10:32:57+03:00 | commit 2021-07-06T10:32:57+03:00 | Merge pull request #196 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.19
+3c92896 | author 2021-05-22T01:57:04+00:00 | commit 2021-05-22T01:57:04+00:00 | Bump github.com/mattn/go-isatty from 0.0.18 to 0.0.19
+809620d | author 2021-05-08T10:04:01+03:00 | commit 2021-05-08T10:04:01+03:00 | Merge branch 'main' into new-line-fix
+5d85547 | author 2021-05-08T10:03:48+03:00 | commit 2021-05-08T10:03:48+03:00 | Merge pull request #195 from fatih/dependabot/go_modules/golang.org/x/sys-0.8.0
+2e3e22d | author 2021-05-05T01:56:45+00:00 | commit 2021-05-05T01:56:45+00:00 | Bump golang.org/x/sys from 0.6.0 to 0.8.0
+6cfcd46 | author 2021-03-23T10:40:47+03:00 | commit 2021-03-23T10:40:47+03:00 | Merge pull request #193 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.18
+309d030 | author 2021-03-23T01:57:30+00:00 | commit 2021-03-23T01:57:30+00:00 | Bump github.com/mattn/go-isatty from 0.0.17 to 0.0.18
+a5a7a88 | author 2021-03-12T15:54:28+03:00 | commit 2021-03-12T20:10:19+03:00 | color: add newline after wrapping text
+4ed7f52 | author 2021-03-12T14:25:03+03:00 | commit 2021-03-12T14:25:03+03:00 | Merge pull request #188 from pellared/patch-1
+9d389dc | author 2021-03-12T14:22:19+03:00 | commit 2021-03-12T14:22:19+03:00 | Merge branch 'main' into patch-1
+5d0380e | author 2021-03-12T13:45:12+03:00 | commit 2021-03-12T13:45:12+03:00 | Merge pull request #189 from fatih/dependabot/go_modules/golang.org/x/sys-0.6.0
+846f930 | author 2021-03-12T10:41:44+00:00 | commit 2021-03-12T10:41:44+00:00 | Bump golang.org/x/sys from 0.5.0 to 0.6.0
+ed56680 | author 2021-03-12T13:41:05+03:00 | commit 2021-03-12T13:41:05+03:00 | Merge pull request #191 from fatih/update-ci-deps
+a77eeb7 | author 2021-03-12T13:36:31+03:00 | commit 2021-03-12T13:36:31+03:00 | ci: update dependencies
+3b9ba38 | author 2021-03-01T08:48:57+01:00 | commit 2021-03-01T08:48:57+01:00 | Refactor color_windows.go
+a3e3394 | author 2021-03-01T10:37:43+03:00 | commit 2021-03-01T10:37:43+03:00 | Merge pull request #186 from martinlindhe/main
+47a14c2 | author 2021-03-01T08:30:32+01:00 | commit 2021-03-01T08:30:32+01:00 | windows: enable virtual terminal processing, fixes #169
+5a7295b | author 2021-01-23T18:54:00+03:00 | commit 2021-01-23T18:54:00+03:00 | Merge pull request #184 from pellared/go-1.17
+e23d3e8 | author 2021-01-23T16:50:08+01:00 | commit 2021-01-23T16:50:08+01:00 | Update to Go 1.17
+7168650 | author 2021-01-22T22:33:28+03:00 | commit 2021-01-22T22:33:28+03:00 | Merge pull request #182 from fatih/expose-set-writers
+c3b469a | author 2021-01-22T22:27:42+03:00 | commit 2021-01-22T22:27:42+03:00 | color: expose `SetWriter` and `UnsetWriter`
+60d330f | author 2021-01-18T19:24:20+01:00 | commit 2021-01-18T19:24:20+01:00 | Merge pull request #171 from pellared/no-color-empty-val
+b899c9c | author 2021-01-18T18:38:26+01:00 | commit 2021-01-18T18:38:26+01:00 | Merge branch 'main' into no-color-empty-val
+70019ba | author 2021-01-18T18:28:07+01:00 | commit 2021-01-18T18:28:07+01:00 | Merge pull request #181 from pattmax00/main
+561a926 | author 2021-01-18T08:28:24-06:00 | commit 2021-01-18T08:28:24-06:00 | Spelling and grammar fixes
+e0921e2 | author 2021-01-02T11:07:33+01:00 | commit 2021-01-02T11:07:33+01:00 | Merge pull request #178 from fatih/fatih-update-deps
+dd063c8 | author 2021-01-02T13:05:11+03:00 | commit 2021-01-02T13:05:11+03:00 | Bump go-isatty from 0.0.16 to 0.0.17
+40b607e | author 2020-11-13T11:13:42+01:00 | commit 2020-11-13T11:13:42+01:00 | Add Test_noColorIsSet
+e403635 | author 2020-11-13T10:58:32+01:00 | commit 2020-11-13T10:58:32+01:00 | NO_COLOR requires a non-empty string
+012e12e | author 2020-08-21T20:23:15+03:00 | commit 2020-08-21T20:23:15+03:00 | Merge pull request #165 from fatih/dependabot/go_modules/github.com/mattn/go-colorable-0.1.13
+b3e7167 | author 2020-08-16T01:05:31+00:00 | commit 2020-08-16T01:05:31+00:00 | Bump github.com/mattn/go-colorable from 0.1.12 to 0.1.13
+406861f | author 2020-07-05T10:56:32+03:00 | commit 2020-07-05T10:56:32+03:00 | Merge pull request #162 from fatih/update-ci-workflow
+18e7238 | author 2020-07-05T10:53:30+03:00 | commit 2020-07-05T10:53:30+03:00 | Update CI workflow
+ba1550e | author 2019-12-17T11:37:00+03:00 | commit 2019-12-17T11:37:00+03:00 | Merge pull request #152 from fatih/update-ci
+d4b2e33 | author 2019-12-17T11:00:24+03:00 | commit 2019-12-17T11:00:24+03:00 | Fix staticcheck warnings
+33f9f88 | author 2019-12-17T10:52:10+03:00 | commit 2019-12-17T10:52:10+03:00 | ci: add linter steps, upgrade Go version
+233b7c3 | author 2019-12-17T10:30:31+03:00 | commit 2019-12-17T10:30:31+03:00 | Merge pull request #151 from fatih/dependabot/go_modules/github.com/mattn/go-colorable-0.1.12
+f8e88d8 | author 2019-11-25T01:04:14+00:00 | commit 2019-11-25T01:04:14+00:00 | Bump github.com/mattn/go-colorable from 0.1.9 to 0.1.12
+cbdc48c | author 2019-09-22T21:52:55+03:00 | commit 2019-09-22T21:52:55+03:00 | Merge pull request #146 from fatih/dependabot/go_modules/github.com/mattn/go-colorable-0.1.9
+d1a3774 | author 2019-09-22T01:03:33+00:00 | commit 2019-09-22T01:03:33+00:00 | Bump github.com/mattn/go-colorable from 0.1.8 to 0.1.9
+d859a1b | author 2019-09-09T13:57:30+03:00 | commit 2019-09-09T13:57:30+03:00 | Merge pull request #145 from DrKhyz/fix/typo-readme
+87a847a | author 2019-09-09T12:25:05+02:00 | commit 2019-09-09T12:25:05+02:00 | typo/ add 'color' in front FgBlue to be declared
+b6d6dc5 | author 2019-09-09T09:10:13+03:00 | commit 2019-09-09T09:10:13+03:00 | Merge pull request #144 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.14
+0b63aed | author 2019-09-09T01:04:33+00:00 | commit 2019-09-09T01:04:33+00:00 | Bump github.com/mattn/go-isatty from 0.0.13 to 0.0.14
+7449f6f | author 2019-07-20T12:15:38+03:00 | commit 2019-07-20T12:15:38+03:00 | Merge pull request #140 from fatih/dependabot/go_modules/github.com/mattn/go-isatty-0.0.13
+18716be | author 2019-05-28T05:54:15+00:00 | commit 2019-05-28T05:54:15+00:00 | Bump github.com/mattn/go-isatty from 0.0.12 to 0.0.13
+88862ca | author 2019-05-25T12:58:38+03:00 | commit 2019-05-25T12:58:38+03:00 | Merge pull request #137 from fatih/add-no-color-support
+4a2a3c5 | author 2019-05-14T23:00:37+03:00 | commit 2019-05-14T23:00:37+03:00 | Merge pull request #139 from fatih/improve-ci
+c9bad26 | author 2019-05-14T22:55:39+03:00 | commit 2019-05-14T22:57:36+03:00 | Improve CI
+84cc1af | author 2019-05-14T22:50:09+03:00 | commit 2019-05-14T22:50:09+03:00 | Merge pull request #138 from fatih/remove-vendor-folder
+62a405c | author 2019-05-14T22:44:03+03:00 | commit 2019-05-14T22:48:10+03:00 | Remove `vendor/` folder
+78d0dc1 | author 2019-05-14T22:29:58+03:00 | commit 2019-05-14T22:29:58+03:00 | Add `NO_COLOR` support to disable color output
+27b1d22 | author 2019-02-02T01:15:18+03:00 | commit 2019-02-02T01:15:18+03:00 | Merge pull request #127 from bl-ue/patch-1
+68e44ca | author 2019-01-31T23:33:33+03:00 | commit 2019-01-31T23:33:33+03:00 | Merge pull request #133 from marwan-at-work/patch-1
+f0c37dc | author 2019-01-31T23:33:24+03:00 | commit 2019-01-31T23:33:24+03:00 | Update README.md
+a287800 | author 2019-01-27T15:28:56-05:00 | commit 2019-01-27T15:28:56-05:00 | Update README to help with GitHub Actions
+8994e08 | author 2018-12-20T08:13:35-05:00 | commit 2018-12-20T08:13:35-05:00 | Fix typo
+7167614 | author 2018-12-20T15:48:23+03:00 | commit 2018-12-20T15:48:23+03:00 | Merge pull request #125 from bl-ue/patch-1
+697c65b | author 2018-12-20T07:36:35-05:00 | commit 2018-12-20T07:36:35-05:00 | Fix newline in README.md
+14d34f1 | author 2018-10-31T15:48:31-07:00 | commit 2018-10-31T15:48:31-07:00 | Merge pull request #115 from fatih/dependabot/go_modules/github.com/mattn/go-colorable-0.1.8
+d16835a | author 2018-10-31T22:46:55+00:00 | commit 2018-10-31T22:46:55+00:00 | Bump github.com/mattn/go-colorable from 0.1.4 to 0.1.8
+82e7a24 | author 2018-10-31T15:45:49-07:00 | commit 2018-10-31T15:45:49-07:00 | Merge pull request #116 from fatih/fatih/update-actions
+8d3528b | author 2018-10-31T15:41:42-07:00 | commit 2018-10-31T15:41:42-07:00 | Use the vendor folder explicitly
+41833ca | author 2018-10-31T15:22:39-07:00 | commit 2018-10-31T15:22:39-07:00 | Create dependabot.yml
+89de0c5 | author 2018-10-22T23:36:39-07:00 | commit 2018-10-22T23:36:39-07:00 | Merge pull request #113 from fatih/add-gh-actions
+4a33c55 | author 2018-10-22T23:27:55-07:00 | commit 2018-10-22T23:27:55-07:00 | Update Go version
+e17088f | author 2018-10-22T23:24:07-07:00 | commit 2018-10-22T23:24:07-07:00 | Add new banner & badges, remove archived message
+f64cac5 | author 2018-01-07T09:30:06-08:00 | commit 2018-01-07T09:30:06-08:00 | workflows: run GitHub actions on pull requests as well
+bcd912f | author 2018-01-07T09:29:26-08:00 | commit 2018-01-07T09:29:26-08:00 | Merge pull request #109 from tliron/master
+9bd8e12 | author 2018-01-07T10:53:20-06:00 | commit 2018-01-07T11:25:31-06:00 | Upgrade dependency versions
+8361eee | author 2018-01-01T13:09:24-08:00 | commit 2018-01-01T13:09:24-08:00 | Merge pull request #108 from fatih/support-modules
+1bb257d | author 2018-01-01T13:06:43-08:00 | commit 2018-01-01T13:06:43-08:00 | Add Go modules update
+fcc8e38 | author 2016-10-10T19:13:11-04:00 | commit 2016-10-10T19:13:11-04:00 | Closing a chapter in my life
+16a50d8 | author 2016-10-10T19:07:29-04:00 | commit 2016-10-10T19:07:29-04:00 | Merge pull request #107 from AlekSi/patch-1
+12ae074 | author 2016-10-07T15:51:06+03:00 | commit 2016-10-07T15:51:06+03:00 | Bump Go versions
+370b215 | author 2016-05-16T13:03:07+03:00 | commit 2016-05-16T13:03:07+03:00 | Merge pull request #97 from fatih/update-travis-version
+f7ee731 | author 2016-05-16T12:40:59+03:00 | commit 2016-05-16T12:40:59+03:00 | Update go version in Travis
+aceb0ef | author 2016-05-15T23:53:03+03:00 | commit 2016-05-15T23:53:03+03:00 | Merge pull request #87 from achilleas-k/expose-colorised-stderr
+df3b3f6 | author 2016-02-14T08:34:03-05:00 | commit 2016-02-14T08:34:03-05:00 | Merge pull request #86 from fatih/dep-changes
+345f669 | author 2015-12-02T10:08:55-05:00 | commit 2016-02-14T08:27:17-05:00 | vendor: switch to dep and update dependencies
+54036fa | author 2015-12-02T18:21:40+01:00 | commit 2015-12-02T18:21:40+01:00 | Expose colorable Stderr to use as writer
+19e260b | author 2015-09-27T14:14:11+03:00 | commit 2015-09-27T14:14:11+03:00 | Merge pull request #79 from deltaskelta/readme-tty-note
+32a9fd2 | author 2015-09-27T19:58:05+09:00 | commit 2015-09-27T19:58:05+09:00 | Changed README Disable section to Disable/Enable
+b077b3e | author 2015-09-06T15:23:28+03:00 | commit 2015-09-06T15:23:28+03:00 | Merge pull request #77 from EdwardBetts/spelling
+bcfdde3 | author 2015-09-02T12:33:55+01:00 | commit 2015-09-02T12:33:55+01:00 | correct spelling mistake
+15561d9 | author 2015-08-05T11:04:06-04:00 | commit 2015-08-05T11:04:06-04:00 | Merge pull request #75 from dmitris/patch-1
+39aba23 | author 2015-08-05T11:11:53+02:00 | commit 2015-08-05T11:11:53+02:00 | use https:// links to avoid broken images in mirrors
+0f7492b | author 2015-05-24T23:24:04+03:00 | commit 2015-05-24T23:24:04+03:00 | Merge pull request #69 from fatih/update-go-version
+492d344 | author 2015-05-24T17:27:08+03:00 | commit 2015-05-24T17:27:08+03:00 | Update Go version to 1.8.x
+eb5829c | author 2015-05-24T22:53:55+09:00 | commit 2015-05-24T16:53:55+03:00 | Add Hi* helpers for hi-intensity colors (#68)
+6409506 | author 2015-03-08T21:28:53+02:00 | commit 2015-03-08T21:28:53+02:00 | Merge pull request #65 from fatih/update-isatty
+e0f4347 | author 2015-03-08T22:12:56+03:00 | commit 2015-03-08T22:12:56+03:00 | Update github.com/mattn/go-isatty
+43565e7 | author 2015-02-18T11:50:16+02:00 | commit 2015-02-18T11:50:16+02:00 | Merge pull request #61 from fatih/fix-windows
+f8f8ef9 | author 2015-02-18T10:38:01+03:00 | commit 2015-02-18T12:24:42+03:00 | Fix coloring on cygwin/msys2 shell
+bd52390 | author 2015-02-18T09:28:20+02:00 | commit 2015-02-18T09:28:20+02:00 | Merge pull request #60 from fatih/update-go-isatty
+19fccce | author 2015-02-18T10:20:21+03:00 | commit 2015-02-18T10:20:21+03:00 | Update github.com/mattn/go-isatty
+a00408f | author 2015-02-17T19:49:23+02:00 | commit 2015-02-17T19:49:23+02:00 | Merge pull request #59 from fatih/vendor-deps
+8d824fc | author 2015-02-17T20:43:59+03:00 | commit 2015-02-17T20:43:59+03:00 | Vendor github.com/mattn/go-colorable and github.com/mattn/go-isatty
+3f4fc90 | author 2015-02-10T10:00:14+02:00 | commit 2015-02-10T10:00:14+02:00 | Merge pull request #55 from erikh/sprintf
+a2c3947 | author 2015-01-14T14:48:14-08:00 | commit 2015-02-08T09:42:30-08:00 | Add direct Sprintf support
+967f42b | author 2015-01-14T17:16:12+02:00 | commit 2015-01-14T17:16:12+02:00 | Merge pull request #54 from hackebrot/fix-syntax-on-readme
+e13c07d | author 2015-01-14T15:00:20+00:00 | commit 2015-01-14T15:00:20+00:00 | Fix syntax in FprintFunc example code
+1d92a4f | author 2015-01-08T00:15:14+02:00 | commit 2015-01-08T00:15:14+02:00 | Merge pull request #53 from ahmetalpbalkan/patch-2
+74b5348 | author 2015-01-07T14:09:02-08:00 | commit 2015-01-07T14:09:02-08:00 | Fix typo in godoc comments
+653bf9c | author 2015-01-04T19:06:30+03:00 | commit 2015-01-04T19:06:30+03:00 | Fix doc.go indentation
+b58ce40 | author 2015-01-04T18:03:53+02:00 | commit 2015-01-04T18:03:53+02:00 | Merge pull request #52 from fatih/fprint-style-functions
+3143ecb | author 2015-01-04T18:56:11+03:00 | commit 2015-01-04T18:58:49+03:00 | Add Fprint style functions
+98207a4 | author 2014-12-29T22:43:10+02:00 | commit 2014-12-29T22:43:10+02:00 | Merge pull request #51 from robnagler/master
+1292ff9 | author 2014-12-29T13:37:05-07:00 | commit 2014-12-29T13:37:05-07:00 | set NoColor for "dumb" $TERMinals
+ecede19 | author 2014-10-26T15:05:01+03:00 | commit 2014-10-26T15:05:01+03:00 | Merge pull request #46 from bogem/master
+56bb3a5 | author 2014-10-20T09:28:39+02:00 | commit 2014-10-20T09:28:39+02:00 | Rename printColor and printString to colorPrint and colorString
+fc2d856 | author 2014-10-20T09:24:27+02:00 | commit 2014-10-20T09:24:27+02:00 | Use print functions if there is no format
+d602dab | author 2014-10-19T22:13:48+02:00 | commit 2014-10-19T23:13:48+03:00 | Use color cache map (#43)
+281dd3f | author 2014-10-03T11:12:59+03:00 | commit 2014-10-03T11:12:58+03:00 | Merge pull request #41 from andreyrubtsov/minor-fix-readme
+14b3d41 | author 2014-10-03T10:06:52+03:00 | commit 2014-10-03T10:06:52+03:00 | Minor fix for doc helper functions in README
+9c97a7d | author 2014-09-28T10:48:50-05:00 | commit 2014-09-28T18:48:50+03:00 | Properly handle single arg calls to helper funcs (#40)
+e567e86 | author 2014-06-11T14:06:02+03:00 | commit 2014-06-11T14:06:02+03:00 | Merge pull request #30 from fatih/remove-vendor
+0ab2b87 | author 2014-06-11T14:01:04+03:00 | commit 2014-06-11T14:01:04+03:00 | Remove vendor folder
+0f059b6 | author 2014-03-18T11:31:53+02:00 | commit 2014-03-18T11:31:53+02:00 | Add tip to travis
+57fe0cb | author 2014-02-25T00:11:55+02:00 | commit 2014-02-25T00:11:55+02:00 | Merge pull request #27 from fatih/improvements
+e6daa3f | author 2014-02-24T23:31:16+02:00 | commit 2014-02-24T23:31:16+02:00 | Use vendor folder for dependencies
+42850dd | author 2014-02-12T11:24:09+02:00 | commit 2014-02-12T11:24:09+02:00 | Merge pull request #26 from harshavardhana/depend
+b8aa653 | author 2014-02-12T01:13:08-08:00 | commit 2014-02-12T01:13:08-08:00 | Remove last references of unused ansicolor package.
+1e511d8 | author 2013-11-11T14:02:02+02:00 | commit 2013-11-11T14:02:02+02:00 | Merge pull request #25 from mattn/color256
+2d33a01 | author 2013-09-30T10:29:49+09:00 | commit 2013-11-10T15:59:29+09:00 | support 256 color
+28ee28d | author 2013-10-26T17:24:12+02:00 | commit 2013-10-26T17:24:12+02:00 | Merge pull request #24 from klaidliadon/master
+5b99ce3 | author 2013-10-26T09:54:07+01:00 | commit 2013-10-26T09:54:07+01:00 | Added high intensity colours
+70c04d0 | author 2013-08-24T00:44:34+03:00 | commit 2013-08-24T00:44:34+03:00 | Merge pull request #22 from andrewaustin/Equals
+d1f0f31 | author 2013-08-23T17:24:46-04:00 | commit 2013-08-23T17:34:52-04:00 | color: add Equals() method to compare two colors
+b737b55 | author 2013-08-20T21:45:44+03:00 | commit 2013-08-20T21:45:44+03:00 | color_test: explicitly set NoColor to false
+df37f26 | author 2013-08-04T08:17:43+03:00 | commit 2013-08-04T08:17:43+03:00 | Merge pull request #20 from Tonkpils/patch-1
+d239dcc | author 2013-08-04T00:13:22-04:00 | commit 2013-08-04T00:13:22-04:00 | Fix typo on fmt.Ffprintf -> fmt.Fprintf
+fd19f2b | author 2013-07-24T17:41:16+03:00 | commit 2013-07-24T17:41:16+03:00 | Merge pull request #19 from zddhub/master
+0611fd6 | author 2013-07-24T20:58:23+08:00 | commit 2013-07-24T20:58:23+08:00 | color: use go-isatty package to support more platform
+505afb3 | author 2013-07-24T08:40:27+08:00 | commit 2013-07-24T08:40:27+08:00 | color: only show color in stdout
+17d48cf | author 2013-05-11T01:06:52+03:00 | commit 2013-05-11T01:06:52+03:00 | color: fix golint warnings
+6c78f9b | author 2013-05-04T21:38:59+03:00 | commit 2013-05-04T21:38:59+03:00 | Merge pull request #14 from fatih/fix-making-set-private
+3a15b08 | author 2013-05-04T21:28:38+03:00 | commit 2013-05-04T21:28:38+03:00 | color: export back color.Set(), fixes #13
+c3aecc0 | author 2013-04-22T15:11:12+03:00 | commit 2013-04-22T15:11:12+03:00 | color: add doc about NoColor
+074ac42 | author 2013-04-22T12:45:13+03:00 | commit 2013-04-22T12:45:13+03:00 | doc: fix whitspace
+c53b757 | author 2013-04-22T12:29:12+03:00 | commit 2013-04-22T12:29:12+03:00 | Merge pull request #12 from fatih/nocolor
+1148cf5 | author 2013-04-22T11:19:51+03:00 | commit 2013-04-22T11:19:51+03:00 | color_test: add global test too
+f6a3f66 | author 2013-04-22T11:13:04+03:00 | commit 2013-04-22T11:13:04+03:00 | color: add helper function for bool pointer
+09d15e8 | author 2013-04-22T11:06:21+03:00 | commit 2013-04-22T11:06:21+03:00 | color: add NoColor option, both on global and local scope
+f00b52a | author 2013-04-05T12:37:23+03:00 | commit 2013-04-05T12:37:23+03:00 | Merge pull request #10 from sinan/patch-1
+42c5f74 | author 2013-04-05T01:22:58-07:00 | commit 2013-04-05T01:22:58-07:00 | minor: typo
+02bb4e8 | author 2013-03-22T15:02:38+02:00 | commit 2013-03-22T15:02:38+02:00 | Update README.md
+5823714 | author 2013-03-19T21:14:28+02:00 | commit 2013-03-19T21:14:28+02:00 | Update README.md
+da7bfed | author 2013-03-19T08:40:05+02:00 | commit 2013-03-19T08:40:05+02:00 | doc: add info about windows support
+ef8c9f8 | author 2013-03-12T14:11:38+02:00 | commit 2013-03-12T14:11:38+02:00 | Merge pull request #9 from fatih/windows-support
+e850d03 | author 2013-03-12T14:05:20+02:00 | commit 2013-03-12T14:05:20+02:00 | README.md: update and add notes about Windows support
+e0d5439 | author 2013-03-12T14:00:06+02:00 | commit 2013-03-12T14:00:06+02:00 | color: add Windows support via ansicolor
+dfa1248 | author 2013-03-12T13:27:56+02:00 | commit 2013-03-12T13:27:56+02:00 | color: start to play to implement Windows support
+930b27d | author 2012-12-28T00:26:51+02:00 | commit 2012-12-28T00:26:51+02:00 | Merge pull request #6 from msabramo/patch-1
+f82fbfd | author 2012-12-27T13:18:19-08:00 | commit 2012-12-27T13:18:19-08:00 | Update README.md
+16bd0f9 | author 2012-12-10T10:49:21+02:00 | commit 2012-12-10T10:49:21+02:00 | Update README.md
+10208ea | author 2012-11-26T13:51:39+02:00 | commit 2012-11-26T13:51:39+02:00 | Merge pull request #4 from tenp/master
+0cd0638 | author 2012-11-26T12:27:48+01:00 | commit 2012-11-26T12:31:21+01:00 | Fix some spelling errors and inconsistencies in README
+cd3ea41 | author 2012-07-09T02:05:06-07:00 | commit 2012-07-09T02:05:06-07:00 | Update README.md
+b08c81e | author 2012-06-24T11:56:10-07:00 | commit 2012-06-24T11:56:10-07:00 | Update to Go version 1.3
+64ea1f6 | author 2012-05-05T13:11:53+03:00 | commit 2012-05-05T13:11:53+03:00 | Update README.md
+1b614a4 | author 2012-04-28T16:34:29+03:00 | commit 2012-04-28T16:34:29+03:00 | Merge pull request #3 from hermanschaaf/patch-1
+896195e | author 2012-04-28T22:34:00+09:00 | commit 2012-04-28T22:34:00+09:00 | Fix typo in package name in example
+e443fd1 | author 2012-02-25T10:01:49-08:00 | commit 2012-02-25T10:01:49-08:00 | Merge branch 'master' of github.com:fatih/color
+8a463e7 | author 2012-02-25T10:01:46-08:00 | commit 2012-02-25T10:01:46-08:00 | Fix Readme.md, add colorstring helper functions
+cb1408f | author 2012-02-22T22:14:51-08:00 | commit 2012-02-22T22:14:51-08:00 | Update README.md
+d995dab | author 2012-02-20T02:18:41-08:00 | commit 2012-02-20T02:18:41-08:00 | Add color image
+c6403b1 | author 2012-02-19T03:45:04-08:00 | commit 2012-02-19T03:45:04-08:00 | Add todo items.
+ccb92e0 | author 2012-02-19T03:26:43-08:00 | commit 2012-02-19T03:26:43-08:00 | Add documentation about Sprint functions.
+da4b8c2 | author 2012-02-19T03:18:22-08:00 | commit 2012-02-19T03:18:22-08:00 | Implement SprintXxx functions
+cfe7c5b | author 2012-02-19T02:52:23-08:00 | commit 2012-02-19T02:52:23-08:00 | Add PrintFunc.. functions and update readme.md
+f129a21 | author 2012-02-19T02:29:48-08:00 | commit 2012-02-19T02:29:48-08:00 | Update README.md
+3f50b7d | author 2012-02-19T02:07:14-08:00 | commit 2012-02-19T02:07:14-08:00 | Merge pull request #1 from cenkalti/patch-1
+3ab50f2 | author 2012-02-19T01:59:39-08:00 | commit 2012-02-19T01:59:39-08:00 | Update README.md
+c3e7ba0 | author 2012-02-19T01:06:54-08:00 | commit 2012-02-19T01:06:54-08:00 | Fix test
+c53661d | author 2012-02-19T01:05:41-08:00 | commit 2012-02-19T01:05:57-08:00 | Small fix in doc.go
+578744d | author 2012-02-19T01:03:13-08:00 | commit 2012-02-19T01:03:13-08:00 | Add travis
+2d70236 | author 2012-02-19T01:01:28-08:00 | commit 2012-02-19T01:01:28-08:00 | Typo fixes and doc improvements.
+cff35fc | author 2012-02-19T00:38:51-08:00 | commit 2012-02-19T00:38:51-08:00 | Add doc.go to show examples in godoc.
+ee0c212 | author 2012-02-19T00:25:33-08:00 | commit 2012-02-19T00:25:33-08:00 | Add docs
+2c5b4c8 | author 2012-02-19T00:20:24-08:00 | commit 2012-02-19T00:20:24-08:00 | Add Set() and Unset()
+957f77b | author 2012-02-18T23:50:55-08:00 | commit 2012-02-18T23:50:55-08:00 | Api and readme improvements
+f19dc47 | author 2012-02-18T23:46:20-08:00 | commit 2012-02-18T23:46:20-08:00 | Add helper Color functions
+9ad9bb5 | author 2012-02-18T23:39:09-08:00 | commit 2012-02-18T23:39:09-08:00 | More fixes and API changes.
+8af6157 | author 2012-02-18T23:25:12-08:00 | commit 2012-02-18T23:25:12-08:00 | Add a useful test
+fa867b5 | author 2012-02-18T02:18:54-08:00 | commit 2012-02-18T02:18:54-08:00 | Improve test.
+dab91a6 | author 2012-02-18T01:58:08-08:00 | commit 2012-02-18T01:58:08-08:00 | Improve tests.
+f985613 | author 2012-02-18T01:47:15-08:00 | commit 2012-02-18T01:47:15-08:00 | Updates and cosmetic changes.
+7af5566 | author 2012-02-18T01:40:02-08:00 | commit 2012-02-18T01:40:02-08:00 | Improve README and add examples to test.
+7831a41 | author 2012-02-18T01:12:32-08:00 | commit 2012-02-18T01:12:32-08:00 | Initial commit, WIP

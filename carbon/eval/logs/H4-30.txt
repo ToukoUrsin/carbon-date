@@ -1,0 +1,207 @@
+1308dff | author 2026-12-17T20:19:22+01:00 | commit 2026-12-17T20:19:22+01:00 | feat: draw what a change does to the architecture (#202)
+3b88ef3 | author 2026-12-17T19:57:41+01:00 | commit 2026-12-17T19:57:41+01:00 | feat: check that a drawing is current, and several specs at once (#201)
+1bc5911 | author 2026-12-17T19:04:03+01:00 | commit 2026-12-17T19:04:03+01:00 | docs: plan 0.14, which keeps diagrams true in a pull request (#200)
+7bd62ed | author 2026-12-17T18:00:25+01:00 | commit 2026-12-17T18:00:25+01:00 | ci: bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group (#197)
+76d20b1 | author 2026-12-17T18:00:20+01:00 | commit 2026-12-17T18:00:20+01:00 | build: bump the crates group with 2 updates (#198)
+4ba9f75 | author 2026-11-30T18:04:27+01:00 | commit 2026-11-30T18:04:27+01:00 | ci: bump the actions group with 2 updates (#195)
+882c33b | author 2026-11-30T18:04:09+01:00 | commit 2026-11-30T18:04:09+01:00 | build: bump saphyr-parser from 0.3.4 to 0.4.1 (#196)
+384467f | author 2026-11-23T19:59:58+01:00 | commit 2026-11-23T19:59:58+01:00 | test: hold archgram to its links and names on Windows (#194)
+2507494 | author 2026-11-23T18:49:30+01:00 | commit 2026-11-23T18:49:30+01:00 | chore: set the version to 0.13.1 (#193)
+48e8543 | author 2026-11-23T18:24:25+01:00 | commit 2026-11-23T18:24:25+01:00 | ci: bump EmbarkStudios/cargo-deny-action from 2.1.1 to 2.1.3 in the actions group (#191)
+28f7417 | author 2026-11-23T18:24:03+01:00 | commit 2026-11-23T18:24:03+01:00 | fix: bound what an untrusted spec, theme or project can make archgram do (#192)
+657437c | author 2026-11-23T12:57:17+01:00 | commit 2026-11-23T12:57:17+01:00 | fix: keep the plugin's icon where the directory looks for it (#190)
+d3af7ca | author 2026-11-23T12:35:27+01:00 | commit 2026-11-23T12:35:27+01:00 | fix: keep the plugin to text, without the directory's listing fields (#189)
+1f2876d | author 2026-11-23T12:25:49+01:00 | commit 2026-11-23T12:25:49+01:00 | fix: hold a logo's colour to the fill it is drawn on (#188)
+bffe570 | author 2026-11-23T12:20:53+01:00 | commit 2026-11-23T12:20:53+01:00 | docs: release to the directory by the tag it follows (#187)
+51ac285 | author 2026-11-23T11:53:01+01:00 | commit 2026-11-23T11:53:01+01:00 | fix: name a section the guide has in --help (#186)
+4137474 | author 2026-11-23T09:10:58+01:00 | commit 2026-11-23T09:10:58+01:00 | chore: set the version to 0.13.0 (#183)
+d703c61 | author 2026-11-23T09:01:29+01:00 | commit 2026-11-23T09:01:29+01:00 | docs: show archgram's own architecture in the README (#185)
+6bd5817 | author 2026-11-23T08:55:39+01:00 | commit 2026-11-23T08:55:39+01:00 | fix: draw what is installed on its own as one box, and no files (#184)
+d229cfd | author 2026-11-22T20:03:00+01:00 | commit 2026-11-22T20:03:00+01:00 | docs: keep the style samples with the design system (#182)
+67c0e5c | author 2026-11-22T19:50:23+01:00 | commit 2026-11-22T19:50:23+01:00 | feat: draw each kind of diagram with its own skill, from one prompt (#181)
+56cf421 | author 2026-11-21T19:21:53+01:00 | commit 2026-11-21T19:21:53+01:00 | fix: ship the skill's scripts in the npm package, not the plugin (#180)
+97492c3 | author 2026-11-21T19:12:38+01:00 | commit 2026-11-21T19:12:38+01:00 | feat: draw cards and the legend as C4 writes them (#179)
+4516542 | author 2026-11-20T18:54:07+01:00 | commit 2026-11-20T18:54:07+01:00 | chore: set the version to 0.12.0 (#178)
+5517d88 | author 2026-11-20T18:41:51+01:00 | commit 2026-11-20T18:41:51+01:00 | build: bump saphyr-parser from 0.3.3 to 0.3.4 in the crates group across 1 directory (#163)
+7ff65c8 | author 2026-11-20T18:41:13+01:00 | commit 2026-11-20T18:41:13+01:00 | feat: hold the skill to the approved facts and title each drawing (#177)
+36d341f | author 2026-11-20T13:07:26+01:00 | commit 2026-11-20T13:07:26+01:00 | fix: have the skill's sizing never open a file that holds secrets (#175)
+ea10d8b | author 2026-11-20T10:19:09+01:00 | commit 2026-11-20T10:19:09+01:00 | feat: let the skill see its drawing and check a reader understands it (#174)
+ca2cc0f | author 2026-11-19T21:25:30+01:00 | commit 2026-11-19T21:25:30+01:00 | fix: have the skill read package.json, and seed facts.md on a repair (#172)
+2e00698 | author 2026-11-19T14:45:34+01:00 | commit 2026-11-19T14:45:34+01:00 | feat: have the skill measure what it would read before reading it (#171)
+ed1101e | author 2026-11-19T14:00:34+01:00 | commit 2026-11-19T14:00:34+01:00 | feat: have the skill write its facts down and stop for approval (#170)
+c222de5 | author 2026-11-19T13:49:19+01:00 | commit 2026-11-19T13:49:19+01:00 | feat: have the skill ask before it downloads archgram (#169)
+e0bf2b7 | author 2026-11-19T13:44:17+01:00 | commit 2026-11-19T13:44:17+01:00 | feat: give the skill a pack for each kind of diagram (#168)
+cb3894a | author 2026-11-19T13:08:28+01:00 | commit 2026-11-19T13:08:28+01:00 | feat: list the kinds of diagram with archgram spec --kinds (#167)
+48c16d7 | author 2026-11-19T12:55:19+01:00 | commit 2026-11-19T12:55:19+01:00 | docs: draft the facts behind a diagram, found by kind (#166)
+de8a3db | author 2026-11-19T11:42:40+01:00 | commit 2026-11-19T11:42:40+01:00 | feat: make the repository a Claude Code marketplace of the skill's plugin (#164)
+caf6b2a | author 2026-11-17T15:25:17+01:00 | commit 2026-11-17T15:25:17+01:00 | chore: set the version to 0.11.0 (#162)
+95aabc3 | author 2026-11-14T12:20:27+01:00 | commit 2026-11-14T12:20:27+01:00 | docs: decide what archgram diff exits with (#161)
+4b7d57a | author 2026-11-14T11:29:36+01:00 | commit 2026-11-14T11:29:36+01:00 | docs: choose a diff's marks and have the skill report from diff (#160)
+fbb565f | author 2026-11-14T11:09:10+01:00 | commit 2026-11-14T11:09:10+01:00 | fix: keep the plugin's icon at its root, with clear corners (#159)
+6ea22d6 | author 2026-11-14T11:08:24+01:00 | commit 2026-11-14T11:08:24+01:00 | ci: cancel superseded runs and expire release artifacts (#158)
+3b82ff8 | author 2026-11-14T11:02:02+01:00 | commit 2026-11-14T11:02:02+01:00 | fix: pre-approve no command in the skill (#157)
+c6fe497 | author 2026-11-14T10:41:37+01:00 | commit 2026-11-14T10:41:37+01:00 | ci: keep skrifa at 0.47 (#156)
+d8ee160 | author 2026-11-14T10:40:57+01:00 | commit 2026-11-14T10:40:57+01:00 | ci: bump the actions group with 2 updates (#154)
+450f1b2 | author 2026-11-14T10:32:19+01:00 | commit 2026-11-14T10:32:19+01:00 | docs: plan archgram diff, a change's before and after as one diagram (#155)
+890a4a0 | author 2026-11-14T10:24:43+01:00 | commit 2026-11-14T10:24:43+01:00 | ci: group Dependabot's compatible updates by ecosystem (#152)
+c73b29a | author 2026-11-14T10:13:54+01:00 | commit 2026-11-14T10:13:54+01:00 | build: bump saphyr-parser from 0.1.0 to 0.3.3 (#150)
+e0519ff | author 2026-11-14T10:03:08+01:00 | commit 2026-11-14T10:03:08+01:00 | build: bump serde_json from 1.0.151 to 1.0.154 (#147)
+013c7c2 | author 2026-11-14T10:03:03+01:00 | commit 2026-11-14T10:03:03+01:00 | ci: bump actions/upload-artifact from 7.0.1 to 7.0.2 (#142)
+601ac83 | author 2026-11-14T10:02:58+01:00 | commit 2026-11-14T10:02:58+01:00 | ci: bump amannn/action-semantic-pull-request from 6.1.1 to 6.1.2 (#151)
+a9a8d39 | author 2026-10-11T15:41:42+02:00 | commit 2026-10-11T15:41:42+02:00 | feat: draw a sequence as a blueprint (#141)
+f1ddd04 | author 2026-10-11T12:26:11+02:00 | commit 2026-10-11T12:26:11+02:00 | fix: keep a spec's direction, run commands alone and name sequences (#140)
+003713b | author 2026-10-11T12:01:38+02:00 | commit 2026-10-11T12:01:38+02:00 | fix: report every part and edge on an update too (#139)
+6701d9a | author 2026-10-11T10:07:10+02:00 | commit 2026-10-11T10:07:10+02:00 | docs: say when a release goes out (#138)
+f8228bd | author 2026-10-11T09:50:25+02:00 | commit 2026-10-11T09:50:25+02:00 | chore: set the version to 0.10.1 (#137)
+6ea38fd | author 2026-10-11T09:46:44+02:00 | commit 2026-10-11T09:46:44+02:00 | fix: keep the skill's frontmatter plain yaml (#136)
+6440f4e | author 2026-10-10T20:38:42+02:00 | commit 2026-10-10T20:38:42+02:00 | chore: set the version to 0.10.0 (#135)
+dfdaed0 | author 2026-10-10T20:27:15+02:00 | commit 2026-10-10T20:27:15+02:00 | feat: test the skill end to end before a release (#134)
+a2cded8 | author 2026-10-10T12:34:38+02:00 | commit 2026-10-10T12:34:38+02:00 | feat: teach the skill to draw a sequence (#133)
+04b88f9 | author 2026-10-10T12:23:14+02:00 | commit 2026-10-10T12:23:14+02:00 | feat: tell a sequence in phases, drawn lighter and played phase by phase (#132)
+26e6eba | author 2026-10-10T10:11:10+02:00 | commit 2026-10-10T10:11:10+02:00 | feat: draw a sequence in two looks, cards and avatars (#131)
+cb22020 | author 2026-10-09T23:05:30+02:00 | commit 2026-10-09T23:05:30+02:00 | feat: draw sequence diagrams (#130)
+092e084 | author 2026-10-09T20:14:00+02:00 | commit 2026-10-09T20:14:00+02:00 | feat: read and check sequence diagrams (#129)
+cb8e9ca | author 2026-10-09T11:55:44+02:00 | commit 2026-10-09T11:55:44+02:00 | docs: describe sequence diagrams, from UML's interactions (#128)
+117c8a5 | author 2026-10-09T11:27:34+02:00 | commit 2026-10-09T11:27:34+02:00 | docs: plan more kinds of diagram, each grounded in its standard (#127)
+cb4373a | author 2026-10-08T23:11:26+02:00 | commit 2026-10-08T23:11:26+02:00 | docs: say a source may be the document that states a part (#125)
+c32c001 | author 2026-10-08T23:06:58+02:00 | commit 2026-10-08T23:06:58+02:00 | feat: draw from a document the user names (#124)
+3aafcb3 | author 2026-10-08T23:01:16+02:00 | commit 2026-10-08T23:01:16+02:00 | docs: draw from a document, with the document as each part's source (#123)
+2924852 | author 2026-10-08T22:41:34+02:00 | commit 2026-10-08T22:41:34+02:00 | feat: keep an edge's label to a few words (#121)
+ea47740 | author 2026-10-08T22:38:25+02:00 | commit 2026-10-08T22:38:25+02:00 | feat: wrap a long edge label onto two lines (#120)
+8f436e2 | author 2026-10-08T20:37:26+02:00 | commit 2026-10-08T20:37:26+02:00 | chore: set the version to 0.9.0 (#118)
+f012510 | author 2026-10-08T20:29:56+02:00 | commit 2026-10-08T20:29:56+02:00 | feat: write where a diagram is shown, and keep its direction (#117)
+9d6487f | author 2026-10-08T20:21:14+02:00 | commit 2026-10-08T20:21:14+02:00 | feat: say how wide a diagram is shown (#116)
+8929d63 | author 2026-10-08T20:11:53+02:00 | commit 2026-10-08T20:11:53+02:00 | docs: say how wide a diagram is shown, and keep its direction (#115)
+a12635d | author 2026-10-08T19:40:12+02:00 | commit 2026-10-08T19:40:12+02:00 | fix: give each edge into a card its own arrival (#113)
+8a87baa | author 2026-10-08T19:35:44+02:00 | commit 2026-10-08T19:35:44+02:00 | fix: keep edge labels apart and off frame borders (#112)
+1de28dc | author 2026-10-08T19:30:59+02:00 | commit 2026-10-08T19:30:59+02:00 | fix: name each suggested logo's brand (#111)
+1a4320d | author 2026-10-08T19:25:22+02:00 | commit 2026-10-08T19:25:22+02:00 | fix: name an unquoted comma in YAML braces as the cause (#110)
+8ecb551 | author 2026-10-08T19:21:10+02:00 | commit 2026-10-08T19:21:10+02:00 | fix: print the help when --help follows a command (#109)
+8af5545 | author 2026-10-08T16:49:12+02:00 | commit 2026-10-08T16:49:12+02:00 | docs: add a code of conduct, issue forms and an accessibility statement (#108)
+db424c3 | author 2026-10-08T16:35:34+02:00 | commit 2026-10-08T16:35:34+02:00 | docs: draw the README's diagram with the Hugeicons icons (#107)
+1108f78 | author 2026-10-08T16:15:49+02:00 | commit 2026-10-08T16:15:49+02:00 | feat: draw the node kinds' icons from Hugeicons (#106)
+1c40611 | author 2026-10-07T23:12:17+02:00 | commit 2026-10-07T23:12:17+02:00 | feat: draw in the project's colours only when asked (#104)
+f8129d5 | author 2026-10-07T22:48:43+02:00 | commit 2026-10-07T22:48:43+02:00 | fix: keep angle brackets out of the skill's description (#103)
+95b5945 | author 2026-10-07T21:51:11+02:00 | commit 2026-10-07T21:51:11+02:00 | feat: release 0.8.0, with a skill that reads the brief format and leaves the direction to archgram (#102)
+f8cb0b3 | author 2026-10-07T21:43:31+02:00 | commit 2026-10-07T21:43:31+02:00 | feat: print a short part of the spec format, and one section at a time (#101)
+2f8f17e | author 2026-10-07T21:37:06+02:00 | commit 2026-10-07T21:37:06+02:00 | feat: choose the direction that fits a README, and say the size drawn (#100)
+4f33b65 | author 2026-10-07T21:18:42+02:00 | commit 2026-10-07T21:18:42+02:00 | build: link with Apple's linker on macOS, which reads Apple's newest SDK (#99)
+4c9cf31 | author 2026-10-07T21:11:27+02:00 | commit 2026-10-07T21:11:27+02:00 | docs: plan a direction that fits and a short spec format, and measure the skill by its checks (#97)
+082acd3 | author 2026-10-07T21:09:53+02:00 | commit 2026-10-07T21:09:53+02:00 | test: fix the eval checks the independent graders found wanting (#98)
+949dbed | author 2026-10-07T20:54:44+02:00 | commit 2026-10-07T20:54:44+02:00 | test: prepare the skill's evals to run unattended and be graded (#94)
+567b5bb | author 2026-10-07T20:15:33+02:00 | commit 2026-10-07T20:15:33+02:00 | docs: test the released skill alone, with no other archgram loaded (#93)
+dddbf08 | author 2026-10-07T09:57:42+02:00 | commit 2026-10-07T09:57:42+02:00 | chore: set the version to 0.7.0 (#92)
+f855bb9 | author 2026-10-07T09:52:39+02:00 | commit 2026-10-07T09:52:39+02:00 | docs: close the gaps in the release steps before 0.7.0 (#91)
+428ba40 | author 2026-10-07T09:44:13+02:00 | commit 2026-10-07T09:44:13+02:00 | fix: keep npm's own warnings out of what the skill's agent reads (#90)
+d657cf1 | author 2026-10-07T09:35:10+02:00 | commit 2026-10-07T09:35:10+02:00 | docs: say the plugin is in Anthropic's directory, and what it reads (#89)
+a1aedaf | author 2026-10-07T09:27:12+02:00 | commit 2026-10-07T09:27:12+02:00 | chore: leave the claude.ai session link out of commits and pull requests (#88)
+13f96eb | author 2026-10-07T09:26:39+02:00 | commit 2026-10-07T09:26:39+02:00 | feat: say when the code behind a diagram is gone (#51)
+62b83d0 | author 2026-10-04T18:41:45+02:00 | commit 2026-10-04T18:41:45+02:00 | docs: state the agents' baseline as it was measured (#87)
+b5a99f0 | author 2026-10-04T12:33:15+02:00 | commit 2026-10-04T12:33:15+02:00 | docs: publish the plugin in Anthropic's directory after npm (#86)
+0644df9 | author 2026-10-04T12:19:28+02:00 | commit 2026-10-04T12:19:28+02:00 | feat: give the plugin's listing its name, privacy and terms (#85)
+f66d76c | author 2026-10-04T11:38:25+02:00 | commit 2026-10-04T11:38:25+02:00 | fix: pre-approve only archgram spec, the one exact command (#84)
+5f2f166 | author 2026-10-04T11:26:57+02:00 | commit 2026-10-04T11:26:57+02:00 | fix: pre-approve only the four archgram commands the skill runs (#83)
+51e15b5 | author 2026-10-04T11:10:42+02:00 | commit 2026-10-04T11:10:42+02:00 | feat: make the skill's folder a Claude Code plugin of one skill (#82)
+76b1b00 | author 2026-10-04T10:59:27+02:00 | commit 2026-10-04T10:59:27+02:00 | feat: run the archgram released with the skill, not the latest (#81)
+dc8b873 | author 2026-10-04T01:08:59+02:00 | commit 2026-10-04T01:08:59+02:00 | build: refuse a Claude Code command that would skip the git hooks (#80)
+f91eb8c | author 2026-10-03T23:15:01+02:00 | commit 2026-10-03T23:15:01+02:00 | ci: hold each pull request's branch, title and description to the rules (#79)
+69df745 | author 2026-10-03T23:05:49+02:00 | commit 2026-10-03T23:05:49+02:00 | build: check the branch's name before each commit and push (#78)
+89d2223 | author 2026-10-03T23:00:52+02:00 | commit 2026-10-03T23:00:52+02:00 | ci: start Dependabot's titles with a type of ours (#77)
+8bf111f | author 2026-10-03T23:00:46+02:00 | commit 2026-10-03T23:00:46+02:00 | ci: name the weekly advisories check apart from the one in CI (#76)
+3fa2fe5 | author 2026-10-03T23:00:38+02:00 | commit 2026-10-03T23:00:38+02:00 | build: check a change's branch, title and description with one script (#75)
+6f0f562 | author 2026-10-03T22:14:19+02:00 | commit 2026-10-03T22:14:19+02:00 | docs: ask a change to leave none of the old wording of what it changes (#74)
+86d8329 | author 2026-10-03T21:55:09+02:00 | commit 2026-10-03T21:55:09+02:00 | docs: list the node kinds once, in the spec, and test it against the code (#72)
+d6db31a | author 2026-10-03T21:52:07+02:00 | commit 2026-10-03T21:52:07+02:00 | docs: keep the PRD to what archgram does and why, and link DESIGN.md (#73)
+03b6b84 | author 2026-10-03T17:53:59+02:00 | commit 2026-10-03T17:53:59+02:00 | docs: give the rule for a new or updated dependency once (#71)
+fcb2d0c | author 2026-10-03T17:48:27+02:00 | commit 2026-10-03T17:48:27+02:00 | docs: keep one map of which document holds what, in CONTRIBUTING.md (#70)
+dc1f3b1 | author 2026-10-03T17:44:13+02:00 | commit 2026-10-03T17:44:13+02:00 | docs: give the YAML limits in the spec, and test them against the crate (#69)
+82291e2 | author 2026-10-03T17:37:04+02:00 | commit 2026-10-03T17:37:04+02:00 | docs: let the skill's theme reference say where archgram's colour goes (#68)
+11ca196 | author 2026-10-03T17:36:40+02:00 | commit 2026-10-03T17:36:40+02:00 | docs: link ARCHITECTURE.md to the PRD for how the skill installs (#67)
+356b2bc | author 2026-10-03T17:36:20+02:00 | commit 2026-10-03T17:36:20+02:00 | docs: link the PRD to DESIGN.md for the flow colours' contrast (#66)
+f46100f | author 2026-10-03T17:28:19+02:00 | commit 2026-10-03T17:28:19+02:00 | docs: point to ci.yml for where each check runs (#65)
+ea70c3a | author 2026-10-03T17:25:25+02:00 | commit 2026-10-03T17:25:25+02:00 | docs: point to the files that pin Node, not their numbers (#64)
+9fe437e | author 2026-10-03T17:22:07+02:00 | commit 2026-10-03T17:22:07+02:00 | docs: name the supported release by a link, not a number (#63)
+948e8f2 | author 2026-10-03T17:17:18+02:00 | commit 2026-10-03T17:17:18+02:00 | ci: fail on an unmaintained crate by deny.toml's own setting (#62)
+be7179e | author 2026-10-03T17:11:16+02:00 | commit 2026-10-03T17:11:16+02:00 | ci: check dependencies with cargo-deny alone, against one list (#61)
+94854fc | author 2026-10-03T16:44:31+02:00 | commit 2026-10-03T16:44:31+02:00 | docs: approve only the release's version and check every package's latest (#60)
+44cafe2 | author 2026-10-03T16:32:34+02:00 | commit 2026-10-03T16:32:34+02:00 | docs: say the command ships on npm only, and link to how to install it (#59)
+caefc7f | author 2026-10-03T16:28:39+02:00 | commit 2026-10-03T16:28:39+02:00 | docs: say once what colour a logo takes, and link to it (#57)
+90d3812 | author 2026-10-03T16:28:27+02:00 | commit 2026-10-03T16:28:27+02:00 | docs: say once what colour a lit card takes, and link to it (#58)
+2ddf7cf | author 2026-10-03T16:10:35+02:00 | commit 2026-10-03T16:10:35+02:00 | docs: say once that the legend lists variants, and link to it (#56)
+5e75e2b | author 2026-10-03T16:09:33+02:00 | commit 2026-10-03T16:09:33+02:00 | docs: keep AGENTS.md to what only an agent must do, and link the rest (#55)
+5f9ed43 | author 2026-10-03T15:51:40+02:00 | commit 2026-10-03T15:51:40+02:00 | docs: ask every agent to cite an official source for each recommendation (#54)
+8d79570 | author 2026-10-03T15:50:01+02:00 | commit 2026-10-03T15:50:01+02:00 | docs: name a branch after one of the pull request title's types (#53)
+0d66b85 | author 2026-10-01T17:09:30+02:00 | commit 2026-10-01T17:09:30+02:00 | chore: set the version to 0.6.1 (#45)
+66c9710 | author 2026-10-01T16:41:13+02:00 | commit 2026-10-01T16:41:13+02:00 | chore: set the version to 0.6.0 (#44)
+6c0a5f1 | author 2026-10-01T16:37:48+02:00 | commit 2026-10-01T16:37:48+02:00 | docs: point archgram's homepage at archgram.dev (#42)
+c6c9748 | author 2026-10-01T16:37:32+02:00 | commit 2026-10-01T16:37:32+02:00 | feat: light a step's number as its signal passes it (#43)
+352dc5d | author 2026-10-01T16:02:42+02:00 | commit 2026-10-01T16:02:42+02:00 | chore: develop on node 24 (#41)
+c1f965e | author 2026-10-01T15:26:26+02:00 | commit 2026-10-01T15:26:26+02:00 | docs: say what archgram is and answer the questions people ask first (#40)
+8408a3e | author 2026-10-01T15:12:03+02:00 | commit 2026-10-01T15:12:03+02:00 | feat: let any coding agent use the skill, not Claude Code alone (#39)
+85bd5a9 | author 2026-10-01T13:33:46+02:00 | commit 2026-10-01T13:33:46+02:00 | docs: answer how archgram differs from Mermaid and lead with the site's line (#38)
+ead3949 | author 2026-10-01T09:17:12+02:00 | commit 2026-10-01T09:17:12+02:00 | fix: give a signal's halo its own glow, round on every side (#37)
+09748e7 | author 2026-09-30T20:23:12+02:00 | commit 2026-09-30T20:23:12+02:00 | fix: two cards leading to the same two no longer run along one line (#34)
+45de77c | author 2026-09-30T20:22:50+02:00 | commit 2026-09-30T20:22:50+02:00 | docs: leave the account's old name out of the readme (#35)
+241ca02 | author 2026-09-30T20:22:38+02:00 | commit 2026-09-30T20:22:38+02:00 | chore: add code owners (#36)
+66fc699 | author 2026-09-30T18:53:03+02:00 | commit 2026-09-30T18:53:03+02:00 | chore: point every link at byAbas, the account's new name (#33)
+0c4093f | author 2026-09-30T00:20:30+02:00 | commit 2026-09-30T00:20:30+02:00 | chore: keep the skill's evaluation projects out of the language stats (#32)
+2faa066 | author 2026-09-30T00:02:47+02:00 | commit 2026-09-30T00:02:47+02:00 | fix: the skill sets still only when asked, or for a drawing seen still (#31)
+0bffbe1 | author 2026-09-30T00:02:20+02:00 | commit 2026-09-30T00:02:20+02:00 | fix: pin Simple Icons by its commit, not only its tag (#30)
+fceecd0 | author 2026-09-30T00:00:18+02:00 | commit 2026-09-30T00:00:18+02:00 | fix: lines that meet before a card show their numbers in one badge (#29)
+3a31c20 | author 2026-09-29T23:55:39+02:00 | commit 2026-09-29T23:55:39+02:00 | fix: keep a step number clear of a frame's name (#28)
+fa75767 | author 2026-09-29T23:08:15+02:00 | commit 2026-09-29T23:08:15+02:00 | docs: npm keywords, a FAQ and llms.txt, so archgram can be found (#27)
+3563b7b | author 2026-09-29T22:25:03+02:00 | commit 2026-09-29T22:25:03+02:00 | docs: each command in the README with its own heading, description and example (#25)
+8041f05 | author 2026-09-29T21:49:21+02:00 | commit 2026-09-29T21:49:21+02:00 | chore: set the version to 0.5.0 (#16)
+51a53ef | author 2026-09-29T21:26:47+02:00 | commit 2026-09-29T21:26:47+02:00 | feat: the skill merges parts with the same relations, keeps a drawing to about 10 nodes, and knows the common styles (#15)
+b8f45fc | author 2026-09-29T20:44:43+02:00 | commit 2026-09-29T20:44:43+02:00 | feat: the skill finds the architecture from the entry points, backs every edge, and draws no wider than 1,300 px (#14)
+1ceacd0 | author 2026-09-29T16:50:19+02:00 | commit 2026-09-29T16:50:19+02:00 | feat: stop a flow at a refusing step, and draw a lit card's border from its arrow (#13)
+8a4e0d3 | author 2026-09-29T13:08:01+02:00 | commit 2026-09-29T13:08:01+02:00 | docs: describe how changes land and how a failed release recovers, and check PR titles (#12)
+d0a0b0c | author 2026-09-29T12:42:53+02:00 | commit 2026-09-29T12:42:53+02:00 | fix: stage the npm tarballs by ./ paths, which npm reads as files (#11)
+e67d8f6 | author 2026-09-29T12:30:57+02:00 | commit 2026-09-29T12:30:57+02:00 | feat: draw in black and white, sign each drawing, and ship the archgram skill (0.4.0) (#10)
+4414151 | author 2026-09-29T11:11:46+02:00 | commit 2026-09-29T11:22:15+02:00 | feat: an edge's label lights with its signal, which fades out round the text
+0f8deb9 | author 2026-09-29T11:10:54+02:00 | commit 2026-09-29T11:18:52+02:00 | feat: a technology logo is always in its brand's colour
+edd6066 | author 2026-09-29T11:12:37+02:00 | commit 2026-09-29T11:15:12+02:00 | feat: a spec named <name>.archgram.yaml draws <name>.svg, and the output's folder is created when missing
+57eada7 | author 2026-09-29T09:48:48+02:00 | commit 2026-09-29T10:22:47+02:00 | design: a technology logo in a card's corner is 18px, up from 14
+2277225 | author 2026-09-29T09:31:08+02:00 | commit 2026-09-29T09:34:53+02:00 | docs: the archgram plugin for Claude Code and its archgram:draw skill in the PRD
+7f830c6 | author 2026-09-29T09:09:12+02:00 | commit 2026-09-29T09:14:08+02:00 | docs: 0.4 in the PRD and the spec: an edge's label lit with its signal, an optional credit, and <name>.archgram.yaml drawing <name>.svg
+4238401 | author 2026-09-29T08:17:41+02:00 | commit 2026-09-29T08:21:57+02:00 | docs: releasing approves the staged packages on npm
+2263dd6 | author 2026-09-29T08:17:41+02:00 | commit 2026-09-29T08:21:57+02:00 | ci: the release stages its packages for approval on npm, and builds and packs on Ubuntu 24.04
+9f80195 | author 2026-09-28T18:47:47+02:00 | commit 2026-09-28T18:51:05+02:00 | chore: version 0.3.0
+0375bce | author 2026-09-28T18:47:47+02:00 | commit 2026-09-28T18:51:05+02:00 | docs: releasing goes through a pull request, the tag after the merge
+85f329e | author 2026-09-28T18:39:14+02:00 | commit 2026-09-28T18:42:09+02:00 | ci: one CI passed job that needs every other, for main's ruleset to require
+3b5941c | author 2026-09-28T18:39:14+02:00 | commit 2026-09-28T18:42:09+02:00 | fix: on Windows a theme's files are found from its folder, and a Unix-only test step leaves no unused mut
+ef00018 | author 2026-09-28T18:19:36+02:00 | commit 2026-09-28T18:19:36+02:00 | docs: the README opens with the logo, centred, in light and dark, as Turborepo's does
+f310f04 | author 2026-09-28T18:14:26+02:00 | commit 2026-09-28T18:14:26+02:00 | chore: git blame skips the formatting commit
+5d7a905 | author 2026-09-28T18:14:26+02:00 | commit 2026-09-28T18:14:26+02:00 | docs: contributing shows how to build and try a change, and where things are
+d6d25d6 | author 2026-09-28T18:14:26+02:00 | commit 2026-09-28T18:14:26+02:00 | style: rustfmt at the Rust Style Guide's width of 100, written beside the editorconfig's
+e46da7f | author 2026-09-28T18:14:26+02:00 | commit 2026-09-28T18:14:26+02:00 | chore: the editorconfig keeps the licence texts as written
+722b7c7 | author 2026-09-28T18:05:09+02:00 | commit 2026-09-28T18:05:09+02:00 | feat: a crash says it is a bug in archgram and where to report it
+c435f16 | author 2026-09-28T18:05:09+02:00 | commit 2026-09-28T18:05:09+02:00 | fix: a theme reads only the files under its mapping file's folder
+6d2083c | author 2026-09-28T18:05:09+02:00 | commit 2026-09-28T18:05:09+02:00 | fix: the drawing replaces a symlink at its path instead of writing through it
+727fdb9 | author 2026-09-28T18:05:09+02:00 | commit 2026-09-28T18:05:09+02:00 | fix: texts refuse the characters XML forbids, and problems print control characters as escapes
+7e19d12 | author 2026-09-28T18:05:08+02:00 | commit 2026-09-28T18:05:08+02:00 | fix: check refuses the sameLayer hints the edges contradict, where the layout crashed
+9b6d79e | author 2026-09-28T18:04:57+02:00 | commit 2026-09-28T18:04:57+02:00 | refactor: long functions split and match arms braced, ahead of the 100-column format
+fac0b20 | author 2026-09-28T15:51:18+02:00 | commit 2026-09-28T15:51:18+02:00 | ci: tests on macOS, Linux and Windows, and the release to npm with trusted publishing
+9957b69 | author 2026-09-28T15:51:18+02:00 | commit 2026-09-28T15:51:18+02:00 | feat: the archgram command on npm for Node, a native binary per platform; version 0.3.0
+9d63915 | author 2026-09-28T15:51:07+02:00 | commit 2026-09-28T15:51:07+02:00 | docs: open-source files: README, license, security, changelog, contributing, releasing
+1107d71 | author 2026-09-28T15:49:55+02:00 | commit 2026-09-28T15:49:55+02:00 | build: the embedded fonts cut to the tables a renderer needs, by cargo xtask fonts
+8c8fb19 | author 2026-09-28T12:29:11+02:00 | commit 2026-09-28T12:29:11+02:00 | docs: the PNG module moves after v0.3
+3857a6b | author 2026-09-28T12:28:49+02:00 | commit 2026-09-28T12:28:49+02:00 | refactor: the drawing is a scene of typed shapes with one style table, and the SVG writes it
+4b8b828 | author 2026-09-27T23:46:58+02:00 | commit 2026-09-27T23:46:58+02:00 | feat: a project's DTCG tokens as the theme, through a mapping file, held to the same contrast
+d1eb818 | author 2026-09-27T23:15:29+02:00 | commit 2026-09-27T23:15:29+02:00 | feat: flows branch and animate in seven signal styles, light the cards they reach, and show in the still image on request
+c71f2b7 | author 2026-09-27T21:42:39+02:00 | commit 2026-09-27T21:42:39+02:00 | feat: four places for a technology logo (corner, inline, chip, icon) and each brand's colour in the logo data
+062ed13 | author 2026-09-27T21:36:31+02:00 | commit 2026-09-27T21:36:31+02:00 | docs: the cv-screener examples with frames, stores and logos, for the v0.2 acceptance
+33ffc17 | author 2026-09-27T21:22:38+02:00 | commit 2026-09-27T21:22:38+02:00 | feat: one file per theme from one layout with --split-themes; version 0.2.0
+64e5e1d | author 2026-09-27T21:20:14+02:00 | commit 2026-09-27T21:20:14+02:00 | feat: YAML specs through archgram-yaml, read from saphyr-parser events, every problem at its line and column
+b8420df | author 2026-09-27T21:03:26+02:00 | commit 2026-09-27T21:03:26+02:00 | feat: technology logos from a pinned Simple Icons release, passed into the core, in the corner or on a chip
+4e9e638 | author 2026-09-27T20:51:50+02:00 | commit 2026-09-27T20:51:50+02:00 | feat: an automatic legend of the categories and variants a diagram uses
+18c674c | author 2026-09-27T20:44:28+02:00 | commit 2026-09-27T20:44:28+02:00 | feat: frames in the global layered layout: border chains, contiguous order, padding and names in both directions
+cef93f4 | author 2026-09-27T20:20:02+02:00 | commit 2026-09-27T20:20:02+02:00 | feat: parts that share nothing are packed apart, lone nodes in one grid, stacks reach past column-wide front cards, straight runs before arrowheads
+d6a5597 | author 2026-09-27T20:05:54+02:00 | commit 2026-09-27T20:05:54+02:00 | feat: modern connectors and multi-node footprints: 2 px lines with open arrowheads, trunks that fork and merge, S curves for short steps, label-aware ports
+a404da9 | author 2026-09-27T19:17:34+02:00 | commit 2026-09-27T19:17:34+02:00 | feat: edges and columns read cleanly: room for labels, shared column width, rounded bends and filled arrowheads
+927d052 | author 2026-09-27T18:40:11+02:00 | commit 2026-09-27T18:40:11+02:00 | feat: orthogonal edge routing through the gaps between layers, with ports, tracks and labels
+f020535 | author 2026-09-27T18:28:53+02:00 | commit 2026-09-27T18:28:53+02:00 | feat: layered layout with network simplex, crossing reduction and Brandes–Köpf coordinates
+7fa247f | author 2026-09-27T18:14:29+02:00 | commit 2026-09-27T18:14:29+02:00 | feat: Geist measured with skrifa and embedded as a subset from our own subsetter
+f051723 | author 2026-09-27T17:10:13+02:00 | commit 2026-09-27T17:10:13+02:00 | feat: tokens compiled into the build, node cards and icons, and archgram build
+d6fe060 | author 2026-09-27T16:44:39+02:00 | commit 2026-09-27T16:44:39+02:00 | feat: workspace, spec types and validation, archgram check, and the dependency check
+460ae41 | author 2026-09-27T15:41:10+02:00 | commit 2026-09-27T15:41:10+02:00 | docs: archgram's PRD, architecture, spec and design system

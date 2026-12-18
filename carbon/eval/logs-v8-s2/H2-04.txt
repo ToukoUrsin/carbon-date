@@ -1,0 +1,102 @@
+ddb158c | author 2026-11-21T20:39:15-05:00 | commit 2026-11-21T20:39:15-05:00 | Update current best (#19)
+396dbe2 | author 2024-03-01T12:18:07-05:00 | commit 2024-03-01T12:18:07-05:00 | document that `bswap` is one of the reversable operations available
+a11427d | author 2023-03-28T10:02:07+02:00 | commit 2023-03-28T10:02:07+02:00 | Fix typo
+718f952 | author 2023-03-27T23:38:59+02:00 | commit 2023-03-27T23:38:59+02:00 | Fix spelling of "Ki" IEC prefix
+2051e59 | author 2022-04-17T15:49:00-04:00 | commit 2022-04-17T15:50:48-04:00 | Add link and params for TheIronBorn's discovery (#19)
+2242622 | author 2021-08-13T10:05:58-04:00 | commit 2021-08-13T10:05:58-04:00 | Update notes about two-round functions
+ea7ee99 | author 2021-04-02T09:48:48-04:00 | commit 2021-04-02T09:48:48-04:00 | hp16: Slightly better 3-round xorshift-multiply
+4c30dc6 | author 2021-04-01T12:34:49-04:00 | commit 2021-04-01T12:34:49-04:00 | hp16: Better 3-round xorshift-multiply
+dabc2ad | author 2021-03-31T18:33:35-04:00 | commit 2021-03-31T18:33:35-04:00 | hp16: Better 2-round xorshift-multiply
+a8e7e6e | author 2021-03-30T15:33:57-04:00 | commit 2021-03-30T15:33:57-04:00 | Add a few more 2-round 32-bit hash functions
+ba24ec7 | author 2021-03-30T15:30:30-04:00 | commit 2021-03-30T15:30:30-04:00 | hp16: Use normal distribution for xorshift
+39908be | author 2021-03-30T14:42:16-04:00 | commit 2021-03-30T14:42:23-04:00 | Explain hash16_s6() a little more thoroughly
+76af25c | author 2021-03-28T11:54:06-04:00 | commit 2021-03-28T11:54:06-04:00 | hp16: Improved hash16_s6() for README
+1214a6a | author 2021-03-26T10:21:55-04:00 | commit 2021-03-26T10:21:55-04:00 | Add link instructing how to reverse hashes
+6cf382c | author 2021-03-24T10:10:01-04:00 | commit 2021-03-24T10:10:01-04:00 | hp16: Improved hash16_s6() for README
+c907958 | author 2021-03-24T08:35:11-04:00 | commit 2021-03-24T08:35:37-04:00 | hp16: Add "AXS" hash explorer
+66d7959 | author 2021-03-22T10:00:52-04:00 | commit 2021-03-22T10:00:52-04:00 | 16-bit hash: Add hash16_s6 to README
+9404754 | author 2021-03-21T18:33:09-04:00 | commit 2021-03-21T18:33:09-04:00 | Update 16-bit hashes in README
+db4fb56 | author 2021-03-20T22:39:43-04:00 | commit 2021-03-21T09:11:51-04:00 | Add 16-bit hash prospector (hp16) #6
+8fbc86b | author 2021-02-19T16:17:17-05:00 | commit 2021-02-19T16:17:17-05:00 | Add a few more 2-round 32-bit hash functions
+ec76f7b | author 2021-01-25T12:46:18-05:00 | commit 2021-01-25T12:46:18-05:00 | Since there are so many, lower the 2-round cutoff
+47d6bd6 | author 2021-01-25T12:45:35-05:00 | commit 2021-01-25T12:45:35-05:00 | Add a few more 2-round 32-bit hash functions
+0d8594d | author 2021-01-05T22:40:06-05:00 | commit 2021-01-05T22:40:06-05:00 | Add a few more 32-bit hash functions (new best)
+4d9ad49 | author 2021-01-02T22:54:24+05:45 | commit 2021-01-02T16:34:06-05:00 | Add bswap as a new reversible operation
+b07d035 | author 2020-12-18T19:32:11-05:00 | commit 2020-12-18T19:32:11-05:00 | Add a few more hash functions (new second best)
+6e8d814 | author 2020-12-13T11:12:20-05:00 | commit 2020-12-13T11:13:44-05:00 | Remove UINT*_C macros from large hex literals
+7700f3a | author 2020-12-13T11:05:46-05:00 | commit 2020-12-13T11:05:46-05:00 | Add examples to the hash constant listings
+701b693 | author 2020-12-12T08:04:51-05:00 | commit 2020-12-12T08:04:51-05:00 | Add a few more hash functions
+dd89ff0 | author 2020-12-07T08:00:37-05:00 | commit 2020-12-07T08:00:37-05:00 | Add a few more hash functions, including new best
+caad217 | author 2020-11-30T19:16:02-05:00 | commit 2020-11-30T19:20:32-05:00 | Added new 5-round hash function
+2b490ef | author 2020-11-30T11:51:59-05:00 | commit 2020-11-30T11:51:59-05:00 | Add some more 5-round hashes
+657b7ec | author 2020-11-02T14:42:45-05:00 | commit 2020-11-02T14:42:45-05:00 | Add more 2-round hashes
+e2a1041 | author 2020-10-27T18:08:44-04:00 | commit 2020-10-27T18:08:44-04:00 | Add more 2-round hashes, including a new best
+470ea4b | author 2020-10-15T20:24:55-04:00 | commit 2020-10-15T20:24:55-04:00 | Add more hash functions, including new 2nd place
+010ef5d | author 2020-08-15T17:50:27-04:00 | commit 2020-08-15T17:51:19-04:00 | In templates, use base-10 for all shift operands
+627f16c | author 2020-04-10T11:10:47-04:00 | commit 2020-04-10T11:15:47-04:00 | Work around old SELinux / AppArmor bug
+5c69529 | author 2020-04-10T10:49:31-04:00 | commit 2020-04-10T10:51:07-04:00 | Check the result of fread() from /dev/urandom
+e326b2c | author 2020-04-10T10:48:42-04:00 | commit 2020-04-10T10:48:42-04:00 | Check the result of mprotect(PROT_EXEC)
+73521a1 | author 2019-08-25T16:19:43+00:00 | commit 2019-08-25T16:19:43+00:00 | Add another hash function to the list
+79a6074 | author 2018-09-18T15:25:21-04:00 | commit 2018-09-18T15:25:21-04:00 | Add some more tuples to the README
+a69d414 | author 2018-08-27T21:44:58-04:00 | commit 2018-08-27T21:44:58-04:00 | Add one more tuple to README
+56f64f5 | author 2018-08-27T16:58:36-04:00 | commit 2018-08-27T16:58:36-04:00 | Add some more tuples to the README
+c079948 | author 2018-08-20T16:41:23-04:00 | commit 2018-08-20T16:41:23-04:00 | Add standalone hash evaluation to hillclimb
+8ce6543 | author 2018-08-20T16:40:51-04:00 | commit 2018-08-20T16:40:51-04:00 | Fix inverse hash printing (hillclimb)
+86ffff5 | author 2018-08-20T16:40:03-04:00 | commit 2018-08-20T16:40:03-04:00 | Update tuples in README
+e4f3696 | author 2018-08-18T20:07:53-04:00 | commit 2018-08-18T20:07:53-04:00 | Add another tuple to the README
+0aa094a | author 2018-08-17T14:18:22-04:00 | commit 2018-08-17T14:18:22-04:00 | Add some more interesting tuples to the README
+08bb515 | author 2018-08-15T11:43:14-04:00 | commit 2018-08-15T11:43:14-04:00 | Even simpler modinv32() (thanks to @pellevensen)
+3dc241c | author 2018-08-15T11:42:56-04:00 | commit 2018-08-15T11:42:56-04:00 | Add a couple more interesting tuples to the README
+0748db8 | author 2018-08-14T20:19:26-04:00 | commit 2018-08-14T20:20:12-04:00 | Simplify modinv32()
+cd73ee1 | author 2018-08-14T17:31:14-04:00 | commit 2018-08-14T17:31:14-04:00 | Touch up the README
+99b637e | author 2018-08-14T17:25:02-04:00 | commit 2018-08-14T17:25:02-04:00 | hillclimb: Add hash function inverter feature
+0e457af | author 2018-08-14T17:22:11-04:00 | commit 2018-08-14T17:24:49-04:00 | Add more information to the README
+1896b5d | author 2018-08-12T16:00:23-04:00 | commit 2018-08-12T16:00:23-04:00 | Use an estimate to get a better start
+36a6e65 | author 2018-08-12T09:27:26-04:00 | commit 2018-08-12T09:27:26-04:00 | Tweak results in README again
+5c63400 | author 2018-08-11T19:20:33-04:00 | commit 2018-08-11T19:21:11-04:00 | hillclimb: improve portability
+8367508 | author 2018-08-11T18:59:17-04:00 | commit 2018-08-11T18:59:30-04:00 | hillclimb: Add quiet option (-q)
+ec332e7 | author 2018-08-11T14:17:43-04:00 | commit 2018-08-11T14:17:43-04:00 | Add missing clean targets
+5138542 | author 2018-08-11T14:13:33-04:00 | commit 2018-08-11T14:15:14-04:00 | Add hill climbing tool
+3396d6b | author 2018-08-11T13:41:18-04:00 | commit 2018-08-11T13:41:18-04:00 | Fix hash generation in GA
+e38f1fd | author 2018-08-11T07:14:39-04:00 | commit 2018-08-11T07:14:39-04:00 | Put an even better hash function in the README
+1162552 | author 2018-08-10T23:16:45-04:00 | commit 2018-08-10T23:16:45-04:00 | Tweak constants in README… again
+2c637a9 | author 2018-08-10T22:00:12-04:00 | commit 2018-08-10T22:01:12-04:00 | Update README with latest findings
+f98c329 | author 2018-08-08T17:39:56-04:00 | commit 2018-08-08T17:39:56-04:00 | Reduce the threshold for printing stuff
+4d65b7b | author 2018-08-08T17:39:46-04:00 | commit 2018-08-08T17:39:46-04:00 | Reset the pool after lack of progress
+2c28bff | author 2018-08-06T19:10:20-04:00 | commit 2018-08-06T19:10:20-04:00 | Mutate the second when de-deduplicating
+ab5ea9a | author 2018-08-06T17:42:25-04:00 | commit 2018-08-06T17:44:12-04:00 | Avoid scoring the same gene more than once
+6a82b0a | author 2018-08-06T16:23:07-04:00 | commit 2018-08-06T16:23:37-04:00 | 4x bias evaluation speedup (thanks to IJzerbaard)
+a0039f9 | author 2018-08-06T16:11:09-04:00 | commit 2018-08-06T16:11:09-04:00 | Add genetic algorithm tuple search
+65b676f | author 2018-08-06T09:47:34-04:00 | commit 2018-08-06T09:48:46-04:00 | Add the world's best known 32-bit integer hash to the README
+f10c8d4 | author 2018-08-06T09:47:09-04:00 | commit 2018-08-06T09:47:09-04:00 | Support multi-threaded exact bias measurements
+a4768e5 | author 2018-07-31T18:35:31-04:00 | commit 2018-07-31T18:35:31-04:00 | Touch up the README
+19a8b87 | author 2018-07-31T09:23:03-04:00 | commit 2018-07-31T09:23:03-04:00 | Add MurmurHash3 bias measurement
+12e1455 | author 2018-07-31T06:42:54-04:00 | commit 2018-07-31T06:42:54-04:00 | Add 32-bit MurmurHash3 finalizer to tests
+a06a090 | author 2018-07-31T06:25:19-04:00 | commit 2018-07-31T06:25:19-04:00 | Add exact bias measurements
+9348dce | author 2018-07-31T06:24:54-04:00 | commit 2018-07-31T06:24:54-04:00 | Fix up exact bias measurement
+5fec816 | author 2018-07-30T23:27:55-04:00 | commit 2018-07-30T23:27:55-04:00 | Fix a couple typos
+ef303b0 | author 2018-07-30T22:19:03-04:00 | commit 2018-07-30T22:19:03-04:00 | Add -e option for exact bias measurement
+8b3bd09 | author 2018-07-30T19:26:30-04:00 | commit 2018-07-30T19:27:06-04:00 | Add support for Cygwin by declaring the JIT ABI
+e1ecaa6 | author 2018-07-30T12:30:40-04:00 | commit 2018-07-30T12:30:40-04:00 | Fix typo in README
+247d657 | author 2018-07-30T12:05:51-04:00 | commit 2018-07-30T12:05:51-04:00 | Tweak README a bit
+4731f43 | author 2018-07-30T11:58:42-04:00 | commit 2018-07-30T11:58:42-04:00 | Tweak the default threshold
+d9ff925 | author 2018-07-30T11:39:19-04:00 | commit 2018-07-30T11:39:19-04:00 | Add a discovered hash function
+d26784d | author 2018-07-30T11:24:22-04:00 | commit 2018-07-30T11:24:22-04:00 | Add timing information to -E
+885f880 | author 2018-07-30T11:24:07-04:00 | commit 2018-07-30T11:24:07-04:00 | Add a score quality option (-q)
+119f5a6 | author 2018-07-30T11:07:09-04:00 | commit 2018-07-30T11:07:09-04:00 | Add some established hash functions as tests
+c5b051f | author 2018-07-30T11:06:31-04:00 | commit 2018-07-30T11:06:31-04:00 | Add a -4 option for consistency
+e0513c6 | author 2018-07-30T11:05:44-04:00 | commit 2018-07-30T11:06:15-04:00 | Adjust bias scoring, make quality tunable
+865a6e5 | author 2018-07-29T22:36:48-04:00 | commit 2018-07-29T22:37:29-04:00 | Only flip page permissions if necessary
+928c938 | author 2018-07-29T22:28:27-04:00 | commit 2018-07-29T22:28:27-04:00 | Support testing functions from shared object
+5be8c3f | author 2018-07-29T22:12:08-04:00 | commit 2018-07-29T22:12:08-04:00 | Add a "-L" list mode
+b671add | author 2018-07-29T21:41:26-04:00 | commit 2018-07-29T21:43:59-04:00 | Use a different test to evaluate hash functions
+40e66cd | author 2018-07-27T21:04:13-04:00 | commit 2018-07-27T21:04:13-04:00 | Add optional operands to templates
+2f2ebfc | author 2018-07-27T21:03:04-04:00 | commit 2018-07-27T21:03:04-04:00 | Fix code generation for 64-bit hashes
+b0d93dd | author 2018-07-27T15:20:49-04:00 | commit 2018-07-27T15:20:49-04:00 | Simplify template syntax
+c5a2408 | author 2018-07-27T14:29:44-04:00 | commit 2018-07-27T14:29:44-04:00 | Remove all the discovered functions
+a4d1639 | author 2018-07-27T14:08:51-04:00 | commit 2018-07-27T14:11:41-04:00 | Fix 64-bit constant printing
+41ab0cf | author 2018-07-26T19:41:24-04:00 | commit 2018-07-27T14:11:41-04:00 | Add support for pre-defined templates
+969f3ac | author 2018-07-26T21:51:41-04:00 | commit 2018-07-26T21:51:49-04:00 | Tweak some constants in mosquito32()
+6c61f6d | author 2018-07-26T08:54:41-04:00 | commit 2018-07-26T19:14:06-04:00 | Add a -t option for choosing the initial threshold
+4172709 | author 2018-07-26T19:01:25-04:00 | commit 2018-07-26T19:01:25-04:00 | Update reported discovered hash functions
+9124c19 | author 2018-07-25T22:56:06-04:00 | commit 2018-07-25T22:57:47-04:00 | Initial working code

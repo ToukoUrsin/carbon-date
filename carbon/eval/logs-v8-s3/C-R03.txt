@@ -1,0 +1,8 @@
+1dc3d7e | author 2019-12-04T16:16:22+01:00 | commit 2026-12-16T10:01:12+00:00 | add example
+921791f | author 2019-10-19T16:47:27+01:00 | commit 2026-12-16T10:01:03+00:00 | small fixes
+11796d9 | author 2019-10-17T17:41:14+01:00 | commit 2026-12-16T10:00:54+00:00 | rename helpers
+ea20dfd | author 2019-09-29T08:08:53+01:00 | commit 2026-12-16T10:00:45+00:00 | small fixes
+ffcd2d5 | author 2019-09-09T21:17:53+01:00 | commit 2026-12-16T10:00:36+00:00 | add tests
+4829e88 | author 2019-09-04T16:41:46+01:00 | commit 2026-12-16T10:00:27+00:00 | first working version
+b813b12 | author 2019-04-02T09:54:13+01:00 | commit 2026-12-16T10:00:18+00:00 | update README
+8a719ba | author 2019-03-20T16:51:56+01:00 | commit 2026-12-16T10:00:09+00:00 | Initial commit

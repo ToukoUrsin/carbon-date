@@ -1,0 +1,82 @@
+dc302cc | author 2024-03-23T22:26:02-07:00 | commit 2024-03-23T22:26:02-07:00 | 2.1.1
+85a8902 | author 2024-03-24T07:24:12+02:00 | commit 2024-03-23T22:24:12-07:00 | fix(types): include `bigint` in `ClassValue` type (#96)
+5d2e8a6 | author 2023-12-20T16:23:02-08:00 | commit 2023-12-20T16:23:02-08:00 | chore: add licenses badge
+3b2dbf4 | author 2023-11-29T12:34:37-08:00 | commit 2023-11-29T12:34:37-08:00 | 2.1.0
+d621def | author 2023-11-29T12:30:13-08:00 | commit 2023-11-29T12:30:13-08:00 | feat: add `clsx/lite` module
+f7359f1 | author 2023-11-29T11:28:47-08:00 | commit 2023-11-29T11:28:47-08:00 | 2.0.1
+02371b4 | author 2023-11-29T11:11:55-08:00 | commit 2023-11-29T11:12:20-08:00 | chore(bench): include ≠ symbol
+2729c63 | author 2023-11-29T10:40:56-08:00 | commit 2023-11-29T10:40:59-08:00 | chore: update module size
+65c55c7 | author 2023-11-29T10:38:16-08:00 | commit 2023-11-29T10:38:16-08:00 | chore: update benchmarks;
+3e3f133 | author 2023-11-29T10:36:09-08:00 | commit 2023-11-29T10:36:09-08:00 | chore: dedicated string vs number var usage;
+a3d45a5 | author 2023-11-29T18:09:13+00:00 | commit 2023-11-29T10:09:13-08:00 | chore: cache arguments/array lengths (#26)
+b4b7c70 | author 2023-11-29T09:35:08-08:00 | commit 2023-11-29T09:36:55-08:00 | fix(ci): replace nyc -> c8
+ea69c1d | author 2023-11-29T09:33:18-08:00 | commit 2023-11-29T09:33:18-08:00 | chore(ci): update node matrix
+5ffad94 | author 2023-09-20T16:29:57-07:00 | commit 2023-09-20T16:29:57-07:00 | chore: fix readme bench links (#82)
+d038268 | author 2023-06-16T22:09:15+02:00 | commit 2023-06-16T13:09:15-07:00 | chore: readme typo (#76)
+8d69ed9 | author 2023-06-15T16:58:39-07:00 | commit 2023-06-15T16:58:39-07:00 | 2.0.0
+13fb052 | author 2023-06-15T16:35:41-07:00 | commit 2023-06-15T16:35:41-07:00 | 2.0.0-next.0
+24e9634 | author 2023-06-15T16:31:59-07:00 | commit 2023-06-15T16:31:59-07:00 | fix: include `*.d.mts` in pkg zip
+85a86e1 | author 2023-06-15T16:31:43-07:00 | commit 2023-06-15T16:31:43-07:00 | chore: add `numbers` tests;
+5568925 | author 2023-06-15T15:50:27-07:00 | commit 2023-06-15T15:50:27-07:00 | chore: update pkg size
+4645c8c | author 2023-06-16T00:45:51+02:00 | commit 2023-06-15T15:45:51-07:00 | break: include "exports" map w/ "types" conditions (#57)
+4e5d7a7 | author 2023-01-29T05:53:17-08:00 | commit 2023-01-29T05:53:17-08:00 | chore: readme typo (#68)
+4197168 | author 2022-12-19T16:56:20-06:00 | commit 2022-12-19T14:56:20-08:00 | chore: add Tailwind readme section (#65)
+04a593a | author 2022-06-05T17:06:44-07:00 | commit 2022-06-05T17:06:44-07:00 | 1.2.1
+0bb4145 | author 2022-06-05T17:05:28-07:00 | commit 2022-06-05T17:05:28-07:00 | chore: revert version bump
+05e7d40 | author 2022-06-05T17:02:30-07:00 | commit 2022-06-05T17:02:30-07:00 | chore(bin): mkdir if missing
+67159f1 | author 2022-06-05T16:51:36-07:00 | commit 2022-06-05T16:51:36-07:00 | chore: build CJS & UMD files manually;
+005550a | author 2022-06-02T16:08:01-07:00 | commit 2022-06-02T16:08:01-07:00 | 1.2.0
+e8b55b8 | author 2022-06-02T11:14:17-07:00 | commit 2022-06-02T11:14:17-07:00 | chore: tape -> uvu tests
+5b61999 | author 2022-06-02T11:09:41-07:00 | commit 2022-06-02T11:09:41-07:00 | chore: update CI matrix
+4f42c64 | author 2022-06-03T02:46:48+09:00 | commit 2022-06-02T10:46:48-07:00 | feat: add named `clsx` export alias (#44)
+df1a1d2 | author 2021-02-16T17:48:36-07:00 | commit 2021-02-16T17:48:36-07:00 | chore: update "string variadic" tests (#30)
+7c11140 | author 2020-07-20T09:33:51-07:00 | commit 2020-07-20T09:33:51-07:00 | chore: enable sponsor button
+2ba6bf9 | author 2020-04-29T23:26:03-07:00 | commit 2020-04-29T23:26:03-07:00 | 1.1.1
+d4e9036 | author 2020-04-29T23:24:33-07:00 | commit 2020-04-29T23:24:33-07:00 | chore: update badges
+6b54fd3 | author 2020-04-29T23:23:35-07:00 | commit 2020-04-29T23:23:35-07:00 | chore(action): include Node 6.x w/ conditionals
+e79d88a | author 2020-04-29T23:15:15-07:00 | commit 2020-04-29T23:15:15-07:00 | debug(action): drop pnpm :'(
+1873bc5 | author 2020-04-29T23:12:13-07:00 | commit 2020-04-29T23:12:13-07:00 | fix(action): pnpm loses include context
+31e534a | author 2020-04-29T23:02:14-07:00 | commit 2020-04-29T23:02:14-07:00 | debug(action): tweak cache settings
+3998254 | author 2020-04-29T22:58:15-07:00 | commit 2020-04-29T22:58:15-07:00 | fix(action): remove lerna steps
+a836c3e | author 2020-04-29T22:56:14-07:00 | commit 2020-04-29T22:56:14-07:00 | chore: import Action script
+ac1b511 | author 2020-04-29T22:53:13-07:00 | commit 2020-04-29T22:53:13-07:00 | chore: tests w/ esm hook
+7c8e8c5 | author 2020-04-29T22:51:02-07:00 | commit 2020-04-29T22:51:02-07:00 | chore: lock devdeps
+59b5f8a | author 2020-04-29T22:44:26-07:00 | commit 2020-04-29T22:44:26-07:00 | chore: update benchmark results
+7c06bd0 | author 2020-04-29T21:52:19-07:00 | commit 2020-04-29T21:52:19-07:00 | chore: update module size
+5149368 | author 2020-04-29T21:46:13-07:00 | commit 2020-04-29T21:46:13-07:00 | fix: reorder typeof checks
+ab0a6d7 | author 2020-04-29T19:15:28-07:00 | commit 2020-04-29T19:15:28-07:00 | fix: guard all `toVal` calls;
+eb4f379 | author 2020-04-29T19:06:09-07:00 | commit 2020-04-29T19:06:09-07:00 | fix: use falsey check from arguments;
+75c6230 | author 2020-04-29T18:37:02-07:00 | commit 2020-04-29T18:37:02-07:00 | fix: remove needless recursive call for object keys
+10ccd6a | author 2020-04-29T18:32:48-07:00 | commit 2020-04-29T18:32:56-07:00 | fix: remove needless spacer on string/number cond;
+ac1b4e4 | author 2020-01-04T11:59:15-08:00 | commit 2020-01-04T11:59:15-08:00 | 1.1.0
+118ed48 | author 2020-01-04T11:55:20-08:00 | commit 2020-01-04T11:55:20-08:00 | chore: update bench results
+38e36d9 | author 2020-01-04T11:21:42-08:00 | commit 2020-01-04T11:21:42-08:00 | fix: use `Array.isArray` check;
+c287f27 | author 2019-03-07T16:27:29-07:00 | commit 2019-03-07T16:27:29-07:00 | 1.0.4
+cf47796 | author 2019-03-07T16:25:28-07:00 | commit 2019-03-07T16:25:28-07:00 | chore: update size
+3296c88 | author 2019-03-07T16:24:46-07:00 | commit 2019-03-07T16:24:46-07:00 | chore: rearrange pkg keys
+5115fa6 | author 2019-03-07T16:24:39-07:00 | commit 2019-03-07T16:24:39-07:00 | chore: update browser charts
+ef33424 | author 2019-03-07T13:44:22-07:00 | commit 2019-03-07T13:45:12-07:00 | chore: benchmark results
+e6f5306 | author 2019-03-07T13:44:08-07:00 | commit 2019-03-07T13:44:08-07:00 | chore: add node benchmarks
+1a7ab94 | author 2019-03-07T13:24:53-07:00 | commit 2019-03-07T13:24:53-07:00 | fix: separate object vs array loop
+a819267 | author 2019-03-07T12:14:30-07:00 | commit 2019-03-07T12:14:36-07:00 | fix: ignore function types
+2a7e6bb | author 2019-02-02T17:42:58-05:00 | commit 2019-02-02T14:42:58-08:00 | chore(docs): fix typo
+4e69133 | author 2019-02-03T01:34:54+07:00 | commit 2019-02-02T10:34:54-08:00 | chore(docs): fix esm path (#10)
+8c12a28 | author 2019-01-19T11:46:28-08:00 | commit 2019-01-19T11:46:28-08:00 | 1.0.3
+85be406 | author 2019-01-19T11:46:15-08:00 | commit 2019-01-19T11:46:15-08:00 | chore: change “module” output extension
+37b7fb6 | author 2019-01-04T12:39:31-08:00 | commit 2019-01-04T12:39:31-08:00 | 1.0.2
+608962f | author 2019-01-04T22:38:37+02:00 | commit 2019-01-04T12:38:37-08:00 | fix: allow `undefined` in typings (#6)
+c421c7b | author 2018-12-12T11:18:20-08:00 | commit 2018-12-12T11:18:20-08:00 | 1.0.1
+beb9b16 | author 2018-12-12T11:17:55-08:00 | commit 2018-12-12T11:17:55-08:00 | chore: update sizes
+ef121d0 | author 2018-12-12T11:17:27-08:00 | commit 2018-12-12T11:17:27-08:00 | chore: import builder
+1ee0639 | author 2018-12-12T11:15:47-08:00 | commit 2018-12-12T11:15:47-08:00 | chore: attach & ship types
+91a2b5c | author 2018-12-13T05:13:35+10:00 | commit 2018-12-12T11:13:35-08:00 | Chore: Add TypeScript definitions (#5)
+87cef12 | author 2018-11-25T01:17:31-08:00 | commit 2018-11-25T01:17:31-08:00 | 1.0.0
+a311c6c | author 2018-11-25T01:14:16-08:00 | commit 2018-11-25T01:14:16-08:00 | docs: update `obj-str` size
+9129daa | author 2018-11-25T01:05:48-08:00 | commit 2018-11-25T01:05:48-08:00 | chore: enlarge benchmark images
+bee4413 | author 2018-11-25T01:01:46-08:00 | commit 2018-11-25T01:01:46-08:00 | docs: attempt “bench” links
+09fbc0a | author 2018-11-25T00:56:57-08:00 | commit 2018-11-25T00:56:57-08:00 | chore: add benchmarks with screenshots
+2411e9e | author 2018-11-24T14:41:20-08:00 | commit 2018-11-24T14:41:20-08:00 | 0.0.1
+dc6c2a9 | author 2018-11-24T14:32:47-08:00 | commit 2018-11-24T14:32:47-08:00 | chore: add readme docs & pkg keywords
+1335bb5 | author 2018-11-24T13:44:39-08:00 | commit 2018-11-24T13:44:39-08:00 | chore: import & add tests
+0aaf288 | author 2018-11-24T13:18:05-08:00 | commit 2018-11-24T13:18:05-08:00 | import module logic
+64b3769 | author 2018-11-24T13:07:40-08:00 | commit 2018-11-24T13:07:40-08:00 | initial commit

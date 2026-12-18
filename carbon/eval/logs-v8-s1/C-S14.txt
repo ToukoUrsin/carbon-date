@@ -1,0 +1,300 @@
+14172b5 | author 2025-08-18T21:02:08+01:00 | commit 2025-08-18T21:04:45+01:00 | CONTRIBUTING.md with AI policy
+ef70d9e | author 2025-08-16T03:25:02+01:00 | commit 2025-08-16T03:55:01+01:00 | Expand Decoder.MaxTableNesting() to arrays, rename to MaxDepth()
+ea22453 | author 2025-08-15T02:49:19+01:00 | commit 2025-08-15T02:58:37+01:00 | Correct line number if error is at end of input
+6f025d8 | author 2025-08-14T20:16:44+01:00 | commit 2025-08-14T20:24:59+01:00 | Disable macOS CI for now
+52cc50c | author 2025-08-14T20:05:55+01:00 | commit 2025-08-14T20:24:59+01:00 | Require Go 1.21
+ac5787e | author 2025-06-14T12:32:33-04:00 | commit 2025-06-27T18:21:38+01:00 | encode: don't shift local datetimes/dates/times to UTC
+405b2cd | author 2025-06-03T22:53:34+05:30 | commit 2025-06-27T14:31:07+01:00 | Use OverflowInt() to check for int overflows
+2690df8 | author 2025-05-04T11:16:12+10:00 | commit 2025-06-27T13:56:47+01:00 | errors: implement Unwrap for ParseError
+3394288 | author 2025-06-27T13:47:41+01:00 | commit 2025-06-27T13:56:24+01:00 | Run staticcheck in CI
+e73ea5c | author 2025-06-27T12:54:08+01:00 | commit 2025-06-27T13:24:51+01:00 | Update toml-test from upstream
+b31f2b5 | author 2025-06-08T20:09:08+05:30 | commit 2025-06-14T18:25:53+01:00 | use FormatFloat for floats in unifyText
+7692d81 | author 2025-06-03T04:46:00+05:30 | commit 2025-06-03T00:16:00+01:00 | reject negative integers when decoding into uint and uint64
+42fa614 | author 2025-03-16T16:42:05+08:00 | commit 2025-04-15T17:29:29+01:00 | docs: fix UnmarshalTOML wording
+bc8d391 | author 2025-04-15T16:53:05+01:00 | commit 2025-04-15T16:53:05+01:00 | Add Decoder.MaxTableNesting; limit table nesting to 128 by default
+8a675b2 | author 2025-02-23T14:38:40+00:00 | commit 2025-02-23T14:38:40+00:00 | Run go fix ./...
+91f15e7 | author 2025-01-13T18:32:10+00:00 | commit 2025-01-13T18:32:10+00:00 | Fix test
+f9b91b5 | author 2025-01-08T08:05:16+00:00 | commit 2025-01-08T08:05:16+00:00 | Remove errLexInlineTableNL
+54090f9 | author 2024-12-18T12:15:22+00:00 | commit 2024-12-18T12:15:22+00:00 | Enable TOML 1.1 by default (#457)
+2290118 | author 2024-12-16T15:44:05+01:00 | commit 2024-12-16T14:44:05+00:00 | Reject duplicate arrays (#455)
+d14cece | author 2024-12-16T14:16:45+00:00 | commit 2024-12-16T14:16:45+00:00 | Update toml-test test cases from upstream (#456)
+eb6f88a | author 2024-06-06T17:25:13+01:00 | commit 2024-06-06T17:28:15+01:00 | Ensure constant format strings in wf calls
+7e0b5ff | author 2024-04-19T23:13:04+01:00 | commit 2024-04-19T23:13:04+01:00 | Remove itemNil
+d32d3f5 | author 2024-04-19T19:25:19+01:00 | commit 2024-04-19T19:25:19+01:00 | Add test for out of range float64
+3e71759 | author 2024-04-19T19:15:15+01:00 | commit 2024-04-19T19:15:15+01:00 | Add some boring tests for lex.go
+cbc2bde | author 2024-04-19T18:42:13+01:00 | commit 2024-04-19T18:42:13+01:00 | Remove unreachable condition in lexTableNameStart
+4c518c9 | author 2024-04-19T18:11:41+01:00 | commit 2024-04-19T18:11:41+01:00 | Remove unreachable condition
+08a706b | author 2024-04-16T13:17:17+01:00 | commit 2024-04-16T13:17:17+01:00 | Make tomlv read from stdin
+2993132 | author 2024-04-15T15:09:22+01:00 | commit 2024-04-15T15:09:22+01:00 | Also encode large floats as exponent syntax in toml-test integration
+6696574 | author 2024-04-15T14:40:32+01:00 | commit 2024-04-15T14:40:32+01:00 | Encode large floats as exponent syntax (#441)
+b6c2d89 | author 2024-04-03T15:01:03+02:00 | commit 2024-04-03T14:01:03+01:00 | decode: mark nested fields as decoded as well (#440)
+3b84431 | author 2024-03-18T01:49:32+00:00 | commit 2024-03-18T01:49:32+00:00 | Update toml-test
+4433f9d | author 2024-03-17T10:20:24+00:00 | commit 2024-03-17T10:36:30+00:00 | Correct encoding of comma when nested inline table ends with map
+030aee8 | author 2023-10-31T13:18:35+00:00 | commit 2024-03-17T10:03:56+00:00 | Correct encoding of several layers of embedded structs
+a2a2e7e | author 2024-03-17T09:45:58+00:00 | commit 2024-03-17T09:45:58+00:00 | Minor staticcheck fixes
+ce4dbf6 | author 2024-03-17T10:45:51+01:00 | commit 2024-03-17T09:45:51+00:00 | Mark meta keys as decoded when using Unmarshaler interface (#426)
+5f9708e | author 2023-10-31T13:24:17+00:00 | commit 2024-03-17T09:43:09+00:00 | Remove exception for fuzzer
+6194f0e | author 2023-11-23T13:09:36-06:00 | commit 2024-03-17T09:40:21+00:00 | Fix ErrorWithPosition panic when less than two lines
+82d9b09 | author 2024-03-17T02:37:24-07:00 | commit 2024-03-17T09:37:24+00:00 | Fix typos in comments, tests, error message (#432)
+c3b4421 | author 2024-03-17T09:13:31+00:00 | commit 2024-03-17T09:13:31+00:00 | Test with Go 1.24 in CI
+cf83ce0 | author 2024-03-17T02:12:46-07:00 | commit 2024-03-17T09:12:46+00:00 | Fix metadata: do not reuse result of append (#418)
+ca6c800 | author 2023-10-29T21:11:16+10:00 | commit 2023-10-29T11:11:16+00:00 | godocs.io isn't working (#427)
+a5ec6f9 | author 2023-06-16T09:52:20+01:00 | commit 2023-06-16T09:52:20+01:00 | Remove broken TOML 1.1 "Unicode keys" feature
+5facc94 | author 2023-06-06T00:12:39+02:00 | commit 2023-06-06T00:12:39+02:00 | Allow custom string types as map keys (#414)
+26aa875 | author 2023-05-27T20:31:03+01:00 | commit 2023-05-27T20:36:22+01:00 | Correct position on invalid files ending without value
+15501a4 | author 2023-05-27T20:30:45+01:00 | commit 2023-05-27T20:30:45+01:00 | tomlv: print more detailed errors
+0837e8f | author 2023-05-27T21:15:16+02:00 | commit 2023-05-27T21:15:16+02:00 | Ensure ParseError.Message is always set (#411)
+f0df38b | author 2023-05-27T20:59:11+02:00 | commit 2023-05-27T20:59:11+02:00 | Add Position.Col (#410)
+926a5fd | author 2023-05-24T21:44:07+01:00 | commit 2023-05-24T21:44:07+01:00 | toml-test-decoder: always print floats as decimal
+3d6bc2d | author 2023-05-24T20:19:06+05:30 | commit 2023-05-24T16:49:06+02:00 | fuzz: ignore roundtrip err till 1.23 lands (#409)
+31dbe4f | author 2023-05-24T13:37:56+01:00 | commit 2023-05-24T13:37:56+01:00 | Undeprecate PrimitiveDecode and MetaData.PrimitiveDecode()
+0b7221b | author 2023-05-24T13:20:30+01:00 | commit 2023-05-24T13:20:30+01:00 | Update toml-test
+c430e89 | author 2023-05-11T11:27:00+01:00 | commit 2023-05-11T11:27:00+01:00 | Add -json flag to tomlv
+b0a1f12 | author 2023-05-07T21:13:30+05:30 | commit 2023-05-07T17:43:30+02:00 | fuzz: move fuzz_targets from oss-fuzz (#406)
+902482c | author 2023-05-03T17:39:40-06:00 | commit 2023-05-04T01:39:40+02:00 | Add Marshal Function (#405)
+3645630 | author 2023-01-03T00:11:15+00:00 | commit 2023-01-03T00:11:15+00:00 | Fix panic when trying to set subkey for a value that's not a table
+7230016 | author 2023-01-02T03:09:15+00:00 | commit 2023-01-02T03:09:15+00:00 | Update toml-test
+7dea96a | author 2022-12-07T14:00:39+01:00 | commit 2022-12-07T14:00:39+01:00 | Fix inline tables with dotted keys inside inline arrays (#400)
+73c124f | author 2022-12-07T07:40:45+00:00 | commit 2022-12-07T10:00:16+00:00 | Update toml-test
+5323cf6 | author 2022-12-03T21:41:56+00:00 | commit 2022-12-03T21:41:56+00:00 | Fix utf8.RuneError test
+41fbf21 | author 2022-10-10T12:38:37+01:00 | commit 2022-10-10T15:34:37+01:00 | Few performance improvements
+205658d | author 2022-10-10T02:30:49+01:00 | commit 2022-10-10T02:30:49+01:00 | Write "inf" instead of "Inf" in JSON tests
+a77c530 | author 2022-10-01T13:12:07+01:00 | commit 2022-10-01T13:12:07+01:00 | Mark Primitive, MetaData.PrimitiveDecode() as deprecated
+92f7b23 | author 2022-10-01T12:19:15+01:00 | commit 2022-10-01T12:19:15+01:00 | Remove unused code
+d1359be | author 2022-10-01T10:48:50+01:00 | commit 2022-10-01T10:48:50+01:00 | Correct error position with tab indentation
+28fb622 | author 2022-10-01T10:25:02+01:00 | commit 2022-10-01T10:25:02+01:00 | Wrap UnmarshalTOML()/UnmarshalText return values in ParseError
+cad7c2e | author 2022-10-01T10:03:40+01:00 | commit 2022-10-01T10:03:40+01:00 | Clarify error on out of safe range floats
+dd73df1 | author 2022-10-01T09:11:00+01:00 | commit 2022-10-01T09:11:00+01:00 | Require 2-digit hour
+bce2776 | author 2022-10-01T08:44:25+01:00 | commit 2022-10-01T08:47:19+01:00 | Update toml-test
+510f436 | author 2022-10-01T07:38:15+01:00 | commit 2022-10-01T07:38:15+01:00 | Add -time flag to tomlv
+71c14c6 | author 2022-09-30T23:14:11+01:00 | commit 2022-09-30T23:19:51+01:00 | Copy signbit for -nan
+1a94137 | author 2022-09-30T22:57:39+01:00 | commit 2022-09-30T22:57:39+01:00 | Small performance boost by allocating arrays if we can
+c8c05cd | author 2022-09-23T20:38:55+01:00 | commit 2022-09-23T20:38:55+01:00 | Actually use errParseDate
+531aeef | author 2022-09-23T20:24:40+01:00 | commit 2022-09-23T20:24:40+01:00 | Small staticcheck fixes
+fed86de | author 2022-09-23T19:28:16+01:00 | commit 2022-09-23T19:28:16+01:00 | interface{} → any
+3e1d8de | author 2022-09-23T19:17:12+01:00 | commit 2022-09-23T19:20:00+01:00 | Update toml-test
+4b2340f | author 2022-06-08T13:24:59+02:00 | commit 2022-06-08T13:24:59+02:00 | Run Go 1.16 in CI
+ff00f14 | author 2022-06-08T08:12:39+02:00 | commit 2022-06-08T08:14:45+02:00 | Store BURNTSUSHI_TOML_110 in parser and lexer
+299347e | author 2022-06-07T16:47:21+02:00 | commit 2022-06-07T16:47:21+02:00 | Add benchmark for larger document
+9b3f4ee | author 2022-06-06T11:25:54+02:00 | commit 2022-06-06T11:25:54+02:00 | Check BURNTSUSHI_TOML_110 in the parser
+855e1fe | author 2022-06-06T11:19:59+02:00 | commit 2022-06-06T11:19:59+02:00 | Fix encode benchmark
+d3cf282 | author 2022-06-05T03:01:08+02:00 | commit 2022-06-05T03:01:08+02:00 | Correctly set the Meta.Keys() order for inline tables
+0d10c15 | author 2022-06-03T15:49:15+02:00 | commit 2022-06-03T15:49:15+02:00 | Remove stray comment
+6463e8b | author 2022-05-30T08:10:12-07:00 | commit 2022-05-30T17:10:12+02:00 | Evaluate omitempty against un-dereferenced fields (#392)
+861701e | author 2022-05-23T22:03:04+02:00 | commit 2022-05-23T22:03:04+02:00 | Test Go 1.20 in CI
+4b94d50 | author 2022-05-23T13:02:01-07:00 | commit 2022-05-23T22:02:01+02:00 | Fix line-ending backslash whitespace escaping for multiline strings (#391)
+6192829 | author 2022-05-19T03:05:54+02:00 | commit 2022-05-19T03:05:54+02:00 | Allow MarshalTOML and MarshalText to be used on the document type itself
+61fda2a | author 2022-05-19T02:48:38+02:00 | commit 2022-05-19T02:48:38+02:00 | Add test for #384
+e07d913 | author 2022-01-29T04:45:07+09:00 | commit 2022-01-28T20:45:07+01:00 | skip UTF-8 BOM also (#381)
+161be56 | author 2022-01-21T18:02:01+01:00 | commit 2022-01-21T18:02:01+01:00 | Set tomlNext from environment
+b1d7fb2 | author 2022-01-21T17:59:52+01:00 | commit 2022-01-21T17:59:52+01:00 | Merge pull request #379 from BurntSushi/uni-keys
+055f064 | author 2022-01-16T13:48:46+01:00 | commit 2022-01-21T17:55:33+01:00 | Support unicode bare keys
+3ef7b58 | author 2022-01-20T15:36:49+01:00 | commit 2022-01-20T15:36:49+01:00 | Update test cases from toml-test
+b38d6e6 | author 2022-01-16T19:16:12+01:00 | commit 2022-01-16T19:16:12+01:00 | Merge pull request #378 from BurntSushi/multiline-table
+dd04d1e | author 2022-01-16T18:38:16+01:00 | commit 2022-01-16T18:38:16+01:00 | Allow newlines and trailing commas in inline tables
+4351fc3 | author 2022-01-15T13:45:36+01:00 | commit 2022-01-15T13:45:36+01:00 | Merge pull request #377 from BurntSushi/hex-esc
+d555e33 | author 2022-01-15T13:40:58+01:00 | commit 2022-01-15T13:40:58+01:00 | Support \x.. escapes
+60daed5 | author 2022-01-15T13:06:15+01:00 | commit 2022-01-15T13:06:15+01:00 | Merge pull request #376 from BurntSushi/no-seconds
+f87b2b4 | author 2022-01-15T13:01:15+01:00 | commit 2022-01-15T13:03:18+01:00 | Support times without seconds
+cdbeffb | author 2022-01-15T12:52:25+01:00 | commit 2022-01-15T12:52:25+01:00 | Merge pull request #375 from BurntSushi/esc
+79a0a39 | author 2022-01-15T12:43:16+01:00 | commit 2022-01-15T12:45:34+01:00 | Support \e escape character
+e9e67f0 | author 2022-01-12T14:37:02+01:00 | commit 2022-01-12T14:37:02+01:00 | Merge pull request #374 from saracen/fix-32bit-anonymous-struct-fields
+dcbadd5 | author 2022-01-10T14:57:19+00:00 | commit 2022-01-10T14:57:36+00:00 | Fix encoding anonymous struct with multiple fields on 32-bit systems
+20f2efc | author 2021-10-26T22:01:11+02:00 | commit 2021-10-26T22:03:50+02:00 | Need to support Go 1.13
+a67ea49 | author 2021-10-26T21:58:08+02:00 | commit 2021-10-26T21:58:08+02:00 | Fix comments
+3d180b0 | author 2021-10-26T21:55:03+02:00 | commit 2021-10-26T21:55:03+02:00 | Test fewer Go versions, and a few simple staticcheck fixes
+991c447 | author 2021-10-24T14:22:21+02:00 | commit 2021-10-24T14:22:21+02:00 | Add test for omitempty with pointers
+85180cb | author 2021-10-22T12:49:31+02:00 | commit 2021-10-22T12:49:31+02:00 | One # for headings
+9b693cf | author 2021-10-22T10:23:34+02:00 | commit 2021-10-22T10:23:34+02:00 | Test Go 1.19; gofmt 1.19
+0f7ab19 | author 2021-10-22T09:46:33+02:00 | commit 2021-10-22T09:46:33+02:00 | Update tests a little bit and add comment
+4e7bd74 | author 2021-08-20T13:15:28+02:00 | commit 2021-10-22T06:52:42+02:00 | add a check for uncomparable empty structs
+2f3b901 | author 2021-10-22T06:40:04+02:00 | commit 2021-10-22T06:40:04+02:00 | Tweak docs to use Go 1.19 syntax
+65040a7 | author 2021-08-21T23:54:14+02:00 | commit 2021-08-21T23:54:14+02:00 | Merge pull request #367 from zhsj/fix-32
+075ddea | author 2021-08-21T13:50:20+08:00 | commit 2021-08-21T14:10:17+08:00 | Fix test on 32 bit arch
+fb108ae | author 2021-07-28T22:55:54+02:00 | commit 2021-07-28T22:55:54+02:00 | Don't return error on uncomparable types: just silently ignore like before
+ab4ea88 | author 2021-07-28T11:55:40+02:00 | commit 2021-07-28T11:55:40+02:00 | Merge pull request #361 from BurntSushi/p-omitempty
+6492b96 | author 2021-07-28T11:25:01+02:00 | commit 2021-07-28T11:48:48+02:00 | Don't panic with 'omitempty' and uncomparable type
+fcdf149 | author 2021-06-26T01:55:26+02:00 | commit 2021-06-26T01:55:26+02:00 | Simplify test case
+f26ecf0 | author 2021-06-26T01:33:46+02:00 | commit 2021-06-26T01:33:46+02:00 | Allow using interface{} as map keys when decoding
+618f60a | author 2021-06-26T00:25:20+02:00 | commit 2021-06-26T00:25:20+02:00 | Merge pull request #358 from kkHAIKE/encode_MarshalText_fix
+e92b8a8 | author 2021-06-25T23:56:46+02:00 | commit 2021-06-25T23:56:46+02:00 | Small stylistic updates
+0a7d73d | author 2021-06-17T14:44:35+08:00 | commit 2021-06-17T14:44:35+08:00 | add test for embed field
+157e93d | author 2021-06-17T14:44:07+08:00 | commit 2021-06-17T14:44:07+08:00 | replace some Interface() check when encode private embed struct
+d934a68 | author 2021-06-17T11:17:02+08:00 | commit 2021-06-17T11:17:02+08:00 | add test
+b823ba3 | author 2021-06-16T11:26:23+08:00 | commit 2021-06-16T11:26:23+08:00 | change eindirect behave match with indirect from decode
+8be2295 | author 2021-06-07T22:47:13+02:00 | commit 2021-06-07T22:47:13+02:00 | Don't panic encoding arrays where the first item is a table, but others aren't
+0613c36 | author 2021-06-07T21:50:54+02:00 | commit 2021-06-07T21:50:54+02:00 | Merge pull request #356 from BurntSushi/empty
+43394c6 | author 2021-05-30T00:55:12+02:00 | commit 2021-06-07T20:42:06+02:00 | omitempty also considers structs with all zero values "empty".
+855dad8 | author 2021-06-07T20:28:19+02:00 | commit 2021-06-07T20:38:29+02:00 | Error out on nil returns from MarshalTOML/MarshalText
+b5eb05d | author 2021-06-07T20:07:58+02:00 | commit 2021-06-07T20:07:58+02:00 | Fix benchmark
+fc850be | author 2021-06-07T19:48:35+02:00 | commit 2021-06-07T19:48:35+02:00 | Update toml-test
+eddb3a0 | author 2021-06-07T02:43:20+02:00 | commit 2021-06-07T02:43:20+02:00 | Update toml-test, fix edge case with k=""" \""""""
+93e9c95 | author 2021-05-30T00:36:24+02:00 | commit 2021-05-30T00:36:24+02:00 | Use encoding.TextMarshaler instead of our deprecated alias
+8eff032 | author 2021-05-30T00:24:32+02:00 | commit 2021-05-30T00:24:32+02:00 | Merge pull request #355 from BurntSushi/json.Number
+1827c82 | author 2021-05-27T06:51:35+02:00 | commit 2021-05-30T00:20:40+02:00 | Support encoding and decoding json.Number
+1eb8b42 | author 2021-05-27T02:45:27+02:00 | commit 2021-05-28T20:24:22+02:00 | Update README, errors, some documentation, examples
+785dde5 | author 2021-02-18T15:17:31+01:00 | commit 2021-05-28T19:54:16+02:00 | Support time.Duration string format
+566bfcd | author 2021-05-28T19:49:03+02:00 | commit 2021-05-28T19:49:05+02:00 | Better error reporting from decoder
+b7878c0 | author 2021-05-27T02:07:15+02:00 | commit 2021-05-27T02:07:15+02:00 | Merge pull request #351 from josegonzalez/patch-1
+7deca3c | author 2021-05-27T02:02:09+02:00 | commit 2021-05-27T02:02:09+02:00 | Merge pull request #354 from kkHAIKE/fix_map_value_decode
+3baa14b | author 2021-05-27T01:26:59+02:00 | commit 2021-05-27T01:26:59+02:00 | Rewrite test a bit
+ffec19e | author 2021-04-30T14:50:29+08:00 | commit 2021-04-30T14:50:29+08:00 | share interface and ignore PointerDecode dead code
+411f4e0 | author 2021-04-30T14:29:51+08:00 | commit 2021-04-30T14:29:51+08:00 | add test
+64807fd | author 2021-04-30T13:40:19+08:00 | commit 2021-04-30T13:40:19+08:00 | fix decode in mapvalue and pointer, md.unify should use with indirect type
+6ce20c6 | author 2021-04-16T15:28:59-04:00 | commit 2021-04-16T15:28:59-04:00 | docs: fix docblock for Unmarshal
+257f473 | author 2021-04-04T21:53:34+02:00 | commit 2021-04-04T21:53:34+02:00 | Don't error out if a multiline string ends with an incomplete UTF-8 sequence
+a3b3569 | author 2021-04-04T19:59:27+02:00 | commit 2021-04-04T19:59:27+02:00 | Don't run Unmarshal() through Decode()
+a5151e7 | author 2021-02-23T12:43:26+01:00 | commit 2021-02-23T12:43:26+01:00 | Merge pull request #347 from zhsj/fix-32
+5913636 | author 2021-02-22T23:30:40+08:00 | commit 2021-02-22T23:30:40+08:00 | Fix test on 32 bit arch
+03ce858 | author 2021-02-17T17:04:08+01:00 | commit 2021-02-17T17:04:08+01:00 | Merge pull request #344 from lucasbutn/hotfix-341-marshaler-shouldnot-writequoted
+d22e89f | author 2021-02-09T11:56:48-03:00 | commit 2021-02-16T12:07:28-03:00 | Removed write quote in marshal to allow write other types than strings
+3efd6ca | author 2021-02-12T17:10:21+01:00 | commit 2021-02-12T17:10:21+01:00 | Multiline strings can't end with "\"
+e116e76 | author 2021-02-12T16:58:34+01:00 | commit 2021-02-12T16:58:34+01:00 | Fix README
+339cdcf | author 2021-02-12T16:49:34+01:00 | commit 2021-02-12T16:49:34+01:00 | Skip fields with toml:"-", even when they're unsupported types
+1eaedbd | author 2021-02-11T13:51:05+01:00 | commit 2021-02-11T13:53:16+01:00 | Fix tests for older Go versions
+9572e75 | author 2021-01-12T07:49:10+01:00 | commit 2021-01-12T07:57:21+01:00 | Reject control characters everywhere
+0dfd3f0 | author 2021-01-12T07:37:13+01:00 | commit 2021-01-12T07:38:05+01:00 | Update toml-test
+d79d59e | author 2021-01-12T07:16:31+01:00 | commit 2021-01-12T07:16:31+01:00 | Merge TestDecodeInterfaceSlice in TestDecodeSlices
+09c91ed | author 2021-01-11T21:59:08-08:00 | commit 2021-01-12T06:59:08+01:00 | Decode S=[] into a non-nil []interface{}. (#339)
+01c215a | author 2020-11-25T12:50:23+01:00 | commit 2020-11-25T12:50:23+01:00 | Make sure quoted keys with dots work well (#333)
+e0809ec | author 2020-11-25T04:14:09+01:00 | commit 2020-11-25T04:14:09+01:00 | Add back build tags for toml-test files
+63b99a0 | author 2020-11-25T04:07:11+01:00 | commit 2020-11-25T04:07:11+01:00 | Few staticcheck fixes
+e4c3dd0 | author 2020-11-25T03:36:46+01:00 | commit 2020-11-25T03:37:36+01:00 | Don't allow "0_0"
+b494fbc | author 2020-11-25T02:33:59+01:00 | commit 2020-11-25T02:33:59+01:00 | Update toml-test
+5262181 | author 2020-11-25T01:51:10+01:00 | commit 2020-11-25T01:51:10+01:00 | Clearer errors when decoding to invalid types (#332)
+0042fc5 | author 2020-11-24T23:52:26+01:00 | commit 2020-11-24T23:52:26+01:00 | Expand meta tests; document some problems
+3c701ac | author 2020-11-24T20:33:16+01:00 | commit 2020-11-24T20:45:48+01:00 | A few boring stylistic changes
+07076bb | author 2020-11-24T20:29:45+01:00 | commit 2020-11-24T20:29:45+01:00 | Rename decode_meta.go → meta.go
+b2c6ada | author 2020-11-24T20:27:58+01:00 | commit 2020-11-24T20:27:58+01:00 | Rename type_check.go → type_toml.go
+96849e9 | author 2020-11-24T18:01:22+01:00 | commit 2020-11-24T18:01:22+01:00 | Don't run tests with "go test -run TestToml/..."
+f11899e | author 2020-11-19T10:11:36+01:00 | commit 2020-11-19T10:11:36+01:00 | Expand benchmarks, example (#331)
+504447c | author 2020-11-16T11:15:30+00:00 | commit 2020-11-16T12:15:30+01:00 | Allow lossless integer to float conversions (#325)
+3132832 | author 2020-11-16T11:23:57+01:00 | commit 2020-11-16T11:23:57+01:00 | Add Marshaler interface (#327)
+48f2070 | author 2020-11-16T10:17:32+01:00 | commit 2020-11-16T10:17:32+01:00 | Update deprecated comments
+cf3afe0 | author 2020-11-16T09:37:09+01:00 | commit 2020-11-16T09:37:09+01:00 | Add back Line to ParseError
+4d18afb | author 2020-11-15T16:25:05+01:00 | commit 2020-11-15T16:25:05+01:00 | Add "extended errors" (#299)
+3d08280 | author 2020-09-23T16:09:40+08:00 | commit 2020-09-23T16:09:40+08:00 | math.MaxInt was added in Go 1.17, so don't use it.
+2435d02 | author 2020-09-23T14:40:54+08:00 | commit 2020-09-23T14:40:54+08:00 | Fix nested structs on 32bit archs
+6166fe7 | author 2020-09-07T02:17:48+09:00 | commit 2020-09-07T01:17:48+08:00 | Remove unused `unifyDatetime` (#315)
+25a72de | author 2020-08-29T11:30:10+08:00 | commit 2020-08-29T11:30:10+08:00 | Test Go 1.17
+3a7ba82 | author 2020-08-29T11:28:59+08:00 | commit 2020-08-29T11:28:59+08:00 | More readable test output
+ec653bf | author 2020-08-29T11:16:35+08:00 | commit 2020-08-29T11:16:35+08:00 | Fix tests on 32bit platforms
+77d2352 | author 2020-08-29T11:12:57+08:00 | commit 2020-08-29T11:12:57+08:00 | Improve error output in some failing tests
+a076ab5 | author 2020-08-05T16:14:45+08:00 | commit 2020-08-05T16:14:45+08:00 | Put the github.com/BurntSushi/toml-test in internal/ (#313)
+422c90f | author 2020-08-04T17:21:17+08:00 | commit 2020-08-04T17:21:26+08:00 | Use toml-test@v1.0.0
+748ab69 | author 2020-08-02T16:14:56+08:00 | commit 2020-08-02T16:14:56+08:00 | Add mention of changelog in README
+be37f3e | author 2020-08-02T15:59:22+08:00 | commit 2020-08-02T15:59:22+08:00 | Move toml.LocalDatetime to internal package
+bc0ebce | author 2020-08-02T15:53:03+08:00 | commit 2020-08-02T15:53:03+08:00 | Update documentation
+2f85622 | author 2020-08-02T13:07:50+08:00 | commit 2020-08-02T13:07:50+08:00 | Update to latest toml-test
+ce3d4d3 | author 2020-07-04T20:10:15+08:00 | commit 2020-07-04T20:10:15+08:00 | Merge pull request #307 from BurntSushi/local-datetime
+2d4bba0 | author 2020-07-04T17:24:30+08:00 | commit 2020-07-04T19:59:03+08:00 | Deal with local datetimes, dates, and times better
+10fbc6c | author 2020-07-04T16:11:16+08:00 | commit 2020-07-04T16:11:16+08:00 | Merge pull request #306 from BurntSushi/array
+deefb3f | author 2020-07-04T14:52:18+08:00 | commit 2020-07-04T15:59:26+08:00 | Allow mixed values in arrays
+c6ca5ba | author 2020-06-24T14:17:28+08:00 | commit 2020-06-24T14:17:28+08:00 | Merge pull request #304 from BurntSushi/tag
+dfce95a | author 2020-06-24T14:14:14+08:00 | commit 2020-06-24T14:14:14+08:00 | Move the tag/untag code for toml-test-{en,de}coder to internal/tag
+3c7fce6 | author 2020-06-24T14:06:33+08:00 | commit 2020-06-24T14:06:33+08:00 | Merge pull request #303 from BurntSushi/ml-end
+3496799 | author 2020-06-24T13:58:50+08:00 | commit 2020-06-24T13:58:50+08:00 | Multiline strings ending in 6 or more quotes should fail
+14c1fd6 | author 2020-06-22T01:49:42+08:00 | commit 2020-06-22T01:49:42+08:00 | Merge pull request #302 from BurntSushi/nl-esc
+13517c4 | author 2020-06-22T00:49:47+08:00 | commit 2020-06-22T00:49:47+08:00 | Deal with invalid '\ ' escapes
+c2f990b | author 2020-06-21T14:01:40+08:00 | commit 2020-06-21T14:01:40+08:00 | Merge pull request #301 from BurntSushi/trailing-nl
+6fdef86 | author 2020-06-21T13:47:34+08:00 | commit 2020-06-21T13:47:34+08:00 | Disallow trailing newline in inline tables
+5a06227 | author 2020-06-21T13:28:20+08:00 | commit 2020-06-21T13:28:20+08:00 | Disallow control characters in comments
+d0809f7 | author 2020-06-21T12:50:20+08:00 | commit 2020-06-21T12:50:20+08:00 | Merge pull request #295 from BurntSushi/dotted-keys
+32c5e25 | author 2020-06-20T01:04:37+08:00 | commit 2020-06-21T12:45:39+08:00 | Implement inline tables, too
+1ce66a0 | author 2020-06-19T04:48:24+08:00 | commit 2020-06-21T06:24:59+08:00 | Implement dotted keys
+f0c85ec | author 2020-06-21T06:07:41+08:00 | commit 2020-06-21T06:07:41+08:00 | Merge pull request #300 from BurntSushi/decoder
+ff8d1cf | author 2020-06-21T05:56:41+08:00 | commit 2020-06-21T06:04:21+08:00 | Add Decoder struct and DecodeFS()
+0f9e1bb | author 2020-06-21T03:40:16+08:00 | commit 2020-06-21T03:40:16+08:00 | Merge pull request #298 from BurntSushi/t
+c547ff4 | author 2020-06-21T03:25:34+08:00 | commit 2020-06-21T03:35:04+08:00 | Use toml-test parser interface, move some tests to there
+aa7aaaf | author 2020-06-20T01:22:07+08:00 | commit 2020-06-20T01:22:07+08:00 | Merge pull request #297 from BurntSushi/toml-test
+90d70b7 | author 2020-06-19T13:03:25+08:00 | commit 2020-06-20T01:17:48+08:00 | Run toml-test as part of "go test"
+0207959 | author 2020-06-15T06:42:09+08:00 | commit 2020-06-15T06:42:09+08:00 | Merge pull request #294 from BurntSushi/actions
+75a7c2b | author 2020-06-15T06:32:13+08:00 | commit 2020-06-15T06:32:13+08:00 | Fix tests in GitHub actions
+d7fd83a | author 2020-06-15T06:17:21+08:00 | commit 2020-06-15T06:17:21+08:00 | Merge pull request #293 from BurntSushi/pass-tests
+0519ba7 | author 2020-06-15T02:16:07+08:00 | commit 2020-06-15T06:12:23+08:00 | Update to use new toml-test, fix a few bugs
+72d1dd4 | author 2020-06-14T08:17:53+08:00 | commit 2020-06-14T08:17:53+08:00 | Merge pull request #292 from BurntSushi/datetime
+7ff4a86 | author 2020-06-14T05:23:12+08:00 | commit 2020-06-14T07:56:49+08:00 | Improve support for datetime parsing and encoding
+087e621 | author 2020-06-14T05:21:51+08:00 | commit 2020-06-14T05:21:51+08:00 | Merge pull request #291 from BurntSushi/float
+e97c56a | author 2020-06-11T03:27:40+08:00 | commit 2020-06-14T05:17:12+08:00 | Accept inf and nan as float values
+4520ae2 | author 2020-06-14T04:43:35+08:00 | commit 2020-06-14T04:43:35+08:00 | Merge pull request #260 from usedbytes/base-prefixed-integers
+8b5a950 | author 2020-06-14T04:38:08+08:00 | commit 2020-06-14T04:38:08+08:00 | Fix up the minor review comments
+4f9da44 | author 2020-06-14T02:45:15+08:00 | commit 2020-06-14T02:45:15+08:00 | Merge pull request #290 from BurntSushi/ws-after-bs
+66f84f2 | author 2020-06-13T19:30:02+08:00 | commit 2020-06-14T02:39:52+08:00 | Allow any whitespace after \ to escape newline in """ and disallow control characters
+38e5dd2 | author 2020-06-13T22:25:06+08:00 | commit 2020-06-13T22:25:06+08:00 | Merge pull request #289 from BurntSushi/gofuzz
+41acd3f | author 2020-06-13T22:01:59+08:00 | commit 2020-06-13T22:01:59+08:00 | Add support for "go test -fuzz"
+15266f3 | author 2020-06-13T21:37:10+08:00 | commit 2020-06-13T21:37:10+08:00 | Merge pull request #288 from BurntSushi/fuzz
+1d955ff | author 2020-06-13T20:47:09+08:00 | commit 2020-06-13T20:47:09+08:00 | Fix panic on unclosed inline tables
+71effeb | author 2020-06-13T18:50:01+08:00 | commit 2020-06-13T18:50:01+08:00 | Merge pull request #287 from BurntSushi/marshaltext
+7ec0bae | author 2020-06-13T18:33:25+08:00 | commit 2020-06-13T18:42:57+08:00 | Improve encoding.TextMarshaler support
+c6e1349 | author 2019-04-05T12:41:55+01:00 | commit 2020-06-12T11:29:38+01:00 | Add support for base-prefixed integers: '0b', '0o', '0x'
+d671ae9 | author 2020-06-12T10:36:03+01:00 | commit 2020-06-12T10:36:03+01:00 | decode_test: Remove duplicate string
+3a0ad3e | author 2020-06-12T01:09:19+08:00 | commit 2020-06-12T01:09:19+08:00 | Merge pull request #286 from BurntSushi/eof
+efb5a1f | author 2020-06-11T01:36:49+08:00 | commit 2020-06-11T01:36:49+08:00 | Some better errors on EOF
+7ba6668 | author 2020-06-11T01:10:25+08:00 | commit 2020-06-11T01:10:25+08:00 | Merge pull request #285 from BurntSushi/dont-panic
+bed9114 | author 2020-06-11T01:07:11+08:00 | commit 2020-06-11T01:07:11+08:00 | Don't panic in encoder on unsupported types
+e07986c | author 2020-06-11T00:26:09+08:00 | commit 2020-06-11T00:26:09+08:00 | Merge pull request #284 from BurntSushi/nl-esc
+313f17a | author 2020-06-11T00:09:16+08:00 | commit 2020-06-11T00:20:25+08:00 | Deal with escaping of newline escapes in triple-quotes strings
+b4d03c6 | author 2020-06-10T20:08:05+08:00 | commit 2020-06-10T20:08:05+08:00 | Merge pull request #283 from BurntSushi/actions
+a442bc0 | author 2020-06-10T00:10:47+08:00 | commit 2020-06-10T20:05:57+08:00 | Set up GitHub Actions
+5f1e46b | author 2020-06-10T00:06:49+08:00 | commit 2020-06-10T00:06:49+08:00 | Merge pull request #282 from BurntSushi/example
+fa0bab5 | author 2020-06-10T00:04:53+08:00 | commit 2020-06-10T00:04:53+08:00 | Move the tested examples to example_test.go
+71b1ab7 | author 2020-06-09T23:02:19+08:00 | commit 2020-06-09T23:02:19+08:00 | Merge pull request #281 from BurntSushi/enc-prim
+2132e18 | author 2020-06-09T22:52:46+08:00 | commit 2020-06-09T22:52:46+08:00 | Encode toml.Primitive values
+4b5c883 | author 2016-08-18T14:29:26-07:00 | commit 2020-06-09T22:36:09+08:00 | Decode primitive back to original #63
+6156ebc | author 2020-06-09T22:16:08+08:00 | commit 2020-06-09T22:16:08+08:00 | Merge pull request #280 from BurntSushi/strkey
+6d4b18d | author 2020-06-09T22:13:08+08:00 | commit 2020-06-09T22:13:08+08:00 | Better error when decoding to a map without string keys
+4687caa | author 2020-06-09T20:55:36+08:00 | commit 2020-06-09T20:55:36+08:00 | Merge pull request #279 from BurntSushi/go1.1
+b875250 | author 2020-06-09T20:51:53+08:00 | commit 2020-06-09T20:51:53+08:00 | Remove support for Go 1.1
+ccde236 | author 2020-06-09T19:39:52+08:00 | commit 2020-06-09T19:39:52+08:00 | Merge pull request #251 from curt-hash/nested-anon
+0d4c993 | author 2020-06-09T19:20:51+08:00 | commit 2020-06-09T19:20:51+08:00 | Merge pull request #278 from BurntSushi/parse-err
+4b29d5b | author 2020-06-09T19:17:22+08:00 | commit 2020-06-09T19:17:23+08:00 | Add a test and doc comment
+dbf4ba3 | author 2019-08-06T18:25:09+08:00 | commit 2020-06-09T19:17:09+08:00 | feature: save line-number info in ParseError
+8fb20f4 | author 2020-06-09T19:04:24+08:00 | commit 2020-06-09T19:04:24+08:00 | Merge pull request #277 from BurntSushi/bom2
+392df38 | author 2020-06-09T19:01:32+08:00 | commit 2020-06-09T19:01:32+08:00 | Read over BOM
+26dae37 | author 2020-06-08T14:24:43+08:00 | commit 2020-06-08T14:24:43+08:00 | Add basic Decode benchmark
+0db4f9b | author 2020-06-08T14:24:10+08:00 | commit 2020-06-08T14:24:10+08:00 | Merge pull request #244 from bep/lexskip-alloc
+008db4c | author 2020-06-08T14:15:36+08:00 | commit 2020-06-08T14:15:36+08:00 | Merge pull request #276 from BurntSushi/utf16
+45500dd | author 2020-06-08T14:07:57+08:00 | commit 2020-06-08T14:11:36+08:00 | Detect UTF-16 files and give a more helpful error
+31f4b3a | author 2020-06-08T13:35:22+08:00 | commit 2020-06-08T13:35:22+08:00 | Merge pull request #240 from leophys/master
+3448b2a | author 2020-06-08T13:23:20+08:00 | commit 2020-06-08T13:23:20+08:00 | Merge pull request #275 from BurntSushi/testdt
+7c277cd | author 2020-06-08T13:19:55+08:00 | commit 2020-06-08T13:21:33+08:00 | Fix datetime tests with timezone
+658d2fc | author 2020-06-08T13:03:19+08:00 | commit 2020-06-08T13:03:19+08:00 | Merge pull request #274 from BurntSushi/lzero
+88f8f73 | author 2020-06-08T12:23:33+08:00 | commit 2020-06-08T12:30:59+08:00 | Don't allow leading zeroes in ints and floats
+2962a50 | author 2020-06-08T12:24:39+08:00 | commit 2020-06-08T12:24:39+08:00 | Merge pull request #273 from BurntSushi/test
+2ade7a2 | author 2020-06-08T12:19:17+08:00 | commit 2020-06-08T12:19:23+08:00 | Test recent Go versions in Travis, remove unmaintained notice
+c06bb18 | author 2020-06-08T00:47:37+08:00 | commit 2020-06-08T00:47:37+08:00 | Merge pull request #236 from SamWhited/support_modules
+ba2a07f | author 2019-10-18T14:33:28-04:00 | commit 2019-10-18T14:33:28-04:00 | readme: add 'unmaintained' notice
+60f0c38 | author 2018-09-20T14:06:23-06:00 | commit 2018-09-20T14:17:20-06:00 | track index relative to recursion depth in `addFields` calls
+87eab94 | author 2018-03-12T22:17:20+01:00 | commit 2018-03-12T22:34:37+01:00 | Avoid creating new funcs in lexSkip
+2f97f64 | author 2018-02-11T10:16:55+01:00 | commit 2018-02-11T10:16:55+01:00 | Document behaviour with private struct fields.
+1d6e738 | author 2017-12-17T11:41:46-06:00 | commit 2017-12-17T11:42:14-06:00 | Support Go Modules
+58f10c6 | author 2017-08-15T03:47:33-07:00 | commit 2017-08-15T03:47:33-07:00 | Merge pull request #230 from gregwebs/cmd-license-wtf
+a7f7537 | author 2017-08-14T15:27:21-07:00 | commit 2017-08-14T15:27:21-07:00 | switch the licenses of the cmd to be the same as the root
+6bf0f85 | author 2016-06-26T07:06:00-04:00 | commit 2016-06-26T07:06:00-04:00 | Merge pull request #185 from anthonyfok/complete-test-for-datetime-with-offset
+3a10aa4 | author 2016-06-26T03:38:45-06:00 | commit 2016-06-26T03:38:45-06:00 | Complete the testing for decoding datetime with UTC offset
+85c78b7 | author 2016-06-23T19:49:09-04:00 | commit 2016-06-23T19:49:09-04:00 | update copyright
+0d0a45f | author 2016-06-23T19:47:50-04:00 | commit 2016-06-23T19:47:50-04:00 | Merge pull request #184 from BurntSushi/ag-relicense-to-mit
+095cd27 | author 2016-06-23T19:39:53-04:00 | commit 2016-06-23T19:39:53-04:00 | relicense to MIT
+ac90f83 | author 2016-06-23T07:17:45-04:00 | commit 2016-06-23T07:17:45-04:00 | Merge pull request #182 from anthonyfok/support-+-in-timezone
+6dc61ad | author 2016-06-22T02:20:11-06:00 | commit 2016-06-22T02:20:11-06:00 | Allow '+' in Datetime lexing
+e2dc2eb | author 2016-03-27T23:15:53-07:00 | commit 2016-03-27T23:15:53-07:00 | Fix too-lax bool lexing
+bc3cd80 | author 2016-03-18T13:29:13-07:00 | commit 2016-03-18T13:29:13-07:00 | Fix some outdated links and version numbers
+6eb83bf | author 2016-03-18T13:25:58-07:00 | commit 2016-03-18T13:25:58-07:00 | Merge remote-tracking branch 'nathany/compatible'
+a7a6016 | author 2016-03-18T13:11:25-07:00 | commit 2016-03-18T13:11:59-07:00 | Add a test case for inline table arrays
+5be02a9 | author 2016-03-14T20:09:19-06:00 | commit 2016-03-14T20:09:19-06:00 | update Travis badge, add GoDoc badge
+dc65add | author 2016-03-14T20:08:28-06:00 | commit 2016-03-14T20:08:28-06:00 | update compatible version note
+04b51a7 | author 2016-03-06T19:38:02-08:00 | commit 2016-03-06T19:43:24-08:00 | Fix various lexing bugs
+5cd19cd | author 2016-03-06T16:10:59-08:00 | commit 2016-03-06T16:11:21-08:00 | Note TOML 0.4.0 compliance
+2d3f1ff | author 2016-03-06T16:03:41-08:00 | commit 2016-03-06T16:11:18-08:00 | Remove trailing whitespace
+d121042 | author 2016-03-06T15:59:32-08:00 | commit 2016-03-06T16:07:42-08:00 | Disallow newlines within inline tables
+62d638a | author 2016-03-06T15:36:33-08:00 | commit 2016-03-06T16:07:42-08:00 | Spell it "newline" rather than "new line"
+47ac235 | author 2016-03-06T15:33:55-08:00 | commit 2016-03-06T16:07:42-08:00 | Rework lex errors to match Go conventions
+f08e80f | author 2016-03-06T09:55:05-08:00 | commit 2016-03-06T16:07:39-08:00 | Clean up inline table test style
+97fcdfb | author 2016-03-05T14:15:03-08:00 | commit 2016-03-05T14:15:03-08:00 | Merge remote-tracking branch 'ttacon/master'
+5ce821a | author 2015-07-18T11:07:09-04:00 | commit 2015-07-18T11:07:09-04:00 | Merge pull request #144 from kevinburke/all-go-versions
+00b873b | author 2015-07-17T16:58:02-07:00 | commit 2015-07-17T16:58:02-07:00 | Run .travis.yml against latest Go versions
+edf0eea | author 2015-07-13T09:55:23-07:00 | commit 2015-07-13T09:55:23-07:00 | Merge remote-tracking branch 'martinlindhe/simplify-case'
+ab9426a | author 2015-07-13T09:54:37-07:00 | commit 2015-07-13T09:54:37-07:00 | Merge remote-tracking branch 'martinlindhe/simplify'
+116a018 | author 2015-07-13T09:05:33+02:00 | commit 2015-07-13T09:05:33+02:00 | merge 'String' cases (goconst)
+14f7366 | author 2015-07-13T08:59:36+02:00 | commit 2015-07-13T08:59:36+02:00 | simplify return paths by removing 'else' block (golint)
+5e23a9f | author 2015-07-13T08:55:04+02:00 | commit 2015-07-13T08:55:04+02:00 | spelling: prefered -> preferred

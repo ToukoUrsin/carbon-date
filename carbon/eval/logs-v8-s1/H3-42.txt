@@ -1,0 +1,207 @@
+6d22e0de | author 2007-12-29T01:44:45+00:00 | commit 2007-12-29T01:44:45+00:00 | Updated changelog and release notes for 2.0 release.
+8ff3de2f | author 2007-12-29T01:04:19+00:00 | commit 2007-12-29T01:04:19+00:00 | Instant Rails Manager 2.0 Build updates
+883e5168 | author 2007-12-29T00:44:34+00:00 | commit 2007-12-29T00:44:34+00:00 | Updated Cookbook app to work with Rails 2.0.2
+eb2a4afe | author 2007-12-29T00:42:30+00:00 | commit 2007-12-29T00:42:30+00:00 | Removed documentation not needed.
+78ab156f | author 2007-12-28T22:19:22+00:00 | commit 2007-12-28T22:19:22+00:00 | Removed file/folder
+533ccab7 | author 2007-12-28T22:18:20+00:00 | commit 2007-12-28T22:18:20+00:00 | Added a folder remotely
+a4324b04 | author 2007-12-28T22:10:18+00:00 | commit 2007-12-28T22:10:18+00:00 | Removed file/folder
+480632cf | author 2007-12-28T18:39:41+00:00 | commit 2007-12-28T18:39:41+00:00 | Updated Ruby to 1.8.6-111
+c56f660c | author 2007-12-28T17:46:10+00:00 | commit 2007-12-28T17:46:10+00:00 | Removed Ruby version 1.8.6-25
+49759efd | author 2007-03-25T06:06:00+00:00 | commit 2007-03-25T06:06:00+00:00 | IR 1.7
+9fa1aaab | author 2007-03-25T05:32:16+00:00 | commit 2007-03-25T05:32:16+00:00 | IR 1.7
+73384a88 | author 2007-03-25T05:11:52+00:00 | commit 2007-03-25T05:11:52+00:00 | IR 1.7
+594cf952 | author 2007-03-24T08:27:21+00:00 | commit 2007-03-24T08:27:21+00:00 | IR 1.7
+727b25b1 | author 2007-03-24T07:22:12+00:00 | commit 2007-03-24T07:22:12+00:00 | for IR 1.7
+156da55c | author 2007-03-24T07:20:59+00:00 | commit 2007-03-24T07:20:59+00:00 | for IR 1.7
+d107b582 | author 2007-03-24T06:45:33+00:00 | commit 2007-03-24T06:45:33+00:00 | Instant Rails 1.7
+d58f0a20 | author 2007-03-24T06:33:12+00:00 | commit 2007-03-24T06:33:12+00:00 | 1.7 work in progress
+de6d8421 | author 2007-03-12T01:29:55+00:00 | commit 2007-03-12T01:29:55+00:00 | Upgraded PHPMyAdmin to 2.10.0.2 and satisfied Feature request #3788.
+8c2fd143 | author 2007-03-04T11:36:09+00:00 | commit 2007-03-04T11:36:09+00:00 | Instant Rails 1.6
+3adb30f7 | author 2007-03-04T10:38:13+00:00 | commit 2007-03-04T10:38:13+00:00 | Instant Rails 1.6
+1ebb48d2 | author 2007-03-04T10:31:14+00:00 | commit 2007-03-04T10:31:14+00:00 | Instant Rails 1.6
+07637301 | author 2007-03-04T09:41:09+00:00 | commit 2007-03-04T09:41:09+00:00 | Added MySQL 5.0.27
+b6f4f2e3 | author 2007-03-03T09:05:24+00:00 | commit 2007-03-03T09:05:24+00:00 | For IR 1.6
+9350c509 | author 2007-03-03T08:42:24+00:00 | commit 2007-03-03T08:42:24+00:00 | For IR 1.6
+d02b24a8 | author 2007-03-03T08:26:59+00:00 | commit 2007-03-03T08:26:59+00:00 | Delete MySQL in preparation for new addition... 5.x
+08b4f03e | author 2007-02-26T05:06:55+00:00 | commit 2007-02-26T05:06:55+00:00 | IR 1.5
+5840989e | author 2007-02-26T05:04:49+00:00 | commit 2007-02-26T05:04:49+00:00 | IR 1.5
+02725a03 | author 2007-02-26T04:37:58+00:00 | commit 2007-02-26T04:37:58+00:00 | IR 1.5
+d689fbe5 | author 2007-02-26T01:10:42+00:00 | commit 2007-02-26T01:10:42+00:00 | IR 1.5
+4e6ef12f | author 2007-02-26T01:08:56+00:00 | commit 2007-02-26T01:08:56+00:00 | IR 1.5
+b2b2552b | author 2007-02-25T11:16:47+00:00 | commit 2007-02-25T11:16:47+00:00 | changes for 1.5
+478e7a82 | author 2007-02-25T09:48:56+00:00 | commit 2007-02-25T09:48:56+00:00 | changes for 1.5
+f5a2eeb9 | author 2007-02-25T09:47:42+00:00 | commit 2007-02-25T09:47:42+00:00 | changes for 1.5
+6cca5e06 | author 2007-02-25T09:44:04+00:00 | commit 2007-02-25T09:44:04+00:00 | changes for 1.5
+94bad79d | author 2007-02-19T05:07:55+00:00 | commit 2007-02-19T05:07:55+00:00 | Working toward 1.5
+978de841 | author 2007-02-19T04:19:34+00:00 | commit 2007-02-19T04:19:34+00:00 | Remove the old version of ruby in preparation for the new version.
+5b98973f | author 2007-02-19T01:59:00+00:00 | commit 2007-02-19T01:59:00+00:00 | Removing old Ruby tree in preparation for IR 1.5
+ca1de581 | author 2007-02-11T12:05:11+00:00 | commit 2007-02-11T12:05:11+00:00 | Added new Ruby directory tree for IR 1.5
+640c90c6 | author 2007-02-11T10:57:59+00:00 | commit 2007-02-11T10:57:59+00:00 | 
+aecd5914 | author 2007-02-11T10:56:03+00:00 | commit 2007-02-11T10:56:03+00:00 | 
+37434b11 | author 2007-02-11T10:12:57+00:00 | commit 2007-02-11T10:12:57+00:00 | Working toward 1.5
+bd2ab6ab | author 2007-02-11T07:56:00+00:00 | commit 2007-02-11T07:56:00+00:00 | Remove the old version of ruby in preparation for the new version.
+205c68a2 | author 2006-10-09T03:38:14+00:00 | commit 2006-10-09T03:38:14+00:00 | Changes to 1.4 final
+6667ad6f | author 2006-10-09T03:34:35+00:00 | commit 2006-10-09T03:34:35+00:00 | Fix two help-menu crashes
+7478c920 | author 2006-10-08T07:09:41+00:00 | commit 2006-10-08T07:09:41+00:00 | Corrected port number for typo.
+47136e02 | author 2006-10-01T10:46:53+00:00 | commit 2006-10-01T10:46:53+00:00 | 
+c8de0fbc | author 2006-10-01T10:45:45+00:00 | commit 2006-10-01T10:45:45+00:00 | Instant Rails 1.4
+9b05e357 | author 2006-10-01T10:44:52+00:00 | commit 2006-10-01T10:44:52+00:00 | Instant Rails 1.4
+5147cae7 | author 2006-10-01T09:11:06+00:00 | commit 2006-10-01T09:11:06+00:00 | Instant Rails 1.4
+586b427a | author 2006-10-01T09:02:59+00:00 | commit 2006-10-01T09:02:59+00:00 | 
+3b695ec6 | author 2006-09-25T03:41:21+00:00 | commit 2006-09-25T03:41:21+00:00 | Config path processing for RadRails
+c866b908 | author 2006-09-25T03:39:21+00:00 | commit 2006-09-25T03:39:21+00:00 | Config path processing for RadRails
+9db29b02 | author 2006-09-24T19:13:43+00:00 | commit 2006-09-24T19:13:43+00:00 | RadRails configurstion
+50c73c90 | author 2006-09-24T08:39:10+00:00 | commit 2006-09-24T08:39:10+00:00 | RadRails
+cab7c87b | author 2006-09-19T19:49:01+00:00 | commit 2006-09-19T19:49:01+00:00 | Removed "Start with WEBrick" button.
+00b86b95 | author 2006-09-19T19:47:59+00:00 | commit 2006-09-19T19:47:59+00:00 | Removed "Start with WEBrick" button.
+ab1ec1fe | author 2006-09-19T03:27:35+00:00 | commit 2006-09-19T03:27:35+00:00 | 
+9c4683ec | author 2006-09-19T03:25:36+00:00 | commit 2006-09-19T03:25:36+00:00 | Preparing to add RadRails support
+4a159a83 | author 2006-09-19T02:58:32+00:00 | commit 2006-09-19T02:58:32+00:00 | Not needed anymore.
+3c699ac8 | author 2006-09-19T02:58:02+00:00 | commit 2006-09-19T02:58:02+00:00 | Need original rake file for RadRails
+f7fd7dce | author 2006-09-18T04:23:25+00:00 | commit 2006-09-18T04:23:25+00:00 | Changed version number to 1.4
+8a64f545 | author 2006-09-18T04:22:47+00:00 | commit 2006-09-18T04:22:47+00:00 | Changed version number to 1.4
+6d3fdd31 | author 2006-09-18T03:58:57+00:00 | commit 2006-09-18T03:58:57+00:00 | Really removed SCGI references, this time.
+f8a7ba39 | author 2006-09-18T03:56:29+00:00 | commit 2006-09-18T03:56:29+00:00 | Modified to used Mongrel instead of SCGI.
+d0ea9505 | author 2006-09-18T03:54:23+00:00 | commit 2006-09-18T03:54:23+00:00 | Removed SCGI references
+f4563814 | author 2006-09-18T03:52:34+00:00 | commit 2006-09-18T03:52:34+00:00 | 
+d6f128c4 | author 2006-09-16T07:53:30+00:00 | commit 2006-09-16T07:53:30+00:00 | Replaced SCGI with Mongrel.
+9862e904 | author 2006-09-16T07:52:48+00:00 | commit 2006-09-16T07:52:48+00:00 | Replaced SCGI with Mongrel.
+7d6d166a | author 2006-09-10T08:21:34+00:00 | commit 2006-09-10T08:21:34+00:00 | Installed and updated gems
+7ab4cc87 | author 2006-09-09T07:43:00+00:00 | commit 2006-09-09T07:43:00+00:00 | 
+fe56a62b | author 2006-09-09T05:59:24+00:00 | commit 2006-09-09T05:59:24+00:00 | Update ruby to 1.8.5-21
+658ffb5c | author 2006-08-20T08:29:09+00:00 | commit 2006-08-20T08:29:09+00:00 | 
+6bd10cd8 | author 2006-04-19T11:14:21+00:00 | commit 2006-04-19T11:14:21+00:00 | 
+3a247305 | author 2006-04-19T11:11:55+00:00 | commit 2006-04-19T11:11:55+00:00 | 
+e2cd8956 | author 2006-04-19T11:11:21+00:00 | commit 2006-04-19T11:11:21+00:00 | 
+495c176d | author 2006-04-19T11:08:40+00:00 | commit 2006-04-19T11:08:40+00:00 | 
+d7d199f8 | author 2006-04-19T11:07:46+00:00 | commit 2006-04-19T11:07:46+00:00 | 
+1c123e48 | author 2006-04-11T17:22:09+00:00 | commit 2006-04-11T17:22:09+00:00 | 
+254e9b97 | author 2006-04-11T17:03:37+00:00 | commit 2006-04-11T17:03:37+00:00 | 
+ae8ac01c | author 2006-04-11T16:54:31+00:00 | commit 2006-04-11T16:54:31+00:00 | 
+6bc47ebb | author 2006-04-11T16:53:35+00:00 | commit 2006-04-11T16:53:35+00:00 | 
+205db9b6 | author 2006-04-11T16:40:51+00:00 | commit 2006-04-11T16:40:51+00:00 | 
+091bfc7e | author 2006-04-11T16:32:51+00:00 | commit 2006-04-11T16:32:51+00:00 | 
+98c428ad | author 2006-04-11T16:28:31+00:00 | commit 2006-04-11T16:28:31+00:00 | 
+99757706 | author 2006-04-11T15:47:39+00:00 | commit 2006-04-11T15:47:39+00:00 | Removed file/folder
+aa1fa3a6 | author 2006-04-11T15:33:38+00:00 | commit 2006-04-11T15:33:38+00:00 | 
+cf3737fc | author 2006-04-11T15:32:52+00:00 | commit 2006-04-11T15:32:52+00:00 | 
+41c0417b | author 2006-04-11T15:23:37+00:00 | commit 2006-04-11T15:23:37+00:00 | 
+d7769c6c | author 2006-04-11T15:17:13+00:00 | commit 2006-04-11T15:17:13+00:00 | 
+2330aa15 | author 2006-04-11T15:03:20+00:00 | commit 2006-04-11T15:03:20+00:00 | 
+7a879e6b | author 2006-04-11T14:55:23+00:00 | commit 2006-04-11T14:55:23+00:00 | 
+45e89cba | author 2006-04-11T14:25:24+00:00 | commit 2006-04-11T14:25:24+00:00 | 
+0315752d | author 2006-04-11T14:22:38+00:00 | commit 2006-04-11T14:22:38+00:00 | 
+afa2c34f | author 2006-04-11T14:19:44+00:00 | commit 2006-04-11T14:19:44+00:00 | 
+4cae2021 | author 2006-04-11T14:18:51+00:00 | commit 2006-04-11T14:18:51+00:00 | 
+51886914 | author 2006-04-07T17:29:48+00:00 | commit 2006-04-07T17:29:48+00:00 | 
+74d90f2d | author 2006-04-07T17:27:15+00:00 | commit 2006-04-07T17:27:15+00:00 | 
+c5708c76 | author 2006-04-07T17:17:06+00:00 | commit 2006-04-07T17:17:06+00:00 | 
+cd0a4772 | author 2006-04-07T04:55:51+00:00 | commit 2006-04-07T04:55:51+00:00 | Rails 1.1.1
+160e4dc5 | author 2006-04-07T03:51:28+00:00 | commit 2006-04-07T03:51:28+00:00 | 
+889abf6d | author 2006-04-07T03:49:47+00:00 | commit 2006-04-07T03:49:47+00:00 | Removed file/folder
+dea7ee1e | author 2006-04-07T03:34:50+00:00 | commit 2006-04-07T03:34:50+00:00 | Removed file/folder
+7acce2d5 | author 2006-04-07T03:31:05+00:00 | commit 2006-04-07T03:31:05+00:00 | 
+e745ab14 | author 2006-04-07T03:24:48+00:00 | commit 2006-04-07T03:24:48+00:00 | Removed file/folder
+a807537f | author 2006-04-07T03:21:53+00:00 | commit 2006-04-07T03:21:53+00:00 | 
+65864ea7 | author 2006-04-07T03:16:54+00:00 | commit 2006-04-07T03:16:54+00:00 | Removed file/folder
+0cd5d08a | author 2006-04-07T03:16:04+00:00 | commit 2006-04-07T03:16:04+00:00 | Removed file/folder
+29f6dc92 | author 2006-04-07T02:35:50+00:00 | commit 2006-04-07T02:35:50+00:00 | 
+1b23c8a0 | author 2006-04-07T02:26:25+00:00 | commit 2006-04-07T02:26:25+00:00 | 
+ddf8171e | author 2006-04-07T02:23:45+00:00 | commit 2006-04-07T02:23:45+00:00 | 
+9d6af56d | author 2006-04-07T02:22:10+00:00 | commit 2006-04-07T02:22:10+00:00 | 
+4a0edc2b | author 2006-04-07T02:21:32+00:00 | commit 2006-04-07T02:21:32+00:00 | 
+aa79d9b0 | author 2006-04-03T00:16:07+00:00 | commit 2006-04-03T00:16:07+00:00 | 
+264c7f87 | author 2006-04-01T09:29:49+00:00 | commit 2006-04-01T09:29:49+00:00 | 
+4824f192 | author 2006-04-01T08:06:51+00:00 | commit 2006-04-01T08:06:51+00:00 | 
+30e2fd7a | author 2006-04-01T08:01:51+00:00 | commit 2006-04-01T08:01:51+00:00 | 
+49b6f545 | author 2006-04-01T08:01:14+00:00 | commit 2006-04-01T08:01:14+00:00 | 
+0eea2d32 | author 2006-04-01T07:56:12+00:00 | commit 2006-04-01T07:56:12+00:00 | 
+b01355ae | author 2006-04-01T07:18:17+00:00 | commit 2006-04-01T07:18:17+00:00 | 
+dc7425b0 | author 2006-04-01T07:17:20+00:00 | commit 2006-04-01T07:17:20+00:00 | 
+40c25dab | author 2006-04-01T06:49:54+00:00 | commit 2006-04-01T06:49:54+00:00 | 
+6d77def7 | author 2006-04-01T06:49:13+00:00 | commit 2006-04-01T06:49:13+00:00 | 
+0fa51c84 | author 2006-04-01T06:43:46+00:00 | commit 2006-04-01T06:43:46+00:00 | 
+153b460f | author 2006-04-01T03:26:55+00:00 | commit 2006-04-01T03:26:55+00:00 | 
+58634cb5 | author 2006-04-01T03:22:03+00:00 | commit 2006-04-01T03:22:03+00:00 | 
+dcf4984a | author 2006-04-01T03:21:10+00:00 | commit 2006-04-01T03:21:10+00:00 | 
+a17d8d43 | author 2006-04-01T03:20:56+00:00 | commit 2006-04-01T03:20:56+00:00 | 
+358d586c | author 2006-04-01T03:17:07+00:00 | commit 2006-04-01T03:17:07+00:00 | 
+4ff6d7d0 | author 2006-04-01T03:11:00+00:00 | commit 2006-04-01T03:11:00+00:00 | 
+f5963d0b | author 2006-04-01T03:09:32+00:00 | commit 2006-04-01T03:09:32+00:00 | 
+882adac2 | author 2006-03-30T04:45:31+00:00 | commit 2006-03-30T04:45:31+00:00 | put rails 1.0 into vendor folder of typo, to freeze it at rails 1.0, because typo is not working with rails 1.1
+21a0ddae | author 2006-03-29T20:45:21+00:00 | commit 2006-03-29T20:45:21+00:00 | Adding various gems back in: railsmongrel scgi and dependencies
+7badbff3 | author 2006-03-29T19:15:16+00:00 | commit 2006-03-29T19:15:16+00:00 | One-click installer for ruby 1.8.4-16 rc1 package is now unpacked.... still need to add various gems.
+a85c6436 | author 2006-03-29T18:53:28+00:00 | commit 2006-03-29T18:53:28+00:00 | Removing Ruby tree in preperation to install from one-click installer.
+0e7f37ec | author 2006-01-17T04:34:18+00:00 | commit 2006-01-17T04:34:18+00:00 | 
+5ef2b46c | author 2006-01-17T03:47:49+00:00 | commit 2006-01-17T03:47:49+00:00 | Corrected the port-in-use error message.
+9ed0b619 | author 2006-01-17T03:47:30+00:00 | commit 2006-01-17T03:47:30+00:00 | Corrected the port-in-use error message.
+22ad32ee | author 2006-01-17T03:45:28+00:00 | commit 2006-01-17T03:45:28+00:00 | Corrected the port-in-use error message.
+982e2d94 | author 2006-01-05T16:03:58+00:00 | commit 2006-01-05T16:03:58+00:00 | Instant Rails 1.0 final
+bb343bc5 | author 2006-01-05T14:28:13+00:00 | commit 2006-01-05T14:28:13+00:00 | Changed version to 1.0 final.
+a66af66f | author 2006-01-05T14:24:40+00:00 | commit 2006-01-05T14:24:40+00:00 | Changed version to 1.0 final.
+865d5cbf | author 2006-01-03T21:51:15+00:00 | commit 2006-01-03T21:51:15+00:00 | 
+c4c4db49 | author 2006-01-03T18:58:56+00:00 | commit 2006-01-03T18:58:56+00:00 | 
+089016aa | author 2006-01-03T17:08:11+00:00 | commit 2006-01-03T17:08:11+00:00 | Updated version number to "1.0 RC1".
+087ed6a0 | author 2006-01-03T17:07:28+00:00 | commit 2006-01-03T17:07:28+00:00 | Updated version number to "1.0 RC1".
+faa62621 | author 2006-01-03T16:28:58+00:00 | commit 2006-01-03T16:28:58+00:00 | 
+e0701203 | author 2006-01-03T04:17:00+00:00 | commit 2006-01-03T04:17:00+00:00 | 
+ec1f8209 | author 2006-01-03T04:14:16+00:00 | commit 2006-01-03T04:14:16+00:00 | 
+487f54e7 | author 2006-01-03T04:13:08+00:00 | commit 2006-01-03T04:13:08+00:00 | 
+629193db | author 2006-01-03T03:53:55+00:00 | commit 2006-01-03T03:53:55+00:00 | Added FXRuby 1.2.6 and fxri
+b3b45063 | author 2006-01-02T18:24:34+00:00 | commit 2006-01-02T18:24:34+00:00 | Adding scgi_rails back into the tree.  I think we are ready to test it again.
+b4ebd04d | author 2006-01-02T18:10:29+00:00 | commit 2006-01-02T18:10:29+00:00 | Adding needed gems
+82552c18 | author 2006-01-02T17:59:13+00:00 | commit 2006-01-02T17:59:13+00:00 | adding ruby gems back in...
+901c96d2 | author 2006-01-02T17:51:11+00:00 | commit 2006-01-02T17:51:11+00:00 | Reverted to using windows file extension association for editing config and log files and added an option to force the use of Notepad.
+f9d39fb1 | author 2006-01-02T17:47:27+00:00 | commit 2006-01-02T17:47:27+00:00 | Reverted to using windows file extension association for editing config and log files and added an option to force the use of Notepad.
+b8de643b | author 2006-01-02T17:16:51+00:00 | commit 2006-01-02T17:16:51+00:00 | Adding ruby 1.8.4 from http://www.garbagecollect.jp/ruby/mswin32/en/ and extensions, except tcl/tk
+ac12f38c | author 2006-01-02T16:58:37+00:00 | commit 2006-01-02T16:58:37+00:00 | Removing one click ruby installer version of ruby, in order to add mswin32 version instead.
+d1f83347 | author 2006-01-02T07:46:54+00:00 | commit 2006-01-02T07:46:54+00:00 | 
+60a35669 | author 2006-01-02T06:53:50+00:00 | commit 2006-01-02T06:53:50+00:00 | Configure SCGI now initializes the dialog from the current settings.
+ad4c482c | author 2006-01-02T06:53:02+00:00 | commit 2006-01-02T06:53:02+00:00 | 
+15e696de | author 2006-01-02T06:51:21+00:00 | commit 2006-01-02T06:51:21+00:00 | Configure SCGI now initializes dialog with existing settings.
+8f40f2d9 | author 2005-12-24T07:23:32+00:00 | commit 2005-12-24T07:23:32+00:00 | Added placeholder.txt to log directory.
+d4c5d56d | author 2005-12-24T07:23:10+00:00 | commit 2005-12-24T07:23:10+00:00 | Added placeholder.txt to log directory.
+38d521cf | author 2005-12-15T04:15:41+00:00 | commit 2005-12-15T04:15:41+00:00 | 
+b3fa696c | author 2005-12-15T04:14:23+00:00 | commit 2005-12-15T04:14:23+00:00 | Updated Getting Started and Release Notes
+aa7d8aad | author 2005-12-15T04:11:15+00:00 | commit 2005-12-15T04:11:15+00:00 | Added RedCloth, BlueCloth, and RubyPants gems
+8ae278d6 | author 2005-12-14T22:22:40+00:00 | commit 2005-12-14T22:22:40+00:00 | removing log files from revisioning.  They will be created automatically as needed, so we don't need them here.
+e7191846 | author 2005-12-14T22:00:15+00:00 | commit 2005-12-14T22:00:15+00:00 | upgrading to rails 1.0
+589265a6 | author 2005-12-14T21:29:53+00:00 | commit 2005-12-14T21:29:53+00:00 | changing scgi mount point to what I think works with rails 1.0 now.
+2003443d | author 2005-12-14T21:19:05+00:00 | commit 2005-12-14T21:19:05+00:00 | added release checklist item... ;)
+1c354688 | author 2005-12-14T21:02:36+00:00 | commit 2005-12-14T21:02:36+00:00 | Modifying to work with rails 1.0... back to dispatch.fcgi
+73fc3020 | author 2005-12-14T20:23:20+00:00 | commit 2005-12-14T20:23:20+00:00 | changed .htaccess to work with new scgi mount point
+ef03898b | author 2005-12-14T20:19:46+00:00 | commit 2005-12-14T20:19:46+00:00 | modified .htaccess to work with scgi
+50174ac9 | author 2005-12-14T20:14:39+00:00 | commit 2005-12-14T20:14:39+00:00 | Installing typo initial data in mysql.
+92ac0c1a | author 2005-12-14T19:29:34+00:00 | commit 2005-12-14T19:29:34+00:00 | Initial import of typo-2.6.0 into instant Rails. Modified httpd.conf to add typo, and also trimmed out uneeded scgi hacks.
+37156826 | author 2005-12-14T15:40:24+00:00 | commit 2005-12-14T15:40:24+00:00 | 
+24394634 | author 2005-12-14T15:38:33+00:00 | commit 2005-12-14T15:38:33+00:00 | 
+adce9f76 | author 2005-12-14T03:00:44+00:00 | commit 2005-12-14T03:00:44+00:00 | Updated ChangeLog.txt for preview6
+7f1f2353 | author 2005-12-14T01:41:11+00:00 | commit 2005-12-14T01:41:11+00:00 | Updated to Rails 1.0 Final Release
+2c8754b6 | author 2005-12-07T11:33:02+00:00 | commit 2005-12-07T11:33:02+00:00 | 
+57ee0ba6 | author 2005-12-07T02:58:46+00:00 | commit 2005-12-07T02:58:46+00:00 | 
+423867a8 | author 2005-09-01T12:36:13+00:00 | commit 2005-09-01T12:36:13+00:00 | initial checkin
+aaad787b | author 2005-02-04T22:25:35+00:00 | commit 2005-02-04T22:25:35+00:00 | *** empty log message ***
+21f5d070 | author 2003-09-04T20:58:03+00:00 | commit 2003-09-04T20:58:03+00:00 | Test
+3f0cd1bf | author 2003-09-04T20:56:15+00:00 | commit 2003-09-04T20:56:15+00:00 | Test
+001a6410 | author 2003-09-04T18:31:27+00:00 | commit 2003-09-04T18:31:27+00:00 | initial checkin
+1d33301e | author 2003-04-25T14:22:04+00:00 | commit 2003-04-25T14:22:04+00:00 | Updating binary default types
+25c05d7b | author 2003-04-24T20:14:32+00:00 | commit 2003-04-24T20:14:32+00:00 | initial checkin
+cc2b0aeb | author 2003-04-24T19:46:12+00:00 | commit 2003-04-24T19:46:12+00:00 | tweak
+3c1e87c3 | author 2003-04-24T19:43:45+00:00 | commit 2003-04-24T19:43:45+00:00 | initial checkin
+022a8071 | author 2003-03-05T16:47:11+00:00 | commit 2003-03-05T16:47:11+00:00 | *** empty log message ***
+8f6696da | author 2003-03-05T16:42:18+00:00 | commit 2003-03-05T16:42:18+00:00 | *** empty log message ***
+f7c6556c | author 2003-02-28T19:37:09+00:00 | commit 2003-02-28T19:37:09+00:00 | *** empty log message ***
+7dcce2a6 | author 2003-02-28T19:26:07+00:00 | commit 2003-02-28T19:26:07+00:00 | *** empty log message ***
+80e46058 | author 2003-02-28T19:10:35+00:00 | commit 2003-02-28T19:10:35+00:00 | *** empty log message ***
+ac67f731 | author 2003-02-28T19:10:18+00:00 | commit 2003-02-28T19:10:18+00:00 | *** empty log message ***
+59c1c3b9 | author 2003-02-28T19:10:11+00:00 | commit 2003-02-28T19:10:11+00:00 | *** empty log message ***
+66822896 | author 2003-02-28T19:09:57+00:00 | commit 2003-02-28T19:09:57+00:00 | *** empty log message ***
+d90602fb | author 2003-02-28T19:06:41+00:00 | commit 2003-02-28T19:06:41+00:00 | *** empty log message ***
+78412dc3 | author 2003-02-28T19:00:46+00:00 | commit 2003-02-28T19:00:46+00:00 | *** empty log message ***
+59815168 | author 2003-02-28T19:00:06+00:00 | commit 2003-02-28T19:00:06+00:00 | *** empty log message ***
+9881aada | author 2003-02-28T18:59:06+00:00 | commit 2003-02-28T18:59:06+00:00 | *** empty log message ***
+f00fdd84 | author 2003-02-28T18:24:49+00:00 | commit 2003-02-28T18:24:49+00:00 | *** empty log message ***
+ca464cc7 | author 2003-02-28T18:23:12+00:00 | commit 2003-02-28T18:23:12+00:00 | *** empty log message ***
+e371ca2b | author 2003-02-28T18:17:45+00:00 | commit 2003-02-28T18:17:45+00:00 | added newline
+c4cbe68d | author 2003-02-28T18:13:00+00:00 | commit 2003-02-28T18:13:00+00:00 | *** empty log message ***
+4f7e3bdd | author 2003-02-28T18:13:00+00:00 | commit 2003-02-28T18:13:00+00:00 | New repository initialized by cvs2svn.

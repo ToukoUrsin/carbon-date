@@ -1,0 +1,23 @@
+5220142 | author 2023-02-07T13:31:59-08:00 | commit 2023-02-07T13:31:59-08:00 | Merge pull request #9 from Andrei-Aksionov/feature/shape_description_fix
+4c8e902 | author 2023-02-07T15:04:20+03:00 | commit 2023-02-07T15:04:20+03:00 | Clarify shape descriptions inside forward method
+d38c865 | author 2023-02-06T23:22:09+00:00 | commit 2023-02-06T23:22:09+00:00 | adding this even though the first gpt video didn't cover it, because init is very important to good performance. will cover it in followup video in more detail
+5301c27 | author 2023-01-31T17:28:08+00:00 | commit 2023-01-31T17:28:08+00:00 | soften the wording a bit to not scare people too much
+dfc4ece | author 2023-01-31T17:24:06+00:00 | commit 2023-01-31T17:24:06+00:00 | attach a note about init
+ddf200a | author 2023-01-31T17:16:00+00:00 | commit 2023-01-31T17:16:00+00:00 | Merge branch 'master' of https://github.com/karpathy/ng-video-lecture
+d5ae96f | author 2023-01-31T17:15:26+00:00 | commit 2023-01-31T17:15:26+00:00 | rename the class it's a remnant of the past
+17115f7 | author 2023-01-27T14:58:32-08:00 | commit 2023-01-27T14:58:32-08:00 | Merge pull request #6 from vineetm/master
+988848a | author 2023-01-25T14:53:41+05:30 | commit 2023-01-25T14:53:41+05:30 | scale by head size
+381c613 | author 2023-01-17T02:23:54+00:00 | commit 2023-01-17T02:23:54+00:00 | small readme file
+3fdc1ea | author 2023-01-17T02:21:34+00:00 | commit 2023-01-17T02:21:34+00:00 | rename v2 to gpt hah
+d3df5cf | author 2023-01-17T02:21:03+00:00 | commit 2023-01-17T02:21:03+00:00 | might as well add these too
+e93a8c5 | author 2023-01-16T23:12:25+00:00 | commit 2023-01-16T23:12:25+00:00 | parameter count
+482b15d | author 2023-01-16T23:11:23+00:00 | commit 2023-01-16T23:11:23+00:00 | add dropout, slight refactoring of variables
+0016836 | author 2023-01-16T21:22:45+00:00 | commit 2023-01-16T21:22:45+00:00 | and add layernorms, down to 2.06
+5c3a2d2 | author 2023-01-16T20:47:12+00:00 | commit 2023-01-16T20:47:12+00:00 | introduce the residual block
+97dd3f9 | author 2023-01-16T20:07:32+00:00 | commit 2023-01-16T20:07:32+00:00 | add a computation block, down to 2.24
+a6e0bee | author 2023-01-16T19:50:53+00:00 | commit 2023-01-16T19:50:53+00:00 | multi-headed attention, down to 2.28 now
+10024b1 | author 2023-01-16T19:39:46+00:00 | commit 2023-01-16T19:39:46+00:00 | add a single self-attention head, reach 2.5 val loss
+28e5fd7 | author 2023-01-16T00:49:26+00:00 | commit 2023-01-16T00:49:26+00:00 | add positional embeddings too
+8050fde | author 2023-01-16T00:27:24+00:00 | commit 2023-01-16T00:27:24+00:00 | indirectionv2
+28ef287 | author 2023-01-15T22:01:08+00:00 | commit 2023-01-15T22:01:08+00:00 | v2 starter
+83f7d22 | author 2023-01-15T22:00:58+00:00 | commit 2023-01-15T22:00:58+00:00 | bigram model

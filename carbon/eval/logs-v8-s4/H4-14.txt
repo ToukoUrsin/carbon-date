@@ -1,0 +1,66 @@
+4c86eb8 | author 2026-12-17T20:34:00+01:00 | commit 2026-12-17T20:34:00+01:00 | ci: attach npm tarball and checksum to GitHub Releases
+deabdda | author 2026-12-17T20:29:36+01:00 | commit 2026-12-17T20:29:36+01:00 | market: record the 0.4.7 publish time
+15af357 | author 2026-12-17T20:27:21+01:00 | commit 2026-12-17T20:27:21+01:00 | ci: install dev dependencies before release tests
+11a990e | author 2026-12-17T20:26:33+01:00 | commit 2026-12-17T20:26:33+01:00 | 0.4.7: fix Moodboard HTTP auth on Harness 0.3.x
+c16cd84 | author 2026-12-17T20:25:57+01:00 | commit 2026-12-17T20:25:57+01:00 | Merge pull request #3 from Stijnus/fix/issue-2-moodboard-auth
+b1fdd19 | author 2026-12-17T20:19:30+01:00 | commit 2026-12-17T20:19:30+01:00 | fix: use WebServer-admitted Peer for moodboard HTTP auth (#2)
+493525f | author 2026-12-13T19:07:20+01:00 | commit 2026-12-13T19:07:20+01:00 | docs: link the rest of the suite from the README
+21e5682 | author 2026-12-13T19:05:10+01:00 | commit 2026-12-13T19:05:10+01:00 | 0.4.6: install on Harness 0.3.x (engines.dsh upper bound)
+d448e84 | author 2026-12-13T11:05:55+01:00 | commit 2026-12-13T11:05:55+01:00 | docs: align the Chinese README compatibility range with 0.4.0
+0f9862c | author 2026-12-12T17:22:46+01:00 | commit 2026-12-12T17:22:46+01:00 | docs: align the compatibility range with 0.4.0
+579d16d | author 2026-12-12T14:59:49+01:00 | commit 2026-12-12T14:59:49+01:00 | chore(compat): allow DSH 0.3.0-rc.1
+1c9a6d0 | author 2026-12-12T14:59:21+01:00 | commit 2026-12-12T14:59:21+01:00 | docs: rewrite README with an animated demo
+eb5a4d3 | author 2026-12-12T14:11:24+01:00 | commit 2026-12-12T14:11:24+01:00 | chore: declare the package author
+5a2632d | author 2026-12-06T11:25:01+01:00 | commit 2026-12-06T11:25:01+01:00 | market: record the 0.4.5 publish time
+0d64c83 | author 2026-12-06T11:22:46+01:00 | commit 2026-12-06T11:22:46+01:00 | 0.4.5: follow the harness theme tokens
+21fcf04 | author 2026-12-05T11:25:55+00:00 | commit 2026-12-05T11:25:55+00:00 | ci: create the GitHub Release for each version tag
+ed373ce | author 2026-11-22T21:21:13+01:00 | commit 2026-11-22T21:21:13+01:00 | market: list moodboard 0.4.4
+ce578ea | author 2026-11-22T21:19:11+01:00 | commit 2026-11-22T21:19:11+01:00 | 0.4.4: load images by direct URL with a blob fallback
+8698c52 | author 2026-11-22T16:52:02+01:00 | commit 2026-11-22T16:52:02+01:00 | market: list moodboard 0.4.3
+1c99306 | author 2026-11-22T16:49:48+01:00 | commit 2026-11-22T16:49:48+01:00 | 0.4.3: faster imports, lighter panel, Node 24 CI actions
+23f875c | author 2026-11-22T16:41:45+01:00 | commit 2026-11-22T16:41:45+01:00 | Harden intake and speed up imports and the panel
+2b9e103 | author 2026-10-31T13:20:47+01:00 | commit 2026-10-31T13:20:47+01:00 | market: list moodboard 0.4.2
+849e4ef | author 2026-10-31T13:16:49+01:00 | commit 2026-10-31T13:16:49+01:00 | 0.4.2: make npm render the English README
+4b417f4 | author 2026-10-31T13:14:01+01:00 | commit 2026-10-31T13:14:01+01:00 | market: list moodboard 0.4.1
+a6919af | author 2026-10-31T13:11:41+01:00 | commit 2026-10-31T13:11:41+01:00 | 0.4.1: publish refreshed README and screenshots
+4bb4111 | author 2026-10-31T13:03:31+01:00 | commit 2026-10-31T13:03:31+01:00 | docs: capture README screenshots from the live 0.4 UI
+1fdaa80 | author 2026-10-31T12:56:32+01:00 | commit 2026-10-31T12:56:32+01:00 | docs: refresh README for the 0.4 warm-sand UI
+5b46d19 | author 2026-10-31T12:43:24+01:00 | commit 2026-10-31T12:43:24+01:00 | market: list moodboard 0.4.0
+a9a5b81 | author 2026-10-31T12:41:36+01:00 | commit 2026-10-31T12:41:36+01:00 | 0.4.0: warm-sand redesign of the intake dialog and reference inspector
+e454395 | author 2026-10-31T12:35:42+01:00 | commit 2026-10-31T12:35:42+01:00 | test: add the real-render UI harness and verification report
+c99c621 | author 2026-10-31T12:31:52+01:00 | commit 2026-10-31T12:31:52+01:00 | ui: redesign the Add references dialog and reference inspector
+3e7d688 | author 2026-10-31T11:45:46+01:00 | commit 2026-10-31T11:45:46+01:00 | market: list moodboard 0.3.1
+a6ac3f5 | author 2026-10-31T11:43:35+01:00 | commit 2026-10-31T11:43:35+01:00 | 0.3.1: align release provenance and market metadata
+08531f4 | author 2026-10-31T11:36:31+01:00 | commit 2026-10-31T11:36:31+01:00 | market: publish 0.3.0 focused market index
+20f3b99 | author 2026-10-31T11:20:29+01:00 | commit 2026-10-31T11:20:29+01:00 | docs: document Are.na image-block quota and discovery source validation
+540bb9b | author 2026-10-31T11:15:54+01:00 | commit 2026-10-31T11:15:54+01:00 | fix: respect Are.na image-block quota and reject non-discover sources
+59a94a4 | author 2026-10-31T11:15:13+01:00 | commit 2026-10-31T11:15:13+01:00 | 0.3.0: inspiration intake from links, Mobbin and Are.na
+cb3c387 | author 2026-10-28T10:30:31+01:00 | commit 2026-10-28T10:30:55+01:00 | 0.2.11: quiet star-suite link replaces the timed popup
+ac4b937 | author 2026-10-28T10:10:03+01:00 | commit 2026-10-28T10:10:03+01:00 | 0.2.10: one-time in-app star prompt for the plugin suite
+0ba58cc | author 2026-10-27T13:17:47+01:00 | commit 2026-10-27T13:17:47+01:00 | 0.2.9: live-refresh the panel after agent board writes
+bddca33 | author 2026-10-26T12:45:49+01:00 | commit 2026-10-26T12:45:49+01:00 | docs: improve project introduction and demo guidance (#1)
+4f29bed | author 2026-10-25T23:41:10+01:00 | commit 2026-10-25T23:41:10+01:00 | docs: add the launch post (EN + ZH) so the announcement is reusable
+ec1f592 | author 2026-10-25T23:40:54+01:00 | commit 2026-10-25T23:40:54+01:00 | docs: ship the refreshed panel capture as a lighter JPEG
+0faf451 | author 2026-10-25T23:40:47+01:00 | commit 2026-10-25T23:40:47+01:00 | docs: refresh the panel screenshot from a live 0.2.8 session
+6c078a8 | author 2026-10-25T23:36:50+01:00 | commit 2026-10-25T23:36:50+01:00 | docs: add a Chinese README, quick start, suite links and a star ask
+d504b9a | author 2026-10-25T23:25:47+01:00 | commit 2026-10-25T23:25:47+01:00 | 0.2.8: declare a catalog category for plugin markets
+19fc38f | author 2026-10-25T23:16:44+01:00 | commit 2026-10-25T23:16:44+01:00 | docs: the scoped moodboard name was unpublished, so tell users to install dsh-moodboard
+0be1b8d | author 2026-10-25T23:02:36+01:00 | commit 2026-10-25T23:02:36+01:00 | 0.2.7: publish as dsh-moodboard
+3b32c13 | author 2026-10-25T22:52:22+01:00 | commit 2026-10-25T22:52:22+01:00 | 0.2.6: release image revision identity and editor baseline fixes
+948e903 | author 2026-10-25T22:52:22+01:00 | commit 2026-10-25T22:52:22+01:00 | fix: scope image URLs to attachment revisions and release stale gallery cache
+0fd8528 | author 2026-10-25T15:50:08+01:00 | commit 2026-10-25T15:50:08+01:00 | fix: retain moodboard data when initial loading fails
+bdf5ef7 | author 2026-10-25T15:32:08+01:00 | commit 2026-10-25T15:32:08+01:00 | docs: document harness-token styling and refresh panel screenshot
+f483a2d | author 2026-10-25T15:31:04+01:00 | commit 2026-10-25T15:31:04+01:00 | 0.2.4: remove palette strip (display-only dead weight)
+ed5f560 | author 2026-10-25T15:24:00+01:00 | commit 2026-10-25T15:24:00+01:00 | ui: modernize moodboard panel with warm walnut design language
+b38eb2f | author 2026-10-25T15:11:08+01:00 | commit 2026-10-25T15:11:08+01:00 | 0.2.3: accessibility pass, docs, release 0.2.3
+35ff620 | author 2026-10-25T15:06:24+01:00 | commit 2026-10-25T15:06:24+01:00 | 0.2.3: drag edge cases and touch move fallback
+b090a23 | author 2026-10-25T14:58:20+01:00 | commit 2026-10-25T14:58:20+01:00 | 0.2.3: keyboard reorder, slash search focus, shortcuts dialog
+ee30ebe | author 2026-10-25T14:53:56+01:00 | commit 2026-10-25T14:53:56+01:00 | 0.2.3: lazy thumbnails and progressive gallery rendering
+e4ebb8f | author 2026-10-25T14:47:47+01:00 | commit 2026-10-25T14:47:47+01:00 | 0.2.3: select all and invert selection (client)
+f9caf21 | author 2026-10-25T13:47:31+01:00 | commit 2026-10-25T13:47:31+01:00 | 0.2.2: tag autocomplete/merge, metadata copy, palette strip
+93f4468 | author 2026-10-25T13:27:44+01:00 | commit 2026-10-25T13:27:44+01:00 | 0.2.1: gallery search and reference lightbox
+ac61468 | author 2026-10-25T12:55:17+01:00 | commit 2026-10-25T12:55:17+01:00 | 0.2.0: clipboard paste, drag reorder, multi-select bulk actions
+27c5210 | author 2026-10-25T12:29:33+01:00 | commit 2026-10-25T12:29:33+01:00 | 0.1.2: README provenance badges and trusted publishing note (metadata-only)
+889edf3 | author 2026-10-25T12:28:10+01:00 | commit 2026-10-25T12:28:10+01:00 | docs: add npm/provenance badges and trusted publishing note
+66c1d31 | author 2026-10-25T12:25:27+01:00 | commit 2026-10-25T12:25:27+01:00 | 0.1.1: publish through npm trusted publishing
+6727c54 | author 2026-10-25T11:45:28+01:00 | commit 2026-10-25T11:45:28+01:00 | 0.1.0: standalone moodboard plugin for DeepSeek Harness

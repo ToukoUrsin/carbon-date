@@ -1,0 +1,89 @@
+c6f4dee | author 2023-06-30T20:00:00+08:00 | commit 2023-06-30T20:00:00+08:00 | 4.0.1
+52322b9 | author 2023-06-30T19:09:17+08:00 | commit 2023-06-30T19:09:17+08:00 | Tweaks
+2a29d04 | author 2023-06-30T18:09:56+08:00 | commit 2023-06-30T18:09:56+08:00 | Fix upper-case umlauts and ligatures splitting words
+99e5e69 | author 2023-06-28T11:51:36+08:00 | commit 2023-06-28T11:51:36+08:00 | 4.0.0
+d1384a4 | author 2023-06-28T11:17:40+08:00 | commit 2023-06-28T11:17:40+08:00 | Fix discarded emoji leaving invisible combining marks
+65906f8 | author 2023-06-28T11:14:56+08:00 | commit 2023-06-28T11:14:56+08:00 | Fix options set to `undefined` overriding the defaults
+93c54b1 | author 2023-06-28T11:13:55+08:00 | commit 2023-06-28T11:13:55+08:00 | Fix backslash being removed when it is the `separator` or a preserved character
+9acae7b | author 2023-06-28T11:12:54+08:00 | commit 2023-06-28T11:12:54+08:00 | Fix `preserveCharacters` throwing for some characters when `transliterate` is `false`
+260816a | author 2023-06-28T11:11:53+08:00 | commit 2023-06-28T11:11:53+08:00 | Fix `locale` option dropping letters for Turkish and Azerbaijani
+0f6020c | author 2023-06-28T11:09:06+08:00 | commit 2023-06-28T11:09:06+08:00 | Preserve combining marks when `transliterate` is `false`
+f82ebd3 | author 2023-06-14T11:43:43+08:00 | commit 2023-06-14T11:43:43+08:00 | Require Node.js 22
+f9ef34e | author 2023-06-10T12:58:59+08:00 | commit 2023-06-10T12:58:59+08:00 | Meta tweaks
+8a5428b | author 2023-06-06T20:55:34+08:00 | commit 2023-06-06T20:55:34+08:00 | 3.0.2
+7853dba | author 2023-06-06T20:54:16+08:00 | commit 2023-06-06T20:54:16+08:00 | Fix `slugifyWithCounter()` returning the same slug twice (#82)
+0a26a23 | author 2023-06-03T15:32:40+08:00 | commit 2023-06-03T15:32:40+08:00 | 3.0.1
+475d991 | author 2023-06-03T15:31:39+08:00 | commit 2023-06-03T15:31:39+08:00 | Tweaks
+809c589 | author 2023-06-02T15:42:36+08:00 | commit 2023-06-02T15:42:36+08:00 | Fix contractions and possessives followed by punctuation
+071e88b | author 2023-06-02T04:54:08+08:00 | commit 2023-06-02T04:54:08+08:00 | Fix decamelization of acronyms followed by a word whose second letter is `s`
+6ced495 | author 2023-01-13T06:30:51+08:00 | commit 2023-01-13T06:30:51+08:00 | 3.0.0
+5da6350 | author 2023-01-13T05:46:38+08:00 | commit 2023-01-13T05:46:38+08:00 | Add `transliterate` option
+e55bc36 | author 2023-01-13T05:38:38+08:00 | commit 2023-01-13T05:38:38+08:00 | Add `locale` option
+09ecd8d | author 2023-01-13T05:26:18+08:00 | commit 2023-01-13T05:26:18+08:00 | Require Node.js 20
+3d135b2 | author 2022-02-09T12:46:59+08:00 | commit 2022-02-09T12:46:59+08:00 | 2.2.1
+191c1e3 | author 2022-02-09T12:45:25+08:00 | commit 2022-02-09T12:45:25+08:00 | Improve compatibility with partial strings (#73)
+2926102 | author 2021-12-28T20:39:19+08:00 | commit 2021-12-28T20:39:19+08:00 | 2.2.0
+9a5236c | author 2021-12-28T20:38:18+08:00 | commit 2021-12-28T20:38:18+08:00 | Add `preserveCharacters` option (#70)
+831eb9e | author 2021-12-28T02:14:20+08:00 | commit 2021-12-28T02:14:20+08:00 | Remove contractions and possessives (#71)
+13222ba | author 2021-11-12T06:28:30+08:00 | commit 2021-11-12T06:28:30+08:00 | 2.1.1
+9bdbee4 | author 2021-11-12T06:27:29+08:00 | commit 2021-11-12T06:27:29+08:00 | Meta tweaks
+93c3750 | author 2021-11-12T06:24:06+08:00 | commit 2021-11-12T06:24:06+08:00 | Fix handling of plural acronyms (#69)
+bea4456 | author 2021-10-07T16:48:50+08:00 | commit 2021-10-07T16:48:50+08:00 | Meta tweaks
+e3b6bc3 | author 2021-04-23T04:00:24+08:00 | commit 2021-04-23T04:00:24+08:00 | 2.1.0
+219e30f | author 2021-04-23T03:59:23+08:00 | commit 2021-04-23T03:59:23+08:00 | Add `preserveTrailingDash` option (#57)
+2e190c5 | author 2021-04-18T01:51:12+08:00 | commit 2021-04-18T01:51:12+08:00 | Fix typo in docs (#58)
+f350b65 | author 2021-04-13T04:01:12+08:00 | commit 2021-04-13T04:01:12+08:00 | 2.0.0
+1d4505c | author 2021-04-13T03:57:03+08:00 | commit 2021-04-13T03:57:03+08:00 | Require Node.js 12 and move to ESM
+f61aecb | author 2021-03-01T16:36:16+08:00 | commit 2021-03-01T16:36:16+08:00 | Move to GitHub Actions (#56)
+8cbd29e | author 2020-12-25T04:30:30+08:00 | commit 2020-12-25T04:30:30+08:00 | 1.1.0
+e9d388e | author 2020-12-25T04:24:26+08:00 | commit 2020-12-25T04:24:26+08:00 | Add support for empty `separator` (#53)
+b1c4652 | author 2020-12-24T21:10:48+08:00 | commit 2020-12-24T21:10:48+08:00 | Meta tweaks
+07648b7 | author 2020-11-26T08:49:15+08:00 | commit 2020-11-26T08:49:15+08:00 | 1.0.0
+0c9333f | author 2020-11-26T08:48:14+08:00 | commit 2020-11-26T08:48:14+08:00 | Meta tweaks
+e3866e6 | author 2020-11-26T08:45:44+08:00 | commit 2020-11-26T08:45:44+08:00 | Revert fix to incorrect dashes (#35) (#45)
+c999878 | author 2020-11-26T08:44:43+08:00 | commit 2020-11-26T08:44:43+08:00 | Add counter for multiple occurences (#46)
+0260fa0 | author 2020-10-25T15:14:17+08:00 | commit 2020-10-25T15:14:17+08:00 | 0.11.0
+4e8d8d6 | author 2020-10-25T14:16:53+08:00 | commit 2020-10-25T14:16:53+08:00 | Use `@sindresorhus/transliterate`
+a4cbf93 | author 2020-10-23T09:11:12+08:00 | commit 2020-10-23T09:11:12+08:00 | 0.10.1
+d74347b | author 2020-10-23T09:10:08+08:00 | commit 2020-10-23T09:10:08+08:00 | Add leading underscore option (#43)
+7cf92a5 | author 2020-10-14T22:11:43+08:00 | commit 2020-10-14T22:11:43+08:00 | 0.10.0
+dd30957 | author 2020-10-14T22:10:42+08:00 | commit 2020-10-14T22:10:42+08:00 | Require Node.js 10
+17eaa8a | author 2020-10-14T21:52:38+08:00 | commit 2020-10-14T21:52:38+08:00 | Separate capitalized words (#36)
+c121ee2 | author 2020-10-14T21:50:25+08:00 | commit 2020-10-14T21:50:25+08:00 | Add Armenian characters (#29)
+9aed98a | author 2020-07-11T23:18:22+08:00 | commit 2020-07-11T23:18:22+08:00 | Create funding.yml
+2a64c54 | author 2020-07-09T04:56:30+08:00 | commit 2020-07-09T04:56:30+08:00 | Only use a CommonJS export for the TypeScript definition
+fadd8e3 | author 2020-06-20T21:05:36+08:00 | commit 2020-06-20T21:05:36+08:00 | 0.9.1
+ad0a636 | author 2020-06-20T21:04:24+08:00 | commit 2020-06-20T21:04:24+08:00 | Refactor TypeScript definition to CommonJS compatible export (#27)
+d74148c | author 2020-06-09T18:01:02+08:00 | commit 2020-06-09T18:01:02+08:00 | 0.9.0
+bfb87cd | author 2020-06-09T18:00:01+08:00 | commit 2020-06-09T18:00:01+08:00 | Require Node.js 8, add TypeScript definition (#23)
+b0e94ca | author 2020-05-19T13:05:49+08:00 | commit 2020-05-19T13:05:49+08:00 | 0.8.0
+7b6b0f0 | author 2020-05-19T13:04:33+08:00 | commit 2020-05-19T13:04:33+08:00 | Add languages Persian, Pashto and Urdu (#22)
+0c52557 | author 2020-05-15T04:46:11+08:00 | commit 2020-05-15T04:46:11+08:00 | 0.7.0
+f23bf51 | author 2020-05-15T04:45:10+08:00 | commit 2020-05-15T04:45:10+08:00 | Add support for Turkish (#20)
+d4f9551 | author 2020-04-19T17:58:34+08:00 | commit 2020-04-19T17:58:34+08:00 | 0.6.0
+bf5c002 | author 2020-04-19T17:57:33+08:00 | commit 2020-04-19T17:57:33+08:00 | Readme tweaks
+d1dae5e | author 2020-04-19T17:56:31+08:00 | commit 2020-04-19T17:56:31+08:00 | Add `decamelize` option
+773866e | author 2020-04-19T17:52:36+08:00 | commit 2020-04-19T17:52:36+08:00 | Add support for Romanian
+16055b2 | author 2020-04-19T17:50:01+08:00 | commit 2020-04-19T17:50:01+08:00 | Add support for Russian
+336e958 | author 2020-04-19T17:46:10+08:00 | commit 2020-04-19T17:46:10+08:00 | Add support for Arabic
+1ea23d9 | author 2020-04-19T17:42:46+08:00 | commit 2020-04-19T17:42:46+08:00 | Add support for Vietnamese
+ad398bf | author 2020-04-19T17:39:00+08:00 | commit 2020-04-19T17:39:00+08:00 | Transliterate German umlauts (#18)
+56260cb | author 2020-04-19T13:31:53+08:00 | commit 2020-04-19T13:31:53+08:00 | Unicode normalize the string
+4a24a99 | author 2020-04-19T13:04:09+08:00 | commit 2020-04-19T13:04:09+08:00 | 0.5.0
+ba44264 | author 2020-04-19T13:03:08+08:00 | commit 2020-04-19T13:03:08+08:00 | Do custom replacements as the first transformation
+334112e | author 2020-04-19T12:50:39+08:00 | commit 2020-04-19T12:50:39+08:00 | Meta tweaks
+931d84a | author 2020-04-19T12:49:23+08:00 | commit 2020-04-19T12:49:23+08:00 | Add `lowercase` option (#11)
+1325846 | author 2020-04-12T16:48:31+08:00 | commit 2020-04-12T16:48:31+08:00 | 0.4.0
+da5cfc0 | author 2020-04-12T16:47:30+08:00 | commit 2020-04-12T16:47:30+08:00 | Fix `customReplacements` option on empty string replacements (#16)
+34c1615 | author 2020-02-06T04:43:44+08:00 | commit 2020-02-06T04:43:44+08:00 | 0.3.0
+3bd9c39 | author 2020-02-06T04:42:43+08:00 | commit 2020-02-06T04:42:43+08:00 | Minor tweaks
+d12eb0e | author 2020-02-06T04:40:40+08:00 | commit 2020-02-06T04:40:40+08:00 | Add `customReplacements` option (#4)
+e65a90d | author 2020-02-06T02:40:19+08:00 | commit 2020-02-06T02:40:19+08:00 | Add link to the CLI for this module
+ba9751a | author 2020-02-03T19:09:16+08:00 | commit 2020-02-03T19:09:16+08:00 | 0.2.0
+68bfcc8 | author 2020-02-03T19:08:15+08:00 | commit 2020-02-03T19:08:15+08:00 | Improve code readability
+1fd3d39 | author 2020-02-03T19:02:24+08:00 | commit 2020-02-03T19:02:24+08:00 | Add `separator` option (#2)
+1ca015e | author 2020-02-01T20:40:32+08:00 | commit 2020-02-01T20:40:32+08:00 | Use separator constant everywhere (#1)
+0329d62 | author 2020-02-01T20:21:39+08:00 | commit 2020-02-01T20:21:39+08:00 | 0.1.1
+62f460e | author 2020-02-01T20:20:38+08:00 | commit 2020-02-01T20:20:38+08:00 | Forgot the `g` flag in some of the regexes
+15aac44 | author 2020-02-01T20:03:19+08:00 | commit 2020-02-01T20:03:19+08:00 | 0.1.0
+2ab50bc | author 2020-02-01T20:00:00+08:00 | commit 2020-02-01T20:00:00+08:00 | Init
