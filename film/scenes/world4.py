@@ -255,6 +255,21 @@ elif SHOT == 'f1':   # the held-out test: one tile per repository
     for t in (t1, t2): key(t, 1, hide=True); key(t, 110, hide=False)
     N = 168; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
     ck(1, (-4, -30, 12), (-2, 3, 2)); ck(N, (0, -27, 11), (0, 3, 2.5))
+elif SHOT == 'f2':   # careful fakes: what a reader of the log sees vs what the clocks see
+    s4 = NUM['set4']; n = s4['carbon_date']['faked']; ours = s4['carbon_date']['caught']; llm = s4['model_reading_log']['caught']
+    fld = lambda x0, y0: [(x0 + (i % 10) * 1.15, y0 + (i // 10) * 1.15) for i in range(n)]
+    A = [tile((x, y, 0.22), G[1]) for x, y in fld(-14, 0)]
+    B = [tile((x, y, 0.22), G[1]) for x, y in fld(3, 0)]
+    for i, o in enumerate(A):
+        if i < llm: x, y, z = o.location; f0 = 40 + i * 6; key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
+    for i in range(ours):
+        o = B[i]; x, y, z = o.location; f0 = 70 + int(i * 1.6); key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
+    text('%d portfolios made %s years older' % (n, '3 to 5'), (-14, -2.6, 0.01), 0.8, font=MONO)
+    t1 = text('AI reading the log: %d of %d' % (llm, n), (-14, 6, 3.2), 1.25, (math.radians(90), 0, 0))
+    t2 = text('Carbon Date: %d of %d' % (ours, n), (3, 6, 3.2), 1.25, (math.radians(90), 0, 0), m=M_TYPE_R)
+    key(t1, 1, hide=True); key(t1, 30, hide=False); key(t2, 1, hide=True); key(t2, 66, hide=False)
+    N = 192; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
+    ck(1, (-4, -30, 13), (-2, 3, 2)); ck(N, (-1, -27, 12), (0, 3, 2.5))
 elif SHOT == 'g1':   # an honest history: tiles breathe but stay
     hc = HON['commits'][-500:]; g = Graph(hc); g.lattice(); T = tiles_for(g, hc)
     for o, c, p, h, col in T:
@@ -275,7 +290,8 @@ elif SHOT == 'h1':   # the name built from tiles, the last one red
         o = tile((cx, cy, 0.22), RED if i == len(cells) - 1 else G[1 + (i % 2)]); f = 1 + int(i * 0.9); key(o, f, (cx, cy, 10)); key(o, f + 12, (cx, cy, 0.22))
     url = text('hk-hackthehalls.fly.dev', (W_ / 2, -3.2, 0.01), 1.1, font=MONO, align='CENTER'); key(url, 1, hide=True); key(url, 120, hide=False)
     N = 168; cam.data.lens = 45; cam.data.dof.aperture_fstop = 11
-    ck(1, (W_ / 2 - 10, -40, 22), (W_ / 2, 1, 0)); ck(N, (W_ / 2, -34, 26), (W_ / 2, 1, 0))
+    cam.data.lens = 35
+    ck(1, (W_ / 2 - 8, -62, 30), (W_ / 2, 1, 0)); ck(N, (W_ / 2, -56, 34), (W_ / 2, 1, 0))
 sc.frame_start, sc.frame_end = 1, N
 os.makedirs(OUT, exist_ok=True)
 if STILL:

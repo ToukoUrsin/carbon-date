@@ -91,31 +91,14 @@
    "dur": 7
   },
   {
-   "src": "capture/out/portfolio.mp4",
-   "from": 7.0,
-   "dur": 4,
-   "crop": [
-    360,
-    150,
-    1200,
-    675
-   ]
-  },
-  {
-   "src": "capture/out/npm.mp4",
-   "from": 1.0,
-   "dur": 4,
-   "crop": [
-    200,
-    90,
-    1400,
-    787
-   ]
+   "src": "scenes/v2/f2.mp4",
+   "from": 0,
+   "dur": 8
   },
   {
    "src": "scenes/v2/g1.mp4",
    "from": 0,
-   "dur": 5.01
+   "dur": 5
   },
   {
    "src": "capture/out/candidate.mp4",
@@ -131,7 +114,7 @@
   {
    "src": "scenes/v2/h1.mp4",
    "from": 0,
-   "dur": 6.99
+   "dur": 7
   }
  ],
  "vo": [
@@ -165,23 +148,19 @@
   },
   {
    "file": "audio/vo-v8.wav",
-   "at": 70.4
-  },
-  {
-   "file": "audio/vo-v8b.wav",
-   "at": 81.0
+   "at": 69.4
   },
   {
    "file": "audio/vo-v9a.wav",
-   "at": 85.6
+   "at": 84.6
   },
   {
    "file": "audio/vo-v9b.wav",
-   "at": 90.4
+   "at": 89.4
   },
   {
    "file": "audio/vo-v10.wav",
-   "at": 96.4
+   "at": 95.4
   }
  ],
  "overlays": [
@@ -247,30 +226,20 @@
   {
    "kind": "caption",
    "lines": [
-    "Carbon Date checks every commit",
-    "against things nobody can",
-    "backdate:"
+    "Carbon Date dates every commit",
+    "with things nobody can backdate:"
    ],
-   "from": 23.75,
-   "to": 28.06
+   "from": 23.72,
+   "to": 27.75
   },
   {
    "kind": "caption",
    "lines": [
     "the day each package inside it was",
-    "published,"
+    "published."
    ],
-   "from": 28.06,
-   "to": 31.15
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "and the moment it was really",
-    "recorded."
-   ],
-   "from": 31.15,
-   "to": 33.83
+   "from": 27.75,
+   "to": 31.17
   },
   {
    "kind": "caption",
@@ -300,35 +269,28 @@
   {
    "kind": "caption",
    "lines": [
-    "And a real account, named in a",
-    "threat report on North"
+    "A real account, named in a threat",
+    "report on North Korean"
    ],
-   "from": 52.75,
-   "to": 56.04
+   "from": 52.77,
+   "to": 56.44
   },
   {
    "kind": "caption",
    "lines": [
-    "Korean IT workers:"
+    "IT workers: 976 commits dated 2017",
+    "to 2023,"
    ],
-   "from": 56.04,
-   "to": 58.12
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "976 commits dated 2017 to 2023,"
-   ],
-   "from": 58.12,
-   "to": 62.89
+   "from": 56.44,
+   "to": 62.84
   },
   {
    "kind": "caption",
    "lines": [
     "all recorded in 15 minutes."
    ],
-   "from": 62.89,
-   "to": 65.62
+   "from": 62.84,
+   "to": 65.58
   },
   {
    "kind": "caption",
@@ -336,42 +298,42 @@
     "On 58 real repositories labelled",
     "by someone else,"
    ],
-   "from": 70.75,
-   "to": 74.64
+   "from": 69.75,
+   "to": 73.49
   },
   {
    "kind": "caption",
    "lines": [
-    "it caught 13 of 15 fakes,"
-   ],
-   "from": 74.64,
-   "to": 77.2
-  },
-  {
-   "kind": "caption",
-   "lines": [
-    "and flagged none of 43 honest",
+    "it flagged none of 43 honest",
     "developers."
    ],
-   "from": 77.2,
-   "to": 80.88
+   "from": 73.49,
+   "to": 76.95
   },
   {
    "kind": "caption",
    "lines": [
-    "Every finding links to the public",
-    "record that proves it."
+    "On 30 careful fakes, an AI reading",
+    "the log caught 4."
    ],
-   "from": 81.35,
-   "to": 85.12
+   "from": 76.95,
+   "to": 81.54
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Carbon Date caught 30."
+   ],
+   "from": 81.54,
+   "to": 83.7
   },
   {
    "kind": "caption",
    "lines": [
     "An honest history does not move."
    ],
-   "from": 85.95,
-   "to": 88.57
+   "from": 84.95,
+   "to": 87.57
   },
   {
    "kind": "caption",
@@ -379,16 +341,16 @@
     "And the candidate sees exactly",
     "what you see."
    ],
-   "from": 90.73,
-   "to": 93.7
+   "from": 89.73,
+   "to": 92.7
   },
   {
    "kind": "caption",
    "lines": [
     "Carbon Date."
    ],
-   "from": 96.75,
-   "to": 98.15
+   "from": 95.75,
+   "to": 97.15
   },
   {
    "kind": "source",
@@ -409,10 +371,10 @@
   {
    "kind": "source",
    "lines": [
-    "Held-out set: testset3/ in the repository"
+    "Test sets: testset3/ and testset4/ in the repository"
    ],
    "from": 70.4,
-   "to": 76.8
+   "to": 84.0
   }
  ]
 }

@@ -71,7 +71,7 @@ filt.append('%samix=inputs=%d:normalize=0,atrim=0:%.2f[vo]' % (''.join(amix), le
 filt.append('[vo]asplit=2[vo1][vo2]')
 filt.append('[%d:a]atrim=0:%.2f,volume=0.55[mus]' % (ai, E['total']))
 filt.append('[mus][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck]')
-filt.append('[duck][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
+filt.append('[duck][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.79:level=false[aout]')
 cmd = ['ffmpeg', '-y', '-loglevel', 'error'] + inputs + ['-filter_complex', ';'.join(filt), '-map', chain, '-map', '[aout]', '-t', str(E['total']),
        '-c:v', 'libx264', '-crf', '17', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', E['out']]
 subprocess.run(cmd, check=True)

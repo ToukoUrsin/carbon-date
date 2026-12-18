@@ -1,62 +1,50 @@
 [
  {
   "id": "v1",
-  "at": 0.3,
   "text": "July 2024. A security company hires a software engineer. Four video interviews. A clean background check."
  },
  {
   "id": "v2",
-  "at": 8.6,
   "text": "The day his laptop arrives, it starts loading malware. He was a North Korean operative."
  },
  {
   "id": "v3",
-  "at": 16.4,
   "text": "Fake engineers need a past. And git lets anyone write any date on their work."
  },
  {
   "id": "v4",
-  "at": 24.1,
-  "text": "Carbon Date checks every commit against things nobody can backdate: the day each package inside it was published, and the moment it was really recorded."
+  "text": "Carbon Date dates every commit with things nobody can backdate: the day each package inside it was published."
  },
  {
   "id": "v5",
-  "at": 32.6,
   "text": "This portfolio says 2019. Its packages say December 2026."
  },
  {
   "id": "v6",
-  "at": 47.5,
   "text": "48 commits, recorded before their contents existed."
  },
  {
   "id": "v7",
-  "at": 56.6,
-  "text": "And a real account, named in a threat report on North Korean IT workers: 976 commits dated 2017 to 2023, all recorded in 15 minutes."
+  "text": "A real account, named in a threat report on North Korean IT workers: 976 commits dated 2017 to 2023, all recorded in 15 minutes."
  },
  {
   "id": "v8",
-  "at": 71.2,
-  "text": "On 58 real repositories labelled by someone else, it caught 13 of 15 fakes, and flagged none of 43 honest developers."
+  "text": "On 58 real repositories labelled by someone else, it flagged none of 43 honest developers. On 30 careful fakes, an AI reading the log caught 4. Carbon Date caught 30."
  },
  {
   "id": "v8b",
-  "at": 80.6,
   "text": "Every finding links to the public record that proves it."
  },
  {
   "id": "v9a",
-  "at": 88.4,
   "text": "An honest history does not move."
  },
  {
   "id": "v9b",
-  "at": 92.9,
   "text": "And the candidate sees exactly what you see."
  },
  {
   "id": "v10",
-  "at": 97.2,
   "text": "Carbon Date."
  }
 ]
