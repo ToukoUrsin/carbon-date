@@ -155,6 +155,10 @@ def regrade(rep):
     """Reports stored before the three-commit rule: apply the current grading (see analyze.RED_MIN)."""
     s = rep.get('summary', {})
     if s.get('level') == 'red' and s.get('impossible', 0) < analyze.RED_MIN: s['level'] = 'amber'
+    if 'pre_1980' not in s:
+        early = [c['a'] for c in rep.get('commits', []) if c.get('a') is not None and c['a'] < 315532800]
+        s['pre_1980'] = {'commits': len(early), 'earliest': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(min(early)))} if early else None
+        if early and s.get('level') in ('green', 'grey'): s['level'] = 'amber'
     return rep
 
 def stored(owner, name):
