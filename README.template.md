@@ -9,12 +9,12 @@ Live: **https://hk-hackthehalls.fly.dev** · Challenge area: **Resume and profil
 Two kinds of evidence, each with its source, never a verdict about a person:
 
 - **Questions: a history written after the work.** Most fake portfolios are generated: hundreds of commits that show dates spread over years but were all recorded in one sitting, timestamps typed by a script (the same second on every day), whole histories shifted by a fixed number of days, messages in the format of public contribution-graph tools. These catch most fakes. Honest people move and rebuild repositories too, so the report shows the pattern and asks the candidate instead of judging.
-- **Proof: a commit recorded before something inside it existed.** A lock file pins exact package versions, and npm (with its file hash checked), PyPI, crates.io and the Go proxy record when each version was first published; config files name tool versions with public release dates; a licence names a copyright year. A commit dated before any of these is impossible, whatever its message says. This is rarer but final, and it catches the careful faker whose git log looks normal.
-- **Never a finding:** commits with nothing to date (most commits); rebased or cherry-picked commits; npm packages whose file hash cannot be checked (a local package can share a public name).
+- **Proof: a commit recorded before something inside it existed.** A lock file pins exact package versions, and npm (with its file hash checked), PyPI, crates.io and the Go proxy record when each version was first published; config files name tool versions with public release dates; a licence names a copyright year. A commit dated before any of these is impossible, whatever its message says. It catches the careful faker whose git log looks normal. One or two such commits can also come from an owner who rewrote their own history later and kept the old dates, so a report turns red only at three or more; fewer is a question. On the real-world held-out set below, the questions did all the catching and the proof none; proof is for the careful fake (test set 4).
+- **Never a finding:** commits with nothing to date (most commits); rebased or cherry-picked commits whose commit date (as opposed to the author date) fits their contents; npm packages whose file hash cannot be checked (a local package can share a public name).
 
 ## Measured error rates
 
-Three labelled test sets were written by separate agents from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: run once, with the method frozen in the commit before.
+Three labelled test sets were written by separate agents from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: first run with the method frozen in the commit before, re-run once after fixing a bug that skipped files (same numbers). [testset4/](testset4/) (careful backdated portfolios) came last. After it, one rule changed: red needs three impossible commits (two honest projects there had one and two). All four sets were regraded with that rule; only those two changed, from red to amber.
 
 {{EVAL_TABLE}}
 
@@ -25,12 +25,12 @@ What failed first: on the first test set the first version wrongly flagged 5 of 
 ## Privacy and consent
 
 - Reads public repositories and public package registries only. No camera, voice, ID, IP address or biometric data.
-- Stores the report (commit hashes, dates, package names) so the same link shows the same result; nothing about the person.
-- The candidate gets the same report through a link ("Ask the candidate") and can explain any commit before anyone decides anything. The tool never says "fake" or "fraud".
+- Stores the report (commit hashes, dates, package names) for 30 days so the same link shows the same result, then deletes it; nothing about the person. The demo examples stay.
+- The candidate gets the same report through a link ("Ask the candidate"), so they can answer the hiring team about any commit before anyone decides anything. The tool never says "fake" or "fraud".
 
 ## For a five-person hiring team
 
-Paste a candidate's GitHub account (it checks their 8 most recently updated repositories of their own) or one repository URL. On any GitHub page you can also put `hk-hackthehalls.fly.dev/` in front of `github.com` in the address bar. No account, no install, no setup.
+Paste a candidate's GitHub account (your browser asks GitHub for their 10 largest repositories of their own, not forks, and checks each) or one repository URL. On any GitHub page you can also put `hk-hackthehalls.fly.dev/` in front of `github.com` in the address bar. No account, no install, no setup.
 
 ### From an applicant tracking system or a script
 
@@ -39,7 +39,7 @@ curl -s -X POST https://hk-hackthehalls.fly.dev/api/check -H 'content-type: appl
 # -> {"id": "..."}; then poll:
 curl -s https://hk-hackthehalls.fly.dev/api/check/<id>    # state, progress, report.summary.level = red | amber | green | grey
 ```
-Every report has a stable link (`/r/owner/name`) to paste into a candidate's ATS notes.
+The API takes one repository per call; for an account, list its repositories with GitHub's API and send each. Every report has a link (`/r/owner/name`) to paste into a candidate's ATS notes.
 
 ## A real case
 
@@ -65,7 +65,8 @@ Every report has a stable link (`/r/owner/name`) to paste into a candidate's ATS
 - Repositories without lock files or tool versions cannot be dated by the proof check.
 - Someone who knows about the check can pin old package versions or remove lock files.
 - A computer with a wrong clock can produce an impossible date honestly.
-- The live demo runs a quick check: the newest 800 commits of the default branch, a sample of each config file's versions, and the package lookups it can finish within about a minute (the report says when it is partial; skipped files can only hide findings). The evaluation ran the full check.
+- The live demo runs a quick check: the newest 1,500 commits of the default branch (older padding in a longer history is not checked), a sample of each config file's versions, and the package lookups it can finish within its time budget; a check takes one to two minutes (the report says when it is partial; skipped files can only hide findings). Repositories over 600 MB are refused. The evaluation ran the full check.
+- Commits dated before 1980 get a question: no version control in use today existed then, so such dates are typed in (archives of old code do this honestly).
 
 ## Disclosure
 

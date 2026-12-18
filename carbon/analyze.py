@@ -24,6 +24,7 @@ except Exception:
 from concurrent.futures import ThreadPoolExecutor
 
 SLACK = 48 * 3600
+RED_MIN = 3
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_PATH = os.environ.get('CARBON_CACHE', os.path.join(HERE, 'data', 'registry_cache.json'))
 UA = {'User-Agent': 'carbon-date/1.0 (+https://github.com/ToukoUrsin)'}
@@ -706,9 +707,15 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         'partial': bool(deadline and time.time() > deadline) or sampled,
     }
     _tl.deadline = None
-    if summary['impossible']:
+    # dates before 1980: no version control in use today existed; such dates are typed in (e.g. 1 Jan 1970)
+    early = [c for c in commits if c['at'] < 315532800]
+    summary['pre_1980'] = {'commits': len(early), 'earliest': iso(min(c['at'] for c in early))} if early else None
+    # Red needs RED_MIN impossible commits. One or two happen honestly when an owner rewrites a history later with
+    # the old dates kept (2 of 30 real projects in test set 4 had 1 and 2); every faked history in our sets had 3+.
+    # Fewer than RED_MIN is a question for the candidate (amber), never proof.
+    if summary['impossible'] >= RED_MIN:
         level = 'red'
-    elif sitting or shift or tool or machine:
+    elif summary['impossible'] or sitting or shift or tool or machine or early:
         level = 'amber'
     elif dat:
         level = 'green'

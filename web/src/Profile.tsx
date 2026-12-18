@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Report, getJSON, go, n } from './lib'
 
 type Row = { repo: string; pushed: string; state: 'waiting' | 'checking' | 'done' | 'error'; report?: Report; error?: string }
-const LABEL: Record<string, string> = { red: 'Recorded before its contents existed', amber: 'Recorded in one go, long after its dates', green: 'Consistent', grey: 'Nothing to date' }
+const LABEL: Record<string, string> = { red: 'Recorded before its contents existed', amber: 'A question for the candidate', green: 'Consistent', grey: 'Nothing to date' }
 
 export default function Profile({ user }: { user: string }) {
   const [rows, setRows] = useState<Row[] | null>(null)

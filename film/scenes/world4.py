@@ -244,7 +244,7 @@ elif SHOT in ('b1', 'b2', 'c1', 'c2', 'd1', 'd2'):
         else:   # the tower lands; the headline sits in the world
             N = 120
             h1 = text(str(len(bad)) + ' commits.', (d[0] - 14, d[1] + 6, H * 0.62), 2.6, (math.radians(90), 0, 0))
-            h2 = text('One day.', (d[0] - 14, d[1] + 6, H * 0.62 - 3.4), 2.6, (math.radians(90), 0, 0), m=M_TYPE_R)
+            h2 = text('Too new.', (d[0] - 14, d[1] + 6, H * 0.62 - 3.4), 2.6, (math.radians(90), 0, 0), m=M_TYPE_R)
             for t in (h1, h2): key(t, 1, hide=True); key(t, 40, hide=False)
             cam.data.lens = 32; cam.data.dof.aperture_fstop = 8
             ck(150, (d[0] - 20, -20, H * 0.3), (d[0] - 4, d[1], H * 0.5)); ck(150 + N, (d[0] - 26, -26, H * 0.5), (d[0] - 6, d[1], H * 0.55))
@@ -307,7 +307,9 @@ elif SHOT == 'f2':   # careful fakes: what a reader of the log sees vs what the 
     t1 = text('AI reading the log: %d of %d' % (llm, n), (-14, 6, 3.2), 1.25, (math.radians(90), 0, 0))
     t2 = text('Carbon Date: %d of %d' % (ours, n), (3, 6, 3.2), 1.25, (math.radians(90), 0, 0), m=M_TYPE_R)
     key(t1, 1, hide=True); key(t1, 30, hide=False); key(t2, 1, hide=True); key(t2, 66, hide=False)
-    N = 192; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
+    t3 = text('Honest originals: %d asked, %d proven' % (s4['carbon_date']['false_flags'], s4['carbon_date_proof_only']['false_flags']), (3, 6, 1.7), 0.85, (math.radians(90), 0, 0))
+    key(t3, 1, hide=True); key(t3, 110, hide=False)
+    N = 216; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
     ck(1, (-4, -30, 13), (-2, 3, 2)); ck(N, (-1, -27, 12), (0, 3, 2.5))
 elif SHOT == 'g1':   # an honest history: tiles breathe but stay
     hc = HON['commits'][-500:]; g = Graph(hc); g.lattice(); T = tiles_for(g, hc)

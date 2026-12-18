@@ -6,7 +6,7 @@ NUM = json.load(open(os.path.join(H, '..', 'numbers.json')))
 PERS = json.load(open(os.path.join(H, '..', 'carbon', 'reports', 'githubrealfan__ninja-trader-8.json')))
 PORT = json.load(open(os.path.join(H, '..', 'carbon', 'reports', 'example__backdated-portfolio.json')))
 vo = json.load(open(os.path.join(H, 'audio', 'vo.json'))); tim = json.load(open(os.path.join(H, 'audio', 'vo-timing.json')))
-at = {'v1': 0.3, 'v2': 9.6, 'v3': 16.4, 'v4': 23.4, 'v5': 32.0, 'v6': 46.5, 'v7': 55.5, 'v8': 74.4, 'v9a': 89.4, 'v9b': 94.4, 'v10': 99.6}
+at = {'v1': 0.3, 'v2': 9.6, 'v3': 16.4, 'v4': 23.4, 'v5': 32.0, 'v6': 46.5, 'v7': 55.5, 'v8': 74.4, 'v9a': 90.3, 'v9b': 94.4, 'v10': 99.6}
 h = NUM['holdout']['carbon_date']; sit = PERS['summary']['one_sitting']
 mins = round((datetime.datetime.fromisoformat(sit['committed_to'].replace('Z', '+00:00')) - datetime.datetime.fromisoformat(sit['committed_from'].replace('Z', '+00:00'))).total_seconds() / 60)
 nbad = PORT['summary']['impossible']
@@ -14,8 +14,8 @@ S = 'scenes/v2/'
 segs = [(S + 'a1.mp4', 0, 5), (S + 'a2.mp4', 0, 4), (S + 'a3.mp4', 0, 6), (S + 'b1.mp4', 0, 4), (S + 'b2.mp4', 0, 4),
         (S + 'l1.mp4', 0, 7), (S + 'c1.mp4', 0, 5), (S + 'c2.mp4', 0, 4), (S + 'd1.mp4', 0, 7), (S + 'd2.mp4', 0, 5),
         (S + 'l2.mp4', 0, 4), (S + 'e1.mp4', 0, 4), (S + 'l0.mp4', 0, 5), (S + 'e2.mp4', 0, 6), (S + 'e3.mp4', 0, 4),
-        (S + 'f1.mp4', 0, 7), (S + 'f2.mp4', 0, 8), (S + 'g1.mp4', 0, 5), (S + 'l3.mp4', 0, 5), (S + 'h1.mp4', 0, 5)]
-QUIET = [(46.0, 51.0), (70.0, 89.0)]   # in-world headlines say it; no caption on top
+        (S + 'f1.mp4', 0, 7), (S + 'f2.mp4', 0, 9), (S + 'g1.mp4', 0, 4), (S + 'l3.mp4', 0, 5), (S + 'h1.mp4', 0, 5)]
+QUIET = [(46.0, 51.0), (70.0, 90.0)]   # in-world headlines say it; no caption on top
 E = {'total': 104.0, 'music': 'audio/music.wav', 'out': 'out/carbon-date-film.mp4', 'segments': [dict({'src': x[0], 'from': x[1], 'dur': x[2]}, **({'crop': x[3]} if len(x) > 3 else {})) for x in segs], 'vo': [], 'overlays': []}
 for v in [v for v in vo if v['id'] in at]:
     E['vo'].append({'file': 'audio/vo-%s.wav' % v['id'], 'at': at[v['id']]})

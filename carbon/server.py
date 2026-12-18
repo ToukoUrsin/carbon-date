@@ -57,12 +57,14 @@ def run(job):
         env = {**os.environ, 'GIT_TERMINAL_PROMPT': '0'}
         prog('finding the repository')
         ls = subprocess.run(['git', 'ls-remote', 'https://github.com/%s/%s' % (owner, name), 'HEAD'], capture_output=True, text=True, timeout=30, env=env)
+        if ls.returncode == 0 and not ls.stdout.strip():
+            raise ValueError('%s/%s is empty: it has no commits to check.' % (owner, name))
         if ls.returncode != 0 or not ls.stdout.strip():
             raise ValueError('We could not find a public GitHub repository called %s/%s.' % (owner, name))
         head = ls.stdout.split()[0]
         cp = os.path.join(CACHE, key(owner, name) + '.json')
-        if os.path.exists(cp):
-            old = json.load(open(cp))
+        if os.path.exists(cp) and not expired(cp):
+            old = regrade(json.load(open(cp)))
             if old.get('head') == head:
                 job.update(state='done', report=old); return
         try:
@@ -140,10 +142,25 @@ for f in sorted(os.listdir(JOBDIR)):
 for _ in range(int(os.environ.get('CARBON_WORKERS', '2'))):
     threading.Thread(target=worker, daemon=True).start()
 
+KEEP_DAYS = 30  # reports of checked repositories are deleted after this; seeded examples stay
+
+def expired(p):
+    try:
+        if time.time() - os.path.getmtime(p) > KEEP_DAYS * 86400:
+            os.remove(p); return True
+    except OSError: return True
+    return False
+
+def regrade(rep):
+    """Reports stored before the three-commit rule: apply the current grading (see analyze.RED_MIN)."""
+    s = rep.get('summary', {})
+    if s.get('level') == 'red' and s.get('impossible', 0) < analyze.RED_MIN: s['level'] = 'amber'
+    return rep
+
 def stored(owner, name):
     for base in (SEED, CACHE):
         p = os.path.join(base, key(owner, name) + '.json')
-        if os.path.exists(p): return json.load(open(p))
+        if os.path.exists(p) and not (base == CACHE and expired(p)): return regrade(json.load(open(p)))
     return None
 
 class H(http.server.BaseHTTPRequestHandler):

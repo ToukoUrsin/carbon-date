@@ -12,15 +12,15 @@ Carbon Date (https://hk-hackthehalls.fly.dev) reads a candidate's public GitHub 
 - Proof: a commit recorded before something inside it existed, such as a package version first published later (npm, PyPI, crates.io, Go).
 - Questions: years of commits recorded in one sitting, typed timestamps, generator messages. Honest rebuilds can look like this, so the report asks the candidate.
 
-Generated graphs: on a held-out set of 58 real public repositories chosen and labelled by a separate agent, it caught 13 of 15 fakes and flagged 0 of 43 honest developers (portfolios, SVN imports, forks, archives). A strong AI model reading the same git logs did about as well (15 caught, 1 flagged).
+Generated graphs: on a held-out set of 58 real public repositories chosen and labelled by a separate agent, it caught 13 of 15 fakes and flagged 0 of 43 honest developers (portfolios, SVN imports, forks, archives). A strong AI model reading the same git logs caught more fakes (15) and flagged 1 honest developer.
 
-Careful fakes: 30 real portfolio projects re-dated 3-5 years older with ordinary-looking dates. Carbon Date caught 30 of 30, each with a public receipt; the AI model reading the log caught 4. It flagged 2 of the 30 real projects: their owners had rewritten their histories, and the commits really do contain packages published later.
+Careful fakes: 30 real portfolio projects re-dated 3-5 years older with ordinary-looking dates. Carbon Date caught 30 of 30, each with a public receipt; the AI model reading the log caught 4. It called 0 of the 30 real projects proven and asked about 2: their owners had rewritten their histories, and one or two commits really do contain packages published later.
 
-Carbon Date sends nobody's data to a model, and every finding has a reason anyone can check.
+Carbon Date uses no AI model, and every finding has a reason anyone can check.
 
 A real case: a GitHub account listed in The Raven File's report on North Korean IT workers has 976 commits dated 2017 to 2023, all recorded in 15 minutes on 1 May 2023.
 
-Privacy: public repositories and registries only; no camera, voice, ID or biometrics; the candidate gets the same report and can explain any commit.
+Privacy: public repositories and registries only; no camera, voice, ID or biometrics; reports are deleted after 30 days; the candidate gets the same report and can answer about any commit.
 
 Testing, error rates and tools: README. Built during the hackathon by AI agents (Claude) run by Touko Ursin.
 
