@@ -38,6 +38,10 @@ Reproduce the held-out numbers: `cd carbon && python3 eval/run_eval.py ../testse
 
 What failed first: on the first test set the first version wrongly flagged 5 of 61 honest histories. The causes were PyPI files re-uploaded years after release, Node.js 0.x releases missing from the release index, the Go source tree naming its next version months early, and maintainers rebasing old commits with their original dates kept. Each fix is in the code with a comment; the held-out set was run only after that.
 
+## In the wild
+
+We searched GitHub for repositories created since March 2025 (7,583 returned) and kept those with at least 3 commits whose author and commit dates are both more than a year older than the repository: 50. Carbon Date checked 49 (1 too large): 46 consistent, 2 with nothing to date, 0 asked about, and 1 proven backdated: a portfolio created on 19 July 2026 whose 224 commits dated 19 July to 7 September 2022, exactly four years earlier, run a GitHub Actions workflow on Node.js 20, which was released in April 2023. Its author and commit dates agree, so the date-gap rule and the question checks see nothing. We do not name it: its owner has not been asked. Rerun: `python3 carbon/eval/wild_scan.py`, then `python3 carbon/eval/wild_check.py wild-candidates.jsonl wild-results.jsonl` (lookups GitHub rate-limits are skipped, and the search returns different repositories each day).
+
 ## Privacy and consent
 
 - Reads public repositories and public package registries only. No camera, voice, ID, IP address or biometric data.

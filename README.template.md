@@ -22,6 +22,10 @@ Reproduce the held-out numbers: `cd carbon && python3 eval/run_eval.py ../testse
 
 What failed first: on the first test set the first version wrongly flagged 5 of 61 honest histories. The causes were PyPI files re-uploaded years after release, Node.js 0.x releases missing from the release index, the Go source tree naming its next version months early, and maintainers rebasing old commits with their original dates kept. Each fix is in the code with a comment; the held-out set was run only after that.
 
+## In the wild
+
+{{WILD}}
+
 ## Privacy and consent
 
 - Reads public repositories and public package registries only. No camera, voice, ID, IP address or biometric data.

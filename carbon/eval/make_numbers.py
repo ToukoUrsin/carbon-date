@@ -40,14 +40,20 @@ tbl = '| Method (real-world held-out set, %d repositories) | Faked histories cau
 tbl += '\n' + out['eval']['note']
 r4 = out['eval4']['rows']
 tbl += '\n\n| Method (careful backdated portfolios, 60 histories) | Backdated portfolios caught | Honest portfolios flagged |\n|---|---|---|\n' + ''.join('| %s | %s | %s |\n' % (r['name'], r['caught'], r['false_flags']) for r in r4) + '\n' + out['eval4']['note'] + ''
-open(os.path.join(H, '..', '..', 'README.md'), 'w').write(tpl.replace('{{EVAL_TABLE}}', tbl))
+W = load('wild-summary.json'); out['wild'] = W
+wild = ('We searched GitHub for repositories created since March 2025 ({:,} returned) and kept those with at least 3 commits whose author and commit dates are both more than a year older than the repository: {}. '
+        'Carbon Date checked {} ({} too large): {} consistent, {} with nothing to date, {} asked about, and {} proven backdated: a portfolio created on 19 July 2026 whose {} commits dated 19 July to 7 September 2022, '
+        'exactly four years earlier, run a GitHub Actions workflow on Node.js 20, which was released in April 2023. Its author and commit dates agree, so the date-gap rule and the question checks see nothing. '
+        'We do not name it: its owner has not been asked. Rerun: `python3 carbon/eval/wild_scan.py`, then `python3 carbon/eval/wild_check.py wild-candidates.jsonl wild-results.jsonl` (lookups GitHub rate-limits are skipped, and the search returns different repositories each day).').format(
+        W['searched'], W['candidates'], W['checked'], W['refused_too_large'], W['green'], W['grey'], W['amber'], W['red'], W['case']['impossible'])
+open(os.path.join(H, '..', '..', 'README.md'), 'w').write(tpl.replace('{{EVAL_TABLE}}', tbl).replace('{{WILD}}', wild))
 
 # SUBMISSION.md from its template with the same numbers
 P = json.load(open(os.path.join(H, '..', 'reports', 'githubrealfan__ninja-trader-8.json')))['summary'].get('one_sitting') or {}
 import datetime as _dt
 def _t(s): return _dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
 sub = open(os.path.join(H, '..', '..', 'SUBMISSION.template.md')).read()
-rep = {'S4_CAUGHT': s4['carbon_date']['caught'], 'S4_N': s4['carbon_date']['faked'], 'S4_FF': s4['carbon_date']['false_flags'], 'S4_HON': s4['carbon_date']['honest'], 'S4_LLM': s4['model_reading_log']['caught'], 'S4_RED': s4['carbon_date_proof_only']['false_flags'], 'HOLDOUT_CASES': h['cases'], 'CAUGHT': h['carbon_date']['caught'], 'FAKED': h['carbon_date']['faked'], 'FF': h['carbon_date']['false_flags'], 'HONEST': h['carbon_date']['honest'],
+rep = {'S4_CAUGHT': s4['carbon_date']['caught'], 'S4_N': s4['carbon_date']['faked'], 'S4_FF': s4['carbon_date']['false_flags'], 'S4_HON': s4['carbon_date']['honest'], 'S4_LLM': s4['model_reading_log']['caught'], 'S4_RED': s4['carbon_date_proof_only']['false_flags'], 'W_N': '{:,}'.format(W['searched']), 'W_C': W['candidates'], 'W_IMP': W['case']['impossible'], 'HOLDOUT_CASES': h['cases'], 'CAUGHT': h['carbon_date']['caught'], 'FAKED': h['carbon_date']['faked'], 'FF': h['carbon_date']['false_flags'], 'HONEST': h['carbon_date']['honest'],
        'LLM_CAUGHT': h['model_reading_log']['caught'], 'LLM_FF': h['model_reading_log']['false_flags'],
        'PERS_N': P.get('commits'), 'PERS_FROM': (P.get('author_from') or '')[:4], 'PERS_TO': (P.get('author_to') or '')[:4],
        'PERS_MIN': round((_t(P['committed_to']) - _t(P['committed_from'])).total_seconds() / 60) if P else None}

@@ -277,6 +277,26 @@
   ],
   "note": "Held-out set of 58 real public repositories chosen and labelled by a separate agent from the challenge brief alone (testset3/ in the repository), first run with the method frozen in the commit before; re-run once after a fix for skipped files (same numbers) and regraded with the three-commit rule (no change). Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 37 of 59, with 1 of 61 and 1 of 65 honest histories flagged."
  },
+ "wild": {
+  "searched": 7583,
+  "candidates": 50,
+  "checked": 49,
+  "red": 1,
+  "amber": 0,
+  "green": 46,
+  "grey": 2,
+  "refused_too_large": 1,
+  "case": {
+   "created": "2026-07-19",
+   "commits_dated_from": "2022-07-19",
+   "commits_dated_to": "2022-09-07",
+   "impossible": 224,
+   "shift_years": 4,
+   "floor": "Node.js 20 in a GitHub Actions workflow (released April 2023)",
+   "named": false
+  },
+  "about": "carbon/eval/wild_scan.py (18 Dec 2026): GitHub repository search, repositories created since 2025 (8 queries, 1,000 results each at most); candidates have 3+ commits whose author and commit dates are both more than 365 days before the repository was created (lookups GitHub rate-limited were skipped). carbon/eval/wild_check.py ran each candidate through the live app. The repository proven backdated is not named: its owner has not been asked."
+ },
  "persona_case": {
   "commits": 976,
   "from": "2017",
