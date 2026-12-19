@@ -14,13 +14,24 @@ def font(path, size, wght=None):
         except Exception: pass
     return f
 INK = (20, 22, 26); PAPER = (251, 251, 248)
-def card(text_lines, out, kind='caption'):
+def card(text_lines, out, kind='caption', style=None):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    if kind == 'caption':
-        f = font(FONT, 46, 560); x, y = 96, H - 150
-        tw = max(d.textlength(t, font=f) for t in text_lines); th = 60 * len(text_lines)
-        d.rounded_rectangle((x - 26, y - 20 - (th - 60), x + tw + 26, y + 64), 14, fill=(251, 251, 248, 225))
-        for i, t in enumerate(text_lines): d.text((x, y - (len(text_lines) - 1 - i) * 60), t, font=f, fill=INK)
+    if kind == 'caption' and style == 'box':
+        f = font(FONT, 46, 560); y0 = H - 130 - 60 * (len(text_lines) - 1)
+        tw = max(d.textlength(t, font=f) for t in text_lines)
+        d.rounded_rectangle(((W - tw) / 2 - 26, y0 - 18, (W + tw) / 2 + 26, y0 + 60 * len(text_lines) + 6), 14, fill=(20, 22, 26, 225))
+        for i, t in enumerate(text_lines):
+            w_ = d.textlength(t, font=f); d.text(((W - w_) / 2, y0 + i * 60), t, font=f, fill=(246, 244, 238))
+    elif kind == 'caption':
+        # film subtitles: plain type with a soft shadow, no box over the picture
+        from PIL import ImageFilter
+        f = font(FONT, 48, 560); y0 = H - 110 - 62 * (len(text_lines) - 1)
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
+        for i, t in enumerate(text_lines):
+            tw = d.textlength(t, font=f); ds.text(((W - tw) / 2, y0 + i * 62 + 2), t, font=f, fill=(0, 0, 0, 210))
+        sh = sh.filter(ImageFilter.GaussianBlur(7)); im = Image.alpha_composite(im, sh); d = ImageDraw.Draw(im)
+        for i, t in enumerate(text_lines):
+            tw = d.textlength(t, font=f); d.text(((W - tw) / 2, y0 + i * 62), t, font=f, fill=(246, 244, 238, 255))
     elif kind == 'headline':
         f = font(FONT, 112, 680)
         y = 120
@@ -30,8 +41,7 @@ def card(text_lines, out, kind='caption'):
             tw = d.textlength(t, font=f); d.text(((W - tw) / 2, y), t, font=f, fill=col); y += 130
     elif kind == 'source':
         f = font(FONT, 26, 500); t = text_lines[0]; tw = d.textlength(t, font=f)
-        d.rounded_rectangle((W - 96 - tw - 18, 56, W - 96 + 18, 104), 10, fill=(251, 251, 248, 210))
-        d.text((W - 96 - tw, 64), t, font=f, fill=(70, 78, 92))
+        d.text((W - 96 - tw, 64), t, font=f, fill=(170, 176, 186, 200))
     elif kind == 'end':
         f = font(FONT, 64, 600); f2 = font(MONO, 40)
         t = text_lines[0]; tw = d.textlength(t, font=f); d.text(((W - tw) / 2, H - 300), t, font=f, fill=INK)
@@ -56,7 +66,7 @@ subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '
 # 2) overlays
 inputs = ['-i', '/tmp/video.mp4']; chain = '[0:v]'; filt = []; k = 1
 for j, o in enumerate(E['overlays']):
-    p = '/tmp/ov/o%02d.png' % j; card(o['lines'], p, o['kind']); inputs += ['-loop', '1', '-t', str(E['total']), '-i', p]
+    p = '/tmp/ov/o%02d.png' % j; card(o['lines'], p, o['kind'], o.get('style')); inputs += ['-loop', '1', '-t', str(E['total']), '-i', p]
     nxt = '[v%d]' % k
     filt.append('%s[%d:v]overlay=0:0:enable=\'between(t,%.2f,%.2f)\'%s' % (chain, k, o['from'], o['to'], nxt)); chain = nxt; k += 1
 # 3) audio: music bed ducked under the voice, voice lines placed at their times

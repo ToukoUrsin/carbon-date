@@ -4,27 +4,27 @@
  "out": "out/carbon-date-film.mp4",
  "segments": [
   {
-   "src": "scenes/v2/a1.mp4",
+   "src": "scenes/v5/a1.mp4",
    "from": 0,
    "dur": 5
   },
   {
-   "src": "scenes/v2/a2.mp4",
+   "src": "scenes/v5/a2.mp4",
    "from": 0,
    "dur": 4
   },
   {
-   "src": "scenes/v2/a3.mp4",
+   "src": "scenes/v5/a3.mp4",
    "from": 0,
    "dur": 6
   },
   {
-   "src": "scenes/v2/b1.mp4",
+   "src": "scenes/v5/b1.mp4",
    "from": 0,
    "dur": 4
   },
   {
-   "src": "scenes/v2/b2.mp4",
+   "src": "scenes/v5/b2.mp4",
    "from": 0,
    "dur": 4
   },
@@ -34,22 +34,22 @@
    "dur": 7
   },
   {
-   "src": "scenes/v2/c1.mp4",
+   "src": "scenes/v5/c1.mp4",
    "from": 0,
    "dur": 5
   },
   {
-   "src": "scenes/v2/c2.mp4",
+   "src": "scenes/v5/c2.mp4",
    "from": 0,
    "dur": 4
   },
   {
-   "src": "scenes/v2/d1.mp4",
+   "src": "scenes/v5/d1.mp4",
    "from": 0,
    "dur": 7
   },
   {
-   "src": "scenes/v2/d2.mp4",
+   "src": "scenes/v5/d2.mp4",
    "from": 0,
    "dur": 5
   },
@@ -59,7 +59,7 @@
    "dur": 4
   },
   {
-   "src": "scenes/v2/e1.mp4",
+   "src": "scenes/v5/e1.mp4",
    "from": 0,
    "dur": 4
   },
@@ -69,27 +69,27 @@
    "dur": 5
   },
   {
-   "src": "scenes/v2/e2.mp4",
+   "src": "scenes/v5/e2.mp4",
    "from": 0,
    "dur": 6
   },
   {
-   "src": "scenes/v2/e3.mp4",
+   "src": "scenes/v5/e3.mp4",
    "from": 0,
    "dur": 4
   },
   {
-   "src": "scenes/v2/f1.mp4",
+   "src": "scenes/v5/f1.mp4",
    "from": 0,
    "dur": 7
   },
   {
-   "src": "scenes/v2/f2.mp4",
+   "src": "scenes/v5/f2.mp4",
    "from": 0,
    "dur": 9
   },
   {
-   "src": "scenes/v2/g1.mp4",
+   "src": "scenes/v5/g1.mp4",
    "from": 0,
    "dur": 4
   },
@@ -218,7 +218,8 @@
     "published,"
    ],
    "from": 23.72,
-   "to": 27.82
+   "to": 27.82,
+   "style": "box"
   },
   {
    "kind": "caption",
@@ -226,7 +227,8 @@
     "and how the history was recorded."
    ],
    "from": 27.82,
-   "to": 30.25
+   "to": 30.25,
+   "style": "box"
   },
   {
    "kind": "caption",
@@ -248,6 +250,15 @@
   {
    "kind": "caption",
    "lines": [
+    "48 commits, recorded before their",
+    "contents existed."
+   ],
+   "from": 46.88,
+   "to": 51.2
+  },
+  {
+   "kind": "caption",
+   "lines": [
     "A real account, named in a threat",
     "report on North Korean"
    ],
@@ -261,7 +272,8 @@
     "to 2023,"
    ],
    "from": 59.54,
-   "to": 65.94
+   "to": 65.94,
+   "style": "box"
   },
   {
    "kind": "caption",
@@ -270,6 +282,49 @@
    ],
    "from": 65.94,
    "to": 68.67
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "On 58 real repositories it had",
+    "never seen,"
+   ],
+   "from": 74.75,
+   "to": 78.21
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "it flagged none of 43 honest",
+    "developers ; an AI reading the"
+   ],
+   "from": 78.21,
+   "to": 82.79
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "log caught more fakes."
+   ],
+   "from": 82.79,
+   "to": 84.65
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "On 30 careful fakes, that AI",
+    "caught 4."
+   ],
+   "from": 84.65,
+   "to": 88.14
+  },
+  {
+   "kind": "caption",
+   "lines": [
+    "Carbon Date caught 30."
+   ],
+   "from": 88.14,
+   "to": 90.33
   },
   {
    "kind": "caption",
@@ -286,7 +341,8 @@
     "what you see."
    ],
    "from": 94.73,
-   "to": 97.7
+   "to": 97.7,
+   "style": "box"
   },
   {
    "kind": "caption",
