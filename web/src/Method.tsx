@@ -23,7 +23,7 @@ export default function Method() {
         <li>A computer with a wrong clock, or a history rewritten later with its old dates kept, produces an impossible date honestly.</li>
       </ul>
       <h2>Privacy</h2>
-      <p>It reads public repositories and public registries. It stores the report (commit hashes, dates and package names) so the same link shows the same result, and nothing about the person. No camera, voice, ID or IP address is involved.</p>
+      <p>It reads public repositories and public registries. It stores the report (commit hashes, dates and package names) so the same link shows the same result, and nothing about the person. A report is deleted 30 days after its check (the demo examples stay). Anyone with a report's link can open it; search engines are told not to index reports. No camera, voice, ID or IP address is involved.</p>
     </div>
   )
 }

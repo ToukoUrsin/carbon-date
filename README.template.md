@@ -65,7 +65,7 @@ The API takes one repository per call; for an account, list its repositories wit
 - Repositories without lock files or tool versions cannot be dated by the proof check.
 - Someone who knows about the check can pin old package versions or remove lock files.
 - A computer with a wrong clock can produce an impossible date honestly.
-- The live demo runs a quick check: the newest 1,500 commits of the default branch (older padding in a longer history is not checked), a sample of each config file's versions, and the package lookups it can finish within its time budget; a check takes one to two minutes (the report says when it is partial; skipped files can only hide findings). Repositories over 600 MB are refused. The evaluation ran the full check.
+- The live demo runs a quick check: the newest 1,500 commits of the default branch (older padding in a longer history is not checked), a sample of each config file's versions, and the package lookups it can finish within its time budget; a check takes up to two minutes of analysis, plus any wait in the queue (two checks run at a time) (the report says when it is partial; skipped files can only hide findings). Repositories over 600 MB are refused. The evaluation ran the full check.
 - Commits dated before 1980 get a question: no version control in use today existed then, so such dates are typed in (archives of old code do this honestly).
 
 ## Disclosure

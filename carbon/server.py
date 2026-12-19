@@ -14,6 +14,7 @@ os.makedirs(CACHE, exist_ok=True); os.makedirs(REPOS, exist_ok=True); os.makedir
 MAX_COMMITS = int(os.environ.get('CARBON_MAX_COMMITS', '1500'))
 JOBS = {}
 Q = queue.Queue()
+BADREPO = {}
 RE_REPO = re.compile(r'^(?:(?:https?|git|ssh)://)?(?:git@)?(?:www\.)?(?:github\.com[/:])?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100}?)(?:\.git)?(?:/.*)?/?(?:[#?].*)?$', re.I)
 
 def norm(s):
@@ -104,6 +105,7 @@ def run(job):
         job.update(state='error', error='Copying this repository from GitHub took too long. Try again in a minute.')
     except ValueError as e:
         job.update(state='error', error=str(e))
+        BADREPO[('%s/%s' % (owner, name)).lower()] = (time.time(), str(e))   # not found, empty or too large: answer at once for 10 minutes
     except Exception as e:
         job.update(state='error', error='Something went wrong while dating this repository. Try again in a minute.')
         print('job error', owner, name, repr(e), flush=True)
@@ -207,6 +209,8 @@ class H(http.server.BaseHTTPRequestHandler):
         if m:
             r = stored(m.group(1), m.group(2))
             return self.send(200, r) if r else self.send(404, {'error': 'not checked yet'})
+        if p == '/robots.txt':
+            return self.send(200, 'User-agent: *\nDisallow: /r/\nDisallow: /u/\nDisallow: /api/\n', 'text/plain; charset=utf-8', 'public, max-age=3600')
         if p == '/api/examples':
             ex = json.load(open(os.path.join(SEED, 'examples.json'))) if os.path.exists(os.path.join(SEED, 'examples.json')) else []
             return self.send(200, ex, cache='public, max-age=300')
@@ -219,11 +223,16 @@ class H(http.server.BaseHTTPRequestHandler):
         p = urllib.parse.urlparse(self.path).path
         if p != '/api/check': return self.send(404, {'error': 'not found'})
         n = int(self.headers.get('Content-Length') or 0)
-        if n > 4096: return self.send(413, {'error': 'too large'})
+        if n > 4096:
+            self.close_connection = True   # the body is not read, so the connection cannot be reused
+            return self.send(413, {'error': 'too large'})
         try: body = json.loads(self.rfile.read(n) or b'{}')
         except Exception: return self.send(400, {'error': 'Send JSON like {"repo": "owner/name"}.'})
         r = norm(body.get('repo'))
         if isinstance(r, str): return self.send(400, {'error': MSG[r]})
+        if r:
+            bad = BADREPO.get(('%s/%s' % r).lower())
+            if bad and time.time() - bad[0] < 600: return self.send(400, {'error': bad[1]})
         if not r: return self.send(400, {'error': 'Paste a GitHub repository, like github.com/owner/name. (The web page also takes an account.)'})
         owner, name = r
         old = stored(owner, name)

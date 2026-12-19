@@ -63,7 +63,7 @@ export default function Profile({ user }: { user: string }) {
         <thead><tr><th>Repository</th><th>Result</th><th>Commits checked</th></tr></thead>
         <tbody>{rows.map(r => <tr key={r.repo} className={r.report ? 'lvl-' + r.report.summary.level : ''}>
           <td><a className="mono" href={'/r/' + r.repo} onClick={e => { e.preventDefault(); go('/r/' + r.repo) }}>{r.repo.split('/')[1]}</a></td>
-          <td>{r.state === 'done' && r.report ? <span className={'pill ' + r.report.summary.level}>{LABEL[r.report.summary.level]}</span> : r.state === 'error' ? <span className="msg">{r.error}</span> : <span className="msg">{r.state === 'checking' ? 'checking…' : 'waiting'}</span>}</td>
+          <td>{r.state === 'done' && r.report ? <span className={'pill ' + r.report.summary.level}>{LABEL[r.report.summary.level]}{r.report.summary.level === 'green' && r.report.summary.capped ? ` (newest ${n(r.report.summary.capped)} commits)` : ''}</span> : r.state === 'error' ? <span className="msg">{r.error}</span> : <span className="msg">{r.state === 'checking' ? 'checking…' : 'waiting'}</span>}</td>
           <td className="mono">{r.report ? n(r.report.summary.commits) : ''}</td>
         </tr>)}</tbody>
       </table></div>}
