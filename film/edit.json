@@ -86,12 +86,12 @@
   {
    "src": "scenes/v2/f2.mp4",
    "from": 0,
-   "dur": 8
+   "dur": 9
   },
   {
    "src": "scenes/v2/g1.mp4",
    "from": 0,
-   "dur": 5
+   "dur": 4
   },
   {
    "src": "scenes/v2/l3.mp4",
@@ -139,7 +139,7 @@
   },
   {
    "file": "audio/vo-v9a.wav",
-   "at": 89.4
+   "at": 90.3
   },
   {
    "file": "audio/vo-v9b.wav",
@@ -213,36 +213,37 @@
   {
    "kind": "caption",
    "lines": [
-    "Carbon Date dates every commit",
-    "with things nobody can backdate:"
+    "Carbon Date checks each commit",
+    "against when its packages were",
+    "published,"
    ],
    "from": 23.72,
-   "to": 27.75
+   "to": 27.82
   },
   {
    "kind": "caption",
    "lines": [
-    "the day each package inside it was",
-    "published."
+    "and how the history was recorded."
    ],
-   "from": 27.75,
-   "to": 31.17
+   "from": 27.82,
+   "to": 30.25
   },
   {
    "kind": "caption",
    "lines": [
-    "This portfolio says 2019."
+    "A demo portfolio we built says",
+    "2019."
    ],
    "from": 32.35,
-   "to": 34.88
+   "to": 35.75
   },
   {
    "kind": "caption",
    "lines": [
     "Its packages say December 2026."
    ],
-   "from": 34.88,
-   "to": 38.23
+   "from": 35.75,
+   "to": 39.17
   },
   {
    "kind": "caption",
@@ -275,8 +276,8 @@
    "lines": [
     "An honest history does not move."
    ],
-   "from": 89.75,
-   "to": 92.38
+   "from": 90.65,
+   "to": 93.27
   },
   {
    "kind": "caption",
