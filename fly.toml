@@ -1,4 +1,5 @@
 app = "hk-hackthehalls"
+swap_size_mb = 1024   # package lookups of two large repositories at once can pass 512 MB
 primary_region = "fra"
 
 [build]

@@ -236,7 +236,13 @@ class H(http.server.BaseHTTPRequestHandler):
         if not r: return self.send(400, {'error': 'Paste a GitHub repository, like github.com/owner/name. (The web page also takes an account.)'})
         owner, name = r
         old = stored(owner, name)
-        if old and (old.get('seed') or time.time() - old.get('analyzed_at', 0) < 3600):
+        if old and not old.get('seed') and time.time() - old.get('analyzed_at', 0) >= 3600:
+            try:   # older than an hour: still the same answer if the repository has not changed
+                ls = subprocess.run(['git', 'ls-remote', 'https://github.com/%s/%s' % (owner, name), 'HEAD'], capture_output=True, text=True, timeout=6, env={**os.environ, 'GIT_TERMINAL_PROMPT': '0'})
+                if ls.returncode != 0 or ls.stdout.split()[:1] != [old.get('head')]: old = None
+                else: old['analyzed_at_note'] = 'unchanged since'
+            except Exception: old = None
+        if old and (old.get('seed') or old.get('analyzed_at_note') or time.time() - old.get('analyzed_at', 0) < 3600):
             jid = uuid.uuid4().hex   # checked within the hour: the same answer, no new run
             JOBS[jid] = {'id': jid, 'owner': owner, 'name': name, 'repo': '%s/%s' % (owner, name), 'state': 'done', 'progress': 'done', 'report': old, 't': time.time()}
             save_job(JOBS[jid]); return self.send(200, {'id': jid})

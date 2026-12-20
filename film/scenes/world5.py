@@ -336,7 +336,7 @@ elif SHOT == 'f1':   # the held-out test: one tile per repository
     for i in (rnd.sample(range(honest), ff) if ff else []):
         o = HT[i]; x, y, z = o.location; key(o, 90, (x, y, z), G[1]); key(o, 100, (x, y, z + 1.0), RED)
     lp, lem = laptop((-4, 14, 0), None); lem.inputs['Strength'].default_value = 0.0   # the desk: tiles in front of the laptop
-    N = 168; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
+    N = 216; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
     ck(1, (-4, -30, 12), (-2, 3, 2)); ck(N, (0, -27, 11), (0, 3, 2.5))
 elif SHOT == 'f2':   # careful fakes: what a reader of the log sees vs what the clocks see
     s4 = NUM['set4']; n = s4['carbon_date']['faked']; ours = s4['carbon_date']['caught']; llm = s4['model_reading_log']['caught']

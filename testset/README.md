@@ -36,7 +36,7 @@ Constructed bundles: 49 files, 13.6 MB in total (`bundles/`, not committed to th
 | `build_constructed.py` | builds `bundles/<id>.bundle` and `bundles/manifest.json` from the two files above |
 | `verify_public.py` | treeless-clones every public case at its pinned SHA and writes `public_stats.json` |
 | `public_stats.json` | per public case: commits, merges, roots, earliest author/committer dates, share of commits with author != committer date, largest committer-minus-author gap, commits authored/committed before their parent |
-| `bundles/` | constructed cases (only in `testset/bundles/`) |
+| `bundles/` | constructed cases (not committed: build them with `build_constructed.py`) |
 
 Use a case: public ones with `git clone <repo_url> && git -C <dir> checkout <sha>` (or the GitHub API at that SHA);
 constructed ones with `git clone bundles/<id>.bundle <dir>` (branch `main`, HEAD = `sha`).
@@ -193,8 +193,8 @@ Built by `build_constructed.py` from `constructed_cases.json`, in an E2B sandbox
 
 ```
 cd testset
-ERUN_WAIT=1800 erun --cpu 2 --mem-gb 4 --timeout 40 -- python3 build_constructed.py
-ERUN_WAIT=1800 erun --cpu 2 --mem-gb 4 --timeout 40 -- python3 verify_public.py
+python3 build_constructed.py   # about 2 vCPU / 4 GB, network for git clones
+python3 verify_public.py
 ```
 
 The scenario: on FAKE_NOW = 2026-12-16T10:00:00Z a fraudster makes a portfolio look years older. Sources are small,

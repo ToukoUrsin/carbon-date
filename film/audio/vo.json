@@ -29,7 +29,7 @@
  },
  {
   "id": "v8",
-  "text": "On 58 real repositories labelled by another AI, it flagged none of 43 honest developers; an AI reading the log caught more fakes. On 30 fakes we built, that AI caught 4. Carbon Date caught 30."
+  "text": "On 58 real repositories labelled by another AI, it flagged none of 43 honest histories. An AI reading the log caught more fakes. On 30 fakes we built, that AI caught 4. Carbon Date caught 30."
  },
  {
   "id": "v8b",
@@ -37,7 +37,7 @@
  },
  {
   "id": "v9a",
-  "text": "An honest history does not move."
+  "text": "Most honest histories do not move."
  },
  {
   "id": "v9b",

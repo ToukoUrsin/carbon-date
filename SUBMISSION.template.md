@@ -12,7 +12,7 @@ Carbon Date (https://hk-hackthehalls.fly.dev) reads a candidate's public GitHub 
 - Proof: commits recorded before something inside them existed, such as a package or tool version first published later (npm, PyPI, crates.io, Go, Node.js).
 - Questions: years of commits recorded in one sitting, typed timestamps, generator messages. Honest rebuilds can look like this, so the report asks the candidate.
 
-Generated graphs: on {{HOLDOUT_CASES}} real repositories chosen and labelled by a separate AI agent, it raised a question on {{CAUGHT}} of {{FAKED}} fakes (none as proof) and flagged {{FF}} of {{HONEST}} honest developers. An AI model reading the git logs caught more ({{LLM_CAUGHT}}) and flagged {{LLM_FF}}.
+Generated graphs: on {{HOLDOUT_CASES}} real repositories chosen and labelled by a separate AI agent, it raised a question on {{CAUGHT}} of {{FAKED}} fakes (none as proof) and flagged {{FF}} of {{HONEST}} honest histories. An AI model reading the same git logs (it was not given lock files or registry dates) caught more ({{LLM_CAUGHT}}) and flagged {{LLM_FF}}.
 
 Careful fakes, both dates moved: of 30 real portfolios re-dated 3-5 years to our recipe (lock files kept; the red threshold was set after this set), Carbon Date caught {{S4_CAUGHT}}, the AI {{S4_LLM}}. Of the 30 originals it proved {{S4_RED}} fake and asked about {{S4_FF}} (their owners had rewritten their histories).
 

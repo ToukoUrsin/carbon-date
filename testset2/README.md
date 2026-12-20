@@ -33,8 +33,8 @@ Constructed bundles: 37 files, 16.8 MB in `bundles/` (not in git; rebuild with t
 - `scripts/explore_tools.sh`: clones the candidate faker tools to read their code before using them.
 - `scripts/fix_bundles.py`: re-packs the bundles so they carry HEAD (run once after the first build) and measures K03's real shift.
 - `scripts/build_constructed2.py` + `scripts/run_build.sh`: build every constructed case (`sh scripts/run_build.sh [CASE ...]`). Sources are checked out at the SHAs in `scripts/sources_pinned.json`.
-- Everything ran in E2B sandboxes (2 vCPU / 4 GiB) from `testset2`:
-  `ERUN_WAIT=1800 erun --cpu 2 --mem-gb 4 --timeout 40 -- sh scripts/run_build.sh`
+- Everything ran in cloud sandboxes (2 vCPU / 4 GiB) from this folder:
+  `sh scripts/run_build.sh`
 
 ## How to read a label
 
