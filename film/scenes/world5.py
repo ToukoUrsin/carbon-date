@@ -218,7 +218,7 @@ if SHOT == 'd1':   # compact: the 2019 graph on the left, the publish day on the
     cam.data.lens = 30; cam.data.dof.aperture_fstop = 16
     ck(1, (-6, -46, 12), (-4, 0, 4)); ck(N, (2, -50, 16), (2, 0, 7))
 elif SHOT in ('l0', 'l1', 'l2', 'l3'):
-    mv = {'l0': ('github.mp4', 0, 168), 'l1': ('home.mp4', 60, 168), 'l2': ('portfolio.mp4', 84, 96), 'l3': ('candidate.mp4', 24, 120)}[SHOT]
+    mv = {'l0': ('github.mp4', 0, 168), 'l1': ('home.mp4', 230, 216), 'l2': ('portfolio.mp4', 84, 96), 'l3': ('candidate.mp4', 24, 120)}[SHOT]
     N = mv[2]
     piv, em = laptop((0, 0, 0), movie=os.path.join(HERE, 'caps', mv[0]), movie_offset=mv[1], frames=N + mv[1] + 10)
     cam.data.lens = 50; cam.data.dof.aperture_fstop = 4

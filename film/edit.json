@@ -26,17 +26,17 @@
   {
    "src": "scenes/v5/b2.mp4",
    "from": 0,
-   "dur": 4
+   "dur": 3
   },
   {
-   "src": "scenes/v2/l1.mp4",
+   "src": "scenes/v5/l1.mp4",
    "from": 0,
-   "dur": 7
+   "dur": 9
   },
   {
    "src": "scenes/v5/c1.mp4",
    "from": 0,
-   "dur": 5
+   "dur": 4
   },
   {
    "src": "scenes/v5/c2.mp4",

@@ -12,8 +12,8 @@ mins = round((datetime.datetime.fromisoformat(sit['committed_to'].replace('Z', '
 nbad = PORT['summary']['impossible']
 S = 'scenes/v2/'
 S5 = 'scenes/v5/'   # v5 world (desk, window, lamp, no type in the scene); a shot not rendered there yet falls back to v2
-segs = [(S5 + 'a1.mp4', 0, 5), (S5 + 'a2.mp4', 0, 4), (S5 + 'a3.mp4', 0, 6), (S5 + 'b1.mp4', 0, 4), (S5 + 'b2.mp4', 0, 4),
-        (S + 'l1.mp4', 0, 7), (S5 + 'c1.mp4', 0, 5), (S5 + 'c2.mp4', 0, 4), (S5 + 'd1.mp4', 0, 7), (S5 + 'd2.mp4', 0, 5),
+segs = [(S5 + 'a1.mp4', 0, 5), (S5 + 'a2.mp4', 0, 4), (S5 + 'a3.mp4', 0, 6), (S5 + 'b1.mp4', 0, 4), (S5 + 'b2.mp4', 0, 3),
+        (S5 + 'l1.mp4', 0, 9), (S5 + 'c1.mp4', 0, 4), (S5 + 'c2.mp4', 0, 4), (S5 + 'd1.mp4', 0, 7), (S5 + 'd2.mp4', 0, 5),
         (S + 'l2.mp4', 0, 4), (S5 + 'e1.mp4', 0, 4), (S + 'l0.mp4', 0, 5), (S5 + 'e2.mp4', 0, 6), (S5 + 'e3.mp4', 0, 4),
         (S5 + 'f1.mp4', 0, 9), (S5 + 'f2.mp4', 0, 7), (S5 + 'g1.mp4', 0, 4), (S + 'l3.mp4', 0, 5), (S5 + 'h1.mp4', 0, 5)]
 segs = [((p if not p.startswith(S5) or os.path.exists(os.path.join(H, p)) else p.replace(S5, S)), a, b) for p, a, b in segs]
