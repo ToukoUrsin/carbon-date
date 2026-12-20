@@ -209,8 +209,7 @@ if SHOT == 'd1':   # compact: the 2019 graph on the left, the publish day on the
         wk_ = int((c['a'] - t0) // WEEK); x = -26 + wk_ * 0.12; y = 3 - (utc(c['a']).weekday() + 1) % 7
         o = tile((x, y, 0.22), G[1]); lst.append((o, x, y))
     bpy.ops.mesh.primitive_cube_add(size=1, location=(22, 0, 0.02)); pl = bpy.context.object; pl.scale = (3, 3, 0.04); pl.data.materials.append(M_TYPE_R)
-    text('2019', (-24, 8, 0.0), 4.0, (math.radians(90), 0, 0))
-    text(utc(bad[0]['f']).strftime('%-d %b %Y'), (10.0, 8, 0.0), 3.0, (math.radians(90), 0, 0), m=M_TYPE_R)
+    lp, lem = laptop((2, 16, 0), None); lem.inputs['Strength'].default_value = 0.0   # the candidate's laptop stands behind the swarm
     for i, (o, x, y) in enumerate(lst):
         f0 = 14 + int(rnd.random() * 26)
         key(o, f0, (x, y, 0.22), G[1]); key(o, f0 + 10, (x, y, 1.3), RED)
@@ -336,6 +335,7 @@ elif SHOT == 'f1':   # the held-out test: one tile per repository
         if i in hit: f0 = 30 + int(rnd.random() * 70); x, y, z = o.location; key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
     for i in (rnd.sample(range(honest), ff) if ff else []):
         o = HT[i]; x, y, z = o.location; key(o, 90, (x, y, z), G[1]); key(o, 100, (x, y, z + 1.0), RED)
+    lp, lem = laptop((-4, 14, 0), None); lem.inputs['Strength'].default_value = 0.0   # the desk: tiles in front of the laptop
     N = 168; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
     ck(1, (-4, -30, 12), (-2, 3, 2)); ck(N, (0, -27, 11), (0, 3, 2.5))
 elif SHOT == 'f2':   # careful fakes: what a reader of the log sees vs what the clocks see
@@ -347,6 +347,7 @@ elif SHOT == 'f2':   # careful fakes: what a reader of the log sees vs what the 
         if i < llm: x, y, z = o.location; f0 = 40 + i * 6; key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
     for i in range(ours):
         o = B[i]; x, y, z = o.location; f0 = 70 + int(i * 1.6); key(o, f0, (x, y, z), G[1]); key(o, f0 + 10, (x, y, z + 1.0), RED)
+    lp, lem = laptop((-2, 14, 0), None); lem.inputs['Strength'].default_value = 0.0
     N = 216; cam.data.lens = 35; cam.data.dof.aperture_fstop = 10
     ck(1, (-4, -30, 13), (-2, 3, 2)); ck(N, (-1, -27, 12), (0, 3, 2.5))
 elif SHOT == 'g1':   # an honest history: tiles breathe but stay

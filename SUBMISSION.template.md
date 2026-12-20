@@ -14,7 +14,7 @@ Carbon Date (https://hk-hackthehalls.fly.dev) reads a candidate's public GitHub 
 
 Generated graphs: on {{HOLDOUT_CASES}} real repositories chosen and labelled by a separate AI agent, it raised a question on {{CAUGHT}} of {{FAKED}} fakes (none as proof) and flagged {{FF}} of {{HONEST}} honest developers. An AI model reading the git logs caught more ({{LLM_CAUGHT}}) and flagged {{LLM_FF}}.
 
-Careful fakes, both dates moved: of 30 real portfolios re-dated 3-5 years to our recipe (lock files kept), Carbon Date caught {{S4_CAUGHT}}, the AI {{S4_LLM}}. Of the 30 originals it proved {{S4_RED}} fake and asked about {{S4_FF}} (their owners had rewritten their histories).
+Careful fakes, both dates moved: of 30 real portfolios re-dated 3-5 years to our recipe (lock files kept; the red threshold was set after this set), Carbon Date caught {{S4_CAUGHT}}, the AI {{S4_LLM}}. Of the 30 originals it proved {{S4_RED}} fake and asked about {{S4_FF}} (their owners had rewritten their histories).
 
 A real case: an account listed in The Raven File's report on North Korean IT workers has {{PERS_N}} commits dated {{PERS_FROM}} to {{PERS_TO}}, all recorded in {{PERS_MIN}} minutes.
 

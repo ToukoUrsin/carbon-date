@@ -13,7 +13,7 @@
  },
  {
   "id": "v4",
-  "text": "Carbon Date checks each commit against when its packages were published, and how the history was recorded."
+  "text": "Carbon Date checks how each history was recorded, and when the packages inside it were published."
  },
  {
   "id": "v5",

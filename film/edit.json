@@ -135,11 +135,11 @@
   },
   {
    "file": "audio/vo-v8.wav",
-   "at": 74.4
+   "at": 73.9
   },
   {
    "file": "audio/vo-v9a.wav",
-   "at": 90.3
+   "at": 90.6
   },
   {
    "file": "audio/vo-v9b.wav",
@@ -213,21 +213,21 @@
   {
    "kind": "caption",
    "lines": [
-    "Carbon Date checks each commit",
-    "against when its packages were",
-    "published,"
+    "Carbon Date checks how each",
+    "history was recorded,"
    ],
    "from": 23.72,
-   "to": 27.82,
+   "to": 27.02,
    "style": "box"
   },
   {
    "kind": "caption",
    "lines": [
-    "and how the history was recorded."
+    "and when the packages inside it",
+    "were published."
    ],
-   "from": 27.82,
-   "to": 30.25,
+   "from": 27.02,
+   "to": 30.02,
    "style": "box"
   },
   {
@@ -286,11 +286,11 @@
   {
    "kind": "caption",
    "lines": [
-    "On 58 real repositories it had",
-    "never seen,"
+    "On 58 real repositories labelled",
+    "by another AI,"
    ],
-   "from": 74.75,
-   "to": 78.21
+   "from": 74.25,
+   "to": 78.24
   },
   {
    "kind": "caption",
@@ -298,7 +298,7 @@
     "it flagged none of 43 honest",
     "developers ; an AI reading the"
    ],
-   "from": 78.21,
+   "from": 78.24,
    "to": 82.79
   },
   {
@@ -307,32 +307,32 @@
     "log caught more fakes."
    ],
    "from": 82.79,
-   "to": 84.65
+   "to": 84.7
   },
   {
    "kind": "caption",
    "lines": [
-    "On 30 careful fakes, that AI",
+    "On 30 fakes we built, that AI",
     "caught 4."
    ],
-   "from": 84.65,
-   "to": 88.14
+   "from": 84.7,
+   "to": 88.26
   },
   {
    "kind": "caption",
    "lines": [
     "Carbon Date caught 30."
    ],
-   "from": 88.14,
-   "to": 90.33
+   "from": 88.26,
+   "to": 90.43
   },
   {
    "kind": "caption",
    "lines": [
     "An honest history does not move."
    ],
-   "from": 90.65,
-   "to": 93.27
+   "from": 90.95,
+   "to": 93.57
   },
   {
    "kind": "caption",
