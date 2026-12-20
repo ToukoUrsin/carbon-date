@@ -46,7 +46,7 @@ def compact(owner, name, head, rep):
         if r.get('own_floor'): c['of'] = r['own_floor']
         commits.append(c)
     return {'repo': '%s/%s' % (owner, name), 'url': 'https://github.com/%s/%s' % (owner, name), 'head': head,
-            'analyzed_at': int(time.time()), 'summary': s, 'commits': commits, 'max_commits': MAX_COMMITS}
+            'analyzed_at': int(time.time()), 'v': analyze.VERSION, 'summary': s, 'commits': commits, 'max_commits': MAX_COMMITS}
 
 def run(job):
     owner, name = job['owner'], job['name']
@@ -64,7 +64,7 @@ def run(job):
             raise ValueError('We could not find a public GitHub repository called %s/%s.' % (owner, name))
         head = ls.stdout.split()[0]
         cp = os.path.join(CACHE, key(owner, name) + '.json')
-        if os.path.exists(cp) and not expired(cp):
+        if os.path.exists(cp) and not expired(cp) and json.load(open(cp)).get('v') == analyze.VERSION:
             old = regrade(json.load(open(cp)))
             if old.get('head') == head:
                 job.update(state='done', report=old, progress='done'); return
@@ -171,7 +171,9 @@ def stored(owner, name):
     for base in (SEED, CACHE):
         p = os.path.join(base, key(owner, name) + '.json')
         if os.path.exists(p) and not (base == CACHE and expired(p)):
-            r = regrade(json.load(open(p)))
+            r = json.load(open(p))
+            if base == CACHE and r.get('v') != analyze.VERSION: return None   # made by an older analyzer: check again
+            r = regrade(r)
             if base == SEED: r['seed'] = True
             else: r['expires_at'] = int(os.path.getmtime(p) + KEEP_DAYS * 86400)
             return r

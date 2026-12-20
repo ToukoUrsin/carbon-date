@@ -25,6 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 SLACK = 48 * 3600
 RED_MIN = 3
+VERSION = 10   # stored reports from another version are checked again
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_PATH = os.environ.get('CARBON_CACHE', os.path.join(HERE, 'data', 'registry_cache.json'))
 UA = {'User-Agent': 'carbon-date/1.0 (+https://github.com/ToukoUrsin)'}
