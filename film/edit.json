@@ -81,12 +81,12 @@
   {
    "src": "scenes/v5/f1.mp4",
    "from": 0,
-   "dur": 7
+   "dur": 9
   },
   {
    "src": "scenes/v5/f2.mp4",
    "from": 0,
-   "dur": 9
+   "dur": 7
   },
   {
    "src": "scenes/v5/g1.mp4",
@@ -296,18 +296,19 @@
    "kind": "caption",
    "lines": [
     "it flagged none of 43 honest",
-    "developers ; an AI reading the"
+    "histories."
    ],
    "from": 78.24,
-   "to": 82.79
+   "to": 81.51
   },
   {
    "kind": "caption",
    "lines": [
-    "log caught more fakes."
+    "An AI reading the log caught more",
+    "fakes."
    ],
-   "from": 82.79,
-   "to": 84.7
+   "from": 81.51,
+   "to": 84.55
   },
   {
    "kind": "caption",
@@ -315,24 +316,24 @@
     "On 30 fakes we built, that AI",
     "caught 4."
    ],
-   "from": 84.7,
-   "to": 88.26
+   "from": 84.55,
+   "to": 88.04
   },
   {
    "kind": "caption",
    "lines": [
     "Carbon Date caught 30."
    ],
-   "from": 88.26,
-   "to": 90.43
+   "from": 88.04,
+   "to": 90.2
   },
   {
    "kind": "caption",
    "lines": [
-    "An honest history does not move."
+    "Most honest histories do not move."
    ],
-   "from": 90.95,
-   "to": 93.57
+   "from": 90.97,
+   "to": 93.62
   },
   {
    "kind": "caption",
