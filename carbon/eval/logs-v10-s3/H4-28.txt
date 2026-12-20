@@ -1,0 +1,54 @@
+94c15b0 | author 2026-12-14T23:57:23+02:00 | commit 2026-12-14T23:57:23+02:00 | Merge pull request #4 from vladkens/feat/cargo-solo
+795d0c4 | author 2026-12-14T23:25:49+02:00 | commit 2026-12-14T23:25:49+02:00 | chore: build the image with cargo-solo
+61173ec | author 2026-10-31T03:56:10+02:00 | commit 2026-10-31T03:56:10+02:00 | feat: add weekly upstream API smoke check
+79fc226 | author 2026-08-29T23:49:05+03:00 | commit 2026-08-29T23:49:05+03:00 | fix: preserve json file paths in github badges
+7d36ef8 | author 2026-08-29T22:52:50+03:00 | commit 2026-08-29T22:52:50+03:00 | fix historical import and report dataset growth
+edc2164 | author 2026-08-29T22:49:01+03:00 | commit 2026-08-29T22:49:01+03:00 | chore: deps update
+a19b067 | author 2026-08-22T18:54:33+03:00 | commit 2026-08-22T18:54:52+03:00 | docs: refresh badge showcase and options
+1947007 | author 2026-08-22T18:23:49+03:00 | commit 2026-08-22T18:23:49+03:00 | fix: derive packagephobia colors from package sizes
+d7e0acb | author 2026-08-22T17:44:05+03:00 | commit 2026-08-22T17:44:05+03:00 | feat: badges v0.5
+18bf349 | author 2026-08-12T02:30:03+03:00 | commit 2026-08-12T02:30:03+03:00 | fix: restore packagephobia badges
+471600d | author 2026-08-12T00:24:42+03:00 | commit 2026-08-12T00:24:42+03:00 | chore: update badgelib and rustfmt config
+a03d855 | author 2026-08-10T02:22:38+03:00 | commit 2026-08-10T02:22:38+03:00 | fix: improve pypi badge fallbacks
+02ebb96 | author 2026-08-07T20:50:18+03:00 | commit 2026-08-07T20:50:18+03:00 | feat: add handmade and vibe coded badge presets
+a179ac3 | author 2026-08-03T00:39:27+03:00 | commit 2026-08-03T00:39:27+03:00 | fix: distinguish missing github repos and releases
+afab531 | author 2026-08-03T00:28:23+03:00 | commit 2026-08-03T00:28:23+03:00 | fix: restore chrome web store badges
+8e41903 | author 2026-07-22T03:58:28+03:00 | commit 2026-07-22T03:58:28+03:00 | feat: add github api token rotation
+496f2aa | author 2026-07-22T03:37:34+03:00 | commit 2026-07-22T03:37:34+03:00 | refactor: extract badgelib and flatten app
+06abbf2 | author 2026-07-22T02:19:12+03:00 | commit 2026-07-22T02:19:12+03:00 | chore: deps update
+9653a82 | author 2026-06-02T02:44:39+03:00 | commit 2026-06-02T02:44:39+03:00 | chore: update deps and ci workflow
+e951c27 | author 2025-08-31T22:59:42+03:00 | commit 2025-08-31T22:59:42+03:00 | feat: better discord error message #2
+f6abbb1 | author 2025-08-31T22:41:25+03:00 | commit 2025-08-31T22:41:25+03:00 | chore: update deps
+61a51a2 | author 2025-04-10T05:40:00+03:00 | commit 2025-04-10T05:40:00+03:00 | fix: lint
+a8ea6e9 | author 2025-04-10T04:46:13+03:00 | commit 2025-04-10T04:46:13+03:00 | fix: lint
+7c688cc | author 2025-04-10T03:27:01+03:00 | commit 2025-04-10T03:27:08+03:00 | chore: publish badgelib
+1e9e264 | author 2025-04-10T02:04:36+03:00 | commit 2025-04-10T02:04:36+03:00 | chore: update colors
+78c6b5a | author 2025-04-10T01:36:03+03:00 | commit 2025-04-10T01:36:03+03:00 | chore: update landing
+1f4f451 | author 2025-04-05T22:23:36+03:00 | commit 2025-04-05T22:23:36+03:00 | feat: privacy page
+684ebb4 | author 2025-04-05T21:59:43+03:00 | commit 2025-04-05T21:59:43+03:00 | feat: use DejaVu as default font
+164e0c6 | author 2025-04-05T19:25:04+03:00 | commit 2025-04-05T19:25:04+03:00 | feat: update integrations
+e9d47aa | author 2025-03-24T22:11:12+02:00 | commit 2025-03-24T22:11:12+02:00 | feat: yt, color scales
+0a62ec2 | author 2025-03-24T09:44:35+02:00 | commit 2025-03-24T09:44:35+02:00 | fix: safari rendering
+864ff2e | author 2025-03-22T22:30:35+02:00 | commit 2025-03-22T22:30:35+02:00 | chore: readme fix assets link
+ac595ff | author 2025-03-22T22:25:39+02:00 | commit 2025-03-22T22:25:39+02:00 | ci: fix workflow
+6bca4fe | author 2025-03-22T22:21:41+02:00 | commit 2025-03-22T22:21:41+02:00 | refactor: move badgelib to separate crate
+4785102 | author 2025-03-21T10:14:59+02:00 | commit 2025-03-21T10:14:59+02:00 | chore: site update
+bf8ec80 | author 2025-03-19T12:04:50+02:00 | commit 2025-03-19T12:04:50+02:00 | feat: codecov, docker, cpan, puppetforge & extra pypi
+157d347 | author 2025-03-18T18:34:30+02:00 | commit 2025-03-18T18:34:30+02:00 | feat: more integrations
+81d4f7f | author 2025-03-16T06:12:18+02:00 | commit 2025-03-16T06:12:18+02:00 | feat: cache for all api endpoints
+d2d768f | author 2025-03-16T05:48:20+02:00 | commit 2025-03-16T05:48:20+02:00 | feat: more apis for crates, github, readthedocs
+20bd5c0 | author 2025-03-16T03:21:43+02:00 | commit 2025-03-16T03:21:43+02:00 | feat: support svg/json ext in url
+1119c9e | author 2025-03-15T07:53:25+02:00 | commit 2025-03-15T07:53:25+02:00 | feat: scale & cache params
+fedad7b | author 2025-03-14T07:34:55+02:00 | commit 2025-03-14T07:34:55+02:00 | docs: polishing
+39d9818 | author 2025-03-14T07:19:30+02:00 | commit 2025-03-14T07:19:30+02:00 | docs: spelling
+9ef9e08 | author 2025-03-14T07:15:15+02:00 | commit 2025-03-14T07:15:15+02:00 | docs: fix images
+2689a6a | author 2025-03-14T07:01:39+02:00 | commit 2025-03-14T07:01:39+02:00 | docs: update readme
+9e1d7fe | author 2025-03-12T06:47:33+02:00 | commit 2025-03-12T06:47:33+02:00 | feat: error handling; css to assets
+abba7c7 | author 2025-03-10T06:44:37+02:00 | commit 2025-03-10T06:44:37+02:00 | refactor: styles
+0b97c80 | author 2025-03-10T03:01:31+02:00 | commit 2025-03-10T03:01:31+02:00 | feat: even better rendering
+ef3036e | author 2025-03-10T01:29:38+02:00 | commit 2025-03-10T01:29:38+02:00 | feat: better rendering
+c3cd422 | author 2025-03-09T21:28:10+02:00 | commit 2025-03-09T21:28:10+02:00 | chore: move badges to separate module & add clippy
+c36edeb | author 2025-03-09T19:48:31+02:00 | commit 2025-03-09T19:48:31+02:00 | docs: readme update
+3766f54 | author 2025-03-09T19:42:24+02:00 | commit 2025-03-09T19:42:24+02:00 | chore: rust 2024 edition
+bdc1cde | author 2025-02-16T01:34:44+02:00 | commit 2025-02-16T01:34:44+02:00 | build: fix
+6fb4454 | author 2025-02-16T00:27:47+02:00 | commit 2025-02-16T00:27:47+02:00 | squash, update, prepare for publish

@@ -1,0 +1,175 @@
+a8ca312 | author 2026-01-05T17:28:00+01:00 | commit 2026-01-05T17:28:00+01:00 | perf(luaJIT): use LuaJIT stringbuffers, if present. Fixes #67 (#78)
+9e13863 | author 2026-01-05T10:37:18+01:00 | commit 2026-01-05T10:37:18+01:00 | chore(ci): run make perf after each make test
+5149528 | author 2026-01-05T10:33:17+01:00 | commit 2026-01-05T10:33:17+01:00 | chore: update Makefile to modern Luarocks command options
+e981c2b | author 2026-01-05T10:25:08+01:00 | commit 2026-01-05T10:25:08+01:00 | perf: respect depth limit in countCycles (#77)
+1c56309 | author 2026-01-05T10:12:07+01:00 | commit 2026-01-05T10:12:07+01:00 | refactor: luaKeywords is now created from a string (#76)
+22a22ce | author 2025-11-03T07:01:20-08:00 | commit 2025-11-03T16:01:20+01:00 | chore(ci): rebuild source and fix/update GHA (#74)
+783a088 | author 2025-04-29T18:46:45+02:00 | commit 2025-04-29T18:46:45+02:00 | docs(README): fix typo in example. Fixes #69 (#72)
+56fedf7 | author 2025-04-29T12:30:55-04:00 | commit 2025-04-29T18:30:55+02:00 | docs(readme): Insert missing word inferred from context (#68)
+8686162 | author 2023-01-22T22:03:37+01:00 | commit 2023-01-22T22:03:37+01:00 | make inspect work without rawget (#63)
+b738a52 | author 2023-01-19T13:16:48+01:00 | commit 2023-01-19T13:16:48+01:00 | escape table keys that map to lua keywords (#59)
+bac5932 | author 2023-01-19T13:15:39+01:00 | commit 2023-01-19T13:15:39+01:00 | typo fix (#61)
+9c8a68d | author 2022-03-29T13:46:07+02:00 | commit 2022-03-29T13:46:07+02:00 | (chore) add 3.1.3 rockspec
+691eea1 | author 2022-03-18T13:49:10+01:00 | commit 2022-03-18T13:49:10+01:00 | docs(changelog) 3.1.3
+f18082a | author 2022-03-18T13:44:36+01:00 | commit 2022-03-18T13:44:36+01:00 | (perf) introduce perf test harness and refactor (#54)
+2d842fb | author 2022-02-13T22:29:13+01:00 | commit 2022-02-13T22:29:13+01:00 | (ci) add separate luacheck step and generation check (#53)
+35ed97a | author 2022-02-08T23:18:59+01:00 | commit 2022-02-08T23:18:59+01:00 | (docs) add Contributing section to Readme
+2012c71 | author 2022-02-08T23:18:10+01:00 | commit 2022-02-08T23:18:10+01:00 | (chore) add luacheck to Makefile
+3c7414a | author 2022-02-08T22:56:03+01:00 | commit 2022-02-08T22:56:03+01:00 | (refactor) rewrite using Teal (#52)
+c6472bc | author 2021-11-12T13:51:09+01:00 | commit 2021-11-12T13:51:21+01:00 | add 3.1.2 rockspec
+d4936f7 | author 2021-11-12T13:11:02+01:00 | commit 2021-11-12T13:51:21+01:00 | changelog for 3.1.2
+a74242c | author 2021-11-12T12:58:38+01:00 | commit 2021-11-12T12:58:38+01:00 | Merge pull request #49 from kikito/fix-del-escape
+f6c3f0b | author 2021-11-12T12:54:49+01:00 | commit 2021-11-12T12:54:49+01:00 | replace travis by github actions
+df482c6 | author 2021-11-12T10:48:57+01:00 | commit 2021-11-12T10:48:57+01:00 | escape DEL character. fixes #40
+b611db6 | author 2018-04-06T23:14:00+02:00 | commit 2018-04-06T23:14:00+02:00 | allow using inspect inside __tostring metamethods without errors
+bebc212 | author 2018-03-19T19:07:59+01:00 | commit 2018-03-19T19:07:59+01:00 | Merge pull request #37 from kikito/rawpairs
+9dc10c9 | author 2018-03-11T23:50:30+01:00 | commit 2018-03-19T19:04:07+01:00 | Ignore __pairs when iterating over tables
+b6bb292 | author 2018-02-18T22:59:44+02:00 | commit 2018-02-18T22:59:44+02:00 | ignore metatables with __metatable field set to non-nil non-table values
+78a91c4 | author 2018-01-02T13:16:49+01:00 | commit 2018-01-02T13:16:49+01:00 | 3.1.1 rockspec
+7fc6126 | author 2018-01-02T13:15:24+01:00 | commit 2018-01-02T13:15:24+01:00 | update changelog
+1faab78 | author 2018-01-02T13:07:34+01:00 | commit 2018-01-02T13:07:34+01:00 | luacheck fix
+e95f348 | author 2018-01-02T13:02:45+01:00 | commit 2018-01-02T13:02:45+01:00 | Merge pull request #34 from akopytov/master
+a4a63bb | author 2017-12-24T10:26:49+03:00 | commit 2017-12-24T11:15:16+03:00 | Support LuaJIT cdata and ctype values in Inspector:putValue().
+a384174 | author 2016-04-10T20:54:14+02:00 | commit 2016-04-10T20:54:14+02:00 | updates version to 3.1.0
+69fc645 | author 2016-04-10T20:47:46+02:00 | commit 2016-04-10T20:47:46+02:00 | simplifies id generation. Fixes #28
+dca60a2 | author 2016-04-10T13:52:01+02:00 | commit 2016-04-10T13:52:01+02:00 | Renaming of variables and spacing
+bdf85c8 | author 2016-04-10T13:51:20+02:00 | commit 2016-04-10T13:51:20+02:00 | Splits specs into two, to illustrate the different handling of escaped control chars
+1ca5576 | author 2016-04-10T13:49:47+02:00 | commit 2016-04-10T13:49:47+02:00 | Retab & spacing
+f8da52c | author 2016-04-08T19:42:55+02:00 | commit 2016-04-08T19:42:55+02:00 | Merge branch 'zerochars' of https://github.com/andreashofer123/inspect.lua into andreashofer123-zerochars
+86a7d70 | author 2016-03-06T17:15:46+01:00 | commit 2016-04-08T19:38:09+02:00 | adds new rockspec
+3300ae7 | author 2016-04-08T19:26:28+02:00 | commit 2016-04-08T19:26:28+02:00 | Merge pull request #27 from andreashofer123/tostring
+833b0bc | author 2016-04-04T01:41:02+02:00 | commit 2016-04-04T01:41:02+02:00 | Merge pull request #26 from andreashofer123/process
+1f54536 | author 2016-04-03T19:43:01+02:00 | commit 2016-04-03T20:13:05+02:00 | changed function processRecursive
+e091fcd | author 2016-04-03T20:00:37+02:00 | commit 2016-04-03T20:08:15+02:00 | changed 'tostring' from a field of inspect to a local variable
+864066c | author 2016-04-03T19:51:48+02:00 | commit 2016-04-03T19:51:48+02:00 | added more control characters to test case
+ef3ae6b | author 2016-03-31T21:22:23+02:00 | commit 2016-03-31T21:22:23+02:00 | alternative implementation to fix problem with Lua 5.1
+61d0290 | author 2016-03-31T20:20:50+02:00 | commit 2016-03-31T20:20:50+02:00 | fix problem reported by coverage analysis
+89588bd | author 2016-03-31T20:13:35+02:00 | commit 2016-03-31T20:13:35+02:00 | fix problem reported by luacheck
+2a5205e | author 2016-03-29T21:58:17+02:00 | commit 2016-03-30T19:33:20+02:00 | fix problem with escaping zero and other control characters
+d051ae0 | author 2016-03-29T22:53:26+02:00 | commit 2016-03-29T22:53:26+02:00 | fix endless recursion when using inspect to reimplement global tostring
+d372d2a | author 2016-03-29T22:14:10+02:00 | commit 2016-03-29T22:14:10+02:00 | fix problem with recursive tables when using the 'process' option
+a998635 | author 2016-03-06T17:15:06+01:00 | commit 2016-03-06T17:15:06+01:00 | bumps version to 3.0.3 and updates changelog
+5673f23 | author 2016-03-06T17:06:14+01:00 | commit 2016-03-06T17:06:14+01:00 | Stops relying on rawlen/# to calculate the length of the sequence part of a table
+74643ae | author 2016-03-06T16:08:55+01:00 | commit 2016-03-06T16:08:55+01:00 | updates travis to include coverage & static analysis
+0d468cb | author 2015-11-28T14:11:41+01:00 | commit 2015-11-28T14:11:41+01:00 | adds new rockspec file
+a23e03d | author 2015-11-28T14:10:17+01:00 | commit 2015-11-28T14:10:17+01:00 | bumps version to 3.0.2
+efa8b85 | author 2015-11-28T14:07:35+01:00 | commit 2015-11-28T14:07:35+01:00 | Merge pull request #23 from mpeterv/fix-weak-tables
+daaefbd | author 2015-11-27T14:04:02+03:00 | commit 2015-11-27T14:53:56+03:00 | Do not allow collecting weak tables while they are being inspected
+2213313 | author 2015-11-21T17:26:31+01:00 | commit 2015-11-21T17:26:31+01:00 | add new rockspec
+d4efbb9 | author 2015-11-21T17:23:34+01:00 | commit 2015-11-21T17:23:34+01:00 | bump version to 3.0.1
+e9dc27a | author 2015-11-21T17:19:53+01:00 | commit 2015-11-21T17:19:53+01:00 | Adds a test for __len and uses _G.rawlen instead of rawlen to avoid warnings
+144dec3 | author 2015-11-21T17:17:13+01:00 | commit 2015-11-21T17:17:13+01:00 | Merge pull request #21 from Nymphium/get_t_length_with_rawlen
+4f9761b | author 2015-11-21T17:13:48+01:00 | commit 2015-11-21T17:13:48+01:00 | fixes __len issue using rawlen instead of #t in a couple places
+162d497 | author 2015-11-21T17:10:23+01:00 | commit 2015-11-21T17:10:23+01:00 | second attempt at fixing travis
+f01a007 | author 2015-11-21T17:08:09+01:00 | commit 2015-11-21T17:08:09+01:00 | attempts to fix failing travis
+387a2f6 | author 2015-11-21T17:04:28+01:00 | commit 2015-11-21T17:04:28+01:00 | adds test for rawlen
+3392fa6 | author 2015-11-20T23:51:44+09:00 | commit 2015-11-20T23:51:44+09:00 | just use # for Lua 5.1
+3d27a54 | author 2015-11-13T22:11:17+01:00 | commit 2015-11-13T22:11:17+01:00 | uses hererocks in travis
+6c1a22c | author 2015-11-13T05:58:04+09:00 | commit 2015-11-13T05:58:04+09:00 | implement simple rawlen function for Lua 5.1
+ec524df | author 2015-11-13T05:35:01+09:00 | commit 2015-11-13T05:35:01+09:00 | avoid __len metamethod
+96a1e6c | author 2014-11-19T17:59:18+01:00 | commit 2014-11-19T17:59:18+01:00 | Merge pull request #19 from mpeterv/fix-spec
+47e186d | author 2014-11-19T17:57:37+01:00 | commit 2014-11-19T17:57:37+01:00 | Merge pull request #18 from mpeterv/remove-redundant-function
+373d56d | author 2014-11-18T20:02:55+03:00 | commit 2014-11-18T20:02:55+03:00 | Fix order of arguments in assertions
+b2217c6 | author 2014-11-18T19:42:53+03:00 | commit 2014-11-18T19:42:53+03:00 | Remove redundant `escapeChar` function
+54d2c28 | author 2014-09-21T11:39:20+02:00 | commit 2014-09-21T11:39:20+02:00 | changelog moved to its own file
+8df8cd8 | author 2014-09-21T11:25:29+02:00 | commit 2014-09-21T11:27:36+02:00 | upped version. Fixes #17
+334e5cb | author 2014-09-20T16:14:47+02:00 | commit 2014-09-20T16:14:47+02:00 | Update README.md
+0997a4e | author 2014-09-20T10:51:01+02:00 | commit 2014-09-20T10:51:01+02:00 | Update README.md
+cdaefcf | author 2014-09-19T23:05:04+02:00 | commit 2014-09-19T23:05:04+02:00 | rockspec for inspect 3.0
+e4a9c87 | author 2014-09-19T22:56:57+02:00 | commit 2014-09-19T22:56:57+02:00 | remove redundant describe block
+f153849 | author 2014-09-19T22:54:35+02:00 | commit 2014-09-19T22:54:35+02:00 | remove unused values & params
+3eb9c65 | author 2014-09-19T22:52:10+02:00 | commit 2014-09-19T22:52:10+02:00 | fix inconsistent var name
+182e6f2 | author 2014-09-19T22:50:48+02:00 | commit 2014-09-19T22:50:48+02:00 | Fix float keys being masked in tables with array elements
+99deb52 | author 2014-09-19T22:35:07+02:00 | commit 2014-09-19T22:35:07+02:00 | refactor out commacontrol method
+e353389 | author 2014-09-15T10:51:02+02:00 | commit 2014-09-15T10:51:02+02:00 | Touch stuff about license. Add change log
+103e8e8 | author 2014-09-15T10:49:48+02:00 | commit 2014-09-15T10:49:48+02:00 | Remove deprecated stuff from read me
+c22d338 | author 2014-09-15T10:49:12+02:00 | commit 2014-09-15T10:49:12+02:00 | Fix process example in README
+33af4ee | author 2014-09-13T14:44:56+02:00 | commit 2014-09-13T14:44:56+02:00 | update travis
+99e8c03 | author 2014-09-13T12:33:20+02:00 | commit 2014-09-13T12:33:20+02:00 | newline & indent options
+9054ee1 | author 2014-09-13T12:12:41+02:00 | commit 2014-09-13T12:12:41+02:00 | <key>, <metatable> -> inspect.KEY, inspect.METATABLE
+1fb5373 | author 2014-09-12T15:36:38+02:00 | commit 2014-09-12T15:36:38+02:00 | Use '<key>' and '<metatable> on keys correctly
+b9b780c | author 2014-09-07T22:32:31+02:00 | commit 2014-09-07T22:32:31+02:00 | unindent in specs
+9ce951f | author 2014-09-07T17:54:37+02:00 | commit 2014-09-07T17:54:37+02:00 | updated readme with wishes
+d07147e | author 2014-08-21T20:15:25+02:00 | commit 2014-08-21T20:15:25+02:00 | transform back into metatable-based object-orientation
+2961caa | author 2014-08-16T19:44:35+02:00 | commit 2014-08-16T19:44:35+02:00 | process option handles keys as well as items
+5ecaca9 | author 2014-08-16T16:50:29+02:00 | commit 2014-08-16T16:50:29+02:00 | better test names
+e74c899 | author 2014-08-16T16:35:24+02:00 | commit 2014-08-16T16:35:24+02:00 | refactor processRecursive
+a1b30ad | author 2014-07-06T18:44:31+02:00 | commit 2014-07-06T18:44:31+02:00 | process now handles most values. But what to do with keys?
+7195bfa | author 2014-07-06T17:24:37+02:00 | commit 2014-07-06T17:24:37+02:00 | remove filter option
+e67a747 | author 2014-03-16T04:08:55+01:00 | commit 2014-03-16T04:08:55+01:00 | Merge pull request #14 from ignacio/patch-1
+ddf5d00 | author 2014-03-15T17:49:59-07:00 | commit 2014-03-15T17:49:59-07:00 | Still mentions telescope
+afb37ab | author 2014-03-10T17:43:10+01:00 | commit 2014-03-10T17:43:10+01:00 | Merge pull request #13 from cota/for-kikito
+6d3a72e | author 2014-03-10T12:30:23-04:00 | commit 2014-03-10T12:35:14-04:00 | README: fix typos
+a2ccd92 | author 2014-02-09T18:42:38+01:00 | commit 2014-02-09T18:42:38+01:00 | extend filter with a path parameter. Fixes #12
+b718a2e | author 2014-01-09T04:02:16-08:00 | commit 2014-01-09T04:02:16-08:00 | Merge pull request #10 from Kodiologist/escaping
+fbb524a | author 2014-01-07T10:57:42-05:00 | commit 2014-01-07T10:57:42-05:00 | removed use of string.quote("%q", str)
+0303fec | author 2014-01-07T09:21:59-05:00 | commit 2014-01-07T09:23:20-05:00 | tweaked string escaping, fixing GH-9
+588486a | author 2014-01-07T09:20:31-05:00 | commit 2014-01-07T09:23:20-05:00 | removed ineffectual entry in controlCharsTranslation
+a5291a2 | author 2014-01-07T09:00:54-05:00 | commit 2014-01-07T09:23:11-05:00 | renamed "unescape" functions to "escape"
+6373d77 | author 2014-01-07T08:56:10-05:00 | commit 2014-01-07T08:56:28-05:00 | added more escaping tests
+cef9f42 | author 2013-09-15T22:22:34+02:00 | commit 2013-09-15T22:22:34+02:00 | .
+da707f5 | author 2013-09-15T14:35:48+02:00 | commit 2013-09-15T14:35:48+02:00 | added 2.0-1 rockspec
+42c17ee | author 2013-09-15T14:27:49+02:00 | commit 2013-09-15T14:27:49+02:00 | moved rockspec to rockspec folder
+455fc40 | author 2013-09-15T13:32:39+02:00 | commit 2013-09-15T13:32:39+02:00 | updated version to 2.0.0
+e47dbfc | author 2013-09-15T13:32:04+02:00 | commit 2013-09-15T13:32:04+02:00 | updated README to the latest options
+76138d8 | author 2013-09-15T13:02:45+02:00 | commit 2013-09-15T13:02:45+02:00 | added filter option
+8a65da6 | author 2013-09-15T11:23:01+02:00 | commit 2013-09-15T11:23:01+02:00 | made depth an options parameter
+e898803 | author 2013-09-14T18:14:52+02:00 | commit 2013-09-14T18:14:52+02:00 | reordering of code in inspect.lua
+0de3c69 | author 2013-09-14T18:12:47+02:00 | commit 2013-09-14T18:12:47+02:00 | made inspect.lua not object-oriented
+7a0dae8 | author 2013-09-14T17:06:06+02:00 | commit 2013-09-14T17:06:06+02:00 | renamed comma variable
+c34213d | author 2013-09-14T16:45:31+02:00 | commit 2013-09-14T16:45:31+02:00 | refactor type sorting
+04aea86 | author 2013-09-14T16:12:24+02:00 | commit 2013-09-14T16:12:24+02:00 | refactoring of id-related metatables
+67f12d3 | author 2013-09-14T05:24:39-07:00 | commit 2013-09-14T05:24:39-07:00 | Merge pull request #7 from CheyiLin/master
+e15c40b | author 2013-09-14T13:17:48+02:00 | commit 2013-09-14T13:17:48+02:00 | moved to MIT license
+e6e4d07 | author 2013-06-27T18:05:19+08:00 | commit 2013-06-27T18:05:19+08:00 | add luajit cdata test
+59e9894 | author 2013-06-27T18:03:26+08:00 | commit 2013-06-27T18:03:26+08:00 | remove local declarations at the top
+2a0214c | author 2013-06-19T22:59:34+08:00 | commit 2013-06-19T22:59:34+08:00 | remove duplicated declaration
+f9575fd | author 2013-06-19T19:33:16+08:00 | commit 2013-06-19T19:33:16+08:00 | arbitrary type support (e.g., LuaJIT's cdata)
+091b62c | author 2013-01-21T00:51:44+01:00 | commit 2013-01-21T00:51:44+01:00 | bump to v1.2.1
+2b502e1 | author 2013-01-21T00:49:22+01:00 | commit 2013-01-21T00:49:22+01:00 | fixed metatable-related loop when a table is its own index. References #4
+1514d86 | author 2013-01-20T17:23:36+01:00 | commit 2013-01-20T17:23:36+01:00 | fix overflow when a table is its own metatable. References #4
+0571e63 | author 2013-01-20T17:07:41+01:00 | commit 2013-01-20T17:07:41+01:00 | use busted for specs instead of telescope
+e2fe882 | author 2013-01-02T01:59:15+01:00 | commit 2013-01-02T01:59:15+01:00 | Update README.md
+ce32697 | author 2013-01-02T01:53:53+01:00 | commit 2013-01-02T01:53:53+01:00 | Update .travis.yml
+8c78b64 | author 2013-01-01T16:50:54-08:00 | commit 2013-01-01T16:50:54-08:00 | Create .travis.yml
+33cda55 | author 2012-11-05T23:37:53+01:00 | commit 2012-11-05T23:37:53+01:00 | updated rockspec
+8c1e844 | author 2012-11-03T20:23:43+01:00 | commit 2012-11-03T20:23:43+01:00 | added rockspec
+14a63ac | author 2012-11-03T15:17:14+01:00 | commit 2012-11-03T15:17:14+01:00 | transformed inspect into a callable table with _VERSION attribute
+9df9eaf | author 2012-10-30T00:21:31+01:00 | commit 2012-10-30T00:21:31+01:00 | updated README
+3c74d1c | author 2012-10-30T00:17:50+01:00 | commit 2012-10-30T00:17:50+01:00 | updated README
+66ffbd5 | author 2012-10-30T00:05:39+01:00 | commit 2012-10-30T00:05:39+01:00 | bumped version to 1.2.0
+4cffae8 | author 2012-10-30T00:02:12+01:00 | commit 2012-10-30T00:02:12+01:00 | updated README with the new changes
+f4eceb5 | author 2012-10-29T23:41:56+01:00 | commit 2012-10-29T23:41:56+01:00 | spacing in spec
+78c4643 | author 2012-10-29T23:32:44+01:00 | commit 2012-10-29T23:32:44+01:00 | made depth default to infinite
+b744b7f | author 2012-10-29T23:26:49+01:00 | commit 2012-10-29T23:26:49+01:00 | removed table ids from tables that appear less than twice. Fixes #2
+d01950c | author 2012-10-29T21:11:20+01:00 | commit 2012-10-29T21:11:20+01:00 | removed should from specs. fixes #3
+fa1ef66 | author 2012-10-29T21:05:31+01:00 | commit 2012-10-29T21:05:31+01:00 | other minor refactors
+282800b | author 2012-10-29T20:49:20+01:00 | commit 2012-10-29T20:49:20+01:00 | small refactor
+54ef1b0 | author 2011-12-05T19:51:36+01:00 | commit 2011-12-05T19:51:36+01:00 | Update README.textile
+6099c50 | author 2011-08-13T00:53:48+02:00 | commit 2011-08-13T00:53:48+02:00 | v1.1.1
+4c92bad | author 2011-08-13T00:52:55+02:00 | commit 2011-08-13T00:52:55+02:00 | simplified spec running. Added new instructions for it. Managed case where __toString throws an error. Made local a function that was global by mistake
+ca9e012 | author 2011-05-10T00:48:23+02:00 | commit 2011-05-10T00:48:23+02:00 | edited README
+8804f4f | author 2011-05-10T00:31:56+02:00 | commit 2011-05-10T00:31:56+02:00 | added counters for functions, tables, userdata and threads. updated to v1.1
+3f50db4 | author 2011-04-25T05:13:26-07:00 | commit 2011-04-25T05:13:26-07:00 | Edited BSD-LICENSE.txt via GitHub
+b0d37e5 | author 2011-04-24T15:07:18+02:00 | commit 2011-04-24T15:07:18+02:00 | fixed comment typos
+1583bad | author 2011-04-24T02:49:32+02:00 | commit 2011-04-24T02:49:32+02:00 | updating version to 1.0
+73af6ba | author 2011-04-24T02:46:52+02:00 | commit 2011-04-24T02:46:52+02:00 | updated readme
+f46ce9b | author 2011-04-24T02:09:24+02:00 | commit 2011-04-24T02:09:24+02:00 | added __tostring comment at the beginning, if possible
+395b02e | author 2011-04-24T01:39:05+02:00 | commit 2011-04-24T01:39:05+02:00 | added metatable support
+4ddef3c | author 2011-04-24T01:26:10+02:00 | commit 2011-04-24T01:26:10+02:00 | refactorized putTable & comma control
+845a045 | author 2011-04-24T01:19:49+02:00 | commit 2011-04-24T01:19:49+02:00 | refactorized level control
+c25b42a | author 2011-04-24T01:11:51+02:00 | commit 2011-04-24T01:11:51+02:00 | keys sorting is now explicitly tested
+80feaaf | author 2011-04-24T01:02:05+02:00 | commit 2011-04-24T01:02:05+02:00 | Depth control also working on keys
+4572d02 | author 2011-04-24T00:46:43+02:00 | commit 2011-04-24T00:46:43+02:00 | I didnt commit the right stuff on previous commit. fixing that
+71bf1a8 | author 2011-04-24T00:43:55+02:00 | commit 2011-04-24T00:43:55+02:00 | depth works on values. It was too easy
+4e3eb10 | author 2011-04-24T00:16:36+02:00 | commit 2011-04-24T00:16:36+02:00 | tables working quite well, I am happy :)
+b51be52 | author 2011-04-24T00:04:45+02:00 | commit 2011-04-24T00:04:45+02:00 | nested dictionary tables start working
+51153a3 | author 2011-04-23T23:29:52+02:00 | commit 2011-04-23T23:29:52+02:00 | first tests with dictionary-type table are passing!
+ecf208a | author 2011-04-23T21:33:03+02:00 | commit 2011-04-23T21:33:03+02:00 | organized tests into groups
+87b3e1d | author 2011-04-23T21:00:41+02:00 | commit 2011-04-23T21:00:41+02:00 | strings were a bit difficult
+b8286f8 | author 2011-04-23T20:17:43+02:00 | commit 2011-04-23T20:17:43+02:00 | nested tables
+77104ea | author 2011-04-23T20:07:57+02:00 | commit 2011-04-23T20:07:57+02:00 | simple arrays
+b66508c | author 2011-04-23T19:50:11+02:00 | commit 2011-04-23T19:50:11+02:00 | you are right. scrapping everything over and starting again
+3d38403 | author 2011-04-23T19:48:43+02:00 | commit 2011-04-23T19:48:43+02:00 | allright, so you just wrote a bunch of code without writing any tests. Now scrap it and start over, writing those damn tests!
+afb50da | author 2011-04-21T01:12:23+02:00 | commit 2011-04-21T01:12:23+02:00 | initial commit
+14bbbdc | author 2011-04-21T01:11:42+02:00 | commit 2011-04-21T01:11:42+02:00 | initial commit

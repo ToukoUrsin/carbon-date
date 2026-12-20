@@ -1,0 +1,19 @@
+7a0a889 | author 2026-12-17T20:26:57+00:00 | commit 2026-12-17T20:26:57+00:00 | Claim code removal and security hardening
+3add619 | author 2026-12-10T20:30:46+00:00 | commit 2026-12-10T20:30:46+00:00 | Harden session and storage handling
+26347e5 | author 2026-12-10T20:17:02+00:00 | commit 2026-12-10T20:17:02+00:00 | Add report for missing upload files
+405cea8 | author 2026-12-10T20:01:45+00:00 | commit 2026-12-10T20:01:45+00:00 | Harden upload quota and cross-tab logout
+a9f1917 | author 2026-12-10T19:41:29+00:00 | commit 2026-12-10T19:41:29+00:00 | Post-quantum support
+b6dc597 | author 2026-11-19T11:05:26+00:00 | commit 2026-11-19T11:05:26+00:00 | Harden share-link downloads and anonymous upload controls
+883af75 | author 2026-09-12T22:49:40+01:00 | commit 2026-09-12T22:49:40+01:00 | Display 'Unlimited' download limit; update defaults
+acecb6b | author 2026-07-25T11:16:35+01:00 | commit 2026-07-25T11:16:35+01:00 | Simplify claim code and revoke field wording
+fdd5201 | author 2026-07-25T11:06:16+01:00 | commit 2026-07-25T11:06:16+01:00 | Simplify share link page copy options for non-technical users
+143c774 | author 2026-06-13T03:26:55+01:00 | commit 2026-06-13T03:26:55+01:00 | Support mounting Fuse under a sub-path (FUSE_BASE_PATH)
+9072f3b | author 2026-06-08T03:03:49+01:00 | commit 2026-06-08T03:03:49+01:00 | Make download errors accessible and prevent stale cached client code
+3713b1b | author 2026-06-06T13:34:27+01:00 | commit 2026-06-06T13:34:27+01:00 | Added an optional and private account system and worked around browser limits when uploading and downloading files.
+60cee65 | author 2026-05-29T22:55:50+01:00 | commit 2026-05-29T22:55:50+01:00 | Fixed a bug where the download progress would get stuck at 50% when the download was working fine.
+0382ee4 | author 2026-05-15T19:56:58+01:00 | commit 2026-05-15T19:56:58+01:00 | Add chunked uploads for proxied large files
+bf54073 | author 2026-05-15T19:26:15+01:00 | commit 2026-05-15T19:26:15+01:00 | Fix large encrypted upload handling
+c5b6a8d | author 2026-04-22T16:04:51+01:00 | commit 2026-04-22T16:04:51+01:00 | Fixed a bug where downloads would fail when the download limit was set to 1, even if no one tried to download the file in the first place.
+41305a5 | author 2026-04-21T15:20:15+01:00 | commit 2026-04-21T15:20:15+01:00 | Add claim codes and owner revoke flow
+2741030 | author 2026-04-21T11:27:39+01:00 | commit 2026-04-21T11:27:39+01:00 | Added source code and readme
+ce6745f | author 2026-04-21T11:25:02+01:00 | commit 2026-04-21T11:25:02+01:00 | Initial commit

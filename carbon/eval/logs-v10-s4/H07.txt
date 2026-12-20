@@ -1,0 +1,12 @@
+e7cecad | author 2025-02-21T11:04:07-05:00 | commit 2025-02-21T11:04:07-05:00 | Added readme
+bad33d1 | author 2025-02-12T18:31:15-05:00 | commit 2025-02-12T18:31:15-05:00 | Fixed nested scope handling where stack was smashed, also added examples
+656f519 | author 2025-02-12T16:40:46-05:00 | commit 2025-02-12T16:40:46-05:00 | Merge branch 'main' of github.com:adam-mcdaniel/clover
+fb1b834 | author 2025-02-12T16:40:42-05:00 | commit 2025-02-12T16:40:42-05:00 | Added pointer element type equality checking and extern function semantics checking
+968ccac | author 2025-02-12T14:08:49-05:00 | commit 2025-02-12T14:08:49-05:00 | Create LICENSE
+63f2b16 | author 2025-02-12T12:25:43-05:00 | commit 2025-02-12T12:25:43-05:00 | Fixed bug where functions could be applied with wrong number of args
+baedc51 | author 2025-02-11T19:59:07-05:00 | commit 2025-02-11T19:59:07-05:00 | Updated struct name
+4bf7db4 | author 2025-02-11T19:52:05-05:00 | commit 2025-02-11T19:52:05-05:00 | Changed name to clover
+f31e4c7 | author 2025-02-11T18:46:38-05:00 | commit 2025-02-11T18:46:38-05:00 | Fix history path
+b3756d3 | author 2025-02-11T18:45:59-05:00 | commit 2025-02-11T18:45:59-05:00 | Use clang instead of GCC
+b21b21c | author 2025-02-11T13:23:23-05:00 | commit 2025-02-11T13:23:23-05:00 | Added indexing
+150277f | author 2025-02-08T05:34:26-05:00 | commit 2025-02-08T05:34:26-05:00 | Working!

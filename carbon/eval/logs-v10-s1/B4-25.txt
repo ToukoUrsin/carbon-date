@@ -1,0 +1,68 @@
+93c3c77 | author 2026-12-11T20:55:51+01:00 | commit 2026-12-11T20:55:51+01:00 | chore(main): release 1.6.0 (#88)
+c91dfc7 | author 2026-12-11T19:27:13+01:00 | commit 2026-12-11T19:27:13+01:00 | feat: rename project to Eris (#87)
+6346ac2 | author 2026-11-27T18:21:34+01:00 | commit 2026-11-27T18:21:34+01:00 | chore(main): release 1.5.0 (#85)
+11c8976 | author 2026-11-27T17:12:22+01:00 | commit 2026-11-27T17:12:22+01:00 | feat: store document content and sections, add document command and m… (#84)
+d5c06b1 | author 2026-11-27T16:27:43+01:00 | commit 2026-11-27T16:27:43+01:00 | chore(main): release 1.4.1 (#81)
+3feeed9 | author 2026-10-26T15:43:39+01:00 | commit 2026-10-26T15:43:39+01:00 | fix(pdf): keep a deadline's interrupt from racing the calls into PDFium (#79)
+cd8d248 | author 2026-09-23T13:18:46+01:00 | commit 2026-09-23T13:18:46+01:00 | chore(main): release 1.4.0 (#78)
+bec66f1 | author 2026-09-23T12:27:48+01:00 | commit 2026-09-23T12:27:48+01:00 | feat: index PDF, Word, OpenDocument, PowerPoint, Excel and RTF documents (#77)
+89213ae | author 2026-09-23T11:04:23+01:00 | commit 2026-09-23T11:04:23+01:00 | chore(main): release 1.3.0 (#76)
+84d3589 | author 2026-08-07T10:35:19+01:00 | commit 2026-08-07T10:35:19+01:00 | feat(api): list space keys through indexerapi.Spaces (#75)
+bb195db | author 2026-05-29T15:23:37+01:00 | commit 2026-05-29T15:26:39+01:00 | chore(main): release 1.2.0 (#74)
+dd14e44 | author 2026-05-21T10:01:29+01:00 | commit 2026-05-21T10:01:29+01:00 | feat(stats): report documents and chunks per source (#73)
+30e1d06 | author 2026-05-21T09:26:13+01:00 | commit 2026-05-21T09:26:13+01:00 | chore(main): release 1.1.0 (#72)
+6f0b81d | author 2026-05-19T18:04:32+01:00 | commit 2026-05-19T18:04:32+01:00 | feat(api): expose configuration settings through indexerapi (#71)
+ad7680d | author 2026-05-19T16:55:48+01:00 | commit 2026-05-19T16:55:48+01:00 | chore(main): release 1.0.0 (#65)
+d54f994 | author 2026-05-19T16:31:20+01:00 | commit 2026-05-19T16:31:20+01:00 | feat: index plain folders of Markdown and text files as a files source (#70)
+e381cad | author 2026-05-19T15:37:24+01:00 | commit 2026-05-19T15:37:24+01:00 | feat: weight query results by source (#69)
+d478e24 | author 2026-05-19T14:50:48+01:00 | commit 2026-05-19T14:50:48+01:00 | feat: remove one source from an index with --remove-source (#68)
+3c6d0fc | author 2026-05-14T21:18:52+01:00 | commit 2026-05-14T21:18:52+01:00 | feat: report index progress as JSON events with --progress (#67)
+aa58669 | author 2026-05-07T14:32:36+01:00 | commit 2026-05-07T14:32:36+01:00 | feat: filter and facet query results by source (#66)
+7adf485 | author 2026-04-30T16:32:19+01:00 | commit 2026-04-30T16:32:19+01:00 | feat!: index several sources into one database (#64)
+1125445 | author 2026-04-30T16:22:35+01:00 | commit 2026-04-30T16:22:35+01:00 | chore(main): release 0.9.1 (#63)
+82129f7 | author 2026-04-30T14:55:13+01:00 | commit 2026-04-30T14:55:13+01:00 | fix(db): WAL mode, busy timeout and a cross-process lock for rebuild (#62)
+d1d0edd | author 2026-04-30T13:26:09+01:00 | commit 2026-04-30T13:26:09+01:00 | chore(deps): bump go.yaml.in/yaml/v3 (#60)
+a8a4971 | author 2026-04-30T13:06:47+01:00 | commit 2026-04-30T13:06:47+01:00 | chore(main): release 0.9.0 (#58)
+36ea17c | author 2026-04-13T19:28:26+01:00 | commit 2026-04-13T19:28:26+01:00 | feat(index): add --fail-if-stale (#57)
+53dfdcb | author 2026-04-13T18:15:31+01:00 | commit 2026-04-13T18:15:31+01:00 | chore(main): release 0.8.0 (#55)
+70802e7 | author 2026-04-13T17:56:19+01:00 | commit 2026-04-13T17:56:19+01:00 | fix(db): index the heading breadcrumb in chunks_fts (#56)
+f5668be | author 2026-04-13T17:30:35+01:00 | commit 2026-04-13T17:30:35+01:00 | feat(embedding): opt-in context header for document embeddings (#54)
+2a76b0e | author 2026-01-13T17:37:36+01:00 | commit 2026-01-13T17:37:36+01:00 | test(db): fuzz the FTS query builder (#52)
+f3c98b8 | author 2026-01-02T17:47:03+01:00 | commit 2026-01-02T17:47:03+01:00 | chore(main): release 0.7.0 (#51)
+29a2967 | author 2026-01-02T16:27:47+01:00 | commit 2026-01-02T16:27:47+01:00 | feat(api): expose indexerapi.Stats (#50)
+3433e85 | author 2026-01-02T16:01:00+01:00 | commit 2026-01-02T16:01:00+01:00 | chore(main): release 0.6.0 (#49)
+c4f7163 | author 2026-01-02T15:49:12+01:00 | commit 2026-01-02T15:49:12+01:00 | feat(query): shape query results with parent filters, grouping and facets (#48)
+33ca451 | author 2026-01-02T15:06:05+01:00 | commit 2026-01-02T15:06:05+01:00 | chore(main): release 0.5.3 (#47)
+3357083 | author 2025-11-11T15:02:39+01:00 | commit 2025-11-11T15:02:39+01:00 | perf(db): stream vector candidates and hydrate after ranking (#46)
+6785ffe | author 2025-11-11T14:51:58+01:00 | commit 2025-11-11T14:51:58+01:00 | test(db): benchmark the vector scan (#45)
+602f5fa | author 2025-10-30T17:57:01+01:00 | commit 2025-10-30T17:57:01+01:00 | chore(main): release 0.5.2 (#44)
+1db6b3b | author 2025-10-02T09:38:43+01:00 | commit 2025-10-02T09:38:43+01:00 | chore(deps): bump goreleaser/goreleaser-action (#40)
+97d9f86 | author 2025-07-29T16:56:00+01:00 | commit 2025-07-29T16:56:00+01:00 | fix(indexer): require a space after # for headings (#43)
+ad862a6 | author 2025-02-17T14:01:09+01:00 | commit 2025-02-17T14:01:09+01:00 | chore(main): release 0.5.1 (#42)
+b17966e | author 2025-02-07T17:06:45+01:00 | commit 2025-02-07T17:06:45+01:00 | fix(indexer): accept a numeric confluence_parent_id in metadata.json (#41)
+f04f84b | author 2025-01-03T21:01:22+01:00 | commit 2025-01-03T21:01:22+01:00 | ci: re-run CI weekly and on demand (#39)
+bf7a757 | author 2024-12-16T13:00:21+01:00 | commit 2024-12-16T13:00:21+01:00 | chore(deps): require Go 1.26.9 (#38)
+b039fc4 | author 2024-07-26T16:42:34+01:00 | commit 2024-07-26T16:46:35+01:00 | docs: retire the metadata design document
+19b5cc8 | author 2024-07-26T15:32:50+01:00 | commit 2024-07-26T15:35:59+01:00 | chore(deps): bump the go-modules group
+0a8944b | author 2024-07-26T14:36:39+01:00 | commit 2024-07-26T14:36:39+01:00 | chore(deps): bump the github-actions group
+bcb7319 | author 2024-06-21T13:37:24+01:00 | commit 2024-06-21T13:37:24+01:00 | Merge pull request #21 from gkoos/release-please--branches--main
+b38d788 | author 2024-06-21T12:56:52+01:00 | commit 2024-06-21T12:56:52+01:00 | Merge pull request #22 from gkoos/feat/metadata-retrieval
+32e7b18 | author 2024-06-21T12:42:14+01:00 | commit 2024-06-21T12:42:14+01:00 | revert: metadata retrieval squash (#18)
+df267c1 | author 2024-06-21T11:24:21+01:00 | commit 2024-06-21T11:24:21+01:00 | Feat/metadata retrieval (#18)
+b169f97 | author 2024-06-21T10:15:02+01:00 | commit 2024-06-21T10:15:02+01:00 | chore(main): release 0.4.0
+32dc684 | author 2024-05-01T16:01:41+01:00 | commit 2024-05-01T16:01:41+01:00 | feat(config): add an optional YAML config file for db and embedding settings
+0478f42 | author 2024-05-01T14:54:33+01:00 | commit 2024-05-01T14:54:33+01:00 | chore(main): release 0.3.0
+a529683 | author 2024-05-01T14:01:41+01:00 | commit 2024-05-01T14:01:41+01:00 | feat(embedding): add pluggable embedding providers, embedding flags and an offline vector smoke gate
+1b8220e | author 2024-03-11T19:50:50+01:00 | commit 2024-03-11T19:50:50+01:00 | Feat/pluggable embedding providers (#11)
+4ab1483 | author 2024-03-01T11:25:19+01:00 | commit 2024-03-01T11:25:19+01:00 | docs: clarify embedding provider setup and update go version requirement (#8)
+97fe9b3 | author 2023-11-10T19:17:53+01:00 | commit 2023-11-10T19:17:53+01:00 | docs: expand CLI synopsis and in-process Query API section in README (#7)
+417adb1 | author 2023-09-20T17:32:29+01:00 | commit 2023-09-20T17:32:29+01:00 | docs: add platform overview and architecture diagram (#6)
+c5dd1d6 | author 2023-09-20T15:57:31+01:00 | commit 2023-09-20T15:57:31+01:00 | chore(main): release 0.2.0 (#5)
+904c5da | author 2023-08-20T11:11:18+01:00 | commit 2023-08-20T11:11:18+01:00 | feat(indexerapi): add pkg query entrypoint and route service query through it (#4)
+5939bad | author 2023-08-20T10:13:15+01:00 | commit 2023-08-20T10:13:15+01:00 | chore(main): release 0.1.2 (#3)
+6248ce9 | author 2023-07-07T18:05:59+01:00 | commit 2023-07-07T18:05:59+01:00 | fix(release): track cli entrypoint and narrow binary ignore rules (#2)
+2e4b168 | author 2023-07-07T16:38:56+01:00 | commit 2023-07-07T16:38:56+01:00 | Merge pull request #1 from gkoos/release-please--branches--main
+4b17dd0 | author 2023-07-07T16:27:06+01:00 | commit 2023-07-07T16:30:48+01:00 | fix(lint): handle deferred rows close in chunk window query
+3b7abb2 | author 2023-06-27T21:34:13+01:00 | commit 2023-06-27T21:34:13+01:00 | fix(ci): resolve lint failures and bump Go to 1.25.11
+6d65f2f | author 2023-06-27T20:54:09+01:00 | commit 2023-06-27T20:54:09+01:00 | fix(ci): align release workflows and bump go patch version
+3d484a8 | author 2023-06-14T10:58:17+01:00 | commit 2023-06-14T10:58:17+01:00 | Initial commit

@@ -1,0 +1,300 @@
+7211001 | author 2026-09-25T17:41:40+07:00 | commit 2026-10-23T04:24:38+07:00 | Meta tweaks
+47fc05a | author 2026-09-27T10:37:26+07:00 | commit 2026-09-27T10:37:26+07:00 | 6.0.1
+9c93a04 | author 2026-09-27T10:29:39+07:00 | commit 2026-09-27T10:29:39+07:00 | Fix inconsistent coercion of two arguments
+8960ada | author 2026-09-19T02:03:25+07:00 | commit 2026-09-19T02:03:25+07:00 | Meta tweaks
+661317e | author 2026-07-26T16:50:53+02:00 | commit 2026-07-26T16:50:53+02:00 | 6.0.0
+5729845 | author 2026-07-26T03:00:13+02:00 | commit 2026-07-26T13:39:27+02:00 | Improve performance
+4c304dd | author 2026-07-26T01:40:10+02:00 | commit 2026-07-26T01:40:10+02:00 | Add extended underline styles and underline colors (#689)
+e912931 | author 2026-07-25T15:21:35+02:00 | commit 2026-07-25T15:21:35+02:00 | Fix: Treat a numeric `FORCE_COLOR` as an exact level (#688)
+8a94e0e | author 2026-07-25T14:53:34+02:00 | commit 2026-07-25T15:12:27+02:00 | Require Node.js 22
+fa5cff2 | author 2026-07-25T14:49:49+02:00 | commit 2026-07-25T14:49:49+02:00 | Optimize 2-argument calls (#670)
+ff549c5 | author 2026-07-25T13:27:29+02:00 | commit 2026-07-25T13:27:29+02:00 | Fix: Downsample `ansi256()` and `bgAnsi256()` to 16 colors at level 1 (#687)
+678e550 | author 2026-03-29T02:48:45+07:00 | commit 2026-07-23T15:18:29+02:00 | Tweaks
+aa06bb5 | author 2026-01-27T07:30:36+01:00 | commit 2026-01-27T13:30:36+07:00 | Fix typos (#664)
+5155778 | author 2025-09-08T21:47:34+07:00 | commit 2025-09-08T21:47:34+07:00 | 5.6.2
+5c91505 | author 2025-08-17T14:26:22+07:00 | commit 2025-08-17T14:26:22+07:00 | 5.6.0
+a8f5bf7 | author 2025-08-17T14:25:09+07:00 | commit 2025-08-17T14:25:29+07:00 | Make WezTerm terminal use true color
+67db246 | author 2025-08-04T01:17:43+02:00 | commit 2025-08-04T01:17:43+02:00 | 5.5.0
+79ee2d3 | author 2025-08-03T18:14:54-05:00 | commit 2025-08-04T01:14:54+02:00 | Make Ghostty terminal use true color (#653)
+5dbc1e2 | author 2024-12-21T18:04:25+01:00 | commit 2024-12-21T18:04:25+01:00 | 5.4.1
+4ebb62d | author 2024-12-21T09:01:49-08:00 | commit 2024-12-21T18:01:49+01:00 | Fix `navigator` not defined `ReferenceError` (#642)
+fc809b6 | author 2024-12-18T19:10:23+01:00 | commit 2024-12-18T19:10:23+01:00 | Readme tweak
+83acfcf | author 2024-12-18T18:59:38+01:00 | commit 2024-12-18T18:59:38+01:00 | 5.4.0
+f838120 | author 2024-12-18T18:57:37+01:00 | commit 2024-12-18T18:58:03+01:00 | Update `CIRCLECI` environments to return level 3 color support
+4a10354 | author 2024-08-13T14:49:54+02:00 | commit 2024-08-13T17:43:03+02:00 | Add FAQ to readme
+77126fb | author 2023-11-11T19:54:30+07:00 | commit 2024-08-08T00:00:20+02:00 | Meta tweaks
+795273f | author 2024-07-05T05:41:35-05:00 | commit 2024-07-05T12:41:35+02:00 | Update dependents number in readme (#629)
+386909e | author 2024-01-20T03:36:11+13:00 | commit 2024-01-19T21:36:11+07:00 | Tweak example (#623)
+2db3c77 | author 2024-01-05T17:08:07-08:00 | commit 2024-01-06T02:08:07+01:00 | Remove .replit file (#622)
+f7b29ae | author 2023-08-16T12:14:40+02:00 | commit 2023-08-16T12:14:40+02:00 | Remove repl.it badge
+f399cd0 | author 2023-06-29T14:45:41+02:00 | commit 2023-06-29T14:45:41+02:00 | Meta tweaks
+72c742d | author 2023-06-29T12:56:55+02:00 | commit 2023-06-29T12:56:55+02:00 | 5.3.0
+5aafc0a | author 2023-06-29T12:52:59+02:00 | commit 2023-06-29T12:52:59+02:00 | Add `sideEffects` field to package.json
+df0e69d | author 2023-06-29T12:49:29+02:00 | commit 2023-06-29T12:50:22+02:00 | Fix CI
+29b8569 | author 2023-06-29T12:47:28+02:00 | commit 2023-06-29T12:47:28+02:00 | Update `supports-color` to 9.4.0 (#603)
+a370f46 | author 2022-12-08T19:46:06+01:00 | commit 2022-12-08T19:46:06+01:00 | 5.2.0
+7443e9f | author 2022-12-09T02:43:43+08:00 | commit 2022-12-08T19:43:43+01:00 | Update `supports-color` dependency (#579)
+a027e3c | author 2022-11-17T01:56:01+07:00 | commit 2022-11-28T14:15:46+07:00 | Minor tweaks
+79c56df | author 2022-10-31T00:54:53+08:00 | commit 2022-10-30T23:54:53+07:00 | Update Replit badge (#576)
+c3d14f9 | author 2022-10-20T03:29:51-07:00 | commit 2022-10-20T17:29:51+07:00 | Update link to Truecolor in the readme (#573)
+158bf44 | author 2022-10-12T23:31:43+07:00 | commit 2022-10-12T23:31:43+07:00 | 5.1.2
+a34bcf6 | author 2022-10-13T00:30:36+08:00 | commit 2022-10-12T23:30:36+07:00 | Fix exported styles names (#569)
+1b4cd21 | author 2022-10-12T16:36:43+07:00 | commit 2022-10-12T16:36:43+07:00 | 5.1.1
+6e0df05 | author 2022-10-12T17:35:02+08:00 | commit 2022-10-12T16:35:02+07:00 | Export styles from `ansi-styles` (#567)
+92c55db | author 2022-10-05T21:45:55+07:00 | commit 2022-10-05T21:45:55+07:00 | 5.1.0
+d7d7571 | author 2022-10-05T22:44:40+08:00 | commit 2022-10-05T21:44:40+07:00 | Expose style names (#566)
+96f44c9 | author 2022-10-04T21:22:40+07:00 | commit 2022-10-05T21:43:01+07:00 | Meta tweaks
+c231162 | author 2022-09-24T22:24:19-07:00 | commit 2022-09-25T12:24:19+07:00 | Use template literal types for simple color name transformations in the TypeScript types (#564)
+ba5c385 | author 2022-07-03T00:36:34+02:00 | commit 2022-07-03T00:36:34+02:00 | Update screenshot
+503b9d3 | author 2022-06-26T20:58:46+08:00 | commit 2022-06-26T14:58:46+02:00 | Update Replit badge (#551)
+b17d862 | author 2022-03-30T18:41:57+13:00 | commit 2022-03-30T12:41:57+07:00 | Improve browser detection (#542)
+d28690e | author 2022-03-27T20:11:02+02:00 | commit 2022-03-28T01:11:02+07:00 | Refactor: Replace deprecated `String#substr()` (#541)
+bccde97 | author 2022-03-09T01:43:33+07:00 | commit 2022-03-09T01:43:33+07:00 | 5.0.1
+85f7e96 | author 2022-03-09T01:42:04+07:00 | commit 2022-03-09T01:42:04+07:00 | Add `main` field to package.json for backwards compatibiltiy
+4d5c479 | author 2021-11-26T16:57:26+07:00 | commit 2021-11-26T16:57:26+07:00 | 5.0.0
+7a68935 | author 2021-11-26T16:50:15+07:00 | commit 2021-11-26T16:55:15+07:00 | Fix code coverage
+04fdbd6 | author 2021-11-26T16:34:27+07:00 | commit 2021-11-26T16:34:27+07:00 | Bundle dependencies
+d7c4aac | author 2021-11-26T16:00:01+07:00 | commit 2021-11-26T16:00:01+07:00 | Upgrade dependencies
+09fd5c4 | author 2021-11-21T19:51:24+13:00 | commit 2021-11-21T13:51:24+07:00 | Re-export types from `supports-color` (#526)
+c987c61 | author 2021-11-10T22:12:33+13:00 | commit 2021-11-10T16:12:33+07:00 | Remove support for tagged template literals (#524)
+f478655 | author 2021-10-26T13:22:37-05:00 | commit 2021-10-27T01:22:37+07:00 | Update dependents number in readme (#521)
+3761e45 | author 2021-10-25T08:07:02+13:00 | commit 2021-10-25T02:07:02+07:00 | Meta tweak (#520)
+9521742 | author 2021-08-11T15:01:41+02:00 | commit 2021-10-02T00:02:38+07:00 | Minor tweaks
+625a285 | author 2021-07-30T17:30:19+02:00 | commit 2021-07-30T17:35:30+02:00 | Add `types` field to package.json
+48d25d1 | author 2021-07-30T13:58:57+02:00 | commit 2021-07-30T13:58:57+02:00 | Meta tweaks
+b68c8b5 | author 2021-05-05T21:40:56+07:00 | commit 2021-05-05T21:40:56+07:00 | Meta tweaks
+f8a3642 | author 2021-04-22T20:03:48+12:00 | commit 2021-04-22T15:03:48+07:00 | Minor tweaks (#437)
+4cf2e40 | author 2021-04-22T15:54:42+12:00 | commit 2021-04-22T10:54:42+07:00 | Add `overline` style and remove `keyword`, `hsl`, `hsv`, `hwb` and `ansi` color spaces (#433)
+0fba91b | author 2021-04-20T18:48:30+12:00 | commit 2021-04-20T13:48:30+07:00 | Keep function prototype methods (#434)
+d798222 | author 2021-04-18T00:33:03+12:00 | commit 2021-04-17T19:33:03+07:00 | Add named exports (#432)
+fa16f4e | author 2021-04-16T15:23:29+07:00 | commit 2021-04-16T16:22:53+07:00 | Require Node.js 12 and move to ESM
+4dab5e1 | author 2021-03-13T00:51:42+07:00 | commit 2021-03-13T00:51:42+07:00 | Meta tweaks
+9bf2985 | author 2021-01-30T16:59:16+07:00 | commit 2021-01-30T16:59:16+07:00 | Meta tweaks
+2a9abb1 | author 2021-01-24T14:27:41+07:00 | commit 2021-01-24T14:27:41+07:00 | Rename `master` branch to `main`
+97a0861 | author 2021-01-21T10:19:50+07:00 | commit 2021-01-21T10:19:50+07:00 | Update badge
+0433fcf | author 2021-01-20T14:45:02+07:00 | commit 2021-01-20T14:45:02+07:00 | Update a link
+d5fb377 | author 2021-01-03T02:38:53+13:00 | commit 2021-01-02T20:38:53+07:00 | Move to GitHub Actions (#426)
+ca33053 | author 2020-12-16T10:09:08+07:00 | commit 2020-12-16T10:09:08+07:00 | Add @Qix- to funding.yml
+e304e8c | author 2020-12-08T21:43:19+07:00 | commit 2020-12-08T21:45:51+07:00 | Add Dev badge
+02abeeb | author 2020-11-22T02:07:13+13:00 | commit 2020-11-21T20:07:13+07:00 | Only iterate through models once (#421)
+72299f9 | author 2020-11-20T15:26:28+01:00 | commit 2020-11-20T15:26:28+01:00 | remove fixed number of iterations (#406)
+c0d8e7e | author 2020-10-04T10:56:24+13:00 | commit 2020-10-03T23:56:24+02:00 | Update test dependencies (#414)
+b31d6fb | author 2020-10-04T10:55:17+13:00 | commit 2020-10-03T23:55:17+02:00 | Add browser support information (#415)
+445092f | author 2020-09-09T17:48:28+02:00 | commit 2020-09-09T17:48:28+02:00 | Update readme.md
+4c3df88 | author 2020-06-09T15:43:27+08:00 | commit 2020-06-09T15:43:27+08:00 | 4.1.0
+09ddbad | author 2020-06-09T09:36:34+02:00 | commit 2020-06-09T15:36:34+08:00 | Support template literals for nested calls (#392)
+55816cd | author 2020-04-15T23:56:23-04:00 | commit 2020-04-16T05:56:23+02:00 | Update readme links to use https (#396)
+31fa942 | author 2020-04-02T16:17:06+08:00 | commit 2020-04-02T16:17:06+08:00 | 4.0.0
+61999a4 | author 2020-04-02T15:56:21+08:00 | commit 2020-04-02T16:10:07+08:00 | Require Node.js 10
+f0f4638 | author 2020-04-02T15:46:17+08:00 | commit 2020-04-02T15:51:17+08:00 | Change the TypeScript `Level` type to be a union instead of enum
+7f21f20 | author 2020-04-02T20:49:20+13:00 | commit 2020-04-02T15:49:20+08:00 | Properly check if `level` is an integer (#393)
+63469d3 | author 2020-04-02T02:47:12-05:00 | commit 2020-04-02T15:47:12+08:00 | Use `Object.setPrototypeOf` as `__proto__` could potentially be disabled (#387)
+797461e | author 2020-01-01T19:05:40+01:00 | commit 2020-01-01T19:40:12+01:00 | Meta tweaks
+0e6fecc | author 2019-12-12T12:12:22-08:00 | commit 2019-12-12T21:12:22+01:00 | Add link to replit run (#379)
+20002d8 | author 2019-11-09T13:58:44+07:00 | commit 2019-11-09T13:58:44+07:00 | 3.0.0
+b393018 | author 2019-11-09T13:56:12+07:00 | commit 2019-11-09T13:57:31+07:00 | Meta tweaks
+18c280d | author 2019-11-09T01:22:55-05:00 | commit 2019-11-09T11:22:55+05:00 | Add `ansi` and `bgAnsi` to TypeScript declaration (#369)
+628b595 | author 2019-10-30T19:38:56+07:00 | commit 2019-10-30T19:38:56+07:00 | Tidelift tasks
+4de1841 | author 2019-10-08T16:21:40+07:00 | commit 2019-10-08T16:21:40+07:00 | 3.0.0-beta.2
+fb8e85a | author 2019-10-08T05:02:34-04:00 | commit 2019-10-08T16:02:34+07:00 | Add `ansi256` and `bgAnsi256` to TypeScript declarations (#368)
+eef8c8c | author 2019-09-30T21:13:15-04:00 | commit 2019-10-01T03:13:15+02:00 | Replace level list with table in readme.md (#367)
+48905d0 | author 2019-09-27T12:07:07+07:00 | commit 2019-09-27T12:07:07+07:00 | 3.0.0-beta.1
+1953816 | author 2019-09-27T11:16:49+07:00 | commit 2019-09-27T11:16:49+07:00 | Update dependencies
+61aca7c | author 2019-09-27T06:55:19+03:00 | commit 2019-09-27T10:55:19+07:00 | Improve require speed (#358)
+4e65299 | author 2019-09-27T10:53:54+07:00 | commit 2019-09-27T10:53:54+07:00 | Fix const enum for TypeScript (#364)
+2a53389 | author 2019-09-22T12:07:33+03:00 | commit 2019-09-22T16:07:33+07:00 | Add `chalk.stderr` (#359)
+6b4d206 | author 2019-08-22T15:28:25+02:00 | commit 2019-08-22T15:28:25+02:00 | Export TypeScript types for colors and modifiers (#357)
+1f77953 | author 2019-07-13T07:45:31+02:00 | commit 2019-07-13T12:45:31+07:00 | Remove the `.enabled` property in favor of `.level` (#356)
+87156ce | author 2019-07-12T23:19:56+04:30 | commit 2019-07-13T01:49:56+07:00 | Fix support for nested styles (#335)
+c25c32a | author 2019-07-12T13:59:50+07:00 | commit 2019-07-12T14:13:58+07:00 | Update dependencies
+655653b | author 2019-07-12T13:51:07+07:00 | commit 2019-07-12T14:13:02+07:00 | Meta tweaks
+af4a078 | author 2019-07-12T09:11:25+02:00 | commit 2019-07-12T14:11:25+07:00 | Update docs for `FORCE_COLOR` environment variable (#315)
+c08417e | author 2019-07-12T09:40:23+03:00 | commit 2019-07-12T13:40:23+07:00 | Improve performance greatly (#337)
+9830948 | author 2019-07-12T08:35:11+02:00 | commit 2019-07-12T13:35:11+07:00 | Fix support for bracketed Unicode escapes in template literals (#350)
+e2dd171 | author 2019-06-30T17:11:52+01:00 | commit 2019-06-30T23:11:52+07:00 | Remove outdated info in the readme (#351)
+d82b2a6 | author 2019-06-10T19:47:16+02:00 | commit 2019-06-11T00:47:16+07:00 | Add missing `false` type to chalk.supportsColor (#347)
+4ab4665 | author 2019-05-31T14:53:04+07:00 | commit 2019-05-31T14:53:04+07:00 | Tidelift tasks
+4990a35 | author 2019-05-23T16:45:56+07:00 | commit 2019-05-23T16:47:28+07:00 | Add GitHub Sponsors button to the repo
+b3e9b91 | author 2019-05-11T10:04:20+02:00 | commit 2019-05-11T15:04:20+07:00 | Fix TypeScript types for `supportsColor` which is top‑level only (#342)
+d3be9c6 | author 2019-05-03T15:03:53+07:00 | commit 2019-05-03T15:03:53+07:00 | Drop built-in Flow type definition
+98628d9 | author 2019-04-28T04:10:44+00:00 | commit 2019-04-28T11:10:44+07:00 | Use CommonJS-compatible export in TypeScript definition (#344)
+7b9211b | author 2019-03-14T23:53:22+07:00 | commit 2019-03-15T00:08:50+07:00 | Minor refactoring
+cd5de7a | author 2019-03-13T00:24:34+07:00 | commit 2019-03-13T00:24:34+07:00 | Remove dim style workaround for Windows (#331)
+2ca015c | author 2019-03-12T20:31:33+07:00 | commit 2019-03-12T20:31:33+07:00 | Remove the blue color workaround for Windows (#330)
+3ef170b | author 2019-03-12T20:11:31+07:00 | commit 2019-03-12T20:15:36+07:00 | Require Node.js 8
+de2f4cd | author 2019-03-12T12:53:03+00:00 | commit 2019-03-12T19:53:03+07:00 | Deprecate `chalk.constructor()` in favor of `new chalk.Instance()` (#322)
+60959e0 | author 2019-03-01T19:14:20+13:00 | commit 2019-03-01T07:18:47+01:00 | Update depended packages count
+7f6e563 | author 2018-12-28T19:13:56+08:00 | commit 2018-12-28T12:13:56+01:00 | Change tagged template literal argument type to accept `unknown` instead of just `string` (#316)
+587a5fb | author 2018-12-26T02:37:03+01:00 | commit 2018-12-26T03:13:52+01:00 | Code style tweaks
+076f0c9 | author 2018-12-25T20:29:32-05:00 | commit 2018-12-26T02:29:32+01:00 | Add extra level/enabled property info in the readme (#308)
+1284415 | author 2018-12-26T02:27:57+01:00 | commit 2018-12-26T02:27:57+01:00 | Enforce `chalk.constructor` to be called with `new` in TypeScript
+cf66156 | author 2018-12-26T02:25:23+01:00 | commit 2018-12-26T02:27:02+01:00 | Type definition improvements
+4726b1b | author 2018-12-26T02:18:40+01:00 | commit 2018-12-26T02:18:40+01:00 | Update dependencies and meta tweaks
+90c7a92 | author 2018-12-26T03:06:00+02:00 | commit 2018-12-26T02:06:00+01:00 | Add docs comments and tests for TypeScript definitions (#299)
+f590a65 | author 2018-12-25T14:45:17+01:00 | commit 2018-12-25T14:45:17+01:00 | Add security section
+70bb378 | author 2018-11-29T20:34:09-08:00 | commit 2018-11-30T11:34:09+07:00 | Strict mode in Flow definition (#309)
+b827cb0 | author 2018-10-27T16:09:54+02:00 | commit 2018-10-27T21:09:54+07:00 | Fix ignore chars regex flags in rainbow example (#306)
+1542c85 | author 2018-10-13T12:32:09+07:00 | commit 2018-10-13T12:32:09+07:00 | Replace RawGit URL
+8a090d7 | author 2018-09-30T01:41:55+07:00 | commit 2018-09-30T01:41:55+07:00 | Add Tidelift mention in the readme
+b9c95db | author 2018-09-18T15:20:53-04:00 | commit 2018-09-19T02:20:53+07:00 | Add type definitions badge (#286)
+6a14c58 | author 2018-09-18T04:48:47-04:00 | commit 2018-09-18T15:48:47+07:00 | Add failing test for #234 (#235)
+2a67878 | author 2018-09-18T15:33:20+07:00 | commit 2018-09-18T15:33:20+07:00 | Validate the `level` option
+0307f26 | author 2018-09-18T14:05:08+07:00 | commit 2018-09-18T14:32:14+07:00 | Require Node.js 6
+70f22d8 | author 2018-09-01T02:50:53+07:00 | commit 2018-09-01T02:50:53+07:00 | Tiny travis.yml tweak
+a2b5fa2 | author 2018-08-06T15:53:00+07:00 | commit 2018-08-06T15:53:00+07:00 | Add some badges to the readme
+a6ad945 | author 2018-05-28T09:16:44+07:00 | commit 2018-05-28T09:16:44+07:00 | Fix XO linting and update some dev dependencies
+48ba5b0 | author 2018-04-26T12:15:49+07:00 | commit 2018-04-26T12:15:49+07:00 | 2.4.1
+01cfb5c | author 2018-04-25T22:14:22-07:00 | commit 2018-04-26T12:14:22+07:00 | Improve Flow type definition for CommonJS interop (#268)
+fc9a7e3 | author 2018-04-20T13:42:21+07:00 | commit 2018-04-20T13:42:59+07:00 | GitHub now natively supports SVG
+af8b365 | author 2018-04-17T11:28:35+07:00 | commit 2018-04-17T11:28:35+07:00 | 2.4.0
+7c6f83f | author 2018-04-17T00:26:17-04:00 | commit 2018-04-17T11:26:17+07:00 | Add Flow type definitions (#260)
+58483b5 | author 2018-04-05T00:43:20+07:00 | commit 2018-04-05T00:43:46+07:00 | Add a related package to the readme
+0dae4c2 | author 2018-04-02T14:35:53+07:00 | commit 2018-04-02T14:35:53+07:00 | Add Patreon badge
+84f27d4 | author 2018-03-03T00:43:48+07:00 | commit 2018-03-03T00:43:48+07:00 | 2.3.2
+245dfa5 | author 2018-03-03T00:38:17+07:00 | commit 2018-03-03T00:42:56+07:00 | Bump dependencies
+e80f02e | author 2018-02-14T18:30:01-08:00 | commit 2018-02-14T18:30:52-08:00 | Disable unicorn/no-hex-escape for template tests
+925397a | author 2018-02-14T18:29:19-08:00 | commit 2018-02-14T18:30:50-08:00 | Disable unicorn/no-unsafe-regex for template parser
+5282300 | author 2018-02-14T18:28:22-08:00 | commit 2018-02-14T18:28:22-08:00 | Revert "Fix linting"
+12d1276 | author 2018-02-15T00:41:45+07:00 | commit 2018-02-15T00:41:45+07:00 | Fix linting
+576d8d2 | author 2018-02-15T00:15:28+07:00 | commit 2018-02-15T00:15:28+07:00 | Update URL to XO
+ae8a03f | author 2018-02-11T20:18:25+07:00 | commit 2018-02-11T20:18:25+07:00 | 2.3.1
+b55dd79 | author 2018-02-11T20:04:55+07:00 | commit 2018-02-11T20:04:55+07:00 | Force bump dependencies
+678152c | author 2018-02-11T02:59:24-07:00 | commit 2018-02-11T16:59:24+07:00 | Update chalk to use the latest updates to supports-color (#247)
+011dd04 | author 2018-02-11T14:33:50+05:30 | commit 2018-02-11T16:03:50+07:00 | Fix usage example in the readme (#251)
+6554030 | author 2018-01-02T08:53:34+01:00 | commit 2018-01-29T07:20:23-08:00 | Use svg screenshot
+bc3dd75 | author 2017-12-31T20:50:49+05:30 | commit 2017-12-31T16:20:49+01:00 | Update usage stats in the readme (#242)
+a8c60e3 | author 2017-12-09T05:20:28-05:00 | commit 2017-12-09T11:20:28+01:00 | Fix spelling error in readme (#232)
+5392313 | author 2017-10-25T21:53:18-07:00 | commit 2017-10-25T23:33:12-07:00 | Correct HSV and HWB examples
+14e0aa9 | author 2017-10-24T11:12:53+07:00 | commit 2017-10-24T11:12:53+07:00 | 2.3.0
+7be154c | author 2017-10-23T23:02:36-05:00 | commit 2017-10-24T11:02:36+07:00 | TypeScript fixes (#217)
+e1177ec | author 2017-10-23T20:15:51-07:00 | commit 2017-10-23T20:15:51-07:00 | 2.2.2
+e2a4aa4 | author 2017-10-23T20:12:34-07:00 | commit 2017-10-23T20:12:34-07:00 | fix .visible when called after .enable is set to false
+ede3103 | author 2017-10-23T19:53:26-07:00 | commit 2017-10-23T20:12:16-07:00 | add failing test for .visible bug
+6adf579 | author 2017-10-23T19:46:10-07:00 | commit 2017-10-23T19:46:10-07:00 | 2.2.1
+dc092b4 | author 2017-10-23T20:39:21-05:00 | commit 2017-10-23T19:44:46-07:00 | Add .visible for emitting text only when enabled (fixes #192)
+4372d27 | author 2017-10-22T15:20:23+07:00 | commit 2017-10-22T15:20:23+07:00 | Add Awesome mentioned badge
+d86db88 | author 2017-10-18T10:15:39+07:00 | commit 2017-10-18T10:15:39+07:00 | 2.2.0
+f0533f6 | author 2017-10-18T10:14:40+07:00 | commit 2017-10-18T10:14:40+07:00 | Bump dev dependencies
+f653b06 | author 2017-10-17T22:10:43-05:00 | commit 2017-10-18T10:10:43+07:00 | Add TypeScript definitions (#207)
+5e6d5fd | author 2017-09-20T18:03:52+02:00 | commit 2017-09-20T18:03:52+02:00 | Add `strip-ansi-stream` to related modules
+7898eda | author 2017-08-24T09:04:07+08:00 | commit 2017-08-24T01:15:18-07:00 | Update chalk-pipe description
+37db75e | author 2017-08-24T02:58:45+08:00 | commit 2017-08-24T01:15:18-07:00 | Add related package in the readme
+a9f0c77 | author 2017-08-07T17:41:16+02:00 | commit 2017-08-07T17:42:39+02:00 | Use a `Map` and some minor regex tweaks
+38f641a | author 2017-08-06T20:51:22-07:00 | commit 2017-08-06T20:51:22-07:00 | v2.1.0
+69ac663 | author 2017-08-01T18:55:54-07:00 | commit 2017-08-06T18:58:17-07:00 | Fix undefined and null interpolated expressions (fixes #194)
+106f086 | author 2017-07-30T22:36:59-07:00 | commit 2017-08-06T18:58:17-07:00 | Rewrite templating system (closes #186, fixes #184)
+f0c0178 | author 2017-07-30T22:28:44-07:00 | commit 2017-08-06T18:58:17-07:00 | Allow multiple arguments in base chalk object (fixes #187)
+0827d3b | author 2017-07-30T19:52:59-07:00 | commit 2017-08-06T18:58:17-07:00 | Fix level when supportsColor returns falsey (fixes #176, #175)
+fbd17e7 | author 2017-07-30T22:41:47-07:00 | commit 2017-08-06T18:58:17-07:00 | Escape backslashes in template arguments (fixes #177)
+7a75399 | author 2017-07-30T22:41:15-07:00 | commit 2017-08-06T18:58:17-07:00 | Add failing template tests
+7dbd8c3 | author 2017-08-02T01:41:35+02:00 | commit 2017-08-02T01:41:35+02:00 | Add related packages in the readme (#193)
+4c4ba2d | author 2017-07-23T22:24:56+02:00 | commit 2017-07-23T22:24:56+02:00 | Fix template literal test
+4c4eb1f | author 2017-07-23T22:17:33+02:00 | commit 2017-07-23T22:17:33+02:00 | Move testing to `ava` (#182)
+e8d28f3 | author 2017-07-23T22:13:55+02:00 | commit 2017-07-23T22:13:55+02:00 | Return empty `string` when there are no arguments (#183)
+5cdd9ed | author 2017-07-22T01:03:49+03:00 | commit 2017-07-22T00:03:49+02:00 | Demonstrate crash when using Truecolor methods and color is unsupported (#174)
+23092ee | author 2017-07-07T16:03:36-07:00 | commit 2017-07-07T16:03:36-07:00 | add note about brightBlack (ref chalk/ansi-styles#33)
+8d26c14 | author 2017-06-30T17:19:57+02:00 | commit 2017-06-30T17:19:57+02:00 | Minor meta tweaks
+5ec90cb | author 2017-06-30T12:53:46+02:00 | commit 2017-06-30T12:53:46+02:00 | Link to v2 release notes
+3d10f8f | author 2017-06-30T12:42:24+02:00 | commit 2017-06-30T12:42:24+02:00 | Code style tweaks
+5827081 | author 2017-06-29T20:26:07-07:00 | commit 2017-06-29T20:26:07-07:00 | 2.0.1
+caeb7d8 | author 2017-06-29T20:11:09-07:00 | commit 2017-06-29T20:11:09-07:00 | fix missing TERM cases
+3fca615 | author 2017-06-30T01:49:18+02:00 | commit 2017-06-30T01:49:18+02:00 | 2.0.0
+f66271e | author 2017-06-29T16:46:19-07:00 | commit 2017-06-30T01:46:19+02:00 | Add tagged template literal (#163)
+23ef1c7 | author 2017-06-29T16:05:28-07:00 | commit 2017-06-29T16:05:28-07:00 | fix linter errors
+c015568 | author 2017-06-29T16:00:51-07:00 | commit 2017-06-29T16:00:51-07:00 | add rainbow example
+09fb2d8 | author 2017-06-29T13:34:00-07:00 | commit 2017-06-29T22:34:00+02:00 | Re-implement `chalk.enabled` (#160)
+608242a | author 2017-06-28T23:58:47-07:00 | commit 2017-06-29T00:01:36-07:00 | spoof supports-color
+18f2e7c | author 2017-06-28T23:53:09-07:00 | commit 2017-06-29T00:01:36-07:00 | add host information output
+523b998 | author 2017-06-29T00:01:19-07:00 | commit 2017-06-29T00:01:19-07:00 | Revert "TEMPORARY: emergency travis CI fix (see comments)"
+54975fb | author 2017-06-28T23:42:38-07:00 | commit 2017-06-28T23:42:38-07:00 | TEMPORARY: emergency travis CI fix (see comments)
+1d73b21 | author 2017-06-20T22:08:24+02:00 | commit 2017-06-20T22:17:27+02:00 | Improve readme
+6f4d6b3 | author 2017-06-20T21:38:49+02:00 | commit 2017-06-20T21:38:49+02:00 | Bump dependencies
+8702496 | author 2017-06-20T21:37:29+02:00 | commit 2017-06-20T21:37:29+02:00 | Remove `chalk.styles`
+0412cdf | author 2017-06-20T21:17:16+02:00 | commit 2017-06-20T21:17:16+02:00 | Minor code improvements
+249b9ac | author 2017-06-20T19:18:21+02:00 | commit 2017-06-20T19:21:14+02:00 | ES2015ify the codebase
+cb3f230 | author 2017-06-20T10:02:09-07:00 | commit 2017-06-20T19:02:09+02:00 | Add RGB (256/Truecolor) support (#140)
+dbae68d | author 2017-05-31T11:55:22+02:00 | commit 2017-05-31T16:55:22+07:00 | Update dependent package count in the readme (#154)
+9b60021 | author 2017-05-21T23:28:38+07:00 | commit 2017-05-21T23:28:38+07:00 | Drop support for Node.js 0.10 and 0.12
+0d21449 | author 2017-01-30T04:10:02-05:00 | commit 2017-01-30T04:10:02-05:00 | check parent builder object for enabled status (#142)
+5a69476 | author 2016-10-26T20:13:45+07:00 | commit 2016-10-26T20:13:45+07:00 | add XO badge
+492f11f | author 2016-10-26T12:58:01+07:00 | commit 2016-10-26T13:00:12+07:00 | add example file
+4ce73b6 | author 2016-10-14T16:32:39+07:00 | commit 2016-10-17T23:50:22+07:00 | make XO happy
+7c02cf4 | author 2016-09-08T03:12:05-07:00 | commit 2016-09-08T17:12:05+07:00 | Add log statement to chalk examples (#129)
+835ca3d | author 2016-08-03T21:35:16+01:00 | commit 2016-08-03T22:43:03+02:00 | You've just reached 10,000 dependent modules. (#122)
+74c087d | author 2016-07-27T11:43:15+05:30 | commit 2016-07-26T23:13:15-07:00 | minor doc improvements (#120)
+d939a3f | author 2016-06-16T14:36:05+02:00 | commit 2016-06-16T14:36:05+02:00 | fix XO lint issue
+a125eb0 | author 2016-06-14T18:20:49+02:00 | commit 2016-06-14T18:20:49+02:00 | OS X → macOS
+6c3e573 | author 2016-05-02T15:36:40+07:00 | commit 2016-05-02T15:36:40+07:00 | test on Node.js 6
+fe2e4b0 | author 2016-05-02T15:36:24+07:00 | commit 2016-05-02T15:36:24+07:00 | update code of conduct
+2653218 | author 2016-04-06T23:05:21+07:00 | commit 2016-04-06T23:05:21+07:00 | meta tweaks
+ff2c3ea | author 2016-03-15T14:29:36-07:00 | commit 2016-03-15T14:29:36-07:00 | Merge pull request #104 from popey456963/patch-1
+426fc48 | author 2016-03-15T20:18:41+00:00 | commit 2016-03-15T20:18:41+00:00 | 7,700 Dependent Modules
+9001b39 | author 2016-02-21T13:10:57+01:00 | commit 2016-02-21T13:14:22+01:00 | Updates maintainer email.
+308f6b6 | author 2016-01-17T12:44:51+01:00 | commit 2016-01-17T12:44:51+01:00 | minor tweaks
+18c64ad | author 2016-01-17T12:38:10+01:00 | commit 2016-01-17T12:38:10+01:00 | cleanup #92
+05f87e2 | author 2016-01-17T12:35:27+01:00 | commit 2016-01-17T12:35:27+01:00 | Close #92 PR: Closing before and reopening the style after a line break.
+139f8b6 | author 2016-01-15T00:06:24+01:00 | commit 2016-01-15T00:06:24+01:00 | add Code of Conduct
+51b8f32 | author 2016-01-11T03:48:13-07:00 | commit 2016-01-11T03:48:13-07:00 | 6700 dependents! 🔥
+8417f17 | author 2016-01-09T16:20:22+01:00 | commit 2016-01-09T16:20:22+01:00 | Close #95 PR: tweak defining proto.
+a301cbf | author 2016-01-06T20:29:59+01:00 | commit 2016-01-06T20:29:59+01:00 | Merge pull request #97 from stevemao/missing-tests
+8ec46cf | author 2016-01-06T20:29:00+01:00 | commit 2016-01-06T20:29:00+01:00 | Merge pull request #96 from stevemao/bump-deps
+337f9c7 | author 2016-01-06T18:54:01+11:00 | commit 2016-01-06T19:06:51+11:00 | add missing tests
+5679ec0 | author 2016-01-05T20:43:55+11:00 | commit 2016-01-06T19:00:34+11:00 | bump deps
+b8e7da6 | author 2015-12-31T21:45:28+01:00 | commit 2015-12-31T21:45:28+01:00 | Merge pull request #93 from venning/master
+7c40059 | author 2015-12-31T15:28:46-05:00 | commit 2015-12-31T15:28:46-05:00 | Use HTTPS for shields.io unicorn badge; raises mixed-content warning on npmjs.com
+c2ef5b8 | author 2015-12-12T23:58:26+01:00 | commit 2015-12-12T23:58:26+01:00 | Merge pull request #91 from vdemedes/remove-extra-deps
+04cae22 | author 2015-12-12T23:38:55+01:00 | commit 2015-12-12T23:55:01+01:00 | remove has-ansi and strip-ansi dependencies
+83615f2 | author 2015-11-05T13:12:34+07:00 | commit 2015-11-05T13:12:34+07:00 | clarify docs about using console.log
+ed6e7d5 | author 2015-10-09T01:09:08+07:00 | commit 2015-10-09T01:10:28+07:00 | Close #86 PR: Add ES2015 template literal example. Fixes #77
+8d59997 | author 2015-10-05T22:36:26+07:00 | commit 2015-10-05T22:36:32+07:00 | readme tweaks
+262274a | author 2015-09-26T15:15:59+07:00 | commit 2015-09-26T15:15:59+07:00 | add `slice-ansi` to related section in readme
+60b0a74 | author 2015-09-13T14:22:33-06:00 | commit 2015-09-13T14:22:33-06:00 | Merge pull request #85 from jorrit/patch-1
+641ae57 | author 2015-09-13T22:19:40+02:00 | commit 2015-09-13T22:19:40+02:00 | New URL for cmder
+14603cd | author 2015-08-23T17:33:33-06:00 | commit 2015-08-23T17:33:33-06:00 | 5000 dependents 🎊
+8b554e2 | author 2015-08-20T03:10:52+07:00 | commit 2015-08-20T03:10:52+07:00 | 1.1.1
+409f95e | author 2015-08-20T03:05:43+07:00 | commit 2015-08-20T03:05:43+07:00 | add XO
+fb6332d | author 2015-08-20T03:02:09+07:00 | commit 2015-08-20T03:02:09+07:00 | readme - add `wrap-ansi` to related section
+5d2cefc | author 2015-08-20T02:57:56+07:00 | commit 2015-08-20T02:57:56+07:00 | Merge pull request #81 from lukeapage/master
+4006cc0 | author 2015-08-19T16:57:06+01:00 | commit 2015-08-19T16:57:06+01:00 | Remove un-necessary function name. Fixes #80
+6142553 | author 2015-07-16T14:34:28-06:00 | commit 2015-07-16T14:34:28-06:00 | updated # of dependents to ~4.5k
+789a011 | author 2015-07-03T15:19:32+02:00 | commit 2015-07-03T15:19:32+02:00 | Merge pull request #74 from danielhusar/patch-1
+388e21a | author 2015-07-03T14:16:30+01:00 | commit 2015-07-03T14:16:30+01:00 | Fix typo in readme
+d7537f3 | author 2015-07-01T07:32:36-06:00 | commit 2015-07-01T07:32:36-06:00 | Merge branch 'master' of https://github.com/sindresorhus/chalk
+632bd4a | author 2015-07-01T07:32:17-06:00 | commit 2015-07-01T07:32:17-06:00 | added Qix as maintainer
+e9bb6e6 | author 2015-07-01T15:31:59+02:00 | commit 2015-07-01T15:31:59+02:00 | 1.1.0
+ed03714 | author 2015-07-01T15:28:52+02:00 | commit 2015-07-01T15:30:32+02:00 | Bump ansi-styles version.
+4d23b33 | author 2015-07-01T04:13:15+02:00 | commit 2015-07-01T04:13:15+02:00 | Merge pull request #72 from chalk/issue/58
+922ac4b | author 2015-07-01T02:21:39+02:00 | commit 2015-07-01T04:11:18+02:00 | Makes dim when gray a noop on windows terminals.
+7d5955a | author 2015-07-01T03:01:07+02:00 | commit 2015-07-01T03:01:07+02:00 | add reference to `chalk-cli
+dde7287 | author 2015-07-01T01:59:40+02:00 | commit 2015-07-01T01:59:47+02:00 | Removes needless "|| ''".
+425e3a7 | author 2015-06-30T22:04:07+02:00 | commit 2015-07-01T00:58:59+02:00 | bump deps
+81c3ef9 | author 2015-06-30T21:22:46+02:00 | commit 2015-06-30T21:22:46+02:00 | readme - add related section
+c7476c9 | author 2015-06-30T19:57:59+02:00 | commit 2015-06-30T19:57:59+02:00 | readme - give logo more breathing room
+8bc283a | author 2015-06-30T19:56:59+02:00 | commit 2015-06-30T19:56:59+02:00 | move the logo into a `/media`
+bd73784 | author 2015-06-30T19:55:37+02:00 | commit 2015-06-30T19:55:37+02:00 | update references
+c63e95c | author 2015-06-02T17:12:01+02:00 | commit 2015-06-30T18:05:11+02:00 | code style
+c8e08f5 | author 2015-05-25T13:18:05+02:00 | commit 2015-05-26T16:06:57+02:00 | minor tweaks
+e59ae67 | author 2015-05-25T13:10:33+02:00 | commit 2015-05-25T13:10:33+02:00 | Merge pull request #68 from bcoe/coverage
+b630e70 | author 2015-05-25T01:37:33-07:00 | commit 2015-05-25T01:37:33-07:00 | add coverage reporting using nyc and coveralls
+f41c70d | author 2015-05-24T08:05:52+02:00 | commit 2015-05-24T08:05:52+02:00 | Merge pull request #66 from chorks/master
+6a506dc | author 2015-05-24T07:25:32+03:00 | commit 2015-05-24T07:25:32+03:00 | update dependents to ~4k
+e3272e8 | author 2015-04-26T15:57:41+07:00 | commit 2015-04-26T16:00:01+07:00 | Close #60 PR: Don't override windows blue when in xterm mode. Fixes #59
+04cb2d2 | author 2015-04-11T22:50:22+07:00 | commit 2015-04-11T22:50:22+07:00 | Update readme.md
+acf3809 | author 2015-03-25T20:20:58+08:00 | commit 2015-03-25T20:20:58+08:00 | Update readme.md
+8864d35 | author 2015-02-23T14:41:32+07:00 | commit 2015-02-23T14:41:32+07:00 | 1.0.0
+3edf792 | author 2015-02-23T14:38:38+07:00 | commit 2015-02-23T14:38:38+07:00 | readme - improve logo presentation
+19935d6 | author 2015-02-23T14:03:03+07:00 | commit 2015-02-23T14:03:52+07:00 | add support for `FORCE_COLOR` environment variable to force color
+e520cec | author 2015-02-22T10:32:55+01:00 | commit 2015-02-22T10:32:55+01:00 | Bumps deps.
+2b872f2 | author 2015-02-22T10:26:34+01:00 | commit 2015-02-22T10:26:34+01:00 | Updates maintainer info.
+c799a8a | author 2015-02-17T15:57:40+07:00 | commit 2015-02-17T15:57:40+07:00 | readme tweaks
+99614e7 | author 2015-02-17T15:24:13+07:00 | commit 2015-02-17T15:24:13+07:00 | ternarify
+eb7a5db | author 2015-02-17T15:21:54+07:00 | commit 2015-02-17T15:21:54+07:00 | minor meta files tweak
+72d1c11 | author 2015-02-17T15:18:18+07:00 | commit 2015-02-17T15:18:18+07:00 | Close #54 PR: export classy chalk object to create isolated ctx. Fixes #46, Fixes #46
+4d9c98c | author 2015-02-08T16:59:13+07:00 | commit 2015-02-08T16:59:13+07:00 | Update .travis.yml
+309e672 | author 2015-02-04T22:48:39+07:00 | commit 2015-02-04T22:48:39+07:00 | Merge pull request #55 from noamokman/change-readme-depended-url
+b897d19 | author 2015-02-04T17:31:11+02:00 | commit 2015-02-04T17:31:11+02:00 | Update readme.md
+aa7e677 | author 2015-01-22T17:14:01+08:00 | commit 2015-01-22T17:14:01+08:00 | Update readme.md
+eee4b9d | author 2015-01-22T17:12:47+08:00 | commit 2015-01-22T17:12:47+08:00 | Merge pull request #53 from mischah/patch-1
+b546836 | author 2015-01-22T10:05:01+01:00 | commit 2015-01-22T10:05:01+01:00 | Update readme.md
+83bed4f | author 2015-01-20T01:09:51+08:00 | commit 2015-01-20T01:09:51+08:00 | minify the logo
+30dfb6d | author 2014-12-28T12:33:26+01:00 | commit 2014-12-28T12:37:19+01:00 | Fixes incorrect string concatenation in example.

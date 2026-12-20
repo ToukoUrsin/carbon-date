@@ -14,7 +14,7 @@ Two kinds of evidence, each with its source, never a verdict about a person:
 
 ## Measured error rates
 
-Three labelled test sets were written by separate AI agents (not the one that built the method; no human labelled them) from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: first run with the method frozen in the commit before, then re-run after each later change to the method (a fix for skipped files, the second round of rules, the three-commit grading). It gave 13 of 15 caught and 0 of 43 flagged every time (carbon/eval/holdout3.json, final-s3.json, v8-s3.json, v9-s3.json). [testset4/](testset4/) (careful backdated portfolios) came last. After it, one rule changed: red needs three impossible commits (two honest projects there had one and two). All four sets were regraded with that rule; only those two changed, from red to amber.
+Three labelled test sets were written by separate AI agents (not the one that built the method; no human labelled them) from the challenge brief alone and committed before the method ran on them. [testset/](testset/) and [testset2/](testset2/) (real repositories plus constructed fakes) were used while building. [testset3/](testset3/) (58 real public repositories) is the held-out set: first run with the method frozen in the commit before, then re-run after each later change to the method (a fix for skipped files, the second round of rules, the three-commit grading, then questions for future-dated commits and no timing questions for Subversion/CVS imports). It gave 13 of 15 caught and 0 of 43 flagged every time (carbon/eval/holdout3.json, final-s3.json, v8-s3.json, v9-s3.json, v10-s3.json). [testset4/](testset4/) (careful backdated portfolios) came last. After it, one rule changed: red needs three impossible commits (two honest projects there had one and two). All four sets were regraded with that rule; only those two changed, from red to amber.
 
 | Method (real-world held-out set, 58 repositories) | Faked histories caught | Honest histories wrongly flagged |
 |---|---|---|
@@ -23,7 +23,7 @@ Three labelled test sets were written by separate AI agents (not the one that bu
 | A strong AI model reading the same git log (claude-sonnet-4-6) | 15 of 15 | 1 of 43 |
 | Rule of thumb: author and commit dates 7+ days apart | 9 of 15 | 4 of 43 |
 
-Held-out set of 58 real public repositories chosen and labelled by a separate AI agent from the challenge brief alone (testset3/ in the repository), first run with the method frozen in the commit before, then re-run after each later change to the method, with the same result every time. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 37 of 59, with 1 of 61 and 1 of 65 honest histories flagged.
+Held-out set of 58 real public repositories chosen and labelled by a separate AI agent from the challenge brief alone (testset3/ in the repository), first run with the method frozen in the commit before, then re-run after each later change to the method, with the same result every time. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 38 of 59, with 1 of 61 and 1 of 65 honest histories flagged.
 
 | Method (careful backdated portfolios, 60 histories) | Backdated portfolios caught | Honest portfolios flagged |
 |---|---|---|
@@ -82,7 +82,7 @@ The API takes one repository per call; for an account, list its repositories wit
 - Someone who knows about the check can pin old package versions or remove lock files.
 - A computer with a wrong clock can produce an impossible date honestly.
 - The live demo runs a quick check: the newest 1,500 commits of the default branch (older padding in a longer history is not checked), a sample of each config file's versions, and the package lookups it can finish within its time budget; a check takes up to two minutes of analysis, plus any wait in the queue (two checks run at a time) (the report says when it is partial; skipped files can only hide findings). Repositories over 600 MB are refused. The evaluation ran the full check.
-- Commits dated before 1980 get a question: no version control in use today existed then, so such dates are typed in (archives of old code do this honestly).
+- Commits dated in the future get a question, and so do commits dated before 1980: no version control in use today existed then, so such dates are typed in (archives of old code do this honestly).
 
 ## Disclosure
 

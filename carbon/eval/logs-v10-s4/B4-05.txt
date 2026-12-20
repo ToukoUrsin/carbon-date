@@ -1,0 +1,58 @@
+93bef0e | author 2026-12-04T15:38:45+03:00 | commit 2026-12-04T15:38:45+03:00 | docs(readme): link the write-up on halit.org (#53)
+01f9ce6 | author 2026-12-04T14:03:31+03:00 | commit 2026-12-04T14:03:31+03:00 | chore(package): link the author to halit.org (#50)
+4b6efa4 | author 2026-07-09T22:35:33+03:00 | commit 2026-07-09T22:35:33+03:00 | fix(docs): give heading permalinks an empty icon span (#48)
+3a48943 | author 2026-07-09T21:41:07+03:00 | commit 2026-07-09T21:41:07+03:00 | fix(docs): render heading permalinks without the zero-width space (#47)
+d0a160c | author 2026-03-16T10:55:11+03:00 | commit 2026-03-16T10:55:11+03:00 | docs: add six blog posts on Cloudflare challenges, bot cookies, bot scores and Turnstile pricing (#46)
+c541dab | author 2025-10-02T15:55:30+03:00 | commit 2025-10-02T15:55:30+03:00 | docs: add a blog with eight Turnstile guides and a live demo page (#45)
+7e51108 | author 2025-07-25T14:02:38+03:00 | commit 2025-07-25T14:02:38+03:00 | chore(docs): point site URLs at projects.halit.org (#44)
+2143e05 | author 2025-07-03T10:21:34+03:00 | commit 2025-07-03T10:21:34+03:00 | perf(docs): move the page hash map out of the HTML (#43)
+36878c9 | author 2025-06-09T11:10:21+03:00 | commit 2025-06-09T11:10:21+03:00 | fix(docs): keep page titles under 60 characters (#42)
+1ed792d | author 2025-06-09T10:08:37+03:00 | commit 2025-06-09T10:08:37+03:00 | feat: add Cloudflare Web Analytics (#41)
+3c2a81f | author 2025-05-14T14:22:06+03:00 | commit 2025-05-14T14:22:06+03:00 | docs: remove emoji from readme
+726a910 | author 2025-05-05T15:20:53+03:00 | commit 2025-05-05T15:20:53+03:00 | docs: shorten the recaptcha migration page title (#39)
+23f34c8 | author 2025-05-05T14:39:01+03:00 | commit 2025-05-05T14:39:01+03:00 | docs: target turnstile captcha and nestjs recaptcha searches (#38)
+c0cdbfa | author 2025-04-14T19:54:44+03:00 | commit 2025-04-14T19:56:44+03:00 | docs: improve SEO metadata and social preview (#35)
+10cca30 | author 2025-04-14T18:42:56+03:00 | commit 2025-04-14T18:42:56+03:00 | build(deps): patch multer, vite, esbuild and minimatch
+e186923 | author 2025-04-14T17:54:17+03:00 | commit 2025-04-14T17:54:17+03:00 | Merge pull request #32 from halitsever/docs/hero-badge
+a57c53f | author 2025-04-14T16:41:27+03:00 | commit 2025-04-14T16:41:27+03:00 | Merge pull request #30 from halitsever/docs/site-redesign
+cc6adf4 | author 2025-04-14T15:12:55+03:00 | commit 2025-04-14T15:12:55+03:00 | Merge pull request #29 from halitsever/docs/site-redesign
+1092387 | author 2025-01-31T15:01:21+03:00 | commit 2025-01-31T15:01:21+03:00 | Merge pull request #27 from halitsever/docs/community-files
+3eb7202 | author 2025-01-01T20:07:39+03:00 | commit 2025-01-01T20:07:39+03:00 | Merge pull request #26 from halitsever/feat/v1.2
+40f1820 | author 2025-01-01T18:37:56+03:00 | commit 2025-01-01T18:37:56+03:00 | Merge pull request #25 from halitsever/build/msw-3
+832fd9d | author 2025-01-01T17:52:33+03:00 | commit 2025-01-01T17:52:33+03:00 | Merge pull request #24 from halitsever/feat/v1.1
+c5baa2b | author 2025-01-01T17:10:22+03:00 | commit 2025-01-01T17:10:22+03:00 | Merge pull request #23 from halitsever/docs/readme-images
+5d7781c | author 2025-01-01T15:38:07+03:00 | commit 2025-01-01T15:38:07+03:00 | Merge pull request #20 from halitsever/feat/v1
+65549ce | author 2024-11-08T11:37:42+03:00 | commit 2024-11-08T11:37:42+03:00 | 0.0.18
+92832ea | author 2024-11-08T11:15:35+03:00 | commit 2024-11-08T11:15:35+03:00 | 0.0.17
+a6ebfa1 | author 2024-11-08T10:48:03+03:00 | commit 2024-11-08T10:48:03+03:00 | Merge pull request #19 from halitsever/dependabot/npm_and_yarn/axios-1.17.0
+f227b52 | author 2024-11-04T17:50:06+03:00 | commit 2024-11-04T17:50:06+03:00 | feat: bump to 0.0.16
+34521c0 | author 2024-10-15T16:00:16+03:00 | commit 2024-10-15T16:00:16+03:00 | Merge pull request #18 from halitsever/expection-factory
+120ff66 | author 2024-10-15T15:04:08+03:00 | commit 2024-10-15T15:04:08+03:00 | Merge pull request #17 from halitsever/expection-factory
+0028707 | author 2024-10-15T14:33:04+03:00 | commit 2024-10-15T14:33:04+03:00 | Merge pull request #16 from halitsever/dependabot/npm_and_yarn/axios-1.12.2
+21299a8 | author 2024-10-15T14:08:31+03:00 | commit 2024-10-15T14:12:27+03:00 | docs: add @rollup/rollup-linux-x64-gnu to optionalDependencies
+97e3964 | author 2024-10-15T13:04:50+03:00 | commit 2024-10-15T13:04:50+03:00 | docs(docs.yaml): update docs workflow
+8c7ea55 | author 2024-02-09T16:25:21+03:00 | commit 2024-02-09T16:25:21+03:00 | chore(release): v0.0.15
+b340b6c | author 2024-02-09T15:18:45+03:00 | commit 2024-02-09T15:18:45+03:00 | feat(turnstile.guard): add skipIf option  #2
+58a8584 | author 2024-01-25T15:48:31+03:00 | commit 2024-01-25T15:48:31+03:00 | chore: bump nestjs to 11.1.1 #14
+ba891e1 | author 2023-04-07T11:09:58+03:00 | commit 2023-04-07T11:09:58+03:00 | chore(release): v0.0.12
+be4d134 | author 2023-01-25T11:31:59+03:00 | commit 2023-01-25T11:31:59+03:00 | chore(release): v0.0.11
+c4386cf | author 2023-01-04T19:47:09+03:00 | commit 2023-01-04T19:52:07+03:00 | ci: add --bump arg to release script
+c898ff6 | author 2022-11-21T09:25:25+03:00 | commit 2022-11-21T09:25:25+03:00 | Merge pull request #12 from halitsever/dev
+0f88904 | author 2022-07-25T09:39:04+03:00 | commit 2022-07-25T09:43:57+03:00 | ci: bump version to 0.0.9
+d6b75be | author 2022-07-25T09:00:30+03:00 | commit 2022-07-25T09:00:30+03:00 | Merge pull request #11 from 95gabor/main
+bc487c0 | author 2022-06-07T15:11:32+03:00 | commit 2022-06-07T15:11:32+03:00 | 0.0.8
+957335b | author 2022-06-07T14:42:01+03:00 | commit 2022-06-07T14:42:01+03:00 | Merge pull request #10 from halitsever/dev
+ba9b889 | author 2022-04-20T09:38:37+03:00 | commit 2022-04-20T09:38:37+03:00 | Merge pull request #8 from 95gabor/main
+5cb910a | author 2022-03-21T19:04:05+03:00 | commit 2022-03-21T19:04:05+03:00 | Merge pull request #4 from halitsever/dependabot/npm_and_yarn/rollup-4.24.0
+3d2a472 | author 2022-03-21T17:32:43+03:00 | commit 2022-03-21T17:32:43+03:00 | Merge pull request #5 from halitsever/dependabot/npm_and_yarn/multi-24bbd5359e
+7d18d39 | author 2022-02-11T17:36:09+03:00 | commit 2022-02-11T17:36:09+03:00 | Merge pull request #6 from halitsever/dependabot/npm_and_yarn/vite-5.4.8
+e761ac0 | author 2022-02-11T16:45:26+03:00 | commit 2022-02-11T16:45:26+03:00 | Merge pull request #7 from halitsever/dependabot/npm_and_yarn/multi-9f85b11a4e
+156f395 | author 2022-02-11T15:15:06+03:00 | commit 2022-02-11T15:15:06+03:00 | Merge pull request #3 from halitsever/dependabot/npm_and_yarn/multi-4dfe27a397
+a2b1fc0 | author 2022-02-11T13:50:20+03:00 | commit 2022-02-11T13:50:20+03:00 | docs: update usage example
+88fc656 | author 2022-02-11T13:27:04+03:00 | commit 2022-02-11T13:27:04+03:00 | feat: install pretty-quick for pre commit hook
+940acef | author 2021-12-24T16:48:04+03:00 | commit 2021-12-24T16:48:04+03:00 | docs: update main example
+5d727c2 | author 2021-11-19T21:57:57+03:00 | commit 2021-11-19T21:57:57+03:00 | feat: create TurnstileCaptcha decorator, make forRoot method as public
+f98627b | author 2021-11-19T20:46:06+03:00 | commit 2021-11-19T20:46:06+03:00 | docs: add turnstile options page as sidebar menu element
+87fb531 | author 2021-07-09T09:14:25+03:00 | commit 2021-07-09T09:14:25+03:00 | fix: doc assets
+996c64e | author 2021-05-25T11:36:32+03:00 | commit 2021-05-25T11:36:32+03:00 | docs: initialize vitepress
+9f8963e | author 2021-02-25T11:16:56+03:00 | commit 2021-02-25T11:16:56+03:00 | feat: initial commit

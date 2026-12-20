@@ -1,0 +1,41 @@
+d2d1195 | author 2026-01-16T21:08:26+05:30 | commit 2026-01-16T21:08:26+05:30 | Merge pull request #1 from Sahil-Sharma-23/vercel/react-server-components-cve-vu-ya2mkb
+1a51d87 | author 2026-01-16T20:28:23+05:30 | commit 2026-01-16T20:28:23+05:30 | bump tailwind to v4.0
+4122120 | author 2026-01-16T20:07:31+05:30 | commit 2026-01-16T20:07:31+05:30 | bump packages
+8cb9ee3 | author 2025-12-08T23:17:02+05:30 | commit 2025-12-08T23:21:04+05:30 | Revert "upgrade react v18->v19 & next 14->15"
+1ce9813 | author 2025-12-08T23:01:19+05:30 | commit 2025-12-08T23:01:19+05:30 | upgrade react v18->v19 & next 14->15
+fc885e0 | author 2025-12-08T22:49:35+05:30 | commit 2025-12-08T22:49:35+05:30 | fix: Next.js cache poisoning - update Next version
+ac25eff | author 2025-12-08T22:02:09+05:30 | commit 2025-12-08T22:05:52+05:30 | Update README.md
+74d6e15 | author 2025-12-08T21:27:00+05:30 | commit 2025-12-08T21:27:00+05:30 | add test login credentials
+db0e87d | author 2025-10-08T21:10:07+05:30 | commit 2025-10-08T21:10:07+05:30 | add logout button and clean up homepage
+9db208c | author 2023-05-12T11:27:53+05:30 | commit 2023-05-12T11:27:53+05:30 | fix: incorrect routing and erros message
+ab48c66 | author 2023-04-12T16:30:36+05:30 | commit 2023-04-12T16:30:36+05:30 | add responsive code
+fba7e25 | author 2023-04-12T15:09:12+05:30 | commit 2023-04-12T15:09:12+05:30 | update UI display email sent notification & reset form
+2404565 | author 2023-04-12T13:45:52+05:30 | commit 2023-04-12T13:45:52+05:30 | add supabase setup docs
+6b00054 | author 2023-03-07T19:43:56+05:30 | commit 2023-03-07T19:43:56+05:30 | add license & security details. Update docs
+b6ef348 | author 2023-03-07T19:11:09+05:30 | commit 2023-03-07T19:11:09+05:30 | change title and subtitle
+9a58c99 | author 2023-03-07T19:01:07+05:30 | commit 2023-03-07T19:01:07+05:30 | extract submit button into separate component
+4d68dd5 | author 2023-03-07T17:25:23+05:30 | commit 2023-03-07T17:25:23+05:30 | Extract password input into separate component
+6e82c05 | author 2022-10-27T15:15:50+05:30 | commit 2022-10-27T15:15:50+05:30 | escape apostrophy char
+6624d50 | author 2022-07-05T15:17:04+05:30 | commit 2022-07-05T15:17:04+05:30 | add auth button and quick links to homepage
+98bf924 | author 2022-05-27T10:48:03+05:30 | commit 2022-05-27T10:48:03+05:30 | add forgot password form
+3f03d8b | author 2022-01-24T12:07:32+05:30 | commit 2022-01-24T12:10:58+05:30 | remove unused code & add update password functionality
+29ff932 | author 2022-01-24T11:41:08+05:30 | commit 2022-01-24T11:41:08+05:30 | complete login action
+12b1c67 | author 2022-01-24T11:13:53+05:30 | commit 2022-01-24T11:13:53+05:30 | update sign up  action UI
+cc9be3d | author 2022-01-24T09:47:09+05:30 | commit 2022-01-24T09:47:09+05:30 | complete sign up action
+213f538 | author 2022-01-24T09:21:24+05:30 | commit 2022-01-24T09:21:24+05:30 | remove unused imports
+2c881ff | author 2021-12-23T11:36:29+05:30 | commit 2021-12-23T11:36:29+05:30 | remove used files/code
+5d87849 | author 2021-12-23T10:15:04+05:30 | commit 2021-12-23T10:15:04+05:30 | add: update password & protected page with server actions
+5b840de | author 2021-11-08T11:57:28+05:30 | commit 2021-11-08T11:57:28+05:30 | add next-view-transitions
+d60f755 | author 2021-11-08T11:03:25+05:30 | commit 2021-11-08T11:03:25+05:30 | update: forgot password form UI
+2c42f15 | author 2021-09-08T10:37:58+05:30 | commit 2021-09-08T10:37:58+05:30 | add: pass input component with show password func
+ff14186 | author 2021-09-08T09:28:04+05:30 | commit 2021-09-08T09:28:04+05:30 | update signup UI & add loading state submit button
+1dde02d | author 2021-05-25T17:49:49+05:30 | commit 2021-05-25T17:52:32+05:30 | add UI for reset password page
+0fbf3c9 | author 2020-12-21T16:04:32+05:30 | commit 2020-12-21T16:04:32+05:30 | remove unused account form
+28eb8fb | author 2020-11-05T11:48:55+05:30 | commit 2020-11-05T11:48:55+05:30 | add navbar & dark mode
+3527829 | author 2020-09-28T09:18:29+05:30 | commit 2020-09-28T09:18:29+05:30 | fix: incorrect imports issue for login page
+bf94f71 | author 2020-08-21T09:13:58+05:30 | commit 2020-08-21T09:13:58+05:30 | remove unused files and add auth actions with UI
+ea7d8af | author 2020-07-31T21:04:19+05:30 | commit 2020-07-31T21:09:06+05:30 | last commit
+c057e9b | author 2020-07-31T19:38:41+05:30 | commit 2020-07-31T19:38:41+05:30 | init supabase auth'
+d0ea933 | author 2020-07-31T18:49:20+05:30 | commit 2020-07-31T18:49:20+05:30 | init shadcn-ui
+ccad118 | author 2020-07-31T17:57:37+05:30 | commit 2020-07-31T17:57:37+05:30 | init supabase and supabase auth
+8ef8ae2 | author 2020-07-31T16:56:33+05:30 | commit 2020-07-31T16:56:33+05:30 | Initial commit from Create Next App

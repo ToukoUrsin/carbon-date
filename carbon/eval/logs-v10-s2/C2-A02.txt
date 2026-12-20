@@ -1,0 +1,107 @@
+77d1713 | author 2025-10-13T07:43:23+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #85 from AdamMagued/fix/issue-47-crash-vagrant-ssh-windows
+21b8dda | author 2025-09-01T09:17:33+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #84 from mattn/opt-windows-combined
+efdb19c | author 2025-04-24T14:40:24+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #78 from mattn/windows-write-fastpath
+5e63d42 | author 2023-12-07T08:33:50+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #72 from alexandear/fix-test-typo
+a898e1c | author 2023-12-07T08:29:27+00:00 | commit 2026-12-16T06:53:41+00:00 | update deps
+eb90a87 | author 2023-12-07T08:27:16+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #73 from whereswaldon/patch-1
+06f67ba | author 2023-10-15T12:21:34+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #71 from hymkor/fork-20241118
+639ae9b | author 2022-02-15T14:30:39+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #69 from dolmen-go/merge-appengine-into-others
+c2bcccd | author 2022-02-15T14:30:03+00:00 | commit 2026-12-16T06:53:41+00:00 | Merge pull request #68 from dolmen-go/do-not-expose-Windows-Writer
+01b7644 | author 2022-02-15T14:10:05+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #67 from dolmen-go/ci-go1.20
+ba0b67c | author 2021-07-11T05:53:26+00:00 | commit 2026-12-16T06:53:40+00:00 | update dependencies
+5cc9cea | author 2020-10-19T14:52:42+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #63 from naoyukis/delete_buf
+f30e682 | author 2020-08-25T16:03:36+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #62 from tklauser/fix-go-version-gh-action
+c89bbad | author 2020-08-25T16:02:10+00:00 | commit 2026-12-16T06:53:40+00:00 | Update dependencies
+944d047 | author 2020-08-25T15:40:20+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #61 from tklauser/gh-actions
+d067776 | author 2020-08-21T06:55:58+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #56 from secDre4mer/master
+6832a42 | author 2020-08-21T06:55:29+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #59 from tklauser/go-build-lines
+db8dc49 | author 2020-08-16T16:49:15+00:00 | commit 2026-12-16T06:53:40+00:00 | Check result of Write
+8cb1ec4 | author 2019-08-30T12:20:15+00:00 | commit 2026-12-16T06:53:40+00:00 | Avoid index out of range
+76c1eea | author 2019-05-23T12:49:29+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #49 from segrey/sync-access-to-console
+a82b894 | author 2019-03-31T13:27:58+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #51 from zetamatta/fork2
+86542ca | author 2019-03-31T10:23:56+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #50 from zetamatta/fork
+d51e875 | author 2019-01-24T03:30:15+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #46 from mattn/enablecolor
+742ef57 | author 2019-01-24T02:38:08+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge branch 'master' of https://github.com/mattn/go-colorable
+d2cd29c | author 2019-01-24T02:36:56+00:00 | commit 2026-12-16T06:53:40+00:00 | Return the file if ENABLE_VIRTUAL_TERMINAL_PROCESSING is enabled
+09099c7 | author 2018-12-06T01:04:45+00:00 | commit 2026-12-16T06:53:40+00:00 | Enable codecov
+669dfad | author 2018-12-06T01:04:40+00:00 | commit 2026-12-16T06:53:40+00:00 | Update dependencies
+e59d117 | author 2018-12-06T01:04:12+00:00 | commit 2026-12-16T06:53:40+00:00 | gofmt
+7651d9c | author 2018-08-26T17:34:38+00:00 | commit 2026-12-16T06:53:40+00:00 | Fix build
+1993bf4 | author 2018-08-26T17:29:48+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #42 from ncw/fix-40
+bc533bd | author 2018-08-26T17:29:12+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #41 from ncw/fix-39
+4ddc672 | author 2018-08-22T05:27:40+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #38 from alecrabbit/master
+f1a74d5 | author 2018-07-14T02:26:42+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #37 from toshimaru/typo
+1e1cccd | author 2018-06-03T05:42:20+00:00 | commit 2026-12-16T06:53:40+00:00 | Create FUNDING.yml
+0d53f35 | author 2018-04-19T00:26:58+00:00 | commit 2026-12-16T06:53:40+00:00 | Update dependency
+dc10742 | author 2018-01-18T16:30:38+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #34 from radeksimko/go-mod
+c11c777 | author 2017-02-03T13:32:14+00:00 | commit 2026-12-16T06:53:40+00:00 | add tests
+4402506 | author 2017-01-01T07:01:58+00:00 | commit 2026-12-16T06:53:40+00:00 | continue when reset received
+4652906 | author 2016-12-11T15:56:39+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #31 from tyru/fix-erase-in-line
+715163b | author 2016-11-24T09:55:07+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #30 from zetamatta/fork
+7eb923c | author 2016-10-07T06:59:53+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #28 from filimonov/filimonov-patch-1
+93f2d21 | author 2016-07-12T03:18:13+00:00 | commit 2026-12-16T06:53:40+00:00 | guard negative value
+e559640 | author 2016-07-12T02:46:53+00:00 | commit 2026-12-16T06:53:40+00:00 | save/restore part of buffers
+e67964f | author 2016-07-07T04:30:54+00:00 | commit 2026-12-16T06:53:40+00:00 | fix 0K
+abf6cef | author 2016-07-06T13:15:50+00:00 | commit 2026-12-16T06:53:40+00:00 | alt screen
+94dae0c | author 2016-06-28T01:54:08+00:00 | commit 2026-12-16T06:53:40+00:00 | add colorable command
+419f4cf | author 2016-06-28T01:53:34+00:00 | commit 2026-12-16T06:53:40+00:00 | 24bit colors
+509cab4 | author 2016-06-27T03:06:07+00:00 | commit 2026-12-16T06:53:40+00:00 | add f as same as H
+322b747 | author 2016-06-26T08:24:02+00:00 | commit 2026-12-16T06:53:40+00:00 | fix cursor visible/hide
+5312859 | author 2016-06-24T11:33:00+00:00 | commit 2026-12-16T06:53:40+00:00 | fix visible/hide cursor
+06e790b | author 2016-06-06T10:06:59+00:00 | commit 2026-12-16T06:53:40+00:00 | fix bad direction
+739581d | author 2016-06-06T10:02:18+00:00 | commit 2026-12-16T06:53:40+00:00 | fix duplicate code
+14109f3 | author 2016-06-06T09:54:22+00:00 | commit 2026-12-16T06:53:40+00:00 | fix heavey update of location
+cb836e8 | author 2016-06-05T10:17:42+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #24 from magicshui/master
+c023c4c | author 2016-05-11T03:49:14+00:00 | commit 2026-12-16T06:53:40+00:00 | depend on go-isatty
+c6c3dd3 | author 2016-02-21T08:33:44+00:00 | commit 2026-12-16T06:53:40+00:00 | add test
+ba53967 | author 2016-02-21T08:31:59+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #22 from zetamatta/master
+b5766d8 | author 2016-02-06T23:57:56+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #20 from ikedam/feature/appengine
+c13ccbb | author 2016-01-29T16:45:43+00:00 | commit 2026-12-16T06:53:40+00:00 | remove lastbuf
+5c86fcf | author 2016-01-29T16:43:33+00:00 | commit 2026-12-16T06:53:40+00:00 | add test
+78b2b4c | author 2016-01-29T15:26:15+00:00 | commit 2026-12-16T06:53:40+00:00 | fix badges
+f4edb05 | author 2016-01-29T15:16:21+00:00 | commit 2026-12-16T06:53:40+00:00 | simplify
+900f5f3 | author 2016-01-29T15:08:52+00:00 | commit 2026-12-16T06:53:40+00:00 | gofmt -s
+aa5bb7f | author 2016-01-29T15:07:28+00:00 | commit 2026-12-16T06:53:40+00:00 | go vet
+e0fc9f4 | author 2016-01-29T15:06:06+00:00 | commit 2026-12-16T06:53:40+00:00 | golint
+c9ac3ff | author 2016-01-29T14:58:35+00:00 | commit 2026-12-16T06:53:40+00:00 | add test
+c8dffba | author 2016-01-29T14:48:22+00:00 | commit 2026-12-16T06:53:40+00:00 | add test
+67c65bf | author 2016-01-29T14:44:16+00:00 | commit 2026-12-16T06:53:40+00:00 | remove sudo
+73fcaad | author 2016-01-29T14:43:01+00:00 | commit 2026-12-16T06:53:40+00:00 | add some tests
+af0810a | author 2016-01-29T14:29:32+00:00 | commit 2026-12-16T06:53:40+00:00 | update .travis.yml
+dec21d4 | author 2016-01-29T14:15:34+00:00 | commit 2026-12-16T06:53:40+00:00 | add badges
+4a7d279 | author 2016-01-18T00:41:37+00:00 | commit 2026-12-16T06:53:40+00:00 | remove needless variable
+eb4cab8 | author 2016-01-18T00:39:52+00:00 | commit 2026-12-16T06:53:40+00:00 | fix 'K'
+b19da82 | author 2016-01-18T00:29:51+00:00 | commit 2026-12-16T06:53:40+00:00 | remove some calls of GetConsoleScreenBufferInfo
+ae416f5 | author 2016-01-07T17:28:01+00:00 | commit 2026-12-16T06:53:40+00:00 | move files
+bf66185 | author 2015-09-30T16:00:40+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge branch 'master' of git://github.com/mattn/go-colorable
+4027b23 | author 2015-09-30T16:00:30+00:00 | commit 2026-12-16T06:53:40+00:00 | go vet && golint
+2093819 | author 2015-06-27T23:54:17+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge branch 'master' of https://github.com/mattn/go-colorable
+f483ad8 | author 2015-06-27T18:34:56+00:00 | commit 2026-12-16T06:53:40+00:00 | Let m & n for ESC[nG & ESC[m;nH start with 1 (not 0)
+215fbe0 | author 2015-04-29T05:30:09+00:00 | commit 2026-12-16T06:53:40+00:00 | fix cursor hide/show
+3c3e13e | author 2015-04-08T03:41:14+00:00 | commit 2026-12-16T06:53:40+00:00 | fix locate
+bd7f157 | author 2015-03-30T07:26:03+00:00 | commit 2026-12-16T06:53:40+00:00 | cursor hide/show
+5a5668a | author 2015-03-30T04:04:05+00:00 | commit 2026-12-16T06:53:40+00:00 | restore cursor position
+39545fb | author 2015-03-29T11:05:40+00:00 | commit 2026-12-16T06:53:40+00:00 | restore current color
+053870f | author 2015-03-29T06:48:10+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge branch 'master' of https://github.com/mattn/go-colorable
+c0e1e10 | author 2015-03-29T06:47:50+00:00 | commit 2026-12-16T06:53:40+00:00 | restore intensity color
+7822a0f | author 2015-01-06T00:18:57+00:00 | commit 2026-12-16T06:53:40+00:00 | add LICENSE
+281f378 | author 2014-12-22T09:59:30+00:00 | commit 2026-12-16T06:53:40+00:00 | simple escape sequence
+97acdd1 | author 2014-10-23T01:45:55+00:00 | commit 2026-12-16T06:53:40+00:00 | add light colors
+975de13 | author 2014-10-06T09:43:35+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #9 from koron/win-hsv-color-reducer
+8f8d7d1 | author 2014-10-06T09:04:00+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #8 from koron/fix-win256
+03b9490 | author 2014-05-21T15:46:42+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #6 from rbtnn/set_formatter
+4aebe44 | author 2014-02-20T01:04:15+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #4 from ReAzem/patch-1
+64a00aa | author 2013-08-20T23:46:14+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #3 from koron/improve-coloring
+1fd4b93 | author 2013-08-20T01:48:57+00:00 | commit 2026-12-16T06:53:40+00:00 | Fixed fallback
+f714e96 | author 2013-08-20T01:24:35+00:00 | commit 2026-12-16T06:53:40+00:00 | 256color
+37de8b3 | author 2013-08-20T01:12:20+00:00 | commit 2026-12-16T06:53:40+00:00 | Emulate 256 color
+5f2a2b1 | author 2013-08-12T01:16:03+00:00 | commit 2026-12-16T06:53:40+00:00 | Store old color
+bf6930f | author 2013-07-02T23:47:17+00:00 | commit 2026-12-16T06:53:40+00:00 | Merge pull request #2 from cenkalti/patch-1
+531b05e | author 2013-06-25T03:21:35+00:00 | commit 2026-12-16T06:53:40+00:00 | Update README.md
+44fb153 | author 2013-06-25T03:19:31+00:00 | commit 2026-12-16T06:53:40+00:00 | Update README.md
+91e98a1 | author 2013-06-25T02:56:15+00:00 | commit 2026-12-16T06:53:40+00:00 | Update README.md
+b8bb346 | author 2013-06-25T02:56:10+00:00 | commit 2026-12-16T06:53:40+00:00 | Fix example
+83d312a | author 2013-06-25T02:55:31+00:00 | commit 2026-12-16T06:53:40+00:00 | Add NewColorableStderr
+38f655b | author 2013-06-25T02:54:36+00:00 | commit 2026-12-16T06:53:40+00:00 | inherit io.Writer
+d4a73df | author 2013-06-25T02:40:55+00:00 | commit 2026-12-16T06:53:40+00:00 | Update README.md
+a9eb6e1 | author 2013-06-25T02:37:26+00:00 | commit 2026-12-16T06:53:40+00:00 | First import

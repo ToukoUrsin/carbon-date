@@ -1,0 +1,300 @@
+3431fb9d | author 2026-12-16T02:03:08-08:00 | commit 2026-12-16T02:04:35-08:00 | Fix the omment for pcap_sendpacket(). [skip ci]
+cfb354ba | author 2026-12-15T19:59:57+01:00 | commit 2026-12-15T20:00:16+01:00 | Add a change log for a previous commit
+509e9b00 | author 2026-12-15T13:53:30+00:00 | commit 2026-12-15T13:53:30+00:00 | pcap_open_dead(3PCAP): Document the return value. [skip ci]
+8976b0dc | author 2026-12-15T10:48:28+02:00 | commit 2026-12-15T10:48:28+02:00 | Fix argument places for three calls to pcapint_fmt_errmsg_for_errno
+39876fb4 | author 2026-12-14T12:03:27+01:00 | commit 2026-12-14T12:10:56+01:00 | Add targets in {rpcapd,testprogs}/Makefile.in for Exuberant Ctags use
+db6bf6fe | author 2026-12-12T11:15:07-08:00 | commit 2026-12-12T11:15:07-08:00 | readtest: remove a now-obsolete item from a comment. [skip ci]
+a4631a4d | author 2026-12-09T00:59:30-08:00 | commit 2026-12-11T18:20:14-08:00 | pcapng: fix the handling of linktypes in IDBs after the first one.
+8ab4e6eb | author 2026-12-09T16:50:10+00:00 | commit 2026-12-09T16:56:23+00:00 | TESTrun: Split read tests into groups.
+f685e93d | author 2026-12-09T16:46:03+00:00 | commit 2026-12-09T16:56:19+00:00 | readtest: Refine usage printing.
+acde5397 | author 2026-12-09T15:10:32+00:00 | commit 2026-12-09T15:11:43+00:00 | testprogs: Restore TESTrun permissions. [skip ci]
+e42ab87a | author 2026-12-09T00:48:00-08:00 | commit 2026-12-09T00:48:00-08:00 | readtest: fix error message. [skip ci]
+f59ab48f | author 2026-12-08T13:31:06-08:00 | commit 2026-12-08T19:26:28-08:00 | AppVeyor: update to Npcap SDK 1.17.
+bbd30ce4 | author 2026-11-16T18:33:04-08:00 | commit 2026-12-08T13:22:07-08:00 | Add a test program to read capture files and print their contents.
+55659fce | author 2026-12-08T16:54:44+00:00 | commit 2026-12-08T16:54:44+00:00 | filtertest: Call set_program_name() earlier. [skip ci]
+f776ef4c | author 2026-12-05T17:08:59+00:00 | commit 2026-12-05T17:08:59+00:00 | Makefile: Use shell scripts for common targets. [skip appveyor]
+b97a2f29 | author 2026-12-03T22:48:20+00:00 | commit 2026-12-04T12:12:46+00:00 | Silence unsigned-integer-overflow false positives.
+ed9ba26c | author 2026-12-02T16:23:42+00:00 | commit 2026-12-03T13:58:28+00:00 | Zero-initialise a buffer in pcap_nametonetaddr().
+f9fa2c00 | author 2026-12-02T16:03:32+00:00 | commit 2026-12-03T13:58:28+00:00 | Refine the AIX workaround in pcap_ether_hostton().
+993e3243 | author 2026-11-27T20:18:13+00:00 | commit 2026-11-28T14:36:22+00:00 | TESTrun: Use prototypes for all Perl subroutines.
+0e2ff786 | author 2026-11-27T19:48:44+00:00 | commit 2026-11-28T13:56:34+00:00 | TESTrun: Make print_result() a binary function.
+8eaf6f2a | author 2026-11-27T19:44:37+00:00 | commit 2026-11-28T13:56:34+00:00 | TESTrun: Get result_terminated() right.
+af32e865 | author 2026-11-26T20:44:56+00:00 | commit 2026-11-27T09:54:43+00:00 | Extend arity guard macros onto most BPF opcodes.
+48ac36f8 | author 2026-11-25T19:39:01+00:00 | commit 2026-11-26T13:24:34+00:00 | Factor DEV_NULL out.
+c5f9afa2 | author 2026-11-25T19:38:53+00:00 | commit 2026-11-26T13:24:34+00:00 | Factor portability-exec.h out.
+f7043b47 | author 2026-11-25T19:19:30+00:00 | commit 2026-11-26T13:24:34+00:00 | optimizer: Compare more pointers with NULL, not 0.
+f369fd5a | author 2026-11-25T18:40:13+00:00 | commit 2026-11-26T13:24:34+00:00 | TESTrun: Use binary mode to write cBPF savefiles.
+b3e4cb05 | author 2026-11-25T17:07:56+00:00 | commit 2026-11-26T13:24:34+00:00 | CI: Do not fail to fail if CC cannot be used.
+2b959c6a | author 2026-11-25T14:39:29+00:00 | commit 2026-11-26T13:24:34+00:00 | CI: Re-jig sequencing of the tests.
+1213ba8d | author 2026-11-24T15:23:42+00:00 | commit 2026-11-24T15:23:42+00:00 | Start libpcap 1.11.2-PRE-GIT. [skip ci]
+451a05f7 | author 2026-11-24T14:43:03+00:00 | commit 2026-11-24T14:43:03+00:00 | This is libpcap 1.11.1, released on 2026-11-24.
+f6172d87 | author 2026-11-24T12:56:27+00:00 | commit 2026-11-24T13:29:03+00:00 | CHANGES: Add more user-visible changes.
+ea18b988 | author 2026-11-23T20:09:53+01:00 | commit 2026-11-24T07:59:54+00:00 | Give more information about missing crypt() devel library
+e7323b83 | author 2026-11-23T21:14:19+00:00 | commit 2026-11-23T21:14:19+00:00 | doc: Update Solaris-like OS particulars. [skip ci]
+0f664674 | author 2026-11-23T16:40:46+00:00 | commit 2026-11-23T16:40:46+00:00 | testprogs: Include config.h early in all .c files.
+caafba75 | author 2026-11-22T20:51:50+00:00 | commit 2026-11-22T20:51:50+00:00 | List all recent contributors in CREDITS. [skip ci]
+0e98751f | author 2026-11-22T18:20:12+00:00 | commit 2026-11-22T18:20:12+00:00 | CHANGES: Spell PCAP_ERROR. [skip ci]
+27cf3ca8 | author 2026-11-22T18:18:50+00:00 | commit 2026-11-22T18:20:06+00:00 | doc: Update Haiku and GNU/Hurd particulars.
+69cb8a59 | author 2026-11-22T17:09:11+00:00 | commit 2026-11-22T18:01:45+00:00 | TESTrun: Only TESTlib.pm needs result_skipped().
+f7944848 | author 2026-11-20T18:14:29+00:00 | commit 2026-11-20T18:14:29+00:00 | filtertest: Include config.h once only. [skip ci]
+6e0006d5 | author 2026-11-20T01:04:27+00:00 | commit 2026-11-20T18:11:58+00:00 | Avoid some compiler builtins in Clang < 9.0.0.
+2d698d20 | author 2026-11-16T15:23:14+00:00 | commit 2026-11-19T18:15:52+00:00 | CI: Add an exemption for Clang 3.8.
+a18ae691 | author 2026-11-19T17:30:31+00:00 | commit 2026-11-19T17:30:31+00:00 | filtertest: Fix compiling with BDEBUG defined. [skip ci]
+fd4ece41 | author 2026-11-18T21:01:47+00:00 | commit 2026-11-19T10:35:49+00:00 | testprogs: Factor fcodetest out of filtertest.
+55b823cf | author 2026-11-18T20:49:57+00:00 | commit 2026-11-19T10:35:23+00:00 | testprogs: Specify more function attributes.
+8d6462e7 | author 2026-11-18T13:19:57+00:00 | commit 2026-11-19T00:46:54+00:00 | TESTrun: Parametrise test program executables. [skip ci]
+caf542b6 | author 2026-11-18T12:20:40+00:00 | commit 2026-11-18T12:20:40+00:00 | TESTrun: Simplify temporary directory management.
+6e0ef346 | author 2026-11-10T15:17:35+00:00 | commit 2026-11-10T15:19:26+00:00 | Add LINKTYPE_ETW2/DLT_ETW2.
+409407bb | author 2026-11-10T14:26:37+00:00 | commit 2026-11-10T14:52:20+00:00 | testprogs: Refine copy_argv() and read_infile().
+48c0b099 | author 2026-11-07T23:57:29+00:00 | commit 2026-11-10T14:52:20+00:00 | testprogs: Factor some common code out.
+dad664a0 | author 2026-11-07T23:55:14+00:00 | commit 2026-11-10T14:52:20+00:00 | testprogs: Lose a few include directives.
+3b8267fa | author 2026-11-06T13:37:37+00:00 | commit 2026-11-10T14:52:10+00:00 | filtertest: Use atexit(3) for the clean-up.
+e5f4236c | author 2026-11-06T12:14:47+00:00 | commit 2026-11-09T12:32:57+00:00 | testprogs: Use exit status codes more.
+48386652 | author 2026-11-08T22:09:23+00:00 | commit 2026-11-09T12:32:01+00:00 | TESTrun: Use 10% increments for the progress. [skip ci]
+0a93308b | author 2026-11-03T13:30:06+00:00 | commit 2026-11-03T13:30:06+00:00 | TESTrun: Prefer TESTmp on NetBSD too. [skip ci]
+034362d1 | author 2026-10-31T20:01:57+00:00 | commit 2026-11-02T12:15:12+00:00 | TESTrun: Run external processes a bit better. [skip appveyor]
+0324d333 | author 2026-10-30T16:57:35+00:00 | commit 2026-11-02T12:15:11+00:00 | TESTrun: Refine printing of the statistics.
+ca6729ea | author 2026-10-30T13:25:50+00:00 | commit 2026-11-02T12:15:10+00:00 | TESTrun: Implement more progress reporting modes.
+ef36a59d | author 2026-10-30T13:24:53+00:00 | commit 2026-11-01T17:45:55+00:00 | TESTrun: Factor get_env_enum() out.
+69733af2 | author 2026-10-27T21:15:57+00:00 | commit 2026-10-27T21:29:47+00:00 | TESTrun: Add a multiprocessing helper module. [skip appveyor]
+74ae5516 | author 2026-10-27T21:10:58+00:00 | commit 2026-10-27T21:29:47+00:00 | TESTrun: Factor get_helper_module() out.
+74cf4340 | author 2026-10-27T21:04:48+00:00 | commit 2026-10-27T21:29:47+00:00 | TESTrun: Factor get_lib_usage() out.
+b13cb39a | author 2026-10-25T00:09:00+01:00 | commit 2026-10-27T21:29:47+00:00 | TESTrun: Refine various early messages.
+baeb8d2d | author 2026-10-24T20:25:46+01:00 | commit 2026-10-27T21:29:41+00:00 | TESTrun: Simplify STDOUT flushing logic.
+49e0659d | author 2026-10-24T18:01:38+01:00 | commit 2026-10-26T20:41:03+00:00 | TESTrun: Remove the temporary directory explicitly.
+3628ddb6 | author 2026-10-25T11:40:02-07:00 | commit 2026-10-26T11:19:01-07:00 | rpcap: add a comment for rpcap_deseraddr(). [skip ci]
+49574e05 | author 2026-10-25T12:18:11-07:00 | commit 2026-10-25T12:18:11-07:00 | CHANGES: add a change. [skip ci]
+d2dfdb0d | author 2026-10-25T09:46:56+00:00 | commit 2026-10-25T12:01:47-07:00 | rpcap: Check for the right error value from rpcap_discard().
+1c7ec20b | author 2026-10-25T15:04:44+00:00 | commit 2026-10-25T15:16:40+00:00 | Add a comment to missing/asprintf.c. [skip ci]
+878d7118 | author 2026-10-24T16:18:34+01:00 | commit 2026-10-25T15:16:40+00:00 | Fix the skipping of AH in "protochain".
+ce0900cd | author 2026-10-24T15:00:26+01:00 | commit 2026-10-25T15:16:40+00:00 | Lose an "add #0" in gen_protochain() IPv4 case.
+6b3b7c11 | author 2026-10-22T13:18:23+01:00 | commit 2026-10-25T15:16:40+00:00 | Eliminate more variables in gen_protochain().
+d27b86e8 | author 2026-10-22T13:15:23+01:00 | commit 2026-10-25T15:16:40+00:00 | Prune .jt and .jf assignments in gen_protochain().
+6dd0768f | author 2026-10-22T13:13:43+01:00 | commit 2026-10-25T15:16:40+00:00 | Use gen_linktype() better in gen_protochain().
+d68ba3fb | author 2026-10-22T13:12:08+01:00 | commit 2026-10-25T15:16:40+00:00 | Lose the dummy statement in gen_protochain().
+5657b529 | author 2026-10-22T13:10:51+01:00 | commit 2026-10-25T15:16:40+00:00 | TESTrun: Test "protochain" using two layers of AH.
+b40d4003 | author 2026-10-25T15:15:19+00:00 | commit 2026-10-25T15:15:19+00:00 | And delete the Haiku exemption as well.
+8a7e5467 | author 2026-10-24T15:26:18-07:00 | commit 2026-10-24T15:26:18-07:00 | CHANGES: add a recent change. [skip ci]
+f871d797 | author 2026-10-02T17:38:51+05:30 | commit 2026-10-24T15:17:24-07:00 | rpcap: allocate sockaddr_storage in rpcap_deseraddr
+1fd55f34 | author 2026-10-20T16:15:19+01:00 | commit 2026-10-22T10:07:20+01:00 | Include config.h in internal headers that use it.
+1c5caac7 | author 2026-10-20T16:14:47+01:00 | commit 2026-10-22T10:07:20+01:00 | Leave HAVE_ETHER_HOSTTON intact in nametoaddr.c.
+df75d064 | author 2026-10-21T15:13:13+01:00 | commit 2026-10-21T17:21:42+01:00 | Makefile: Lose the no-op grep in TEST_DIST. [skip ci]
+0289d6f1 | author 2026-10-21T01:05:13+01:00 | commit 2026-10-21T15:01:53+01:00 | In autogen.sh use mktemp(1) if available.
+b0e0eaf9 | author 2026-10-19T20:52:18+01:00 | commit 2026-10-20T20:46:51+01:00 | Fix "make shellcheck" for out-of-tree builds. [skip ci]
+2ae21b62 | author 2026-10-17T19:56:49+01:00 | commit 2026-10-19T17:30:32+01:00 | Use LANG=C to run some Perl scripts. [skip appveyor]
+1c7d2f28 | author 2026-10-18T20:45:09+01:00 | commit 2026-10-19T17:19:09+01:00 | Makefile: Just use PACKAGE_VERSION.
+abe6e434 | author 2026-10-18T20:29:05+01:00 | commit 2026-10-19T17:19:09+01:00 | Enable out-of-tree invocation of autogen.sh.
+429227b9 | author 2026-10-16T14:37:16+01:00 | commit 2026-10-17T12:27:32+01:00 | Factor BPF undefined behaviour guard macros out.
+f1bc3214 | author 2026-10-16T14:02:11+01:00 | commit 2026-10-17T12:22:38+01:00 | Use more parentheses in BPF_STMT() and BPF_JUMP().
+ba925f7b | author 2026-10-15T13:18:15-07:00 | commit 2026-10-16T15:05:08-07:00 | Use sysexits exit codes in rpcapd and test programs.
+b0870ee1 | author 2026-10-15T18:22:37+01:00 | commit 2026-10-15T18:55:40+01:00 | mkdep: Propagate compiler errors.
+58ebd12c | author 2026-10-15T18:16:44+01:00 | commit 2026-10-15T18:39:53+01:00 | mkdep: Use mktemp(1) if it is available.
+53b12cd9 | author 2026-10-15T18:16:25+01:00 | commit 2026-10-15T18:39:53+01:00 | mkdep: Set the "nounset" shell option.
+2aebbe4d | author 2026-10-15T18:14:06+01:00 | commit 2026-10-15T18:39:03+01:00 | CI: Refine the Solaris-like case in mktempdir().
+79701794 | author 2026-10-14T16:48:12+01:00 | commit 2026-10-15T15:50:59+01:00 | Fix timeradd() and timersub() detection (again).
+526d6833 | author 2026-10-13T15:01:24+01:00 | commit 2026-10-15T15:50:59+01:00 | Squelch a TinyCC warning in atomuse().
+02f48a30 | author 2026-10-13T10:45:14+01:00 | commit 2026-10-14T11:08:59+01:00 | Test for <sysexits.h> instead of specific OSes.
+c9b3d733 | author 2026-10-12T22:47:45+01:00 | commit 2026-10-14T10:53:30+01:00 | Make CMake config.h more like Autoconf one.
+20fe941b | author 2026-10-12T22:32:38-07:00 | commit 2026-10-13T16:02:25-07:00 | pcapng: don't update the interface count until we add the new interface.
+285184de | author 2026-10-13T10:27:50+01:00 | commit 2026-10-13T10:33:35+01:00 | pcap_activate(3PCAP): Fix some grammar. [skip ci]
+a66dfac7 | author 2026-10-11T18:52:01+01:00 | commit 2026-10-13T10:33:35+01:00 | Fix DLT_PFSYNC definition on QNX 8.0.
+a493d1f4 | author 2026-10-11T17:03:10-07:00 | commit 2026-10-12T16:44:04-07:00 | Add a common routine to grow the packet buffer, and use it.
+af7ef067 | author 2026-10-10T22:05:26+01:00 | commit 2026-10-10T22:05:26+01:00 | BPF_MEMWORDS actually counts registers. [skip ci]
+d5d932c8 | author 2026-10-09T14:10:42+01:00 | commit 2026-10-09T17:42:23+01:00 | TESTrun: Add more scratch memory capacity tests.
+f1da34eb | author 2026-10-08T13:54:40+01:00 | commit 2026-10-09T17:42:23+01:00 | Reduce register footprint of gen_load_internal().
+a8fce18e | author 2026-10-07T12:58:40+01:00 | commit 2026-10-09T15:26:33+01:00 | Make more register handling bugs early failures.
+63a21a56 | author 2026-10-08T22:44:32+01:00 | commit 2026-10-08T22:44:32+01:00 | CI: Extend the Haiku exemption onto Clang 23. [skip ci]
+d74a01df | author 2026-10-08T14:03:54+01:00 | commit 2026-10-08T14:03:54+01:00 | Fix indentation of BPF_IMM. [skip ci]
+38c96de7 | author 2026-10-06T16:13:58+01:00 | commit 2026-10-07T11:43:15+01:00 | Calculate negatives of immediate values earlier.
+ed93912f | author 2026-10-06T12:15:14+01:00 | commit 2026-10-07T11:43:15+01:00 | TESTrun: Cover calculations of negative better.
+02b28ffc | author 2026-10-05T20:41:35+01:00 | commit 2026-10-07T11:42:39+01:00 | TESTrun: Use arity guards for BPF instructions.
+fb28561a | author 2026-10-05T15:31:58+01:00 | commit 2026-10-06T20:23:43+01:00 | Defluff more sappend() and NEW_STMT_xxx() usage.
+47318067 | author 2026-10-05T14:45:29+01:00 | commit 2026-10-05T14:46:23+01:00 | Fix the definition of NEW_STMT_LD_LEN().
+e2fe6937 | author 2026-09-28T10:30:37+01:00 | commit 2026-09-30T09:40:17+01:00 | Indicate no-capture and no-inject devices.
+bf41d972 | author 2026-09-30T09:34:39+01:00 | commit 2026-09-30T09:34:39+01:00 | Capitalise "Internet" properly in comments. [skip ci]
+b67b2098 | author 2026-09-26T12:40:59+01:00 | commit 2026-09-28T10:46:18+01:00 | Fix a register index leak in "protochain".
+0af43c22 | author 2026-09-26T12:39:39+01:00 | commit 2026-09-28T10:46:18+01:00 | Make a dangling register index an early failure.
+cd0e30d9 | author 2026-09-26T12:38:12+01:00 | commit 2026-09-28T10:46:18+01:00 | Fix a dangling register index in "proto[expr]".
+17c2d1e6 | author 2026-09-26T12:36:56+01:00 | commit 2026-09-28T10:46:18+01:00 | TESTrun: Start testing scratch memory capacity.
+49262b6a | author 2026-09-26T12:35:34+01:00 | commit 2026-09-28T10:46:18+01:00 | gencode: Use arity guards for store instructions.
+8eec5cb0 | author 2026-09-26T12:34:21+01:00 | commit 2026-09-28T10:46:18+01:00 | gencode: Use arity guards for load instructions.
+16d2803c | author 2026-09-26T12:31:37+01:00 | commit 2026-09-28T10:46:18+01:00 | gencode: Use arity guards for ALU instructions.
+78ad7208 | author 2026-09-26T12:29:12+01:00 | commit 2026-09-28T10:46:18+01:00 | gencode: Generalise JMP() into arity guards.
+7e5a7647 | author 2026-09-26T12:27:29+01:00 | commit 2026-09-28T10:45:18+01:00 | Specify the load size for all addressing modes.
+e7c3c388 | author 2026-09-27T13:47:40+01:00 | commit 2026-09-28T10:19:51+01:00 | TESTrun: Test Linux-only offset names. [skip appveyor]
+834ea30c | author 2026-09-27T15:13:48+01:00 | commit 2026-09-28T10:19:51+01:00 | TESTrun: Support "skip" in "fcode" tests.
+cc7c4f1c | author 2026-09-28T10:08:01+01:00 | commit 2026-09-28T10:08:01+01:00 | Capitalise "PPPoE" right in a comment. [skip ci]
+b98671d4 | author 2024-06-27T11:36:56+07:00 | commit 2026-09-27T14:52:03+01:00 | Account for rx_dropped packets in linux ifdropped
+8fb9d0a8 | author 2026-09-18T18:35:42-07:00 | commit 2026-09-24T11:19:32+01:00 | pcap_open_dead(): set all the FDs/HANDLEs to an invalid value.
+867fbc0d | author 2026-09-23T14:57:49+01:00 | commit 2026-09-23T15:04:38+01:00 | Get the comment about BPF_MEMWORDS right.
+9753bce8 | author 2026-09-22T15:24:12+01:00 | commit 2026-09-23T13:54:40+01:00 | Articulate a dummy statement in gen_protochain().
+baacfde2 | author 2026-09-22T14:35:17+01:00 | commit 2026-09-23T13:54:40+01:00 | Omit "k = 0" in "add x" and "neg" instantiation.
+69e8ab14 | author 2026-09-22T14:13:31+01:00 | commit 2026-09-23T13:54:27+01:00 | BPF_ALU combines with BPF_K, not with BPF_IMM.
+d5fbd56c | author 2026-09-22T14:00:11+01:00 | commit 2026-09-22T14:00:11+01:00 | TESTrun: Fix comments about BPF_X and BPF_A.
+bc3472d5 | author 2026-09-19T18:52:30+01:00 | commit 2026-09-19T18:52:30+01:00 | TESTrun: Fix spelling in a comment. [skip ci]
+6e3a136d | author 2026-09-18T21:23:29+01:00 | commit 2026-09-19T10:40:44+01:00 | Fix function names in two error messages.
+95639f7a | author 2026-09-18T20:18:43+01:00 | commit 2026-09-19T10:40:44+01:00 | findalldevstest: Lose iptos(), use inet_ntop(3).
+292aa5fc | author 2026-09-18T19:58:26+01:00 | commit 2026-09-19T10:40:44+01:00 | TESTrun: Always articulate the end of options.
+34c56b3b | author 2026-09-18T19:43:00+01:00 | commit 2026-09-19T10:40:44+01:00 | Defluff a switch statement in gen_protochain().
+e8453482 | author 2026-09-18T19:31:31+01:00 | commit 2026-09-19T10:40:44+01:00 | Refine array index variables in gen_protochain().
+b9abee5e | author 2026-09-18T18:25:22+01:00 | commit 2026-09-19T10:40:44+01:00 | Eliminate three temporary variables.
+b06416d8 | author 2026-09-18T17:26:36+01:00 | commit 2026-09-19T10:40:44+01:00 | Capitalise "Ethernet" properly in comments.
+d492c473 | author 2026-09-18T16:59:56+01:00 | commit 2026-09-19T10:40:44+01:00 | optimizer: Compare pointers with NULL, not 0.
+559b667f | author 2026-09-14T13:36:15+01:00 | commit 2026-09-19T10:40:44+01:00 | In icode_to_fcode() assign '*lenp' at most once.
+6efee45e | author 2026-09-14T12:56:42+01:00 | commit 2026-09-19T10:40:44+01:00 | In pcapint_validate_filter() take an unsigned length.
+a96aae36 | author 2026-09-14T12:32:27+01:00 | commit 2026-09-19T10:40:44+01:00 | In pcapint_filter_with_aux_data() lose no-op type casts.
+4c69fcd3 | author 2026-09-19T10:39:12+01:00 | commit 2026-09-19T10:40:06+01:00 | CHANGES: Fix a typo. [skip ci]
+55c7e6d5 | author 2026-09-18T18:23:20-07:00 | commit 2026-09-18T18:23:20-07:00 | CHANGES: move a post-1.11.0 fix to the 1.11.1 section. [skip ci]
+3d9a5a3a | author 2026-09-10T14:54:41-07:00 | commit 2026-09-18T18:18:08-07:00 | pcap_fileno, pcap_get_selectable_fd man pages: various fixes.
+1fa6627e | author 2026-09-16T09:46:55+01:00 | commit 2026-09-16T18:28:46+01:00 | pcap-filter(7): Refine "arithmetic expressions".
+0fbd330d | author 2026-09-15T21:54:43+01:00 | commit 2026-09-16T18:28:46+01:00 | Add tests for negatives of arithmetic expressions.
+89a0d6cb | author 2026-09-15T16:28:53+01:00 | commit 2026-09-16T18:28:46+01:00 | Require config.h to be from the libpcap build.
+af9b3383 | author 2026-09-15T01:18:20+01:00 | commit 2026-09-16T18:28:46+01:00 | Fix validation of "/", "%", "<<" and ">>" 2nd operand.
+186b0398 | author 2026-09-15T11:01:43+01:00 | commit 2026-09-16T18:28:46+01:00 | Add tests for "/", "%", "<<" and ">>" validation.
+56b73769 | author 2026-09-15T10:59:28+01:00 | commit 2026-09-16T18:28:46+01:00 | Factor "/", "%", "<<" and ">>" error strings out.
+0b93fa6b | author 2026-09-14T12:05:56+01:00 | commit 2026-09-16T10:55:38+01:00 | At the build time require atexit(3) not to crash.
+8b728de6 | author 2026-09-14T10:33:39+01:00 | commit 2026-09-16T10:55:22+01:00 | Start testing lowest_set_bit().
+f15c258b | author 2026-09-13T15:44:32+01:00 | commit 2026-09-13T15:44:32+01:00 | Start libpcap 1.11.1-PRE-GIT. [skip ci]
+87b6a456 | author 2026-09-13T12:05:12+01:00 | commit 2026-09-13T12:05:12+01:00 | This is libpcap 1.11.0, released on 2026-09-13.
+6c3d1d5b | author 2026-09-13T11:35:25+01:00 | commit 2026-09-13T11:35:25+01:00 | List all recent contributors in CREDITS.
+350c1eec | author 2026-09-13T11:20:10+01:00 | commit 2026-09-13T11:20:10+01:00 | CHANGES: Refine the 1.11.0 section.
+395a5baa | author 2026-09-13T01:01:59+01:00 | commit 2026-09-13T01:01:59+01:00 | Makefile: Fix "releasecheck" on OpenBSD.
+88fdb8a1 | author 2026-09-12T17:58:12+01:00 | commit 2026-09-12T23:22:11+01:00 | In pcap_compile() validate the filter program.
+aceed7df | author 2026-09-12T15:21:03+01:00 | commit 2026-09-12T23:21:14+01:00 | pcap-filter(7): "gateway" isn't backward compatible.
+af4783b3 | author 2026-09-12T14:48:43+01:00 | commit 2026-09-12T14:48:43+01:00 | Guard malloc() result in stringtoport().
+30d2fc19 | author 2026-09-12T13:03:51+01:00 | commit 2026-09-12T13:03:51+01:00 | Fix an error message in gen_linktype().
+14cd9749 | author 2026-09-11T18:57:16+01:00 | commit 2026-09-11T19:09:20+01:00 | instrument functions: Work around bfd inclusion guard [skip ci]
+5d47c82c | author 2026-09-11T15:10:30+01:00 | commit 2026-09-11T15:10:30+01:00 | pcap_setfilter(3PCAP): Clarify a null pointer. [skip ci]
+b113f94c | author 2026-09-11T13:34:15+01:00 | commit 2026-09-11T13:34:15+01:00 | Disable the optimizer when VXLAN is involved.
+06a5267a | author 2026-09-11T13:19:55+01:00 | commit 2026-09-11T13:19:55+01:00 | Document a caveat re .bf_insns == NULL. [skip ci]
+5e9b14b5 | author 2026-09-11T13:09:27+01:00 | commit 2026-09-11T13:09:27+01:00 | pcap_compile(3PCAP): Clarify null pointers and empty strings.
+11c4d9c8 | author 2026-09-10T13:19:27-07:00 | commit 2026-09-10T13:19:27-07:00 | NPF: put in a comment saying what ps_recv and ps_drop do.
+ab6b280f | author 2026-09-10T18:13:28+01:00 | commit 2026-09-10T18:13:28+01:00 | DAG: Ignore vDAG Tx streams via sysfs too. [skip ci]
+3d483975 | author 2026-09-10T12:01:26+01:00 | commit 2026-09-10T12:01:26+01:00 | DAG: Fix building after commit 7dbcae6. [skip ci]
+27b268a4 | author 2026-09-09T21:52:58+01:00 | commit 2026-09-09T21:52:58+01:00 | Fold a few long lines for a cleaner patch. [skip ci]
+cd765e7c | author 2026-09-08T19:47:39+01:00 | commit 2026-09-08T19:59:01+01:00 | instrument functions: Constify strrchr() result. [skip ci]
+e881a419 | author 2026-09-08T19:44:45+01:00 | commit 2026-09-08T19:59:01+01:00 | netmap: Document DragonFly BSD in a comment.
+f7441a3c | author 2026-09-08T19:37:28+01:00 | commit 2026-09-08T19:59:01+01:00 | CI: Add initial support for Dragonfly BSD.
+a8a2f657 | author 2026-09-08T19:28:48+01:00 | commit 2026-09-08T19:59:01+01:00 | CI: Fix identification of old TinyCC.
+59a42dba | author 2026-09-06T13:50:41-07:00 | commit 2026-09-08T11:39:52-07:00 | Speak of null pointers, not NULL, in man pages.
+84f140f7 | author 2026-09-07T23:12:25+01:00 | commit 2026-09-08T12:15:00+01:00 | Document various MidnightBSD peculiarities. [skip ci]
+e50742b5 | author 2026-09-07T23:14:41+01:00 | commit 2026-09-08T12:13:15+01:00 | Do not disable netmap on MidnightBSD.
+f7164554 | author 2026-09-07T22:54:59+01:00 | commit 2026-09-08T11:10:12+01:00 | TESTrun: Compose tests correctly for MidnightBSD.
+1619d0e1 | author 2026-09-07T22:32:25+01:00 | commit 2026-09-07T22:32:25+01:00 | CI: Add initial support for MidnightBSD.
+e42bf4f2 | author 2026-09-06T11:22:13+01:00 | commit 2026-09-06T11:22:27+01:00 | CHANGES: Update after the 1.10.7 release. [skip ci]
+2d67e814 | author 2026-08-08T00:31:10+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-18238: Fix RPCAP_MSG_PACKET validation.
+26a1c757 | author 2026-08-01T18:24:48+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-18313: Fix a memory leak in rpcapd.
+a17254ee | author 2026-07-30T13:34:51+01:00 | commit 2026-09-05T10:03:46+01:00 | For "lsh" and "rsh" guard "#k" as well.
+c23f659c | author 2026-07-30T13:34:41+01:00 | commit 2026-09-05T10:03:46+01:00 | Validate BPF opcodes stricter.
+63c005c2 | author 2026-07-30T13:34:33+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-6554: Limit "ja L" looping in pcap_offline_filter().
+0b2b1ad4 | author 2026-07-30T13:34:21+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-6244: Avoid division by zero via pcap_offline_filter().
+4ccb54bf | author 2026-07-30T13:34:08+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-31911: Fail opcodes safely in the BPF interpreter.
+d1209988 | author 2026-07-30T13:33:55+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-31912: Mind the program bounds in pcap_offline_filter().
+569f8fd3 | author 2026-07-30T13:33:41+01:00 | commit 2026-09-05T10:03:46+01:00 | CVE-2026-0799: Access M[] safely in the BPF interpreter.
+2368ad2f | author 2026-07-30T13:33:20+01:00 | commit 2026-09-05T10:03:46+01:00 | Implement testing of arbitrary filter programs.
+c575dfe5 | author 2026-09-04T10:29:38+02:00 | commit 2026-09-04T10:29:47+02:00 | CHANGES: Update to reflect a recent commit
+e3e8e535 | author 2026-08-29T14:54:10-07:00 | commit 2026-09-02T14:31:25+01:00 | Suppress sanitizer warnings for unsigned left shifts.
+c2387304 | author 2026-09-02T12:33:54+01:00 | commit 2026-09-02T13:02:27+01:00 | free(3) argument needs no type cast.
+1d567321 | author 2026-08-28T18:34:22+01:00 | commit 2026-09-01T13:20:39+01:00 | Make QNX build warning-free.
+2b7dd5fc | author 2026-08-28T18:01:30+01:00 | commit 2026-09-01T13:20:35+01:00 | QNX: Fix promiscuous mode for netmap.
+899f200d | author 2026-08-28T17:23:29+01:00 | commit 2026-09-01T13:17:09+01:00 | netmap: Improve ioctl(2) error handling.
+8d6fce21 | author 2026-08-31T16:16:40+01:00 | commit 2026-08-31T16:16:40+01:00 | Update Haiku particulars for R1/beta6. [skip ci]
+760fb189 | author 2026-08-30T09:07:14+02:00 | commit 2026-08-31T08:36:59+00:00 | Fix building libpcap with CMake without libnl-genl-3-dev
+19395175 | author 2026-08-30T23:14:25+01:00 | commit 2026-08-30T23:14:25+01:00 | Cirrus CI has shut down. [skip ci]
+b3928479 | author 2026-08-24T14:57:11+01:00 | commit 2026-08-25T23:24:51+01:00 | optimizer: Mind 'k' better in 'opcode' context.
+10624426 | author 2026-08-23T12:31:53+01:00 | commit 2026-08-25T11:10:15+01:00 | optimizer: Defluff some code in eq_slist().
+89b13df7 | author 2026-08-24T11:36:02+01:00 | commit 2026-08-25T11:09:26+01:00 | optimizer: Improve various DOT-related aspects.
+23db36e1 | author 2026-08-22T20:01:52+01:00 | commit 2026-08-25T10:44:09+01:00 | optimizer: Constify some function parameters.
+30f46a0c | author 2026-08-22T17:29:22+01:00 | commit 2026-08-25T10:44:09+01:00 | optimizer: Improve some comments.
+2649f805 | author 2026-08-22T16:29:19+01:00 | commit 2026-08-25T10:44:04+01:00 | optimizer: In icode_to_fcode() just use calloc(3).
+3dd718c6 | author 2026-08-22T15:28:22+01:00 | commit 2026-08-25T10:43:25+01:00 | optimizer: Fix stale mentions of "malloc".
+7fc0bcd4 | author 2026-08-21T13:36:47+01:00 | commit 2026-08-21T13:36:47+01:00 | Fix a couple typos in comments. [skip ci]
+6e82f0bd | author 2026-08-21T13:35:13+01:00 | commit 2026-08-21T13:35:13+01:00 | Refine function name quoting in a few messages.
+13a9dca6 | author 2026-08-21T12:21:27+01:00 | commit 2026-08-21T13:18:54+01:00 | Lose two type casts of pcap_t.buffer.
+92522443 | author 2026-08-18T13:14:26+01:00 | commit 2026-08-20T12:44:41+01:00 | In PCAP_BSWAP_ use compiler builtins if available.
+229ba9f3 | author 2026-08-17T17:13:39-07:00 | commit 2026-08-20T12:34:32+01:00 | pcap-util: clean up the byte-swapping macros.
+83a328fa | author 2026-08-19T19:47:45+01:00 | commit 2026-08-19T19:47:45+01:00 | translatetest: Use pcapint_strcasecmp(). [skip ci]
+4c93eca1 | author 2026-08-17T17:18:41+01:00 | commit 2026-08-17T22:17:03+01:00 | Eliminate an UB in enumerate_bpf_space().
+f24d2e43 | author 2026-08-04T19:36:57+01:00 | commit 2026-08-17T10:27:14+01:00 | Detect __builtin_ctz() directly.
+faa0f0f5 | author 2026-08-15T11:58:24+01:00 | commit 2026-08-17T10:27:13+01:00 | Add tests for the PCAP_BSWAP_ macros.
+720fb235 | author 2026-08-13T19:24:50+02:00 | commit 2026-08-15T05:00:50+00:00 | Replace EXTRACT_SHORT by EXTRACT_BE_U_2, EXTRACT_LONG by EXTRACT_BE_U_4
+da43cb20 | author 2026-07-20T15:24:45+02:00 | commit 2026-08-15T05:00:50+00:00 | Rename SWAPSHORT(), SWAPLONG(), SWAPLL() to PCAP_BSWAP_({16,32,64})
+add741b7 | author 2026-08-10T19:04:04+01:00 | commit 2026-08-14T11:49:03+01:00 | Start testing the ctype-like macros.
+030ad473 | author 2026-08-10T18:21:23+01:00 | commit 2026-08-14T11:49:03+01:00 | Start testing DLT and time stamp translation.
+33ca9f77 | author 2026-08-10T17:05:13+01:00 | commit 2026-08-14T11:49:03+01:00 | Return more useful strings from pcap_statustostr().
+25a649eb | author 2026-08-10T16:38:58+01:00 | commit 2026-08-14T11:49:03+01:00 | Start testing pcap_statustostr().
+5cac7852 | author 2026-08-09T11:43:54+01:00 | commit 2026-08-14T11:49:01+01:00 | enumeratetest: Add a new test program.
+a583f020 | author 2026-08-09T11:14:33+01:00 | commit 2026-08-14T11:48:05+01:00 | TESTrun: Factor normalise_expected_output() out.
+0a472508 | author 2026-08-10T16:20:16+01:00 | commit 2026-08-11T12:21:50+01:00 | translatetest: Get two function names right. [skip ci]
+b6f9050a | author 2026-08-10T16:08:12+01:00 | commit 2026-08-10T16:08:12+01:00 | TESTrun: Call skip_no_translatetest() only once.
+0a88141d | author 2026-08-09T15:28:41+01:00 | commit 2026-08-10T09:59:10+01:00 | TESTrun: Factor detect_testprog() out. [skip ci]
+f06d125a | author 2026-08-09T15:10:41+01:00 | commit 2026-08-09T15:10:41+01:00 | TESTrun: Update comments after commit c892ee6.
+10b9ce3d | author 2026-08-09T14:19:37+01:00 | commit 2026-08-09T15:10:35+01:00 | testprogs: Constify a few variables.
+1a2a94ee | author 2026-08-08T19:55:45+01:00 | commit 2026-08-09T14:22:20+01:00 | Refine the .gitignore files.
+f26ae497 | author 2026-08-05T10:52:19+01:00 | commit 2026-08-05T10:52:19+01:00 | Add missing spaces to several man pages. [skip ci]
+d7da31f8 | author 2026-08-04T17:42:54+01:00 | commit 2026-08-05T10:25:32+01:00 | Translate some 1991 mnemonics in opt_peep(). [skip ci]
+f126e6a2 | author 2026-08-01T14:37:23+01:00 | commit 2026-08-01T14:41:30+01:00 | CMake: Fix getaddrinfo() detection on QNX. [skip appveyor]
+a4becd80 | author 2026-08-01T14:35:08+01:00 | commit 2026-08-01T14:37:15+01:00 | doc: Update QNX particulars.
+aa639260 | author 2026-07-31T16:13:45+01:00 | commit 2026-07-31T16:20:38+01:00 | CHANGES: Update to reflect recent commits. [skip ci]
+a9b2c25e | author 2026-07-27T10:15:46+01:00 | commit 2026-07-27T10:25:06+01:00 | Increase DNS_NXDOMAIN_TIMEOUT. [skip appveyor]
+9db8ee21 | author 2026-07-27T10:06:37+01:00 | commit 2026-07-27T10:06:37+01:00 | BPF_X is not valid for BPF_RET.
+8812e47d | author 2026-07-27T00:09:33+08:00 | commit 2026-07-26T16:30:55-07:00 | Restore clang pragma pop for uninitialized const pointer helper
+9f37478b | author 2026-05-12T09:46:57+03:00 | commit 2026-07-26T10:23:50+01:00 | Add DLT_/LINKTYPE_ values for DECT_NR_TAP
+7e326ee6 | author 2026-07-24T13:42:10-07:00 | commit 2026-07-24T13:42:10-07:00 | pcap-bpf: rename device_exists().
+aaac77c0 | author 2026-07-24T13:28:00-07:00 | commit 2026-07-24T13:28:00-07:00 | pcap-bpf: move device_exists() for future use.
+fd57ec60 | author 2026-07-24T13:24:08-07:00 | commit 2026-07-24T13:24:08-07:00 | pcap-bpf: fix some warnings.
+22888fa7 | author 2026-07-23T13:27:42-07:00 | commit 2026-07-24T12:52:46-07:00 | pcap-bpf: have device_exists() own the socket descriptor.
+2c21af0f | author 2026-07-23T16:05:25+01:00 | commit 2026-07-23T16:13:02+01:00 | TESTrun: Introduce DNS_NXDOMAIN_TIMEOUT. [skip appveyor]
+4d626a31 | author 2026-07-10T16:40:14+02:00 | commit 2026-07-21T19:35:15+01:00 | dpdk: remove capture backend
+73c514ad | author 2026-07-14T16:05:25+01:00 | commit 2026-07-14T16:05:25+01:00 | cbpf-savefile(5): Bump MinorVer up. [skip ci]
+69a7d026 | author 2026-07-13T14:49:48-07:00 | commit 2026-07-13T15:47:58-07:00 | translatetest: expand the explanation of the "if" in the option processing.
+f283b98e | author 2026-07-12T15:05:41+01:00 | commit 2026-07-12T18:51:19+01:00 | Fix optimization of "jset #0xffffffff".
+40e1eb5d | author 2026-07-12T13:25:41+01:00 | commit 2026-07-12T18:15:48+01:00 | TESTrun: Cover folding into "jset #k" better.
+c28d595f | author 2026-07-07T14:33:28+01:00 | commit 2026-07-07T14:35:26+01:00 | doc: Update Solaris-like particulars. [skip ci]
+430e1bdd | author 2026-07-07T14:25:42+01:00 | commit 2026-07-07T14:35:23+01:00 | Address a few warnings from Sun C.
+e3e47ff0 | author 2026-06-27T11:14:54+01:00 | commit 2026-06-27T11:32:55+01:00 | Comment RPCAP_USE_USERINFO better. [skip ci]
+6b5de1e5 | author 2026-05-19T12:25:04-03:00 | commit 2026-05-20T06:38:34+00:00 | fuzz: fix unused parameter compiler warning in fuzz_filter.c using _U_ macro from varattrs.h
+565d84d7 | author 2026-05-19T09:11:13-03:00 | commit 2026-05-20T06:38:34+00:00 | fuzz: fix unused parameter compiler warning in fuzz_filter.c
+6ed4ce51 | author 2026-05-19T13:39:17+01:00 | commit 2026-05-19T13:48:35+01:00 | Improve a few comments. [skip ci]
+4ddab706 | author 2026-03-10T13:45:29+00:00 | commit 2026-05-19T13:38:45+01:00 | Lose a stray enum in bpf_filter.c.
+7dbc8e0c | author 2026-05-18T19:23:08+01:00 | commit 2026-05-18T19:24:33+01:00 | Add a missing space in gencode.c. [skip ci]
+8922d79c | author 2026-05-12T15:47:52-07:00 | commit 2026-05-12T23:08:13-07:00 | Fix some const warnings from GCC 16.
+8ab270c5 | author 2026-05-11T13:26:55+02:00 | commit 2026-05-11T17:41:15+00:00 | Cirrus CI: Bump FreeBSD up to 15.0
+72746a07 | author 2026-05-10T21:20:02+02:00 | commit 2026-05-10T21:20:02+02:00 | Fix some typos
+7a8f78b9 | author 2026-05-06T19:31:15+02:00 | commit 2026-05-07T19:18:20+00:00 | Silence -Wuninitialized-const-pointer for setsockopt() in valgrindtest.c
+78415bc1 | author 2026-04-27T10:30:29+02:00 | commit 2026-04-27T09:45:29-07:00 | dlpi: fix an unused variable error
+eea213fd | author 2026-04-26T17:54:48+02:00 | commit 2026-04-26T18:30:05+00:00 | Autoconf: Update config.{guess,sub}, timestamps 2025-07-10
+44aa24f8 | author 2026-04-13T10:28:34+01:00 | commit 2026-04-17T23:20:24+01:00 | filtertest: Make program printing optional.
+232b982e | author 2026-04-13T10:24:04+01:00 | commit 2026-04-17T23:20:24+01:00 | filtertest: Use bool for lflag.
+bad5b67a | author 2026-04-12T16:29:18+01:00 | commit 2026-04-17T23:20:24+01:00 | TESTrun: Refine exit status handling.
+5269171c | author 2026-04-11T18:14:58+01:00 | commit 2026-04-17T23:19:27+01:00 | testprogs: Clean _enumerate_bpf_image results up.
+1786bed6 | author 2026-04-11T12:54:19+01:00 | commit 2026-04-17T23:19:04+01:00 | TESTlib: Validate input better in test_and_report().
+f0eb49fc | author 2026-04-10T11:52:54+01:00 | commit 2026-04-17T23:18:05+01:00 | filtertest: Refine error codes and usage.
+bac2884b | author 2026-04-09T14:20:55+01:00 | commit 2026-04-09T14:20:55+01:00 | Put initchunks_ok() invocation right.
+a513eef4 | author 2026-04-03T23:48:24+01:00 | commit 2026-04-08T18:02:32+01:00 | Neutralize rpcap_doauth_userinfo().
+f2972724 | author 2026-04-01T23:20:41+01:00 | commit 2026-04-01T23:20:41+01:00 | Move conv_error() declaration to the top. [skip ci]
+8cdebf11 | author 2026-03-30T18:09:55+01:00 | commit 2026-03-30T18:09:55+01:00 | CHANGES: Move more backports to 1.10.7. [skip ci]
+726d5040 | author 2026-03-27T12:54:25+00:00 | commit 2026-03-29T13:42:19+01:00 | Make other chunk allocation improvements.
+6cbce587 | author 2026-03-27T12:35:16+00:00 | commit 2026-03-28T11:50:50+00:00 | Keep compiler_state_t.cur_chunk less than NCHUNKS.
+ccc5817b | author 2026-03-25T11:09:45-07:00 | commit 2026-03-26T12:37:32-07:00 | pcap_next_ex(3PCAP): clarify what a PCAP_ERROR_BREAK return value means.
+de6926ea | author 2026-03-25T17:39:07-07:00 | commit 2026-03-25T17:39:07-07:00 | dlpi: fix compile error.
+7dbcae6c | author 2026-03-24T14:05:06-07:00 | commit 2026-03-25T16:25:04-07:00 | Use pcapint_get_decuint() in more places.
+9a0a9452 | author 2026-03-20T13:06:14+00:00 | commit 2026-03-20T13:06:14+00:00 | doc: Update QNX and Solaris-like particulars. [skip ci]
+1675133c | author 2026-03-19T22:42:43+00:00 | commit 2026-03-19T22:42:43+00:00 | Do not disable netmap on QNX. [skip ci]
+39600e5c | author 2026-03-19T20:14:26+00:00 | commit 2026-03-19T20:14:26+00:00 | CMake: Make indentation consistent. [skip appveyor]
+7b5acef9 | author 2026-03-19T19:55:50+00:00 | commit 2026-03-19T19:55:50+00:00 | CI: Add initial support for QNX.
+bf0291d5 | author 2026-03-19T19:02:41+00:00 | commit 2026-03-19T19:02:41+00:00 | Makefile: Use "-9" for the best gzip compression level.
+160c90ad | author 2026-03-19T17:10:05+00:00 | commit 2026-03-19T17:10:05+00:00 | TESTrun: Add initial support for QNX.
+84dbcebb | author 2026-03-19T15:33:05+00:00 | commit 2026-03-19T15:33:05+00:00 | TESTrun: Factor skip_igrp9() and skip_igrp88() out.
+9a2790dd | author 2026-03-16T18:17:50-07:00 | commit 2026-03-16T18:17:50-07:00 | portability.h: improve a comment.
+250a4f55 | author 2026-03-16T13:07:34-07:00 | commit 2026-03-16T13:10:51-07:00 | rpcapd: improve documentatin of TLS support in the rpcapd man page. [skip ci]
+95ae2182 | author 2026-02-25T01:55:11-08:00 | commit 2026-03-16T12:52:21-07:00 | rdmasniff: clean up some resource freeing issues.
+dc1223a0 | author 2026-03-15T14:07:03-07:00 | commit 2026-03-15T14:07:03-07:00 | rpcapd: fix definition of sleep_secs() when building for fuzzing.
+c4de906d | author 2026-03-15T12:26:03-07:00 | commit 2026-03-15T12:26:03-07:00 | CHANGES: remove from the 1.10.0 list other changes backported to 1.10.7. [skip ci]
+304a29b9 | author 2026-03-15T12:23:49-07:00 | commit 2026-03-15T12:23:49-07:00 | CHANGES: remove from the 1.11.0 list a change backported to 1.10.7.
+88fe2e0c | author 2026-03-15T12:22:41-07:00 | commit 2026-03-15T12:22:41-07:00 | CHANGES: add a change backported to 1.10. [skip ci]
+60d9a328 | author 2026-03-15T00:32:51-07:00 | commit 2026-03-15T12:05:57-07:00 | npf: fix error return from memory allocation error.
+28646b30 | author 2026-03-14T13:08:51+00:00 | commit 2026-03-14T13:13:09+00:00 | Refine formatting and wording in a few man pages. [skip ci]
+2f16a56e | author 2026-03-13T17:22:51+01:00 | commit 2026-03-13T17:22:51+01:00 | CHANGES: Add a change backported to 1.10
+292fdd14 | author 2026-03-13T13:22:29+01:00 | commit 2026-03-13T13:41:47+01:00 | CHANGES: Add a change backported to 1.10
+b838f8a1 | author 2026-03-13T13:35:22+01:00 | commit 2026-03-13T13:35:22+01:00 | CHANGES: Synchronize with the libpcap-1.10 branch

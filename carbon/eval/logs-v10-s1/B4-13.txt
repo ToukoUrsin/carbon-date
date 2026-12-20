@@ -1,0 +1,106 @@
+f9f5571 | author 2026-07-26T12:22:20+08:00 | commit 2026-07-26T12:22:20+08:00 | chore: remove ghcr-downloads workflow (low value)
+24ee1c5 | author 2026-07-17T13:22:52+08:00 | commit 2026-07-17T13:22:52+08:00 | perf: optimize export performance with unicast index and batch hit tracking
+beb714a | author 2026-07-08T17:04:25+08:00 | commit 2026-07-08T17:04:25+08:00 | chore: add service-gate-summary.json to .gitignore
+a2817ec | author 2026-07-08T15:41:00+08:00 | commit 2026-07-08T15:41:00+08:00 | chore: bump version to 2.0.1
+93689cd | author 2026-06-30T16:33:42+08:00 | commit 2026-06-30T16:33:42+08:00 | chore: update ghcr-downloads.svg to 0
+cbdeb06 | author 2026-06-30T15:41:41+08:00 | commit 2026-06-30T15:41:41+08:00 | chore: update ghcr-downloads.svg to 0
+404e588 | author 2026-06-30T14:33:40+08:00 | commit 2026-06-30T14:33:40+08:00 | fix: read release notes from docs/CHANGELOG.md instead of README.md
+e0280b2 | author 2026-05-25T11:04:22+08:00 | commit 2026-05-25T11:04:22+08:00 | chore: sync package-lock.json with package.json (add vitepress deps)
+7c676fd | author 2026-05-25T10:22:50+08:00 | commit 2026-05-25T10:22:50+08:00 | feat: enhance multicast range detection with IP and port range support
+d31429a | author 2026-05-04T17:20:59+08:00 | commit 2026-05-04T17:20:59+08:00 | feat: add rules to Docker build and enhance replay rules UI
+a630a61 | author 2026-05-04T16:15:42+08:00 | commit 2026-05-04T16:15:42+08:00 | fix: correct vitepress import in config file
+818dd66 | author 2026-03-07T11:56:38+08:00 | commit 2026-03-07T11:56:38+08:00 | refactor(docs): reorganize VitePress navigation and sidebar structure
+c818b0e | author 2025-06-14T15:50:18+08:00 | commit 2025-06-14T15:50:18+08:00 | fix: update workflow rules URL path and refresh VitePress theme
+a932b59 | author 2025-02-12T15:18:34+08:00 | commit 2025-02-12T15:20:20+08:00 | docs: update documentation links and add usage tips
+1a5031b | author 2025-02-11T11:54:23+08:00 | commit 2025-02-11T11:54:23+08:00 | feat(config): add ignoreDeadLinks to VitePress configuration
+7f20d30 | author 2025-02-11T11:20:28+08:00 | commit 2025-02-11T11:20:28+08:00 | ci: use npm install instead of npm ci in docs workflow
+8182e87 | author 2025-02-10T12:36:46+08:00 | commit 2025-02-10T12:36:46+08:00 | feat: add VitePress documentation tooling and scripts
+a880377 | author 2025-02-10T11:28:45+08:00 | commit 2025-02-10T11:29:57+08:00 | docs: remove detailed project structure from README
+195ee57 | author 2025-02-04T21:00:43+08:00 | commit 2025-02-04T21:00:43+08:00 | chore: update application preview images
+92335e1 | author 2025-02-04T19:52:36+08:00 | commit 2025-02-04T19:52:36+08:00 | feat(ui): display rule statistics and update changelog in replay rules
+ed69d13 | author 2025-01-27T21:20:53+08:00 | commit 2025-01-27T21:20:53+08:00 | feat(replay-rules): refine placeholder display and modal layout
+bb7b3fa | author 2025-01-15T14:23:30+08:00 | commit 2025-01-15T14:23:30+08:00 | feat(rules): add replay base URL and time placeholder rules for IPTV playback
+3b66392 | author 2024-12-24T17:02:04+08:00 | commit 2024-12-24T17:02:04+08:00 | feat: add GitHub OAuth and Cloudflare Worker for community replay rules
+8d65c41 | author 2024-07-25T17:01:07+08:00 | commit 2024-07-25T17:01:07+08:00 | refactor: remove hardcoded default URLs for logo templates and app settings
+ce5d222 | author 2024-05-28T15:04:58+08:00 | commit 2024-05-28T15:04:58+08:00 | fix(workflow): improve version tag parsing with validation and fallback
+b194df9 | author 2024-05-28T14:07:05+08:00 | commit 2024-05-28T14:09:00+08:00 | build(docker): upgrade Node.js to v22 and add sharp musl处理
+87f7e91 | author 2024-05-05T16:38:50+08:00 | commit 2024-05-05T16:38:50+08:00 | docs: update docs to reflect SQLite-first architecture and project rename
+42bbc3c | author 2024-05-05T15:34:59+08:00 | commit 2024-05-05T15:34:59+08:00 | feat: 新增旧版数据一键导入功能，支持从旧版 JSON 数据迁移至 SQLite
+6548ce9 | author 2024-04-19T10:37:34+08:00 | commit 2024-04-19T10:37:34+08:00 | feat: 添加旧数据导入功能，支持从指定目录导入旧版 JSON 数据到 SQLite
+1b508be | author 2024-02-02T10:33:20+08:00 | commit 2024-02-02T10:33:20+08:00 | feat: 移除冗余的数据库重建和烟雾测试脚本，优化CI流程
+2f64561 | author 2024-02-02T10:07:44+08:00 | commit 2024-02-02T10:07:44+08:00 | feat: 全面品牌重塑与移动端播放器布局优化，修复样式问题并优化CI/CD流程
+c593a45 | author 2024-02-02T09:53:57+08:00 | commit 2024-02-02T09:53:57+08:00 | Refactor project from IPTV Checker to Channel Sentinel
+fc78fe8 | author 2024-01-30T15:55:09+08:00 | commit 2024-01-30T15:55:09+08:00 | feat: 重构 CSS 架构，优化播放器移动端布局与 EPG 交互，增强运维体系
+d75695f | author 2023-12-05T17:56:40+08:00 | commit 2023-12-05T17:56:40+08:00 | feat: 更新播放器样式，增强EPG自动隐藏功能并优化UI交互
+6e1913f | author 2023-11-03T10:05:49+08:00 | commit 2023-11-03T10:05:49+08:00 | feat: update service gate summary timestamps and add new CSS files for navigation, login, player, and results pages
+6b74dc7 | author 2023-11-03T09:36:07+08:00 | commit 2023-11-03T09:36:07+08:00 | feat: 添加认证网关功能，支持用户登录状态检查和重定向
+28a7d75 | author 2023-10-16T11:59:08+08:00 | commit 2023-10-16T11:59:08+08:00 | feat: 更新服务门控摘要，调整生成时间和测试时间戳
+31231bf | author 2023-10-16T11:21:21+08:00 | commit 2023-10-16T11:21:21+08:00 | feat: add service gate trend and quality gate utilities
+2618a35 | author 2023-10-02T10:24:09+08:00 | commit 2023-10-02T10:24:09+08:00 | feat: 更新问题通知工作流以支持更多事件类型并优化消息格式
+4f55f2f | author 2023-09-12T19:14:43+08:00 | commit 2023-09-12T19:14:43+08:00 | feat: 添加问题通知工作流以支持新问题和编辑问题的通知
+66776a8 | author 2023-09-04T10:20:48+08:00 | commit 2023-09-04T10:20:48+08:00 | docs: 将用户指南移动到docs目录并更新内容
+ed063fc | author 2023-08-15T19:27:01+08:00 | commit 2023-08-15T19:27:01+08:00 | docs: 更新版本历史记录至v1.3.5
+daa080b | author 2023-07-24T19:49:56+08:00 | commit 2023-07-24T19:49:56+08:00 | feat: 增强播放器功能并优化界面显示 - 在播放器界面增加节目进度条元信息显示（单播/组播、编码格式、分辨率、帧率） - 为EPG列表和播放器添加无节目数据时的占位显示 - 优化播放器源切换逻辑，支持根据编码格式自动选择非HLS源 - 统一站点favicon并提供长缓存 - 改进频道切换记忆功能，记录上次播放的频道和源信息 - 调整播放器控制栏图标和布局，优化视觉体验 chore: 更新版本号至1.3.5
+49d7d04 | author 2023-07-24T19:09:39+08:00 | commit 2023-07-24T19:09:39+08:00 | feat: 增强播放器功能并优化界面显示
+af50272 | author 2023-03-13T09:43:06+08:00 | commit 2023-03-13T09:43:06+08:00 | chore: 添加 node_modules 和 data 目錄到 .gitignore
+3e5fc1b | author 2023-03-09T21:18:47+08:00 | commit 2023-03-09T21:18:47+08:00 | updata v1.3.4
+536f1e9 | author 2023-03-09T20:39:07+08:00 | commit 2023-03-09T20:39:07+08:00 | update v1.3.3
+5621a91 | author 2023-03-09T19:29:20+08:00 | commit 2023-03-09T19:29:20+08:00 | update v1.3.2
+f3f6a6f | author 2023-03-09T18:00:36+08:00 | commit 2023-03-09T18:00:36+08:00 | Update ghcr-downloads.yml
+78e4325 | author 2023-03-09T17:16:43+08:00 | commit 2023-03-09T17:16:43+08:00 | Update README.md
+7c5481a | author 2023-02-24T10:59:11+08:00 | commit 2023-02-24T10:59:11+08:00 | Merge branch 'main' of https://github.com/CGG888/Iptv-Checker
+8dd60c0 | author 2023-01-13T14:18:44+08:00 | commit 2023-01-13T14:18:44+08:00 | Update README.md
+b701fd1 | author 2023-01-13T12:56:30+08:00 | commit 2023-01-13T12:56:30+08:00 | Update ghcr-downloads.yml
+8e7030d | author 2023-01-13T12:07:49+08:00 | commit 2023-01-13T12:07:49+08:00 | Update README.md
+9f0b516 | author 2023-01-13T11:29:42+08:00 | commit 2023-01-13T11:33:45+08:00 | Merge branch 'main' of https://github.com/CGG888/Iptv-Checker
+c8a555d | author 2022-12-09T17:01:46+08:00 | commit 2022-12-09T17:01:46+08:00 | Update README.md
+9fc49c6 | author 2022-10-04T14:25:19+08:00 | commit 2022-10-04T14:25:19+08:00 | Update ghcr-downloads.yml
+130f3ad | author 2022-09-26T18:03:52+08:00 | commit 2022-09-26T18:03:52+08:00 | update README.md
+3bbeb3b | author 2022-09-26T17:53:59+08:00 | commit 2022-09-26T17:53:59+08:00 | Update README.md
+e0a6653 | author 2022-09-26T16:43:49+08:00 | commit 2022-09-26T16:43:49+08:00 | Update README.md
+dc6e78d | author 2022-09-08T11:40:38+08:00 | commit 2022-09-08T11:40:38+08:00 | Update index.js
+25c5989 | author 2022-09-08T10:30:00+08:00 | commit 2022-09-08T10:30:00+08:00 | Update index.js
+50fc223 | author 2022-09-08T09:58:45+08:00 | commit 2022-09-08T09:58:45+08:00 | Update Dockerfile
+6ba017e | author 2022-08-18T15:06:22+08:00 | commit 2022-08-18T15:06:22+08:00 | Update docker-image.yml
+3c90ea1 | author 2022-06-13T21:27:09+08:00 | commit 2022-06-13T21:27:09+08:00 | Update docker-image.yml
+9594bac | author 2022-05-31T12:16:12+08:00 | commit 2022-05-31T12:16:12+08:00 | update v1.3.1
+88c4c3c | author 2022-05-31T11:28:01+08:00 | commit 2022-05-31T11:28:01+08:00 | update v1.3.1
+6ead21e | author 2022-01-10T14:43:55+08:00 | commit 2022-01-10T14:47:49+08:00 | update v1.3.1
+e0c47aa | author 2021-11-05T17:06:13+08:00 | commit 2021-11-05T17:06:13+08:00 | Update README.md
+4ba177b | author 2021-11-05T15:38:14+08:00 | commit 2021-11-05T15:38:14+08:00 | update v1.3.0
+dbec3f0 | author 2021-10-01T09:50:12+08:00 | commit 2021-10-01T09:50:12+08:00 | Update release-on-tag.yml
+10d3cfd | author 2021-10-01T09:19:07+08:00 | commit 2021-10-01T09:21:39+08:00 | Update release-on-tag.yml
+fd861f9 | author 2021-09-29T17:42:40+08:00 | commit 2021-09-29T17:42:40+08:00 | Update release-on-tag.yml
+04dbeb7 | author 2021-09-29T17:07:33+08:00 | commit 2021-09-29T17:07:33+08:00 | Add files via upload
+d50b72b | author 2021-09-29T16:29:20+08:00 | commit 2021-09-29T16:29:27+08:00 | Update v1.2.2
+36c7169 | author 2021-09-29T15:59:17+08:00 | commit 2021-09-29T15:59:17+08:00 | Create release-on-tag.yml
+06a6019 | author 2021-09-29T15:01:41+08:00 | commit 2021-09-29T15:01:41+08:00 | Delete .github/workflows/release-on-tag.yml
+4244d84 | author 2021-09-24T15:54:38+08:00 | commit 2021-09-24T15:54:38+08:00 | Update release-on-tag.yml
+6494e54 | author 2021-09-20T17:10:58+08:00 | commit 2021-09-20T17:10:58+08:00 | update v1.2.2
+aab645d | author 2021-09-20T16:37:07+08:00 | commit 2021-09-20T16:37:07+08:00 | update v1.2.1
+49cb72a | author 2021-09-20T16:25:00+08:00 | commit 2021-09-20T16:25:00+08:00 | update v1.2.0
+5d06a60 | author 2021-09-20T15:31:42+08:00 | commit 2021-09-20T15:31:42+08:00 | update v1.1.0
+f98453c | author 2021-09-20T14:06:34+08:00 | commit 2021-09-20T14:06:34+08:00 | Update index.js
+6d170c4 | author 2021-05-03T11:56:38+08:00 | commit 2021-05-03T11:56:38+08:00 | Create USER_GUIDE.md
+6e1a9fb | author 2021-05-03T10:40:30+08:00 | commit 2021-05-03T10:40:30+08:00 | Update README.md
+52c6a05 | author 2021-05-03T10:13:53+08:00 | commit 2021-05-03T10:13:53+08:00 | Update README.md
+33033f7 | author 2021-05-03T09:18:38+08:00 | commit 2021-05-03T09:18:38+08:00 | Update README.md
+89d55ba | author 2021-04-24T15:56:33+08:00 | commit 2021-04-24T15:57:43+08:00 | update v1.1.0
+3f3f2a6 | author 2021-04-24T15:40:29+08:00 | commit 2021-04-24T15:40:29+08:00 | updata v1.1.0
+5f93f7f | author 2021-04-19T12:14:30+08:00 | commit 2021-04-19T12:14:30+08:00 | update v1.1.0
+4785704 | author 2021-04-19T11:53:11+08:00 | commit 2021-04-19T11:53:11+08:00 | update v1.1.0
+21dd6a6 | author 2021-04-19T11:22:26+08:00 | commit 2021-04-19T11:26:37+08:00 | Update README.md
+7bfe04c | author 2021-03-29T11:01:41+08:00 | commit 2021-03-29T11:01:41+08:00 | update v1.1.0
+bbc98db | author 2021-02-04T15:56:52+08:00 | commit 2021-02-04T15:56:52+08:00 | update v1.1.0
+7149162 | author 2021-02-04T15:22:17+08:00 | commit 2021-02-04T15:22:17+08:00 | uodate v1.1.0
+d726b28 | author 2021-01-27T14:10:33+08:00 | commit 2021-01-27T14:10:33+08:00 | update v1.1.0
+634f9b0 | author 2021-01-27T12:57:29+08:00 | commit 2021-01-27T12:57:29+08:00 | update v1.1.0
+0a6eab7 | author 2021-01-27T11:48:41+08:00 | commit 2021-01-27T11:48:41+08:00 | Update README.md
+e3b7446 | author 2021-01-27T11:32:56+08:00 | commit 2021-01-27T11:32:56+08:00 | Update docker-image.yml
+a4968e3 | author 2021-01-27T10:29:44+08:00 | commit 2021-01-27T10:29:44+08:00 | Create docker-image.yml
+6ee0f2e | author 2020-10-26T18:00:42+08:00 | commit 2020-10-26T18:00:42+08:00 | Update README.md
+0143dbf | author 2020-10-26T17:38:56+08:00 | commit 2020-10-26T17:38:56+08:00 | Update README.md
+7fece1a | author 2020-09-19T13:12:02+08:00 | commit 2020-09-19T13:12:02+08:00 | update docker
+02e9c34 | author 2020-09-11T09:20:58+08:00 | commit 2020-09-11T09:20:58+08:00 | update Docker
+e9fcfd0 | author 2020-07-29T17:44:09+08:00 | commit 2020-07-29T17:44:09+08:00 | 创建
+6c1deb2 | author 2020-07-29T17:28:03+08:00 | commit 2020-07-29T17:28:03+08:00 | Initial commit

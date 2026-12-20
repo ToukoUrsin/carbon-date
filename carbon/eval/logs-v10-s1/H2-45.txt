@@ -1,0 +1,300 @@
+b1be4a3f | author 2026-11-27T23:36:08+01:00 | commit 2026-12-15T14:45:30+00:00 | fix: <goto-folder> for non-existent $folder
+4a1eee3a | author 2026-12-07T17:07:26+08:00 | commit 2026-12-15T02:19:58+00:00 | feat: add AppStream metadata and update installation paths
+e38af019 | author 2026-12-09T21:21:50+00:00 | commit 2026-12-15T01:59:38+00:00 | docs: drop -x and -B from the man page synopsis
+8d1de3e4 | author 2026-11-30T11:00:58+00:00 | commit 2026-12-15T01:36:29+00:00 | Check Homebrew action updates monthly
+2918b1ba | author 2026-12-14T23:57:16+00:00 | commit 2026-12-14T23:57:16+00:00 | merge: update translations
+34bca412 | author 2026-12-14T23:56:55+00:00 | commit 2026-12-14T23:56:55+00:00 | trans: sync to source
+94dc51ba | author 2026-10-22T16:35:53-04:00 | commit 2026-12-14T23:55:56+00:00 | Updated eo.po
+36d31ac5 | author 2026-08-20T14:17:58+02:00 | commit 2026-12-14T23:55:56+00:00 | Translate: German
+01483592 | author 2026-07-26T23:20:59+02:00 | commit 2026-12-14T23:55:56+00:00 | po/sr.po: Update translation
+d75b471b | author 2026-12-14T15:23:38+00:00 | commit 2026-12-14T15:23:38+00:00 | merge: rename/regroup functions
+4351c122 | author 2026-12-14T00:46:27+00:00 | commit 2026-12-14T15:10:20+00:00 | trans: sync to source
+ebdc88ea | author 2026-12-06T00:20:23+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: postpone
+b868e533 | author 2026-12-05T15:36:06+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: attach
+e3258b05 | author 2026-12-05T12:07:31+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: autocrypt
+63ce3646 | author 2026-12-05T11:46:28+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: browser
+b98937c0 | author 2026-12-04T23:51:53+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: compose
+e7e61683 | author 2026-12-04T22:52:05+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: list
+fdfb350c | author 2026-12-04T22:28:08+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: alias, query
+850c01f2 | author 2026-12-04T15:27:01+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: index
+486353b6 | author 2026-12-04T10:14:09+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: pgp/smime
+8900487f | author 2026-12-04T01:21:55+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: pager
+eb1c13fe | author 2026-12-03T01:59:16+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: sidebar
+66d18a90 | author 2026-12-02T23:44:00+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: editor
+44d35113 | author 2026-12-02T16:50:46+00:00 | commit 2026-12-14T15:10:20+00:00 | rename functions: generic
+27d575aa | author 2026-12-02T00:42:19+00:00 | commit 2026-12-14T15:10:20+00:00 | functions: regroup definitions
+19b29b3b | author 2026-11-30T11:34:49+01:00 | commit 2026-12-14T15:10:20+00:00 | functions: tidy comments
+42327cc3 | author 2026-12-02T15:07:31+00:00 | commit 2026-12-14T15:10:20+00:00 | doxy: fix browser dispatcher
+ff45c38c | author 2026-12-07T16:08:11+00:00 | commit 2026-12-14T15:10:20+00:00 | docs: escape opcode descriptions in XML
+bed77fad | author 2026-12-14T14:40:35+00:00 | commit 2026-12-14T15:10:07+00:00 | doxy: fix links to static symbols
+8ba98e51 | author 2026-11-30T11:34:49+01:00 | commit 2026-11-30T11:34:49+01:00 | build: bump Homebrew/actions/setup-homebrew (#5090)
+f33cdbd5 | author 2026-11-29T14:57:08+00:00 | commit 2026-11-29T15:04:23+00:00 | test: restore MuttLogger after unit tests
+8f5152c4 | author 2026-11-29T14:36:48+00:00 | commit 2026-11-29T15:04:23+00:00 | attach: warn when saving onto itself
+8b50c269 | author 2026-11-24T20:14:04+00:00 | commit 2026-11-25T13:26:49+00:00 | pattern: escape Message-IDs safely
+3443dae5 | author 2026-11-25T13:20:05+00:00 | commit 2026-11-25T13:26:03+00:00 | upgrade find_matching_paren()
+69f25882 | author 2026-11-24T14:17:29+00:00 | commit 2026-11-24T14:17:29+00:00 | build: ignore new fuzzers
+b0dead03 | author 2026-11-24T14:04:24+00:00 | commit 2026-11-24T14:04:24+00:00 | merge: Add new fuzzers
+08d30a5c | author 2026-11-17T11:00:51+00:00 | commit 2026-11-24T14:00:42+00:00 | OSS-Fuzz: Add new rfc2047 fuzzer
+a0650710 | author 2026-11-18T03:42:53+00:00 | commit 2026-11-24T14:00:34+00:00 | OSS-Fuzz: Add new pattern fuzzer
+a268cfa6 | author 2026-11-17T10:59:40+00:00 | commit 2026-11-24T13:59:39+00:00 | OSS-Fuzz: Add new mbox fuzzer
+f19f733a | author 2026-08-15T20:12:32+01:00 | commit 2026-11-24T12:54:23+00:00 | Remove two unreferenced functions
+ae38dbc3 | author 2026-11-19T19:14:05+01:00 | commit 2026-11-19T19:14:05+01:00 | docs: Fix broken link to build instructions in README (#5083)
+d5938e22 | author 2026-11-16T08:31:04+01:00 | commit 2026-11-16T08:31:04+01:00 | build: bump Homebrew/actions/setup-homebrew (#5078)
+88ae8484 | author 2026-10-27T17:42:12+02:00 | commit 2026-10-27T16:42:12+01:00 | smtp: send the oauth token on a separate line (#5065)
+3a2e4b6e | author 2026-10-26T08:25:48+01:00 | commit 2026-10-26T08:25:48+01:00 | build: bump Homebrew/actions/setup-homebrew (#5067)
+2f5469f2 | author 2026-10-19T01:14:27-07:00 | commit 2026-10-19T10:14:27+02:00 | fix: don't truncate attachment when saving it onto itself (#5037)
+bc118f20 | author 2026-10-19T03:14:02-05:00 | commit 2026-10-19T10:14:02+02:00 | attach: save attachments by their basename only (#5055)
+c11f8307 | author 2026-10-19T03:09:10-05:00 | commit 2026-10-19T10:09:10+02:00 | Free all of a mailbox's emails in one place (#5058)
+e520e496 | author 2026-10-19T02:51:52-05:00 | commit 2026-10-19T09:51:52+02:00 | url: encode characters a URL can't hold literally (#5059)
+6879c73d | author 2026-10-19T02:49:12-05:00 | commit 2026-10-19T09:49:12+02:00 | conn: terminate the certificate date string (#5057)
+6d98b8af | author 2026-10-19T02:48:50-05:00 | commit 2026-10-19T09:48:50+02:00 | ncrypt: leave no output file open when decrypt_mime fails (#5056)
+897cc57b | author 2026-10-19T08:12:46+02:00 | commit 2026-10-19T08:12:46+02:00 | build: bump Homebrew/actions/setup-homebrew (#5060)
+a8f1ca13 | author 2026-10-17T12:49:32+05:30 | commit 2026-10-17T09:19:32+02:00 | clamp snprintf() return before using it as a buffer offset (#5046)
+a99488ec | author 2026-10-15T13:02:36+01:00 | commit 2026-10-15T14:02:36+02:00 | ci: list failing files in clang-format log (#5054)
+ecdde41d | author 2026-10-15T09:45:14+00:00 | commit 2026-10-15T09:45:14+00:00 | clang-format
+6a2f636e | author 2026-10-15T05:42:06-04:00 | commit 2026-10-15T11:42:06+02:00 | OpenSSL 4 compatibility (#5050)
+3a4094db | author 2026-10-15T08:33:14+00:00 | commit 2026-10-15T08:33:14+00:00 | clang-format
+73b8fa85 | author 2026-10-15T07:49:52+00:00 | commit 2026-10-15T07:50:11+00:00 | clang-format
+fd8572af | author 2026-10-14T11:36:18+05:30 | commit 2026-10-14T08:06:18+02:00 | nntp: fix out-of-bounds read of truncated overview format (#5044)
+8793720d | author 2026-10-13T13:16:17+05:30 | commit 2026-10-13T09:46:17+02:00 | imap: bound STATUS mailbox literal read in cmd_parse_status (#5045)
+bab0d41b | author 2026-10-13T13:07:42+05:30 | commit 2026-10-13T09:37:42+02:00 | imap: fix out-of-bounds read in utf8_to_utf7 (#5047)
+cd3960fa | author 2026-10-12T06:43:06+00:00 | commit 2026-10-12T06:43:06+00:00 | Pass a terminated string to mutt_date_parse_date
+26977c01 | author 2026-09-14T19:03:29+02:00 | commit 2026-09-14T19:03:29+02:00 | Make sure mutt_b64_encode null-terminates the output (#5036)
+52388061 | author 2026-09-14T09:28:10+02:00 | commit 2026-09-14T09:28:10+02:00 | build: bump Homebrew/actions/setup-homebrew (#5035)
+5187baa7 | author 2026-09-07T16:20:56+02:00 | commit 2026-09-07T16:20:56+02:00 | Add typeas() and RVALUE() to make macros more robust (#5032)
+550ac6cc | author 2026-08-13T08:44:19+01:00 | commit 2026-08-16T14:30:31+01:00 | expando: fix buf_justify buffer overrun
+55da5828 | author 2026-08-12T19:34:13+01:00 | commit 2026-08-12T19:47:37+01:00 | autocrypt: refactor to use enabled/disabled instead of active/inactive
+37309ba4 | author 2026-08-12T10:32:37+01:00 | commit 2026-08-12T10:34:32+01:00 | docs: fix links in github templates
+b691a77a | author 2026-08-11T11:55:08+08:00 | commit 2026-08-11T10:11:33+01:00 | fix: null-ptr-deref in pattern_exec
+2ce68682 | author 2026-08-10T16:25:19+01:00 | commit 2026-08-10T19:21:53+01:00 | index: add purge subthread/pattern functions
+facf4380 | author 2026-08-10T18:24:47+08:00 | commit 2026-08-10T11:24:47+01:00 | fix: null-pointer dereference in mutt_replacelist_match()
+8bdbff6c | author 2026-08-10T11:20:18+01:00 | commit 2026-08-10T11:20:18+01:00 | build: bump Homebrew/actions/setup-homebrew
+eb4f5780 | author 2026-08-10T12:30:07+08:00 | commit 2026-08-10T11:18:30+01:00 | fix decode_base64 issue when leading is =
+fb8e54b6 | author 2026-08-09T19:15:38+01:00 | commit 2026-08-09T20:29:40+01:00 | tidy copyrights
+5c30dab0 | author 2026-08-09T18:58:44+01:00 | commit 2026-08-09T20:29:40+01:00 | boolify SslSockData.is_open
+f5ddd2d9 | author 2026-08-09T14:23:07+01:00 | commit 2026-08-09T18:18:00+01:00 | action: add clang-tidy summary script
+2c2aa112 | author 2026-07-28T19:09:10+01:00 | commit 2026-08-09T18:18:00+01:00 | ci: add clang-tidy check (report-only)
+92dca3a2 | author 2026-08-06T12:15:45-07:00 | commit 2026-08-09T17:07:48+01:00 | openssl: stop retrying without data
+ee469e6a | author 2026-07-29T19:29:04+01:00 | commit 2026-08-09T13:33:17+01:00 | bugprone: add default cases for switch-missing-default-case
+82a74024 | author 2026-07-29T10:03:31+01:00 | commit 2026-08-09T13:20:41+01:00 | ci: pin one release/commit further behind, to test Dependabot
+3a5e9f45 | author 2026-07-24T13:22:20+01:00 | commit 2026-08-09T13:20:41+01:00 | ci: pin two more actions off the @master anti-pattern
+ac6f6f9d | author 2026-08-09T13:07:28+01:00 | commit 2026-08-09T13:07:28+01:00 | gitignore: add missing binary
+f9b62b5f | author 2026-08-04T09:34:03+01:00 | commit 2026-08-09T13:02:43+01:00 | alias: discard pending deletions on exit
+89cb41ec | author 2026-08-08T00:06:36+01:00 | commit 2026-08-09T13:00:05+01:00 | pop: factor out macro
+aff39e3c | author 2026-08-06T12:36:46+01:00 | commit 2026-08-09T12:59:17+01:00 | compose: fix attach message
+661252fd | author 2026-08-06T13:51:41+01:00 | commit 2026-08-09T12:59:04+01:00 | allow <set-flag> on readonly mailboxes
+04667998 | author 2026-08-06T18:27:31+01:00 | commit 2026-08-06T18:31:21+01:00 | browser: add error message
+330dfeb5 | author 2026-08-04T19:10:58+01:00 | commit 2026-08-06T11:26:09+01:00 | tidy code
+929a3e06 | author 2026-07-29T23:41:24+01:00 | commit 2026-07-30T01:58:40+01:00 | tidy source
+9429abdc | author 2026-07-29T22:07:54+01:00 | commit 2026-07-30T01:58:40+01:00 | actions: use nproc
+eeafcd91 | author 2026-07-29T20:09:37+01:00 | commit 2026-07-30T01:49:11+01:00 | bugprone: parenthesize macro arguments/replacement lists
+8ba8072f | author 2026-07-29T17:29:52+01:00 | commit 2026-07-30T01:48:35+01:00 | bugprone: replace rewind()/setbuf() with checked equivalents
+062771ea | author 2026-07-27T14:58:09+01:00 | commit 2026-07-28T11:53:36+01:00 | ci: enable UBSan alongside the existing ASan run
+33cf102e | author 2026-07-27T14:57:37+01:00 | commit 2026-07-28T11:53:36+01:00 | attach: fix undefined behaviour in attachmatch_free's signature
+d8f8f9b4 | author 2026-07-27T13:32:04+01:00 | commit 2026-07-27T13:32:04+01:00 | ci: add clang-format enforcement
+a75d9e80 | author 2026-07-26T17:21:58+01:00 | commit 2026-07-26T17:21:58+01:00 | ci: add IWYU check (report-only)
+371caed6 | author 2026-07-26T14:39:50+01:00 | commit 2026-07-26T14:39:52+01:00 | build: tidy makefiles
+a9036480 | author 2026-07-25T18:07:07+01:00 | commit 2026-07-26T13:51:32+01:00 | conn: add missing sys/time.h include in raw.c
+36b80eb8 | author 2026-07-24T17:36:11+01:00 | commit 2026-07-25T14:51:15+01:00 | actions: use checkout action to deploy
+b652e6c0 | author 2026-07-24T13:34:41+01:00 | commit 2026-07-25T14:38:00+01:00 | ci: add explicit permissions: contents: read to all workflows
+ff8de189 | author 2026-07-25T13:45:37+01:00 | commit 2026-07-25T13:45:37+01:00 | conn: fix two size_t/int truncation issues found while scoping #4940
+ed494b09 | author 2026-07-24T16:47:22+00:00 | commit 2026-07-24T17:55:05+01:00 | build(deps): bump actions/upload-artifact from 4 to 7
+b01fb59b | author 2026-07-24T13:04:32+01:00 | commit 2026-07-24T17:46:10+01:00 | ci: add Dependabot config for GitHub Actions
+ad45bd1f | author 2026-07-24T12:20:45+01:00 | commit 2026-07-24T12:36:46+01:00 | ci: add concurrency groups to the 3 workflows that run on every push/PR
+7cdc131f | author 2026-07-24T08:31:50+01:00 | commit 2026-07-24T11:22:01+01:00 | docs: add Repology packaging status badge to README
+b6b66ced | author 2026-07-19T15:24:49+01:00 | commit 2026-07-22T15:03:31+01:00 | index: add <browse-mailboxes>
+80b52fa1 | author 2026-07-17T01:15:45+01:00 | commit 2026-07-22T15:03:20+01:00 | browser: add home and root navigation
+d289eed8 | author 2026-07-14T01:32:15+01:00 | commit 2026-07-22T15:03:02+01:00 | compose: make spelling command configurable
+4e961f1b | author 2026-07-22T14:56:50+01:00 | commit 2026-07-22T14:57:33+01:00 | fuzzy: guard match position index
+8f6e808c | author 2026-07-04T00:21:21+05:30 | commit 2026-07-21T18:29:49+01:00 | parse: fix out-of-bounds read in parse_references
+b7d18650 | author 2026-07-21T14:31:10+01:00 | commit 2026-07-21T16:24:03+01:00 | fix: check serial_restore return values in hcache_fetch_email
+446d418b | author 2026-07-20T18:50:52+01:00 | commit 2026-07-21T16:23:53+01:00 | fix: avoid short overflow of row count in calc_address()
+a6b195e7 | author 2026-07-20T18:50:34+01:00 | commit 2026-07-21T16:23:41+01:00 | fix: free tempfile string on send_msg()'s outer fork() failure
+b1811240 | author 2026-07-20T18:47:20+01:00 | commit 2026-07-21T16:23:30+01:00 | fix: avoid LOFF_T/long narrowing in text_enriched_handler
+b2c90976 | author 2026-07-19T16:57:58+01:00 | commit 2026-07-21T16:23:17+01:00 | fix: fall back to hil_index -1 when sb_prev() finds nothing on removal
+fe775f76 | author 2026-07-19T12:06:46+01:00 | commit 2026-07-21T16:23:04+01:00 | fix: plug Body leak in mutt_decode_save_attachment
+1009efd7 | author 2026-07-17T20:24:15+01:00 | commit 2026-07-21T16:22:48+01:00 | fix: don't hide postponed message subject unless the draft is actually encrypted
+e86aa187 | author 2026-07-16T22:37:49+01:00 | commit 2026-07-17T10:05:57+01:00 | browser: show absolute path on <display-filename>
+fd0835cc | author 2026-07-16T20:07:44+01:00 | commit 2026-07-16T20:07:44+01:00 | clang-format
+81b59761 | author 2026-07-10T09:30:31+01:00 | commit 2026-07-15T12:36:26+01:00 | unify browser limit terminology
+5ae7a460 | author 2026-07-09T22:03:21+01:00 | commit 2026-07-15T12:36:10+01:00 | Fix <show-limit> after limiting to thread
+01a6ad52 | author 2026-07-14T11:15:40+01:00 | commit 2026-07-14T11:17:08+01:00 | compmbox: parse hook expandos early
+46af72d3 | author 2026-07-14T10:48:06+01:00 | commit 2026-07-14T10:49:13+01:00 | expando: add find_node helper
+93b95e90 | author 2026-07-14T00:39:52+01:00 | commit 2026-07-14T00:44:56+01:00 | history: redraw dialog when history_format changes
+e38c27ab | author 2026-07-12T16:08:14+01:00 | commit 2026-07-12T16:08:29+01:00 | docs: fix status_format long-options
+712a1744 | author 2026-07-06T10:44:53+01:00 | commit 2026-07-08T18:53:56+01:00 | mutt_thread: fix crash from dangling Email->thread pointers
+f2eb1f88 | author 2026-07-07T20:36:41+01:00 | commit 2026-07-08T18:28:46+01:00 | color: fix index_tags pattern matching
+8a21d8a1 | author 2026-07-03T12:55:39+01:00 | commit 2026-07-03T15:14:49+01:00 | menu: fix repaint
+993c8b6d | author 2026-07-02T16:15:49+05:30 | commit 2026-07-03T09:35:10+01:00 | date: bound tm_mon in mutt_date_make_time
+58664f45 | author 2026-06-26T09:37:36+01:00 | commit 2026-07-02T13:32:09+01:00 | build: fix includes for SIZE_MAX
+900d3f6d | author 2026-07-01T13:08:42+01:00 | commit 2026-07-01T13:11:25+01:00 | crypt: exit key prompt quietly on empty response
+bc36fbed | author 2026-07-01T11:53:13+01:00 | commit 2026-07-01T12:30:01+01:00 | compose: upgrade preview movement functions
+6c31d8a5 | author 2026-07-01T15:01:36+05:30 | commit 2026-07-01T11:14:23+01:00 | auth_cram: fix out-of-bounds read of cram-md5 challenge
+fcde9f96 | author 2026-07-01T10:20:24+01:00 | commit 2026-07-01T11:13:31+01:00 | fix: display key values in <what-key>
+3abedd49 | author 2026-06-26T13:24:34-07:00 | commit 2026-06-27T12:33:53+01:00 | flags: check for NULL email and thread in mutt_thread_set_flag()
+9f8436b4 | author 2026-06-25T20:00:20+01:00 | commit 2026-06-26T11:37:01+01:00 | OSS-Fuzz: Add new fuzzer targets body processing
+386154ab | author 2026-06-19T12:06:54+05:30 | commit 2026-06-25T15:01:59+01:00 | bound header cache deserialization reads
+c721a3a4 | author 2026-06-24T09:38:38+01:00 | commit 2026-06-24T13:00:49+01:00 | sidebar: add <sidebar-select-entry-by-number>
+8c81eb48 | author 2026-06-24T09:35:39+01:00 | commit 2026-06-24T12:44:50+01:00 | sidebar: add %i/%{number} expando for entry line number
+20162907 | author 2026-06-23T14:39:50+01:00 | commit 2026-06-23T14:39:50+01:00 | merge: sidebar add new functions
+b85fa5a7 | author 2026-06-20T14:17:38+01:00 | commit 2026-06-23T14:36:49+01:00 | sidebar: implement new functions
+7114f23f | author 2026-06-19T13:56:05+01:00 | commit 2026-06-23T14:36:13+01:00 | sidebar: add new scroll/select functions
+6ea22795 | author 2026-06-21T00:14:34+01:00 | commit 2026-06-23T13:47:31+01:00 | compose: honour $resolve in Attachment List functions
+8992771b | author 2026-06-23T13:38:23+01:00 | commit 2026-06-23T13:44:03+01:00 | compose: fix repaint
+3d7ca5f1 | author 2026-06-20T19:03:44+01:00 | commit 2026-06-23T11:06:00+01:00 | docs: minor fixes
+23702879 | author 2026-06-22T10:25:37+01:00 | commit 2026-06-23T11:03:52+01:00 | imap: check mdata
+78d30ea4 | author 2026-06-22T19:18:33+01:00 | commit 2026-06-23T11:02:01+01:00 | global: forget-passphrase
+d893572f | author 2026-06-23T10:39:20+01:00 | commit 2026-06-23T11:01:37+01:00 | actions: use checkout@v7
+1154e466 | author 2026-06-15T11:19:42+01:00 | commit 2026-06-15T15:57:25+01:00 | fix coloured prompt truncation
+6eecb457 | author 2026-06-15T15:10:00+01:00 | commit 2026-06-15T15:57:25+01:00 | notmuch: drop unused function
+27909ac4 | author 2026-06-15T10:53:14+01:00 | commit 2026-06-15T15:56:33+01:00 | debug: fix build
+138e742a | author 2026-06-14T10:53:54+01:00 | commit 2026-06-15T15:56:05+01:00 | pager: fix <quit> to close Pager and quit Index
+b5acdcc5 | author 2026-06-15T14:23:08+01:00 | commit 2026-06-15T15:56:05+01:00 | split up variable definitions
+54654ef5 | author 2026-06-15T09:32:35+01:00 | commit 2026-06-15T15:56:05+01:00 | initialise things
+aac085b0 | author 2026-06-13T21:19:18+05:30 | commit 2026-06-15T15:03:45+01:00 | auth_gss: fix out-of-bounds read of gss security token
+4870ee53 | author 2026-06-14T19:28:38+00:00 | commit 2026-06-14T19:28:41+00:00 | Fix constness
+901a857a | author 2026-06-14T11:23:35+01:00 | commit 2026-06-14T11:46:36+01:00 | docs: fix build
+7eab0e9d | author 2026-06-14T03:02:57+01:00 | commit 2026-06-14T03:07:23+01:00 | merge: separate fuzzy from sidebar
+0a569cfb | author 2026-06-14T01:12:07+01:00 | commit 2026-06-14T03:07:23+01:00 | sidebar: make fuzzy search independent
+8b79c499 | author 2026-06-14T00:50:39+01:00 | commit 2026-06-14T03:07:23+01:00 | sidebar: move functions
+f60b13c6 | author 2026-06-13T23:01:28+01:00 | commit 2026-06-14T03:07:23+01:00 | menu: refactor MenuDefinition, SubMenu
+2fb80460 | author 2026-06-13T14:42:08+01:00 | commit 2026-06-14T03:07:23+01:00 | fuzzy: OpFuzzy
+029302de | author 2026-06-13T16:58:36+01:00 | commit 2026-06-14T03:07:23+01:00 | rename function files
+b9bdb9c5 | author 2026-06-14T03:02:20+01:00 | commit 2026-06-14T03:07:23+01:00 | postpone: refresh after repeat actions
+b02dd1f7 | author 2026-06-13T12:57:24+01:00 | commit 2026-06-14T03:07:08+01:00 | postpone: use generic tag
+c20b5f19 | author 2026-06-06T19:28:41+01:00 | commit 2026-06-13T11:12:27+01:00 | parse: always expand $var inside backticks
+4e0d36d6 | author 2026-06-04T10:59:42+01:00 | commit 2026-06-13T11:12:06+01:00 | notmuch: allow <entire-thread> from any mailbox type
+9c96d8d1 | author 2026-06-10T12:17:48+05:30 | commit 2026-06-13T11:06:05+01:00 | bcache: sanitize mailbox names that escape the cache dir
+5f42bd34 | author 2026-06-13T10:42:27+01:00 | commit 2026-06-13T10:42:27+01:00 | merge: menu streamlining
+0221f771 | author 2026-06-09T18:15:56+01:00 | commit 2026-06-13T10:38:53+01:00 | menu: strip back OpPager
+fe62d6c0 | author 2026-06-10T14:40:50+01:00 | commit 2026-06-12T13:28:57+01:00 | index/pager: tidy menu usage
+58245479 | author 2026-06-09T11:00:55+01:00 | commit 2026-06-12T13:26:51+01:00 | menu: use the OP_QUIT from 'generic'
+a029dd11 | author 2026-06-09T00:28:58+01:00 | commit 2026-06-12T13:26:51+01:00 | menu: fold 'dialog' back into 'generic'
+b71a1225 | author 2026-06-12T13:15:00+01:00 | commit 2026-06-12T13:26:12+01:00 | trans: sync to source
+20a4007b | author 2026-06-12T13:07:35+01:00 | commit 2026-06-12T13:26:12+01:00 | opcodes: simplify l10n help text
+ee11a905 | author 2026-06-10T12:41:16+01:00 | commit 2026-06-10T13:14:25+01:00 | menu: drop helper macros
+e24f8ea4 | author 2026-06-09T12:06:35+01:00 | commit 2026-06-09T12:36:17+01:00 | iwyu: fix includes
+245730f0 | author 2026-06-09T10:56:40+01:00 | commit 2026-06-09T12:36:17+01:00 | tidy code
+47c82c7e | author 2026-06-08T11:56:32+01:00 | commit 2026-06-08T19:48:21+01:00 | mlist: move list dialog into its own library
+06e46f1a | author 2026-06-07T01:34:09+01:00 | commit 2026-06-07T01:38:02+01:00 | triv: renames
+64e75ab6 | author 2026-06-06T23:26:32+01:00 | commit 2026-06-06T23:26:32+01:00 | merge: update translations
+7e74d48d | author 2026-06-06T23:19:46+01:00 | commit 2026-06-06T23:23:08+01:00 | trans: sync to source
+8f5e6b05 | author 2026-05-21T12:37:06+02:00 | commit 2026-06-06T23:17:36+01:00 | po/sr.po: Update translation
+5d3cb25b | author 2026-05-04T22:33:08+02:00 | commit 2026-06-06T23:17:36+01:00 | Translate: German
+aeb76d26 | author 2026-04-04T00:47:27+01:00 | commit 2026-06-06T22:55:39+01:00 | address: quote non-ASCII display names
+2b06d8a0 | author 2026-06-04T11:47:14+01:00 | commit 2026-06-06T22:00:49+01:00 | buffer: avoid immediate realloc
+12326ccc | author 2026-06-05T15:05:16+01:00 | commit 2026-06-06T21:58:09+01:00 | fix dlg_list() to honour specific list action opcodes
+35f9c261 | author 2026-06-02T09:11:59+00:00 | commit 2026-06-06T20:31:25+01:00 | Allocate buffers by bands
+ea95b42c | author 2026-06-04T12:35:21+01:00 | commit 2026-06-06T20:08:45+01:00 | fix index-format-hook parsing
+5e7f7885 | author 2026-06-01T22:49:26+01:00 | commit 2026-06-06T20:03:41+01:00 | email: fix header rewind after mbox separator
+e756936d | author 2026-06-02T08:40:14+00:00 | commit 2026-06-02T08:40:14+00:00 | Remove Cirrus-CI workflow file
+596c5dc3 | author 2026-05-29T13:01:55+01:00 | commit 2026-06-02T01:41:12+01:00 | key: upgrade unbind/unmacro
+5516d328 | author 2026-05-30T02:15:52+01:00 | commit 2026-05-30T09:32:56+01:00 | notmuch: refresh tag completion cache
+d8d60473 | author 2026-05-30T01:53:30+01:00 | commit 2026-05-30T01:53:30+01:00 | merge: docs: update debug level
+92318b58 | author 2026-05-29T16:20:20+00:00 | commit 2026-05-29T16:20:20+00:00 | Update po files to match the updated help string
+fe1fda8b | author 2026-05-29T16:17:19+00:00 | commit 2026-05-29T16:17:19+00:00 | Update log level description to cover the value 0
+9d79b3b9 | author 2026-05-28T14:47:40+01:00 | commit 2026-05-28T14:47:40+01:00 | maildir/notmuch: fix memory leak
+d0bf458f | author 2026-05-28T14:14:32+01:00 | commit 2026-05-28T14:26:05+01:00 | config: fix inherited has_been_set
+cf2c17fe | author 2026-05-28T10:28:38+01:00 | commit 2026-05-28T10:51:00+01:00 | test: fix conddate after 2038
+9d97813e | author 2026-05-28T10:50:21+01:00 | commit 2026-05-28T10:51:00+01:00 | Revert "config: ignore inherited config"
+50f9930d | author 2026-05-27T14:00:33+01:00 | commit 2026-05-27T14:00:48+01:00 | config: ignore inherited config
+c65f8f10 | author 2026-05-27T13:46:41+01:00 | commit 2026-05-27T13:57:05+01:00 | notmuch: fix <entire-thread> crash
+d6b8e057 | author 2026-05-26T15:38:57+01:00 | commit 2026-05-26T15:42:47+01:00 | index: support repeat count for break-thread
+a855858c | author 2026-05-26T15:30:01+01:00 | commit 2026-05-26T15:31:24+01:00 | alias: distinguish mail from select entry
+66bcd154 | author 2026-05-26T12:42:51+01:00 | commit 2026-05-26T13:26:50+01:00 | link-threads: always use tagged emails
+a9216f03 | author 2026-05-22T15:45:50+01:00 | commit 2026-05-22T15:45:50+01:00 | merge: make the Message Window more visible
+4aebd7e2 | author 2026-05-15T14:05:44+01:00 | commit 2026-05-21T11:02:02+01:00 | msgwin: control own visibility for messages when hidden
+da5e384e | author 2026-05-21T10:14:58+01:00 | commit 2026-05-21T11:01:26+01:00 | msgcont: add helpers
+18c7d2ab | author 2026-05-21T10:11:13+01:00 | commit 2026-05-21T10:26:33+01:00 | logging: add missing error case
+68758b03 | author 2026-05-21T10:08:28+01:00 | commit 2026-05-21T10:26:32+01:00 | editor: refresh window on state change
+034f8a9a | author 2026-05-21T10:12:01+01:00 | commit 2026-05-21T10:19:15+01:00 | editor: clear errors on redraw
+95705586 | author 2026-05-20T13:06:35+01:00 | commit 2026-05-21T10:18:30+01:00 | progress: clear Message Window
+cdf508ed | author 2026-05-20T12:23:56+01:00 | commit 2026-05-21T10:17:22+01:00 | Revert "merge: alias dialog: hide mail prompt"
+065fd4d2 | author 2026-05-17T01:41:21+01:00 | commit 2026-05-19T01:23:00+01:00 | triv: fix const warnings
+5292725d | author 2026-05-19T00:55:33+01:00 | commit 2026-05-19T01:19:17+01:00 | main: fix inverted condition in init_nntp
+61654cb4 | author 2026-05-18T23:24:28+01:00 | commit 2026-05-19T01:19:03+01:00 | main: restore -C flag
+14e2a47d | author 2026-05-16T21:02:22+01:00 | commit 2026-05-16T21:02:22+01:00 | merge: add RFC2369 list header
+f4b0745b | author 2026-05-16T10:28:08+01:00 | commit 2026-05-16T21:00:36+01:00 | send: mark mailing-list drafts inline
+2744ac60 | author 2026-05-16T10:17:14+01:00 | commit 2026-05-16T21:00:31+01:00 | docs: document mailing-list dialog
+8c441bf0 | author 2026-05-16T10:14:58+01:00 | commit 2026-05-16T21:00:27+01:00 | index: add mailing-list action dialog
+b37482d4 | author 2026-05-16T10:08:51+01:00 | commit 2026-05-16T21:00:17+01:00 | email: add RFC2369 header scanner
+018b226d | author 2026-05-16T10:06:36+01:00 | commit 2026-05-16T21:00:00+01:00 | email: expose RFC2369 mailto parser
+48e7518e | author 2026-05-16T20:53:34+01:00 | commit 2026-05-16T20:53:44+01:00 | doxy: fix comment
+88b46e95 | author 2026-05-12T02:40:13+00:00 | commit 2026-05-12T10:14:42+01:00 | contrib: fix keychain.py arg handling
+3aae370b | author 2026-05-12T00:14:19+01:00 | commit 2026-05-12T01:25:57+01:00 | fix bool-like conditions
+eff689a3 | author 2026-05-12T00:46:45+01:00 | commit 2026-05-12T00:46:45+01:00 | main: fix dupe no-mail message
+3e004c21 | author 2026-05-11T11:07:22+01:00 | commit 2026-05-11T11:51:01+01:00 | thread: don't $resolve when toggling thread fold
+0890f966 | author 2026-05-11T10:08:56+01:00 | commit 2026-05-11T10:22:03+01:00 | selection: don't traverse outside collapsed thread subtree
+00efc791 | author 2026-05-11T10:21:30+01:00 | commit 2026-05-11T10:21:30+01:00 | merge: alias dialog: hide mail prompt
+24690e7a | author 2026-05-10T13:49:00+01:00 | commit 2026-05-11T09:32:12+01:00 | alias: hide prompt in query dialog
+1f844d14 | author 2026-05-10T13:05:04+01:00 | commit 2026-05-11T09:32:12+01:00 | alias: hide mail prompt
+b1a443e7 | author 2026-05-10T13:51:09+01:00 | commit 2026-05-11T09:32:12+01:00 | alias: create window helper
+385a0436 | author 2026-05-05T11:37:27+01:00 | commit 2026-05-09T10:51:42+01:00 | pager: fix broken message-hook
+6b237599 | author 2026-05-08T23:45:00+01:00 | commit 2026-05-09T10:18:55+01:00 | refactor: upgrade macro flags to enum flags
+c086f429 | author 2026-05-08T01:01:46+01:00 | commit 2026-05-08T11:48:43+01:00 | main: simplify bailout
+abe4b5b3 | author 2026-05-08T11:47:57+01:00 | commit 2026-05-08T11:47:57+01:00 | merge: selected folded threads/attachments
+f6943357 | author 2026-05-08T10:59:33+01:00 | commit 2026-05-08T11:07:33+01:00 | refactor: split selection helpers into separate files
+bb905a9e | author 2026-05-07T12:16:09+01:00 | commit 2026-05-07T12:16:09+01:00 | attach: expand folded attachment selections
+a1e23f93 | author 2026-05-07T12:15:39+01:00 | commit 2026-05-07T12:15:39+01:00 | index: expand folded threads in selections
+dab21841 | author 2026-05-06T14:41:06+01:00 | commit 2026-05-06T15:07:16+01:00 | improved startup code
+b5504cc5 | author 2026-05-06T12:04:59+01:00 | commit 2026-05-06T15:02:06+01:00 | key: move ext_keys_init() earlier
+77bd0b7d | author 2026-05-06T00:56:44+01:00 | commit 2026-05-06T01:02:34+01:00 | key: honour count prefix for ops queued from macros
+340eb6ef | author 2026-05-06T00:28:03+01:00 | commit 2026-05-06T00:28:04+01:00 | build: upgrade github-actions-cpu-cores
+ca00731c | author 2026-05-04T11:41:23+01:00 | commit 2026-05-04T11:41:25+01:00 | sync changelog
+80c9cc8d | author 2026-05-03T15:41:57+01:00 | commit 2026-05-03T15:54:45+01:00 | merge: add tagging/repeat-count
+5a7d323a | author 2026-04-29T23:53:28+01:00 | commit 2026-05-03T15:54:45+01:00 | index: resolve after printing
+1fa42aa5 | author 2026-04-28T02:59:20+01:00 | commit 2026-05-03T15:54:44+01:00 | index: add repeat-count selections
+a6d33c95 | author 2026-04-28T02:35:17+01:00 | commit 2026-05-03T15:54:44+01:00 | attach: working-set refactor + repeat-count for delete/undelete
+783d2b80 | author 2026-04-28T03:01:38+01:00 | commit 2026-05-03T15:54:44+01:00 | docs: note action repeat-counts
+a0833255 | author 2026-04-28T02:41:35+01:00 | commit 2026-05-03T15:54:44+01:00 | browser: add working set helpers
+7f9c1c2a | author 2026-04-28T02:33:40+01:00 | commit 2026-05-03T15:54:44+01:00 | alias: add repeat-count to (un)delete-entry
+87f7d4ca | author 2026-04-28T02:32:47+01:00 | commit 2026-05-03T15:54:44+01:00 | alias: use working set for (un)delete-entry
+7850a32b | author 2026-04-28T02:31:31+01:00 | commit 2026-05-03T15:54:44+01:00 | postpone: add repeat-count to (un)delete-entry
+d7235317 | author 2026-04-28T02:30:48+01:00 | commit 2026-05-03T15:54:44+01:00 | postpone: use working set for (un)delete-entry
+dd47ef2a | author 2026-05-03T15:38:02+01:00 | commit 2026-05-03T15:54:44+01:00 | merge: attach: use tagging/repeat-count
+f12d4a7f | author 2026-05-03T12:40:44+01:00 | commit 2026-05-03T15:54:44+01:00 | test: cover selection helpers
+f1639391 | author 2026-05-03T12:40:44+01:00 | commit 2026-05-03T15:54:44+01:00 | compose: use selection working sets
+e4dfeb7f | author 2026-05-03T12:40:44+01:00 | commit 2026-05-03T15:54:44+01:00 | attach: add selection working sets
+eccbd1fa | author 2026-05-02T15:39:28+01:00 | commit 2026-05-03T01:22:54+01:00 | log: fix missing errors on startup
+95c8aa30 | author 2026-05-01T10:42:22+01:00 | commit 2026-05-01T10:44:18+01:00 | key: fix error binding non-existent functions
+dc7e0dac | author 2026-04-29T00:53:40+01:00 | commit 2026-04-29T20:48:43+01:00 | pop: harden POP host URL copy
+829fb417 | author 2026-04-27T17:08:35+01:00 | commit 2026-04-27T17:09:48+01:00 | sidebar: use existing warning messages
+92c56fa6 | author 2026-04-27T17:04:02+01:00 | commit 2026-04-27T17:04:02+01:00 | merge: update translations
+1eac7801 | author 2026-04-27T17:03:45+01:00 | commit 2026-04-27T17:03:45+01:00 | trans: sync to source
+cf4766d5 | author 2026-04-25T20:47:16+03:00 | commit 2026-04-27T16:58:53+01:00 | Improve Turkish translations
+8fbe7cd3 | author 2026-04-24T15:40:57+03:00 | commit 2026-04-27T16:58:53+01:00 | Tweak Turkish translations
+3a1a93c6 | author 2026-04-24T03:13:17+03:00 | commit 2026-04-27T16:58:53+01:00 | Update Turkish translations
+94f2ca9e | author 2026-04-27T16:43:33+01:00 | commit 2026-04-27T16:43:33+01:00 | merge: imap stability fixes
+d2eafdf4 | author 2026-04-21T11:17:14+01:00 | commit 2026-04-27T16:26:12+01:00 | imap: fix reconnection
+e545cd22 | author 2026-04-22T03:24:00+01:00 | commit 2026-04-27T16:26:12+01:00 | imap: split up imap_mbox_open()
+aaacfb58 | author 2026-04-22T03:31:39+01:00 | commit 2026-04-27T16:26:12+01:00 | imap: protect against re-entrancy
+e09b7573 | author 2026-04-27T16:14:55+01:00 | commit 2026-04-27T16:14:55+01:00 | merge: add repeat-count support for macros
+6e14661f | author 2026-04-25T10:57:37+01:00 | commit 2026-04-27T16:05:13+01:00 | config: add $macro_repeat_max
+f9ce1430 | author 2026-04-25T10:54:51+01:00 | commit 2026-04-27T16:05:13+01:00 | key: add repeat-count support for macros
+da37e008 | author 2026-04-24T13:17:30+01:00 | commit 2026-04-27T15:59:48+01:00 | menu: add repeat-count support to tag function
+1ac5576f | author 2026-04-27T15:15:02+01:00 | commit 2026-04-27T15:15:02+01:00 | merge: add repeat-count support for motions
+19a79467 | author 2026-04-23T01:14:15+01:00 | commit 2026-04-27T15:08:26+01:00 | sidebar: add repeat-count support for functions
+e1b6208d | author 2026-04-23T23:59:30+01:00 | commit 2026-04-27T14:21:45+01:00 | pager: add repeat-count support for functions
+b640e997 | author 2026-04-20T17:29:48+01:00 | commit 2026-04-27T14:21:45+01:00 | pager: add repeat-count support for functions
+06312789 | author 2026-04-24T00:07:14+01:00 | commit 2026-04-27T14:18:20+01:00 | index: add repeat-count support for functions
+ddd585f5 | author 2026-04-23T23:55:09+01:00 | commit 2026-04-27T14:18:20+01:00 | index: add repeat-count support for functions
+c4d30f8b | author 2026-04-23T01:24:53+01:00 | commit 2026-04-27T14:18:20+01:00 | index: add repeat-count support for functions
+40f89ea9 | author 2026-04-23T01:24:04+01:00 | commit 2026-04-27T14:18:20+01:00 | index: add repeat-count support for functions
+7102bf85 | author 2026-04-23T01:22:54+01:00 | commit 2026-04-27T14:18:20+01:00 | index: add repeat-count support for functions
+c7ec7fd7 | author 2026-04-23T21:22:22+01:00 | commit 2026-04-27T14:18:20+01:00 | compose: add repeat-count support for functions
+257746aa | author 2026-04-23T20:29:24+01:00 | commit 2026-04-27T14:18:20+01:00 | browser: add repeat-count support for functions
+a70bfc8b | author 2026-04-23T01:31:59+01:00 | commit 2026-04-27T14:18:20+01:00 | menu: add repeat-count support for functions
+eef49754 | author 2026-04-20T17:17:31+01:00 | commit 2026-04-27T14:17:57+01:00 | menu: add repeat-count support for functions
+71785b14 | author 2026-04-27T14:05:56+01:00 | commit 2026-04-27T14:05:56+01:00 | merge: add more tagging support
+4fb9366f | author 2026-04-27T10:41:24+01:00 | commit 2026-04-27T14:05:43+01:00 | postpone: update (un)delete to support tagging
+8dc0d47e | author 2026-04-27T01:04:04+01:00 | commit 2026-04-27T14:05:43+01:00 | postpone: add tagging support for postponed emails
+98d2e5d3 | author 2026-04-27T00:24:34+01:00 | commit 2026-04-27T14:05:43+01:00 | browser: add support for nntp group tagging
+f858f0a9 | author 2026-04-26T19:22:10+01:00 | commit 2026-04-27T14:05:43+01:00 | doxy: function callbacks
+7f428761 | author 2026-04-26T15:20:02+01:00 | commit 2026-04-27T14:05:43+01:00 | autocrypt: stop macros on DB errors
+dcdbe3aa | author 2026-04-26T15:08:02+01:00 | commit 2026-04-27T14:05:43+01:00 | make more functions fail
+0e3c0a2c | author 2026-04-26T10:41:50+01:00 | commit 2026-04-27T14:05:43+01:00 | key: flush macros on dispatch errors
+d3b1d62f | author 2026-04-26T02:06:17+01:00 | commit 2026-04-27T14:05:43+01:00 | index: add tagging support for thread actions
+fff4941c | author 2026-04-26T01:55:21+01:00 | commit 2026-04-27T14:05:43+01:00 | compose: add support for tagged attachment moves
+3951e9d3 | author 2026-04-26T01:16:33+01:00 | commit 2026-04-27T14:05:43+01:00 | compose: add tagging support for content-id edits
+1a36b969 | author 2026-04-26T01:12:54+01:00 | commit 2026-04-27T14:05:43+01:00 | compose: add tagged toggles
+73765d0c | author 2026-04-26T01:06:16+01:00 | commit 2026-04-27T14:05:43+01:00 | compose: add tagging support to attachments

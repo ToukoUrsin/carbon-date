@@ -1,0 +1,64 @@
+07bb4de | author 2026-06-24T22:35:55-07:00 | commit 2026-06-24T22:35:55-07:00 | update build.hancho
+0ff96f7 | author 2024-11-13T20:23:45-08:00 | commit 2024-11-13T20:23:45-08:00 | add hancho build
+61a0530 | author 2016-01-08T22:07:17-08:00 | commit 2016-01-08T22:07:17-08:00 | Update README.md
+bede800 | author 2016-01-08T22:05:32-08:00 | commit 2016-01-08T22:05:32-08:00 | Update README.md
+3ff2da6 | author 2016-01-08T22:05:02-08:00 | commit 2016-01-08T22:05:02-08:00 | Update README.md
+92cf370 | author 2016-01-08T21:25:06-08:00 | commit 2016-01-08T21:25:06-08:00 | move all code into 'src' subdirectory
+f1a0350 | author 2016-01-08T21:20:38-08:00 | commit 2016-01-08T21:20:38-08:00 | Update README.md
+b023f3c | author 2016-01-08T21:09:56-08:00 | commit 2016-01-08T21:09:56-08:00 | Create README.md
+3e1f0d1 | author 2014-04-22T21:40:50+00:00 | commit 2014-04-22T21:40:50+00:00 | Patch City.h to fix compile errors in Chromium (see issue 27)
+4dc4abe | author 2013-12-30T21:23:01+00:00 | commit 2013-12-30T21:23:01+00:00 | Merge patch to fix build under VS2010
+73e075b | author 2013-05-10T19:30:25+00:00 | commit 2013-05-10T19:30:25+00:00 | Merge patch from benswick@ to make Murmur3 compile as plain C code.
+24b0ace | author 2013-05-10T18:34:06+00:00 | commit 2013-05-10T18:34:06+00:00 | Add required 'inline' keyword to FORCE_INLINE macros.
+a5195eb | author 2013-04-19T19:57:16+00:00 | commit 2013-04-19T19:57:16+00:00 | City.cpp/h was using the _mm_crc32_u64 intrinsic, which is only supported on x64 platforms - see https://bugs.gentoo.org/show_bug.cgi?id=459126 for details.
+53391d6 | author 2012-05-11T06:19:58+00:00 | commit 2012-05-11T06:19:58+00:00 | Minor fixes & tweaks.
+5b2536f | author 2012-05-11T04:59:07+00:00 | commit 2012-05-11T04:59:07+00:00 | Merge in PMurHash by Shane Day, a MurmurHash3_x86_32 implementation that should work on virtually all platforms regardless of endian-ness or alignment issues.
+55a55e3 | author 2012-03-01T06:06:01+00:00 | commit 2012-03-01T06:06:01+00:00 | Add #include "Platform.h" to fix Windows build remove CXX_FLAGS, which make Visual Studio complain Widen sanity test out of paranoia. Fix typo in g_hashes reference to SpookyHash Remove Visual Studio-specific .sln & .vcproj files
+3dc2b2c | author 2012-03-01T03:38:55+00:00 | commit 2012-03-01T03:38:55+00:00 | Merge branch chandlerc_dev
+a6bd3ce | author 2011-05-20T23:00:53+00:00 | commit 2011-05-20T23:00:53+00:00 | Fix typo in rotation constant for Murmur3_x86_32's tail, update verification value.
+373ab1b | author 2011-04-13T23:36:49+00:00 | commit 2011-04-13T23:36:49+00:00 | more size_t warnings
+434f410 | author 2011-04-13T23:29:37+00:00 | commit 2011-04-13T23:29:37+00:00 | and fix corresponding build breakages under Windows
+319a5a8 | author 2011-04-13T23:23:14+00:00 | commit 2011-04-13T23:23:14+00:00 | Enable all gcc warnings except strict aliasing, fix build issues
+3dda7c5 | author 2011-04-12T15:36:18+00:00 | commit 2011-04-12T15:36:18+00:00 | Add Google's open-source CityHash Fix build breakage on Cygwin
+5aafad4 | author 2011-04-11T20:45:44+00:00 | commit 2011-04-11T20:45:44+00:00 | Make verification failure print the hash names Fix typo in murmur3f (rotl values didn't match)
+c27bafe | author 2011-04-08T21:13:25+00:00 | commit 2011-04-08T21:13:25+00:00 | Fix typos
+6b71e09 | author 2011-04-08T21:07:48+00:00 | commit 2011-04-08T21:07:48+00:00 | Remove dead files, make Murmur1/2/3 all have explicit public domain licensing & no external dependencies
+86b1368 | author 2011-04-08T20:49:43+00:00 | commit 2011-04-08T20:49:43+00:00 | Build fixes for clang, etc
+adc5c8e | author 2011-04-08T19:46:54+00:00 | commit 2011-04-08T19:46:54+00:00 | gcc complains about multiply defined symbols, move rotl macros back to source file
+c8577ae | author 2011-04-08T19:39:16+00:00 | commit 2011-04-08T19:39:16+00:00 | Remove platform.h dependency from MurmurHash3.h, move platform #ifdefs to header
+bba0c38 | author 2011-04-05T00:18:44+00:00 | commit 2011-04-05T00:18:44+00:00 | make murmurhash3 compile standalone on Visual Studio make speedtest allocate 256-byte aligned blocks
+a39ef38 | author 2011-04-05T00:15:28+00:00 | commit 2011-04-05T00:15:28+00:00 | Make MurmurHash3.cpp compile standalone on GCC
+ab1138d | author 2011-04-04T23:38:12+00:00 | commit 2011-04-04T23:38:12+00:00 | Add CPU affinity to gcc build
+e17a101 | author 2011-04-04T23:29:25+00:00 | commit 2011-04-04T23:29:25+00:00 | fix cpu affinity mask
+8a3ee61 | author 2011-04-04T23:07:18+00:00 | commit 2011-04-04T23:07:18+00:00 | and of course gcc complains about missing "typename" specifier and missing typecasts
+d7de805 | author 2011-04-04T23:05:26+00:00 | commit 2011-04-04T23:05:26+00:00 | some test code for collision reporting cleanup murmur3, fix len-collision issue make main thread high priority on windows fix missing typecast in SpeedTest.cpp, increase bulk speed test reps remove reference to old file
+9f2f272 | author 2011-04-04T22:42:08+00:00 | commit 2011-04-04T22:42:08+00:00 | Add improved timing code that attempts to filter out spurious timing results
+98f7c9c | author 2011-04-04T19:18:44+00:00 | commit 2011-04-04T19:18:44+00:00 | Add #include <stdio.h> to Types.cpp
+daec299 | author 2011-04-03T06:30:51+00:00 | commit 2011-04-03T06:30:51+00:00 | Final final final Murmur3, all variants. I am tired of working on it. :)
+41cc712 | author 2011-04-02T00:50:27+00:00 | commit 2011-04-02T00:50:27+00:00 | faster bmix64, 7.5 gigs/sec, passes all tests
+f35a44c | author 2011-04-01T21:41:17+00:00 | commit 2011-04-01T21:41:17+00:00 | Fix self-test values Remove reference to experiments.cpp
+08cb25c | author 2011-04-01T21:34:37+00:00 | commit 2011-04-01T21:34:37+00:00 | simpler block mix for murmur3c add mix-constant-generator code tweak constants for 3c and 3f
+cae9a4e | author 2011-04-01T19:11:35+00:00 | commit 2011-04-01T19:11:35+00:00 | Add missing <memory.h> to fix gcc builds
+46c11ce | author 2011-04-01T08:50:06+00:00 | commit 2011-04-01T08:50:06+00:00 | Tweak to Murmur3a (yeah, even though I said it was finalized...) Added key-processing callback experiments, may move all keyset tests to use it
+1f4f049 | author 2011-03-31T02:41:29+00:00 | commit 2011-03-31T02:41:29+00:00 | Add TwoBytes test (not on by default) Remove hash list duplication from collision test so we don't use so much RAM
+4e87180 | author 2011-03-28T18:19:31+00:00 | commit 2011-03-28T18:19:31+00:00 | Add faster BICTest variants Add simpler differential distribution test Add Crap8 hash for testing Include seed value in verification test Test Murmur3_x86_32 by default
+319080a | author 2011-03-21T20:55:06+00:00 | commit 2011-03-21T20:55:06+00:00 | verification code work
+e4bfa41 | author 2011-03-21T19:33:01+00:00 | commit 2011-03-21T19:33:01+00:00 | Start work on verification codes
+8a4622a | author 2011-03-20T20:27:33+00:00 | commit 2011-03-20T20:27:33+00:00 | Remove stub file
+c98b1f2 | author 2011-03-20T04:29:19+00:00 | commit 2011-03-20T04:29:19+00:00 | And add stdio.h so SuperFastHash has a reference to NULL
+6a7ee55 | author 2011-03-20T04:25:41+00:00 | commit 2011-03-20T04:25:41+00:00 | Remove leftover references to pstdint.h that break Ubuntu build
+4aedef2 | author 2011-03-20T03:18:20+00:00 | commit 2011-03-20T03:18:20+00:00 | Fix rdtsc errors from core hopping causing bad timing results
+9b126ff | author 2011-03-19T21:28:26+00:00 | commit 2011-03-19T21:28:26+00:00 | Add startup self-test Remove randhash (will fail self-test) Remove QuickBrownFox (replaced by VerificationTest) De-tabulate all files
+5935d85 | author 2011-03-19T17:52:18+00:00 | commit 2011-03-19T17:52:18+00:00 | Fix x86_64 gcc 4.4.1 build errors:
+b743f58 | author 2011-03-19T17:48:10+00:00 | commit 2011-03-19T17:48:10+00:00 | Initial commit of CMake file.  Builds SMHasherSupport lib and SMHasher executable.
+e11fe4b | author 2011-03-19T08:53:53+00:00 | commit 2011-03-19T08:53:53+00:00 | Cross-platform compliation fixes. Everything should compile under GCC now, but no guarantees that it runs correctly yet...
+40b7867 | author 2011-03-14T09:11:18+00:00 | commit 2011-03-14T09:11:18+00:00 | Add beginnings of bitslice test Add initial cross-platform support header De-tabulate MurmurHash3, and make it compile under GCC w/ Platform.h
+fda2156 | author 2011-02-28T06:40:16+00:00 | commit 2011-02-28T06:40:16+00:00 | Remove a few bits of commented-out code.
+74ede59 | author 2011-02-28T06:06:41+00:00 | commit 2011-02-28T06:06:41+00:00 | test murmur3a by default
+a3eb6ac | author 2011-02-28T06:03:12+00:00 | commit 2011-02-28T06:03:12+00:00 | Tweak Murmur3, new more rigorous sanity test, combinatorial block test
+3e27a38 | author 2010-11-17T04:07:51+00:00 | commit 2010-11-17T04:07:51+00:00 | remove swap() and use std::swap instead, make alignment test a bit more robust
+27985f5 | author 2010-11-09T20:29:19+00:00 | commit 2010-11-09T20:29:19+00:00 | MurmurHash3_x86_128 was missing a rotate instruction
+4396664 | author 2010-11-05T01:20:58+00:00 | commit 2010-11-05T01:20:58+00:00 | MurmurHash3 is released to beta
+f971d66 | author 2010-11-02T01:00:16+00:00 | commit 2010-11-02T01:00:16+00:00 | Remove code that's not part of this library
+d88ec17 | author 2010-11-02T00:53:07+00:00 | commit 2010-11-02T00:53:07+00:00 | Add project files
+3354365 | author 2010-11-02T00:50:04+00:00 | commit 2010-11-02T00:50:04+00:00 | Initial source checkin

@@ -1,0 +1,48 @@
+6d79500 | author 2026-12-11T12:39:06+02:00 | commit 2026-12-11T12:39:06+02:00 | Docs: add usage notes
+484831f | author 2026-12-11T11:52:34+02:00 | commit 2026-12-11T11:52:34+02:00 | Docs: add usage notes
+4cb4ca2 | author 2026-12-07T15:02:18+02:00 | commit 2026-12-07T15:05:54+02:00 | Write docs for SKILL
+3cf6ec9 | author 2026-12-07T14:13:29+02:00 | commit 2026-12-07T14:13:29+02:00 | Write docs for lintkit
+a9b879b | author 2026-10-23T15:48:54+02:00 | commit 2026-10-23T15:48:54+02:00 | Docs: add usage notes
+a372db8 | author 2026-10-23T14:50:09+02:00 | commit 2026-10-23T14:51:26+02:00 | Write docs for features
+6268c3b | author 2026-10-23T14:01:55+02:00 | commit 2026-10-23T14:01:55+02:00 | Docs: add usage notes
+43a7445 | author 2026-09-18T17:55:05+02:00 | commit 2026-09-18T17:55:05+02:00 | Write docs for sequence
+7609303 | author 2026-09-18T16:48:38+02:00 | commit 2026-09-18T16:48:38+02:00 | Set up GitHub Actions
+de0044d | author 2026-08-11T16:50:25+02:00 | commit 2026-08-11T16:50:25+02:00 | CI: add workflow
+d7aba0e | author 2026-08-03T19:52:10+02:00 | commit 2026-08-03T19:53:45+02:00 | Add CI workflow
+18b8ed8 | author 2026-08-03T19:24:10+02:00 | commit 2026-08-03T19:24:10+02:00 | Set up GitHub Actions
+d4c5ba4 | author 2026-07-31T13:32:39+02:00 | commit 2026-07-31T13:32:39+02:00 | CI: add workflow
+94a7913 | author 2026-07-31T12:24:20+02:00 | commit 2026-07-31T12:24:20+02:00 | Add CI workflow
+5d3930a | author 2026-07-31T11:41:05+02:00 | commit 2026-07-31T11:41:05+02:00 | More tests
+440e180 | author 2026-07-31T10:42:06+02:00 | commit 2026-07-31T10:42:06+02:00 | Add kinds-vertical tests
+f8071b8 | author 2026-05-29T10:52:55+02:00 | commit 2026-05-29T10:52:55+02:00 | More tests
+2e62bb9 | author 2026-05-01T10:41:01+02:00 | commit 2026-05-01T10:41:01+02:00 | More tests
+8d107b4 | author 2026-05-01T10:07:20+02:00 | commit 2026-05-01T10:07:20+02:00 | Add assets
+3ab8b94 | author 2026-05-01T09:12:15+02:00 | commit 2026-05-01T09:12:15+02:00 | Add images
+cd8466d | author 2026-04-10T15:44:25+02:00 | commit 2026-04-10T15:44:25+02:00 | Implement scripts
+b7cc4a5 | author 2026-03-30T15:51:29+02:00 | commit 2026-03-30T15:54:40+02:00 | Implement scripts
+03e0493 | author 2026-03-30T14:19:24+02:00 | commit 2026-03-30T14:19:24+02:00 | Add examples
+0dbdac7 | author 2026-01-10T13:26:48+02:00 | commit 2026-01-10T13:26:48+02:00 | Add src module
+a314149 | author 2024-10-09T14:06:19+02:00 | commit 2024-10-09T14:06:19+02:00 | Add src
+182a09b | author 2024-09-27T14:37:46+02:00 | commit 2024-09-27T14:37:46+02:00 | Add etl module
+1f276dd | author 2024-09-06T10:39:03+02:00 | commit 2024-09-06T10:39:03+02:00 | Start orders
+ee85e64 | author 2024-08-20T20:14:58+02:00 | commit 2024-08-20T20:14:58+02:00 | Start src
+774f162 | author 2024-04-08T19:54:17+02:00 | commit 2024-04-08T19:54:17+02:00 | templates: initial implementation
+2e3b794 | author 2024-04-08T19:33:24+02:00 | commit 2024-04-08T19:33:24+02:00 | Add commands module
+293772f | author 2024-04-08T19:11:42+02:00 | commit 2024-04-08T19:11:42+02:00 | Implement domain
+c2b829f | author 2024-04-01T13:43:13+02:00 | commit 2024-04-01T13:43:13+02:00 | Add src
+acbee46 | author 2024-02-09T16:19:16+02:00 | commit 2024-02-09T16:19:16+02:00 | Add archgram module
+27887e2 | author 2024-02-09T15:47:16+02:00 | commit 2024-02-09T15:47:16+02:00 | Implement dark.tokens
+9627838 | author 2024-02-09T15:23:51+02:00 | commit 2024-02-09T15:23:51+02:00 | Implement foundation
+c67d3a8 | author 2024-02-02T19:23:10+02:00 | commit 2024-02-02T19:25:41+02:00 | src: initial implementation
+2be4241 | author 2024-02-02T18:56:35+02:00 | commit 2024-02-02T18:56:35+02:00 | WIP data
+92e63f4 | author 2024-02-02T17:44:22+02:00 | commit 2024-02-02T17:44:22+02:00 | RELEASE: initial implementation
+721999e | author 2024-02-02T17:25:51+02:00 | commit 2024-02-02T17:25:51+02:00 | Add render
+c1672be | author 2024-02-02T16:28:29+02:00 | commit 2024-02-02T16:28:29+02:00 | Start frame
+db59f2c | author 2023-12-01T14:03:25+02:00 | commit 2023-12-01T14:03:25+02:00 | Add layout module
+19eacd4 | author 2023-05-12T15:15:47+02:00 | commit 2023-05-12T15:15:47+02:00 | Add src
+3b3ff59 | author 2023-05-12T14:27:14+02:00 | commit 2023-05-12T14:27:14+02:00 | Add src
+be03d2b | author 2023-05-08T18:30:10+02:00 | commit 2023-05-08T18:30:10+02:00 | src: initial implementation
+599e005 | author 2023-05-08T17:52:59+02:00 | commit 2023-05-08T17:52:59+02:00 | project: add rustfmt
+308ef62 | author 2023-04-21T21:27:02+02:00 | commit 2023-04-21T21:27:02+02:00 | Add LICENSE
+e65f26a | author 2023-04-11T14:40:25+02:00 | commit 2023-04-11T14:44:33+02:00 | Add package config and lock file
+f33e190 | author 2023-03-20T15:02:31+02:00 | commit 2023-03-20T15:03:12+02:00 | Initial commit

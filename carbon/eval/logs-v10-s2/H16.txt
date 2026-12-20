@@ -1,0 +1,300 @@
+d324e14 | author 2025-08-29T00:00:06-07:00 | commit 2025-08-29T00:00:06-07:00 | Merge branch 'master' of github.com:gilmore606/kmud
+7461513 | author 2025-08-28T23:44:12-07:00 | commit 2025-08-28T23:58:55-07:00 | better split panes
+1fa2e30 | author 2025-08-28T23:44:12-07:00 | commit 2025-08-28T23:44:12-07:00 | better split panes
+9bd8856 | author 2025-08-28T21:31:24-07:00 | commit 2025-08-28T21:31:24-07:00 | split panes
+e6b96a2 | author 2025-08-27T16:29:08-07:00 | commit 2025-08-27T16:29:08-07:00 | editor panes (broken)
+deb79ee | author 2025-08-27T16:12:28-07:00 | commit 2025-08-27T16:12:28-07:00 | react ide project skel
+7325aaf | author 2025-08-23T11:46:51-07:00 | commit 2025-08-23T11:46:51-07:00 | basic powershell editor script for Windows
+b174ad4 | author 2025-08-19T22:31:14-07:00 | commit 2025-08-19T22:31:14-07:00 | verbcode API endpoints
+1293494 | author 2025-08-09T09:15:19-07:00 | commit 2025-08-09T09:15:19-07:00 | Merge pull request #42 from gilmore606/dburford/nullSafeRef
+e8d10ae | author 2025-08-06T00:04:14-07:00 | commit 2025-08-06T00:04:14-07:00 | consider invalid obj to be null
+f9caa80 | author 2025-08-05T23:55:00-07:00 | commit 2025-08-05T23:55:00-07:00 | better null handling in vm
+56dd466 | author 2025-08-05T23:26:15-07:00 | commit 2025-08-05T23:26:15-07:00 | add null ref test
+0051c38 | author 2025-08-05T23:23:49-07:00 | commit 2025-08-05T23:23:49-07:00 | fix bug in setting 'this'
+dc78809 | author 2025-08-05T22:43:08-07:00 | commit 2025-08-05T22:43:08-07:00 | nullsafe propref and verbref
+aecfbb2 | author 2025-08-05T14:31:38-07:00 | commit 2025-08-05T14:31:38-07:00 | Merge pull request #41 from gilmore606/dburford/restrictVoid
+62a8c95 | author 2025-08-05T11:43:21-07:00 | commit 2025-08-05T11:43:21-07:00 | cleanup
+640ff17 | author 2025-08-05T11:25:29-07:00 | commit 2025-08-05T11:25:29-07:00 | null tests
+7a15bb3 | author 2025-08-05T10:34:08-07:00 | commit 2025-08-05T10:34:08-07:00 | short circuit null coalesce
+5f611ce | author 2025-08-05T00:32:44-07:00 | commit 2025-08-05T00:32:44-07:00 | refactor TypeSpec
+bdec0e5 | author 2025-08-04T21:01:50-07:00 | commit 2025-08-04T21:01:50-07:00 | add nullable typespec to destructure
+4365426 | author 2025-08-04T19:25:36-07:00 | commit 2025-08-04T19:25:36-07:00 | add elvis operator
+538d791 | author 2025-08-04T17:16:13-07:00 | commit 2025-08-04T17:16:13-07:00 | bugfix
+284ed79 | author 2025-08-04T16:16:19-07:00 | commit 2025-08-04T16:16:19-07:00 | add null
+3837af6 | author 2025-08-04T14:55:38-07:00 | commit 2025-08-04T14:55:38-07:00 | disallow void in expressions
+6bacecf | author 2025-08-04T14:17:23-07:00 | commit 2025-08-04T14:17:23-07:00 | Merge pull request #40 from gilmore606/dburford/isOperator
+9e73ad8 | author 2025-08-03T20:14:27-07:00 | commit 2025-08-03T20:14:27-07:00 | simplify test
+7f3fe15 | author 2025-08-03T16:27:34-07:00 | commit 2025-08-03T16:27:34-07:00 | tests for is operator
+a841171 | author 2025-08-03T16:14:47-07:00 | commit 2025-08-03T16:14:47-07:00 | add is operator
+9c3d995 | author 2025-07-30T00:10:19-07:00 | commit 2025-07-30T00:10:19-07:00 | refactor notifyConn to cnotify
+f647bc6 | author 2025-07-29T21:08:18-07:00 | commit 2025-07-29T21:08:18-07:00 | track token span for error reporting
+39610ed | author 2025-07-29T16:18:32-07:00 | commit 2025-07-29T16:18:32-07:00 | refactor 'user' to 'player'
+9dab91d | author 2025-07-29T16:00:28-07:00 | commit 2025-07-29T16:00:28-07:00 | add VString.replaceMap
+51dae14 | author 2025-07-24T17:01:43-07:00 | commit 2025-07-24T17:01:43-07:00 | Merge pull request #39 from gilmore606/dburford/typeAssert
+71d16b3 | author 2025-07-22T22:30:11-07:00 | commit 2025-07-22T22:30:11-07:00 | cleanup
+9e36df9 | author 2025-07-22T20:41:06-07:00 | commit 2025-07-22T20:41:06-07:00 | add list destructure test
+6bd8046 | author 2025-07-22T20:32:40-07:00 | commit 2025-07-22T20:32:40-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/typeAssert
+e8890da | author 2025-07-22T20:32:17-07:00 | commit 2025-07-22T20:32:17-07:00 | better var names
+5f64fc0 | author 2025-07-22T20:19:04-07:00 | commit 2025-07-22T20:19:04-07:00 | add optional type spec to destructure
+37f8233 | author 2025-07-21T16:30:54-07:00 | commit 2025-07-21T16:30:54-07:00 | fix tests
+4d65cca | author 2025-07-20T22:10:01-07:00 | commit 2025-07-20T22:10:01-07:00 | Merge branch 'master' of github.com:gilmore606/kmud
+77440f1 | author 2025-07-20T21:54:08-07:00 | commit 2025-07-20T22:09:47-07:00 | Merge branch 'master' of github.com:gilmore606/kmud
+f1486f2 | author 2025-07-20T21:54:08-07:00 | commit 2025-07-20T21:54:08-07:00 | Merge branch 'master' of github.com:gilmore606/kmud
+69d5ad0 | author 2025-07-20T16:01:16-07:00 | commit 2025-07-20T21:52:58-07:00 | ansi stacktrace
+a9d0e56 | author 2025-07-20T16:01:16-07:00 | commit 2025-07-20T16:01:16-07:00 | ansi stacktrace
+85786f3 | author 2025-07-20T12:14:31-07:00 | commit 2025-07-20T12:14:31-07:00 | add String.stripAnsi
+7e392d7 | author 2025-07-19T23:06:27-07:00 | commit 2025-07-19T23:06:27-07:00 | better exception output
+f2e62bb | author 2025-07-19T09:53:00-07:00 | commit 2025-07-19T09:53:00-07:00 | add fatjar to build
+f283baa | author 2025-07-19T09:52:10-07:00 | commit 2025-07-19T09:52:10-07:00 | improve error output
+42a482f | author 2025-07-17T19:20:17-07:00 | commit 2025-07-17T19:20:17-07:00 | Merge pull request #38 from gilmore606/dburford/tryCatch
+4a43e93 | author 2025-07-17T19:19:38-07:00 | commit 2025-07-17T19:19:38-07:00 | pr feedback
+4fd887e | author 2025-07-16T13:14:42-07:00 | commit 2025-07-16T13:14:42-07:00 | remove logging
+00cbf4e | author 2025-07-16T12:50:23-07:00 | commit 2025-07-16T12:50:23-07:00 | cleanup
+0f2dc2e | author 2025-07-16T12:46:10-07:00 | commit 2025-07-16T12:46:10-07:00 | add more user exceptions
+d001646 | author 2025-07-16T12:42:05-07:00 | commit 2025-07-16T12:42:05-07:00 | allow a message expression for error literals
+649c7a9 | author 2025-07-16T12:23:23-07:00 | commit 2025-07-16T12:23:23-07:00 | change fail to throw
+9f34581 | author 2025-07-15T21:41:45-07:00 | commit 2025-07-15T21:41:45-07:00 | test for expr
+81c1da7 | author 2025-07-15T21:19:06-07:00 | commit 2025-07-15T21:19:06-07:00 | try expression
+2553261 | author 2025-07-15T18:16:33-07:00 | commit 2025-07-15T18:16:33-07:00 | Merge branch 'dburford/tryCatch' of github.com:gilmore606/kmud into dburford/tryCatch
+d84de90 | author 2025-07-15T18:07:48-07:00 | commit 2025-07-15T18:16:03-07:00 | tests
+38b6719 | author 2025-07-15T18:07:48-07:00 | commit 2025-07-15T18:07:48-07:00 | tests
+3d8c10c | author 2025-07-15T17:35:26-07:00 | commit 2025-07-15T17:35:26-07:00 | cleanup
+820f1c4 | author 2025-07-15T17:02:14-07:00 | commit 2025-07-15T17:02:14-07:00 | allow default catch error var 'it'
+b2890f3 | author 2025-07-15T16:46:13-07:00 | commit 2025-07-15T16:46:13-07:00 | bugfix
+527dfc9 | author 2025-07-15T16:20:45-07:00 | commit 2025-07-15T16:20:45-07:00 | better try statement parsing
+16cff85 | author 2025-07-15T10:26:19-07:00 | commit 2025-07-15T10:26:19-07:00 | fix VErr parsing
+a1509fe | author 2025-07-14T23:27:42-07:00 | commit 2025-07-14T23:27:42-07:00 | bugfix
+5ab9933 | author 2025-07-14T23:12:12-07:00 | commit 2025-07-14T23:12:12-07:00 | error literals
+a6dfa4d | author 2025-07-14T22:48:55-07:00 | commit 2025-07-14T22:48:55-07:00 | unwind stack on catch
+1f6530d | author 2025-07-14T22:20:37-07:00 | commit 2025-07-14T22:20:37-07:00 | cleanup
+6b72234 | author 2025-07-14T22:02:15-07:00 | commit 2025-07-14T22:02:15-07:00 | catch errors
+7cf7f21 | author 2025-07-14T21:07:10-07:00 | commit 2025-07-14T21:07:10-07:00 | parse and compile try catch
+297aa82 | author 2025-07-13T21:05:15-07:00 | commit 2025-07-13T21:05:15-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tryCatch
+c929234 | author 2025-07-13T21:05:00-07:00 | commit 2025-07-13T21:05:00-07:00 | reformat
+79a2268 | author 2025-07-13T20:54:59-07:00 | commit 2025-07-13T20:54:59-07:00 | add VErr value type
+f5ee090 | author 2025-07-13T16:26:11-07:00 | commit 2025-07-13T16:26:11-07:00 | eval bugfix
+3fa0b9a | author 2025-07-13T16:10:55-07:00 | commit 2025-07-13T16:10:55-07:00 | improved eval
+d947ef4 | author 2025-07-13T15:26:37-07:00 | commit 2025-07-13T15:26:37-07:00 | refactor Coder DSL
+a365c12 | author 2025-07-13T12:01:48-07:00 | commit 2025-07-13T12:01:48-07:00 | fix flaky test
+f73b922 | author 2025-07-13T11:52:42-07:00 | commit 2025-07-13T11:52:42-07:00 | refactor TokenType to Token.Type
+f43d683 | author 2025-07-13T11:46:16-07:00 | commit 2025-07-13T11:46:16-07:00 | Merge pull request #37 from gilmore606/dburford/minimalOne
+20deb02 | author 2025-07-13T11:14:53-07:00 | commit 2025-07-13T11:14:53-07:00 | add mixed sort test
+4f73f20 | author 2025-07-13T09:33:43-07:00 | commit 2025-07-13T09:33:43-07:00 | change exception handling
+3c045a9 | author 2025-07-12T15:26:59-07:00 | commit 2025-07-12T15:26:59-07:00 | cleanup
+4bdee89 | author 2025-07-12T15:19:49-07:00 | commit 2025-07-12T15:19:49-07:00 | execute system lambda on existing task stack
+0eb3f4e | author 2025-07-12T12:50:52-07:00 | commit 2025-07-12T12:50:52-07:00 | improved test
+4d95def | author 2025-07-11T10:19:22-07:00 | commit 2025-07-11T10:19:22-07:00 | implement list ops
+513082c | author 2025-07-10T22:46:42-07:00 | commit 2025-07-10T22:46:42-07:00 | collapse Context into Task
+4a80b0b | author 2025-07-09T20:30:07-07:00 | commit 2025-07-09T20:30:07-07:00 | add LIST.sorted
+a6ff308 | author 2025-07-06T20:27:06-07:00 | commit 2025-07-06T20:27:06-07:00 | refactor package path
+809a16a | author 2025-07-06T12:07:19-07:00 | commit 2025-07-06T12:07:19-07:00 | track user lastActivityTime and lastConnectTime
+0a6e73a | author 2025-07-06T01:22:48-07:00 | commit 2025-07-06T01:22:48-07:00 | cleanup refactor
+a2e78b9 | author 2025-06-29T23:10:16-07:00 | commit 2025-06-29T23:10:16-07:00 | reformat compiler code
+081f8e9 | author 2025-06-29T14:21:10-07:00 | commit 2025-06-29T14:21:10-07:00 | fix bug: for loop over list throws E_RANGE on empty list
+e0c8fc9 | author 2025-06-18T09:54:55-07:00 | commit 2025-06-18T09:54:55-07:00 | Merge pull request #36 from gilmore606/dburford/telnetProtocol
+a9247f7 | author 2025-06-17T23:25:08-07:00 | commit 2025-06-17T23:25:08-07:00 | tweak
+e18681e | author 2025-06-15T21:48:08-07:00 | commit 2025-06-15T21:48:08-07:00 | use xterm / ansi term type values
+545c08e | author 2025-06-15T21:41:02-07:00 | commit 2025-06-15T21:41:02-07:00 | tweak
+ba20a53 | author 2025-06-15T21:21:54-07:00 | commit 2025-06-15T21:21:54-07:00 | implement telnet protocol details
+caba910 | author 2025-06-15T21:21:24-07:00 | commit 2025-06-15T21:21:24-07:00 | add MSSP info to config
+88aba65 | author 2025-06-15T20:16:47-07:00 | commit 2025-06-15T20:16:47-07:00 | Merge pull request #35 from gilmore606/dburford/connThreading
+df3a9b8 | author 2025-06-14T21:30:44-07:00 | commit 2025-06-14T21:30:44-07:00 | Create LICENSE
+e0b5cad | author 2025-06-14T19:54:52-07:00 | commit 2025-06-14T19:54:52-07:00 | add bcrypt for passwords
+2793df9 | author 2025-06-14T13:00:03-07:00 | commit 2025-06-14T13:00:03-07:00 | flow output
+533b6ae | author 2025-06-13T13:57:02-07:00 | commit 2025-06-13T13:57:02-07:00 | remove logging
+28569ec | author 2025-06-13T13:42:41-07:00 | commit 2025-06-13T13:42:41-07:00 | fix tests
+0a46eb7 | author 2025-06-13T13:36:03-07:00 | commit 2025-06-13T13:36:03-07:00 | synchronous input processing and better quit handling
+2889472 | author 2025-06-12T17:13:50-07:00 | commit 2025-06-12T17:13:50-07:00 | add ansi related functions
+200fbc8 | author 2025-06-12T00:11:25-07:00 | commit 2025-06-12T00:11:25-07:00 | cleanup and logging
+7e1d8d1 | author 2025-06-11T22:30:47-07:00 | commit 2025-06-11T22:30:47-07:00 | improve connection handling
+89faf90 | author 2025-06-11T22:18:49-07:00 | commit 2025-06-11T22:18:49-07:00 | improve logging
+177e41a | author 2025-06-11T21:59:55-07:00 | commit 2025-06-11T21:59:55-07:00 | prune deps
+bafde6e | author 2025-06-11T21:56:50-07:00 | commit 2025-06-11T21:56:50-07:00 | improve telnet handling
+d98cbd6 | author 2025-06-11T18:56:24-07:00 | commit 2025-06-11T18:56:24-07:00 | add @list and @program verbs to default World for bootstrapping
+394d2ca | author 2025-06-11T17:14:46-07:00 | commit 2025-06-11T17:14:46-07:00 | Update README.md
+d1c7afb | author 2025-06-11T15:57:23-07:00 | commit 2025-06-11T15:57:23-07:00 | refactor system verb arg checks
+c558947 | author 2025-06-11T15:33:56-07:00 | commit 2025-06-11T15:33:56-07:00 | Merge pull request #33 from gilmore606/dburford/readLine
+bb78390 | author 2025-06-11T15:33:42-07:00 | commit 2025-06-11T15:33:42-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/readLine
+0cbc48a | author 2025-06-11T15:33:31-07:00 | commit 2025-06-11T15:33:31-07:00 | PR feedback
+55da233 | author 2025-06-11T15:29:53-07:00 | commit 2025-06-11T15:29:53-07:00 | Merge pull request #34 from gilmore606/dburford/logicalOr
+0ea1fb4 | author 2025-06-10T21:44:21-07:00 | commit 2025-06-10T21:44:21-07:00 | add commandsForOutput test method
+e962f4f | author 2025-06-10T21:22:04-07:00 | commit 2025-06-10T21:22:04-07:00 | getVerbCode and setVerbCode
+de4ffb7 | author 2025-06-10T16:35:00-07:00 | commit 2025-06-10T16:35:00-07:00 | bytecode optimization
+20f9891 | author 2025-06-10T16:30:44-07:00 | commit 2025-06-10T16:30:44-07:00 | leave a result on stack when short circuiting
+0e85166 | author 2025-06-10T16:09:56-07:00 | commit 2025-06-10T16:09:56-07:00 | remove useless opcodes
+18ddf65 | author 2025-06-10T16:03:22-07:00 | commit 2025-06-10T16:03:22-07:00 | the rest of the fucking owl
+bd5316e | author 2025-06-10T15:32:42-07:00 | commit 2025-06-10T15:32:42-07:00 | target test
+37f33d8 | author 2025-06-10T15:21:27-07:00 | commit 2025-06-10T15:21:27-07:00 | pass back result on resume
+7f709ff | author 2025-06-10T15:10:19-07:00 | commit 2025-06-10T15:10:19-07:00 | clean up readline task on disconnect
+0999001 | author 2025-06-10T08:14:28-07:00 | commit 2025-06-10T08:14:28-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/readLine
+8ae89ab | author 2025-06-10T08:14:02-07:00 | commit 2025-06-10T08:14:02-07:00 | Merge pull request #32 from gilmore606/dburford/verbs
+d9a915b | author 2025-06-10T08:13:01-07:00 | commit 2025-06-10T08:13:01-07:00 | add test
+0be6ec9 | author 2025-06-08T21:13:05-07:00 | commit 2025-06-08T21:13:05-07:00 | most of the owl
+42383cd | author 2025-06-08T16:46:02-07:00 | commit 2025-06-08T16:46:02-07:00 | tests (speculative)
+2674033 | author 2025-06-07T14:00:02-07:00 | commit 2025-06-07T14:00:02-07:00 | cleanup
+2a7b4d7 | author 2025-06-07T13:52:53-07:00 | commit 2025-06-07T13:52:53-07:00 | pass
+81e412b | author 2025-06-05T23:38:10-07:00 | commit 2025-06-05T23:38:10-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/verbs
+5e3d792 | author 2025-06-05T23:37:51-07:00 | commit 2025-06-05T23:37:51-07:00 | reset world for each test
+fa4ef80 | author 2025-06-05T23:36:17-07:00 | commit 2025-06-05T23:36:17-07:00 | cleanup
+c0fe49f | author 2025-06-05T19:22:45-07:00 | commit 2025-06-05T19:22:45-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/verbs
+f435b9d | author 2025-06-05T19:22:30-07:00 | commit 2025-06-05T19:22:30-07:00 | fix tests to run single threaded so output arrives in order
+3562d7f | author 2025-06-05T19:01:17-07:00 | commit 2025-06-05T19:01:17-07:00 | basic verb tests
+568c527 | author 2025-06-05T19:00:54-07:00 | commit 2025-06-05T19:00:54-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/verbs
+29d3b54 | author 2025-06-05T19:00:32-07:00 | commit 2025-06-05T19:00:32-07:00 | fix tests to wait for world startup
+f47cb9a | author 2025-06-05T17:14:58-07:00 | commit 2025-06-05T17:14:58-07:00 | basic verb stuff
+fc2529d | author 2025-06-04T20:58:00-07:00 | commit 2025-06-04T20:58:00-07:00 | Merge pull request #31 from gilmore606/dburford/tests
+da3ea01 | author 2025-06-02T23:37:26-07:00 | commit 2025-06-02T23:37:26-07:00 | add E_INVOBJ
+976c8d8 | author 2025-06-02T21:43:07-07:00 | commit 2025-06-02T21:43:07-07:00 | more tests
+fab6a3d | author 2025-06-01T23:30:50-07:00 | commit 2025-06-01T23:30:50-07:00 | more tests
+4a10c72 | author 2025-06-01T21:18:02-07:00 | commit 2025-06-01T21:18:02-07:00 | more tests
+86b5f7c | author 2025-06-01T20:52:50-07:00 | commit 2025-06-01T20:52:50-07:00 | more tests
+e5806d5 | author 2025-06-01T20:52:42-07:00 | commit 2025-06-01T20:52:42-07:00 | bugfix
+f1712c8 | author 2025-06-01T17:57:34-07:00 | commit 2025-06-01T17:57:34-07:00 | active delay
+bb3183d | author 2025-06-01T17:13:27-07:00 | commit 2025-06-01T17:13:27-07:00 | more tests
+186e4c8 | author 2025-06-01T16:59:22-07:00 | commit 2025-06-01T16:59:22-07:00 | fix actual bug in power precedence
+f79ade1 | author 2025-06-01T16:56:30-07:00 | commit 2025-06-01T16:56:30-07:00 | generic test class
+8852923 | author 2025-06-01T16:33:27-07:00 | commit 2025-06-01T16:33:27-07:00 | streamline
+1a9755a | author 2025-06-01T16:14:19-07:00 | commit 2025-06-01T16:14:19-07:00 | multi line exact output check
+103e1bb | author 2025-06-01T15:52:09-07:00 | commit 2025-06-01T15:52:09-07:00 | fix test source string interpolation
+8c876ee | author 2025-06-01T15:31:23-07:00 | commit 2025-06-01T15:31:23-07:00 | first working test
+28a2a24 | author 2025-06-01T09:40:42-07:00 | commit 2025-06-01T09:40:42-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tests
+88a4e7a | author 2025-06-01T01:21:15-07:00 | commit 2025-06-01T01:21:15-07:00 | cleanup
+552dafe | author 2025-06-01T00:35:10-07:00 | commit 2025-06-01T00:35:10-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tests
+0f49021 | author 2025-06-01T00:26:50-07:00 | commit 2025-06-01T00:26:50-07:00 | Merge pull request #30 from gilmore606/dburford/props
+d413917 | author 2025-06-01T00:21:58-07:00 | commit 2025-06-01T00:21:58-07:00 | rework for PR feedback
+7137c23 | author 2025-06-01T00:21:32-07:00 | commit 2025-06-01T00:21:32-07:00 | hashcode for data classes
+a0787d2 | author 2025-05-31T22:51:48-07:00 | commit 2025-05-31T22:51:48-07:00 | data class equals
+744e2c8 | author 2025-05-27T14:12:27-07:00 | commit 2025-05-27T14:12:27-07:00 | root trait
+6071433 | author 2025-05-24T20:12:55-07:00 | commit 2025-05-24T20:12:55-07:00 | renames
+5ab8738 | author 2025-05-24T14:20:03-07:00 | commit 2025-05-24T14:20:03-07:00 | rework properties and traits
+dedeeec | author 2025-05-23T10:55:41-07:00 | commit 2025-05-23T10:55:41-07:00 | optimize trait lookup
+20e466e | author 2025-05-23T10:40:58-07:00 | commit 2025-05-23T10:40:58-07:00 | internal value class optimizations
+e57f411 | author 2025-05-23T10:28:20-07:00 | commit 2025-05-23T10:28:20-07:00 | optimize ID classes as jvminline value classes
+1fd6506 | author 2025-05-22T13:05:14-07:00 | commit 2025-05-22T13:05:14-07:00 | Merge pull request #29 from gilmore606/dburford/breakContinue
+9180cd5 | author 2025-05-21T21:35:19-07:00 | commit 2025-05-21T21:35:19-07:00 | bugfix
+ea385fa | author 2025-05-21T20:18:14-07:00 | commit 2025-05-21T20:18:14-07:00 | clarify
+754027d | author 2025-05-21T20:00:28-07:00 | commit 2025-05-21T20:00:28-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/breakContinue
+d09ef86 | author 2025-05-21T20:00:09-07:00 | commit 2025-05-21T20:00:09-07:00 | Merge pull request #28 from gilmore606/dburford/random
+5c23d40 | author 2025-05-21T19:59:51-07:00 | commit 2025-05-21T19:59:51-07:00 | fix optimizer bug
+10c3329 | author 2025-05-21T19:36:32-07:00 | commit 2025-05-21T19:36:32-07:00 | continue
+6690bda | author 2025-05-21T16:50:52-07:00 | commit 2025-05-21T16:50:52-07:00 | break
+683ba64 | author 2025-05-21T15:56:32-07:00 | commit 2025-05-21T15:56:32-07:00 | clarify float lexing
+e0ce8f3 | author 2025-05-21T13:17:59-07:00 | commit 2025-05-21T13:17:59-07:00 | numeric functions
+042f7f5 | author 2025-05-21T12:09:29-07:00 | commit 2025-05-21T12:09:29-07:00 | square root
+9e35890 | author 2025-05-21T12:05:21-07:00 | commit 2025-05-21T12:05:21-07:00 | regex
+b26e989 | author 2025-05-21T09:26:28-07:00 | commit 2025-05-21T09:26:28-07:00 | bugfix
+bc8a3d1 | author 2025-05-20T23:51:45-07:00 | commit 2025-05-20T23:51:45-07:00 | remove redundant function
+cd31459 | author 2025-05-20T23:47:27-07:00 | commit 2025-05-20T23:47:27-07:00 | misc value functions
+2c76659 | author 2025-05-20T23:25:23-07:00 | commit 2025-05-20T23:25:23-07:00 | list and string functions
+a41f2cb | author 2025-05-20T22:42:56-07:00 | commit 2025-05-20T22:42:56-07:00 | string functions
+de4c600 | author 2025-05-20T21:27:17-07:00 | commit 2025-05-20T21:27:17-07:00 | AI generated slop
+be5e290 | author 2025-05-20T16:53:52-07:00 | commit 2025-05-20T16:53:52-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tests
+1e0e194 | author 2025-05-20T01:30:41-07:00 | commit 2025-05-20T01:30:41-07:00 | optimize id generation (see slack for details)
+0f32b01 | author 2025-05-20T00:19:32-07:00 | commit 2025-05-20T00:19:32-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tests
+9f5dc9a | author 2025-05-20T00:14:22-07:00 | commit 2025-05-20T00:14:22-07:00 | Merge pull request #27 from gilmore606/dburford/callstack
+0bdc951 | author 2025-05-19T23:52:16-07:00 | commit 2025-05-19T23:52:16-07:00 | yegg.json config file
+6449a10 | author 2025-05-19T23:24:29-07:00 | commit 2025-05-19T23:24:29-07:00 | reorg ktor files
+8db71f7 | author 2025-05-19T22:48:08-07:00 | commit 2025-05-19T22:48:08-07:00 | optimize MCP
+c354a1e | author 2025-05-19T22:39:00-07:00 | commit 2025-05-19T22:39:00-07:00 | optimize nanoID
+ec72b3e | author 2025-05-19T21:53:12-07:00 | commit 2025-05-19T21:53:12-07:00 | simplify timeID
+2b4b234 | author 2025-05-19T21:43:19-07:00 | commit 2025-05-19T21:43:19-07:00 | checkpoint
+c8ef290 | author 2025-05-19T20:47:28-07:00 | commit 2025-05-19T20:47:28-07:00 | Merge branch 'dburford/callstack' of github.com:gilmore606/kmud into dburford/tests
+c228b81 | author 2025-05-19T20:45:02-07:00 | commit 2025-05-19T20:45:02-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tests
+c261104 | author 2025-05-19T20:30:55-07:00 | commit 2025-05-19T20:30:55-07:00 | comments
+3dcd21c | author 2025-05-19T19:50:49-07:00 | commit 2025-05-19T19:50:49-07:00 | fix nested fork bug
+0717972 | author 2025-05-19T00:08:25-07:00 | commit 2025-05-19T00:08:25-07:00 | minor refactor
+372682e | author 2025-05-18T17:31:38-07:00 | commit 2025-05-18T17:31:38-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/callstack
+93f3484 | author 2025-05-18T17:31:04-07:00 | commit 2025-05-18T17:31:04-07:00 | Merge pull request #26 from gilmore606/dburford/telnet
+eba35b4 | author 2025-05-18T17:30:40-07:00 | commit 2025-05-18T17:30:40-07:00 | PR feedback
+15f1049 | author 2025-05-18T13:56:38-07:00 | commit 2025-05-18T13:56:38-07:00 | add $sys.tasks list
+ad29ef1 | author 2025-05-18T00:09:14-07:00 | commit 2025-05-18T00:09:14-07:00 | bugfix for when expression
+f69c1f5 | author 2025-05-17T23:09:51-07:00 | commit 2025-05-17T23:09:51-07:00 | clarify vmexception rethrow
+b35ac5a | author 2025-05-17T22:48:45-07:00 | commit 2025-05-17T22:48:45-07:00 | remove nanoID dependency
+5a4fe10 | author 2025-05-17T22:24:33-07:00 | commit 2025-05-17T22:24:33-07:00 | bugfix
+3a02623 | author 2025-05-17T21:36:27-07:00 | commit 2025-05-17T21:36:27-07:00 | first working
+0079778 | author 2025-05-17T20:21:13-07:00 | commit 2025-05-17T20:21:13-07:00 | eval hack
+e5bc956 | author 2025-05-17T19:01:17-07:00 | commit 2025-05-17T19:01:17-07:00 | rough cut 1
+1a89273 | author 2025-05-15T23:21:36-07:00 | commit 2025-05-15T23:21:36-07:00 | separate thread for telnet
+485a68e | author 2025-05-15T22:44:45-07:00 | commit 2025-05-15T22:44:45-07:00 | gitignore logs
+b68ab8f | author 2025-05-15T22:34:10-07:00 | commit 2025-05-15T22:34:10-07:00 | readme update
+cbfca91 | author 2025-05-15T22:23:21-07:00 | commit 2025-05-15T22:23:21-07:00 | cleanup
+2605bc1 | author 2025-05-15T22:13:51-07:00 | commit 2025-05-15T22:13:51-07:00 | log to file
+4862081 | author 2025-05-15T21:55:34-07:00 | commit 2025-05-15T21:55:34-07:00 | single thread
+978f162 | author 2025-05-15T21:42:12-07:00 | commit 2025-05-15T21:42:12-07:00 | basic telnet server
+10ddbad | author 2025-05-14T23:23:05-07:00 | commit 2025-05-14T23:23:05-07:00 | cleanup
+fc4508a | author 2025-05-14T22:25:51-07:00 | commit 2025-05-14T22:25:51-07:00 | reorg / housecleaning
+5880629 | author 2025-05-14T22:21:32-07:00 | commit 2025-05-14T22:21:32-07:00 | Merge pull request #25 from gilmore606/dburford/vTask
+9fbe5ed | author 2025-05-13T00:03:35-07:00 | commit 2025-05-13T00:03:35-07:00 | better opcode names
+e9bdd23 | author 2025-05-12T23:46:13-07:00 | commit 2025-05-12T23:46:13-07:00 | add O_VTRAIT optimization
+f13ef35 | author 2025-05-12T21:12:32-07:00 | commit 2025-05-12T21:12:32-07:00 | cleanup
+8879c0b | author 2025-05-12T21:08:48-07:00 | commit 2025-05-12T21:08:48-07:00 | opcode optimizations
+23e1411 | author 2025-05-12T16:46:31-07:00 | commit 2025-05-12T16:46:31-07:00 | parse fork as expression, return VTask
+fab65d4 | author 2025-05-12T14:56:55-07:00 | commit 2025-05-12T14:56:55-07:00 | add VTask value type
+085c3c8 | author 2025-05-12T14:56:25-07:00 | commit 2025-05-12T14:56:25-07:00 | expand MCP
+2bed065 | author 2025-05-12T14:25:37-07:00 | commit 2025-05-12T14:25:37-07:00 | Merge pull request #24 from gilmore606/dburford/tasks
+e34f5d9 | author 2025-05-12T12:57:42-07:00 | commit 2025-05-12T12:57:42-07:00 | cleanup
+c41079c | author 2025-05-12T11:24:53-07:00 | commit 2025-05-12T11:24:53-07:00 | comment out future code
+e7f4786 | author 2025-05-12T11:23:33-07:00 | commit 2025-05-12T11:23:33-07:00 | put taskIDs in tree directly
+5777e41 | author 2025-05-12T09:50:06-07:00 | commit 2025-05-12T09:50:06-07:00 | use RBtree for MCP tasks
+72a66b9 | author 2025-05-11T13:03:21-07:00 | commit 2025-05-11T13:03:21-07:00 | fix stack bug
+2def27c | author 2025-05-11T13:03:07-07:00 | commit 2025-05-11T13:03:07-07:00 | fix string sub bug
+85c80de | author 2025-05-11T12:54:03-07:00 | commit 2025-05-11T12:54:03-07:00 | better lambda debugging
+5beaa53 | author 2025-05-11T11:16:13-07:00 | commit 2025-05-11T11:16:13-07:00 | optimize O_FUNVOKE
+acf2e9f | author 2025-05-11T10:59:04-07:00 | commit 2025-05-11T10:59:04-07:00 | fix eval
+c70d991 | author 2025-05-11T10:54:35-07:00 | commit 2025-05-11T10:54:35-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/tasks
+52b712d | author 2025-05-11T10:54:05-07:00 | commit 2025-05-11T10:54:05-07:00 | Merge pull request #22 from gilmore606/dburford/lambdaExe
+ab3e7b6 | author 2025-05-11T10:53:31-07:00 | commit 2025-05-11T10:53:31-07:00 | fix stack bug
+9e10eb2 | author 2025-05-11T10:10:36-07:00 | commit 2025-05-11T10:10:36-07:00 | log stack on stack crashes
+dcde2a9 | author 2025-05-11T10:10:20-07:00 | commit 2025-05-11T10:10:20-07:00 | disable if expression
+f329a18 | author 2025-05-11T09:56:26-07:00 | commit 2025-05-11T09:56:26-07:00 | bugfix
+5b346aa | author 2025-05-11T09:44:30-07:00 | commit 2025-05-11T09:44:30-07:00 | rename vars to be less misleading
+6009c8d | author 2025-05-11T00:17:21-07:00 | commit 2025-05-11T00:17:21-07:00 | fork
+b4d5e8b | author 2025-05-10T23:28:38-07:00 | commit 2025-05-10T23:28:38-07:00 | cleanup
+dfaffd3 | author 2025-05-10T23:05:36-07:00 | commit 2025-05-10T23:05:36-07:00 | run commands in MCP as Task
+8232cbe | author 2025-05-10T21:32:10-07:00 | commit 2025-05-10T21:32:10-07:00 | parse suspend and fork
+377548a | author 2025-05-10T20:46:20-07:00 | commit 2025-05-10T20:46:20-07:00 | clarify
+7882dfe | author 2025-05-10T20:43:31-07:00 | commit 2025-05-10T20:43:31-07:00 | optimize O_CONCAT
+60448fb | author 2025-05-10T20:20:29-07:00 | commit 2025-05-10T20:20:29-07:00 | optimize with O_ADDVAL
+60259e0 | author 2025-05-10T20:07:40-07:00 | commit 2025-05-10T20:07:40-07:00 | add data class
+615c79f | author 2025-05-10T19:53:20-07:00 | commit 2025-05-10T19:53:20-07:00 | execute lambda code local to VFun
+774802e | author 2025-05-10T19:24:11-07:00 | commit 2025-05-10T19:24:11-07:00 | these can't work yet without Yegg.world
+9202d22 | author 2025-05-08T08:29:12-07:00 | commit 2025-05-08T08:29:12-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/lambdaExe
+269fc05 | author 2025-05-08T08:29:05-07:00 | commit 2025-05-08T08:29:05-07:00 | gambler's checkpoint
+e40593e | author 2025-05-08T08:28:25-07:00 | commit 2025-05-08T08:28:25-07:00 | Merge pull request #21 from gilmore606/dburford/constantReduce
+a2b8aaa | author 2025-05-08T08:26:26-07:00 | commit 2025-05-08T08:26:26-07:00 | fix forEach
+4aad93c | author 2025-05-07T21:53:34-07:00 | commit 2025-05-07T21:53:34-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/constantReduce
+556567c | author 2025-05-07T21:53:09-07:00 | commit 2025-05-07T21:53:09-07:00 | Merge pull request #19 from gilmore606/dburford/when
+d390d2d | author 2025-05-05T22:41:38-07:00 | commit 2025-05-05T22:41:38-07:00 | better parsing code
+23df9c7 | author 2025-05-05T12:10:03-07:00 | commit 2025-05-05T12:10:03-07:00 | comment
+50b222b | author 2025-05-05T12:04:46-07:00 | commit 2025-05-05T12:04:46-07:00 | implement power and modulo
+7e22bc3 | author 2025-05-05T11:44:20-07:00 | commit 2025-05-05T11:44:20-07:00 | reduce constants
+7574aef | author 2025-05-04T23:38:32-07:00 | commit 2025-05-04T23:38:32-07:00 | bugfix
+bed7b50 | author 2025-05-04T22:55:21-07:00 | commit 2025-05-04T22:55:21-07:00 | sys functions
+2b5e88f | author 2025-05-04T22:11:09-07:00 | commit 2025-05-04T22:11:09-07:00 | when statement
+ad0549a | author 2025-05-04T09:39:35-07:00 | commit 2025-05-04T09:39:35-07:00 | compiler optimizations
+5a53895 | author 2025-05-04T08:54:58-07:00 | commit 2025-05-04T08:54:58-07:00 | when
+d8dc0b1 | author 2025-05-04T08:45:46-07:00 | commit 2025-05-04T08:45:46-07:00 | refactor Coder jump ids
+cb1ac99 | author 2025-05-03T17:27:06-07:00 | commit 2025-05-03T17:27:06-07:00 | Merge pull request #18 from gilmore606/dburford/spreadAssign
+1724a12 | author 2025-05-03T17:26:19-07:00 | commit 2025-05-03T17:26:19-07:00 | change name to destructure
+e519b26 | author 2025-05-03T12:48:11-07:00 | commit 2025-05-03T12:48:11-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/spreadAssign
+bedd440 | author 2025-05-03T12:47:01-07:00 | commit 2025-05-03T12:47:01-07:00 | Merge pull request #16 from gilmore606/dburford/lambda1
+5d99288 | author 2025-05-03T01:13:12-07:00 | commit 2025-05-03T01:13:12-07:00 | literal obj references
+aee6487 | author 2025-05-03T00:45:24-07:00 | commit 2025-05-03T00:45:24-07:00 | spread assign
+1a3ab48 | author 2025-05-02T14:27:44-07:00 | commit 2025-05-02T14:27:44-07:00 | optimization
+bd89423 | author 2025-05-02T11:31:57-07:00 | commit 2025-05-02T11:31:57-07:00 | funcall syntax
+91d8afe | author 2025-05-02T00:00:25-07:00 | commit 2025-05-02T00:00:25-07:00 | bugfix
+531e819 | author 2025-05-01T23:03:31-07:00 | commit 2025-05-01T23:03:31-07:00 | capture variables from scope
+9e7ffe2 | author 2025-05-01T17:50:22-07:00 | commit 2025-05-01T17:50:22-07:00 | named args and it arg
+d6c2781 | author 2025-05-01T15:52:57-07:00 | commit 2025-05-01T15:52:57-07:00 | VFun.invoke
+82d7eec | author 2025-05-01T14:24:43-07:00 | commit 2025-05-01T14:24:43-07:00 | rework more
+beb322d | author 2025-05-01T13:52:40-07:00 | commit 2025-05-01T13:52:40-07:00 | rework compiler call
+c42820e | author 2025-05-01T13:26:13-07:00 | commit 2025-05-01T13:26:13-07:00 | Merge branch 'master' of github.com:gilmore606/kmud into dburford/lambda1
+f1c8d98 | author 2025-05-01T13:22:48-07:00 | commit 2025-05-01T13:22:48-07:00 | Merge pull request #15 from gilmore606/dburford/vmRework
+57cf32a | author 2025-05-01T11:44:17-07:00 | commit 2025-05-01T11:44:17-07:00 | Merge branch 'dburford/vmRework' of github.com:gilmore606/kmud into dburford/lambda1
+8ab2113 | author 2025-05-01T11:44:00-07:00 | commit 2025-05-01T11:44:00-07:00 | full stack trace for system exceptions
+bae4db9 | author 2025-05-01T11:41:18-07:00 | commit 2025-05-01T11:41:18-07:00 | Merge branch 'dburford/vmRework' of github.com:gilmore606/kmud into dburford/lambda1
+3c50ff0 | author 2025-05-01T11:39:02-07:00 | commit 2025-05-01T11:39:02-07:00 | remove custom verb serializer, never serialize code
+d6fbdab | author 2025-05-01T11:24:48-07:00 | commit 2025-05-01T11:24:48-07:00 | bugfix
+d4ab099 | author 2025-05-01T11:22:15-07:00 | commit 2025-05-01T11:22:15-07:00 | part 1 (parsing etc)
+e30a70d | author 2025-04-30T15:49:07-07:00 | commit 2025-04-30T15:49:07-07:00 | typo bug fix
+4db245f | author 2025-04-30T15:08:26-07:00 | commit 2025-04-30T15:08:26-07:00 | bugfix in list/map literals

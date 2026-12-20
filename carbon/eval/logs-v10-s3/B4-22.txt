@@ -1,0 +1,36 @@
+fd3e056 | author 2025-06-05T14:15:26+03:00 | commit 2025-06-05T14:15:26+03:00 | Set up GitHub Actions
+ecaad87 | author 2025-06-05T12:59:47+03:00 | commit 2025-06-05T12:59:47+03:00 | CI: add workflow
+fa26d53 | author 2025-06-05T11:56:33+03:00 | commit 2025-06-05T11:56:33+03:00 | CI: add workflow
+3f6e507 | author 2025-06-05T11:10:11+03:00 | commit 2025-06-05T11:10:11+03:00 | Add tests for w_test
+d5acbb8 | author 2025-06-05T10:25:25+03:00 | commit 2025-06-05T10:27:52+03:00 | Add tests for d_l_test
+c68243b | author 2025-05-15T09:46:47+03:00 | commit 2025-05-15T09:46:47+03:00 | More tests
+08c3059 | author 2025-03-27T14:44:45+03:00 | commit 2025-03-27T14:44:45+03:00 | Add tests for repository_test
+42a5b50 | author 2025-02-14T15:14:50+03:00 | commit 2025-02-14T15:14:50+03:00 | Add tests for helper_test
+d156011 | author 2025-02-14T14:45:14+03:00 | commit 2025-02-14T14:45:14+03:00 | Add tests for gitty_test
+42ee34f | author 2025-02-14T14:00:52+03:00 | commit 2025-02-14T14:00:52+03:00 | More tests
+d130570 | author 2024-07-01T17:09:18+03:00 | commit 2024-07-01T17:09:18+03:00 | Tests: cover version_test
+31c73b2 | author 2024-07-01T15:42:19+03:00 | commit 2024-07-01T15:42:19+03:00 | Add root_test tests
+5fcd6c3 | author 2024-03-12T19:58:11+03:00 | commit 2024-03-12T19:58:11+03:00 | Add tests for flags_test
+a4fbfd7 | author 2024-03-05T11:33:00+03:00 | commit 2024-03-05T11:33:00+03:00 | Tests: cover main_windows_test
+bb87007 | author 2023-10-09T15:59:13+03:00 | commit 2023-10-09T15:59:13+03:00 | Add main_unix_test tests
+ce9b286 | author 2023-10-09T14:34:27+03:00 | commit 2023-10-09T14:36:01+03:00 | Add main_test tests
+8f4a221 | author 2023-02-07T15:07:15+03:00 | commit 2023-02-07T15:12:02+03:00 | Add assets
+7c2f11d | author 2022-12-26T10:18:19+03:00 | commit 2022-12-26T10:18:19+03:00 | Continue script
+8da5e41 | author 2022-08-19T10:49:34+03:00 | commit 2022-08-19T10:49:34+03:00 | WIP script
+6c3f4e2 | author 2021-12-16T16:45:12+03:00 | commit 2021-12-16T16:45:12+03:00 | Add d_l
+544fb48 | author 2021-12-16T15:56:42+03:00 | commit 2021-12-16T15:56:42+03:00 | Start token
+463841e | author 2021-11-08T21:39:04+03:00 | commit 2021-11-08T21:39:04+03:00 | Add repository (wip)
+0a52a0c | author 2021-06-22T11:30:16+03:00 | commit 2021-06-22T11:30:16+03:00 | gitty: add helper
+f4add0c | author 2021-06-11T19:38:41+03:00 | commit 2021-06-11T19:38:41+03:00 | Add gitty
+04f9ddc | author 2021-06-11T18:05:27+03:00 | commit 2021-06-11T18:05:27+03:00 | Add github
+3af5dd8 | author 2021-06-11T17:24:58+03:00 | commit 2021-06-11T17:24:58+03:00 | Add version (wip)
+77d6732 | author 2021-06-11T15:49:15+03:00 | commit 2021-06-11T15:49:15+03:00 | cmd: add root
+a104784 | author 2021-03-04T10:38:41+03:00 | commit 2021-03-04T10:38:41+03:00 | Start flags
+216cd84 | author 2021-03-04T09:34:40+03:00 | commit 2021-03-04T09:34:40+03:00 | Add main to project
+0f8e121 | author 2021-02-10T21:00:20+03:00 | commit 2021-02-10T21:00:20+03:00 | Implement VERSION
+b1f7671 | author 2020-12-28T13:33:39+03:00 | commit 2020-12-28T13:33:39+03:00 | Implement .golangci
+fcae0ec | author 2020-12-28T13:02:39+03:00 | commit 2020-12-28T13:02:39+03:00 | Add dependencies
+d24d8a6 | author 2020-12-28T11:32:44+03:00 | commit 2020-12-28T11:32:44+03:00 | Add config
+229bfc1 | author 2020-12-28T10:28:16+03:00 | commit 2020-12-28T10:28:16+03:00 | Configure build
+b70cc8f | author 2020-12-28T10:05:11+03:00 | commit 2020-12-28T10:05:11+03:00 | Add tooling config
+1cef7c2 | author 2019-12-25T09:15:00+03:00 | commit 2019-12-25T09:15:00+03:00 | Initial project setup

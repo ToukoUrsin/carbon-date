@@ -1,0 +1,50 @@
+3262520 | author 2026-12-17T20:45:56+01:00 | commit 2026-12-17T20:45:56+01:00 | feat: masked product placement, Nano Banana 3 only, full-resolution images (#20)
+9af1cbc | author 2026-12-17T18:57:42+01:00 | commit 2026-12-17T18:57:42+01:00 | feat: add hard-mask edits and update Gemini models (#19)
+ef3612b | author 2026-05-01T17:03:22+02:00 | commit 2026-05-01T17:03:22+02:00 | Merge pull request #17 from baktakt/dependabot/npm_and_yarn/npm_and_yarn-e5a595f223
+294af43 | author 2026-03-21T18:40:15+00:00 | commit 2026-03-21T18:40:15+00:00 | build(deps-dev): bump flatted
+534d14e | author 2026-03-19T17:42:51+01:00 | commit 2026-03-19T17:42:51+01:00 | Merge pull request #16 from baktakt/copilot/update-to-new-models
+354b769 | author 2026-03-19T14:09:48+00:00 | commit 2026-03-19T14:09:48+00:00 | feat: switch to newer Gemini models (gemini-3.1-flash-image-preview and gemini-3-pro-image-preview)
+fb90528 | author 2026-03-19T14:02:41+00:00 | commit 2026-03-19T14:02:41+00:00 | Initial plan
+8b866af | author 2026-03-19T13:29:28+01:00 | commit 2026-03-19T13:29:28+01:00 | Merge pull request #14 from baktakt/copilot/fix-model-aspect-ratio-issue
+b2747af | author 2026-03-19T11:59:55+00:00 | commit 2026-03-19T11:59:55+00:00 | Fix: Don't pass aspectRatio to gemini-3.1-pro-preview model
+a1c1084 | author 2026-03-19T11:53:10+00:00 | commit 2026-03-19T11:53:10+00:00 | Initial plan
+44c204c | author 2026-03-19T12:47:12+01:00 | commit 2026-03-19T12:47:12+01:00 | Merge pull request #12 from baktakt/copilot/fix-3-1-pro-model-issue
+737cf29 | author 2026-03-19T11:39:33+00:00 | commit 2026-03-19T11:39:33+00:00 | Fix Gemini 3.1 Pro model name: gemini-3.1-pro-image-preview → gemini-3.1-pro-preview
+9d74e62 | author 2026-03-19T11:35:52+00:00 | commit 2026-03-19T11:35:52+00:00 | Initial plan
+60effde | author 2026-03-19T12:32:40+01:00 | commit 2026-03-19T12:32:40+01:00 | Merge pull request #10 from baktakt/dependabot/npm_and_yarn/npm_and_yarn-4c0fbd0a1f
+c6b59ca | author 2026-03-19T11:22:14+00:00 | commit 2026-03-19T11:22:14+00:00 | build(deps): bump the npm_and_yarn group across 1 directory with 2 updates
+38cb663 | author 2026-03-19T12:20:12+01:00 | commit 2026-03-19T12:20:12+01:00 | Merge pull request #5 from baktakt/dependabot/npm_and_yarn/npm_and_yarn-bb3626eb1a
+a47a963 | author 2026-03-19T12:19:35+01:00 | commit 2026-03-19T12:19:35+01:00 | Merge pull request #9 from baktakt/copilot/update-gemini-models
+2c2d508 | author 2026-03-19T11:18:27+00:00 | commit 2026-03-19T11:18:27+00:00 | Upgrade pro image model from gemini-3-pro-image-preview to gemini-3.1-pro-image-preview
+f209411 | author 2026-03-19T09:41:29+00:00 | commit 2026-03-19T09:41:29+00:00 | Update Gemini text model from gemini-2.0-flash to gemini-2.5-flash
+420377c | author 2026-03-19T09:29:47+00:00 | commit 2026-03-19T09:29:47+00:00 | Initial plan
+78e8286 | author 2026-03-19T10:26:19+01:00 | commit 2026-03-19T10:26:19+01:00 | Merge pull request #7 from baktakt/copilot/fix-api-calling-error
+e0a4042 | author 2026-03-19T09:05:27+00:00 | commit 2026-03-19T09:05:27+00:00 | fix: update deprecated gemini-2.0-flash-exp to gemini-2.0-flash
+cea54b7 | author 2026-03-19T09:03:00+00:00 | commit 2026-03-19T09:03:00+00:00 | Initial plan
+eaead11 | author 2026-02-25T20:45:38+00:00 | commit 2026-02-25T20:45:38+00:00 | build(deps-dev): bump minimatch
+156ed58 | author 2026-02-12T12:45:12+01:00 | commit 2026-02-12T12:45:12+01:00 | build(deps): bump next from 16.1.1 to 16.1.6 (#4)
+f9d7e47 | author 2026-01-24T15:26:55+01:00 | commit 2026-01-24T15:26:55+01:00 | build(deps): bump lodash-es from 4.17.22 to 4.17.23 (#3)
+3beb022 | author 2026-01-24T15:26:19+01:00 | commit 2026-01-24T15:26:19+01:00 | build(deps): bump diff from 5.2.0 to 5.2.2 (#2)
+9bf8e50 | author 2026-01-07T14:21:42+01:00 | commit 2026-01-07T14:21:42+01:00 | fix:clarify auth settings
+883f89e | author 2026-01-07T13:59:02+01:00 | commit 2026-01-07T13:59:02+01:00 | fix:intentional user management
+320582f | author 2026-01-07T12:18:26+01:00 | commit 2026-01-07T12:18:26+01:00 | refactor:upgrade to nextjs 16
+748154f | author 2026-01-07T12:02:13+01:00 | commit 2026-01-07T12:02:13+01:00 | build(deps): bump next from 15.1.11 to 15.5.9 (#1)
+53e4f00 | author 2026-01-07T11:57:30+01:00 | commit 2026-01-07T11:57:30+01:00 | fix:bump nextjs version
+ada7570 | author 2026-01-01T23:56:59+01:00 | commit 2026-01-01T23:56:59+01:00 | fix:moved repo
+c9d0bde | author 2026-01-01T23:52:44+01:00 | commit 2026-01-01T23:52:44+01:00 | fix: changed text for the iterate button
+33d2b43 | author 2026-01-01T23:51:38+01:00 | commit 2026-01-01T23:51:38+01:00 | fix:fixed bug with properties when changing models
+fb51034 | author 2026-01-01T23:42:21+01:00 | commit 2026-01-01T23:42:21+01:00 | fix: adding loader for combining images
+a175814 | author 2026-01-01T23:10:18+01:00 | commit 2026-01-01T23:10:18+01:00 | fix:reset to run security check only on PRs
+ca66bdf | author 2026-01-01T23:07:49+01:00 | commit 2026-01-01T23:07:49+01:00 | fix:run security check on push to main
+8b42967 | author 2026-01-01T23:03:13+01:00 | commit 2026-01-01T23:03:13+01:00 | feat: restructure API with generate-* routes, add Generated frame, and improve canvas layout
+63046b0 | author 2026-01-01T19:11:02+01:00 | commit 2026-01-01T19:11:02+01:00 | feat:adding security review with claude code action
+c8773f7 | author 2026-01-01T18:59:27+01:00 | commit 2026-01-01T18:59:27+01:00 | fix:no aspect ratio information in prompt
+0db20ea | author 2026-01-01T17:26:36+01:00 | commit 2026-01-01T17:26:36+01:00 | fix:api authentication checks
+1e7464f | author 2025-12-31T00:10:51+01:00 | commit 2025-12-31T00:10:51+01:00 | fix:added allowed emails to enable locking the app down to specific users
+33ac82a | author 2025-12-30T20:31:55+01:00 | commit 2025-12-30T20:31:55+01:00 | fix:always add the AuthProvider
+16ebab7 | author 2025-12-30T20:22:18+01:00 | commit 2025-12-30T20:22:18+01:00 | fix:Force dynamic rendering to support session context
+622a26b | author 2025-12-30T20:09:27+01:00 | commit 2025-12-30T20:09:27+01:00 | feat:adding optional google login capabilities with next-auth
+95082bd | author 2025-12-30T19:32:20+01:00 | commit 2025-12-30T19:32:20+01:00 | fix:linting errors and warnings
+977cbc2 | author 2025-12-30T19:26:00+01:00 | commit 2025-12-30T19:26:00+01:00 | feat:adding linting
+b92d689 | author 2025-12-30T19:23:12+01:00 | commit 2025-12-30T19:23:12+01:00 | feat:adding initial tests
+efd6131 | author 2025-12-30T12:53:32+01:00 | commit 2025-12-30T12:53:32+01:00 | init: opus incipit

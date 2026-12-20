@@ -1,0 +1,30 @@
+cc22de4 | author 2024-08-19T22:01:39+01:00 | commit 2024-08-19T22:01:39+01:00 | small fixes
+d2f4c60 | author 2024-08-07T18:56:58+01:00 | commit 2024-08-07T18:56:58+01:00 | improve error handling
+75e166c | author 2024-07-23T02:04:50+01:00 | commit 2024-07-23T02:04:50+01:00 | cleanup
+0f6a9e0 | author 2024-03-03T20:21:34+01:00 | commit 2024-03-03T20:21:34+01:00 | add docs
+2b9dd61 | author 2024-01-05T01:30:23+01:00 | commit 2024-01-05T01:30:23+01:00 | rename helpers
+b22b104 | author 2023-12-30T23:37:52+01:00 | commit 2023-12-30T23:37:52+01:00 | add example
+a24d70e | author 2023-12-27T18:04:47+01:00 | commit 2023-12-27T18:04:47+01:00 | update README
+77e38e1 | author 2023-11-09T22:03:53+01:00 | commit 2023-11-09T22:03:53+01:00 | add tests
+8e348c3 | author 2023-10-07T20:43:51+01:00 | commit 2023-10-07T20:43:51+01:00 | add docs
+3a008a7 | author 2023-08-13T00:25:15+01:00 | commit 2023-08-13T00:25:15+01:00 | add example
+157bbbd | author 2023-07-30T20:25:31+01:00 | commit 2023-07-30T20:25:31+01:00 | add core module
+fff24bc | author 2023-07-10T20:15:14+01:00 | commit 2023-07-10T20:15:14+01:00 | small fixes
+d666249 | author 2023-07-01T22:16:42+01:00 | commit 2023-07-01T22:16:42+01:00 | tidy up
+b9cb005 | author 2023-07-01T17:10:51+01:00 | commit 2023-07-01T17:10:51+01:00 | initial commit
+4eba38e | author 2023-05-02T18:40:03+01:00 | commit 2023-05-02T18:40:03+01:00 | rename helpers
+bc52f9b | author 2023-04-01T20:57:48+01:00 | commit 2023-04-01T20:57:48+01:00 | cleanup
+8aadca7 | author 2023-03-19T20:19:53+01:00 | commit 2023-03-19T20:19:53+01:00 | add example
+579ef66 | author 2023-03-10T19:54:30+01:00 | commit 2023-03-10T19:54:30+01:00 | first working version
+eecbba8 | author 2023-03-10T19:21:01+01:00 | commit 2023-03-10T19:21:01+01:00 | update README
+dc23b4c | author 2023-02-22T16:16:09+01:00 | commit 2023-02-22T16:16:09+01:00 | cleanup
+b162ea3 | author 2023-01-01T01:22:01+01:00 | commit 2023-01-01T01:22:01+01:00 | add license
+7c7cd27 | author 2022-12-14T18:10:59+01:00 | commit 2022-12-14T18:10:59+01:00 | wip
+872d211 | author 2022-12-07T18:10:21+01:00 | commit 2022-12-07T18:10:21+01:00 | add license
+fccabf0 | author 2022-11-26T21:31:37+01:00 | commit 2022-11-26T21:31:37+01:00 | tidy up
+29c2dc5 | author 2022-11-08T21:53:35+01:00 | commit 2022-11-08T21:53:35+01:00 | small fixes
+9a3f70f | author 2022-10-16T23:30:04+01:00 | commit 2022-10-16T23:30:04+01:00 | add tests
+996e630 | author 2022-08-28T22:34:35+01:00 | commit 2022-08-28T22:34:35+01:00 | update README
+058e788 | author 2022-06-22T21:04:19+01:00 | commit 2022-06-22T21:04:19+01:00 | first working version
+99af100 | author 2022-06-16T17:15:33+01:00 | commit 2022-06-16T17:15:33+01:00 | bump version
+d3decca | author 2022-05-26T20:50:17+01:00 | commit 2022-05-26T20:50:17+01:00 | Initial commit

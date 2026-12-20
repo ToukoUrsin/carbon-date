@@ -1,0 +1,299 @@
+b4398c8 | author 2011-10-18T21:06:25-07:00 | commit 2011-10-19T12:06:25+08:00 | Add nodejs stable and LTS versions to travis tests (#300)
+6682e39 | author 2011-07-02T14:45:12-07:00 | commit 2011-07-02T14:45:12-07:00 | Merge pull request #268 from saadq/patch-1
+d6acb3d | author 2011-06-24T09:52:52-07:00 | commit 2011-06-24T09:52:52-07:00 | Merge pull request #279 from fkling/patch-1
+b5f4fe4 | author 2011-06-24T07:58:02-07:00 | commit 2011-06-24T07:58:02-07:00 | async/await is not part of ES7
+4959c82 | author 2011-05-21T19:06:12-07:00 | commit 2011-05-21T19:06:12-07:00 | Merge pull request #273 from ericelliott/patch-1
+6d72137 | author 2011-05-21T19:51:23-06:00 | commit 2011-05-21T19:51:23-06:00 | Update platform compat.
+93bc197 | author 2011-04-29T22:52:36-04:00 | commit 2011-04-29T22:52:36-04:00 | Add newline for consistency
+1501b3a | author 2011-02-16T13:17:18-08:00 | commit 2011-02-16T13:17:18-08:00 | Merge pull request #259 from tuvistavie/master
+c81a164 | author 2011-01-19T13:55:53+09:00 | commit 2011-01-19T13:55:53+09:00 | Avoid warning when using bluebird as Promise implementation.
+7b1aae7 | author 2011-01-14T08:48:10-08:00 | commit 2011-01-14T08:48:10-08:00 | Merge pull request #255 from cookfront/master
+ce6a410 | author 2010-12-29T23:52:42+08:00 | commit 2010-12-29T23:52:42+08:00 | add missing quote
+16cd563 | author 2010-09-12T14:53:29+08:00 | commit 2010-09-12T14:53:29+08:00 | Merge pull request #225 from gaye/publish-browser-build-to-npm
+fecfe98 | author 2010-08-23T15:07:23-07:00 | commit 2010-08-23T15:07:23-07:00 | Merge pull request #238 from TakayukiSakai/master
+73476e2 | author 2010-08-03T14:28:52-07:00 | commit 2010-08-03T14:28:52-07:00 | Fixed typo in some test codes
+7f20575 | author 2010-07-10T15:29:44-07:00 | commit 2010-07-10T15:29:44-07:00 | 4.6.0
+f634172 | author 2010-07-07T17:10:01+09:00 | commit 2010-07-10T15:29:08-07:00 | add arguments.js test case for #fac76c5
+5651a86 | author 2010-07-07T17:09:35+09:00 | commit 2010-07-10T15:29:06-07:00 | support passing rest of args into generator via co(gen, ...args)
+20cbfc9 | author 2010-07-07T17:09:06+09:00 | commit 2010-07-10T15:28:55-07:00 | history: add 4.6.0
+32db14d | author 2010-05-26T21:44:14-04:00 | commit 2010-05-26T21:44:14-04:00 | publish co-browser.js to npm
+66e9d73 | author 2010-05-04T15:57:48-07:00 | commit 2010-05-04T15:57:48-07:00 | 4.5.4
+aee133d | author 2010-05-04T15:26:05-07:00 | commit 2010-05-04T15:38:08-07:00 | add browser support
+1085c5c | author 2010-04-18T10:33:13-07:00 | commit 2010-04-18T10:33:13-07:00 | 4.5.2
+702fdb9 | author 2010-04-18T15:09:44+08:00 | commit 2010-04-18T10:32:54-07:00 | Fix gitter link for npmjs.com
+8a3b9f4 | author 2010-03-18T21:23:43-07:00 | commit 2010-03-18T21:23:43-07:00 | 4.5.1
+e9ea01b | author 2010-03-18T21:23:39-07:00 | commit 2010-03-18T21:23:39-07:00 | 4.5.0
+f0ccd4d | author 2010-03-18T21:22:24-07:00 | commit 2010-03-18T21:22:24-07:00 | support regular functions that throw
+22d27ec | author 2010-03-19T10:36:07+08:00 | commit 2010-03-18T21:20:29-07:00 | make co support with function
+b64c86b | author 2010-02-21T08:24:26-02:00 | commit 2010-02-26T09:23:34-08:00 | Typo on history dates
+1c2eefc | author 2010-02-18T20:25:50-05:00 | commit 2010-02-20T17:19:54-08:00 | Update Readme.md
+594384a | author 2010-02-15T17:10:49-08:00 | commit 2010-02-15T17:10:49-08:00 | 4.4.0
+eef82b0 | author 2010-02-04T22:19:22-08:00 | commit 2010-02-15T17:01:13-08:00 | Expose the underlying generator function from wrapper functions
+16f4a87 | author 2010-02-09T19:15:28+08:00 | commit 2010-02-15T16:59:37-08:00 | refactor "isGeneratorFunction"
+ea80275 | author 2010-02-13T00:36:45+02:00 | commit 2010-02-15T16:59:13-08:00 | chore(component.json): 4.3.1
+83cd2ed | author 2010-02-11T19:36:38-08:00 | commit 2010-02-11T19:36:38-08:00 | travis: don't test iojs minors because it moves too fast
+504689b | author 2010-02-08T23:13:03+08:00 | commit 2010-02-08T23:13:03+08:00 | update commnets
+fc2bae3 | author 2010-02-07T17:56:22-08:00 | commit 2010-02-07T17:56:22-08:00 | 4.3.1
+9f3fa78 | author 2010-02-07T17:56:02-08:00 | commit 2010-02-07T17:56:17-08:00 | 4.3.0
+1e79b59 | author 2010-01-22T11:05:07+01:00 | commit 2010-02-07T17:56:17-08:00 | add fallback generator function test
+04b7f61 | author 2010-02-07T14:42:45-08:00 | commit 2010-02-07T14:42:45-08:00 | test on node v0.12 instead of v0.11
+cf9f3f9 | author 2010-02-06T23:55:29-08:00 | commit 2010-02-06T23:55:29-08:00 | test on iojs
+66b55fb | author 2010-01-27T10:58:50+01:00 | commit 2010-02-06T23:52:27-08:00 | add iojs compatibility to readme
+dbc5d25 | author 2010-01-21T18:03:16-08:00 | commit 2010-01-21T18:03:16-08:00 | 4.2.0
+4c25b56 | author 2010-01-21T16:42:04-05:00 | commit 2010-01-21T18:02:05-08:00 | implement alternate generatorfunction test
+1b0fb9e | author 2009-12-30T08:22:46-06:00 | commit 2009-12-30T13:01:40-08:00 | minor grammar fix in readme
+8f36163 | author 2009-12-27T13:51:11-08:00 | commit 2009-12-27T13:52:15-08:00 | 4.1.0
+811e853 | author 2009-12-27T13:51:57-08:00 | commit 2009-12-27T13:52:15-08:00 | remove unnused request dependency
+f0a82b5 | author 2009-12-27T13:47:40-08:00 | commit 2009-12-27T13:49:45-08:00 | add comment about the memory leak error
+b1a4afd | author 2009-12-26T22:30:50+08:00 | commit 2009-12-27T13:49:32-08:00 | fixes #180 (memory leak)
+edd882a | author 2009-12-20T09:47:43+03:00 | commit 2009-12-20T00:35:43-08:00 | added test for issue #178
+3213794 | author 2009-12-19T13:53:57-08:00 | commit 2009-12-19T13:53:57-08:00 | 4.0.2
+66e506d | author 2009-12-19T12:06:29-08:00 | commit 2009-12-19T12:06:29-08:00 | always wrap the result in a Promise.resolve()
+c5322eb | author 2009-12-16T13:43:18+02:00 | commit 2009-12-16T10:14:50-08:00 | fix(component): rename repo + update version
+4168d7c | author 2009-11-30T12:42:43-08:00 | commit 2009-11-30T12:42:43-08:00 | 4.0.1
+e819936 | author 2009-11-30T21:12:56+01:00 | commit 2009-11-30T12:39:48-08:00 | New ES6 friendlier exports
+346ff6a | author 2009-11-24T21:05:28-08:00 | commit 2009-11-24T21:05:28-08:00 | beautify the gitter badge
+c07ccff | author 2009-11-25T05:03:14+00:00 | commit 2009-11-25T05:03:14+00:00 | Added Gitter badge
+248a26c | author 2009-11-17T15:40:32+08:00 | commit 2009-11-17T01:48:05-08:00 | add 'engines' property on package.json
+7ca8a13 | author 2009-11-16T22:19:22-08:00 | commit 2009-11-16T22:19:22-08:00 | 4.0.0
+837229a | author 2009-11-16T22:15:05-08:00 | commit 2009-11-16T22:15:05-08:00 | remove now unused makefile
+beac6c3 | author 2009-11-16T22:11:29-08:00 | commit 2009-11-16T22:11:29-08:00 | remove examples for now because they are out of date
+d4e11bc | author 2009-11-16T22:10:45-08:00 | commit 2009-11-16T22:10:45-08:00 | update readme
+5be0ea3 | author 2009-10-28T21:50:00-07:00 | commit 2009-11-16T14:27:31-08:00 | switch to a promise implementation
+ed75c08 | author 2009-10-28T21:31:22-07:00 | commit 2009-10-28T21:31:22-07:00 | add some sexy badges
+cc19837 | author 2009-10-28T21:29:26-07:00 | commit 2009-10-28T21:29:26-07:00 | add test coverage
+64e89ea | author 2009-10-28T21:24:01-07:00 | commit 2009-10-28T21:24:01-07:00 | remove benchmarks
+e4a6287 | author 2009-10-28T11:05:48-07:00 | commit 2009-10-28T11:05:48-07:00 | Merge pull request #153 from bransorem/patch-1
+ae657c3 | author 2009-10-26T18:35:30-07:00 | commit 2009-10-26T18:35:30-07:00 | Update Readme.md
+c5c69bb | author 2009-10-06T23:10:37-07:00 | commit 2009-10-06T23:10:37-07:00 | readme: remove performance sections
+f8a3205 | author 2009-10-05T19:53:02-07:00 | commit 2009-10-05T19:53:02-07:00 | Merge pull request #146 from rhacker/patch-1
+b5e2ab8 | author 2009-10-05T19:51:16-07:00 | commit 2009-10-05T19:51:16-07:00 | Merge pull request #150 from nexxy/master
+78c1fea | author 2009-10-04T14:55:51-07:00 | commit 2009-10-04T14:55:51-07:00 | Update to use correct term 'control flow'
+a9dc22e | author 2009-09-12T04:32:03+07:00 | commit 2009-09-12T04:32:03+07:00 | Update arguments.js
+82adf6c | author 2009-07-01T19:48:07-07:00 | commit 2009-07-01T19:48:07-07:00 | 3.1.0
+4e8c64d | author 2009-07-01T19:44:03-07:00 | commit 2009-07-01T19:44:03-07:00 | preserve key ordering
+1e6c7e7 | author 2009-07-01T19:38:34-07:00 | commit 2009-07-01T19:38:34-07:00 | better error message when a non-yieldable is yielded
+24fd7b2 | author 2009-07-01T19:32:42-07:00 | commit 2009-07-01T19:32:42-07:00 | update deps, use bluebird instead of q
+3385e17 | author 2009-07-01T19:27:50-07:00 | commit 2009-07-01T19:27:50-07:00 | use a closure instead of .bind()
+689d14f | author 2009-06-20T11:59:04-07:00 | commit 2009-06-20T11:59:04-07:00 | Merge pull request #128 from sahat/patch-1
+03f1e14 | author 2009-06-20T14:52:37-04:00 | commit 2009-06-20T14:52:37-04:00 | svg badge for build status
+f8e9f67 | author 2009-06-17T17:49:32-07:00 | commit 2009-06-17T17:49:32-07:00 | Merge pull request #127 from RichAyotte/patch-1
+07568cb | author 2009-06-17T20:33:52-04:00 | commit 2009-06-17T20:33:52-04:00 | negligible Spelling
+556e4a6 | author 2009-06-11T08:16:11-07:00 | commit 2009-06-11T08:16:11-07:00 | Merge pull request #124 from ajcrites/example-update
+9a766ce | author 2009-06-11T09:48:52-04:00 | commit 2009-06-11T09:48:52-04:00 | Update http example to work immediately
+cbb4b71 | author 2009-05-04T14:53:27-07:00 | commit 2009-05-04T14:53:27-07:00 | Merge pull request #117 from visionmedia/platform-compatibility
+8310d1a | author 2009-05-04T14:50:29-07:00 | commit 2009-05-04T14:50:29-07:00 | remove unused toString
+c2de2aa | author 2009-05-04T14:48:06-07:00 | commit 2009-05-04T14:48:06-07:00 | remove setImmediate shim, add platform compat notes to readme
+72cd79d | author 2009-05-04T11:35:42-07:00 | commit 2009-05-04T11:35:42-07:00 | Release 3.0.6
+8116dd4 | author 2009-05-04T11:34:50-07:00 | commit 2009-05-04T11:34:50-07:00 | Merge branch 'master' of ssh://github.com/visionmedia/co
+db0deb0 | author 2009-05-04T11:34:45-07:00 | commit 2009-05-04T11:34:45-07:00 | Merge pull request #116 from island205/master
+3f39459 | author 2009-04-30T19:34:10+08:00 | commit 2009-04-30T19:38:03+08:00 | remove duplicate code in toThunk
+4f6ddfb | author 2009-04-19T10:24:55-07:00 | commit 2009-04-19T10:24:55-07:00 | add generator function error catching test
+70a7c72 | author 2009-04-19T10:23:58-07:00 | commit 2009-04-19T10:23:58-07:00 | add test for catching generator errors
+1a68c1c | author 2009-04-18T14:11:45-07:00 | commit 2009-04-18T14:11:45-07:00 | update thunkify
+24c61d4 | author 2009-04-16T22:29:22-07:00 | commit 2009-04-16T22:29:22-07:00 | Merge pull request #106 from dead-horse/add-arguments-example
+eab87bb | author 2009-04-13T18:36:13-07:00 | commit 2009-04-13T18:36:13-07:00 | benchmark: use setImmediate everywhere so we can bump mtime
+7a3d591 | author 2009-04-09T10:48:38+08:00 | commit 2009-04-09T10:48:38+08:00 | add example with arguments
+702c2ae | author 2009-04-05T17:00:05-07:00 | commit 2009-04-05T17:00:05-07:00 | Merge pull request #105 from TooTallNate/update/add-v0.8-setImmediate-fallback
+3cbd425 | author 2009-04-05T12:27:06-07:00 | commit 2009-04-05T13:34:04-07:00 | index: add `setImmediate()` fallback to `process.nextTick`
+c7a81e4 | author 2009-04-02T14:46:15-07:00 | commit 2009-04-02T14:46:15-07:00 | Merge pull request #104 from plievone/patch-1
+250c09c | author 2009-03-31T23:21:34+03:00 | commit 2009-03-31T23:21:34+03:00 | Readme.md: Fix parallelism in examples
+b93b322 | author 2009-03-30T20:28:45-07:00 | commit 2009-03-30T20:28:45-07:00 | refactor example
+794cc9d | author 2009-03-25T10:30:14-07:00 | commit 2009-03-25T10:30:14-07:00 | Merge pull request #102 from hemanth/patch-2
+a5c7165 | author 2009-03-25T10:29:24-07:00 | commit 2009-03-25T10:29:24-07:00 | Merge pull request #103 from t3chnoboy/master
+bda5172 | author 2009-03-24T16:07:25+02:00 | commit 2009-03-24T16:07:25+02:00 | Update Readme.md
+5f8e6da | author 2009-03-23T18:27:14+05:30 | commit 2009-03-23T18:27:14+05:30 | Error handling example code.
+c8fae35 | author 2009-03-22T13:48:39-07:00 | commit 2009-03-22T13:48:39-07:00 | Merge pull request #101 from hemanth/patch-1
+5207522 | author 2009-03-19T21:58:07+05:30 | commit 2009-03-19T21:58:07+05:30 | No property called status
+ea98eba | author 2009-03-18T08:52:48-07:00 | commit 2009-03-18T08:52:48-07:00 | Release 3.0.5
+dd8f4f4 | author 2009-03-18T08:50:13-07:00 | commit 2009-03-18T08:50:13-07:00 | refactor
+6a22b97 | author 2009-03-18T08:45:04-07:00 | commit 2009-03-18T08:45:04-07:00 | add non-"plain" object to test
+a258d87 | author 2009-03-18T08:43:28-07:00 | commit 2009-03-18T08:43:28-07:00 | Merge pull request #99 from navaru/fix-98
+b5780f9 | author 2009-03-18T00:57:26+02:00 | commit 2009-03-18T00:57:26+02:00 | Fix #98
+ad42ea4 | author 2009-03-18T00:46:30+02:00 | commit 2009-03-18T00:46:30+02:00 | Fix #98 - treat Date objects as primitives
+61e54d7 | author 2009-03-15T15:07:32-07:00 | commit 2009-03-15T15:07:32-07:00 | Merge pull request #96 from visionmedia/92
+1aa5eb0 | author 2009-03-15T14:39:53-07:00 | commit 2009-03-15T14:39:53-07:00 | fix #92
+8a606b6 | author 2009-02-18T21:01:51-08:00 | commit 2009-02-18T21:01:51-08:00 | Release 3.0.4
+d76f86a | author 2009-02-18T21:00:57-08:00 | commit 2009-02-18T21:00:57-08:00 | fix toThunk object check regression. Closes #89
+5f64f26 | author 2009-02-09T11:01:54-08:00 | commit 2009-02-09T11:01:54-08:00 | 3.0.3
+87c5d3f | author 2009-02-07T14:14:19-08:00 | commit 2009-02-07T14:14:19-08:00 | Merge pull request #88 from AutoSponge/master
+197f6cb | author 2009-02-07T19:44:44+00:00 | commit 2009-02-07T19:44:44+00:00 | arrayToThunk is extraneous or poorly tested
+334a0b3 | author 2009-02-05T08:47:51-08:00 | commit 2009-02-05T08:47:51-08:00 | Merge pull request #85 from gdi2290/patch-1
+d46c87f | author 2009-02-04T23:10:42-08:00 | commit 2009-02-04T23:10:42-08:00 | update copyright year
+60c8cda | author 2009-01-11T15:09:52-08:00 | commit 2009-01-11T15:09:52-08:00 | refactor
+bf91a3d | author 2009-01-11T14:18:43-08:00 | commit 2009-01-11T14:18:43-08:00 | Merge pull request #72 from Pana/master
+d4c04ca | author 2009-01-11T14:15:50-08:00 | commit 2009-01-11T14:15:50-08:00 | Merge pull request #75 from darul75/patch-1
+d0e32cc | author 2009-01-11T23:11:34+01:00 | commit 2009-01-11T23:11:34+01:00 | so big fix, js markup ;)
+cd76883 | author 2009-01-09T08:16:32-08:00 | commit 2009-01-09T08:16:32-08:00 | Merge pull request #73 from yorkie/patch-1
+72a41e6 | author 2009-01-09T23:03:21+08:00 | commit 2009-01-09T23:03:21+08:00 | fix the build status's url
+42cb7b3 | author 2009-01-07T18:23:08+08:00 | commit 2009-01-07T18:23:08+08:00 | small edit
+6037d59 | author 2009-01-07T15:25:36+08:00 | commit 2009-01-07T15:25:36+08:00 | simple the logic
+6c72da4 | author 2009-01-03T21:13:50-08:00 | commit 2009-01-03T21:13:50-08:00 | Merge pull request #70 from armed/master
+6a99bc3 | author 2009-01-04T10:51:10+06:00 | commit 2009-01-04T10:51:10+06:00 | removed co.join() from all examples
+4186e86 | author 2009-01-03T20:23:47-08:00 | commit 2009-01-03T20:23:47-08:00 | readme: remove references to join
+7b91045 | author 2009-01-02T14:53:36-08:00 | commit 2009-01-02T14:53:36-08:00 | 3.0.2
+c8e8c2a | author 2009-01-02T14:51:26-08:00 | commit 2009-01-02T14:51:26-08:00 | Merge pull request #67 from logicalparadox/bug/nil
+19679e2 | author 2009-01-02T04:09:41-05:00 | commit 2009-01-02T04:09:41-05:00 | bug: nil arguments replaced with error fn
+965582b | author 2008-12-30T10:08:15-08:00 | commit 2008-12-30T10:08:15-08:00 | Merge pull request #64 from narqo/master
+bb0a0be | author 2008-12-30T21:33:30+04:00 | commit 2008-12-30T21:33:30+04:00 | mispell in code comment
+069ab1e | author 2008-12-27T10:58:57-08:00 | commit 2008-12-27T10:58:57-08:00 | Merge pull request #63 from tricknotes/fix-history.md
+407d22f | author 2008-12-27T23:38:15+09:00 | commit 2008-12-27T23:38:15+09:00 | Fix typo in History.md
+51928f8 | author 2008-12-20T21:07:39-08:00 | commit 2008-12-20T21:07:39-08:00 | 3.0.1
+652038d | author 2008-12-20T21:07:24-08:00 | commit 2008-12-20T21:07:24-08:00 | refactor: remove unnecessary co.call()
+51d3f21 | author 2008-12-20T21:06:06-08:00 | commit 2008-12-20T21:06:06-08:00 | fixed: callback passed as an argument to generators
+c847204 | author 2008-12-20T20:04:12-08:00 | commit 2008-12-20T20:04:12-08:00 | Release 3.0.0
+f530561 | author 2008-12-20T13:56:56-08:00 | commit 2008-12-20T13:56:56-08:00 | Merge pull request #60 from jonathanong/patch-3
+adaf0df | author 2008-12-20T13:56:27-08:00 | commit 2008-12-20T13:56:27-08:00 | Merge pull request #59 from jonathanong/patch-2
+90a04ab | author 2008-12-20T13:56:16-08:00 | commit 2008-12-20T13:56:16-08:00 | Merge pull request #58 from jonathanong/patch-1
+b3be986 | author 2008-12-20T12:57:01-08:00 | commit 2008-12-20T12:57:01-08:00 | history: add 3.0.0 changes
+d5f95ad | author 2008-12-20T12:54:19-08:00 | commit 2008-12-20T12:54:19-08:00 | Update Readme.md
+605ae9a | author 2008-12-20T12:52:55-08:00 | commit 2008-12-20T12:52:55-08:00 | readme: fix paragraph after list
+1acb870 | author 2008-12-20T11:07:56-08:00 | commit 2008-12-20T11:07:56-08:00 | remove some branching
+4591ee5 | author 2008-12-20T11:01:49-08:00 | commit 2008-12-20T11:01:49-08:00 | Merge pull request #55 from jonathanong/compose
+81a4f4b | author 2008-11-25T12:10:05-08:00 | commit 2008-11-25T12:30:53-08:00 | make context and arguments be passed through thunk
+c82cb23 | author 2008-11-25T12:24:43-08:00 | commit 2008-11-25T12:24:43-08:00 | Merge pull request #54 from jonathanong/patch-2
+91321b2 | author 2008-11-25T12:18:43-08:00 | commit 2008-11-25T12:18:43-08:00 | no callback: only throw if there's no error!
+6a44895 | author 2008-11-25T11:55:40-08:00 | commit 2008-11-25T11:55:40-08:00 | remove setImmediate() to increase perf again
+301ee1f | author 2008-11-25T11:54:08-08:00 | commit 2008-11-25T11:54:08-08:00 | Merge pull request #53 from jonathanong/default-callback
+7d5cbf7 | author 2008-11-25T11:48:08-08:00 | commit 2008-11-25T11:49:23-08:00 | fix "Generator is already running" errors when no callback provided
+9f30c9d | author 2008-11-25T11:44:29-08:00 | commit 2008-11-25T11:44:29-08:00 | Merge pull request #52 from jonathanong/generator-already-running
+6cacbf8 | author 2008-11-25T11:26:43-08:00 | commit 2008-11-25T11:26:43-08:00 | possible fix for "Generator is already running"
+fe9415e | author 2008-11-25T11:22:04-08:00 | commit 2008-11-25T11:22:04-08:00 | add a test case for "Generator is already running"
+69f1d41 | author 2008-11-13T19:27:35-08:00 | commit 2008-11-13T19:27:35-08:00 | Merge pull request #45 from jonathanong/travis
+bdbeb69 | author 2008-11-13T19:27:21-08:00 | commit 2008-11-13T19:27:21-08:00 | Merge pull request #46 from jonathanong/component.json
+19e0e9b | author 2008-11-13T18:21:24-08:00 | commit 2008-11-13T18:21:24-08:00 | component.json
+ca8afd6 | author 2008-11-13T18:19:22-08:00 | commit 2008-11-13T18:19:22-08:00 | travis
+369e7e8 | author 2008-11-13T14:33:11-07:00 | commit 2008-11-13T14:33:11-07:00 | add ignoring of non-thunkable values when yielding an object
+293d700 | author 2008-11-13T13:40:32-07:00 | commit 2008-11-13T13:40:32-07:00 | add yield object docs
+360624a | author 2008-11-13T13:35:03-07:00 | commit 2008-11-13T13:35:03-07:00 | add objects to list of yield-ables
+f0ba45e | author 2008-11-13T13:34:13-07:00 | commit 2008-11-13T13:34:13-07:00 | Release 2.3.0
+b936419 | author 2008-11-13T13:33:00-07:00 | commit 2008-11-13T13:33:00-07:00 | ocd
+a9daa1e | author 2008-11-13T12:31:59-08:00 | commit 2008-11-13T12:31:59-08:00 | Merge pull request #42 from jonathanong/obj
+ebe58b3 | author 2008-11-13T12:17:08-08:00 | commit 2008-11-13T12:21:21-08:00 | Revert "you never use toString() anymore"
+08b1376 | author 2008-11-09T13:44:27-08:00 | commit 2008-11-13T12:21:20-08:00 | fix copy
+338715e | author 2008-11-09T13:37:36-08:00 | commit 2008-11-13T12:21:20-08:00 | test: add a recursion test
+b7e81e0 | author 2008-11-09T13:30:44-08:00 | commit 2008-11-13T12:21:13-08:00 | benchmark: add `object`
+f76ddc0 | author 2008-11-09T13:28:30-08:00 | commit 2008-11-13T12:16:28-08:00 | npm test
+d4861b4 | author 2008-11-09T13:27:40-08:00 | commit 2008-11-13T12:16:28-08:00 | make co.join() private + refactoring
+399d0d3 | author 2008-11-08T19:46:57-08:00 | commit 2008-11-13T12:16:28-08:00 | initial yield object support
+915ea33 | author 2008-11-11T10:53:09-08:00 | commit 2008-11-11T10:53:09-08:00 | Merge pull request #43 from jonathanong/bench-generators
+423657b | author 2008-11-10T14:26:19-08:00 | commit 2008-11-10T14:26:19-08:00 | add generators and delegated generators benchmarks
+bdc9681 | author 2008-11-09T14:35:05-08:00 | commit 2008-11-09T14:35:05-08:00 | Merge pull request #41 from jonathanong/patch-1
+da6e3fe | author 2008-11-08T19:41:08-08:00 | commit 2008-11-08T19:41:08-08:00 | you never use toString() anymore
+551782a | author 2008-11-06T16:45:52-08:00 | commit 2008-11-06T16:45:52-08:00 | Release 2.2.0
+f46b737 | author 2008-11-06T16:45:14-08:00 | commit 2008-11-06T16:45:14-08:00 | merge
+ed2cc0a | author 2008-11-06T16:44:50-08:00 | commit 2008-11-06T16:44:50-08:00 | Merge pull request #39 from TooTallNate/update/is-generator-generic
+1f287e2 | author 2008-11-04T21:58:28-08:00 | commit 2008-11-04T21:58:28-08:00 | fix typo in jsdoc comments
+d06486e | author 2008-11-04T21:53:24-08:00 | commit 2008-11-04T21:56:31-08:00 | make the `isGenerator()` function more generic
+e7b834c | author 2008-11-01T12:04:48-07:00 | commit 2008-11-01T12:04:48-07:00 | refactor
+c689b7d | author 2008-11-01T11:39:31-07:00 | commit 2008-11-01T11:39:31-07:00 | Merge pull request #38 from TooTallNate/add/regenerator-support
+a57a6b0 | author 2008-11-01T10:05:11-07:00 | commit 2008-11-01T10:05:11-07:00 | index: check the object's constructor name for isGenerator()
+73470bd | author 2008-11-01T10:04:05-07:00 | commit 2008-11-01T10:04:51-07:00 | Makefile: add NODE custom variable support
+9d46cdc | author 2008-10-22T16:16:41-07:00 | commit 2008-10-22T16:16:41-07:00 | Merge pull request #35 from MatthewMueller/add/context-test
+046c5ce | author 2008-10-22T15:56:17-07:00 | commit 2008-10-22T15:56:17-07:00 | update readme and add test for co.call
+82657a8 | author 2008-10-22T13:22:02-07:00 | commit 2008-10-22T13:22:02-07:00 | Release 2.1.0
+f74eda6 | author 2008-10-22T13:20:26-07:00 | commit 2008-10-22T13:20:26-07:00 | ocd
+5112c48 | author 2008-10-22T13:19:16-07:00 | commit 2008-10-22T13:19:16-07:00 | Merge pull request #34 from MatthewMueller/add/args-to-generator
+7239868 | author 2008-10-22T13:08:02-07:00 | commit 2008-10-22T13:08:02-07:00 | pass arguments into the generator. closes #33.
+428c2ee | author 2008-10-22T12:00:22-07:00 | commit 2008-10-22T12:00:22-07:00 | fix package.json
+7dcd6e1 | author 2008-10-16T17:40:54-07:00 | commit 2008-10-16T17:40:54-07:00 | Merge pull request #32 from MatthewMueller/patch-1
+d2488bd | author 2008-10-16T16:28:56-07:00 | commit 2008-10-16T16:28:56-07:00 | update intro docs for 2.0.0
+b85d1e3 | author 2008-10-15T16:39:31-07:00 | commit 2008-10-15T16:39:31-07:00 | Release 2.0.0
+965c254 | author 2008-10-15T16:35:00-07:00 | commit 2008-10-15T16:35:00-07:00 | docs
+5f2201e | author 2008-10-15T16:28:54-07:00 | commit 2008-10-15T16:28:54-07:00 | remove callback in favour of thunk-only co(). Closes #30
+5977993 | author 2008-10-15T15:35:32-07:00 | commit 2008-10-15T15:35:32-07:00 | add better benchmarks
+3f590f9 | author 2008-10-15T15:20:50-07:00 | commit 2008-10-15T15:20:50-07:00 | docs
+70a9cea | author 2008-10-15T15:19:07-07:00 | commit 2008-10-15T15:19:07-07:00 | fix requests example
+c8adb5c | author 2008-10-15T14:33:16-07:00 | commit 2008-10-15T14:33:16-07:00 | remove `co.wrap()` [breaking change]
+40bbaf0 | author 2008-10-15T10:45:00-07:00 | commit 2008-10-15T10:45:00-07:00 | fix race in parallel.js example
+6999df5 | author 2008-10-15T10:12:53-07:00 | commit 2008-10-15T10:12:53-07:00 | add note about join.js to paralle.js example
+4e50153 | author 2008-10-15T10:07:01-07:00 | commit 2008-10-15T10:07:01-07:00 | add examples/parallel.js
+60e6bb0 | author 2008-09-10T08:42:59-07:00 | commit 2008-09-10T08:42:59-07:00 | docs
+2d412fd | author 2008-09-10T08:41:23-07:00 | commit 2008-09-10T08:41:23-07:00 | Merge pull request #26 from stonedmind/master
+28c1440 | author 2008-09-10T16:55:08+03:00 | commit 2008-09-10T16:55:08+03:00 | co-request added
+7a9bb74 | author 2008-09-06T23:41:15-07:00 | commit 2008-09-06T23:41:15-07:00 | docs
+146fb0c | author 2008-09-06T23:09:20-07:00 | commit 2008-09-06T23:09:20-07:00 | add co-render
+9f05f1e | author 2008-09-05T09:19:41-07:00 | commit 2008-09-05T09:19:41-07:00 | Merge pull request #24 from juliangruber/patch-4
+f758e13 | author 2008-09-05T12:31:00+02:00 | commit 2008-09-05T12:31:00+02:00 | added co-read to associated libraries
+2396c65 | author 2008-09-03T10:26:41-07:00 | commit 2008-09-03T10:26:41-07:00 | Release 1.5.2
+ba04008 | author 2008-09-03T10:25:55-07:00 | commit 2008-09-03T10:25:55-07:00 | docs
+a7f1a3d | author 2008-09-03T10:24:48-07:00 | commit 2008-09-03T10:24:48-07:00 | Merge branch 'master' of github.com:visionmedia/co
+e54ccbe | author 2008-09-03T10:24:43-07:00 | commit 2008-09-03T10:24:43-07:00 | Merge pull request #23 from alexmingoia/master
+344e3cc | author 2008-09-03T09:59:02-07:00 | commit 2008-09-03T09:59:02-07:00 | Preserve context when using `co.wrap()`
+8c20841 | author 2008-08-27T12:46:30-07:00 | commit 2008-08-27T12:46:30-07:00 | Merge pull request #22 from juliangruber/patch-3
+16ba96f | author 2008-08-27T21:45:48+02:00 | commit 2008-08-27T21:45:48+02:00 | added co-wait to associated libraries
+ec6e203 | author 2008-08-27T09:24:43-07:00 | commit 2008-08-27T09:24:43-07:00 | Merge pull request #21 from juliangruber/patch-2
+2d2059f | author 2008-08-27T18:19:11+02:00 | commit 2008-08-27T18:19:11+02:00 | added co-each to associated libraries
+6e94dea | author 2008-08-27T08:26:29-07:00 | commit 2008-08-27T08:26:29-07:00 | Merge pull request #20 from juliangruber/update-mocha
+2e6fbd7 | author 2008-08-27T17:15:38+02:00 | commit 2008-08-27T17:15:38+02:00 | updated mocha
+0621b98 | author 2008-08-22T10:44:44-07:00 | commit 2008-08-22T10:44:44-07:00 | Merge pull request #18 from repoify/add/repository
+71e56f2 | author 2008-08-22T09:38:46-07:00 | commit 2008-08-22T09:38:46-07:00 | add repository field to readme
+94f5666 | author 2008-08-16T08:19:41-07:00 | commit 2008-08-16T08:19:41-07:00 | Merge pull request #16 from sidorares/patch-1
+81e2c0d | author 2008-08-16T11:50:39+10:00 | commit 2008-08-16T11:50:39+10:00 | added mysql-co to associated libraries
+393cd34 | author 2008-08-12T10:34:20+10:00 | commit 2008-08-12T10:34:20+10:00 | Release 1.5.1
+526d0cb | author 2008-08-12T08:34:24+10:00 | commit 2008-08-12T08:34:24+10:00 | remove setImmediate() usage - ~110% perf increase. Closes #14
+383bb3e | author 2008-08-11T12:13:14+10:00 | commit 2008-08-11T12:13:14+10:00 | Release 0.5.0
+a9b71a4 | author 2008-08-11T12:11:38+10:00 | commit 2008-08-11T12:11:38+10:00 | Merge branch 'master' of github.com:visionmedia/co
+1c5cf4c | author 2008-08-11T12:07:45+10:00 | commit 2008-08-11T12:07:45+10:00 | docs
+1586288 | author 2008-08-11T11:38:42+10:00 | commit 2008-08-11T11:38:42+10:00 | add receiver propagation support
+05b8fad | author 2008-08-11T11:19:26+10:00 | commit 2008-08-11T11:19:26+10:00 | add benchmarks
+e4dc8d9 | author 2008-08-04T11:23:42-07:00 | commit 2008-08-04T11:23:42-07:00 | Merge pull request #13 from mciparelli/associated-library
+0e490c0 | author 2008-08-04T14:45:52-03:00 | commit 2008-08-04T14:45:52-03:00 | added co-express to associated libraries
+e471122 | author 2008-08-03T21:34:06-07:00 | commit 2008-08-03T21:34:06-07:00 | Merge pull request #12 from juliangruber/patch-1
+96cc4a6 | author 2008-08-03T23:38:20-04:00 | commit 2008-08-03T23:38:20-04:00 | added level-co to associated libraries
+096d315 | author 2008-07-19T18:08:18-07:00 | commit 2008-07-19T18:08:18-07:00 | Merge branch 'master' of github.com:visionmedia/co
+4e179d8 | author 2008-07-19T18:07:34-07:00 | commit 2008-07-19T18:07:34-07:00 | docs
+f5ac649 | author 2008-07-02T20:09:32-07:00 | commit 2008-07-02T20:09:32-07:00 | Merge pull request #10 from TooTallNate/update/example-streams
+bc73329 | author 2008-07-02T13:34:30-07:00 | commit 2008-07-02T13:34:30-07:00 | Release 1.4.1
+08d6ea0 | author 2008-07-02T13:33:51-07:00 | commit 2008-07-02T13:33:51-07:00 | fix gen.next(val) for latest v8. Closes #8
+337e9e8 | author 2008-07-02T13:00:08-07:00 | commit 2008-07-02T13:00:08-07:00 | examples: update streams.js example to use `http.get()` and streams2 API
+9ce13d2 | author 2008-06-22T23:21:46-07:00 | commit 2008-06-22T23:21:46-07:00 | docs
+929ae13 | author 2008-06-22T23:20:38-07:00 | commit 2008-06-22T23:20:38-07:00 | Release 1.4.0
+c71bbc8 | author 2008-06-22T23:19:03-07:00 | commit 2008-06-22T23:19:03-07:00 | add promise to toThunk()
+c3804c3 | author 2008-06-22T23:15:42-07:00 | commit 2008-06-22T23:15:42-07:00 | add toThunk() helper
+f2c74d8 | author 2008-06-22T23:06:39-07:00 | commit 2008-06-22T23:06:39-07:00 | docs
+941667d | author 2008-06-22T23:06:14-07:00 | commit 2008-06-22T23:06:14-07:00 | docs
+aaa6304 | author 2008-06-22T23:04:52-07:00 | commit 2008-06-22T23:04:52-07:00 | add generator join example
+86c18d4 | author 2008-06-22T22:54:12-07:00 | commit 2008-06-22T22:54:12-07:00 | add GeneratorFunction yield support
+f1fdd29 | author 2008-06-22T22:24:51-07:00 | commit 2008-06-22T22:24:51-07:00 | docs
+014b205 | author 2008-06-22T22:23:28-07:00 | commit 2008-06-22T22:23:28-07:00 | add support for yielding Generator objects
+a1a0a6e | author 2008-06-11T13:42:26-07:00 | commit 2008-06-11T13:42:26-07:00 | Release 1.3.0
+fc92bae | author 2008-06-11T13:42:04-07:00 | commit 2008-06-11T13:42:04-07:00 | add passing of arguments
+5f99b9a | author 2008-06-09T17:54:28-07:00 | commit 2008-06-09T17:54:28-07:00 | Release 1.2.1
+31e4a93 | author 2008-06-09T17:54:15-07:00 | commit 2008-06-09T17:54:15-07:00 | fix join() of zero thunks
+2efd985 | author 2008-06-09T12:44:37-07:00 | commit 2008-06-09T12:44:37-07:00 | Release 1.2.0
+8ef7d13 | author 2008-06-08T14:48:56-07:00 | commit 2008-06-08T14:48:56-07:00 | docs
+8023a32 | author 2008-06-08T14:48:06-07:00 | commit 2008-06-08T14:48:06-07:00 | add array yielding support. great suggestion by @domenic
+95183d2 | author 2008-06-08T14:36:09-07:00 | commit 2008-06-08T14:36:09-07:00 | docs
+5044ce8 | author 2008-06-07T16:52:48-07:00 | commit 2008-06-07T16:52:48-07:00 | add history
+3fed1c2 | author 2008-06-07T16:52:45-07:00 | commit 2008-06-07T16:52:45-07:00 | add link to co-exec
+12e7937 | author 2008-06-07T16:36:52-07:00 | commit 2008-06-07T16:36:52-07:00 | Release 1.1.0
+9cae880 | author 2008-06-07T16:36:27-07:00 | commit 2008-06-07T16:36:27-07:00 | docs
+5f799af | author 2008-06-07T16:32:58-07:00 | commit 2008-06-07T16:33:13-07:00 | add promise support
+4b43876 | author 2008-06-07T15:57:26-07:00 | commit 2008-06-07T15:57:26-07:00 | Merge pull request #4 from pyrotechnick/patch-1
+e9ea92f | author 2008-06-08T08:03:31+10:00 | commit 2008-06-08T08:03:31+10:00 | typo
+faed457 | author 2008-06-07T13:22:46-07:00 | commit 2008-06-07T13:22:46-07:00 | change nextTick to setImmediate
+6a0278c | author 2008-06-07T13:18:33-07:00 | commit 2008-06-07T13:18:33-07:00 | docs
+295f6eb | author 2008-06-07T13:14:47-07:00 | commit 2008-06-07T13:14:47-07:00 | add perf docs
+b62b1a0 | author 2008-06-07T13:09:32-07:00 | commit 2008-06-07T13:09:32-07:00 | Merge branch 'master' of github.com:visionmedia/co
+79d25c7 | author 2008-06-07T13:09:22-07:00 | commit 2008-06-07T13:09:22-07:00 | add support for multiple thunk results
+e523c0f | author 2008-06-07T09:12:31-07:00 | commit 2008-06-07T09:12:31-07:00 | Merge pull request #2 from LoicMahieu/master
+4cefe77 | author 2008-06-07T17:45:09+02:00 | commit 2008-06-07T17:45:09+02:00 | Fix require in Readme
+8bd35e7 | author 2008-06-07T08:10:45-07:00 | commit 2008-06-07T08:10:45-07:00 | docs
+1cc3473 | author 2008-06-07T08:08:20-07:00 | commit 2008-06-07T08:08:20-07:00 | docs
+e1c8f94 | author 2008-06-07T08:07:15-07:00 | commit 2008-06-07T08:07:15-07:00 | add "stream" example
+0aecc69 | author 2008-06-07T07:50:49-07:00 | commit 2008-06-07T07:50:49-07:00 | add LICENSE. Closes #1
+05969cd | author 2008-06-07T07:40:15-07:00 | commit 2008-06-07T07:40:15-07:00 | add note about node version
+6b94e26 | author 2008-06-07T07:17:24-07:00 | commit 2008-06-07T07:17:24-07:00 | docs
+af45e46 | author 2008-06-07T07:04:44-07:00 | commit 2008-06-07T07:04:44-07:00 | add more error-handling support
+7922a86 | author 2008-06-07T06:51:44-07:00 | commit 2008-06-07T06:51:44-07:00 | add better exception test
+d5c7759 | author 2008-06-07T06:40:18-07:00 | commit 2008-06-07T06:40:18-07:00 | Merge branch 'master' of github.com:visionmedia/co
+cf758f5 | author 2008-06-07T06:40:06-07:00 | commit 2008-06-07T06:40:06-07:00 | fix example
+e7ae2d1 | author 2008-06-06T23:39:37-07:00 | commit 2008-06-06T23:39:37-07:00 | add better error-handling
+39d5abd | author 2008-06-06T23:43:10-06:00 | commit 2008-06-06T23:43:10-06:00 | Update Readme.md
+04d2e7a | author 2008-06-06T22:28:20-07:00 | commit 2008-06-06T22:28:20-07:00 | faster tests
+e74ee38 | author 2008-06-06T22:28:10-07:00 | commit 2008-06-06T22:28:10-07:00 | add try/catch to thunk invocation
+687e781 | author 2008-06-06T22:10:10-07:00 | commit 2008-06-06T22:10:10-07:00 | docs
+f786434 | author 2008-06-06T21:14:05-07:00 | commit 2008-06-06T21:14:05-07:00 | docs
+2b1f4fa | author 2008-06-06T21:12:58-07:00 | commit 2008-06-06T21:12:58-07:00 | add co.wrap() context support
+c687b1c | author 2008-06-06T20:41:38-07:00 | commit 2008-06-06T20:41:38-07:00 | Initial commit

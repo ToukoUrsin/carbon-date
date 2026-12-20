@@ -1,0 +1,137 @@
+2aca13f | author 2026-12-10T00:55:08+03:00 | commit 2026-12-10T00:55:08+03:00 | docs(readme): link the write-up on halit.org (#53)
+fdf32d6 | author 2026-12-03T02:20:44+03:00 | commit 2026-12-03T02:20:44+03:00 | chore(package): link the author to halit.org (#50)
+faa49be | author 2026-11-29T13:11:15+03:00 | commit 2026-11-29T13:11:15+03:00 | fix(docs): give heading permalinks an empty icon span (#48)
+feeb5f4 | author 2026-11-29T12:13:20+03:00 | commit 2026-11-29T12:13:20+03:00 | fix(docs): render heading permalinks without the zero-width space (#47)
+bc82300 | author 2026-11-28T09:45:56+03:00 | commit 2026-11-28T09:45:56+03:00 | docs: add six blog posts on Cloudflare challenges, bot cookies, bot scores and Turnstile pricing (#46)
+6b7fb7e | author 2026-11-28T04:33:02+03:00 | commit 2026-11-28T04:33:02+03:00 | docs: add a blog with eight Turnstile guides and a live demo page (#45)
+0185b8d | author 2026-11-28T02:19:27+03:00 | commit 2026-11-28T02:19:27+03:00 | chore(docs): point site URLs at projects.halit.org (#44)
+5343b46 | author 2026-11-28T00:52:54+03:00 | commit 2026-11-28T00:52:54+03:00 | perf(docs): move the page hash map out of the HTML (#43)
+515296a | author 2026-11-27T21:56:43+03:00 | commit 2026-11-27T21:56:43+03:00 | fix(docs): keep page titles under 60 characters (#42)
+c2152b6 | author 2026-11-26T17:21:49+03:00 | commit 2026-11-26T17:21:49+03:00 | feat: add Cloudflare Web Analytics (#41)
+a7a67a5 | author 2026-11-26T12:28:28+00:00 | commit 2026-11-26T12:28:28+00:00 | docs: remove emoji from readme
+b72977c | author 2026-11-18T15:29:51+03:00 | commit 2026-11-18T15:29:51+03:00 | docs: shorten the recaptcha migration page title (#39)
+64fe497 | author 2026-11-18T13:55:16+03:00 | commit 2026-11-18T13:55:16+03:00 | docs: target turnstile captcha and nestjs recaptcha searches (#38)
+b5f3d07 | author 2026-11-17T17:05:13+03:00 | commit 2026-11-17T17:05:13+03:00 | docs: improve SEO metadata and social preview (#35)
+5e11540 | author 2026-11-17T02:42:21+03:00 | commit 2026-11-17T02:42:21+03:00 | build(deps): patch multer, vite, esbuild and minimatch
+a68f05f | author 2026-11-13T16:03:02+03:00 | commit 2026-11-13T16:03:02+03:00 | Merge pull request #32 from halitsever/docs/hero-badge
+b6db145 | author 2026-11-13T15:00:24+03:00 | commit 2026-11-13T15:00:24+03:00 | docs: round the hero badge and drop its border
+6c7b546 | author 2026-11-09T01:50:17+03:00 | commit 2026-11-09T01:50:17+03:00 | Merge pull request #30 from halitsever/docs/site-redesign
+4e6bbf8 | author 2026-11-09T01:40:30+03:00 | commit 2026-11-09T01:40:30+03:00 | docs: use the new logo in the README
+fe73a05 | author 2026-11-09T01:12:13+03:00 | commit 2026-11-09T01:12:13+03:00 | Merge pull request #29 from halitsever/docs/site-redesign
+81ea5cd | author 2026-11-09T01:11:04+03:00 | commit 2026-11-09T01:11:04+03:00 | docs: redesign the docs site with a product home page and a new logo
+d710089 | author 2026-10-27T01:34:09+03:00 | commit 2026-10-27T01:34:09+03:00 | Merge pull request #27 from halitsever/docs/community-files
+390bc46 | author 2026-10-27T01:16:56+03:00 | commit 2026-10-27T01:16:56+03:00 | chore: offer WebSocket gateways in the bug report form
+48e458e | author 2026-10-27T01:16:56+03:00 | commit 2026-10-27T01:16:56+03:00 | docs: add a code of conduct
+07a6146 | author 2026-10-26T23:16:34+03:00 | commit 2026-10-26T23:16:34+03:00 | Merge pull request #26 from halitsever/feat/v1.2
+f63411c | author 2026-10-26T23:09:03+03:00 | commit 2026-10-26T23:09:03+03:00 | chore(release): v1.2.0
+1fdbfcd | author 2026-10-26T23:06:45+03:00 | commit 2026-10-26T23:06:45+03:00 | docs: explain what the global guard covers and what onVerify receives
+0cb1dc9 | author 2026-10-26T23:06:14+03:00 | commit 2026-10-26T23:06:14+03:00 | test: cover widget fallbacks, widget precedence and the startup token
+235b957 | author 2026-10-26T23:05:29+03:00 | commit 2026-10-26T23:05:29+03:00 | fix: keep the verification result out of logs and hook edits
+d5463f2 | author 2026-10-26T23:04:42+03:00 | commit 2026-10-26T23:04:42+03:00 | fix: keep onModuleInit synchronous unless it checks secret keys
+e237f58 | author 2026-10-26T23:03:19+03:00 | commit 2026-10-26T23:03:19+03:00 | fix: let the closest class decide between SkipTurnstile and TurnstileCaptcha
+bcd6287 | author 2026-10-26T23:02:00+03:00 | commit 2026-10-26T23:02:00+03:00 | fix: load WsException with require so gateway tests run under Jest
+fa0dccd | author 2026-10-26T22:35:43+03:00 | commit 2026-10-26T22:35:43+03:00 | test: type-check the new API in the consumer app
+312f1f4 | author 2026-10-26T22:35:04+03:00 | commit 2026-10-26T22:35:04+03:00 | docs: add a runnable example with Cloudflare's test keys
+3399f98 | author 2026-10-26T22:32:25+03:00 | commit 2026-10-26T22:32:25+03:00 | docs: add frontend and google-recaptcha migration guides
+dad9bf5 | author 2026-10-26T22:28:32+03:00 | commit 2026-10-26T22:28:32+03:00 | feat: protect WebSocket gateway messages
+62dba11 | author 2026-10-26T22:20:25+03:00 | commit 2026-10-26T22:20:25+03:00 | feat: add SkipTurnstile for routes under a global guard
+54cf481 | author 2026-10-26T22:18:01+03:00 | commit 2026-10-26T22:18:01+03:00 | feat: check secret keys with Cloudflare at startup
+ee00666 | author 2026-10-26T22:14:04+03:00 | commit 2026-10-26T22:14:04+03:00 | feat: add an onVerify hook and debug logging
+ec4915c | author 2026-10-26T22:07:52+03:00 | commit 2026-10-26T22:07:52+03:00 | feat: support several widgets with their own secret keys
+058964b | author 2026-10-26T21:51:07+03:00 | commit 2026-10-26T21:51:07+03:00 | Merge pull request #25 from halitsever/build/msw-3
+6e67f32 | author 2026-10-26T21:06:59+03:00 | commit 2026-10-26T21:06:59+03:00 | build: update msw to 3
+9903950 | author 2026-10-26T20:39:04+03:00 | commit 2026-10-26T20:39:04+03:00 | Merge pull request #24 from halitsever/feat/v1.1
+ac0f87f | author 2026-10-26T20:31:24+03:00 | commit 2026-10-26T20:31:24+03:00 | chore(release): v1.1.0
+350b514 | author 2026-10-26T20:30:44+03:00 | commit 2026-10-26T20:30:44+03:00 | test: type-check the 1.1 options in consumer apps
+461a4d1 | author 2026-10-26T20:30:00+03:00 | commit 2026-10-26T20:30:00+03:00 | feat: add a TurnstileService stub for your own tests
+7649fa2 | author 2026-10-26T20:28:57+03:00 | commit 2026-10-26T20:28:57+03:00 | feat: add validateResult for checks of your own
+9994d96 | author 2026-10-26T20:27:46+03:00 | commit 2026-10-26T20:27:46+03:00 | feat: add a fetch option and release the body of 5xx answers
+df56b82 | author 2026-10-26T20:26:13+03:00 | commit 2026-10-26T20:26:13+03:00 | ci: keep Dependabot off majors the toolchain cannot take
+bd97eac | author 2026-10-26T18:04:20+03:00 | commit 2026-10-26T20:25:58+03:00 | ci: rehearse the npm publish from a manual run
+15c64f6 | author 2026-10-26T20:14:00+03:00 | commit 2026-10-26T20:14:00+03:00 | Merge pull request #23 from halitsever/docs/readme-images
+a3be503 | author 2026-10-26T20:13:27+03:00 | commit 2026-10-26T20:13:27+03:00 | docs: bring back the README images
+5e5757c | author 2026-10-26T17:22:49+03:00 | commit 2026-10-26T17:22:49+03:00 | Merge pull request #20 from halitsever/feat/v1
+e9ffcaf | author 2026-10-26T17:11:49+03:00 | commit 2026-10-26T17:11:49+03:00 | chore(release): v1.0.0
+20d350d | author 2026-10-26T17:08:42+03:00 | commit 2026-10-26T17:08:42+03:00 | docs: spell out the release steps
+eb64e7f | author 2026-10-26T17:08:41+03:00 | commit 2026-10-26T17:08:41+03:00 | ci: refuse to publish a tag that does not match package.json
+7c556e7 | author 2026-10-26T17:08:00+03:00 | commit 2026-10-26T17:08:00+03:00 | style: describe the options token without history
+2af5c44 | author 2026-10-26T17:07:59+03:00 | commit 2026-10-26T17:07:59+03:00 | docs: cover outbound proxies, safe skipIf rules and multipart uploads
+493caa0 | author 2026-10-26T17:07:17+03:00 | commit 2026-10-26T17:07:17+03:00 | test: cover actions set on the controller
+67c3a2a | author 2026-10-26T17:06:49+03:00 | commit 2026-10-26T17:06:49+03:00 | fix: log setup errors without onError and contain a failing onError
+cfb9bdf | author 2026-10-26T17:05:35+03:00 | commit 2026-10-26T17:05:35+03:00 | fix: type secretKey as string | undefined so env examples compile
+f458402 | author 2026-10-26T17:04:43+03:00 | commit 2026-10-26T17:04:43+03:00 | fix: keep a bare TurnstileModule import harmless
+7d8344f | author 2026-10-26T17:03:37+03:00 | commit 2026-10-26T17:03:37+03:00 | fix!: verify every guarded GraphQL field with its own token
+d7a3c37 | author 2026-10-26T16:40:40+03:00 | commit 2026-10-26T16:40:40+03:00 | chore: add issue forms, a PR template and funding info
+b4a3366 | author 2026-10-26T16:40:39+03:00 | commit 2026-10-26T16:40:39+03:00 | docs: add contributing and security guides
+36e6f05 | author 2026-10-26T16:40:39+03:00 | commit 2026-10-26T16:40:39+03:00 | docs: add options, error handling, testing, advanced and upgrade guides
+4b75b89 | author 2026-10-26T16:40:38+03:00 | commit 2026-10-26T16:40:38+03:00 | docs: rewrite the README for 1.0
+b94310b | author 2026-10-26T16:40:37+03:00 | commit 2026-10-26T16:40:37+03:00 | test: cover classic form posts on Express and Fastify
+eae2b11 | author 2026-10-26T16:33:16+03:00 | commit 2026-10-26T16:33:16+03:00 | test: cover the whole public API in the consumer type check
+5b4df9e | author 2026-10-26T16:32:41+03:00 | commit 2026-10-26T16:32:41+03:00 | feat: guard GraphQL resolvers on Apollo and Mercurius
+371fa3e | author 2026-10-26T16:31:36+03:00 | commit 2026-10-26T16:31:36+03:00 | feat: add TurnstileResult, remoteIp, skipIf functions and a default token field
+53fbe35 | author 2026-10-26T16:29:32+03:00 | commit 2026-10-26T16:29:32+03:00 | feat!: retry siteverify once and treat setup errors as 500
+36bc1d1 | author 2026-10-26T16:27:38+03:00 | commit 2026-10-26T16:27:38+03:00 | feat!: fail fast without a secret key and flag test keys in production
+9443d8b | author 2026-10-26T16:27:38+03:00 | commit 2026-10-26T16:27:38+03:00 | feat: check token hostname and action, with per-route actions
+eb05873 | author 2026-10-26T16:23:39+03:00 | commit 2026-10-26T16:23:39+03:00 | test: type-check the packed declarations in consumer apps
+54ea351 | author 2026-10-26T16:23:38+03:00 | commit 2026-10-26T16:23:38+03:00 | feat: configure the module with useClass, useExisting and isGlobal
+461bfb7 | author 2026-10-26T16:19:40+03:00 | commit 2026-10-26T16:19:40+03:00 | feat: export TurnstileService and allow class-level TurnstileCaptcha
+eef5f13 | author 2026-10-26T16:19:40+03:00 | commit 2026-10-26T16:19:40+03:00 | ci: build before linting the package
+5b1496a | author 2026-10-26T16:17:30+03:00 | commit 2026-10-26T16:17:30+03:00 | build!: move Nest to peer dependencies for Nest 10, 11 and 12
+1aac4f6 | author 2026-10-26T16:11:46+03:00 | commit 2026-10-26T16:11:46+03:00 | feat!: call siteverify with native fetch and a timeout
+7ea354e | author 2026-10-26T16:09:49+03:00 | commit 2026-10-26T16:09:49+03:00 | ci: refresh the docs deploy and add Dependabot
+52bbcf7 | author 2026-10-26T16:09:49+03:00 | commit 2026-10-26T16:09:49+03:00 | ci: publish to npm with trusted publishing
+629e921 | author 2026-10-26T16:09:48+03:00 | commit 2026-10-26T16:09:48+03:00 | ci: run lint, tests and consumer checks on every PR
+40a2724 | author 2026-10-26T16:04:19+03:00 | commit 2026-10-26T16:04:19+03:00 | test: cover the guard, service and module with Vitest
+22ed7c6 | author 2026-10-26T15:59:24+03:00 | commit 2026-10-26T15:59:24+03:00 | build: lint with ESLint flat config and check formatting
+fa12595 | author 2026-10-26T15:58:33+03:00 | commit 2026-10-26T15:58:33+03:00 | build: compile with TypeScript 6 in strict mode
+e05fbf1 | author 2026-10-26T15:57:22+03:00 | commit 2026-10-26T15:57:22+03:00 | chore: remove unused dev dependencies
+f5f12df | author 2026-06-12T07:54:42+03:00 | commit 2026-06-12T07:54:42+03:00 | 0.0.18
+91c3f13 | author 2026-03-17T06:41:34+03:00 | commit 2026-06-12T07:51:20+03:00 | 0.0.17
+b4a5656 | author 2026-06-12T07:50:38+03:00 | commit 2026-06-12T07:50:38+03:00 | Merge pull request #19 from halitsever/dependabot/npm_and_yarn/axios-1.17.0
+b9f84a6 | author 2026-06-09T16:07:04+00:00 | commit 2026-06-09T16:07:04+00:00 | build(deps): bump axios from 1.9.0 to 1.17.0
+43063d9 | author 2026-03-17T00:12:16+03:00 | commit 2026-03-17T00:12:16+03:00 | feat: bump to 0.0.16
+1f5e7c9 | author 2026-03-17T00:07:44+03:00 | commit 2026-03-17T00:07:44+03:00 | Merge pull request #18 from halitsever/expection-factory
+27bd2bd | author 2026-03-17T00:06:09+03:00 | commit 2026-03-17T00:06:09+03:00 | docs: add skipIf & exceptionFactory options to docs
+069c8db | author 2026-03-16T23:48:21+03:00 | commit 2026-03-16T23:48:21+03:00 | Merge pull request #17 from halitsever/expection-factory
+eba96a2 | author 2026-03-15T21:37:28+03:00 | commit 2026-03-15T21:37:28+03:00 | feat: add excepiton factory
+b6a37b9 | author 2025-10-01T15:38:39+03:00 | commit 2025-10-01T15:38:39+03:00 | Merge pull request #16 from halitsever/dependabot/npm_and_yarn/axios-1.12.2
+faaf3d0 | author 2025-10-01T09:42:55+00:00 | commit 2025-10-01T09:42:55+00:00 | build(deps): bump axios from 1.9.0 to 1.12.2
+d28ddcd | author 2025-05-25T19:10:57+03:00 | commit 2025-05-25T19:10:57+03:00 | docs: add @rollup/rollup-linux-x64-gnu to optionalDependencies
+4b759ee | author 2025-05-25T19:00:42+03:00 | commit 2025-05-25T19:00:42+03:00 | docs(docs.yaml): update docs workflow
+a02285a | author 2025-05-25T18:51:10+03:00 | commit 2025-05-25T18:51:10+03:00 | chore(release): v0.0.15
+1ce7baf | author 2025-05-25T18:50:46+03:00 | commit 2025-05-25T18:50:46+03:00 | feat(turnstile.guard): add skipIf option  #2
+60f483b | author 2025-05-24T22:51:32+03:00 | commit 2025-05-24T23:10:38+03:00 | chore: bump nestjs to 11.1.1 #14
+7c31276 | author 2024-10-16T17:17:48+03:00 | commit 2024-10-16T17:17:48+03:00 | chore(release): v0.0.12
+ca36750 | author 2024-10-16T17:17:28+03:00 | commit 2024-10-16T17:17:28+03:00 | chore(release): v0.0.11
+599a48d | author 2024-10-16T17:17:20+03:00 | commit 2024-10-16T17:17:20+03:00 | ci: add --bump arg to release script
+727bfdc | author 2024-10-16T17:06:33+03:00 | commit 2024-10-16T17:06:33+03:00 | Merge pull request #12 from halitsever/dev
+d94ea1a | author 2024-10-16T17:04:43+03:00 | commit 2024-10-16T17:04:43+03:00 | build: remove vitepress cache & add vitepress cache folder to gitignore
+209b575 | author 2024-10-16T17:00:54+03:00 | commit 2024-10-16T17:00:54+03:00 | chore(release): v0.0.10
+9cd9d93 | author 2024-10-16T17:00:43+03:00 | commit 2024-10-16T17:00:43+03:00 | ci: bump version to 0.0.9
+6e27c1d | author 2024-10-16T16:53:55+03:00 | commit 2024-10-16T16:53:55+03:00 | Merge pull request #11 from 95gabor/main
+8adab91 | author 2024-10-16T09:54:50+02:00 | commit 2024-10-16T09:54:50+02:00 | build(npm): ignore soruce, test, tooling files
+68ccf69 | author 2024-10-16T09:49:14+02:00 | commit 2024-10-16T09:49:14+02:00 | ci(publish): add build step
+7665634 | author 2024-10-16T03:20:11+03:00 | commit 2024-10-16T03:20:11+03:00 | 0.0.8
+eaf1354 | author 2024-10-16T03:14:15+03:00 | commit 2024-10-16T03:14:15+03:00 | Merge pull request #10 from halitsever/dev
+7393f51 | author 2024-10-16T03:11:56+03:00 | commit 2024-10-16T03:11:56+03:00 | feat: create npm workflow for automated releases
+e68bf1e | author 2024-10-16T02:59:32+03:00 | commit 2024-10-16T02:59:32+03:00 | Merge pull request #8 from 95gabor/main
+6ad3c3d | author 2024-10-16T02:38:40+03:00 | commit 2024-10-16T02:38:40+03:00 | docs: add forRootAsync method's usage to documentation
+1720b26 | author 2024-10-14T20:43:46+02:00 | commit 2024-10-14T20:50:26+02:00 | feat(module): add async config option fixes halitsever/nest-cloudflare-turnstile#1
+ebff732 | author 2024-10-07T01:07:41+03:00 | commit 2024-10-07T01:07:41+03:00 | Merge pull request #4 from halitsever/dependabot/npm_and_yarn/rollup-4.24.0
+53b362f | author 2024-10-06T22:04:19+00:00 | commit 2024-10-06T22:04:19+00:00 | build(deps-dev): bump rollup from 4.21.1 to 4.24.0
+295e175 | author 2024-10-07T01:03:42+03:00 | commit 2024-10-07T01:03:42+03:00 | Merge pull request #5 from halitsever/dependabot/npm_and_yarn/multi-24bbd5359e
+1bb33e1 | author 2024-10-07T01:03:17+03:00 | commit 2024-10-07T01:03:17+03:00 | Merge pull request #6 from halitsever/dependabot/npm_and_yarn/vite-5.4.8
+c93ef56 | author 2024-10-07T01:03:08+03:00 | commit 2024-10-07T01:03:08+03:00 | Merge pull request #7 from halitsever/dependabot/npm_and_yarn/multi-9f85b11a4e
+435af6a | author 2024-10-06T22:02:20+00:00 | commit 2024-10-06T22:02:20+00:00 | build(deps): bump path-to-regexp and @nestjs/core
+70942f5 | author 2024-10-06T22:02:18+00:00 | commit 2024-10-06T22:02:18+00:00 | build(deps-dev): bump vite from 5.4.2 to 5.4.8
+1b9b965 | author 2024-10-06T22:02:10+00:00 | commit 2024-10-06T22:02:10+00:00 | build(deps): bump webpack and @nestjs/cli
+7b2be21 | author 2024-10-07T01:00:43+03:00 | commit 2024-10-07T01:00:43+03:00 | Merge pull request #3 from halitsever/dependabot/npm_and_yarn/multi-4dfe27a397
+ad9c8d2 | author 2024-10-06T21:57:29+00:00 | commit 2024-10-06T21:57:29+00:00 | build(deps): bump express and @nestjs/platform-express
+9a6e421 | author 2024-09-02T11:08:41+03:00 | commit 2024-09-02T11:08:41+03:00 | docs: update usage example
+2f720d0 | author 2024-08-28T10:17:47+03:00 | commit 2024-08-28T10:17:47+03:00 | feat: install pretty-quick for pre commit hook
+68ca893 | author 2024-08-28T00:56:05+03:00 | commit 2024-08-28T00:56:05+03:00 | docs: update main example
+c76f9af | author 2024-08-28T00:54:13+03:00 | commit 2024-08-28T00:54:13+03:00 | feat: create TurnstileCaptcha decorator, make forRoot method as public
+6ce7bad | author 2024-08-27T02:37:44+03:00 | commit 2024-08-27T02:37:44+03:00 | docs: add turnstile options page as sidebar menu element
+3a607c9 | author 2024-08-27T02:35:31+03:00 | commit 2024-08-27T02:35:31+03:00 | fix: doc assets
+fa74c20 | author 2024-08-27T02:30:26+03:00 | commit 2024-08-27T02:30:26+03:00 | docs: initialize vitepress
+7edcd43 | author 2024-08-27T02:13:28+03:00 | commit 2024-08-27T02:13:28+03:00 | feat: initial commit

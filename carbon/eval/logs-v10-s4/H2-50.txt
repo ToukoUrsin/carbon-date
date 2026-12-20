@@ -1,0 +1,300 @@
+2d53304 | author 2026-11-16T14:43:35-06:00 | commit 2026-11-16T14:43:35-06:00 | HACKING: add SHA256 to the trajectory
+979f9c2 | author 2026-11-16T14:40:18-06:00 | commit 2026-11-16T14:40:18-06:00 | Update base_version for 0.34.2 development
+cb44e4d | author 2026-11-16T13:15:28-06:00 | commit 2026-11-16T13:41:33-06:00 | Update base_version for 0.34 release
+b66dae5 | author 2026-11-16T13:14:44-06:00 | commit 2026-11-16T13:14:44-06:00 | Update docs for 0.34.1 release
+2e992ad | author 2026-11-16T13:11:34-06:00 | commit 2026-11-16T13:11:40-06:00 | note.md: update thanks for 0.34.1 release
+503c736 | author 2026-11-15T12:36:10-06:00 | commit 2026-11-16T12:44:43-06:00 | compare-trees sync-tree system-info with-tty: fix netbsd OSTYPE
+dee834d | author 2026-11-07T12:36:32-06:00 | commit 2026-11-07T13:21:45-06:00 | Fix cases where we should return None for empty metadata
+90bf2c3 | author 2026-11-06T16:06:07-06:00 | commit 2026-11-07T12:55:31-06:00 | test_validate_refs.py: remove vestigial metadata import
+56291f3 | author 2026-11-06T15:20:11-06:00 | commit 2026-11-06T15:38:11-06:00 | test_validate_refs.py: properly generate the broken metadata
+407f352 | author 2026-11-04T12:54:43-06:00 | commit 2026-11-05T11:38:58-06:00 | rewrite: log path whenever the rewrite attempt throws
+5e2a1e4 | author 2026-11-04T19:11:56-06:00 | commit 2026-11-05T11:38:55-06:00 | Add test_validate_refs.py to test empty common_rec checks
+79a6631 | author 2026-10-28T14:59:34-05:00 | commit 2026-11-05T11:38:24-06:00 | Refuse to encode Metadata that's not empty and has no common fields
+52f959e | author 2026-10-28T14:23:23-05:00 | commit 2026-11-05T11:36:10-06:00 | Protect against Metadata with missing common_rec
+9bfe257 | author 2026-10-25T21:56:32-05:00 | commit 2026-11-04T15:33:13-06:00 | Make LostMetadata disjoint from Metadata and check everywhere
+6b9b823 | author 2026-10-25T15:50:20-05:00 | commit 2026-11-03T18:02:34-06:00 | _rewrite_link: handle LostMetadata
+338c114 | author 2026-10-25T13:41:10-05:00 | commit 2026-11-03T18:02:34-06:00 | _rewrite_link: disentangle the logic a bit
+5d9e7ea | author 2026-10-26T16:16:27-05:00 | commit 2026-11-03T18:02:34-06:00 | _rewrite_save_item: always validate symlink length
+3b7533c | author 2026-10-25T13:25:09-05:00 | commit 2026-11-03T17:43:11-06:00 | rewrite: explicitly reject FakeLinks
+7d54dd0 | author 2026-10-23T15:10:03-05:00 | commit 2026-11-03T17:43:11-06:00 | ls: exit with EXIT_FAILURE for access failures, not 1
+58a1abd | author 2026-10-25T21:55:41-05:00 | commit 2026-11-03T17:43:11-06:00 | __repr__: refer to class by __qualname__
+ded3114 | author 2026-10-25T21:55:09-05:00 | commit 2026-11-03T17:43:11-06:00 | read_nondir_meta: don't refer to enclosing function's gitmode/kind
+e758650 | author 2026-09-27T15:38:26-05:00 | commit 2026-11-03T14:23:29-06:00 | get: rework transfer logging and ref updates
+1733fd1 | author 2026-10-11T15:20:40-05:00 | commit 2026-11-03T14:23:27-06:00 | get: fix handling of repeated ref updates
+9db640f | author 2026-10-21T15:31:30-05:00 | commit 2026-11-03T14:16:08-06:00 | Add server and client "info" and provide client info to server
+7b51560 | author 2026-10-17T18:47:19-05:00 | commit 2026-11-03T14:16:06-06:00 | vint: add a new tree type, roughly a JSON superset supporting bytes
+b4c68bf | author 2026-10-17T14:49:42-05:00 | commit 2026-10-30T17:26:24-05:00 | features: add --provides WHAT, indicating if something is provided
+f5c285c | author 2026-10-17T14:52:21-05:00 | commit 2026-10-30T17:26:19-05:00 | buptest: allow inline exo/exc command args
+da1ea86 | author 2026-09-25T18:01:37-05:00 | commit 2026-10-26T14:35:28-05:00 | get --append: repair missing commit tree or root tree .bupm
+7e8d095 | author 2026-10-22T16:44:28-05:00 | commit 2026-10-26T14:33:27-05:00 | get --pick: repair missing commit tree or root tree .bupm
+8d0c878 | author 2026-09-25T17:43:32-05:00 | commit 2026-10-21T14:28:48-05:00 | get: render many rewrite/repair paths as absolute; handle "/"
+e2b6e5e | author 2026-10-18T17:38:21+02:00 | commit 2026-10-21T14:14:28-05:00 | prune-older: don't drop "same day/month" across years when adjacent
+a4811b1 | author 2026-10-21T14:06:01-05:00 | commit 2026-10-21T14:14:22-05:00 | test_resolve: actually run remote tests remotely
+dfcbaf9 | author 2026-10-21T17:34:11+02:00 | commit 2026-10-21T14:05:49-05:00 | client: raise "survivable" exceptions outside _call()
+a9c3abf | author 2026-10-19T19:42:55-05:00 | commit 2026-10-20T20:15:38-05:00 | client: throw local exception before checking for remote one
+6240524 | author 2026-10-18T17:38:20+02:00 | commit 2026-10-20T20:15:38-05:00 | client: fix refs argument sending
+ff0f252 | author 2026-10-18T17:58:25+02:00 | commit 2026-10-20T20:15:38-05:00 | pylint: suppress newer invalid-name complaints
+92f50a1 | author 2026-10-18T23:54:13+02:00 | commit 2026-10-20T20:15:38-05:00 | repo: base: document rev_list()
+7366d04 | author 2026-10-19T20:38:59+02:00 | commit 2026-10-20T20:15:38-05:00 | git: remove leftover python 2 compat code
+f7d144f | author 2026-10-18T14:29:46+02:00 | commit 2026-10-20T19:44:36-05:00 | test-fuse: fix WSKIP typo
+deff4fb | author 2026-10-20T00:27:40+02:00 | commit 2026-10-20T19:32:44-05:00 | test_resolve: fix the list of tested items
+062f538 | author 2026-10-19T10:41:16+02:00 | commit 2026-10-20T19:32:44-05:00 | web: don't try to pretty-print a None size
+5138270 | author 2026-10-18T23:04:41+02:00 | commit 2026-10-20T19:32:44-05:00 | web: fix boolean query parameter encoding
+f9e4bc2 | author 2026-10-18T22:00:51+02:00 | commit 2026-10-20T19:32:44-05:00 | split: fix URL scheme comparison
+7f3c749 | author 2026-10-14T13:29:43-05:00 | commit 2026-10-20T19:32:44-05:00 | 0.33.5-from-0.33.4.md: fix incorrect get --unnamed xargs command
+b725cf8 | author 2026-10-07T16:47:26-05:00 | commit 2026-10-13T12:21:09-05:00 | vfs: reject /.tag tag objects clearly; use ref/name consistently
+24bf45a | author 2026-09-17T14:25:18-05:00 | commit 2026-10-13T12:21:09-05:00 | Improve gc and validation progress messages
+c6b7c7b | author 2026-10-01T18:16:51-05:00 | commit 2026-10-13T12:14:18-05:00 | tag: report misuse for invalid tags, not backtrace
+e55d805 | author 2026-10-04T19:53:03-05:00 | commit 2026-10-13T12:09:45-05:00 | find_vfs_item: set root path to "/" not ""
+653a1bc | author 2026-10-04T19:50:57-05:00 | commit 2026-10-13T12:09:40-05:00 | valid_save_name: return false for empty names
+b115c89 | author 2026-10-09T15:36:37-05:00 | commit 2026-10-13T12:09:33-05:00 | test_midx_refreshing: check midx exit status
+d91fd35 | author 2026-10-04T17:25:42-05:00 | commit 2026-10-07T17:02:59-05:00 | test_get: fix incorrect, expensive _test_replace indentation
+98b8a5a | author 2026-01-28T13:39:23-06:00 | commit 2026-09-04T13:42:04-05:00 | Update base_version for 0.34.1 development
+e410d6c | author 2026-09-04T13:23:50-05:00 | commit 2026-09-04T13:42:04-05:00 | HACKING: update trajectory, given 0.34 release
+bd001b5 | author 2026-09-04T13:22:30-05:00 | commit 2026-09-04T13:42:04-05:00 | 0.34-from-0.33.10.md: fix typo
+6604583 | author 2026-09-01T18:36:31-05:00 | commit 2026-09-01T18:36:31-05:00 | Update base_version for 0.34 release
+d9a697b | author 2026-08-22T16:34:18-05:00 | commit 2026-09-01T14:48:44-05:00 | Update docs for 0.34 release
+c21b982 | author 2026-08-22T12:38:42-05:00 | commit 2026-09-01T14:48:44-05:00 | GNUmakefile: add install-doc to install rendered docs to DOCDIR
+ea6df10 | author 2026-08-26T20:32:41-05:00 | commit 2026-09-01T13:58:09-05:00 | note.md: remove redundant entries; move --repair up
+39f838b | author 2026-08-22T13:20:14-05:00 | commit 2026-09-01T13:58:09-05:00 | note.md: update thanks for 0.34 release
+943c02b | author 2026-09-01T13:56:49-05:00 | commit 2026-09-01T13:58:09-05:00 | test-on: compute legacy id correctly; test bup on restore
+db303d8 | author 2026-08-29T15:14:48-05:00 | commit 2026-08-30T15:06:09-05:00 | Mention new sqlite3 dependency and test for it
+b3f5436 | author 2026-08-27T12:56:06-05:00 | commit 2026-08-27T17:13:37-05:00 | Create parents when moving a legacy index cache to new location
+d2b26a9 | author 2026-08-26T18:01:43-05:00 | commit 2026-08-27T17:13:37-05:00 | Revise WVSKIP messages
+04e4608 | author 2026-08-26T17:52:44-05:00 | commit 2026-08-27T17:13:30-05:00 | test-rewrite: cd "$(pwd -P)" to work when parent has symlinks
+0efccc1 | author 2026-08-26T17:49:55-05:00 | commit 2026-08-27T17:10:42-05:00 | fsck and test-fsck: work properly when par2 is missing
+c219cb5 | author 2026-08-22T14:42:10-05:00 | commit 2026-08-22T15:10:19-05:00 | Mark test-sparse files as pytest "xfail" on zfs for now
+6c58db7 | author 2026-08-22T14:41:58-05:00 | commit 2026-08-22T15:08:09-05:00 | test-meta: fix wvmktempdir comment typo
+f404546 | author 2026-08-22T14:41:13-05:00 | commit 2026-08-22T15:08:03-05:00 | conftest.py runtest: describe the outcome handling a bit more
+b8a893f | author 2026-08-22T14:38:41-05:00 | commit 2026-08-22T15:07:58-05:00 | GNUmakefile: remove vestigial test_tmp
+663efaf | author 2026-08-22T13:19:24-05:00 | commit 2026-08-22T15:07:44-05:00 | note.md: fix a few formatting issues, typos, etc.
+89ddbc6 | author 2026-07-21T17:00:13-05:00 | commit 2026-07-22T16:27:14-05:00 | bup-config(5) bup-init(1): augment split config documentation
+99734ae | author 2026-07-21T17:52:34-05:00 | commit 2026-07-21T17:54:24-05:00 | client: fix rejection message for remote repo paths with \r or \n
+f4b20a7 | author 2026-07-16T13:31:01-05:00 | commit 2026-07-21T17:28:13-05:00 | Rename BUP_TEST_REMOTE_REPO to BUP_TEST_LOCAL_SSH; add test-ssh
+c8f0ec6 | author 2026-07-16T13:17:40-05:00 | commit 2026-07-21T17:28:13-05:00 | test-ls*: rename BUP_TEST_REMOTE_REPO to BUP_TEST_LS_FAKE_SSH_REMOTE
+69db3fb | author 2026-07-21T17:18:32-05:00 | commit 2026-07-21T17:28:13-05:00 | client: don't mangle \r and \n in remote repo paths; reject them
+fc725d3 | author 2026-07-16T13:06:34-05:00 | commit 2026-07-21T12:36:36-05:00 | Init ~/.bup for "bup init -r host:"; improve tests and docs
+6c483fc | author 2026-07-16T13:46:35-05:00 | commit 2026-07-21T12:36:36-05:00 | Mention ~/.bup/index-cache default in XDG cache release note
+3f99bda | author 2026-07-16T13:41:53-05:00 | commit 2026-07-21T12:36:36-05:00 | validate-refs: don't crash when repository has no objects
+cbe4a57 | author 2026-07-11T16:11:06-05:00 | commit 2026-07-21T12:36:36-05:00 | test-validate-refs: use test ! -s to detect empty files, not du
+c01e9a2 | author 2026-07-21T12:30:41-05:00 | commit 2026-07-21T12:36:36-05:00 | Don't report a test/ext test with errors as SKIPPED
+a46a2f9 | author 2026-07-09T14:39:28-05:00 | commit 2026-07-09T16:00:01-05:00 | bup-ls: don't dereference symlinks with -l (e.g. saves/latest)
+1b4976f | author 2026-07-07T16:28:45-05:00 | commit 2026-07-07T16:30:39-05:00 | RemoteRepo._config_get_fallback: remove unnecessary return (pylint)
+c507fab | author 2026-07-07T12:59:17-05:00 | commit 2026-07-07T16:08:51-05:00 | Fix compatibility with servers that don't support config-get
+d158b8c | author 2026-07-07T12:25:21-05:00 | commit 2026-07-07T16:08:51-05:00 | validate-refs: fix expected split tree bupm entry count
+eef904c | author 2026-07-07T13:15:07-05:00 | commit 2026-07-07T15:44:13-05:00 | HACKING.md: describe test-related environment variables
+3230257 | author 2026-07-07T12:19:24-05:00 | commit 2026-07-07T15:41:54-05:00 | bup-get(1): note --rewrite/repair only works on saves for now
+a0d028d | author 2026-07-07T12:18:12-05:00 | commit 2026-07-07T15:41:51-05:00 | get: remove extra space from repair message
+2fc0ebb | author 2026-07-03T11:49:10-05:00 | commit 2026-07-03T12:35:44-05:00 | HashSplitter_read: fix logic error preventing incremental uncaching
+46f086b | author 2026-07-03T11:46:23-05:00 | commit 2026-07-03T12:35:44-05:00 | Remove vestigial REVIEW comments
+bbc619a | author 2026-06-28T16:29:36-05:00 | commit 2026-07-01T16:31:54-05:00 | bup: initialize python with -P when >= 3.11
+cf087f5 | author 2026-06-28T15:20:24-05:00 | commit 2026-07-01T16:31:54-05:00 | Raise minimum python from 3.7 to 3.8
+8a2fe78 | author 2026-06-23T18:20:16-05:00 | commit 2026-07-01T16:31:54-05:00 | bup-index(1): update linux attr big endian notes
+6d52277 | author 2026-06-24T12:26:22-05:00 | commit 2026-07-01T16:31:54-05:00 | bup_readline: ref Py_None before returning it
+02412b6 | author 2026-06-30T16:30:28-05:00 | commit 2026-07-01T16:31:54-05:00 | test-index: add a --status test
+b4d8502 | author 2026-06-30T16:10:27-05:00 | commit 2026-07-01T16:31:09-05:00 | init: add missing newline to GitError exit message
+0a4aa99 | author 2026-06-30T17:00:09-05:00 | commit 2026-07-01T16:28:24-05:00 | test_bloom: write bup.bloom to tmpdir, not ./
+a17148e | author 2026-07-01T14:25:08-05:00 | commit 2026-07-01T15:57:26-05:00 | GNUMakefile: rework compilation; use static pattern rules, etc.
+f1f1398 | author 2026-07-01T00:07:43-05:00 | commit 2026-07-01T15:38:46-05:00 | GNUmakefile: add missing clean paths
+3d6869e | author 2026-06-30T13:10:25-05:00 | commit 2026-06-30T13:10:25-05:00 | Fix BUP_ASSIGN_PYLONG_TO_INTEGRAL and add pyutil tests
+82263b8 | author 2026-06-30T11:58:21-05:00 | commit 2026-06-30T13:08:21-05:00 | test-pyutil: test bup_*_from_py
+7925de3 | author 2026-06-29T18:41:59-05:00 | commit 2026-06-30T13:08:18-05:00 | test-pyutil: test BUP_LONGISH_TO_PY
+83d7fc8 | author 2026-06-29T18:20:31-05:00 | commit 2026-06-30T13:07:05-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: test via new test/ext/test-pyutil
+dc7f1fd | author 2026-06-29T18:21:03-05:00 | commit 2026-06-30T12:06:53-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: properly handle non-overflow errors
+5242d5e | author 2026-06-24T11:49:23-05:00 | commit 2026-06-29T18:23:46-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: use __auto_type; restructure overflow
+7a9b1a0 | author 2026-06-24T11:38:18-05:00 | commit 2026-06-29T18:23:46-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: use x___ for temp variables
+e31344e | author 2026-06-24T11:51:11-05:00 | commit 2026-06-29T18:23:46-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: drop INTEGRAL_ASSIGNMENT_FITS
+746bd5c | author 2026-06-23T21:03:25-05:00 | commit 2026-06-29T18:23:46-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: set overflow for both cases
+f018bda | author 2026-06-23T21:03:25-05:00 | commit 2026-06-29T18:23:46-05:00 | BUP_ASSIGN_PYLONG_TO_INTEGRAL: check the sign of the *destination*
+2258327 | author 2026-06-29T16:32:15-05:00 | commit 2026-06-29T16:35:31-05:00 | prep-for-freebsd-build: update python from 3.11 to 3.12
+393957d | author 2026-06-24T17:05:01-05:00 | commit 2026-06-29T15:07:09-05:00 | Actually handle "dot encoded" URLs (previously omitted)
+76ac198 | author 2026-06-22T18:25:48-05:00 | commit 2026-06-22T18:37:22-05:00 | test_handling_of_incorrect_existing_linux_xattrs: restrict to user.*
+2042deb | author 2026-06-22T17:12:46-05:00 | commit 2026-06-22T17:27:28-05:00 | test_stopped: skip when not running in main_thread
+9aa3818 | author 2026-06-22T13:47:50-05:00 | commit 2026-06-22T15:15:49-05:00 | Test linux-xattr entries in metadata.detailed_bytes()
+0eb915d | author 2026-06-22T13:47:28-05:00 | commit 2026-06-22T14:13:26-05:00 | test_handling_of_incorrect_existing_linux_xattrs: don't require root
+1231b3c | author 2026-06-22T13:44:48-05:00 | commit 2026-06-22T14:10:11-05:00 | test-metadata: improve "skipped test" reporting
+ea40773 | author 2026-06-19T17:11:21-05:00 | commit 2026-06-19T18:27:18-05:00 | bup_set_linux_file_attr: don't mangle values
+c38d2c2 | author 2026-06-19T15:41:07-05:00 | commit 2026-06-19T15:41:07-05:00 | Don't drop any trailing data after multipliexing; redirect to stderr
+c473e52 | author 2026-06-19T12:44:42-05:00 | commit 2026-06-19T15:11:16-05:00 | DemuxConn: write any input data after multiplexing to stderr
+7ca7af9 | author 2026-06-19T12:33:17-05:00 | commit 2026-06-19T14:47:52-05:00 | mux: ensure we always end a session if we start one
+ccdc410 | author 2026-06-19T12:29:02-05:00 | commit 2026-06-19T14:14:04-05:00 | mux: don't stop until both input streams have been exhausted
+91f9735 | author 2026-06-17T13:08:30-05:00 | commit 2026-06-17T13:11:46-05:00 | Remove vestigial check_linux_file_attr_api and struct
+20a5752 | author 2026-06-14T12:10:38-05:00 | commit 2026-06-17T12:38:46-05:00 | Reallow linux attrs on big endian hosts where long > int
+c6eb190 | author 2026-06-16T18:39:57-05:00 | commit 2026-06-16T18:39:57-05:00 | Limit gh ci branches
+d22955c | author 2026-06-16T18:16:18-05:00 | commit 2026-06-16T18:27:37-05:00 | Update CI status badges
+a76fb5b | author 2026-05-23T13:44:25-05:00 | commit 2026-06-16T00:26:07-05:00 | Restore debian and freebsd tests via srht
+101e767 | author 2026-06-14T17:40:21-05:00 | commit 2026-06-16T00:26:07-05:00 | Test via ssh in CI
+12797c7 | author 2026-05-20T23:28:53-05:00 | commit 2026-06-16T00:26:07-05:00 | Migrate macos CI to gh from cirrus (which is gone)
+6a76df9 | author 2026-06-13T16:13:42-05:00 | commit 2026-06-16T00:26:07-05:00 | ls/xstat: print dev_t integers, not "major(),minor()"
+e5cb526 | author 2026-05-24T19:07:19-05:00 | commit 2026-06-16T00:26:07-05:00 | Be more careful with the stat types (dev_t, etc.)
+03adc1b | author 2026-05-26T12:38:06-05:00 | commit 2026-06-05T13:28:57-05:00 | Augment fsck/gc/rm/validate-object-links/validate-refs manpages
+8081c3d | author 2026-05-24T17:12:07-05:00 | commit 2026-06-05T13:25:54-05:00 | _helpers: establish INT_MAX/UINT_MAX/MINCORE_INCORE more carefully
+1af2b19 | author 2026-05-21T17:24:49-05:00 | commit 2026-06-05T13:25:44-05:00 | Fix hash(metadata) and add an explicit test; posix1e acls were lists
+a6373b1 | author 2026-05-21T15:48:55-05:00 | commit 2026-06-05T13:21:57-05:00 | metadata: sort detailed_bytes linux-xattr entries
+424f629 | author 2026-05-21T15:44:42-05:00 | commit 2026-06-05T13:21:57-05:00 | metadata: enc_sh the key and value in detailed_bytes xattrs (xstat)
+d0b1194 | author 2026-05-21T15:11:43-05:00 | commit 2026-06-05T13:21:57-05:00 | test_metadata: don't hard code testfs location; ensure removal
+77f02bb | author 2026-05-21T13:35:19-05:00 | commit 2026-06-05T13:21:57-05:00 | test-meta: update expected xattr.set and posix1e acl errors
+63201e2 | author 2026-05-21T12:46:57-05:00 | commit 2026-06-05T13:21:57-05:00 | test-save-restore: sort expected output with LC_ALL=C
+2467962 | author 2026-05-21T12:34:37-05:00 | commit 2026-06-05T13:21:57-05:00 | test-empty-metadata: accommodate test fs with default posix1e acl
+a23d8c5 | author 2026-05-21T12:24:03-05:00 | commit 2026-06-05T13:21:57-05:00 | test-xdev: create ext4 test filesystems with xattrs
+3d89f30 | author 2026-05-21T12:20:20-05:00 | commit 2026-06-05T13:21:51-05:00 | test-comparative-split-join: accommodate bloom perm differences
+044b8b5 | author 2026-05-21T17:33:13-05:00 | commit 2026-05-28T13:00:55-05:00 | ViaSsh: remove incorrect url asserts
+1ea2117 | author 2026-05-21T17:33:59-05:00 | commit 2026-05-28T13:00:55-05:00 | init: convert --remote to bytes before use
+5f9cf69 | author 2026-03-25T14:43:07-05:00 | commit 2026-05-13T19:46:42-05:00 | prune-older: document current expectations
+437ed1a | author 2026-03-23T14:49:37-05:00 | commit 2026-05-13T19:45:04-05:00 | prune-older: test invalid invocations; fix bugs revealed
+f516390 | author 2026-03-22T16:32:39-05:00 | commit 2026-05-13T17:06:01-05:00 | test_prune_older: test --pretend
+d103d2a | author 2026-03-26T17:26:08-05:00 | commit 2026-05-13T17:06:01-05:00 | test_prune_older: always handle saves in branch order
+964481b | author 2026-03-22T16:31:19-05:00 | commit 2026-05-13T17:06:01-05:00 | test_prune_older: handle removal of all saves (and so the branch)
+251c752 | author 2026-05-13T17:05:30-05:00 | commit 2026-05-13T17:06:01-05:00 | bup_strtoimax: use pos_inf and neg_inf instead of Py_INFINITY
+6df5c9d | author 2026-05-13T16:36:11-05:00 | commit 2026-05-13T16:43:15-05:00 | _helpers: provide +/- infinity via math.inf, not Py_INFINITY
+029fc1d | author 2026-03-27T13:31:26-05:00 | commit 2026-05-07T17:06:23-05:00 | Improve save/restore test coverage, particularly wrt invocations
+fd27b85 | author 2026-03-27T13:27:53-05:00 | commit 2026-05-07T17:06:23-05:00 | git_config_get: raise ConfigError for expected cases
+c0c4486 | author 2026-03-21T13:59:17-05:00 | commit 2026-05-07T17:06:23-05:00 | git_config_get: raise ConfigError for empty boolean values
+7f430ef | author 2026-03-21T13:13:57-05:00 | commit 2026-05-07T17:06:23-05:00 | vint: test more error cases; raise ValueError for invalid args
+7ad6e43 | author 2026-05-07T17:03:58-05:00 | commit 2026-05-07T17:03:58-05:00 | Don't change the working directory in drecurse
+641a532 | author 2026-03-15T16:03:52-05:00 | commit 2026-05-05T16:21:34-05:00 | drecurse: improve error messages
+e280f28 | author 2026-03-22T20:26:47-05:00 | commit 2026-05-05T16:21:34-05:00 | metadata.save_tree: remove now unnecessary chdir
+0844d0f | author 2026-03-15T15:50:53-05:00 | commit 2026-05-05T16:21:34-05:00 | drecurse: stop changing the working directory (don't chdir)
+559a216 | author 2026-03-15T15:48:25-05:00 | commit 2026-05-05T16:21:34-05:00 | drecurse: switch to file descriptor based path operations
+9359c77 | author 2026-03-15T15:31:54-05:00 | commit 2026-05-05T16:21:34-05:00 | drecurse: use open_noatime and drop finalized_fd
+943e41e | author 2026-03-15T15:22:13-05:00 | commit 2026-05-05T16:21:34-05:00 | drecurse: simplify the logic and only normpath() once
+7a9f8bb | author 2026-03-15T15:16:48-05:00 | commit 2026-05-05T16:21:34-05:00 | recursive_dirlist: remove redundant top-level path stat
+2a5d6fa | author 2026-03-15T14:00:10-05:00 | commit 2026-05-05T16:21:34-05:00 | Add openat_noatime wrapping openat(2) and matching open_noatime
+72a8ea1 | author 2026-05-05T12:49:19-05:00 | commit 2026-05-05T12:50:23-05:00 | bup.io.initial_umask: remove extraneous colon
+de397ec | author 2026-05-05T12:02:38-05:00 | commit 2026-05-05T12:02:38-05:00 | Respect umask when creating bloom filters
+26c85f0 | author 2026-03-15T17:00:24-05:00 | commit 2026-04-29T16:20:03-05:00 | save: use open_noatime, not os.open(..., O_NOATIME)
+7ddf7f8 | author 2026-03-15T13:58:26-05:00 | commit 2026-04-29T16:20:03-05:00 | open_noatime: add flags arg, only add O_LARGEFILE
+cf3023c | author 2026-03-15T13:59:11-05:00 | commit 2026-04-29T16:20:03-05:00 | restore: always return to parent after child restore attempt
+71a4b32 | author 2026-03-01T01:05:34-06:00 | commit 2026-04-29T16:19:57-05:00 | bloom: overhaul lifetime/context management; rm when incomplete
+9398aa2 | author 2026-03-10T12:58:28-05:00 | commit 2026-04-17T17:04:59-05:00 | bup-on: restrict local server actions based on command
+f139d97 | author 2026-03-12T14:44:26-05:00 | commit 2026-04-17T17:04:59-05:00 | bup-on: don't run a server for commands that don't need one
+59d90bd | author 2026-03-12T14:16:30-05:00 | commit 2026-04-17T17:04:27-05:00 | bup-on: restrict allowed commands
+796b75c | author 2026-03-09T16:56:28-05:00 | commit 2026-04-16T17:59:18-05:00 | Add bup-demux and invert bup-on subprocess arrangement
+910e7b3 | author 2026-03-12T16:26:27-05:00 | commit 2026-04-16T17:59:18-05:00 | Simplify CatPipe.get and repo.cat() API (don't yield)
+ae79a38 | author 2026-03-13T15:53:39-05:00 | commit 2026-04-16T17:59:18-05:00 | Client(): only require list-indexes and send-index when needed
+ac2340c | author 2026-03-12T13:47:42-05:00 | commit 2026-04-16T17:59:18-05:00 | Client(): only require set-dir and init-dir when needed
+80be0c2 | author 2026-03-21T15:04:07-05:00 | commit 2026-04-16T17:59:15-05:00 | fsck: report lingering pack-related files
+1e8e311 | author 2026-03-29T11:07:29-05:00 | commit 2026-04-16T17:48:37-05:00 | Capture test output via out-to err-to both-to instead of eval/tee
+e55706a | author 2026-04-05T14:39:57-05:00 | commit 2026-04-05T14:41:46-05:00 | test-web: skip non-utf8 when not supported
+4f0b883 | author 2026-03-27T17:24:18-05:00 | commit 2026-03-28T13:57:03-05:00 | get: test additional invalid invocations
+fff83d2 | author 2026-03-27T17:17:53-05:00 | commit 2026-03-28T13:56:59-05:00 | get: move check for missing targets to parse_args()
+e0bcc0e | author 2026-03-26T17:53:46-05:00 | commit 2026-03-28T13:56:51-05:00 | prune-older: add missing "keeping all KIND" newline
+2d9e360 | author 2026-03-22T16:02:20-05:00 | commit 2026-03-28T13:45:55-05:00 | prune-older: remove extra space in --pretend output
+de43e6b | author 2026-03-27T13:10:26-05:00 | commit 2026-03-27T17:49:56-05:00 | Treat all cli parse_num ValueErrors as misuses
+745b117 | author 2026-03-27T17:20:56-05:00 | commit 2026-03-27T17:48:56-05:00 | rm: test --unsafe arg
+12978bb | author 2026-03-23T15:05:12-05:00 | commit 2026-03-27T17:36:33-05:00 | test_split_trees: remove executable bit
+a510da3 | author 2026-03-21T13:54:55-05:00 | commit 2026-03-27T17:36:33-05:00 | test_render_url: add some missing cases
+06b5f32 | author 2026-03-21T13:23:36-05:00 | commit 2026-03-27T17:36:33-05:00 | parse_bytes_path_url: remove some unreachable "no authority" code
+74260ef | author 2026-03-20T21:34:53-05:00 | commit 2026-03-27T17:36:33-05:00 | test-cat-file: test more invalid invocations
+6edf25e | author 2026-03-20T17:32:26-05:00 | commit 2026-03-27T17:36:33-05:00 | test-tag: move tag tests here from test-misc and extend
+902ad09 | author 2026-03-26T17:41:14-05:00 | commit 2026-03-27T17:36:33-05:00 | Revert "gc: refuse to proceed when there are no refs"
+7ed7a57 | author 2026-03-04T19:26:04-06:00 | commit 2026-03-14T17:09:24-05:00 | dataclass_frozen_for_testing: add and use for WalkItem and GetResult
+f4ef0c2 | author 2026-03-04T14:44:54-06:00 | commit 2026-03-14T17:09:24-05:00 | get: improve --exclude*/--ignore* help
+31f5958 | author 2026-03-05T00:45:53-06:00 | commit 2026-03-14T16:09:42-05:00 | pylint: examine test/ext too
+cd193fc | author 2026-03-05T00:44:50-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint trailing-whitespace
+0848aed | author 2026-03-05T00:40:39-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint wrong-import-order
+2afdc7b | author 2026-03-05T00:36:51-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint unused-variable
+d666e12 | author 2026-03-05T00:13:39-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint unused-import
+5d294cc | author 2026-03-04T23:57:08-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint unused-argument
+04c6449 | author 2026-03-04T23:53:09-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint unspecified-encoding
+03e5c64 | author 2026-03-04T23:50:50-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint redefined-outer-name
+5491c56 | author 2026-03-04T23:41:54-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint no-value-for-parameter
+88eb5ca | author 2026-03-04T23:31:44-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint inconsistent-return-statements
+5c77047 | author 2026-03-04T23:22:29-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable pylint function-redefined
+cc1df7d | author 2026-03-04T21:14:19-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate and enable consider-using-with
+16606a2 | author 2026-03-04T21:09:18-06:00 | commit 2026-03-14T15:34:28-05:00 | test/ext: accommodate pylint arguments-differ
+fea6a89 | author 2026-03-04T13:58:34-06:00 | commit 2026-03-14T15:34:28-05:00 | pylintrc: list linters we've decided against for now
+fcc475c | author 2026-03-04T14:38:13-06:00 | commit 2026-03-14T15:34:28-05:00 | Enable c-extension-no-member trailing-newlines using-constant-test
+2f98bc5 | author 2026-03-04T14:32:09-06:00 | commit 2026-03-14T15:34:28-05:00 | Accommodate and enable wildcard-import
+a42e19c | author 2026-03-04T13:55:40-06:00 | commit 2026-03-14T15:34:28-05:00 | Accommodate and enable no-name-in-module
+3d8280e | author 2026-03-02T15:00:44-06:00 | commit 2026-03-14T15:34:28-05:00 | Accommodate and enable pylint no-member
+96bad03 | author 2026-03-02T14:42:51-06:00 | commit 2026-03-14T15:34:28-05:00 | Accommodate and enable pylint possibly-used-before-assignment
+355e5cc | author 2026-03-04T14:25:20-06:00 | commit 2026-03-14T15:34:28-05:00 | margin: fix incorrect indentation that breaks --predict
+7e6769f | author 2026-03-02T14:34:21-06:00 | commit 2026-03-14T15:34:28-05:00 | ls.summary_bytes: fix case where major/minor string was undefined
+6585e3c | author 2026-03-02T14:23:33-06:00 | commit 2026-03-14T15:34:28-05:00 | Raise ValueError when asked to encode negative vuint values
+d82f9d1 | author 2026-03-02T14:20:14-06:00 | commit 2026-03-14T15:34:28-05:00 | encode_vint/encode_vuint: move fallback code out of except
+c30156e | author 2026-03-14T15:33:26-05:00 | commit 2026-03-14T15:33:27-05:00 | vfs.IOError: don't pass self to super().__init__
+011247a | author 2026-03-02T14:15:56-06:00 | commit 2026-03-14T15:06:09-05:00 | Accommodate and enable pylint raise-missing-from
+6f0b5a2 | author 2026-03-02T13:52:08-06:00 | commit 2026-03-14T15:05:39-05:00 | Accommodate and enable pylint no-else-return
+0e392bc | author 2026-03-02T12:42:29-06:00 | commit 2026-03-14T14:57:12-05:00 | Accommodate and enable pylint used-before-assignment
+41fb891 | author 2026-03-02T12:15:00-06:00 | commit 2026-03-14T14:48:00-05:00 | Accommodate and enable pylint unsubscriptable-object
+d36a302 | author 2026-03-02T02:34:29-06:00 | commit 2026-03-14T14:48:00-05:00 | Accommodate and enable pylint stop-iteration-return
+f1a99d7 | author 2026-03-02T02:07:10-06:00 | commit 2026-03-14T14:48:00-05:00 | Accommodate and enable pylint duplicate-key
+8eb2032 | author 2026-03-02T00:40:40-06:00 | commit 2026-03-14T14:47:48-05:00 | Accommodate and enable pylint attribute-defined-outside-init
+dbb239b | author 2026-03-04T19:09:57-06:00 | commit 2026-03-14T14:42:47-05:00 | Drop workaround for negative cygwin uid/gid
+01ceaa9 | author 2026-03-01T17:48:55-06:00 | commit 2026-03-14T14:09:40-05:00 | Accommodate and enable pylint redefined-outer-name
+d4f9034 | author 2026-03-01T17:43:55-06:00 | commit 2026-03-14T14:09:40-05:00 | main: move all the top level code into functions to avoid shadowing
+9360f3a | author 2026-03-01T17:41:32-06:00 | commit 2026-03-14T14:09:40-05:00 | main: fix already_fixed subcmd check
+db42060 | author 2026-03-01T17:33:31-06:00 | commit 2026-03-14T14:09:40-05:00 | web: actually stop io_loop on sigterm
+f84cee6 | author 2026-03-01T17:29:30-06:00 | commit 2026-03-14T14:09:40-05:00 | git.cp: rename to catpipe to avoid shadowing
+6495da0 | author 2026-03-01T17:00:20-06:00 | commit 2026-03-14T14:09:40-05:00 | midx: avoid max_files shadowing, and adjust safety margin
+31b9bf3 | author 2026-03-01T12:56:47-06:00 | commit 2026-03-14T14:02:52-05:00 | Accommodate and enable pylint consider-using-with
+1553f90 | author 2026-02-28T16:28:37-06:00 | commit 2026-03-14T13:39:40-05:00 | Ensure some commands are always stopped via stopped(proc, timeout)
+352377d | author 2026-03-14T12:43:54-05:00 | commit 2026-03-14T13:14:29-05:00 | Move O_LARGEFILE O_NOATIME to compat as MAYBE_*; assume O_NOFOLLOW
+6b61af2 | author 2026-03-14T13:13:17-05:00 | commit 2026-03-14T13:13:17-05:00 | get: add --source-url
+5d5a2d5 | author 2026-02-04T19:35:17-06:00 | commit 2026-03-14T13:09:13-05:00 | get: support "pulls" via --source-url URL
+6714b1f | author 2026-02-22T00:02:08-06:00 | commit 2026-03-13T19:09:11-05:00 | get: shift source repo handling to repo_for_url
+0178c42 | author 2026-02-21T21:06:40-06:00 | commit 2026-03-13T19:02:02-05:00 | Client: extract configuration validation
+14b305e | author 2026-03-13T18:55:26-05:00 | commit 2026-03-13T18:55:26-05:00 | Improve --remote parsing and docs, and more fully support URLs
+6c13eba | author 2026-02-21T14:22:34-06:00 | commit 2026-03-13T18:54:20-05:00 | Overhaul remote parsing and add more comprehensive URL support
+6c081b5 | author 2026-02-19T00:38:16-06:00 | commit 2026-03-13T18:53:20-05:00 | Restrict and further document the -r/--remote syntax
+7070788 | author 2026-02-19T13:01:24-06:00 | commit 2026-03-13T16:41:13-05:00 | _legacy_cache_id: remove bup-rev:// support (handle earlier)
+e5cfc80 | author 2026-02-19T00:54:21-06:00 | commit 2026-03-13T16:30:40-05:00 | _legacy_cache_id: make it independent of parse_remote
+228d711 | author 2026-03-08T15:43:41-05:00 | commit 2026-03-13T16:30:40-05:00 | test_large_bloom: write filter to tmpdir
+4feb093 | author 2026-03-13T15:59:57-05:00 | commit 2026-03-13T16:30:40-05:00 | pytest: omit prefix and suffix from test/ext wvskip messages
+d81683a | author 2026-02-27T23:35:19-06:00 | commit 2026-03-08T14:14:09-05:00 | Unify some of the test subprocess invocation functions
+2e1ac16 | author 2026-02-28T17:24:57-06:00 | commit 2026-03-08T14:14:07-05:00 | test_helpers: add finalized() tests
+0373639 | author 2026-02-27T17:34:10-06:00 | commit 2026-03-08T13:33:06-05:00 | readpipe: replace with subprocess.check_output
+e342f2d | author 2026-01-28T13:22:48-06:00 | commit 2026-03-06T20:07:50-06:00 | Update docs for 0.33.10 release
+153a93d | author 2025-08-30T13:08:14-05:00 | commit 2026-03-06T20:07:50-06:00 | Update docs for 0.33.9 release
+78fc7d7 | author 2025-08-18T15:26:58-05:00 | commit 2026-03-06T20:07:50-06:00 | Update docs for 0.33.8 release
+4d9027e | author 2026-03-06T17:44:20-06:00 | commit 2026-03-06T18:53:12-06:00 | save: probe for O_NOATIME
+43517ef | author 2026-03-06T18:14:19-06:00 | commit 2026-03-06T18:51:20-06:00 | Move pylint from "make check" to a new "make dev-check"
+f8bbd47 | author 2026-03-06T16:34:00-06:00 | commit 2026-03-06T16:45:34-06:00 | Accommodate and enable pylint unused-variable
+4ced362 | author 2026-03-03T16:48:57-06:00 | commit 2026-03-06T16:45:34-06:00 | Accommodate and enable pylint unused-variable
+1dc6163 | author 2026-03-03T16:51:57-06:00 | commit 2026-03-06T16:45:28-06:00 | vfs.root_items: don't retrieve commit twice
+37c83dd | author 2026-03-03T16:48:18-06:00 | commit 2026-03-06T16:43:31-06:00 | test_midx_close: drop vestigial force_midx
+7b95405 | author 2026-03-03T16:41:23-06:00 | commit 2026-03-06T16:43:31-06:00 | drecurse: fix --profile (tried to run unavailable function)
+981be5b | author 2026-03-03T16:36:43-06:00 | commit 2026-03-06T16:43:31-06:00 | daemon: really ignore ignored subprocess
+a1e722d | author 2026-02-26T13:43:57-06:00 | commit 2026-03-06T16:43:31-06:00 | Accommodate and enable pylint invalid-name
+75c1d0e | author 2026-02-25T01:33:41-06:00 | commit 2026-03-06T16:43:31-06:00 | Accommodate and enable pylint wrong-import-order
+f8c1164 | author 2026-02-24T21:13:17-06:00 | commit 2026-03-06T16:43:31-06:00 | Accommodate and enable pylint ungrouped-imports
+f574448 | author 2026-02-24T21:01:37-06:00 | commit 2026-03-06T16:43:31-06:00 | Accommodate and enable pylint import-outside-toplevel
+c54822e | author 2026-02-24T19:44:52-06:00 | commit 2026-03-06T16:43:31-06:00 | Accommodate and enable pylint consider-using-from-import
+5f49cba | author 2026-02-25T02:35:41-06:00 | commit 2026-03-06T16:43:31-06:00 | Accommodate and enable pylint function-redefined
+66effe2 | author 2026-02-25T19:38:47-06:00 | commit 2026-03-06T16:39:26-06:00 | Accommodate and enable pylint unused-argument
+d6e2e44 | author 2026-02-25T14:24:01-06:00 | commit 2026-03-06T16:32:46-06:00 | Accommodate and enable pylint no-value-for-parameter
+b01ab8d | author 2026-02-25T13:58:16-06:00 | commit 2026-03-06T16:32:46-06:00 | Accommodate and enable pylint abstract-method
+171093e | author 2026-02-25T13:46:44-06:00 | commit 2026-03-06T16:32:46-06:00 | Accommodate and enable pylint bad-indentation
+5c2e2a0 | author 2026-02-25T02:25:09-06:00 | commit 2026-03-06T16:32:46-06:00 | Accommodate and enable pylint arguments-renamed
+1b2bb1b | author 2026-02-25T02:19:08-06:00 | commit 2026-03-06T16:32:46-06:00 | Accommodate and enable pylint arguments-differ
+ed917dc | author 2026-03-06T16:31:49-06:00 | commit 2026-03-06T16:31:49-06:00 | Accommodate and enable pylint bare-except
+d959cbd | author 2026-02-25T13:01:13-06:00 | commit 2026-03-06T16:22:04-06:00 | Accommodate and enable pylint bare-except
+0dc029e | author 2026-03-06T16:05:29-06:00 | commit 2026-03-06T16:10:03-06:00 | recursive_dirlist: always return to startdir; don't suppress errors
+58d9e56 | author 2026-03-06T16:01:02-06:00 | commit 2026-03-06T16:04:05-06:00 | Replace hashsplit.open_noatime with os.open
+3515575 | author 2026-03-06T15:57:21-06:00 | commit 2026-03-06T15:57:22-06:00 | ViaSsh.__init__: don't suppress a Conn failure
+0d97128 | author 2026-03-06T14:05:40-06:00 | commit 2026-03-06T14:09:45-06:00 | version: detect missing checkout info via ImportError
+395e8f3 | author 2026-03-06T14:05:05-06:00 | commit 2026-03-06T14:06:19-06:00 | test-rewrite: don't use date for test output (length varies)
+e1e8dc1 | author 2026-03-05T16:34:08-06:00 | commit 2026-03-05T16:52:49-06:00 | cirrus: migrate to debian bookworm/trixie
+8cd8d96 | author 2026-02-05T13:53:56-06:00 | commit 2026-03-05T16:17:59-06:00 | remote.cat: check hash of retrieved data for hash-like refs
+d0d1177 | author 2026-02-24T20:49:46-06:00 | commit 2026-03-05T16:17:59-06:00 | fsck: be more careful when detecting par2
+255d894 | author 2026-03-02T20:37:03-06:00 | commit 2026-03-05T16:17:59-06:00 | gc: refuse to proceed when there are no refs
+1793a42 | author 2026-02-24T01:10:44-06:00 | commit 2026-03-05T16:06:30-06:00 | Rename parse_date_or_fatal to parse_date_arg; raise ValueError
+782c510 | author 2026-03-03T16:50:02-06:00 | commit 2026-03-05T16:05:19-06:00 | establish_default_repo: ensure *all* failure cases use maybe_exit
+5f0f01c | author 2026-02-26T13:13:19-06:00 | commit 2026-03-05T16:05:19-06:00 | RemotePackStore.write: return (len, crc), not (oid, crc)
+9579f59 | author 2026-02-24T21:13:47-06:00 | commit 2026-03-05T14:40:31-06:00 | Accommodate and enable pylint unbalanced-tuple-unpacking
+e0c1cd0 | author 2026-02-24T19:46:21-06:00 | commit 2026-03-05T14:40:31-06:00 | Accommodate and enable pylint trailing-comma-tuple
+71390aa | author 2026-02-24T19:31:09-06:00 | commit 2026-03-05T14:40:31-06:00 | Accommodate and enable pylint wrong-import-position
+662c3ac | author 2026-02-24T19:14:48-06:00 | commit 2026-03-05T14:40:25-06:00 | Accommodate and enable pylint broad-exception-caught
+9eee86f | author 2026-02-24T18:48:18-06:00 | commit 2026-03-05T14:15:31-06:00 | Accommodate and enable pylint consider-using-sys-exit
+2db4b01 | author 2026-02-24T18:45:46-06:00 | commit 2026-03-05T14:11:32-06:00 | Accommodate and enable pylint singleton-comparison
+431f649 | author 2026-02-24T18:39:59-06:00 | commit 2026-03-05T14:08:26-06:00 | Accommodate and enable pylint use-maxsplit-arg
+c4bc7db | author 2026-02-24T18:33:37-06:00 | commit 2026-03-05T14:02:00-06:00 | Accommodate and enable pylint f-string-without-interpolation
+5a0dd40 | author 2026-02-24T18:23:33-06:00 | commit 2026-03-05T14:02:00-06:00 | Accommodate and enable pylint unspecified-encoding
+d1464fb | author 2026-02-24T12:59:20-06:00 | commit 2026-03-05T14:02:00-06:00 | Accommodate and enable pylint expression-not-assigned
+8ef49dc | author 2026-02-24T12:58:27-06:00 | commit 2026-03-05T14:02:00-06:00 | Accommodate and enable pylint chained-comparison
+9949eb6 | author 2026-02-24T12:53:02-06:00 | commit 2026-03-05T14:02:00-06:00 | Accommodate and enable pylint assert-on-string-literal
+ef33e98 | author 2026-02-24T12:50:40-06:00 | commit 2026-03-05T14:02:00-06:00 | Accommodate and enable pylint subprocess-popen-preexec-fn
+8928120 | author 2026-02-24T01:26:40-06:00 | commit 2026-03-05T14:01:59-06:00 | Accommodate and enable pylint reimported
+e5374a0 | author 2026-02-24T01:21:47-06:00 | commit 2026-03-05T13:48:17-06:00 | Accommodate and enable pylint use-yield-from
+ca2447c | author 2026-02-24T01:17:24-06:00 | commit 2026-03-05T13:48:17-06:00 | Accommodate and enable pylint consider-iterating-dictionary

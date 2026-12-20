@@ -1,0 +1,161 @@
+ba2e32b | author 2026-10-26T21:15:26-05:00 | commit 2026-10-26T21:15:26-05:00 | make te_free_parameters static, test that unknown te_variable types error, tidy
+c9049eb | author 2026-10-26T16:56:41-05:00 | commit 2026-10-26T16:56:41-05:00 | parser: collapse precedence levels into one table-driven binary(), add new_fun helper
+fb8300d | author 2026-10-26T15:18:43-05:00 | commit 2026-10-26T15:18:43-05:00 | parse_number: divide by exact power of ten so short decimals match strtod
+7ab30db | author 2026-10-08T15:14:35-05:00 | commit 2026-10-08T15:14:35-05:00 | ncr: fix false overflow, use 64-bit accumulator on all platforms
+c3b2f32 | author 2026-09-20T20:07:05-05:00 | commit 2026-09-20T20:07:05-05:00 | smoke: guard against NULL from malloc() and te_compile()
+0c1260b | author 2026-08-31T00:34:42-05:00 | commit 2026-08-31T00:34:42-05:00 | update copyright headers
+ef201db | author 2026-08-05T22:37:27-05:00 | commit 2026-08-05T22:37:27-05:00 | Add Zenodo DOI badge and DOI to citation file
+6d2233c | author 2026-08-05T22:36:09-05:00 | commit 2026-08-05T22:36:09-05:00 | Add CITATION.cff
+b217f43 | author 2026-08-05T21:26:52-05:00 | commit 2026-08-05T21:26:52-05:00 | Standardize CI badge alt text and pin badge to master
+3af1649 | author 2026-08-05T07:26:33-05:00 | commit 2026-08-05T07:26:33-05:00 | Add CI badge to README
+bb5af7e | author 2026-08-05T07:24:41-05:00 | commit 2026-08-05T07:24:41-05:00 | Update actions/checkout to v5
+ff26b7a | author 2026-08-05T07:21:27-05:00 | commit 2026-08-05T07:24:04-05:00 | Add GitHub Actions CI workflow
+9d5696c | author 2026-08-04T23:44:57-05:00 | commit 2026-08-04T23:44:57-05:00 | Make number parsing locale-independent, fixes #142
+a851f2b | author 2026-08-04T23:21:45-05:00 | commit 2026-08-04T23:21:45-05:00 | Limit parser recursion depth, fixes #136
+1e2ba48 | author 2026-08-04T23:14:09-05:00 | commit 2026-08-04T23:14:09-05:00 | Fix unary operator handling with TE_POW_FROM_RIGHT, fixes #52
+40fad97 | author 2026-08-04T22:59:06-05:00 | commit 2026-08-04T22:59:06-05:00 | Support ARMCC compiler, fixes #119
+455505d | author 2026-08-04T22:36:58-05:00 | commit 2026-08-04T22:36:58-05:00 | Match C operator precedence for logic operators, fix error positions
+447c6a3 | author 2026-08-04T22:19:31-05:00 | commit 2026-08-04T22:19:31-05:00 | Remove Travis CI config and badge
+bfac3e0 | author 2026-08-04T22:18:49-05:00 | commit 2026-08-04T22:18:49-05:00 | Document comparison and logical operators
+b5dbf78 | author 2026-08-04T22:15:21-05:00 | commit 2026-08-04T22:15:21-05:00 | Handle allocation failure in logic operator parsing
+80d1981 | author 2026-08-04T22:14:45-05:00 | commit 2026-08-04T22:14:45-05:00 | Merge logic branch: add comparison and logical operators
+122f20d | author 2026-08-04T20:55:32-05:00 | commit 2026-08-04T20:55:32-05:00 | Cast to unsigned char before ctype calls, fixes #105
+83639fa | author 2026-08-04T20:55:04-05:00 | commit 2026-08-04T20:55:04-05:00 | Make next_token static, fixes #141
+3e98b8b | author 2026-08-04T20:52:04-05:00 | commit 2026-08-04T20:52:04-05:00 | Expand contributing guidelines
+c987982 | author 2026-08-04T20:45:52-05:00 | commit 2026-08-04T20:45:52-05:00 | Add gitignore and clean repl-readline
+9108148 | author 2026-08-04T20:44:05-05:00 | commit 2026-08-04T20:44:05-05:00 | Handle NaN arguments in fac and ncr, fixes #133
+fe74597 | author 2026-08-04T20:37:26-05:00 | commit 2026-08-04T20:37:26-05:00 | Use a flexible array member for te_expr parameters, fixes #145 and #87
+9ef9061 | author 2026-08-04T20:25:48-05:00 | commit 2026-08-04T20:25:48-05:00 | Remove executable bit from tinyexpr.c, fixes #139
+4a7456e | author 2025-12-12T07:47:05-06:00 | commit 2025-12-12T07:47:05-06:00 | Merge pull request #132 from iker-sr/fix-null-ptr-deref
+f55e186 | author 2025-12-06T15:17:40+01:00 | commit 2025-12-06T15:17:40+01:00 | Fix: possible null pointer dereference due to unchecked malloc
+9907207 | author 2024-04-05T14:38:34-05:00 | commit 2024-04-05T14:38:34-05:00 | removed unneeded null check
+5c3dd60 | author 2024-03-13T19:53:57-05:00 | commit 2024-03-13T19:53:57-05:00 | Merge pull request #109 from Blake-Madden/master
+59522c4 | author 2024-03-13T20:29:35-04:00 | commit 2024-03-13T20:29:35-04:00 | Document hexadecimal support
+74804b8 | author 2022-11-20T12:20:50-06:00 | commit 2022-11-20T12:20:50-06:00 | Merge pull request #96 from Blake-Madden/master
+a7bd145 | author 2022-11-20T11:23:37-05:00 | commit 2022-11-20T11:23:37-05:00 | Fix typos in readme
+373d2d3 | author 2022-09-27T08:40:36-05:00 | commit 2022-09-27T08:40:36-05:00 | Merge pull request #68 from mortie/feature/handle-malloc-error
+4e8cc00 | author 2021-08-16T12:01:07-05:00 | commit 2021-08-16T12:01:07-05:00 | update travis-ci
+1919652 | author 2021-08-16T11:59:41-05:00 | commit 2021-08-16T11:59:41-05:00 | Merge pull request #83 from bavay/master
+96b85c1 | author 2021-08-16T17:55:49+02:00 | commit 2021-08-16T17:55:49+02:00 | Fixed for the old issue #34
+33626ea | author 2021-06-17T12:54:02-05:00 | commit 2021-06-17T12:54:02-05:00 | Merge pull request #79 from bavay/master
+85733a1 | author 2021-06-17T15:57:22+02:00 | commit 2021-06-17T15:57:22+02:00 | Added an SPDX license identifier
+a4bd886 | author 2021-06-17T15:56:40+02:00 | commit 2021-06-17T15:56:40+02:00 | Added SPDX license identifier
+6b9b727 | author 2021-05-23T18:31:24-05:00 | commit 2021-05-23T18:31:24-05:00 | fix for possible out-of-bounds memory access in repl
+61af1dd | author 2021-03-03T16:20:38-06:00 | commit 2021-03-03T16:20:38-06:00 | fully allow upper-case letters in variable names
+8d7ebbb | author 2021-03-03T16:15:16-06:00 | commit 2021-03-03T16:15:16-06:00 | Merge pull request #74 from giacomo-b/ctype
+1ca3587 | author 2021-03-03T20:08:39+01:00 | commit 2021-03-03T20:08:39+01:00 | Accepted upper case letters
+779052b | author 2020-10-19T13:05:30-05:00 | commit 2020-10-19T13:05:30-05:00 | Merge pull request #70 from codeplea/c99
+d3657f9 | author 2020-10-19T13:04:42-05:00 | commit 2020-10-19T13:04:42-05:00 | update readme to c99
+c8d5b43 | author 2020-10-14T09:55:09+02:00 | commit 2020-10-14T10:20:10+02:00 | CHECK_NULL macro
+b11af53 | author 2020-10-13T12:26:08+02:00 | commit 2020-10-13T22:41:14+02:00 | handle malloc failures
+f24185f | author 2020-10-13T13:04:02-05:00 | commit 2020-10-13T13:04:02-05:00 | Merge pull request #67 from mortie/feature/repl
+7e5358c | author 2020-10-13T19:33:31+02:00 | commit 2020-10-13T19:38:29+02:00 | add repl-readline target
+74e451e | author 2020-10-13T08:12:32+02:00 | commit 2020-10-13T08:13:27+02:00 | repl: use fgets by default
+a4f4152 | author 2020-10-12T23:35:59+02:00 | commit 2020-10-13T00:02:18+02:00 | repl: fgets-based readline alternative
+cf49088 | author 2020-10-12T23:13:20+02:00 | commit 2020-10-12T23:43:54+02:00 | add simple REPL
+ff59221 | author 2020-10-10T18:55:53-05:00 | commit 2020-10-10T18:55:53-05:00 | Merge pull request #66 from timgates42/bugfix_typo_third
+f298485 | author 2020-10-11T10:12:43+11:00 | commit 2020-10-11T10:12:43+11:00 | docs: fix simple typo, thrid -> third
+2ef22d2 | author 2020-10-02T17:42:09-05:00 | commit 2020-10-02T17:42:09-05:00 | remove ansi flag for compiler
+d0e5947 | author 2020-10-02T17:30:19-05:00 | commit 2020-10-02T17:30:19-05:00 | Merge pull request #65 from codeplea/temp
+69396f7 | author 2020-10-02T17:28:35-05:00 | commit 2020-10-02T17:28:35-05:00 | renamed test to smoke
+a8f9bd9 | author 2020-10-02T17:27:26-05:00 | commit 2020-10-02T17:27:26-05:00 | extra test cases and general cleanup
+4178a99 | author 2020-10-02T17:20:20-05:00 | commit 2020-10-02T17:20:20-05:00 | Merge pull request #64 from codeplea/hcomment
+cc5fb46 | author 2020-10-02T17:19:55-05:00 | commit 2020-10-02T17:19:55-05:00 | fix header guard comment
+0028d03 | author 2020-10-02T17:17:17-05:00 | commit 2020-10-02T17:17:17-05:00 | Merge pull request #51 from bavay/master
+c943941 | author 2019-04-26T18:14:02+02:00 | commit 2019-04-26T18:14:02+02:00 | CLang: macro name is a reserved identifier
+ffb0d41 | author 2018-05-10T21:40:53-05:00 | commit 2018-05-10T21:40:53-05:00 | year bump
+f4306fc | author 2018-05-10T21:37:39-05:00 | commit 2018-05-10T21:37:39-05:00 | Merge pull request #35 from nicolasdanet/master
+0562ea3 | author 2018-04-08T11:35:54+02:00 | commit 2018-05-09T07:44:42+02:00 | Avoid fall through warnings
+c9517c8 | author 2018-05-08T23:13:28-05:00 | commit 2018-05-08T23:13:28-05:00 | Merge pull request #36 from EvilPudding/master
+6617027 | author 2018-05-09T00:35:28+01:00 | commit 2018-05-09T00:35:28+01:00 | Fixed warning when compiling with strict prototypes
+9476568 | author 2017-04-27T15:43:53-05:00 | commit 2017-04-27T15:43:53-05:00 | Added contributing guidelines
+e6a7888 | author 2017-04-17T00:30:55-05:00 | commit 2017-04-17T00:30:55-05:00 | Merge pull request #25 from LelixSuper/fix-makefile
+310d61f | author 2017-04-14T15:53:15+02:00 | commit 2017-04-14T15:53:15+02:00 | Add .PHONY target in Makefile
+ff5e23f | author 2017-04-14T15:52:52+02:00 | commit 2017-04-14T15:52:52+02:00 | Fix delete command in Makefile
+bc132d5 | author 2017-04-03T13:07:48-05:00 | commit 2017-04-03T13:07:48-05:00 | Merge branch 'master' of https://github.com/codeplea/tinyexpr
+ce9d1e5 | author 2017-04-03T13:07:32-05:00 | commit 2017-04-03T13:07:32-05:00 | fixed compiler warning
+b585591 | author 2017-04-03T13:02:03-05:00 | commit 2017-04-03T13:02:03-05:00 | Merge pull request #24 from codeplea/comb
+9f69189 | author 2017-04-03T12:59:02-05:00 | commit 2017-04-03T12:59:02-05:00 | fixed typos
+c5f573e | author 2017-04-03T12:58:15-05:00 | commit 2017-04-03T12:58:15-05:00 | added documentation for new functions
+1f54148 | author 2017-04-03T12:51:41-05:00 | commit 2017-04-03T12:51:41-05:00 | Fixed headings for github.
+1a81982 | author 2017-03-27T12:49:36-05:00 | commit 2017-03-27T12:49:36-05:00 | Merge pull request #19 from chendotjs/comb
+f11d02f | author 2017-03-26T22:30:08+08:00 | commit 2017-03-26T22:30:08+08:00 | add ncr and npr
+8cc2313 | author 2017-03-16T20:50:10+08:00 | commit 2017-03-16T20:50:10+08:00 | fix overflow check bug
+625ba1f | author 2017-03-15T13:21:16-05:00 | commit 2017-03-15T13:21:16-05:00 | Merge pull request #18 from chendotjs/master
+94fe423 | author 2017-03-15T18:25:37+08:00 | commit 2017-03-15T18:25:37+08:00 | add fac and infs/combinatoric test
+5dc1f2b | author 2017-02-08T09:08:18-06:00 | commit 2017-02-08T09:08:18-06:00 | Merge pull request #16 from nicolasdanet/master
+24b8c41 | author 2017-02-07T10:43:32+01:00 | commit 2017-02-07T10:43:32+01:00 | Avoid missing initializer warnings
+ebac571 | author 2016-12-21T12:21:18-06:00 | commit 2016-12-21T12:21:18-06:00 | license
+f195d96 | author 2016-12-21T12:20:02-06:00 | commit 2016-12-21T12:20:02-06:00 | Merge branch 'master' of https://github.com/codeplea/tinyexpr
+9f2a8ff | author 2016-12-21T12:19:56-06:00 | commit 2016-12-21T12:19:56-06:00 | moved license file
+a02d282 | author 2016-12-07T12:21:29-06:00 | commit 2016-12-07T12:21:29-06:00 | added logo alt text
+38851e2 | author 2016-12-07T12:18:44-06:00 | commit 2016-12-07T12:18:44-06:00 | added logo to readme
+c38cdbf | author 2016-12-07T11:34:50-06:00 | commit 2016-12-07T11:34:50-06:00 | Added building instructions
+b9d2e4c | author 2016-11-28T18:24:37-06:00 | commit 2016-11-28T18:24:37-06:00 | Updated README with variable naming rules.
+5bb5560 | author 2016-11-28T18:20:10-06:00 | commit 2016-11-28T18:20:10-06:00 | Added support for underscore in variable names.
+f0b59d6 | author 2016-08-23T18:35:50-05:00 | commit 2016-08-23T18:35:50-05:00 | Added a couple extra tests.
+a724fbd | author 2016-08-23T16:01:41-05:00 | commit 2016-08-23T16:01:41-05:00 | Added additional tests.
+f74df51 | author 2016-08-23T15:36:03-05:00 | commit 2016-08-23T15:36:03-05:00 | Merge pull request #11 from codeplea/POW_FROM_RIGHT
+2d58ae9 | author 2016-08-23T15:05:59-05:00 | commit 2016-08-23T15:05:59-05:00 | Changed the way POW_FROM_RIGHT works with negative constants.
+b4310cc | author 2016-08-22T22:29:33-05:00 | commit 2016-08-22T22:29:33-05:00 | Added section about compile-time options.
+f70b786 | author 2016-08-22T21:23:16-05:00 | commit 2016-08-22T21:23:16-05:00 | Added TE_NAT_LOG option.
+af6c47e | author 2016-08-22T21:20:28-05:00 | commit 2016-08-22T21:20:28-05:00 | Added option TE_POW_FROM_RIGHT
+52a46ba | author 2016-08-22T19:20:25-05:00 | commit 2016-08-22T19:20:25-05:00 | Merge pull request #9 from EvilPudding/master
+ec7dc3a | author 2016-08-22T19:09:21-05:00 | commit 2016-08-22T19:09:21-05:00 | Allow whitespace at end of expression.
+4c1015a | author 2016-08-22T19:06:40-05:00 | commit 2016-08-22T19:06:40-05:00 | Make the te_expr struct valid C++ code.
+d49e4e9 | author 2016-06-02T23:56:13+00:00 | commit 2016-06-02T23:56:13+00:00 | Minor optimization
+860b8ff | author 2016-06-02T12:09:58-05:00 | commit 2016-06-02T12:09:58-05:00 | Bug fix on some bad expressions.
+5e3b8f2 | author 2016-05-25T12:17:39-05:00 | commit 2016-05-25T12:17:39-05:00 | Uses NAN macro if defined.
+bcd6c85 | author 2016-05-18T12:10:52-05:00 | commit 2016-05-18T12:10:52-05:00 | Added travis.yml
+4791163 | author 2016-05-05T17:12:02-05:00 | commit 2016-05-05T17:12:02-05:00 | Added additional example and info.
+cf03962 | author 2016-02-26T18:09:44-06:00 | commit 2016-02-26T18:09:44-06:00 | Moved pi and e into functions to allow compile time optimization.
+8e7c788 | author 2016-02-26T17:35:39-06:00 | commit 2016-02-26T17:35:39-06:00 | Got optimize working. Added TE_FLAG_PURE.
+7550e4e | author 2016-02-25T14:02:44-06:00 | commit 2016-02-25T14:02:44-06:00 | Refactored closure context storage.
+a44620f | author 2016-02-25T13:34:58-06:00 | commit 2016-02-25T13:34:58-06:00 | Context for closures is now stored separately for each closure.
+a23801c | author 2016-02-24T22:58:19-06:00 | commit 2016-02-24T22:58:19-06:00 | More closure tests.
+0413438 | author 2016-02-24T22:56:57-06:00 | commit 2016-02-24T22:56:57-06:00 | Closure bug fix.
+b24086b | author 2016-02-24T22:26:54-06:00 | commit 2016-02-24T22:26:54-06:00 | Added closures. Refactoring.
+4f35ab3 | author 2016-02-24T19:28:25-06:00 | commit 2016-02-24T19:28:25-06:00 | Added basic tests for up to 7-ary functions.
+75daaf8 | author 2016-02-24T19:02:19-06:00 | commit 2016-02-24T19:02:19-06:00 | Refactoring.
+db29d5a | author 2016-02-24T18:45:35-06:00 | commit 2016-02-24T18:45:35-06:00 | Removed unused mask.
+fc3cee3 | author 2016-02-24T18:45:00-06:00 | commit 2016-02-24T18:45:00-06:00 | Refactoring.
+ade15f8 | author 2016-02-24T17:33:49-06:00 | commit 2016-02-24T17:33:49-06:00 | Removed whitespace in makefile.
+4e03677 | author 2016-02-24T14:46:16-06:00 | commit 2016-02-24T14:46:16-06:00 | Bug fix.
+09ef420 | author 2016-02-24T14:37:51-06:00 | commit 2016-02-24T14:37:51-06:00 | Merge pull request #3 from EvilPudding/master
+8a8fe5b | author 2016-02-24T20:19:05+00:00 | commit 2016-02-24T20:19:05+00:00 | Merge branch 'dynfunc' of https://github.com/codeplea/tinyexpr
+bda6fa9 | author 2016-02-24T20:15:47+00:00 | commit 2016-02-24T20:15:47+00:00 | Fixed memory leaks and uninitialized values.
+31782a8 | author 2016-02-24T13:52:42-06:00 | commit 2016-02-24T13:52:42-06:00 | Bug fix in list grammar.
+0417ed6 | author 2016-02-24T17:46:54+00:00 | commit 2016-02-24T17:46:54+00:00 | Added arity greater than 2, and test cases.
+3f1d5d2 | author 2016-02-23T17:36:15-06:00 | commit 2016-02-23T17:36:15-06:00 | Renamed find functions for clarity.
+681fb9a | author 2016-02-23T17:29:03-06:00 | commit 2016-02-23T17:29:03-06:00 | Allow empty parens for function0.
+d9138d4 | author 2016-02-23T17:13:11-06:00 | commit 2016-02-23T17:13:11-06:00 | Added ability for dynamic functions.
+52a4995 | author 2016-02-23T15:18:44-06:00 | commit 2016-02-23T15:18:44-06:00 | Added comma operator, builtin functions of arity 0 and 2.
+5ad5034 | author 2016-02-23T11:21:16-06:00 | commit 2016-02-23T11:21:16-06:00 | Additional test cases for name lookup.
+60d4579 | author 2016-02-23T10:59:14-06:00 | commit 2016-02-23T10:59:14-06:00 | Merge pull request #1 from EvilPudding/master
+682e9c1 | author 2016-02-23T15:21:48+00:00 | commit 2016-02-23T15:24:12+00:00 | Fixed possible segmentation fault.
+60a852a | author 2016-02-23T15:13:50+00:00 | commit 2016-02-23T15:18:39+00:00 | Optimized find_var
+3e8fc56 | author 2016-02-23T14:49:05+00:00 | commit 2016-02-23T14:59:04+00:00 | Optimized find_function
+df92386 | author 2016-02-11T14:24:50-06:00 | commit 2016-02-11T14:24:50-06:00 | Changed name format.
+683de28 | author 2016-01-26T16:07:31-06:00 | commit 2016-01-26T16:07:31-06:00 | Added additional test cases.
+11b8e0e | author 2016-01-26T14:02:19-06:00 | commit 2016-01-26T14:02:19-06:00 | Using fmod function for modulus.
+8c7839e | author 2016-01-26T13:37:57-06:00 | commit 2016-01-26T13:37:57-06:00 | Fixed case of NaN input to modulus.
+4e60574 | author 2016-01-26T13:31:43-06:00 | commit 2016-01-26T13:31:43-06:00 | Fixed case of X%0 to return NaN.
+83d1d80 | author 2016-01-25T10:04:03-06:00 | commit 2016-01-25T10:04:03-06:00 | Couple tweaks.
+00996e2 | author 2016-01-24T21:38:06-06:00 | commit 2016-01-24T21:38:06-06:00 | Added -lm linker flag.
+dc64390 | author 2016-01-24T21:19:48-06:00 | commit 2016-01-24T21:19:48-06:00 | Refactored docs.
+0dcd120 | author 2016-01-24T21:02:47-06:00 | commit 2016-01-24T21:02:47-06:00 | Changed variable names.
+cd9f6a2 | author 2016-01-24T21:00:41-06:00 | commit 2016-01-24T21:00:41-06:00 | Changed comment.
+6e0e01f | author 2016-01-24T20:43:49-06:00 | commit 2016-01-24T20:43:49-06:00 | Fixed a couple printf usage errors.
+00f8feb | author 2016-01-24T20:33:52-06:00 | commit 2016-01-24T20:33:52-06:00 | Fixed te_interp free bug.
+941eb79 | author 2016-01-23T12:38:23-06:00 | commit 2016-01-23T12:38:23-06:00 | Removed redundant tests.
+ef6d187 | author 2016-01-23T12:36:58-06:00 | commit 2016-01-23T12:36:58-06:00 | Added test case for empty string.
+75952ab | author 2016-01-23T12:13:53-06:00 | commit 2016-01-23T12:13:53-06:00 | Added test cases to insure te_compile returns 0 on error.
+eea9acf | author 2016-01-23T12:10:51-06:00 | commit 2016-01-23T12:10:51-06:00 | Add more info for te_interp
+1ee637a | author 2016-01-23T12:09:38-06:00 | commit 2016-01-23T12:09:38-06:00 | Changed error handling a bit. te_interp returns NaN for bad expressions.
+b7af2e3 | author 2016-01-23T11:28:49-06:00 | commit 2016-01-23T11:28:49-06:00 | Added extern C guards for C++ users.
+9beeff7 | author 2016-01-21T15:05:10-06:00 | commit 2016-01-21T15:05:10-06:00 | Added const in te_eval.
+dc84b66 | author 2016-01-21T14:53:56-06:00 | commit 2016-01-21T14:53:56-06:00 | Fixed benchmark table.
+9019a72 | author 2016-01-21T14:49:57-06:00 | commit 2016-01-21T14:49:57-06:00 | More code highlighting.
+01a4d93 | author 2016-01-21T14:48:35-06:00 | commit 2016-01-21T14:48:35-06:00 | Added code hightlights to readme
+1384e5b | author 2016-01-21T14:42:07-06:00 | commit 2016-01-21T14:42:07-06:00 | Refactored print function
+ec3dde1 | author 2016-01-21T14:36:59-06:00 | commit 2016-01-21T14:36:59-06:00 | Initial commit

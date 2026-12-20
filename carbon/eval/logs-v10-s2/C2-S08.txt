@@ -1,0 +1,161 @@
+4170b10 | author 2026-03-27T08:10:00-07:00 | commit 2026-03-27T08:10:00-07:00 | Dummy workflow to enable GitHub Actions
+fdd12dd | author 2015-09-02T17:21:44-05:00 | commit 2020-12-14T17:45:52+11:00 | AddingPowerSupport_CI/Testing (#234)
+0cf3074 | author 2013-11-03T01:25:28+01:00 | commit 2020-01-14T20:47:44+01:00 | Revert "Support Go 1.13 error chains in `Cause` (#215)" (#220)
+847ce2e | author 2013-10-19T22:56:48-05:00 | commit 2020-01-07T22:33:24+01:00 | Support Go 1.13 error chains in `Cause` (#215)
+dcc1cc4 | author 2013-10-11T11:03:48+01:00 | commit 2020-01-03T13:36:54+01:00 | remove unnecessary use of fmt.Sprintf (#217)
+9c58951 | author 2013-10-11T15:41:02+08:00 | commit 2020-01-03T12:25:31+01:00 | feat: support std errors functions (#213)
+0fd8294 | author 2013-06-23T00:36:32-05:00 | commit 2019-11-09T11:23:16+01:00 | Add support for Go 1.13 error chains (#206)
+774f0d0 | author 2013-06-23T02:26:08+01:00 | commit 2019-11-09T09:33:42+01:00 | travis.yml: add Go 1.13
+91638ac | author 2013-06-07T19:28:12+01:00 | commit 2019-11-09T09:33:42+01:00 | fix travis, 1.10 doesnt support by unconvert anymore
+998815b | author 2012-01-29T19:51:42+11:00 | commit 2019-02-27T11:00:51+11:00 | travis.yml: add Go 1.12 (#200)
+3d5e9a3 | author 2012-01-11T07:34:24+01:00 | commit 2019-02-18T09:52:12+11:00 | Add json.Marshaler support to the Frame type. (#197)
+80e0ca3 | author 2011-10-24T08:22:56+11:00 | commit 2019-01-09T17:16:28+11:00 | Reduce allocations in StackTrace.Format (#194)
+7b7bc53 | author 2011-10-24T05:20:56+11:00 | commit 2019-01-09T15:45:28+11:00 | Merge pull request #193 from pkg/fixedbugs/188
+553abd3 | author 2011-10-24T05:05:46+11:00 | commit 2019-01-09T15:37:53+11:00 | Restore performance improvements from #150
+3d7c4e6 | author 2011-10-24T04:50:52+11:00 | commit 2019-01-09T15:30:26+11:00 | Return errors.Frame to a uintptr
+bc9b997 | author 2011-10-23T02:47:06-08:00 | commit 2019-01-09T11:58:33+11:00 | errors: detect unknown frames correctly (#192)
+b0179b4 | author 2011-10-17T23:37:04+11:00 | commit 2019-01-06T12:53:32+11:00 | Remove errors.Frame to runtime.Frame conversions (#189)
+1ed07f6 | author 2011-10-16T17:59:46+11:00 | commit 2019-01-05T22:04:53+11:00 | Makefile: switch to staticcheck (#187)
+d0e054f | author 2011-10-16T17:32:10+11:00 | commit 2019-01-05T21:51:05+11:00 | Merge branch 'cstockton-master'
+8c3bdf9 | author 2011-10-16T17:31:20+11:00 | commit 2019-01-05T21:50:40+11:00 | Fix error during merge
+3e69c8d | author 2011-10-16T17:11:08+11:00 | commit 2019-01-05T21:40:34+11:00 | Merge branch 'master' of ssh://github.com/cstockton/errors into cstockton-master
+030bebb | author 2011-10-16T16:05:10+11:00 | commit 2019-01-05T21:07:35+11:00 | Remove checks for old style anon funcs (#186)
+814458a | author 2011-10-16T14:01:46+11:00 | commit 2019-01-05T20:05:53+11:00 | Remove Frame methods (#185)
+631734f | author 2011-10-16T13:39:08+11:00 | commit 2019-01-05T19:54:34+11:00 | Merge branch 'bep-patch-1'
+1b12971 | author 2011-10-16T13:38:50+11:00 | commit 2019-01-05T19:54:25+11:00 | gofmt -w
+4930074 | author 2011-10-16T13:31:04+11:00 | commit 2019-01-05T19:50:32+11:00 | Merge branch 'master' into patch-1
+5e79b91 | author 2011-10-16T13:12:20+11:00 | commit 2019-01-05T19:41:10+11:00 | Remove last reference to runtime.FuncForPC (#184)
+e0d173b | author 2011-10-16T12:36:06+11:00 | commit 2019-01-05T19:23:03+11:00 | Switch to runtime.CallersFrames (#183)
+34d9a59 | author 2011-10-16T03:50:12+11:00 | commit 2019-01-05T15:00:06+11:00 | travis: remove Go 1.8 and earlier (#182)
+0ee550c | author 2011-10-16T03:38:34+11:00 | commit 2019-01-05T14:54:17+11:00 | travis: use Makefile (#181)
+6916895 | author 2011-10-16T00:54:22+11:00 | commit 2019-01-05T13:32:11+11:00 | Update README.md
+7952b97 | author 2011-10-11T14:34:48-08:00 | commit 2019-01-03T17:52:24+11:00 | gofmt -w errors.go (#179)
+965c36f | author 2011-05-22T11:49:32+03:00 | commit 2018-10-24T10:59:46+11:00 | Update .travis.yml (#168)
+4e03cb0 | author 2011-05-16T07:49:06+02:00 | commit 2018-10-21T09:29:33+11:00 | Bump Travis versions (#172)
+053a1f4 | author 2011-05-03T16:47:34+02:00 | commit 2018-10-14T16:58:47+02:00 | Fix StackTrace print example
+c9e2b28 | author 2011-04-20T14:36:30-04:00 | commit 2018-10-08T15:53:15+11:00 | Copyedit the package documentation (#135)
+e6ecd3b | author 2011-04-20T20:30:32+02:00 | commit 2018-10-08T15:50:16+11:00 | Add WithMessagef function (#118)
+3f461fa | author 2011-02-26T00:32:26+03:00 | commit 2018-09-11T16:21:13+10:00 | fixed spelling (#156)
+2779a6e | author 2010-02-24T15:20:30+11:00 | commit 2018-03-12T08:45:15+11:00 | travis.yml: add Go 1.10 (#154)
+f648014 | author 2010-01-10T11:07:58-07:00 | commit 2018-02-17T10:57:01-07:00 | reduce allocations when printing stack traces (#149)
+3b32186 | author 2009-11-28T04:46:24-08:00 | commit 2018-01-27T12:58:12+11:00 | Remove deadcode (#146)
+5a98d50 | author 2009-09-05T17:56:32-05:00 | commit 2017-12-16T18:03:16+11:00 | Fix minor typo in README.md (#142)
+eb67c3b | author 2009-08-24T05:38:32-08:00 | commit 2017-12-10T13:24:16+11:00 | Add badge for number of dependent libraries (#109)
+2e25a97 | author 2009-08-24T08:50:50+01:00 | commit 2017-12-10T10:30:25+11:00 | Fix doc comment for exported Format func (#137)
+b6ad722 | author 2009-05-12T09:41:40+09:00 | commit 2017-10-19T06:55:49+11:00 | Remove an unused argument of utility test func (#139)
+4433601 | author 2009-02-24T14:22:28+02:00 | commit 2017-09-10T23:46:14+10:00 | travis: add 1.9.x to go versions (#133)
+3866852 | author 2008-06-12T14:03:18-04:00 | commit 2017-05-05T14:36:39+10:00 | Add doc comment for exported Format func (#115)
+c45506a | author 2008-03-06T04:21:16+03:00 | commit 2017-03-17T07:15:38+11:00 | Bump Go versions, use latest patch releases (#110)
+c067c08 | author 2008-02-01T15:21:14+10:30 | commit 2017-02-28T09:00:37+11:00 | Move benchmark assigned err to global exported variable (#106)
+4ef0a2f | author 2007-06-03T07:03:14+03:00 | commit 2016-10-29T20:36:37+11:00 | Bump Go versions (#91)
+ca21150 | author 2007-04-09T12:40:24-07:00 | commit 2016-10-02T16:25:12+11:00 | Fix minor newline consistency issues in test files (#87)
+47c7ff8 | author 2007-04-03T22:26:02+10:00 | commit 2016-09-29T11:48:01+10:00 | doc tweaks
+28c4b05 | author 2007-04-03T21:37:54+10:00 | commit 2016-09-29T11:32:15+10:00 | fix line numbers in fmt tests
+a0482a4 | author 2007-03-26T00:19:36-07:00 | commit 2016-09-29T11:32:15+10:00 | Fix comment on WithMessage function (#86)
+33673e8 | author 2006-12-17T21:12:56+02:00 | commit 2016-09-29T11:32:15+10:00 | tests: fixed tests on 1.4.
+16d3075 | author 2006-12-17T20:04:58+02:00 | commit 2016-09-29T11:32:15+10:00 | tests: added recursively trying out combinations of calls for %+v.
+8cf25ae | author 2006-12-15T08:53:54+02:00 | commit 2016-09-29T11:32:15+10:00 | minor: refactored small loop
+6620bd3 | author 2006-12-14T13:03:02+02:00 | commit 2016-09-29T11:32:15+10:00 | Add WithStack and WithMessage tests Adds testFormatCompleteCompare as additional testing func.
+7d03bc9 | author 2006-12-21T04:32:16+10:00 | commit 2016-09-29T11:32:15+10:00 | Revert "Remove WithStack and WithMessage public functions"
+5e7b4e3 | author 2007-03-09T08:54:24+02:00 | commit 2016-09-16T21:02:12+10:00 | Add Go 1.7.1 to Travis (#85)
+87f2fa3 | author 2007-01-18T03:50:20+01:00 | commit 2016-08-22T10:00:10+01:00 | Fix the %q format for errors so it puts "" around the output (#83)
+4cfa28b | author 2006-12-21T06:41:20+10:00 | commit 2016-08-08T15:55:40+10:00 | remove incorrect comment
+8416981 | author 2006-12-21T04:29:02+10:00 | commit 2016-08-08T14:49:31+10:00 | Merge pull request #81 from pkg/withMessage-withStack
+ab44fa1 | author 2006-12-21T04:09:16+10:00 | commit 2016-08-08T14:39:38+10:00 | Remove WithStack and WithMessage public functions
+2df5d2f | author 2006-11-29T16:03:48+10:00 | commit 2016-08-08T14:31:22+10:00 | Destructure Wrap{,f} into WithStack(WithMessage(err, msg))
+b9fcc99 | author 2006-11-01T22:44:06-06:00 | commit 2016-08-08T14:31:22+10:00 | Destructure New/Errorf
+5d139cf | author 2006-12-07T06:42:38+01:00 | commit 2016-08-01T20:26:19+10:00 | Modify TestTrimGOPATH to ensure tests pass while vendored (#78)
+6aa03c3 | author 2006-11-20T07:16:54-07:00 | commit 2016-07-24T12:43:27+10:00 | errors: add a benchmark comparing stack trace performance (#74)
+03f11f7 | author 2006-11-11T07:17:20+04:00 | commit 2016-07-19T19:13:40+10:00 | Documentation improvements (#69)
+c2f57c6 | author 2006-09-29T01:37:44-04:00 | commit 2016-06-28T08:23:52+10:00 | LICENSE: remove trailing newline (#61)
+674fd06 | author 2006-09-27T14:17:02+01:00 | commit 2016-06-27T12:13:31+10:00 | Capitalise first letter of trace. (#60)
+2193bc7 | author 2006-09-17T06:50:38-04:00 | commit 2016-06-22T11:00:19+10:00 | Fix %q format for wrapped errors (#58)
+e6cb8f0 | author 2006-09-12T03:58:40+10:00 | commit 2016-06-19T14:34:20+10:00 | Wrapper errors now print full stacktrace (#57)
+75fa4f0 | author 2006-09-06T10:11:54+10:00 | commit 2016-06-16T17:40:57+10:00 | Rename StackTrace interface to stacktracer in docs and examples (#56)
+7624eda | author 2006-08-30T22:25:34+09:00 | commit 2016-06-13T12:17:47+10:00 | Align code example documentation (#52)
+26eba44 | author 2006-08-30T21:12:28+10:00 | commit 2016-06-13T11:11:14+10:00 | Rename Stacktrace to StackTrace (#51)
+aaa7b72 | author 2006-08-30T20:46:16+10:00 | commit 2016-06-13T10:58:08+10:00 | rename errors.New parameter to message
+59dda22 | author 2006-08-27T21:15:08+10:00 | commit 2016-06-11T23:12:34+10:00 | document extended format
+f92bdb0 | author 2006-08-27T20:59:54+10:00 | commit 2016-06-11T23:04:57+10:00 | Extended stacktrace output (#49)
+e825fae | author 2006-08-27T06:48:28+10:00 | commit 2016-06-11T15:59:14+10:00 | update README, reduce duplication with godoc
+dbc0125 | author 2006-08-27T06:44:30+10:00 | commit 2016-06-11T15:57:15+10:00 | update godoc
+8923caa | author 2006-08-27T06:39:38+10:00 | commit 2016-06-11T15:54:49+10:00 | update godoc
+75d0b10 | author 2006-08-27T06:29:20+10:00 | commit 2016-06-11T15:49:40+10:00 | fix error in Stacktrace example
+252ae5d | author 2006-08-25T03:10:36+10:00 | commit 2016-06-10T14:10:18+10:00 | Introduce errors.Stacktrace (#48)
+7b66584 | author 2006-08-24T22:36:22+10:00 | commit 2016-06-10T11:53:11+10:00 | Remove Fprint (#47)
+bbec797 | author 2006-08-24T16:09:58+10:00 | commit 2016-06-10T08:39:59+10:00 | Reimplement Fprint in terms of fmt.Fprintf (#44)
+d7c6ad5 | author 2006-08-24T00:26:14+10:00 | commit 2016-06-10T00:48:07+10:00 | Remove deprecated Stack() []uintptr interface (#45)
+9ddc16d | author 2006-08-23T10:24:44-04:00 | commit 2016-06-10T00:47:22+10:00 | Fix typo in comment (#46)
+3b154ea | author 2006-08-23T14:54:22+10:00 | commit 2016-06-09T20:02:11+10:00 | Reverse the order of Fprint output (#43)
+2714e59 | author 2006-08-23T08:20:16+10:00 | commit 2016-06-09T16:45:08+10:00 | Use fmt.Formatter throughout (#40)
+dabd5d7 | author 2006-08-22T04:45:36-06:00 | commit 2016-06-09T10:57:48+10:00 | Correct the licence reference in README.md (#42)
+ce7fad6 | author 2006-08-21T16:04:18+10:00 | commit 2016-06-08T20:37:09+10:00 | Remove Message interface (#39)
+a7c39c2 | author 2006-08-21T15:40:36+10:00 | commit 2016-06-08T20:25:18+10:00 | relocate cause
+378ece6 | author 2006-08-21T13:58:20+10:00 | commit 2016-06-08T19:34:10+10:00 | Remove deprecated Location interface
+733195a | author 2006-08-21T13:33:14+10:00 | commit 2016-06-08T19:21:37+10:00 | extract funcname helper, and add test
+ca1d0f6 | author 2006-08-19T12:25:28+10:00 | commit 2016-06-07T18:47:44+10:00 | fix Stacktrace example
+bfc69fd | author 2006-08-19T09:43:36+10:00 | commit 2016-06-07T17:26:48+10:00 | fix typos
+11aa141 | author 2006-08-19T03:36:10+10:00 | commit 2016-06-07T14:23:05+10:00 | Introduce Stacktrace and Frame (#37)
+b8bb70f | author 2006-08-18T14:13:34+10:00 | commit 2016-06-07T07:41:47+10:00 | add appveyor.yml (#36)
+a9a3936 | author 2006-08-17T15:45:08+10:00 | commit 2016-06-06T20:27:34+10:00 | fix typo
+ecb72a2 | author 2006-07-26T05:38:08+10:00 | commit 2016-05-26T15:24:04+10:00 | Remove errors.wrap helper
+c2373f5 | author 2006-07-23T10:49:14+02:00 | commit 2016-05-25T09:59:37+10:00 | renamed `cause` argument to `err` - fixes #32 (#33)
+d25a666 | author 2006-07-22T00:03:26+10:00 | commit 2016-05-24T12:36:43+10:00 | Make errors.stack comparable (#30)
+352dbbb | author 2006-07-20T13:28:06+10:00 | commit 2016-05-23T19:19:03+10:00 | Added more Stack tests
+16519f2 | author 2006-07-20T12:25:26+10:00 | commit 2016-05-23T18:47:43+10:00 | Store the stack of the caller to New, Errorf, Wrap and Wrapf (#27)
+c5a2299 | author 2006-07-20T10:23:36+10:00 | commit 2016-05-23T17:46:48+10:00 | update go 1.6 version
+8ae6190 | author 2006-07-20T10:03:30+10:00 | commit 2016-05-23T17:36:45+10:00 | Split stack.Location into a private helper
+1f9cca2 | author 2006-07-20T09:55:12+10:00 | commit 2016-05-23T17:32:36+10:00 | Rename errors.location to errors.stack (#26)
+2c423f1 | author 2006-07-20T09:10:28+10:00 | commit 2016-05-23T17:10:14+10:00 | Refactor errors.location to be a stack of callers (#25)
+6522512 | author 2006-06-25T14:12:14+10:00 | commit 2016-05-11T07:41:07+10:00 | update package description (#24)
+c1d2367 | author 2006-06-23T20:54:00+10:00 | commit 2016-05-10T11:02:00+10:00 | Remove errors.Print (#23)
+737ae61 | author 2006-06-22T05:15:58+03:00 | commit 2016-05-09T18:42:59+10:00 | Syntax coloring for Readme
+ec3158e | author 2006-06-11T01:36:08-05:00 | commit 2016-05-04T06:53:04+08:00 | errors.go: "nor" -> "not" (typo fix) (#17)
+974d875 | author 2006-06-08T19:08:58-05:00 | commit 2016-05-03T03:39:29+08:00 | README.md: "nor" -> "not", backtick causer (#16)
+4477639 | author 2006-06-03T08:07:54+02:00 | commit 2016-04-30T08:38:57+10:00 | Add Errorf (#14)
+9b0063a | author 2006-05-28T20:09:34+10:00 | commit 2016-04-27T10:39:47+10:00 | address spelling mistakes. Thanks @seh
+439c674 | author 2006-05-28T14:07:10+10:00 | commit 2016-04-27T07:38:35+10:00 | update link to more detail
+94975ba | author 2006-05-26T23:45:20+10:00 | commit 2016-04-26T12:27:40+10:00 | Fix spelling mistake in comment
+e20e645 | author 2006-05-26T23:41:08+10:00 | commit 2016-04-26T12:25:34+10:00 | Remove the errors.e type (#11)
+277bdd7 | author 2006-05-25T03:14:06+09:00 | commit 2016-04-25T13:42:03+09:00 | Merge pull request #7 from umairidris/wrapf
+88ce909 | author 2006-05-24T03:47:08-04:00 | commit 2016-04-25T00:31:25-04:00 | Add Wrapf
+46e42ba | author 2006-05-24T21:13:22+09:00 | commit 2016-04-25T10:41:41+09:00 | Merge pull request #9 from ChrisHines/location-path-fix
+1ce7397 | author 2006-05-24T08:02:14-04:00 | commit 2016-04-24T21:36:07-04:00 | Updates from code review.
+ce457a0 | author 2006-05-24T06:13:34-04:00 | commit 2016-04-24T20:49:56-04:00 | Infer compile time GOPATH from fn.Name().
+f704602 | author 2006-05-24T15:15:00+09:00 | commit 2016-04-25T07:42:30+09:00 | fix loc.Location, re-enable tip
+348657f | author 2006-05-24T15:08:10+09:00 | commit 2016-04-25T07:39:22+09:00 | updated README
+1309351 | author 2006-05-24T14:53:12+09:00 | commit 2016-04-25T07:31:36+09:00 | Merge pull request #3 from msoap/patch-1
+bc807bb | author 2006-05-24T14:51:30+09:00 | commit 2016-04-25T07:30:45+09:00 | Merge pull request #5 from umairidris/master
+152facf | author 2006-05-23T19:47:24-04:00 | commit 2016-04-24T15:34:22-04:00 | gofmt and typo fix
+fd9343f | author 2006-05-23T23:32:52+03:00 | commit 2016-04-24T20:51:26+03:00 | Updated badge for godoc
+cd7048d | author 2006-05-23T18:27:08+09:00 | commit 2016-04-24T21:18:34+09:00 | add go report card
+ff40e85 | author 2006-05-23T17:44:24+09:00 | commit 2016-04-24T20:57:12+09:00 | spelling
+8a8cfc3 | author 2006-05-23T17:41:40+09:00 | commit 2016-04-24T20:55:50+09:00 | readme
+c5fb837 | author 2006-05-23T17:37:12+09:00 | commit 2016-04-24T20:53:36+09:00 | godoc
+f090da0 | author 2006-05-23T17:01:08+09:00 | commit 2016-04-24T20:35:34+09:00 | update readme
+ed800fd | author 2006-05-23T08:41:46+09:00 | commit 2016-04-24T16:25:53+09:00 | Merge pull request #2 from enisoc/format-string
+66a19e2 | author 2006-05-22T16:06:44-07:00 | commit 2016-04-24T00:08:22-07:00 | Don't pass arbitrary strings as Errorf() format strings.
+f2e3eec | author 2006-05-21T06:26:06+09:00 | commit 2016-04-23T15:18:03+09:00 | Update Readme
+7f449e0 | author 2006-05-21T06:24:42+09:00 | commit 2016-04-23T15:17:21+09:00 | Update readne
+73de1fc | author 2006-05-21T04:45:36+09:00 | commit 2016-04-23T14:27:48+09:00 | update package doc
+3dea6f0 | author 2006-05-19T16:21:32+09:00 | commit 2016-04-22T20:15:46+09:00 | fix second errors.New example
+cac5d9b | author 2006-05-19T14:54:24+09:00 | commit 2016-04-22T19:32:12+09:00 | simplify pc
+a85d201 | author 2006-05-19T14:29:18+09:00 | commit 2016-04-22T19:19:39+09:00 | skip tests on tip
+e5ff173 | author 2006-05-19T14:23:44+09:00 | commit 2016-04-22T19:16:52+09:00 | update travis.yml
+c828f59 | author 2006-05-19T14:17:34+09:00 | commit 2016-04-22T19:13:47+09:00 | added example, fixed tests
+b5895e0 | author 2006-05-19T14:10:08+09:00 | commit 2016-04-22T19:10:04+09:00 | added godoc
+5ecf978 | author 2006-05-19T11:25:14+09:00 | commit 2016-04-22T17:47:37+09:00 | added travis CI badge
+7921150 | author 2006-05-19T11:22:32+09:00 | commit 2016-04-22T17:46:16+09:00 | more examples
+96a5814 | author 2006-05-19T11:10:32+09:00 | commit 2016-04-22T17:40:16+09:00 | more examples
+c4fcd5a | author 2006-05-19T11:01:08+09:00 | commit 2016-04-22T17:35:34+09:00 | update godoc badge
+c779bbd | author 2006-05-19T10:58:22+09:00 | commit 2016-04-22T17:34:11+09:00 | update godoc badge
+ec917e0 | author 2006-05-19T10:57:08+09:00 | commit 2016-04-22T17:33:34+09:00 | Create README.md
+63fd144 | author 2006-05-19T10:45:48+09:00 | commit 2016-04-22T17:27:54+09:00 | fixed tests, add coverage for Wrap and Fprintf
+a3f796a | author 2006-05-15T02:19:02+09:00 | commit 2016-04-20T13:14:31+09:00 | wip
+f404e24 | author 2006-03-30T01:18:34+11:00 | commit 2016-03-28T13:44:17+11:00 | Remove New, replace with Wrap.
+d37ab8b | author 2005-09-27T16:15:52+01:00 | commit 2015-12-27T16:12:56+01:00 | fixing layout to make Andy happy
+f8ed4cb | author 2005-09-27T15:46:54+01:00 | commit 2015-12-27T15:58:27+01:00 | remove causer
+8129348 | author 2005-09-27T15:20:50+01:00 | commit 2015-12-27T15:45:25+01:00 | Added cause interface trait
+b1d3a91 | author 2005-09-27T14:31:42+01:00 | commit 2015-12-27T15:20:51+01:00 | add .travis.yml
+f050361 | author 2005-09-27T14:29:14+01:00 | commit 2015-12-27T15:19:49+01:00 | Added New and Cause methods.
+8a8f79b | author 2005-09-27T10:01:16+01:00 | commit 2015-12-27T13:05:38+01:00 | Initial commit

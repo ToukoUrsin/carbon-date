@@ -1,0 +1,300 @@
+d073260 | author 2023-02-23T13:31:52-03:00 | commit 2023-02-23T13:31:52-03:00 | Merge branch 'main' into develop
+f659a53 | author 2023-02-23T13:22:47-03:00 | commit 2023-02-23T13:22:47-03:00 | Merge pull request #405 from JuanCruzL/fix/all
+4be9637 | author 2023-02-23T13:21:11-03:00 | commit 2023-02-23T13:21:11-03:00 | Merge branch 'develop' into fix/all
+1469f31 | author 2023-02-23T13:19:55-03:00 | commit 2023-02-23T13:19:55-03:00 | Merge pull request #406 from JuanCruzL/branchpm
+d198daa | author 2023-02-23T13:19:44-03:00 | commit 2023-02-23T13:19:44-03:00 | Merge branch 'develop' into branchpm
+65274de | author 2023-02-23T13:16:58-03:00 | commit 2023-02-23T13:16:58-03:00 | Merge pull request #407 from JuanCruzL/feature/reviewsAndLikes
+dbdfaa9 | author 2023-02-23T13:16:42-03:00 | commit 2023-02-23T13:16:42-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+5405f84 | author 2023-02-23T13:16:21-03:00 | commit 2023-02-23T13:16:21-03:00 | Merge pull request #408 from JuanCruzL/sebastian
+9c616ca | author 2023-02-23T09:32:09-03:00 | commit 2023-02-23T09:32:09-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+257e39a | author 2023-02-23T09:31:45-03:00 | commit 2023-02-23T09:31:45-03:00 | cambie el mensaje a ingles
+bb4c68b | author 2023-02-23T09:28:43-03:00 | commit 2023-02-23T09:28:43-03:00 | hice que se eliminen las entradas de la shopingbag si no se pagaron dentro de los 5 minutos
+78c6f0b | author 2023-02-23T08:57:38-03:00 | commit 2023-02-23T08:57:38-03:00 | variuos fixes
+318f83c | author 2023-02-23T02:47:43-05:00 | commit 2023-02-23T02:47:43-05:00 | PerfilUser/CSS RESPONSIVE
+1d21291 | author 2023-02-23T04:38:11-03:00 | commit 2023-02-23T04:38:11-03:00 | fixed merge conflicts
+c27349c | author 2023-02-23T02:38:06-05:00 | commit 2023-02-23T02:38:06-05:00 | funciones responsive
+5cf0241 | author 2023-02-23T04:37:37-03:00 | commit 2023-02-23T04:37:37-03:00 | fixed merge conflicts
+1dfa392 | author 2023-02-23T04:36:49-03:00 | commit 2023-02-23T04:36:49-03:00 | fixing errors
+5f0f967 | author 2023-02-23T02:22:07-05:00 | commit 2023-02-23T02:22:07-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into fix/all
+553cf14 | author 2023-02-23T02:21:35-05:00 | commit 2023-02-23T02:21:35-05:00 | DETAILS/CSS RESPONSIVE
+65a0cb4 | author 2023-02-23T02:00:14-05:00 | commit 2023-02-23T02:00:14-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into branchpm
+9c19740 | author 2023-02-23T01:56:50-05:00 | commit 2023-02-23T01:56:50-05:00 | no se puede subir
+fb9b913 | author 2023-02-23T01:54:48-05:00 | commit 2023-02-23T01:54:48-05:00 | no se puede subir
+5a403ae | author 2023-02-23T02:52:33-04:00 | commit 2023-02-23T02:52:33-04:00 | Merge pull request #403 from JuanCruzL/branchpm
+16d6a60 | author 2023-02-23T02:52:18-04:00 | commit 2023-02-23T02:52:18-04:00 | Merge branch 'develop' into branchpm
+fe0c8ab | author 2023-02-23T01:51:26-05:00 | commit 2023-02-23T01:51:26-05:00 | Merge pull request #404 from Streisam/Samuel
+cb3254f | author 2023-02-23T02:49:57-04:00 | commit 2023-02-23T02:49:57-04:00 | fix/iconShopping can not show now when there is no logged user
+0ab4fff | author 2023-02-23T03:49:52-03:00 | commit 2023-02-23T03:49:52-03:00 | Update ReviewsTable.jsx
+1adcf84 | author 2023-02-23T03:41:27-03:00 | commit 2023-02-23T03:41:27-03:00 | Update Chart.jsx
+076ab26 | author 2023-02-23T03:40:08-03:00 | commit 2023-02-23T03:40:08-03:00 | Update HomeDash.jsx
+a54812e | author 2023-02-23T03:37:58-03:00 | commit 2023-02-23T03:37:58-03:00 | Update Ticket.jsx
+97cd184 | author 2023-02-23T03:36:30-03:00 | commit 2023-02-23T03:36:30-03:00 | Update paymentRoutes.js
+ef9b8d9 | author 2023-02-23T01:36:04-05:00 | commit 2023-02-23T01:36:04-05:00 | Merge branch 'develop' into branchpm
+584aafd | author 2023-02-23T01:35:31-05:00 | commit 2023-02-23T01:35:31-05:00 | movies
+a872376 | author 2023-02-23T03:34:45-03:00 | commit 2023-02-23T03:34:45-03:00 | Update db.js
+c817215 | author 2023-02-23T03:34:11-03:00 | commit 2023-02-23T03:34:11-03:00 | Update actions.jsx
+cd05820 | author 2023-02-23T03:33:02-03:00 | commit 2023-02-23T03:33:02-03:00 | Merge pull request #402 from JuanCruzL/develop
+cad0236 | author 2023-02-23T02:29:24-04:00 | commit 2023-02-23T02:29:24-04:00 | Merge pull request #401 from JuanCruzL/sebastian
+0486d36 | author 2023-02-23T03:23:32-03:00 | commit 2023-02-23T03:23:32-03:00 | Merge branch 'develop' into sebastian
+aefffe4 | author 2023-02-23T03:23:00-03:00 | commit 2023-02-23T03:23:00-03:00 | hice el controller que deja pago el asiento
+1bd14d2 | author 2023-02-23T02:12:50-04:00 | commit 2023-02-23T02:12:50-04:00 | Merge pull request #400 from JuanCruzL/fix/all
+f7e83e2 | author 2023-02-23T02:12:33-04:00 | commit 2023-02-23T02:12:33-04:00 | Merge branch 'develop' into fix/all
+ddab06f | author 2023-02-23T00:21:02-05:00 | commit 2023-02-23T00:21:02-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into fix/all
+5a0f80b | author 2023-02-23T00:15:57-05:00 | commit 2023-02-23T00:15:57-05:00 | LOGIN/CSS RESPONSIVE
+7150988 | author 2023-02-23T02:10:24-03:00 | commit 2023-02-23T02:10:24-03:00 | Update actions.jsx
+44ebe66 | author 2023-02-23T01:56:16-03:00 | commit 2023-02-23T01:56:16-03:00 | Update db.js
+78b149f | author 2023-02-23T01:55:33-03:00 | commit 2023-02-23T01:55:33-03:00 | Update package.json
+b1e1a10 | author 2023-02-23T00:28:38-04:00 | commit 2023-02-23T00:28:38-04:00 | Merge pull request #399 from JuanCruzL/fix/all
+2381963 | author 2023-02-22T23:23:32-05:00 | commit 2023-02-22T23:23:32-05:00 | Merge branch 'develop' into fix/all
+7c1900d | author 2023-02-22T23:23:07-05:00 | commit 2023-02-22T23:23:07-05:00 | FOODS/CSS RESPONSIVE
+11e8384 | author 2023-02-23T01:17:59-03:00 | commit 2023-02-23T01:17:59-03:00 | Merge pull request #398 from JuanCruzL/branchpm
+3f897d4 | author 2023-02-23T01:16:31-03:00 | commit 2023-02-23T01:16:31-03:00 | Update index.js
+7669e88 | author 2023-02-22T23:14:08-05:00 | commit 2023-02-22T23:14:08-05:00 | nav responsive
+16a48c5 | author 2023-02-23T01:11:26-03:00 | commit 2023-02-23T01:11:26-03:00 | Merge pull request #397 from JuanCruzL/develop_David
+f35b4b3 | author 2023-02-22T23:07:59-05:00 | commit 2023-02-22T23:07:59-05:00 | Merge branch 'develop' into develop_David
+1dee363 | author 2023-02-22T23:07:31-05:00 | commit 2023-02-22T23:07:31-05:00 | Ruta Succes
+033652a | author 2023-02-23T01:05:36-03:00 | commit 2023-02-23T01:05:36-03:00 | Merge pull request #396 from JuanCruzL/develop
+acbd81f | author 2023-02-23T01:04:05-03:00 | commit 2023-02-23T01:04:05-03:00 | Merge pull request #395 from JuanCruzL/sebastian
+1ea190c | author 2023-02-23T01:03:37-03:00 | commit 2023-02-23T01:03:37-03:00 | Merge branch 'develop' into sebastian
+6453c4e | author 2023-02-23T01:01:39-03:00 | commit 2023-02-23T01:01:39-03:00 | cambie el mensaje de sweetalert
+cca0318 | author 2023-02-23T00:26:01-03:00 | commit 2023-02-23T00:26:01-03:00 | Update movies.js
+d7e4ca1 | author 2023-02-23T00:16:22-03:00 | commit 2023-02-23T00:16:22-03:00 | Update movies.js
+e25275c | author 2023-02-23T00:15:22-03:00 | commit 2023-02-23T00:15:22-03:00 | Update index.js
+30344f2 | author 2023-02-23T00:14:15-03:00 | commit 2023-02-23T00:14:15-03:00 | Merge pull request #394 from JuanCruzL/develop
+1531335 | author 2023-02-23T00:13:57-03:00 | commit 2023-02-23T00:13:57-03:00 | Merge branch 'main' into develop
+effc7b8 | author 2023-02-23T00:08:57-03:00 | commit 2023-02-23T00:08:57-03:00 | Merge pull request #393 from JuanCruzL/feature/reviewsAndLikes
+14d029f | author 2023-02-23T00:08:45-03:00 | commit 2023-02-23T00:08:45-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+e6aaf8f | author 2023-02-23T00:08:35-03:00 | commit 2023-02-23T00:08:35-03:00 | Merge pull request #392 from JuanCruzL/fix/all
+44ea50c | author 2023-02-23T00:08:11-03:00 | commit 2023-02-23T00:08:11-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+24f0009 | author 2023-02-23T00:07:12-03:00 | commit 2023-02-23T00:07:12-03:00 | working on likes
+5cbb2ca | author 2023-02-22T21:28:40-05:00 | commit 2023-02-22T21:28:40-05:00 | Update AboutUs.jsx
+4b9e6e2 | author 2023-02-22T21:27:50-05:00 | commit 2023-02-22T21:27:50-05:00 | ABOUTUS/CSS RESPONSIVE
+689c3c7 | author 2023-02-22T22:42:02-03:00 | commit 2023-02-22T22:42:02-03:00 | cambie una ruta
+01f1b2f | author 2023-02-22T20:34:18-05:00 | commit 2023-02-22T20:34:18-05:00 | Merge pull request #391 from Streisam/Samuel
+9f2afa3 | author 2023-02-22T21:33:33-04:00 | commit 2023-02-22T21:33:33-04:00 | Merge branch 'develop' into Samuel
+6f4119f | author 2023-02-22T21:32:07-04:00 | commit 2023-02-22T21:32:07-04:00 | feature/localStorage shoppingBag now return as defaultState if exist
+ba8b3ee | author 2023-02-22T22:18:34-03:00 | commit 2023-02-22T22:18:34-03:00 | Merge pull request #389 from JuanCruzL/fix/all
+92e13c1 | author 2023-02-22T22:18:21-03:00 | commit 2023-02-22T22:18:21-03:00 | Merge branch 'develop' into fix/all
+e4e3993 | author 2023-02-22T22:18:15-03:00 | commit 2023-02-22T22:18:15-03:00 | Merge pull request #390 from JuanCruzL/sebastian
+5ed8735 | author 2023-02-22T22:17:00-03:00 | commit 2023-02-22T22:17:00-03:00 | solucione bug en sweetalert
+040e386 | author 2023-02-22T19:02:51-05:00 | commit 2023-02-22T19:02:51-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into fix/all
+28527db | author 2023-02-22T19:02:21-05:00 | commit 2023-02-22T19:02:21-05:00 | FOOTER/CSS RESPONSIVE
+069bf76 | author 2023-02-22T20:12:55-03:00 | commit 2023-02-22T20:12:55-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+c4bbdd3 | author 2023-02-22T20:12:44-03:00 | commit 2023-02-22T20:12:44-03:00 | Merge pull request #388 from JuanCruzL/sebastian
+6439140 | author 2023-02-22T20:09:05-03:00 | commit 2023-02-22T20:09:05-03:00 | Merge branch 'develop' into sebastian
+53c11b8 | author 2023-02-22T20:08:22-03:00 | commit 2023-02-22T20:08:22-03:00 | cambie el logo de la pestaña
+e7f0774 | author 2023-02-22T20:07:12-03:00 | commit 2023-02-22T20:07:12-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+831231b | author 2023-02-22T20:07:04-03:00 | commit 2023-02-22T20:07:04-03:00 | advances on likes
+2b5baea | author 2023-02-22T19:57:23-03:00 | commit 2023-02-22T19:57:23-03:00 | Update paymentRoutes.js
+21111c6 | author 2023-02-22T19:51:17-03:00 | commit 2023-02-22T19:51:17-03:00 | Update paymentRoutes.js
+d03c138 | author 2023-02-22T19:41:26-03:00 | commit 2023-02-22T19:41:26-03:00 | Update paymentRoutes.js
+e696ce4 | author 2023-02-22T19:38:20-03:00 | commit 2023-02-22T19:38:20-03:00 | Update paymentRoutes.js
+56da565 | author 2023-02-22T19:37:54-03:00 | commit 2023-02-22T19:37:54-03:00 | Update app.js
+e1506dc | author 2023-02-22T19:35:42-03:00 | commit 2023-02-22T19:35:42-03:00 | Update app.js
+a5f45ba | author 2023-02-22T19:25:47-03:00 | commit 2023-02-22T19:25:47-03:00 | Update paymentRoutes.js
+5cbf16f | author 2023-02-22T19:15:16-03:00 | commit 2023-02-22T19:15:16-03:00 | Update paymentRoutes.js
+6ca6b51 | author 2023-02-22T18:04:08-03:00 | commit 2023-02-22T18:04:08-03:00 | Update Details.jsx
+316d36a | author 2023-02-22T17:52:36-03:00 | commit 2023-02-22T17:52:36-03:00 | Update movies.js
+190f8b9 | author 2023-02-22T17:47:24-03:00 | commit 2023-02-22T17:47:24-03:00 | Update Ticket.jsx
+f13bac1 | author 2023-02-22T17:46:10-03:00 | commit 2023-02-22T17:46:10-03:00 | Merge pull request #387 from JuanCruzL/fix/all
+da1943a | author 2023-02-22T17:45:51-03:00 | commit 2023-02-22T17:45:51-03:00 | Merge branch 'develop' into fix/all
+929e88c | author 2023-02-22T15:43:34-05:00 | commit 2023-02-22T15:43:34-05:00 | Home/CSS RESPONSIVE/2/?
+166bd7e | author 2023-02-22T17:42:18-03:00 | commit 2023-02-22T17:42:18-03:00 | Update index.js
+b4120ae | author 2023-02-22T17:39:33-03:00 | commit 2023-02-22T17:39:33-03:00 | Update package.json
+a98ef48 | author 2023-02-22T17:39:04-03:00 | commit 2023-02-22T17:39:04-03:00 | Update actions.jsx
+dea630e | author 2023-02-22T17:38:37-03:00 | commit 2023-02-22T17:38:37-03:00 | Update db.js
+fcd8445 | author 2023-02-22T17:35:34-03:00 | commit 2023-02-22T17:35:34-03:00 | Update movies.js
+05ee42e | author 2023-02-22T17:35:10-03:00 | commit 2023-02-22T17:35:10-03:00 | Update index.js
+988b8db | author 2023-02-22T17:32:59-03:00 | commit 2023-02-22T17:32:59-03:00 | Merge pull request #386 from JuanCruzL/develop
+5431ef8 | author 2023-02-22T17:32:31-03:00 | commit 2023-02-22T17:32:31-03:00 | Merge branch 'main' into develop
+0c4a5d7 | author 2023-02-22T17:31:41-03:00 | commit 2023-02-22T17:31:41-03:00 | Merge pull request #385 from JuanCruzL/feature/reviewsAndLikes
+f6967c5 | author 2023-02-22T17:30:33-03:00 | commit 2023-02-22T17:30:33-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+a6156c3 | author 2023-02-22T17:30:12-03:00 | commit 2023-02-22T17:30:12-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+ac4e360 | author 2023-02-22T17:28:20-03:00 | commit 2023-02-22T17:28:20-03:00 | working on likes
+b0c90c9 | author 2023-02-22T17:27:39-03:00 | commit 2023-02-22T17:27:39-03:00 | Merge pull request #384 from JuanCruzL/sebastian
+21920ec | author 2023-02-22T17:26:25-03:00 | commit 2023-02-22T17:26:25-03:00 | cambie la ruta del ticket
+f440780 | author 2023-02-22T17:17:53-03:00 | commit 2023-02-22T17:17:53-03:00 | Merge pull request #383 from JuanCruzL/Dashboard
+4a05f1e | author 2023-02-22T17:16:24-03:00 | commit 2023-02-22T17:16:24-03:00 | sweet alert ticket
+133c3e4 | author 2023-02-22T15:45:17-04:00 | commit 2023-02-22T15:45:17-04:00 | Merge pull request #382 from JuanCruzL/Dashboard
+5554dbe | author 2023-02-22T16:42:44-03:00 | commit 2023-02-22T16:42:44-03:00 | Merge branch 'develop' into Dashboard
+654c5eb | author 2023-02-22T16:42:16-03:00 | commit 2023-02-22T16:42:16-03:00 | shop bag update
+217831c | author 2023-02-22T16:40:24-03:00 | commit 2023-02-22T16:40:24-03:00 | Merge pull request #381 from JuanCruzL/sebastian
+942cc5e | author 2023-02-22T16:40:09-03:00 | commit 2023-02-22T16:40:09-03:00 | Merge branch 'develop' into sebastian
+eade2e2 | author 2023-02-22T16:39:56-03:00 | commit 2023-02-22T16:39:56-03:00 | Merge pull request #380 from JuanCruzL/develop_David
+3b2ae72 | author 2023-02-22T14:38:26-05:00 | commit 2023-02-22T14:38:26-05:00 | Return succes Page
+579bc27 | author 2023-02-22T16:38:14-03:00 | commit 2023-02-22T16:38:14-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+59820cf | author 2023-02-22T16:37:50-03:00 | commit 2023-02-22T16:37:50-03:00 | mejore la logica de la seleccion de asientos
+b852a8b | author 2023-02-22T13:29:43-05:00 | commit 2023-02-22T13:29:43-05:00 | Home/CSS RESPONSIVE/1/?
+9a9e8c5 | author 2023-02-22T14:25:54-03:00 | commit 2023-02-22T14:25:54-03:00 | Merge pull request #379 from JuanCruzL/feature/home
+65a0ba2 | author 2023-02-22T12:22:58-05:00 | commit 2023-02-22T12:22:58-05:00 | Update index.js
+cd64e9a | author 2023-02-22T12:22:43-05:00 | commit 2023-02-22T12:22:43-05:00 | Update HomeCarrusel.jsx
+f5b7234 | author 2023-02-22T12:21:21-05:00 | commit 2023-02-22T12:21:21-05:00 | Solucion al carrusel HOME
+d302315 | author 2023-02-22T10:07:23-03:00 | commit 2023-02-22T10:07:23-03:00 | Merge pull request #378 from JuanCruzL/fix/all
+b33645b | author 2023-02-22T02:58:53-05:00 | commit 2023-02-22T02:58:53-05:00 | señal de que tienes algo en el Bag
+950839d | author 2023-02-22T02:24:20-05:00 | commit 2023-02-22T02:24:20-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into fix/all
+80df44f | author 2023-02-22T02:23:59-05:00 | commit 2023-02-22T02:23:59-05:00 | ...arreglado...denuevo
+b3915d2 | author 2023-02-22T03:46:49-03:00 | commit 2023-02-22T03:46:49-03:00 | Merge pull request #377 from JuanCruzL/fix/all
+40cd3da | author 2023-02-22T03:45:52-03:00 | commit 2023-02-22T03:45:52-03:00 | Merge branch 'develop' into fix/all
+1c4a1cd | author 2023-02-22T01:44:12-05:00 | commit 2023-02-22T01:44:12-05:00 | Mejoras para el css y esturctura del Dashboard
+eec05d5 | author 2023-02-22T02:10:32-04:00 | commit 2023-02-22T02:10:32-04:00 | Merge pull request #376 from JuanCruzL/sebastian
+e632394 | author 2023-02-22T03:10:12-03:00 | commit 2023-02-22T03:10:12-03:00 | Merge branch 'develop' into sebastian
+fb2688f | author 2023-02-22T03:09:19-03:00 | commit 2023-02-22T03:09:19-03:00 | Merge pull request #375 from JuanCruzL/Samuel
+841d446 | author 2023-02-22T03:09:02-03:00 | commit 2023-02-22T03:09:02-03:00 | Merge branch 'develop' into Samuel
+ebf23b8 | author 2023-02-22T03:07:47-03:00 | commit 2023-02-22T03:07:47-03:00 | limito el tiempo de reserva a 5min
+41c74bd | author 2023-02-22T02:07:09-04:00 | commit 2023-02-22T02:07:09-04:00 | Merge pull request #374 from JuanCruzL/sebastian
+9a976a9 | author 2023-02-22T03:05:32-03:00 | commit 2023-02-22T03:05:32-03:00 | Merge branch 'develop' into sebastian
+92ee9fd | author 2023-02-22T03:04:38-03:00 | commit 2023-02-22T03:04:38-03:00 | limite la ruta de creacion de screening para que no se repitan funciones
+6b419ae | author 2023-02-22T02:03:33-04:00 | commit 2023-02-22T02:03:33-04:00 | Merge branch 'develop' into Samuel
+7dc2da1 | author 2023-02-22T02:03:13-04:00 | commit 2023-02-22T02:03:13-04:00 | Merge branch 'develop' of github.com:Streisam/Henry-Cinema---FP into develop
+517e90f | author 2023-02-22T02:01:47-04:00 | commit 2023-02-22T02:01:47-04:00 | Merge pull request #373 from JuanCruzL/sebastian
+8a5cac6 | author 2023-02-22T02:00:21-04:00 | commit 2023-02-22T02:00:21-04:00 | fix/modelGenre to id integer
+f01561d | author 2023-02-22T01:59:05-04:00 | commit 2023-02-22T01:59:05-04:00 | Revert "fix/modelGenre to id integer"
+a9fd91a | author 2023-02-22T01:55:28-04:00 | commit 2023-02-22T01:55:28-04:00 | fix/modelGenre to id integer
+b0f3d14 | author 2023-02-22T02:49:37-03:00 | commit 2023-02-22T02:49:37-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+fe7078d | author 2023-02-22T02:49:10-03:00 | commit 2023-02-22T02:49:10-03:00 | cambie una constante next30days
+016ec94 | author 2023-02-22T02:39:00-03:00 | commit 2023-02-22T02:39:00-03:00 | Merge pull request #372 from Streisam/Samuel
+3310d35 | author 2023-02-22T01:38:31-04:00 | commit 2023-02-22T01:38:31-04:00 | Merge branch 'develop' into Samuel
+c2efc5c | author 2023-02-22T01:38:05-04:00 | commit 2023-02-22T01:38:05-04:00 | Merge pull request #371 from JuanCruzL/sebastian
+ab79074 | author 2023-02-22T01:36:26-04:00 | commit 2023-02-22T01:36:26-04:00 | fix/dashboard useEffect with localstorage utility
+fb528ed | author 2023-02-22T02:05:33-03:00 | commit 2023-02-22T02:05:33-03:00 | Merge branch 'develop' into sebastian
+1b13140 | author 2023-02-22T02:03:34-03:00 | commit 2023-02-22T02:03:34-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+4aa7fb4 | author 2023-02-22T02:01:57-03:00 | commit 2023-02-22T02:01:57-03:00 | correccion para inhabilitar el boton de reserve si no se seleccionaron todos los asientos
+7a21ce3 | author 2023-02-22T01:37:46-03:00 | commit 2023-02-22T01:37:46-03:00 | Merge pull request #370 from JuanCruzL/fix/all
+3ed4dc8 | author 2023-02-22T01:37:18-03:00 | commit 2023-02-22T01:37:18-03:00 | Merge branch 'develop' into fix/all
+b48e952 | author 2023-02-21T23:35:04-05:00 | commit 2023-02-21T23:35:04-05:00 | SearchbarScreengs y añadidos
+cba8926 | author 2023-02-22T01:30:04-03:00 | commit 2023-02-22T01:30:04-03:00 | Merge pull request #369 from JuanCruzL/feature/reviewsAndLikes
+31a8c55 | author 2023-02-22T01:29:31-03:00 | commit 2023-02-22T01:29:31-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+1ae0d60 | author 2023-02-22T01:29:18-03:00 | commit 2023-02-22T01:29:18-03:00 | Rename review.jsx to Review.jsx
+5e7ceb1 | author 2023-02-22T01:20:59-03:00 | commit 2023-02-22T01:20:59-03:00 | changed integer id to uuids
+1906c64 | author 2023-02-22T00:14:49-04:00 | commit 2023-02-22T00:14:49-04:00 | Merge pull request #367 from JuanCruzL/feature/reviewsAndLikes
+15826a3 | author 2023-02-22T01:14:22-03:00 | commit 2023-02-22T01:14:22-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+0783518 | author 2023-02-22T00:12:28-04:00 | commit 2023-02-22T00:12:28-04:00 | Merge pull request #368 from JuanCruzL/branchpm
+123e71d | author 2023-02-21T23:05:31-05:00 | commit 2023-02-21T23:05:31-05:00 | Merge branch 'develop' into branchpm
+3e4baa3 | author 2023-02-21T23:04:49-05:00 | commit 2023-02-21T23:04:49-05:00 | showscreening
+271e72a | author 2023-02-22T01:00:45-03:00 | commit 2023-02-22T01:00:45-03:00 | reviews finished
+1c4f6ae | author 2023-02-22T00:59:48-03:00 | commit 2023-02-22T00:59:48-03:00 | Merge pull request #366 from JuanCruzL/Dashboard
+660ed38 | author 2023-02-22T00:59:20-03:00 | commit 2023-02-22T00:59:20-03:00 | Merge branch 'develop' into Dashboard
+a1599c8 | author 2023-02-22T00:58:51-03:00 | commit 2023-02-22T00:58:51-03:00 | Merge pull request #365 from JuanCruzL/sebastian
+98c9db7 | author 2023-02-22T00:56:02-03:00 | commit 2023-02-22T00:56:02-03:00 | nothingMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+87c8710 | author 2023-02-22T00:55:55-03:00 | commit 2023-02-22T00:55:55-03:00 | forms fixed
+137850d | author 2023-02-22T00:51:58-03:00 | commit 2023-02-22T00:51:58-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+c8f2aa2 | author 2023-02-22T00:50:57-03:00 | commit 2023-02-22T00:50:57-03:00 | mejore la logica de la reserva
+4aa61cd | author 2023-02-21T23:49:24-04:00 | commit 2023-02-21T23:49:24-04:00 | Merge pull request #364 from JuanCruzL/develop_David
+63c15bb | author 2023-02-21T22:48:19-05:00 | commit 2023-02-21T22:48:19-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into develop_David
+7224d7b | author 2023-02-21T22:48:01-05:00 | commit 2023-02-21T22:48:01-05:00 | Pasarela Pagos
+0fbda0b | author 2023-02-21T23:37:39-03:00 | commit 2023-02-21T23:37:39-03:00 | Merge pull request #363 from JuanCruzL/branchpm
+cc8ef5a | author 2023-02-21T23:37:26-03:00 | commit 2023-02-21T23:37:26-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+cac2426 | author 2023-02-21T23:35:41-03:00 | commit 2023-02-21T23:35:41-03:00 | hice cambios en la logica de seating
+c563880 | author 2023-02-21T23:34:34-03:00 | commit 2023-02-21T23:34:34-03:00 | Merge branch 'develop' into branchpm
+64cf85b | author 2023-02-21T23:34:19-03:00 | commit 2023-02-21T23:34:19-03:00 | Merge pull request #362 from JuanCruzL/develop_David
+c3a2692 | author 2023-02-21T22:49:46-03:00 | commit 2023-02-21T22:49:46-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+3badd2b | author 2023-02-21T20:45:37-05:00 | commit 2023-02-21T20:45:37-05:00 | search
+18821ad | author 2023-02-21T22:39:59-03:00 | commit 2023-02-21T22:39:59-03:00 | update
+3925c4b | author 2023-02-21T20:27:28-05:00 | commit 2023-02-21T20:27:28-05:00 | searchbar
+035ac55 | author 2023-02-21T20:27:09-05:00 | commit 2023-02-21T20:27:09-05:00 | Merge branch 'develop' into develop_David
+afca0c4 | author 2023-02-21T20:26:34-05:00 | commit 2023-02-21T20:26:34-05:00 | Pasarela de pagos actualizada
+1c8ab96 | author 2023-02-21T20:17:08-05:00 | commit 2023-02-21T20:17:08-05:00 | searchbar
+a24d908 | author 2023-02-21T22:07:25-03:00 | commit 2023-02-21T22:07:25-03:00 | update
+7d3fc5e | author 2023-02-21T22:06:29-03:00 | commit 2023-02-21T22:06:29-03:00 | more updates
+60fa9b0 | author 2023-02-21T22:04:24-03:00 | commit 2023-02-21T22:04:24-03:00 | Merge pull request #361 from Streisam/Samuel
+195a4bc | author 2023-02-21T21:04:07-04:00 | commit 2023-02-21T21:04:07-04:00 | Merge branch 'develop' into Samuel
+860f022 | author 2023-02-21T21:02:52-04:00 | commit 2023-02-21T21:02:52-04:00 | Merge pull request #360 from JuanCruzL/branchpm
+d7496d4 | author 2023-02-21T21:02:05-04:00 | commit 2023-02-21T21:02:05-04:00 | Merge branch 'develop' into Samuel
+2211475 | author 2023-02-21T21:00:13-04:00 | commit 2023-02-21T21:00:13-04:00 | fix/buttonDashboard now can appear even if you redirection or reload the page
+0f2acb1 | author 2023-02-21T19:59:44-05:00 | commit 2023-02-21T19:59:44-05:00 | funciones
+65638a8 | author 2023-02-21T21:26:47-03:00 | commit 2023-02-21T21:26:47-03:00 | update
+8d6952f | author 2023-02-21T21:20:59-03:00 | commit 2023-02-21T21:20:59-03:00 | merge conflixts fixed
+0234f15 | author 2023-02-21T21:20:02-03:00 | commit 2023-02-21T21:20:02-03:00 | merge conflicts fixed
+ec3e6f4 | author 2023-02-21T21:19:09-03:00 | commit 2023-02-21T21:19:09-03:00 | commit to pull
+ff46218 | author 2023-02-21T21:12:55-03:00 | commit 2023-02-21T21:12:55-03:00 | update
+0b45bc1 | author 2023-02-21T21:12:11-03:00 | commit 2023-02-21T21:12:11-03:00 | updates
+f0ec69b | author 2023-02-21T20:33:13-03:00 | commit 2023-02-21T20:33:13-03:00 | Merge pull request #359 from JuanCruzL/develop_David
+0f91020 | author 2023-02-21T18:32:46-05:00 | commit 2023-02-21T18:32:46-05:00 | Merge branch 'develop' into develop_David
+5ae1d58 | author 2023-02-21T18:18:22-05:00 | commit 2023-02-21T18:18:22-05:00 | Merge pull request #358 from JuanCruzL/sebastian
+45becf2 | author 2023-02-21T18:15:37-05:00 | commit 2023-02-21T18:15:37-05:00 | Merge branch 'develop' into develop_David
+22524b9 | author 2023-02-21T18:14:27-05:00 | commit 2023-02-21T18:14:27-05:00 | Modificación pasarela de pago
+8331fe3 | author 2023-02-21T19:50:06-03:00 | commit 2023-02-21T19:50:06-03:00 | advances on reviews and likes
+ec2b70d | author 2023-02-21T19:48:03-03:00 | commit 2023-02-21T19:48:03-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into sebastian
+dbbfafb | author 2023-02-21T19:46:53-03:00 | commit 2023-02-21T19:46:53-03:00 | acomode el codigo
+d550cc6 | author 2023-02-21T18:38:14-04:00 | commit 2023-02-21T18:38:14-04:00 | Merge pull request #357 from JuanCruzL/fix/all
+db9311d | author 2023-02-21T17:36:40-05:00 | commit 2023-02-21T17:36:40-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into fix/all
+406cf1c | author 2023-02-21T17:35:54-05:00 | commit 2023-02-21T17:35:54-05:00 | css movies
+93e7e7e | author 2023-02-21T17:15:14-05:00 | commit 2023-02-21T17:15:14-05:00 | Merge pull request #356 from JuanCruzL/fix/all
+cf7635d | author 2023-02-21T17:14:53-05:00 | commit 2023-02-21T17:14:53-05:00 | Merge branch 'develop' into fix/all
+89019eb | author 2023-02-21T16:55:47-05:00 | commit 2023-02-21T16:55:47-05:00 | arreglos 3
+ef6378b | author 2023-02-21T18:55:25-03:00 | commit 2023-02-21T18:55:25-03:00 | Merge pull request #355 from JuanCruzL/fix/all
+c73ebe1 | author 2023-02-21T16:44:04-05:00 | commit 2023-02-21T16:44:04-05:00 |  bug 1
+f157540 | author 2023-02-21T16:42:26-05:00 | commit 2023-02-21T16:42:26-05:00 |  bug 1
+88876e0 | author 2023-02-21T16:22:29-05:00 | commit 2023-02-21T16:22:29-05:00 | enserio ....
+9074e6b | author 2023-02-21T18:18:49-03:00 | commit 2023-02-21T18:18:49-03:00 | updateMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+1bb8d89 | author 2023-02-21T18:18:26-03:00 | commit 2023-02-21T18:18:26-03:00 | Merge pull request #354 from JuanCruzL/fix/all
+693c9fc | author 2023-02-21T16:18:13-05:00 | commit 2023-02-21T16:18:13-05:00 | Merge branch 'develop' into fix/all
+b99d7e3 | author 2023-02-21T16:17:35-05:00 | commit 2023-02-21T16:17:35-05:00 | arreglo 2
+438151c | author 2023-02-21T16:13:51-05:00 | commit 2023-02-21T16:13:51-05:00 | arreglo 1
+588f801 | author 2023-02-21T17:13:03-04:00 | commit 2023-02-21T17:13:03-04:00 | Merge pull request #353 from JuanCruzL/feature/reviewsAndLikes
+692277d | author 2023-02-21T18:12:40-03:00 | commit 2023-02-21T18:12:40-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+e01eba4 | author 2023-02-21T18:09:46-03:00 | commit 2023-02-21T18:09:46-03:00 | fixed local things
+bed88ff | author 2023-02-21T18:08:41-03:00 | commit 2023-02-21T18:08:41-03:00 | updateMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+cbcfd46 | author 2023-02-21T18:07:53-03:00 | commit 2023-02-21T18:07:53-03:00 | Merge pull request #352 from JuanCruzL/fix/all
+5346cf3 | author 2023-02-21T18:07:38-03:00 | commit 2023-02-21T18:07:38-03:00 | Merge branch 'develop' into fix/all
+2e65527 | author 2023-02-21T18:06:20-03:00 | commit 2023-02-21T18:06:20-03:00 | updateMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+492b9ca | author 2023-02-21T16:06:11-05:00 | commit 2023-02-21T16:06:11-05:00 | arreglo shop CSS
+a0035d1 | author 2023-02-21T18:05:53-03:00 | commit 2023-02-21T18:05:53-03:00 | Merge pull request #351 from JuanCruzL/branchpm
+3c897cd | author 2023-02-21T16:04:53-05:00 | commit 2023-02-21T16:04:53-05:00 | nav
+f09b8ba | author 2023-02-21T16:04:07-05:00 | commit 2023-02-21T16:04:07-05:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into branchpm
+d93ecfd | author 2023-02-21T16:03:07-05:00 | commit 2023-02-21T16:03:07-05:00 | nav
+a950bb7 | author 2023-02-21T18:02:54-03:00 | commit 2023-02-21T18:02:54-03:00 | nothingMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+8bc9bd6 | author 2023-02-21T18:02:44-03:00 | commit 2023-02-21T18:02:44-03:00 | updates
+60896e0 | author 2023-02-21T18:01:42-03:00 | commit 2023-02-21T18:01:42-03:00 | Merge pull request #350 from JuanCruzL/kobranch
+84f22a1 | author 2023-02-21T15:50:11-05:00 | commit 2023-02-21T15:50:11-05:00 | Merge branch 'develop' into kobranch
+482d10a | author 2023-02-21T15:45:36-05:00 | commit 2023-02-21T15:45:36-05:00 | nav
+a87f3a1 | author 2023-02-21T17:37:39-03:00 | commit 2023-02-21T17:37:39-03:00 | Merge pull request #349 from JuanCruzL/develop_David
+6316d04 | author 2023-02-21T15:36:53-05:00 | commit 2023-02-21T15:36:53-05:00 | Merge branch 'develop' into develop_David
+703bbb5 | author 2023-02-21T15:36:21-05:00 | commit 2023-02-21T15:36:21-05:00 | Pasarela de pagos
+9ce51e8 | author 2023-02-21T15:33:23-05:00 | commit 2023-02-21T15:33:23-05:00 | Merge pull request #348 from JuanCruzL/sebastian
+779d8f6 | author 2023-02-21T17:32:12-03:00 | commit 2023-02-21T17:32:12-03:00 | solucion de bug por id en ticket
+30216e8 | author 2023-02-21T17:24:03-03:00 | commit 2023-02-21T17:24:03-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into develop
+b0f6f62 | author 2023-02-21T17:21:06-03:00 | commit 2023-02-21T17:21:06-03:00 | cree el objeto para enviar a la bolsa
+343f4eb | author 2023-02-21T16:57:43-03:00 | commit 2023-02-21T16:57:43-03:00 | dashupdate
+3f2e283 | author 2023-02-21T16:55:13-03:00 | commit 2023-02-21T16:55:13-03:00 | new update
+f751722 | author 2023-02-21T16:53:25-03:00 | commit 2023-02-21T16:53:25-03:00 | Merge pull request #347 from JuanCruzL/emaNewBranch
+7664d8f | author 2023-02-21T16:49:08-03:00 | commit 2023-02-21T16:49:08-03:00 | form update
+97c6754 | author 2023-02-21T16:36:14-03:00 | commit 2023-02-21T16:36:14-03:00 | Update
+44e0c89 | author 2023-02-21T16:17:58-03:00 | commit 2023-02-21T16:17:58-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+afeedd2 | author 2023-02-21T16:12:19-03:00 | commit 2023-02-21T16:12:19-03:00 | updateMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into develop
+900a19f | author 2023-02-21T16:04:10-03:00 | commit 2023-02-21T16:04:10-03:00 | update
+2f50cc9 | author 2023-02-21T15:59:59-03:00 | commit 2023-02-21T15:59:59-03:00 | commitMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+bbe0bfe | author 2023-02-21T15:57:33-03:00 | commit 2023-02-21T15:57:33-03:00 | Merge pull request #346 from JuanCruzL/fix/all
+122043a | author 2023-02-21T15:57:08-03:00 | commit 2023-02-21T15:57:08-03:00 | Merge branch 'develop' into fix/all
+c7fc86d | author 2023-02-21T13:56:27-05:00 | commit 2023-02-21T13:56:27-05:00 | inviShop
+3954c90 | author 2023-02-21T13:43:38-05:00 | commit 2023-02-21T13:43:38-05:00 | Merge pull request #345 from JuanCruzL/fix/all
+8883410 | author 2023-02-21T13:42:11-05:00 | commit 2023-02-21T13:42:11-05:00 | shop/añadidos
+b884365 | author 2023-02-21T15:14:51-03:00 | commit 2023-02-21T15:14:51-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+a8e73de | author 2023-02-21T15:14:43-03:00 | commit 2023-02-21T15:14:43-03:00 | various changes
+b7103fa | author 2023-02-21T14:50:34-03:00 | commit 2023-02-21T14:50:34-03:00 | Update movies.js
+5b50235 | author 2023-02-21T14:30:51-03:00 | commit 2023-02-21T14:30:51-03:00 | more updatesMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+25ecc4c | author 2023-02-21T14:30:15-03:00 | commit 2023-02-21T14:30:15-03:00 | Merge pull request #344 from JuanCruzL/fix/all
+eebe034 | author 2023-02-21T14:29:58-03:00 | commit 2023-02-21T14:29:58-03:00 | Merge branch 'develop' into fix/all
+2e9eaf8 | author 2023-02-21T14:28:42-03:00 | commit 2023-02-21T14:28:42-03:00 | Update index.js
+f838797 | author 2023-02-21T14:28:19-03:00 | commit 2023-02-21T14:28:19-03:00 | Update movies.js
+a3364f5 | author 2023-02-21T12:26:39-05:00 | commit 2023-02-21T12:26:39-05:00 | TIENDITA
+270a713 | author 2023-02-21T14:25:32-03:00 | commit 2023-02-21T14:25:32-03:00 | Update index.js
+7d05331 | author 2023-02-21T14:23:50-03:00 | commit 2023-02-21T14:23:50-03:00 | Merge pull request #343 from JuanCruzL/develop
+72c4a60 | author 2023-02-21T14:23:39-03:00 | commit 2023-02-21T14:23:39-03:00 | Merge branch 'main' into develop
+ddc8de5 | author 2023-02-21T14:23:16-03:00 | commit 2023-02-21T14:23:16-03:00 | new updatesMerge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into Dashboard
+92475c9 | author 2023-02-21T14:22:16-03:00 | commit 2023-02-21T14:22:16-03:00 | Merge pull request #342 from JuanCruzL/feature/reviewsAndLikes
+c41b5ce | author 2023-02-21T14:21:15-03:00 | commit 2023-02-21T14:21:15-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+508920f | author 2023-02-21T14:20:11-03:00 | commit 2023-02-21T14:20:11-03:00 | added button to post review (not working yet)
+1d37a45 | author 2023-02-21T14:18:24-03:00 | commit 2023-02-21T14:18:24-03:00 | fix token
+cf4dd50 | author 2023-02-21T14:16:35-03:00 | commit 2023-02-21T14:16:35-03:00 | updates
+ff60f8e | author 2023-02-21T14:14:58-03:00 | commit 2023-02-21T14:14:58-03:00 | Merge pull request #341 from JuanCruzL/feature/reviewsAndLikes
+bd4e96e | author 2023-02-21T14:14:36-03:00 | commit 2023-02-21T14:14:36-03:00 | Merge branch 'develop' of https://github.com/JuanCruzL/Henry-Cinema---FP into feature/reviewsAndLikes
+539df77 | author 2023-02-21T14:11:48-03:00 | commit 2023-02-21T14:11:48-03:00 | more updates
+9b329ff | author 2023-02-21T14:10:39-03:00 | commit 2023-02-21T14:10:39-03:00 | some changes
+f9c08a2 | author 2023-02-21T14:01:11-03:00 | commit 2023-02-21T14:01:11-03:00 | Merge branch 'develop' into feature/reviewsAndLikes
+6d6441f | author 2023-02-21T13:59:51-03:00 | commit 2023-02-21T13:59:51-03:00 | working on reviews and likes
+b5de441 | author 2023-02-21T13:41:34-03:00 | commit 2023-02-21T13:41:34-03:00 | Merge pull request #339 from JuanCruzL/kobranch
+c2f36dd | author 2023-02-21T13:41:15-03:00 | commit 2023-02-21T13:41:15-03:00 | Merge branch 'develop' into kobranch
+570a99d | author 2023-02-21T13:41:03-03:00 | commit 2023-02-21T13:41:03-03:00 | Merge pull request #340 from JuanCruzL/sebastian
+2f4ad53 | author 2023-02-21T13:33:22-03:00 | commit 2023-02-21T13:33:22-03:00 | Limite el tiempo de reserva a 5 minutos o hasta que sea pagado. agregue una propiedad al modelo de asientos para poder limitar la reserva a 5min
+413eef7 | author 2023-02-21T12:09:27-03:00 | commit 2023-02-21T12:09:27-03:00 | added

@@ -1,0 +1,300 @@
+ccd9b8b7 | author 2026-12-15T23:42:15+10:00 | commit 2026-12-15T23:42:15+10:00 | docs: set maintainer funding and contribution expectations
+e72a464f | author 2026-12-11T01:36:03-05:00 | commit 2026-12-11T16:36:03+10:00 | auth: match group rules only for exactly username spelling (#1228)
+f8e37d96 | author 2026-12-06T15:39:27+10:00 | commit 2026-12-06T15:39:27+10:00 | ci: fix setup warnings and flakes (#1226)
+85591d0f | author 2026-12-06T01:18:00+10:00 | commit 2026-12-06T01:18:00+10:00 | build: eliminate compiler and CI warnings (#1224)
+298c4291 | author 2026-12-06T00:37:13+10:00 | commit 2026-12-06T00:37:13+10:00 | fileflags: rename the option to --preserve-nodump (#1225)
+70a6dffe | author 2026-12-05T06:36:41-08:00 | commit 2026-12-06T00:36:41+10:00 | options: reject integer overflow in --stop-at (#1223)
+0cf652c5 | author 2026-12-05T01:50:38+10:00 | commit 2026-12-05T01:50:38+10:00 | receiver: simplify device writes and pathname handling (#1221)
+3a2df68b | author 2026-12-05T01:44:27+10:00 | commit 2026-12-05T01:44:27+10:00 | fileio: retain unwritten bytes after a failed flush (#1220)
+76773868 | author 2026-12-05T01:19:46+10:00 | commit 2026-12-05T01:19:46+10:00 | ci: share VM host package setup (#1222)
+305e73bf | author 2026-12-04T09:11:36-05:00 | commit 2026-12-05T00:11:36+10:00 | generator: add a logical file transfer budget (#1022)
+a9770f54 | author 2026-12-05T01:06:32+11:00 | commit 2026-12-05T00:06:32+10:00 | fileflags: preserve nodump on local FreeBSD transfers (#894)
+769e0abf | author 2026-12-05T00:04:29+10:00 | commit 2026-12-05T00:04:29+10:00 | ci: queue master runs
+e7fc45e7 | author 2026-12-04T21:23:52+10:00 | commit 2026-12-04T21:23:52+10:00 | testsuite: make full-write block count deterministic
+1be121c3 | author 2026-12-04T21:21:10+10:00 | commit 2026-12-04T21:21:10+10:00 | testsuite: avoid preserving daemon module root time
+aee8f3d4 | author 2026-12-04T20:07:17+10:00 | commit 2026-12-04T20:07:17+10:00 | receiver: preserve destination prefixes during sparse append (#1218)
+adfb1e8f | author 2026-12-04T18:05:28+08:00 | commit 2026-12-04T20:05:28+10:00 | daemon: support PROXY protocol on filesystem Unix sockets (#1205)
+970ade59 | author 2026-12-04T18:05:11+08:00 | commit 2026-12-04T20:05:11+10:00 | syscall: use getentropy for temporary file names (#1208)
+94c4b531 | author 2026-12-04T05:03:40-05:00 | commit 2026-12-04T20:03:40+10:00 | daemon: pad module names in the module list to the longest (#1213)
+60b2ccf6 | author 2026-12-04T12:02:35+02:00 | commit 2026-12-04T20:02:35+10:00 | sender: support exact-size local FIFO transfers on Linux (#1150)
+46c031c9 | author 2026-12-04T02:01:43-08:00 | commit 2026-12-04T20:01:43+10:00 | options: reject trailing text and overflow in --stop-after (#1206)
+17c055d1 | author 2026-12-04T18:01:19+08:00 | commit 2026-12-04T20:01:19+10:00 | generator: create child directories before restoring read-only permissions (#1214)
+b2abe584 | author 2026-12-04T11:00:51+01:00 | commit 2026-12-04T20:00:51+10:00 | docs: add SLES and openSUSE to the package summary (#1215)
+c662571e | author 2026-12-04T18:00:16+08:00 | commit 2026-12-04T20:00:16+10:00 | docs: clarify --relative behavior with --files-from (#1212)
+a6e63c38 | author 2026-12-04T15:47:13+10:00 | commit 2026-12-04T15:47:13+10:00 | syscall: restore nested Unix sockets through checked parents (#1210)
+02e630a2 | author 2026-12-03T23:54:17+10:00 | commit 2026-12-03T23:54:17+10:00 | progress: show unknown ETA when data remains at zero rate (#1207)
+4da56401 | author 2026-11-28T17:28:08+10:00 | commit 2026-11-28T17:28:08+10:00 | ci: restore LLVM packages and verify blocked endpoint reporting
+df0bb4e0 | author 2026-11-27T16:48:38+10:00 | commit 2026-11-27T16:48:38+10:00 | ci: isolate Ubuntu package sources and report blocked interop
+ca3f0683 | author 2026-11-27T01:00:47-05:00 | commit 2026-11-27T16:00:47+10:00 | alt-dest: add per-directory compare and copy bases (#1016)
+30f649d4 | author 2026-11-26T11:00:22+01:00 | commit 2026-11-26T20:00:22+10:00 | receiver: log successful file placement (#442)
+4f993ff1 | author 2026-11-26T01:09:33-08:00 | commit 2026-11-26T19:09:33+10:00 | flist: skip marked source directories in local copies (#747)
+19157821 | author 2026-11-26T09:01:20+01:00 | commit 2026-11-26T18:01:20+10:00 | progress: exclude skipped files from full-list progress2 totals (#1203)
+02cfb762 | author 2026-11-25T11:36:03+00:00 | commit 2026-11-25T21:36:03+10:00 | fake-super: add --chmod-dest for backup permissions (#751)
+cc4eed0e | author 2026-11-25T19:35:59+08:00 | commit 2026-11-25T21:35:59+10:00 | daemon: match named Unix sockets in module access rules (#1164)
+ebe5e2d0 | author 2026-11-24T13:11:05+05:30 | commit 2026-11-24T17:41:05+10:00 | backup: preserve deleted directories and fail on copy errors (#967)
+0efa0980 | author 2026-11-23T14:43:01-07:00 | commit 2026-11-24T07:43:01+10:00 | sockopts: support many more socket options, including strings (#514)
+88610d37 | author 2026-11-23T14:09:10+01:00 | commit 2026-11-23T23:09:10+10:00 | generator: preserve newer destination symlinks with --update-links (#198)
+a646c621 | author 2026-11-23T13:19:20+01:00 | commit 2026-11-23T22:19:20+10:00 | rrsync: add -log to record every transfer (#1153)
+8434b789 | author 2026-11-23T12:05:38+02:00 | commit 2026-11-23T20:05:38+10:00 | auth: introducing PAM account management for daemon (#1109)
+2a950b13 | author 2026-11-23T23:03:35+13:00 | commit 2026-11-23T20:03:35+10:00 | checksum: send keepalives during file-list hashing (#1031)
+aac7958f | author 2026-11-23T09:59:48+01:00 | commit 2026-11-23T18:59:48+10:00 | style: remove trailing blank lines (#1197)
+567adf32 | author 2026-11-23T00:37:12-07:00 | commit 2026-11-23T17:37:12+10:00 | generator: skip source directories missing at the destination (#595)
+a885bad0 | author 2026-11-23T17:15:54+10:00 | commit 2026-11-23T17:15:54+10:00 | ci: add cppcheck and upgrade to Clang 23 (#1201)
+f56b777f | author 2026-11-23T16:47:43+10:00 | commit 2026-11-23T16:47:43+10:00 | docs: clarify receiver confinement for --keep-dirlinks (#1202)
+556c29bc | author 2026-11-23T07:30:38+10:00 | commit 2026-11-23T07:30:38+10:00 | ci: run ShellCheck on all tracked shell scripts (#1198)
+8491f22c | author 2026-11-22T21:53:43+01:00 | commit 2026-11-23T06:53:43+10:00 | style: normalise indentation in shell scripts (#1193)
+7ace2fe6 | author 2026-11-22T22:39:38+08:00 | commit 2026-11-23T00:39:38+10:00 | rsync-ssl: verify IP address certificates with OpenSSL (#1036)
+f13098fc | author 2026-11-23T01:00:02+11:00 | commit 2026-11-23T01:00:02+11:00 | ci: run the full matrix for every master push
+e7ba8c83 | author 2026-11-22T08:54:58-05:00 | commit 2026-11-22T23:54:58+10:00 | systemd: add an opt-in daemon hardening drop-in (#800)
+75bd1690 | author 2026-11-23T00:40:22+11:00 | commit 2026-11-23T00:40:22+11:00 | io: restart writes interrupted by child exit
+cb1d0520 | author 2026-11-22T14:15:11+01:00 | commit 2026-11-22T23:15:11+10:00 | build: resolve static OpenSSL link dependencies (#426)
+12671050 | author 2026-11-22T14:06:17+01:00 | commit 2026-11-22T23:06:17+10:00 | generator: add --time-only for existing destination files (#719)
+d2de1561 | author 2026-11-22T14:58:04+02:00 | commit 2026-11-22T22:58:04+10:00 | checksum: add opt-in SHA-256 transfer checksums (#1007)
+728585e0 | author 2026-11-22T12:38:43+01:00 | commit 2026-11-22T21:38:43+10:00 | daemon: add an opt-in vendor configuration fallback (#551)
+3b83f5f1 | author 2026-11-22T12:23:07+01:00 | commit 2026-11-22T21:23:07+10:00 | options: allow --files-from listings without a destination (#473)
+2c313324 | author 2026-11-22T19:03:25+08:00 | commit 2026-11-22T21:03:25+10:00 | progress: keep progress2 ETA until the transfer ends (#816)
+ade22c89 | author 2026-11-22T20:31:07+10:00 | commit 2026-11-22T20:31:07+10:00 | hlink: prevent stalls after a failed transfer (#1192)
+6320ec2f | author 2026-11-22T20:10:55+11:00 | commit 2026-11-22T20:10:55+11:00 | ci: move archived peer checks into Diagnostics
+50fd8695 | author 2026-11-22T20:10:54+11:00 | commit 2026-11-22T20:10:54+11:00 | syscall: recover from concurrent logfile creation
+3ef1fc81 | author 2026-11-22T19:41:30+11:00 | commit 2026-11-22T19:41:30+11:00 | ci: share archived-peer build and stage checks
+a645ef12 | author 2026-11-22T18:49:54+11:00 | commit 2026-11-22T18:49:54+11:00 | ci: stabilise interoperability rendezvous
+1f5801d9 | author 2026-11-22T14:14:46+08:00 | commit 2026-11-22T16:14:46+10:00 | log: fail on write or flush errors (#780)
+c9c966fa | author 2026-11-22T14:11:34+08:00 | commit 2026-11-22T16:11:34+10:00 | checksum: guard the AVX2 assembly benchmark (#501)
+8c6dadb4 | author 2026-11-22T15:52:04+10:00 | commit 2026-11-22T15:52:04+10:00 | generator: reuse checked link-dest parent descriptors (#1184)
+8129af11 | author 2026-11-22T14:37:50+10:00 | commit 2026-11-22T14:37:50+10:00 | docs: clarify symlink copy option summaries (#1190)
+6c7594f9 | author 2026-11-22T15:36:55+11:00 | commit 2026-11-22T15:36:55+11:00 | testsuite: require rsync 2.6.3 for the inplace test
+52aff41c | author 2026-11-22T05:24:41+01:00 | commit 2026-11-22T14:24:41+10:00 | qual: fix shellcheck notices (#1186)
+3f602b39 | author 2026-11-21T23:23:33-05:00 | commit 2026-11-22T14:23:33+10:00 | checksum: add SHA-3 (FIPS 202) via OpenSSL EVP (#893)
+6a0e3e68 | author 2026-11-22T05:19:11+01:00 | commit 2026-11-22T14:19:11+10:00 | docs: fix markdown files (mdformat & spelling) (#1185)
+0c088690 | author 2026-11-22T15:06:10+11:00 | commit 2026-11-22T15:06:10+11:00 | testsuite: cover daemon file creation and directory links
+9429d941 | author 2026-11-22T04:44:26+01:00 | commit 2026-11-22T13:44:26+10:00 | qual: cppcheck fixes in c-files (one commit per issue) (#1188)
+99af08c3 | author 2026-11-22T04:19:57+01:00 | commit 2026-11-22T13:19:57+10:00 | chore: fix typos (#1187)
+90360b91 | author 2026-11-21T11:05:12+01:00 | commit 2026-11-21T20:05:12+10:00 | chore: remove trailing whitespaces (#985)
+9696b6e5 | author 2026-11-21T06:29:48-03:00 | commit 2026-11-21T19:29:48+10:00 | configure: support repacks without bundled popt and zlib (#608)
+a24600a3 | author 2026-11-21T11:11:00+02:00 | commit 2026-11-21T19:11:00+10:00 | daemon: return success after listing modules (#639)
+599c7630 | author 2026-11-21T16:50:13+08:00 | commit 2026-11-21T18:50:13+10:00 | chore: missing deps in makefile (#803)
+f921dd8e | author 2026-11-21T09:38:36+01:00 | commit 2026-11-21T18:38:36+10:00 | xattrs: expand coverage and fix metadata preservation (#781)
+c569a460 | author 2026-11-21T19:07:01+11:00 | commit 2026-11-21T19:07:01+11:00 | ci: track overlapping Termux bootstrap installers
+7a41e95d | author 2026-11-21T07:44:51+01:00 | commit 2026-11-21T16:44:51+10:00 | qual: Executable bit for files with shebang (#984)
+f915b370 | author 2026-11-21T06:39:55+00:00 | commit 2026-11-21T16:39:55+10:00 | .editorconfig: help maintain consistent style (#947)
+fa340bd5 | author 2026-11-21T19:36:34+13:00 | commit 2026-11-21T16:36:34+10:00 | Missing connections when the config is not re-readable. (#1102)
+37b271ef | author 2026-11-20T22:34:27-08:00 | commit 2026-11-21T16:34:27+10:00 | version: clarify the GNU GPL notice (#623)
+fa69dd69 | author 2026-11-21T10:58:25+11:00 | commit 2026-11-21T10:58:25+11:00 | testsuite: qualify protocol variants and guard archived peers
+348c2531 | author 2026-11-20T18:06:22+11:00 | commit 2026-11-20T18:18:25+11:00 | ci: recover from overlapping Termux bootstrap
+84b42a3c | author 2026-11-20T08:03:44+01:00 | commit 2026-11-20T17:03:44+10:00 | rrsync: sender support for --ignore-missing-args (#1174)
+1d362040 | author 2026-11-20T16:30:23+10:00 | commit 2026-11-20T16:30:23+10:00 | options: parse keywords and sizes consistently across locales (#1183)
+bed70ee2 | author 2026-11-20T15:40:49+10:00 | commit 2026-11-20T15:40:49+10:00 | log: preserve complete logfile records (#1182)
+7410a2e6 | author 2026-11-20T14:55:46+11:00 | commit 2026-11-20T14:55:46+11:00 | testsuite: pin the seed for checksum statistics tests
+f785bc30 | author 2026-11-20T13:02:27+10:00 | commit 2026-11-20T13:02:27+10:00 | rsync: tolerate optional chmod refusals (#1178)
+94af09c3 | author 2026-11-20T08:19:44+11:00 | commit 2026-11-20T08:19:44+11:00 | ci: reuse interoperability inputs and checks
+0d0b5b03 | author 2026-11-20T08:19:44+11:00 | commit 2026-11-20T08:19:44+11:00 | ci: share helper checks and testsuite recipes
+50706987 | author 2026-11-20T03:27:09+11:00 | commit 2026-11-20T03:27:09+11:00 | ci: avoid duplicate interoperability artefact reads
+3808a483 | author 2026-11-20T03:10:34+11:00 | commit 2026-11-20T03:10:35+11:00 | ci: bound interoperability GH reads
+be0eea43 | author 2026-11-19T17:03:35+10:00 | commit 2026-11-19T17:03:35+10:00 | hlink: recover from a failed source open (#1179)
+2ceb832c | author 2026-11-17T06:20:10+02:00 | commit 2026-11-17T14:20:10+10:00 | syscall: munge symlink targets at creation (#1152)
+64e6b1d5 | author 2026-11-17T06:03:31+02:00 | commit 2026-11-17T14:03:31+10:00 | syscall: traverse unstatable intermediate directories (#1171)
+a6744089 | author 2026-11-17T14:04:23+11:00 | commit 2026-11-17T14:04:23+11:00 | ci: coordinate interoperability startup
+62fc1eee | author 2026-11-17T07:50:26+11:00 | commit 2026-11-17T07:50:26+11:00 | testsuite: fix release-stage peer selection test
+62e49f5b | author 2026-11-17T07:21:43+11:00 | commit 2026-11-17T07:21:43+11:00 | testsuite: decouple peer fixture from current version
+7d277d54 | author 2026-11-17T07:04:15+11:00 | commit 2026-11-17T07:04:15+11:00 | testsuite: accept release-stage versions
+3723aec5 | author 2026-11-17T06:57:06+11:00 | commit 2026-11-17T06:57:06+11:00 | ci: retry transient artifact server errors
+85ad31cc | author 2026-11-17T06:50:30+11:00 | commit 2026-11-17T06:50:30+11:00 | version: bump to 4.0.0dev
+2d86f544 | author 2026-11-17T06:06:24+11:00 | commit 2026-11-17T06:06:24+11:00 | ci: retry transient artifact downloads
+71ff2250 | author 2026-11-17T05:36:16+11:00 | commit 2026-11-17T05:36:16+11:00 | acls: handle EOPNOTSUPP for default ACLs
+00e068bb | author 2026-11-17T05:36:16+11:00 | commit 2026-11-17T05:36:16+11:00 | testsuite: avoid Cygwin signal-handler race
+719bbc0b | author 2026-11-17T05:36:11+11:00 | commit 2026-11-17T05:36:11+11:00 | ci: fix Cygwin and Solaris runner setup
+9b89424b | author 2026-11-15T19:45:49+11:00 | commit 2026-11-15T19:45:49+11:00 | ci: disable Solaris VM time synchronisation
+00bf4067 | author 2026-11-15T19:45:48+11:00 | commit 2026-11-15T19:45:48+11:00 | testsuite: parse explicit transfer statistics
+0ca5fb29 | author 2026-11-15T16:26:04+11:00 | commit 2026-11-15T16:26:04+11:00 | docs: define security support policy
+61180373 | author 2026-11-15T02:44:15+11:00 | commit 2026-11-15T02:44:15+11:00 | ci: fix change selection
+6cbdc9f7 | author 2026-11-15T02:18:40+11:00 | commit 2026-11-15T02:18:40+11:00 | docs: move security reporting to GH
+570af7ad | author 2026-11-15T00:48:38+10:00 | commit 2026-11-15T00:48:38+10:00 | testsuite, ci: rework the test matrix and expand coverage (#1122)
+cf0f4ace | author 2026-11-14T23:58:01+11:00 | commit 2026-11-14T23:58:01+11:00 | ci: fix interoperability controller lifecycle
+4912b2f3 | author 2026-11-13T22:11:59+11:00 | commit 2026-11-13T22:11:59+11:00 | options: fix copy-as supplementary groups
+75ae44ae | author 2026-11-13T20:45:06+11:00 | commit 2026-11-13T20:45:06+11:00 | xattrs: preserve fake-super ACL records
+87312edf | author 2026-11-13T09:20:29+11:00 | commit 2026-11-13T09:20:29+11:00 | ci: add interoperability controller
+15ed0be2 | author 2026-11-13T09:20:29+11:00 | commit 2026-11-13T09:20:29+11:00 | io: handle stream and file errors
+9d10a1eb | author 2026-11-10T04:36:49+10:00 | commit 2026-11-10T04:36:49+10:00 | docs: clarify safe-links and path protection (#1156)
+c8c93e1b | author 2026-11-10T04:21:11+10:00 | commit 2026-11-10T04:21:11+10:00 | rsync-ssl: add socat transport (#981)
+d1a28449 | author 2026-11-10T00:44:22+10:00 | commit 2026-11-10T00:44:22+10:00 | syscall: qualify search-only directory descriptors (#1155)
+ea645201 | author 2026-11-06T20:51:34+10:00 | commit 2026-11-06T20:51:34+10:00 | syscall: skip unsupported symlink chmod (#1148)
+a6b31adf | author 2026-11-04T13:44:24+07:00 | commit 2026-11-04T16:44:24+10:00 | support: use a keyword argument for datetime.fromtimestamp (#1146)
+41bbd895 | author 2026-11-04T06:52:39+10:00 | commit 2026-11-04T06:52:39+10:00 | Prepare rsync 3.5.2 (#1141)
+5479ce96 | author 2026-11-03T19:02:21+10:00 | commit 2026-11-03T19:02:21+10:00 | options: add --nice process-priority controls (#1139)
+fbc7f58d | author 2026-11-03T01:11:59-07:00 | commit 2026-11-03T18:11:59+10:00 | hlink: recover from failed hard-link creation (#1144)
+60b97032 | author 2026-11-03T13:08:50+05:30 | commit 2026-11-03T17:38:50+10:00 | Fix two minor logical bugs (#1038)
+8718cd28 | author 2026-10-30T07:20:29+01:00 | commit 2026-10-30T16:20:29+10:00 | testsuite: handle locale-specific number separators (#1142)
+fd96bc7e | author 2026-10-26T04:25:30-07:00 | commit 2026-10-26T21:25:30+10:00 | testsuite: fix timestamp race in exclude test (#1120)
+26da01aa | author 2026-10-26T21:16:36+10:00 | commit 2026-10-26T21:16:36+10:00 | build: support systems without O_CLOEXEC or O_DIRECTORY (#1101)
+7472f8da | author 2026-10-26T10:51:39+00:00 | commit 2026-10-26T20:51:39+10:00 | access: match hosts allow/deny hostname tokens against IPv6 peers (#1140)
+be124601 | author 2026-10-23T16:34:19+10:00 | commit 2026-10-23T16:34:19+10:00 | auth: read only the first password-file line (#1137)
+92a2a09e | author 2026-10-22T19:07:42+10:00 | commit 2026-10-22T19:07:42+10:00 | rrsync: fix uploads to existing file destinations (#1136)
+f62f687f | author 2026-10-22T16:43:24+10:00 | commit 2026-10-22T16:43:24+10:00 | human-readable: scale progress rates by default (#1138)
+a7404a9a | author 2026-10-20T10:28:03+03:00 | commit 2026-10-20T17:28:03+10:00 | match: bound hash_search collision work (#1132)
+9dc0ff63 | author 2026-10-19T12:15:10+03:00 | commit 2026-10-19T19:15:10+10:00 | Bound aligned_i by s->count in hash_search() (--inplace) (#1133)
+b70a61f3 | author 2026-10-15T11:59:02+11:00 | commit 2026-10-15T10:59:02+10:00 | log: avoid recursive deletion-message overflow (#1130)
+ab4b7155 | author 2026-10-14T02:56:26-06:00 | commit 2026-10-14T18:56:26+10:00 | sender: resolve --files-from entries under a module subdirectory (#1127)
+96705c2a | author 2026-10-13T22:46:49+08:00 | commit 2026-10-14T00:46:49+10:00 | cleanup: don't flush the write buffer from a signal handler (#1129)
+7998ccfe | author 2026-10-11T09:32:12+05:30 | commit 2026-10-11T14:02:12+10:00 | receiver: add --delay-symlinks (#1124)
+e6120a6d | author 2026-10-10T17:05:16-04:00 | commit 2026-10-11T07:05:16+10:00 | human-readable: group file-list and directory counts (#1125)
+9ca05275 | author 2026-10-11T07:00:40+10:00 | commit 2026-10-11T07:00:40+10:00 | Revert "NEWS: record human-readable output changes"
+25908878 | author 2026-10-11T06:58:36+10:00 | commit 2026-10-11T06:58:36+10:00 | NEWS: record human-readable output changes
+4992af01 | author 2026-10-09T17:12:17+10:00 | commit 2026-10-09T17:12:17+10:00 | docs: correct rsync-ssl verification caveat
+6eb05b34 | author 2026-10-08T16:05:12+10:00 | commit 2026-10-08T16:05:12+10:00 | daemon: recognise named Unix stdin sockets (#1121)
+041769d6 | author 2026-10-08T05:25:25+02:00 | commit 2026-10-08T13:25:25+10:00 | human-readable: standardise size and progress-rate formatting (#459)
+750012c3 | author 2026-10-05T16:53:27-06:00 | commit 2026-10-06T08:53:27+10:00 | Add fchmodat() as an option to set symlink Unix access permissions (#1108)
+40c9a022 | author 2026-10-06T00:04:46+02:00 | commit 2026-10-06T08:04:46+10:00 | human-readable: calculate numbers in a loop (#872)
+7b9cedca | author 2026-10-03T18:54:34+10:00 | commit 2026-10-03T18:54:34+10:00 | log: escape terminal control characters (#1114)
+013f76dc | author 2026-10-03T10:05:25+10:00 | commit 2026-10-03T10:05:25+10:00 | syscall: preserve Cygwin UNC roots in ownership walks (#1113)
+f884cfe6 | author 2026-09-21T14:56:54+10:00 | commit 2026-09-21T16:48:04+10:00 | testsuite: ssh-basic: split the quoted rsh command before exec'ing it
+f83f5b9c | author 2026-09-21T14:14:51+10:00 | commit 2026-09-21T14:14:51+10:00 | website: announce rsync 3.5.1
+04355d27 | author 2026-09-21T13:41:01+10:00 | commit 2026-09-21T13:41:01+10:00 | Preparing for release of 3.5.1 [buildall]
+a584c136 | author 2026-09-21T08:49:03+10:00 | commit 2026-09-21T08:49:03+10:00 | Update NEWS for 3.5.1
+6cef3704 | author 2026-09-21T01:29:39+03:00 | commit 2026-09-21T08:29:39+10:00 | Add 4 KiB logical block footprint tracking to stats (#1070)
+26a29840 | author 2026-09-21T08:28:02+10:00 | commit 2026-09-21T08:28:02+10:00 | fix fleettest for recent changes (#1096)
+d9a1cfd0 | author 2026-09-21T00:51:55+03:00 | commit 2026-09-21T07:51:55+10:00 | receiver.c: Tighten alt-dest path resolution and partial-dir state validation (#1077)
+7c7e1bee | author 2026-09-20T23:36:00+10:00 | commit 2026-09-20T23:36:00+10:00 | syscall: follow trusted sender ancestor links (#1088)
+8b8de523 | author 2026-09-19T07:56:36+03:00 | commit 2026-09-19T14:56:36+10:00 | options.c: Fix --files-from confinement for local and SSH transfers (#1094)
+f6152406 | author 2026-09-16T22:56:45+10:00 | commit 2026-09-16T22:56:45+10:00 | zlib: avoid zero-bit shift in inflatePrime (#1093)
+bf626f3f | author 2026-09-16T21:20:55+10:00 | commit 2026-09-16T21:20:55+10:00 | build: normalise amd64 optimisation object names (#1092)
+ad79af2f | author 2026-09-16T14:19:58+03:00 | commit 2026-09-16T21:19:58+10:00 | zlib: avoid signed shift in inflatePrime - #1091
+4a65e70d | author 2026-09-16T20:19:31+10:00 | commit 2026-09-16T20:19:31+10:00 | rrsync: restore restricted-root paths (#1055)
+7cc29215 | author 2026-09-16T13:17:17+03:00 | commit 2026-09-16T20:17:17+10:00 | Fix handling of /dev/std{in,out,err} pseudo-paths and namespace overflow UID checks (#1085)
+7ee931c7 | author 2026-09-11T09:10:18+10:00 | commit 2026-09-11T09:10:18+10:00 | daemon: distinguish inetd from local stdin sockets (#1075)
+43a5fa44 | author 2026-09-08T20:30:01-07:00 | commit 2026-09-09T13:30:01+10:00 | docs: list --password-file among the confined operator paths (#1082)
+7fef1c82 | author 2026-09-04T16:54:28+10:00 | commit 2026-09-04T16:54:28+10:00 | docs: correct devices and specials behaviour (#1078)
+59be3916 | author 2026-09-03T17:05:03+10:00 | commit 2026-09-03T17:05:03+10:00 | syscall: explain untrusted symlink refusal (#1074)
+a9349007 | author 2026-09-03T10:03:54+03:00 | commit 2026-09-03T17:03:54+10:00 | batch.c: Allow FIFO pipes in batch file processing. Regression fix (#1060)
+a68b32cd | author 2026-09-03T01:11:16+03:00 | commit 2026-09-03T08:11:16+10:00 | Fix ENOENT when resolving kernel pseudo-paths in ona_open (#1054)
+a4bfa170 | author 2026-09-03T06:10:05+08:00 | commit 2026-09-03T08:10:05+10:00 | main: allow --contimeout for daemon connections over --rsh (#1071)
+c529eccf | author 2026-09-02T14:42:34-07:00 | commit 2026-09-03T07:42:34+10:00 | options: accept --max-alloc=0 again, resolved to the parser's own ceiling (#1069)
+270202af | author 2026-09-03T07:22:38+10:00 | commit 2026-09-03T07:22:38+10:00 | ci: adjust Cygwin common skip expectations (#1073)
+90992088 | author 2026-09-03T06:43:29+10:00 | commit 2026-09-03T06:43:29+10:00 | ci: apt-update before install (#1072)
+240bd9df | author 2026-08-28T02:37:01-07:00 | commit 2026-08-28T19:37:01+10:00 | syscall: use O_PATH for held directory traversal (#1065)
+7c20b077 | author 2026-08-20T17:27:55+08:00 | commit 2026-08-20T19:27:55+10:00 | rsync-ssl, testsuite: accept --type=SSL_TYPE anywhere in the args (#1047)
+f0177d82 | author 2026-08-20T04:51:23-04:00 | commit 2026-08-20T18:51:23+10:00 | Add IDN support (#986)
+0145b912 | author 2026-08-19T03:37:09-07:00 | commit 2026-08-19T20:37:09+10:00 | testsuite: interpose the large-file spellings of open/openat/fstatat (#1063)
+9371b333 | author 2026-08-19T03:26:04-07:00 | commit 2026-08-19T20:26:04+10:00 | testsuite: probe the punch granularity each hole assertion relies on (#1062)
+7f01ae0a | author 2026-08-16T22:02:30+10:00 | commit 2026-08-16T22:02:30+10:00 | testsuite: sort platform skip lists (#1061)
+3d2caaa0 | author 2026-08-16T21:55:00+10:00 | commit 2026-08-16T21:55:00+10:00 | testsuite: bound the unshare probe (#1049)
+3b1eb8dd | author 2026-08-16T21:52:11+10:00 | commit 2026-08-16T21:52:11+10:00 | syscall: use O_PATH for directory traversal (#1052)
+324a1f07 | author 2026-08-16T21:51:07+10:00 | commit 2026-08-16T21:51:07+10:00 | rrsync: support fd pins in user namespaces (#1048)
+010aa15d | author 2026-08-16T21:50:52+10:00 | commit 2026-08-16T21:50:52+10:00 | testsuite: test install-strip tool selection (#1027)
+a49f085a | author 2026-08-16T13:14:14+02:00 | commit 2026-08-16T21:14:14+10:00 | Honor $(STRIP) in install-strip for cross-compilation (#1024)
+4c029dd9 | author 2026-08-15T17:03:31+10:00 | commit 2026-08-15T17:03:31+10:00 | ci: stabilise Cygwin tests (#1057)
+5351b532 | author 2026-08-15T16:45:26+10:00 | commit 2026-08-15T16:45:26+10:00 | ci: run PR checks without labels (#1058)
+ec52eed3 | author 2026-08-15T08:28:18+02:00 | commit 2026-08-15T16:28:18+10:00 | Update COPYING.html (openssl & xxhash exceptions) (#1040)
+195b4c6d | author 2026-08-15T16:19:15+10:00 | commit 2026-08-15T16:19:15+10:00 | testsuite: make basis xname oracle deterministic (#1051)
+bd48f075 | author 2026-08-15T16:01:09+10:00 | commit 2026-08-15T16:01:09+10:00 | docs: clarify --files-from deletion scope (#1041)
+dcef974c | author 2026-08-13T10:42:24+10:00 | commit 2026-08-13T10:42:24+10:00 | packaging: fixed an error in release process
+471e17dc | author 2026-08-13T10:05:47+10:00 | commit 2026-08-13T10:05:47+10:00 | Preparing for release of 3.5.0 [buildall]
+7a36355a | author 2026-08-13T09:49:16+10:00 | commit 2026-08-13T09:50:33+10:00 | NEWS update for 3.5.0
+40c93b17 | author 2026-08-13T09:16:21+10:00 | commit 2026-08-13T09:16:21+10:00 | update web pages and news for 3.5.0
+6dfa73fc | author 2026-08-06T19:47:03+10:00 | commit 2026-08-07T15:25:11+10:00 | version.h: bump to 3.5.0 for the release
+d0ededae | author 2026-08-06T19:38:39+10:00 | commit 2026-08-07T15:25:11+10:00 | NEWS: finalise the 3.5.0 release entry
+46ad34f2 | author 2026-08-06T14:28:03+10:00 | commit 2026-08-06T14:28:03+10:00 | runtests: honour the built tree's backport skip list
+3d10e842 | author 2026-08-05T15:12:44+10:00 | commit 2026-08-05T15:12:44+10:00 | docs: distinguish accepted breakage from absent features in backport.txt
+2d1a91eb | author 2026-08-05T13:38:47+10:00 | commit 2026-08-05T13:38:47+10:00 | fleettest: drop backport-excluded tests from the expected-skip set too
+5cd4c682 | author 2026-08-05T13:09:20+10:00 | commit 2026-08-05T13:09:20+10:00 | fleettest: let a backport branch declare tests it cannot run
+e8c79d2d | author 2026-08-03T21:01:33+10:00 | commit 2026-08-03T21:03:26+10:00 | testsuite: cover the empty-dir_flist parent_ndx wild-pointer read
+9e40ef0e | author 2026-08-03T18:16:27+10:00 | commit 2026-08-03T21:03:26+10:00 | NEWS.md: record the safe_arg() uninitialized-byte leak
+f50d53d0 | author 2026-08-03T13:56:11+10:00 | commit 2026-08-03T14:49:48+10:00 | testsuite: judge the handshake deadline on the daemon's own clock
+11e43daf | author 2026-08-03T12:51:43+10:00 | commit 2026-08-03T13:02:33+10:00 | socket: don't let open_socket_out() hang in connect()
+ea5a3a27 | author 2026-08-03T12:51:43+10:00 | commit 2026-08-03T13:02:33+10:00 | socket: don't let socketpair_tcp() hang in accept()
+d4d183c5 | author 2026-08-03T08:31:55+10:00 | commit 2026-08-03T08:48:33+10:00 | NEWS: note the AVX2 rolling-checksum over-read
+9a382bad | author 2026-08-03T08:31:55+10:00 | commit 2026-08-03T08:48:33+10:00 | fleettest: build one target with the SIMD/asm optimizations
+63fcfa39 | author 2026-08-03T08:43:06+10:00 | commit 2026-08-03T08:48:33+10:00 | testsuite: run the SIMD checksums against an unreadable page
+2979d8ed | author 2026-08-03T08:31:55+10:00 | commit 2026-08-03T08:48:33+10:00 | simd: stop the AVX2 rolling checksum reading past its buffer
+bb6329bc | author 2026-08-03T07:06:36+10:00 | commit 2026-08-03T07:10:00+10:00 | NEWS: note the --link-dest hard-link fallback
+d12bdb15 | author 2026-08-03T07:06:36+10:00 | commit 2026-08-03T07:10:00+10:00 | testsuite: cover the --link-dest hard-link refusal, and ask the filesystem
+d09edb85 | author 2026-08-03T07:06:36+10:00 | commit 2026-08-03T07:10:00+10:00 | generator: fall back to a copy when the destination cannot hard-link
+36be3b4e | author 2026-08-03T05:29:54+10:00 | commit 2026-08-03T05:35:03+10:00 | NEWS: note the merge-file confinement half of the filter fix
+1bea1810 | author 2026-08-03T05:29:54+10:00 | commit 2026-08-03T05:35:03+10:00 | testsuite: an rrsync restricted dir must bound merge files
+314abcc4 | author 2026-08-03T05:29:54+10:00 | commit 2026-08-03T05:35:03+10:00 | rrsync: confine the server's path resolution to the restricted dir
+31130112 | author 2026-08-03T05:29:54+10:00 | commit 2026-08-03T05:35:03+10:00 | rsync: add --confine-root, bounding operator path resolution
+0f6f35e5 | author 2026-08-02T20:04:05+10:00 | commit 2026-08-02T20:32:33+10:00 | exclude: give the ":e" self-exclude rule its merge rule's provenance
+631f9bd4 | author 2026-07-31T15:05:40+10:00 | commit 2026-08-02T20:32:33+10:00 | rrsync: refuse a peer-selected --debug
+bb806288 | author 2026-07-31T15:05:40+10:00 | commit 2026-08-02T20:32:33+10:00 | exclude: don't hand a merge file's contents back to the peer
+d1756203 | author 2026-08-02T16:00:02+10:00 | commit 2026-08-02T16:05:24+10:00 | testsuite: stop the test rsyncd stranding a connection child
+d95217fb | author 2026-08-02T13:39:22+10:00 | commit 2026-08-02T16:05:24+10:00 | fleettest: run only the daemon tests in the tcp pass
+653c4e8d | author 2026-08-02T16:00:02+10:00 | commit 2026-08-02T16:05:24+10:00 | testsuite: make --race-timeout actually control the race budget
+50116521 | author 2026-08-02T13:38:05+10:00 | commit 2026-08-02T16:05:24+10:00 | fleettest: add --keep-on-fail, and pass --timing to the targets
+6bad3be6 | author 2026-08-02T13:37:50+10:00 | commit 2026-08-02T16:05:24+10:00 | runtests: report per-test wall-clock with --timing
+2a20d6ec | author 2026-08-02T13:17:23+10:00 | commit 2026-08-02T13:26:41+10:00 | testsuite: list daemon-handshake-timeout in the shared skip list
+4d7c243c | author 2026-08-02T13:17:23+10:00 | commit 2026-08-02T13:26:41+10:00 | daemon: bound the pre-transfer handshake with a timeout
+cf15b1bb | author 2026-08-02T06:51:40+10:00 | commit 2026-08-02T08:13:25+10:00 | gitignore: cover the newer test helper binaries
+ba3e9d68 | author 2026-08-01T21:13:55+10:00 | commit 2026-08-02T08:13:25+10:00 | testsuite: don't report a bogus escape when the scratch path has a space
+84832f0f | author 2026-08-01T21:11:45+10:00 | commit 2026-08-02T08:13:25+10:00 | rsync-ssl, testsuite: quote paths interpolated into shell text
+0789709a | author 2026-08-01T21:06:28+10:00 | commit 2026-08-02T08:13:25+10:00 | testsuite: quote the rsync command everywhere a shell re-parses it
+b1d2c32b | author 2026-08-01T20:43:33+10:00 | commit 2026-08-02T08:13:25+10:00 | build/testsuite: survive a build path that contains a space
+a0952930 | author 2026-08-01T19:41:20+10:00 | commit 2026-08-01T20:02:02+10:00 | build: require <poll.h>, not just poll()
+8e0bd08a | author 2026-08-01T19:41:20+10:00 | commit 2026-08-01T20:02:02+10:00 | testsuite: CC is a command, not a filename
+d5cce085 | author 2026-08-01T17:20:03+10:00 | commit 2026-08-01T20:02:02+10:00 | io: describe the timeout guards in terms of poll(), not select()
+bf3a11cf | author 2026-07-20T12:39:09+12:00 | commit 2026-08-01T20:02:02+10:00 | io/socket: address review of the poll() conversion
+44fdf0bc | author 2026-07-01T08:03:13+12:00 | commit 2026-08-01T20:02:02+10:00 | io: use poll() instead of select() to avoid an FD_SETSIZE hang (issue #231)
+1078876a | author 2026-07-30T07:04:29+10:00 | commit 2026-08-01T20:02:02+10:00 | testsuite: cover sparse holes in matched inplace blocks
+f7c67d4a | author 2026-07-20T13:01:57+12:00 | commit 2026-08-01T20:02:02+10:00 | testsuite: drop the strace-based --sparse write-count test
+bb804f80 | author 2026-07-20T12:58:29+12:00 | commit 2026-08-01T20:02:02+10:00 | fileio: keep punching interior holes on the matched (--inplace) path
+6a15079c | author 2026-07-01T09:43:20+12:00 | commit 2026-08-01T20:02:02+10:00 | fileio: coalesce --sparse writes instead of 1-KiB dribbles (issue #773)
+56f6b674 | author 2026-08-01T18:39:22+10:00 | commit 2026-08-01T19:19:42+10:00 | generator: decide the unconfined mknod fallback at compile time
+fd8bc419 | author 2026-08-01T14:35:56+10:00 | commit 2026-08-01T19:19:42+10:00 | testsuite: itemize's no-hardlink-symlink expectations described no rsync
+2a44bf4e | author 2026-08-01T14:17:57+10:00 | commit 2026-08-01T19:19:42+10:00 | fleettest: record mac-x86's two skip-list differences from macOS
+abe4a271 | author 2026-08-01T14:01:42+10:00 | commit 2026-08-01T19:19:42+10:00 | generator: fall back where the platform has no fd-relative mknod
+c4588734 | author 2026-08-01T12:23:47+10:00 | commit 2026-08-01T19:19:42+10:00 | syscall: guard do_mknod_atfd()'s mknodat() with HAVE_MKNODAT
+41f411d6 | author 2026-07-29T18:05:19+01:00 | commit 2026-08-01T12:16:40+10:00 | rrsync: pin receiver option directories the peer can pivot
+95e7f041 | author 2026-07-31T21:16:06+10:00 | commit 2026-08-01T12:12:21+10:00 | runtests: let a skip spec remove a name a composed list added
+4b4bf80f | author 2026-07-31T11:51:56+10:00 | commit 2026-08-01T12:12:21+10:00 | fleettest: never run two targets on one machine at the same time
+dc72d040 | author 2026-07-31T11:13:30+10:00 | commit 2026-08-01T12:12:21+10:00 | testsuite: xattr_set must refuse the same way on every platform
+47df88d5 | author 2026-07-31T09:08:27+10:00 | commit 2026-08-01T12:12:21+10:00 | fleettest: run a target's tests on another filesystem, and add two Macs
+ab373ad1 | author 2026-07-31T09:08:07+10:00 | commit 2026-08-01T12:12:21+10:00 | testsuite: itemize XFAILs where the filesystem cannot hard-link a symlink
+de38616b | author 2026-07-31T09:07:45+10:00 | commit 2026-08-01T12:12:21+10:00 | testsuite: detect an operator-path escape without sub-second mtimes
+c933f622 | author 2026-07-25T13:34:48+01:00 | commit 2026-08-01T10:43:58+10:00 | backup: preserve backup-dir while creating it
+dcc3c9c5 | author 2026-08-01T07:43:56+10:00 | commit 2026-08-01T10:00:05+10:00 | socket: refuse a meaning-changing first character, and stop refusing aliases
+78e10e7e | author 2026-07-29T12:16:56+01:00 | commit 2026-08-01T10:00:05+10:00 | socket: reject shell-active connect hosts
+f704aa4a | author 2026-08-01T09:17:22+10:00 | commit 2026-08-01T09:52:27+10:00 | daemon: refuse '!', '~' and braces in a hook expansion too
+8da62816 | author 2026-08-01T09:00:32+10:00 | commit 2026-08-01T09:52:27+10:00 | testsuite: make the nested-shell test fail for the right reason
+5bf9940d | author 2026-08-01T08:17:40+10:00 | commit 2026-08-01T09:52:27+10:00 | rsyncd.conf: document that the hook metacharacter refusal covers your own values
+00160f76 | author 2026-07-29T12:16:56+01:00 | commit 2026-08-01T09:52:27+10:00 | daemon: reject shell-active hook expansions
+1eab6f43 | author 2026-07-31T19:16:07+10:00 | commit 2026-07-31T21:02:55+10:00 | testsuite: cover the skip-list encoding guard
+c1df37d9 | author 2026-07-31T15:03:38+10:00 | commit 2026-07-31T21:02:55+10:00 | testsuite: prove each skip-list guard independently
+93e0d017 | author 2026-07-31T14:49:59+10:00 | commit 2026-07-31T21:02:55+10:00 | testsuite: fail closed on every malformed skip-list spec
+2f9bbe83 | author 2026-07-31T13:39:14+10:00 | commit 2026-07-31T21:02:55+10:00 | testsuite: keep the expected-skip lists in files, not in the workflow line
+9022a0a5 | author 2026-07-31T13:38:25+10:00 | commit 2026-07-31T21:02:55+10:00 | ci: enforce the protocol-29 skips in the check29 oracle
+c3abc6c0 | author 2026-07-29T16:40:47+01:00 | commit 2026-07-31T13:18:39+10:00 | rrsync: protect no-overwrite auxiliary paths
+576ce422 | author 2026-07-29T16:40:47+01:00 | commit 2026-07-31T12:22:20+10:00 | rrsync: keep remote files-from out of write-only mode
+06212f11 | author 2026-07-23T13:07:39+01:00 | commit 2026-07-30T16:45:26+10:00 | daemon: cap peer-selected Zstandard workers
+c529163e | author 2026-07-23T12:16:05+01:00 | commit 2026-07-30T06:36:12+10:00 | options: refuse aliases for exact option rules
+33257bdc | author 2026-07-29T18:26:36+10:00 | commit 2026-07-29T19:58:40+10:00 | testsuite: parse the generator's request instead of pattern-matching it
+2fbb708f | author 2026-07-29T16:36:01+10:00 | commit 2026-07-29T19:58:40+10:00 | rrsync: deny device/special creation where creation happens
+b607369f | author 2026-07-29T16:35:19+10:00 | commit 2026-07-29T19:58:40+10:00 | rsync: add --drop-D, refusing device/special creation only
+1c0bd88f | author 2026-07-28T19:28:40+10:00 | commit 2026-07-29T19:58:40+10:00 | rrsync: don't content-open a sender leaf rsync will never open
+05dabb0f | author 2026-07-28T08:55:14+10:00 | commit 2026-07-29T19:58:40+10:00 | NEWS: state what the rrsync pin actually covers
+ce0f6d5a | author 2026-07-28T08:54:46+10:00 | commit 2026-07-29T19:58:40+10:00 | rrsync: only claim the inode pin where the kernel actually provides it
+6edb7dea | author 2026-07-28T08:54:29+10:00 | commit 2026-07-29T19:58:40+10:00 | rrsync: pin a sender argument where rsync will actually resolve it
+8678d89b | author 2026-07-28T08:54:10+10:00 | commit 2026-07-29T19:58:40+10:00 | rrsync: pass the --files-from stdin sentinel through unchecked
+e7986502 | author 2026-07-29T13:07:58+10:00 | commit 2026-07-29T13:10:54+10:00 | auth: parse "auth users" with conf_strtok so a leading comma means commas only
+a52cb0ab | author 2026-07-29T13:07:58+10:00 | commit 2026-07-29T13:10:54+10:00 | testsuite: a leading comma in "auth users" must split on commas alone
+ec6c8fd9 | author 2026-07-25T18:33:48+10:00 | commit 2026-07-29T11:31:57+10:00 | github: register filter-leak as an expected skip where it cannot run
+5eb99bb6 | author 2026-07-25T17:37:05+10:00 | commit 2026-07-29T11:31:57+10:00 | exclude: exempt the daemon's own filter parameters from the confinement
+4572d174 | author 2026-07-25T05:40:00+03:00 | commit 2026-07-29T11:31:57+10:00 | exclude: path resolving to operator path supplied --filter file
+32f36fa8 | author 2026-07-25T05:27:53+03:00 | commit 2026-07-29T11:31:57+10:00 | filter-leak_test.py: root-owned backup filter symlink leak
+5c20cd15 | author 2026-07-28T15:06:45+10:00 | commit 2026-07-29T10:14:48+10:00 | github: expect the merged read-only-inplace tests to skip
+8d82b07b | author 2026-07-29T09:51:31+10:00 | commit 2026-07-29T10:12:24+10:00 | testsuite: add the macOS setgid regression, and let it find a usable group
+5f0f8f29 | author 2026-07-29T09:51:31+10:00 | commit 2026-07-29T10:12:24+10:00 | syscall: preserve ordinary mode when setgid is denied
+93a67aa9 | author 2026-07-28T15:07:01+10:00 | commit 2026-07-28T15:14:43+10:00 | github: expect fake-super-backup-fifo-regression to skip on Cygwin
+4ce54db5 | author 2026-07-24T14:41:42+01:00 | commit 2026-07-28T15:14:43+10:00 | syscall: preserve fake-super backups as placeholders
+51618b74 | author 2026-07-28T13:48:40+10:00 | commit 2026-07-28T13:50:37+10:00 | testsuite: pin the leaf type of the EACCES chmod recovery
+6b885e51 | author 2026-07-28T13:48:40+10:00 | commit 2026-07-28T13:50:37+10:00 | receiver: restore read-only mode before in-place transfer
+acfc94ef | author 2026-07-26T16:10:44+10:00 | commit 2026-07-26T19:40:12+10:00 | testsuite: harden the LD_PRELOAD hook and stop a crash reading as a skip
+abcf37a1 | author 2026-07-26T08:40:44+10:00 | commit 2026-07-26T19:40:12+10:00 | sender: null-check the anchor before comparing it to the module root
+9694994d | author 2026-07-26T08:36:02+10:00 | commit 2026-07-26T19:40:12+10:00 | fleettest: add an AlmaLinux 8 target
+5cf902f8 | author 2026-07-26T08:36:02+10:00 | commit 2026-07-26T19:40:12+10:00 | github: correct the AlmaLinux expected-skip list
+bbcef464 | author 2026-07-26T08:36:02+10:00 | commit 2026-07-26T19:40:12+10:00 | testsuite: resolve the LD_PRELOAD hook lazily, not in its constructor
+72f2ceaa | author 2026-07-25T17:09:44+10:00 | commit 2026-07-25T17:28:54+10:00 | testsuite: skip the stdio_daemon copy-links test below protocol 30
+c5bc4e36 | author 2026-07-25T16:10:36+10:00 | commit 2026-07-25T17:28:54+10:00 | syscall: defer a literal ".." to the walk before the leaf fast paths
+1a69d2e2 | author 2026-07-25T15:25:57+10:00 | commit 2026-07-25T17:28:54+10:00 | testsuite: hold down both sides of the copy-links ".." loosening
+4d8cbbec | author 2026-07-24T14:00:43+01:00 | commit 2026-07-25T17:28:54+10:00 | sender: allow confined parent-relative copy-links targets
+2532e9c1 | author 2026-07-25T14:27:27+10:00 | commit 2026-07-25T15:20:21+10:00 | testsuite: make the basis-xname injection reliable on slow targets
+5da60512 | author 2026-07-25T14:27:16+10:00 | commit 2026-07-25T15:20:21+10:00 | testsuite: never reuse a stale object when building a patched peer
+4694b73d | author 2026-07-25T14:27:16+10:00 | commit 2026-07-25T15:20:21+10:00 | testsuite: let a daemon test move off a port held by other software
+957ce503 | author 2026-07-25T14:26:37+10:00 | commit 2026-07-25T15:20:21+10:00 | testsuite: build the O_CLOEXEC probe the way the tree was configured

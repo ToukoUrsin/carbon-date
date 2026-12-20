@@ -1,0 +1,300 @@
+4f450cf | author 2026-09-27T13:29:03+00:00 | commit 2026-09-27T13:29:03+00:00 | docs: add changelog link to pyproject.toml (#1235)
+f0bf8d1 | author 2026-09-24T09:24:28+00:00 | commit 2026-09-24T09:24:28+00:00 | Raise InvalidKeyError for EC keys on unsupported curves (#1234)
+efccb2c | author 2026-08-15T12:11:45+00:00 | commit 2026-08-15T12:11:45+00:00 | Add regression coverage for ALB-style padded ES256 tokens (#1211)
+fb50b89 | author 2026-08-14T16:16:19+00:00 | commit 2026-08-14T16:16:19+00:00 | chore: add OSS Scanner build image and threat model (#1231)
+a7b2859 | author 2026-08-13T11:32:29+00:00 | commit 2026-08-13T11:32:29+00:00 | docs: record the GHSA-gvp8-978c-rx2q options-mutation fix in the v2.14.0 changelog (#1228)
+b52fe01 | author 2026-07-31T16:10:52+00:00 | commit 2026-07-31T16:10:52+00:00 | pre-commit autoupdate (#1213)
+3696127 | author 2026-07-30T18:21:41+00:00 | commit 2026-07-30T18:21:41+00:00 | chore: prepare 2.15.1 release
+96df38a | author 2026-07-30T16:22:34+00:00 | commit 2026-07-30T16:22:34+00:00 | Accept canonical Base64URL padding in JWT segments (#1216)
+55beffa | author 2026-07-25T14:59:55+00:00 | commit 2026-07-25T14:59:55+00:00 | chore: prepare 2.15.0 release
+048ccc3 | author 2026-07-25T13:32:36+00:00 | commit 2026-07-25T13:32:36+00:00 | fix: make recursive payload tests deterministic
+c378c72 | author 2026-07-24T15:44:19+00:00 | commit 2026-07-24T15:44:19+00:00 | fix: normalize recursive JWT payload errors
+9bbb5ba | author 2026-07-24T13:40:11+00:00 | commit 2026-07-24T13:40:11+00:00 | utils: mention bytes in force_bytes type error (#1173)
+2b0e620 | author 2026-07-24T13:39:42+00:00 | commit 2026-07-24T13:39:42+00:00 | docs/conf: drop duplicate 'and' from read() docstring (#1174)
+55120d7 | author 2026-07-24T13:39:04+00:00 | commit 2026-07-24T13:39:04+00:00 | Add support for Python 3.15 (#1202)
+f206d9d | author 2026-07-23T11:16:39+00:00 | commit 2026-07-23T11:16:39+00:00 | Catch http.client.HTTPException in PyJWKClient.fetch_data (#1201)
+c2dc709 | author 2026-07-22T20:13:43+00:00 | commit 2026-07-22T20:13:43+00:00 | fix: correct docstring typo in _validate_jti (#1179)
+0e0513e | author 2026-07-22T15:38:55+00:00 | commit 2026-07-22T15:38:55+00:00 | docs: clarify JWK certificate member handling (#1212)
+e6816e3 | author 2026-07-21T12:51:28+00:00 | commit 2026-07-21T12:51:28+00:00 | pre-commit autoupdate (#1210)
+5afb6ec | author 2026-07-16T17:32:42+00:00 | commit 2026-07-16T17:32:42+00:00 | Remove PyPy 3.9 from workflow matrix (#1144)
+b8b08b9 | author 2026-07-16T17:28:50+00:00 | commit 2026-07-16T17:28:50+00:00 | fix: return a parsed PyJWKSet from the JWK Set cache (#1208)
+d5e1a44 | author 2026-07-15T16:16:16+00:00 | commit 2026-07-15T16:16:16+00:00 | Bump actions/checkout from 6 to 7 (#1185)
+c3b8898 | author 2026-07-15T02:18:49+00:00 | commit 2026-07-15T02:18:49+00:00 | fix: raise PyJWTError (not TypeError) for non-numeric exp/nbf/iat claims (#1186)
+a9f5e7b | author 2026-07-15T01:57:49+00:00 | commit 2026-07-15T01:57:49+00:00 | Bump codecov/codecov-action from 6 to 7 (#1182)
+14c741e | author 2026-07-15T01:55:23+00:00 | commit 2026-07-15T01:55:23+00:00 | Bump actions/setup-python from 6 to 7 (#1194)
+38873e1 | author 2026-07-15T01:14:37+00:00 | commit 2026-07-15T01:14:37+00:00 | Bump actions/stale from 10 to 11 (#1203)
+f6530ac | author 2026-07-14T02:29:12+00:00 | commit 2026-07-14T02:29:12+00:00 | fix: reject inconsistent OKP private keys
+72a4f61 | author 2026-07-13T18:50:37+00:00 | commit 2026-07-13T18:50:37+00:00 | Use correct type annotation for PyJWK.from_json(algorithm=…) arg (#1198)
+e027f96 | author 2026-07-13T15:31:24+00:00 | commit 2026-07-13T15:31:24+00:00 | docs: clarify v2.14.0 security notes
+3e16000 | author 2026-07-13T14:30:37+00:00 | commit 2026-07-13T14:30:37+00:00 | Document PyJWT security policy (#1206)
+06f9d1e | author 2026-07-13T12:47:34+00:00 | commit 2026-07-13T12:47:34+00:00 | release: prepare v2.14.0
+0e9117a | author 2026-07-13T12:31:57+00:00 | commit 2026-07-13T12:31:57+00:00 | style: apply Ruff formatting
+cc69119 | author 2026-07-13T01:49:47+00:00 | commit 2026-07-13T01:49:47+00:00 | fix: reject public JWK container HMAC keys
+c506bf2 | author 2026-07-13T00:40:36+00:00 | commit 2026-07-13T00:40:36+00:00 | fix: reject empty HMAC keys from JWKs
+eb9e456 | author 2026-07-12T18:10:52+00:00 | commit 2026-07-12T18:10:52+00:00 | Throttle repeated PyJWKClient refreshes
+f931a78 | author 2026-07-12T12:33:25+00:00 | commit 2026-07-12T12:33:25+00:00 | fix: reject DER public keys as HMAC secrets
+93627ba | author 2026-07-12T01:49:21+00:00 | commit 2026-07-12T01:49:21+00:00 | fix: reject loader-accepted PEM variants
+9df000e | author 2026-07-12T01:00:45+00:00 | commit 2026-07-12T01:00:45+00:00 | fix: format JWS tests
+14cce61 | author 2026-07-12T00:39:02+00:00 | commit 2026-07-12T00:39:02+00:00 | Fix redirect handler return annotation
+44939bf | author 2026-07-12T00:20:46+00:00 | commit 2026-07-12T00:20:46+00:00 | Reject redirects in PyJWKClient fetches
+bdfb32f | author 2026-07-11T20:29:06+00:00 | commit 2026-07-11T20:29:06+00:00 | Validate PyJWK HMAC keys consistently
+ea82079 | author 2026-07-11T19:45:44+00:00 | commit 2026-07-11T19:45:44+00:00 | Reject encoded JWKs as HMAC keys
+f3fed3d | author 2026-07-11T19:15:16+00:00 | commit 2026-07-11T19:15:16+00:00 | Reject JWKs in all JSON encodings
+7a14674 | author 2026-07-11T19:09:46+00:00 | commit 2026-07-11T19:09:46+00:00 | Reject BOM-prefixed JWKs in supported encodings
+366a365 | author 2026-07-11T18:30:38+00:00 | commit 2026-07-11T18:30:38+00:00 | Reject BOM-prefixed JWKs as HMAC keys
+52937bf | author 2026-07-11T17:26:32+00:00 | commit 2026-07-11T17:26:32+00:00 | Handle recursive JWS headers as decode errors
+f719539 | author 2026-07-11T13:46:01+00:00 | commit 2026-07-11T13:46:01+00:00 | Reject non-canonical compact JWS segments
+b93cf8e | author 2026-07-11T01:27:58+00:00 | commit 2026-07-11T01:27:58+00:00 | Reject detached payloads for attached JWS
+3159adf | author 2026-07-10T20:13:35+00:00 | commit 2026-07-10T20:13:35+00:00 | Skip malformed JWKs in JWK sets
+6454ebf | author 2026-07-10T19:36:49+00:00 | commit 2026-07-10T19:36:49+00:00 | Fix mypy typing in options regression test
+13cc7a8 | author 2026-07-10T19:10:07+00:00 | commit 2026-07-10T19:10:07+00:00 | Merge commit from fork
+f96dc7c | author 2026-07-10T08:19:33+00:00 | commit 2026-07-10T08:19:33+00:00 | pre-commit autoupdate (#1205)
+997410b | author 2026-07-09T15:52:18+00:00 | commit 2026-07-09T15:52:18+00:00 | pre-commit autoupdate (#1158)
+f867cf0 | author 2026-03-22T19:34:15+00:00 | commit 2026-03-22T19:34:15+00:00 | Apply ruff format
+cec0fc1 | author 2026-03-22T19:32:10+00:00 | commit 2026-03-22T19:32:10+00:00 | Restore `cast()` calls with cross-version `type: ignore` for `prepare_key`
+7ead9e3 | author 2026-03-22T19:17:11+00:00 | commit 2026-03-22T19:17:11+00:00 | Remove redundant casts in `RSAAlgorithm.prepare_key` and `ECAlgorithm.prepare_key`
+982967b | author 2026-03-22T18:11:10+00:00 | commit 2026-03-22T18:11:10+00:00 | Bundle security fixes and hardening into 2.13.0
+aff972d | author 2026-01-30T04:04:24+00:00 | commit 2026-01-30T04:04:24+00:00 | pre-commit autoupdate (#1155)
+ae3ae16 | author 2026-01-28T13:05:38+00:00 | commit 2026-01-28T13:05:38+00:00 | pre-commit autoupdate (#1146)
+58d7c2c | author 2026-01-28T13:03:15+00:00 | commit 2026-01-28T13:03:15+00:00 | Bump codecov/codecov-action from 5 to 6 (#1154)
+830557d | author 2026-01-15T13:30:51+00:00 | commit 2026-01-15T13:30:51+00:00 | Migrate development extras to dependency groups (#1152)
+e09315a | author 2026-01-12T18:41:01+00:00 | commit 2026-01-12T18:41:01+00:00 | Add typing_extensions dependency for Python < 3.11 (#1151)
+a0ca025 | author 2026-01-11T17:08:41+00:00 | commit 2026-01-11T17:08:41+00:00 | Use PyJWK algorithm when encoding without explicit algorithm (#1148)
+2a4ada8 | author 2026-01-11T16:46:08+00:00 | commit 2026-01-11T16:46:08+00:00 | Merge commit from fork
+59f0dd6 | author 2026-01-07T02:48:11+00:00 | commit 2026-01-07T02:48:11+00:00 | fix: do not store reference to algorithms dict on PyJWK (#1143)
+993a598 | author 2026-01-02T08:31:28+00:00 | commit 2026-01-02T08:31:28+00:00 | pre-commit autoupdate (#1145)
+3a5e016 | author 2026-01-01T15:18:33+00:00 | commit 2026-01-01T15:18:33+00:00 | pre-commit autoupdate (#1141)
+e2fa552 | author 2026-01-01T15:14:58+00:00 | commit 2026-01-01T15:14:58+00:00 | Bump actions/download-artifact from 7 to 8 (#1142)
+7689f17 | author 2025-12-22T02:36:07+00:00 | commit 2025-12-22T02:36:07+00:00 | chore(tests): enable mypy (#1138)
+941b6ca | author 2025-12-20T16:42:35+00:00 | commit 2025-12-20T16:42:35+00:00 | pre-commit autoupdate (#1135)
+4740ab9 | author 2025-12-20T16:42:13+00:00 | commit 2025-12-20T16:42:13+00:00 | chore: remove superfluous constants (#1136)
+4785cb9 | author 2025-12-18T08:48:57+00:00 | commit 2025-12-18T08:48:57+00:00 | fix: close HTTPError to prevent ResourceWarning on Python 3.14 (#1133)
+aa5d4ee | author 2025-12-16T12:30:03+00:00 | commit 2025-12-16T12:30:03+00:00 | Annotate PyJWKSet.keys for pyright (#1134)
+2ad1fec | author 2025-12-15T17:07:34+00:00 | commit 2025-12-15T17:07:34+00:00 | chore(docs): fix docs build (#1137)
+179411b | author 2025-12-05T01:56:52+00:00 | commit 2025-12-05T01:56:52+00:00 | pre-commit autoupdate (#1132)
+709a3c1 | author 2025-12-05T01:55:07+00:00 | commit 2025-12-05T01:55:07+00:00 | chore: fix pre-commit config
+307beee | author 2025-12-04T21:36:52+00:00 | commit 2025-12-04T21:36:52+00:00 | docs: more docs for PyJWKClient
+3ebf10d | author 2025-12-04T21:24:29+00:00 | commit 2025-12-04T21:24:29+00:00 | docs: PyJWKClient
+753f610 | author 2025-12-01T18:44:15+00:00 | commit 2025-12-01T18:44:15+00:00 | bump up version
+e25245c | author 2025-12-01T18:31:26+00:00 | commit 2025-12-01T18:31:26+00:00 | fix: pre-commit
+04d26e4 | author 2025-12-01T18:26:19+00:00 | commit 2025-12-01T18:26:19+00:00 | fix: failing test
+7c435b9 | author 2025-12-01T17:37:57+00:00 | commit 2025-12-01T17:37:57+00:00 | fix: docs
+0c5f7ef | author 2025-12-01T15:00:27+00:00 | commit 2025-12-01T15:00:27+00:00 | fix: failing mypy
+5d3f94a | author 2025-12-01T03:03:07+00:00 | commit 2025-12-01T03:03:07+00:00 | feat: add minimum key length validation for HMAC and RSA
+aa03034 | author 2025-11-29T18:39:59+00:00 | commit 2025-11-29T18:39:59+00:00 | fix: enforce ECDSA curve validation per RFC 7518 Section 3.4
+67c19a7 | author 2025-11-19T05:56:16+00:00 | commit 2025-11-19T05:56:16+00:00 | Bump actions/download-artifact from 6 to 7 (#1125)
+14c425e | author 2025-10-07T05:20:00+00:00 | commit 2025-10-07T05:20:00+00:00 | Fix leeway value in usage documentation (#1124)
+3633978 | author 2025-10-01T21:22:42+00:00 | commit 2025-10-01T21:22:42+00:00 | Thoroughly test type annotations, and resolve errors (#1112)
+c24c97d | author 2025-10-01T19:19:30+00:00 | commit 2025-10-01T19:19:30+00:00 | Bump actions/checkout from 5 to 6 (#1122)
+41fde48 | author 2025-10-01T19:18:51+00:00 | commit 2025-10-01T19:18:51+00:00 | Build a shared wheel once in the test suite (#1114)
+473d798 | author 2025-10-01T19:11:03+00:00 | commit 2025-10-01T19:11:03+00:00 | Improve coverage config and eliminate unused test suite code (#1115)
+7a89009 | author 2025-10-01T19:10:22+00:00 | commit 2025-10-01T19:10:22+00:00 | Simplify the test suite decorators (#1113)
+e621c73 | author 2025-10-01T13:07:12+00:00 | commit 2025-10-01T13:07:12+00:00 | Add pyupgrade as a pre-commit hook (#1109)
+0b8f016 | author 2025-10-01T13:06:27+00:00 | commit 2025-10-01T13:06:27+00:00 | Escalate test suite warnings to errors (#1107)
+2fdfef2 | author 2025-08-30T15:24:24+00:00 | commit 2025-08-30T15:24:24+00:00 | Bump actions/download-artifact from 4 to 6 (#1118)
+2795f64 | author 2025-08-30T14:38:40+00:00 | commit 2025-08-30T14:38:40+00:00 | Fix Read the Docs builds (#1111)
+b114448 | author 2025-08-28T09:04:23+00:00 | commit 2025-08-28T09:04:23+00:00 | Fix incorrectly-named test suite function (#1116)
+020a133 | author 2025-08-24T15:28:05+00:00 | commit 2025-08-24T15:28:05+00:00 | Migrate from `pep517`, which is deprecated, to `build` (#1108)
+432db30 | author 2025-08-24T13:05:00+00:00 | commit 2025-08-24T13:05:00+00:00 | Standardize CHANGELOG links to PRs (#1110)
+ee48f5e | author 2025-08-23T15:37:48+00:00 | commit 2025-08-23T15:37:48+00:00 | Fix a `SyntaxWarning` caused by invalid escape sequences (#1103)
+40eed0c | author 2025-08-23T15:26:46+00:00 | commit 2025-08-23T15:26:46+00:00 | Support Python 3.14, and test against PyPy 3.10+ (#1104)
+d3db73b | author 2025-08-23T15:21:33+00:00 | commit 2025-08-23T15:21:33+00:00 | Resolve package build warnings (#1105)
+64a02fe | author 2025-08-10T06:49:55+00:00 | commit 2025-08-10T06:49:55+00:00 | pre-commit autoupdate (#1096)
+04ebbbb | author 2025-07-19T08:51:56+00:00 | commit 2025-07-19T08:51:56+00:00 | pre-commit autoupdate (#1093)
+f414278 | author 2025-07-11T05:46:20+00:00 | commit 2025-07-11T05:46:20+00:00 | pre-commit autoupdate (#1091)
+62e051b | author 2025-07-07T04:16:29+00:00 | commit 2025-07-07T04:16:29+00:00 | Bump actions/checkout from 4 to 5 (#1083)
+faaf0c3 | author 2025-07-07T04:14:48+00:00 | commit 2025-07-07T04:14:48+00:00 | Bump actions/stale from 8 to 10 (#1090)
+f1c9ccd | author 2025-07-07T04:11:06+00:00 | commit 2025-07-07T04:11:06+00:00 | Bump actions/setup-python from 5 to 6 (#1089)
+41330f9 | author 2025-07-04T08:35:26+00:00 | commit 2025-07-04T08:35:26+00:00 | pre-commit autoupdate (#1077)
+7909d33 | author 2025-07-03T03:43:38+00:00 | commit 2025-07-03T03:43:38+00:00 | doc: Document claims sub and jti (#1088)
+928bb64 | author 2025-05-04T03:40:41+00:00 | commit 2025-05-04T03:40:41+00:00 | Fix TYP header documentation (#1046)
+3b4b748 | author 2025-05-03T09:14:03+00:00 | commit 2025-05-03T09:14:03+00:00 | pre-commit autoupdate (#1076)
+d404f62 | author 2025-04-26T10:44:33+00:00 | commit 2025-04-26T10:44:33+00:00 | pre-commit autoupdate (#1071)
+fed23f7 | author 2025-04-19T12:09:40+00:00 | commit 2025-04-19T12:09:40+00:00 | pre-commit autoupdate (#1067)
+f084092 | author 2025-04-19T12:09:23+00:00 | commit 2025-04-19T12:09:23+00:00 | Typing fix: use `float` instead of `int` for `lifespan` and `timeout` (#1068)
+c04249e | author 2025-04-14T01:57:25+00:00 | commit 2025-04-14T01:57:25+00:00 | Update stale.yml
+e8ed31b | author 2025-04-14T01:52:41+00:00 | commit 2025-04-14T01:52:41+00:00 | Update SECURITY.md (#1057)
+6b9ccfb | author 2025-03-28T07:49:16+00:00 | commit 2025-03-28T07:49:16+00:00 | pre-commit autoupdate (#1065)
+2d3151c | author 2025-03-28T07:48:34+00:00 | commit 2025-03-28T07:48:34+00:00 | Fixed doc string typo in _validate_jti() function (#1064)
+380b5d8 | author 2025-03-21T11:01:52+00:00 | commit 2025-03-21T11:01:52+00:00 | pre-commit autoupdate (#1062)
+95ae702 | author 2025-03-21T06:53:26+00:00 | commit 2025-03-21T06:53:26+00:00 | Fixes #1047: Correct `PyJWKClient.get_signing_key_from_jwt` annotation (#1048)
+e8079c7 | author 2025-03-14T09:14:09+00:00 | commit 2025-03-14T09:14:09+00:00 | pre-commit autoupdate (#1061)
+0b1be54 | author 2025-03-08T07:16:17+00:00 | commit 2025-03-08T07:16:17+00:00 | pre-commit autoupdate (#1060)
+32c777b | author 2025-02-28T12:18:20+00:00 | commit 2025-02-28T12:18:20+00:00 | pre-commit autoupdate (#1058)
+24e82a0 | author 2025-02-23T06:17:02+00:00 | commit 2025-02-23T06:17:02+00:00 | pre-commit autoupdate (#1055)
+ee13abe | author 2025-02-22T11:07:46+00:00 | commit 2025-02-22T11:07:46+00:00 | Fix #1022: Map `algorithm=None` to "none" (#1056)
+2a5317e | author 2025-02-07T09:03:44+00:00 | commit 2025-02-07T09:03:44+00:00 | pre-commit autoupdate (#1053)
+721ee87 | author 2025-01-24T08:29:59+00:00 | commit 2025-01-24T08:29:59+00:00 | pre-commit autoupdate (#1052)
+4b55c69 | author 2025-01-17T05:37:40+00:00 | commit 2025-01-17T05:37:40+00:00 | pre-commit autoupdate (#1042)
+df5edde | author 2025-01-04T07:44:46+00:00 | commit 2025-01-04T07:44:46+00:00 | Fixes #660: Improve typing/logic for `options` in decode, decode_complete; Improve docs (#1045)
+0387104 | author 2025-01-04T05:39:29+00:00 | commit 2025-01-04T05:39:29+00:00 | Fixes #1039: Add iss, issuer type checks (#1040)
+def13b4 | author 2024-12-28T07:03:43+00:00 | commit 2024-12-28T07:03:43+00:00 | Feat #1024: Add iterator for PyJWKSet (#1041)
+60b6059 | author 2024-12-13T09:38:10+00:00 | commit 2024-12-13T09:38:10+00:00 | Fixes #964: Validate key against allowed types for Algorithm family (#985)
+39babd2 | author 2024-12-13T09:25:55+00:00 | commit 2024-12-13T09:25:55+00:00 | pre-commit autoupdate (#1035)
+30c0451 | author 2024-12-07T07:18:13+00:00 | commit 2024-12-07T07:18:13+00:00 | Make note of use of leeway with nbf (#1034)
+f065084 | author 2024-12-06T10:35:15+00:00 | commit 2024-12-06T10:35:15+00:00 | pre-commit autoupdate (#1033)
+08ca687 | author 2024-11-15T09:09:33+00:00 | commit 2024-11-15T09:09:33+00:00 | pre-commit autoupdate (#1018)
+2eea5bb | author 2024-10-15T08:46:13+00:00 | commit 2024-10-15T08:46:13+00:00 | Fixed typo in comment (#1026)
+14e8a97 | author 2024-09-29T03:30:29+00:00 | commit 2024-09-29T03:30:29+00:00 | fix lint
+85991e5 | author 2024-09-29T03:29:52+00:00 | commit 2024-09-29T03:29:52+00:00 | update changelog
+cc2f911 | author 2024-09-29T03:19:49+00:00 | commit 2024-09-29T03:19:49+00:00 | Merge commit from fork
+2ff5f33 | author 2024-09-17T13:57:38+00:00 | commit 2024-09-17T13:57:38+00:00 | pre-commit autoupdate (#1006)
+0497856 | author 2024-09-17T13:54:35+00:00 | commit 2024-09-17T13:54:35+00:00 | Bump codecov/codecov-action from 4 to 5 (#1014)
+fcd739e | author 2024-09-17T13:41:00+00:00 | commit 2024-09-17T13:41:00+00:00 | feat: surface `jwt.decode_complete(...)`
+d09ff22 | author 2024-09-17T13:40:02+00:00 | commit 2024-09-17T13:40:02+00:00 | Prepare 2.10.0 release (#1011)
+8d05b5a | author 2024-09-02T01:20:17+00:00 | commit 2024-09-02T01:20:17+00:00 | Drop support for Python 3.8 (#1007)
+4f90c8e | author 2024-08-30T13:24:37+00:00 | commit 2024-08-30T13:24:37+00:00 | Update index.rst
+6fa9cd9 | author 2024-08-30T13:24:11+00:00 | commit 2024-08-30T13:24:11+00:00 | Update index.rst
+0e24f4f | author 2024-08-30T13:23:20+00:00 | commit 2024-08-30T13:23:20+00:00 | Update README.rst
+94482f5 | author 2024-08-14T20:34:42+00:00 | commit 2024-08-14T20:34:42+00:00 | update changelog
+332afd4 | author 2024-08-14T20:28:58+00:00 | commit 2024-08-14T20:28:58+00:00 | update changelog
+adaaf28 | author 2024-08-14T20:27:19+00:00 | commit 2024-08-14T20:27:19+00:00 | fix precommit
+1fc4928 | author 2024-08-14T19:47:25+00:00 | commit 2024-08-14T19:47:25+00:00 | update usage
+85443da | author 2024-08-14T19:36:55+00:00 | commit 2024-08-14T19:36:55+00:00 | Encoding EC keys with a fixed bit length (#990)
+13d5282 | author 2024-08-14T19:07:16+00:00 | commit 2024-08-14T19:07:16+00:00 | add: ES256 usage (#1003)
+dab2bff | author 2024-08-14T19:03:37+00:00 | commit 2024-08-14T19:03:37+00:00 | Validate `sub` and `jti` claims for the token (#1005)
+f2130ac | author 2024-08-14T19:02:06+00:00 | commit 2024-08-14T19:02:06+00:00 | update usage
+50c3b1a | author 2024-08-11T11:37:33+00:00 | commit 2024-08-11T11:37:33+00:00 | Ruff linter and formatter changes (#1001)
+fef441f | author 2024-08-09T12:31:37+00:00 | commit 2024-08-09T12:31:37+00:00 | Add EdDSA algorithm encoding/decoding usage (#993)
+1adea90 | author 2024-08-09T12:29:28+00:00 | commit 2024-08-09T12:29:28+00:00 | Update pre-commit hooks to lint pyproject.toml (#1002)
+fd90a92 | author 2024-08-08T20:42:55+00:00 | commit 2024-08-08T20:42:55+00:00 | update changelog
+8cebee3 | author 2024-08-08T20:39:02+00:00 | commit 2024-08-08T20:39:02+00:00 | Add JWK support to JWT encode (#979)
+c54bead | author 2024-08-08T20:35:49+00:00 | commit 2024-08-08T20:35:49+00:00 | update usage
+8031b85 | author 2024-08-08T20:28:44+00:00 | commit 2024-08-08T20:28:44+00:00 | Refactor project configuration files from setup.cfg to pyproject.toml PEP-518 (#995)
+05906a3 | author 2024-08-08T20:28:04+00:00 | commit 2024-08-08T20:28:04+00:00 | fix format
+3714003 | author 2024-08-08T20:26:54+00:00 | commit 2024-08-08T20:26:54+00:00 | Add API docs for PyJWK. (#980)
+b99b7f0 | author 2024-08-08T20:24:32+00:00 | commit 2024-08-08T20:24:32+00:00 | Add PS256 encoding and decoding usage (#992)
+98811f2 | author 2024-08-08T20:23:59+00:00 | commit 2024-08-08T20:23:59+00:00 | fix more docs
+bdb802a | author 2024-08-08T19:56:22+00:00 | commit 2024-08-08T19:56:22+00:00 | fix docs
+2f4d174 | author 2024-08-07T20:25:45+00:00 | commit 2024-08-07T20:25:45+00:00 | Create enforce-changelog-entry.yml
+b329d5f | author 2024-08-07T20:17:56+00:00 | commit 2024-08-07T20:17:56+00:00 | Correct jwt.decode audience param doc expression (#994)
+1a78afc | author 2024-07-30T17:10:40+00:00 | commit 2024-07-30T17:10:40+00:00 | fix test_utils.py not to xfail (#987)
+09f1b6c | author 2024-07-24T03:30:59+00:00 | commit 2024-07-24T03:30:59+00:00 | fix doctest for docs/usage.rst (#986)
+520d6f6 | author 2024-07-09T12:59:46+00:00 | commit 2024-07-09T12:59:46+00:00 | update tox.ini
+cb3025a | author 2024-07-09T12:54:05+00:00 | commit 2024-07-09T12:54:05+00:00 | fix: update MANIFEST.in
+3c5311f | author 2024-07-09T12:51:56+00:00 | commit 2024-07-09T12:51:56+00:00 | revert blacken-docs bump
+5293ec2 | author 2024-07-09T12:44:33+00:00 | commit 2024-07-09T12:44:33+00:00 | fix: run doctest on usage docs
+7986e3b | author 2024-07-09T12:43:33+00:00 | commit 2024-07-09T12:43:33+00:00 | docs fix: decode_complete scope and algorithms (#982)
+3f60670 | author 2024-07-09T11:36:35+00:00 | commit 2024-07-09T11:36:35+00:00 | Create SECURITY.md (#973)
+2736768 | author 2024-07-09T11:33:32+00:00 | commit 2024-07-09T11:33:32+00:00 | pre-commit autoupdate (#978)
+f4ef542 | author 2024-06-27T22:43:36+00:00 | commit 2024-06-27T22:43:36+00:00 | Remove algorithm requirement for JWT API (#975)
+37f60e5 | author 2024-06-26T03:59:33+00:00 | commit 2024-06-26T03:59:33+00:00 | docs: Update `iat` exception docs (#974)
+a2fa526 | author 2024-06-26T03:57:27+00:00 | commit 2024-06-26T03:57:27+00:00 | Add an RTD config file to resolve RTD build failures (#977)
+127fef4 | author 2024-06-08T17:52:37+00:00 | commit 2024-06-08T17:52:37+00:00 | pre-commit autoupdate (#971)
+a6182a8 | author 2024-06-08T17:52:21+00:00 | commit 2024-06-08T17:52:21+00:00 | Add support for Python 3.13 (#972)
+ddd5545 | author 2024-06-08T17:51:24+00:00 | commit 2024-06-08T17:51:24+00:00 | chore: use sequence for typing rather than list (#970)
+466971f | author 2024-06-01T12:40:12+00:00 | commit 2024-06-01T12:40:12+00:00 | Add 2.9.0 changelog. Fixes #949 (#967)
+910ac6b | author 2024-06-01T12:39:11+00:00 | commit 2024-06-01T12:39:11+00:00 | pre-commit autoupdate (#965)
+4e288cb | author 2024-05-06T12:05:01+00:00 | commit 2024-05-06T12:05:01+00:00 | Raise exception when required cryptography dependency is missing (#963)
+2bedddd | author 2024-05-03T07:25:42+00:00 | commit 2024-05-03T07:25:42+00:00 | pre-commit autoupdate (#960)
+ce6dc28 | author 2024-04-11T19:24:32+00:00 | commit 2024-04-11T19:24:32+00:00 | Handle load_pem_public_key ValueError (#952)
+9666fc9 | author 2024-04-03T04:27:54+00:00 | commit 2024-04-03T04:27:54+00:00 | Update usage.rst (#958)
+0cc54d7 | author 2024-03-12T19:55:49+00:00 | commit 2024-03-12T19:55:49+00:00 | Decode with PyJWK (#886)
+a1c2bcf | author 2024-03-12T19:28:39+00:00 | commit 2024-03-12T19:28:39+00:00 | chore: update actions/download-artifact
+7bb2a8d | author 2024-03-12T12:06:23+00:00 | commit 2024-03-12T12:06:23+00:00 | Add coverage and improve performance of is_ssh_key (#940)
+0361a3a | author 2024-03-12T11:58:03+00:00 | commit 2024-03-12T11:58:03+00:00 | pre-commit autoupdate (#953)
+0e58b89 | author 2024-03-12T11:56:13+00:00 | commit 2024-03-12T11:56:13+00:00 | chore: update codecov action
+3a1e6d2 | author 2024-01-22T16:01:19+00:00 | commit 2024-01-22T16:01:19+00:00 | chore: fix docs step (#950)
+078322f | author 2023-12-16T03:17:32+00:00 | commit 2023-12-16T03:17:32+00:00 | Update index.rst
+e9813a7 | author 2023-12-16T03:17:05+00:00 | commit 2023-12-16T03:17:05+00:00 | Update README.rst
+6b678cd | author 2023-10-28T19:36:53+00:00 | commit 2023-10-28T19:36:53+00:00 | docs/api: document strict_aud on decode_complete (#923)
+96312d0 | author 2023-10-17T10:07:07+00:00 | commit 2023-10-17T10:07:07+00:00 | Bump hynek/build-and-inspect-python-package from 1 to 2 (#935)
+059febe | author 2023-10-07T17:39:40+00:00 | commit 2023-10-07T17:39:40+00:00 | Bump actions/setup-python from 4 to 5 (#931)
+3fbf0c7 | author 2023-09-15T04:54:04+00:00 | commit 2023-09-15T04:54:04+00:00 | pre-commit autoupdate (#926)
+5dbeb7e | author 2023-08-26T15:38:49+00:00 | commit 2023-08-26T15:38:49+00:00 | pre-commit autoupdate (#922)
+02f4784 | author 2023-07-28T04:49:13+00:00 | commit 2023-07-28T04:49:13+00:00 | pre-commit autoupdate (#917)
+3d278ec | author 2023-07-12T14:09:12+00:00 | commit 2023-07-12T14:09:12+00:00 | Bump actions/checkout from 3 to 4 (#916)
+d4cbd5a | author 2023-07-05T11:35:41+00:00 | commit 2023-07-05T11:35:41+00:00 | Update jwt-api to accept either a string or list of strings for issuer validation (#913)
+57ac9c3 | author 2023-07-04T11:29:58+00:00 | commit 2023-07-04T11:29:58+00:00 | Fix an unnecessary str concat (#904)
+1b33979 | author 2023-06-23T12:42:29+00:00 | commit 2023-06-23T12:42:29+00:00 | pre-commit autoupdate (#911)
+e3fd67b | author 2023-06-19T05:44:29+00:00 | commit 2023-06-19T05:44:29+00:00 | Add support for Python 3.12 (#910)
+6743fb3 | author 2023-06-16T09:34:36+00:00 | commit 2023-06-16T09:34:36+00:00 | pre-commit autoupdate (#909)
+9d3c601 | author 2023-06-03T04:01:48+00:00 | commit 2023-06-03T04:01:48+00:00 | pre-commit autoupdate (#905)
+52f603b | author 2023-05-19T18:30:05+00:00 | commit 2023-05-19T18:30:05+00:00 | bump version
+c7cbd80 | author 2023-05-19T15:52:48+00:00 | commit 2023-05-19T15:52:48+00:00 | api_jwt: add a `strict_aud` option (#902)
+12081f4 | author 2023-05-12T14:53:22+00:00 | commit 2023-05-12T14:53:22+00:00 | Update python version (#895)
+51610be | author 2023-05-12T14:49:24+00:00 | commit 2023-05-12T14:49:24+00:00 | pre-commit autoupdate (#900)
+eaa254b | author 2023-04-28T11:11:17+00:00 | commit 2023-04-28T11:11:17+00:00 | pre-commit autoupdate (#898)
+55b6784 | author 2023-04-23T06:12:39+00:00 | commit 2023-04-23T06:12:39+00:00 | pre-commit autoupdate (#896)
+c540aac | author 2023-04-14T06:12:54+00:00 | commit 2023-04-14T06:12:54+00:00 | Patch 1 (#891)
+1174991 | author 2023-03-17T05:51:01+00:00 | commit 2023-03-17T05:51:01+00:00 | pre-commit autoupdate (#889)
+53c6042 | author 2023-03-17T03:43:03+00:00 | commit 2023-03-17T03:43:03+00:00 | Export PyJWKClientConnectionError class (#887)
+b08bcf7 | author 2023-03-10T19:04:21+00:00 | commit 2023-03-10T19:04:21+00:00 | chore: update readme
+cc93e90 | author 2023-03-10T19:03:15+00:00 | commit 2023-03-10T19:03:15+00:00 | Add `as_dict` option to `Algorithm.to_jwk` (#881)
+34ac8c1 | author 2023-03-10T19:02:11+00:00 | commit 2023-03-10T19:02:11+00:00 | Fix for issue #862 - ignore invalid keys in a jwks. (#863)
+dafcbd5 | author 2023-03-10T14:57:41+00:00 | commit 2023-03-10T14:57:41+00:00 | bump up version to 2.7.0
+89b6c13 | author 2023-02-24T01:35:28+00:00 | commit 2023-02-24T01:35:28+00:00 | Update pypi-package.yml
+61c12f1 | author 2023-02-24T01:20:07+00:00 | commit 2023-02-24T01:20:07+00:00 | Update pypi-package.yml
+90f5b23 | author 2023-02-24T01:14:13+00:00 | commit 2023-02-24T01:14:13+00:00 | Create pypi-package.yml (#884)
+f03904c | author 2023-02-17T04:37:16+00:00 | commit 2023-02-17T04:37:16+00:00 | pre-commit autoupdate (#878)
+8c1f607 | author 2023-02-15T07:51:09+00:00 | commit 2023-02-15T07:51:09+00:00 | Add complete types to take all allowed keys into account (#873)
+edbf09e | author 2023-02-09T05:49:38+00:00 | commit 2023-02-09T05:49:38+00:00 | Add client connection error exception (#876)
+3c3af26 | author 2023-02-07T15:10:35+00:00 | commit 2023-02-07T15:10:35+00:00 | Add a timeout for PyJWKClient requests (#875)
+dd9f5bc | author 2023-02-03T07:34:48+00:00 | commit 2023-02-03T07:34:48+00:00 | pre-commit autoupdate (#874)
+f916438 | author 2023-01-22T18:36:41+00:00 | commit 2023-01-22T18:36:41+00:00 | Bump actions/stale from 7 to 8 (#872)
+0382a58 | author 2023-01-17T15:40:31+00:00 | commit 2023-01-17T15:40:31+00:00 | pre-commit autoupdate (#868)
+cf1e1bc | author 2023-01-13T23:53:43+00:00 | commit 2023-01-13T23:53:43+00:00 | docs: correct mistake in the changelog about verify param (#866)
+fb14214 | author 2023-01-06T02:22:39+00:00 | commit 2023-01-06T02:22:39+00:00 | Make `Algorithm` an abstract base class (#845)
+946aeaf | author 2022-12-23T11:16:19+00:00 | commit 2022-12-23T11:16:19+00:00 | pre-commit autoupdate (#859)
+662f70a | author 2022-12-09T10:09:41+00:00 | commit 2022-12-09T10:09:41+00:00 | pre-commit autoupdate (#855)
+a1e8208 | author 2022-12-02T11:41:27+00:00 | commit 2022-12-02T11:41:27+00:00 | pre-commit autoupdate (#852)
+da729d2 | author 2022-11-27T14:28:51+00:00 | commit 2022-11-27T14:28:51+00:00 | Improve error messages when cryptography isn't installed (#846)
+a27660e | author 2022-11-16T03:13:02+00:00 | commit 2022-11-16T03:13:02+00:00 | Fix `_validate_iat` validation (#847)
+b569fd5 | author 2022-11-04T13:22:42+00:00 | commit 2022-11-04T13:22:42+00:00 | Differentiate between two errors (#809)
+426d465 | author 2022-11-04T13:22:28+00:00 | commit 2022-11-04T13:22:28+00:00 | Add more types (#843)
+e4e3749 | author 2022-10-28T04:56:00+00:00 | commit 2022-10-28T04:56:00+00:00 | pre-commit autoupdate (#838)
+58b34de | author 2022-10-22T17:19:04+00:00 | commit 2022-10-22T17:19:04+00:00 | Bump actions/stale from 6 to 7 (#840)
+611b8b5 | author 2022-10-11T15:44:04+00:00 | commit 2022-10-11T15:44:04+00:00 | Make mypy configuration stricter and improve typing (#830)
+fa86449 | author 2022-10-09T15:50:04+00:00 | commit 2022-10-09T15:50:04+00:00 | Add `sort_headers` parameter to `api_jwt.encode` (#832)
+b5a9be9 | author 2022-10-09T09:51:24+00:00 | commit 2022-10-09T09:51:24+00:00 | Add PyJWT._{de,en}code_payload hooks (#829)
+0d7e097 | author 2022-10-07T09:45:21+00:00 | commit 2022-10-07T09:45:21+00:00 | pre-commit autoupdate (#835)
+5467624 | author 2022-09-30T06:40:28+00:00 | commit 2022-09-30T06:40:28+00:00 | pre-commit autoupdate (#833)
+74730a7 | author 2022-09-23T06:32:56+00:00 | commit 2022-09-23T06:32:56+00:00 | pre-commit autoupdate (#828)
+ad45696 | author 2022-09-17T03:47:00+00:00 | commit 2022-09-17T03:47:00+00:00 | Custom header configuration in jwk client (#823)
+cf517af | author 2022-09-16T08:11:08+00:00 | commit 2022-09-16T08:11:08+00:00 | pre-commit autoupdate (#825)
+3ed0a6d | author 2022-09-06T09:16:34+00:00 | commit 2022-09-06T09:16:34+00:00 | fix: use datetime.datetime.timestamp function to have a milliseconds (#821)
+eac7f6b | author 2022-09-03T11:01:52+00:00 | commit 2022-09-03T11:01:52+00:00 | Add `Algorithm.compute_hash_digest` and use it to implement at_hash validation example (#775)
+6d7d1cd | author 2022-08-30T13:27:49+00:00 | commit 2022-08-30T13:27:49+00:00 | Add classifier for Python 3.11 (#818)
+5d97488 | author 2022-08-21T01:08:12+00:00 | commit 2022-08-21T01:08:12+00:00 | Bump version to 2.6.0 (#813)
+c13a713 | author 2022-08-21T00:40:41+00:00 | commit 2022-08-21T00:40:41+00:00 | pre-commit autoupdate (#810)
+629fbd2 | author 2022-08-16T07:47:14+00:00 | commit 2022-08-16T07:47:14+00:00 | Handling 'ImmatureSignatureError' for issued_at time (#794)
+04aab2d | author 2022-07-25T11:14:12+00:00 | commit 2022-07-25T11:14:12+00:00 | Invalidate exp when exp == now() (#797)
+de8c147 | author 2022-07-25T06:18:53+00:00 | commit 2022-07-25T06:18:53+00:00 | Bump actions/stale from 5 to 6 (#808)
+b78927a | author 2022-07-22T10:49:23+00:00 | commit 2022-07-22T10:49:23+00:00 | pre-commit autoupdate (#798)
+fc6fb25 | author 2022-07-22T10:49:09+00:00 | commit 2022-07-22T10:49:09+00:00 | bump up cryptography >= 3.4.0 (#807)
+698a87f | author 2022-07-21T23:56:35+00:00 | commit 2022-07-21T23:56:35+00:00 | Remove `types-cryptography` from `crypto` extra (#805)
+5e337c2 | author 2022-07-21T03:24:34+00:00 | commit 2022-07-21T03:24:34+00:00 | fix: version 2.5.0 heading typo (#803)
+7e2440c | author 2022-07-19T13:52:22+00:00 | commit 2022-07-19T13:52:22+00:00 | Bump version to 2.5.0 (#801)
+e86f664 | author 2022-06-15T08:41:16+00:00 | commit 2022-06-15T08:41:16+00:00 | pre-commit autoupdate (#791)
+ce24e8f | author 2022-06-04T04:28:10+00:00 | commit 2022-06-04T04:28:10+00:00 | Mypy as pre-commit check + api_jws typing (#787)
+f9c7312 | author 2022-06-03T05:23:20+00:00 | commit 2022-06-03T05:23:20+00:00 | pre-commit autoupdate (#788)
+ea5bb24 | author 2022-06-02T16:37:48+00:00 | commit 2022-06-02T16:37:48+00:00 | Add cacheing functionality for JWK set (#781)
+f366b9c | author 2022-06-02T10:55:45+00:00 | commit 2022-06-02T10:55:45+00:00 | Add type hints to jwt/help.py and add missing types dependency (#784)
+0de701f | author 2022-06-02T10:30:38+00:00 | commit 2022-06-02T10:30:38+00:00 | Improve PyJWKSet error accuracy (#786)
+458c208 | author 2022-06-01T15:24:02+00:00 | commit 2022-06-01T15:24:02+00:00 | Update audience typing (#782)
+06d4774 | author 2022-05-20T11:25:20+00:00 | commit 2022-05-20T11:25:20+00:00 | Fix for headers disorder issue (#721)
+70f139b | author 2022-05-11T06:20:34+00:00 | commit 2022-05-11T06:20:34+00:00 | Fix typo: priot -> prior (#780)
+7aee1d3 | author 2022-05-06T05:38:46+00:00 | commit 2022-05-06T05:38:46+00:00 | Emit a deprecation warning for unsupported kwargs (#776)
+f7498a1 | author 2022-05-06T04:59:28+00:00 | commit 2022-05-06T04:59:28+00:00 | pre-commit autoupdate (#778)
+a22723b | author 2022-05-05T02:18:49+00:00 | commit 2022-05-05T02:18:49+00:00 | Remove support for python3.6 (#777)
+651da4d | author 2022-05-04T15:18:46+00:00 | commit 2022-05-04T15:18:46+00:00 | Expose get_algorithm_by_name as new method (#773)
+e3316b7 | author 2022-05-04T06:17:40+00:00 | commit 2022-05-04T06:17:40+00:00 | docs: fix simple typo, iinstance -> isinstance (#774)
+1110495 | author 2022-04-15T03:57:45+00:00 | commit 2022-04-15T03:57:45+00:00 | pre-commit autoupdate (#770)
+63601f5 | author 2022-04-10T12:39:05+00:00 | commit 2022-04-10T12:39:05+00:00 | Bump actions/setup-python from 3 to 4 (#769)
+88d2c7a | author 2022-04-01T19:07:58+00:00 | commit 2022-04-01T19:07:58+00:00 | Fixes for pyright on strict mode (#747)
+ebf1ec8 | author 2022-04-01T14:34:58+00:00 | commit 2022-04-01T14:34:58+00:00 | Do not fail when an unusable key occurs (#762)
+d4951ee | author 2022-04-01T14:08:56+00:00 | commit 2022-04-01T14:08:56+00:00 | chore: pin sphinx in docs requires
+e3edc29 | author 2022-04-01T14:04:03+00:00 | commit 2022-04-01T14:04:03+00:00 | chore: pin sphinx
+0f7eae8 | author 2022-03-27T09:23:23+00:00 | commit 2022-03-27T09:23:23+00:00 | Adjust expected exceptions in option merging tests for PyPy3 (#763)
+9c267fa | author 2022-03-27T07:44:14+00:00 | commit 2022-03-27T07:44:14+00:00 | Remove redundant wheel dep from pyproject.toml (#765)
+76a23eb | author 2022-03-24T13:07:28+00:00 | commit 2022-03-24T13:07:28+00:00 | Add to_jwk static method to ECAlgorithm (#732)
+e7e72ac | author 2022-03-24T06:47:05+00:00 | commit 2022-03-24T06:47:05+00:00 | Revert "adding support for compressed payloads (#753)" (#761)
+52d9e81 | author 2022-03-20T14:34:19+00:00 | commit 2022-03-20T14:34:19+00:00 | adding support for compressed payloads (#753)
+996aa93 | author 2022-03-17T05:48:11+00:00 | commit 2022-03-17T05:48:11+00:00 | Bump actions/setup-python from 2 to 3 (#756)
+d56bdce | author 2022-03-17T04:10:29+00:00 | commit 2022-03-17T04:10:29+00:00 | Bump codecov/codecov-action from 1 to 3 (#757)
+30786d6 | author 2022-03-17T04:09:46+00:00 | commit 2022-03-17T04:09:46+00:00 | Bump actions/checkout from 2 to 3 (#758)
+35c00f7 | author 2022-03-16T19:18:29+00:00 | commit 2022-03-16T19:18:29+00:00 | chore: fix lint errors
+e3a32a8 | author 2022-03-16T18:57:31+00:00 | commit 2022-03-16T18:57:31+00:00 | chore: update actions via dependabot
+139cf79 | author 2022-03-16T18:55:46+00:00 | commit 2022-03-16T18:55:46+00:00 | chore: add stale workflow
+29fb7c9 | author 2022-03-13T18:51:32+00:00 | commit 2022-03-13T18:51:32+00:00 | chore: update changelog
+551a519 | author 2022-03-13T18:51:05+00:00 | commit 2022-03-13T18:51:05+00:00 | chore: update changelog

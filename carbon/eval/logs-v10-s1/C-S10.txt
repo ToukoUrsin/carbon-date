@@ -1,0 +1,62 @@
+9d0f437 | author 2017-07-04T11:08:51-04:00 | commit 2017-07-04T11:08:51-04:00 | 7.0.0
+8e1d7ad | author 2017-06-15T19:09:42-04:00 | commit 2017-06-15T19:09:42-04:00 | use quotes
+826812d | author 2017-06-15T19:04:20-04:00 | commit 2017-06-15T19:04:20-04:00 | run verb to generate readme
+0033f4e | author 2017-06-15T19:04:04-04:00 | commit 2017-06-15T19:04:12-04:00 | refactor
+90b3899 | author 2017-06-15T19:03:48-04:00 | commit 2017-06-15T19:03:48-04:00 | run update
+2af918a | author 2017-06-15T17:41:29-04:00 | commit 2017-06-15T18:34:04-04:00 | rename
+353fdc3 | author 2017-03-31T13:02:34-04:00 | commit 2017-03-31T13:02:34-04:00 | 6.0.0
+b393c44 | author 2017-03-31T13:02:29-04:00 | commit 2017-03-31T13:02:29-04:00 | lint, update readme
+842aa31 | author 2017-03-30T06:00:34-04:00 | commit 2017-03-30T06:00:34-04:00 | Merge pull request #14 from benaadams/faster-string-number
+2e2079c | author 2017-03-30T03:56:47+01:00 | commit 2017-03-30T04:09:20+01:00 | Faster string checking
+3bf19aa | author 2017-01-28T22:06:37-05:00 | commit 2017-01-28T22:06:37-05:00 | 5.0.0
+e26f8b0 | author 2017-01-28T22:03:09-05:00 | commit 2017-01-28T22:03:09-05:00 | run verb to generate readme
+a9dd2bc | author 2017-01-28T22:01:16-05:00 | commit 2017-01-28T22:01:16-05:00 | minor optimization
+ee76eb5 | author 2017-01-28T22:00:00-05:00 | commit 2017-01-28T22:00:00-05:00 | run update
+d377454 | author 2016-10-17T01:43:51-04:00 | commit 2016-10-17T01:43:51-04:00 | 4.0.0
+bd1d7ae | author 2016-10-17T01:43:26-04:00 | commit 2016-10-17T01:43:26-04:00 | run verb to generate readme documentation
+3f802cd | author 2016-10-17T01:41:08-04:00 | commit 2016-10-17T01:42:55-04:00 | run `update` and `lint-deps`
+c9e2221 | author 2016-10-17T01:39:02-04:00 | commit 2016-10-17T01:39:02-04:00 | Merge pull request #8 from realityking/master
+80c6fc8 | author 2016-10-17T00:45:11+02:00 | commit 2016-10-17T01:18:37+02:00 | Remove dependency on kind-of
+da5535a | author 2015-09-11T20:51:26-04:00 | commit 2015-09-11T20:51:26-04:00 | 3.0.0
+4b5eb5d | author 2015-09-11T20:51:17-04:00 | commit 2015-09-11T20:51:17-04:00 | generate docs
+48f60a1 | author 2015-09-11T20:50:56-04:00 | commit 2015-09-11T20:50:56-04:00 | run update
+af3c720 | author 2015-09-11T19:13:17-04:00 | commit 2015-09-11T19:13:17-04:00 | Merge pull request #6 from tunnckoCore/master
+50dad6f | author 2015-09-02T22:59:13+03:00 | commit 2015-09-02T22:59:13+03:00 | update/sync: benchmark/fixtures/all.js with these in test.js
+95378ef | author 2015-09-02T22:40:43+03:00 | commit 2015-09-02T22:40:43+03:00 | update as per https://github.com/jonschlinkert/is-number/pull/6#issuecomment-244160575
+f86d69f | author 2015-09-02T20:17:23+03:00 | commit 2015-09-02T20:17:23+03:00 | fixes #3 and add tests for it, micro optimization
+c4ffe25 | author 2015-09-02T19:26:38+03:00 | commit 2015-09-02T19:26:38+03:00 | update `benchmarked`, run benchmarks over all fixtures, not only over `all.js`
+19dc604 | author 2014-11-22T08:57:12-05:00 | commit 2014-11-22T08:57:12-05:00 | 2.1.0
+c527564 | author 2014-11-22T08:57:00-05:00 | commit 2014-11-22T08:57:00-05:00 | generate readme
+1c95caa | author 2014-11-22T08:56:14-05:00 | commit 2014-11-22T08:56:14-05:00 | lint
+f665c63 | author 2014-05-03T14:39:24-04:00 | commit 2014-05-03T14:39:24-04:00 | Merge pull request #2 from tunnckoCore/master
+a007e2a | author 2014-05-03T18:41:18+03:00 | commit 2014-05-03T18:41:18+03:00 | add few more tests
+b28e964 | author 2014-05-03T01:59:29-04:00 | commit 2014-05-03T01:59:29-04:00 | 2.0.2
+784a729 | author 2014-05-03T01:59:22-04:00 | commit 2014-05-03T01:59:22-04:00 | 30% faster :) https://github.com/jonschlinkert/is-number/issues/1#issuecomment-98437648
+aec77fe | author 2014-05-03T01:59:08-04:00 | commit 2014-05-03T01:59:08-04:00 | assign `n` to a variable. see https://github.com/jonschlinkert/is-number/issues/1#issuecomment-98437648
+80d91e7 | author 2014-05-03T00:26:51-04:00 | commit 2014-05-03T00:26:51-04:00 | 2.0.1
+e18fc1d | author 2014-05-03T00:26:45-04:00 | commit 2014-05-03T00:26:45-04:00 | generate readme
+01809ad | author 2014-05-03T00:26:25-04:00 | commit 2014-05-03T00:26:25-04:00 | update benchmarks
+cf73a0a | author 2014-05-03T00:26:19-04:00 | commit 2014-05-03T00:26:19-04:00 | fix for booleans and date objects
+c7401af | author 2014-05-02T04:55:50-04:00 | commit 2014-05-02T04:55:50-04:00 | adds a number of tests
+211f841 | author 2014-05-02T04:11:11-04:00 | commit 2014-05-02T04:11:11-04:00 | 2.0.0
+eb23655 | author 2014-05-02T04:11:06-04:00 | commit 2014-05-02T04:11:06-04:00 | lint
+9e44192 | author 2014-05-02T04:09:03-04:00 | commit 2014-05-02T04:09:03-04:00 | generate readme
+2ae88b8 | author 2014-05-02T04:08:49-04:00 | commit 2014-05-02T04:08:49-04:00 | update benchmarks
+76bb321 | author 2014-05-02T04:08:41-04:00 | commit 2014-05-02T04:08:41-04:00 | faster implementation
+a0a681c | author 2014-05-02T03:52:09-04:00 | commit 2014-05-02T03:52:09-04:00 | adds tests per https://github.com/jonschlinkert/is-number/issues/1
+6daa6ab | author 2014-05-02T03:51:24-04:00 | commit 2014-05-02T03:51:24-04:00 | update benchmarks
+f64b416 | author 2014-05-02T03:51:07-04:00 | commit 2014-05-02T03:51:14-04:00 | use parseFloat. see https://github.com/jonschlinkert/is-number/issues/1#issuecomment-91100035
+b590b8a | author 2014-03-05T13:57:42-05:00 | commit 2014-03-05T13:57:42-05:00 | mocha
+5d4b9fb | author 2014-03-05T13:37:33-05:00 | commit 2014-03-05T13:37:33-05:00 | update
+ed51a68 | author 2014-01-24T05:31:37-05:00 | commit 2014-01-24T05:31:37-05:00 | 1.1.0
+4afd859 | author 2014-01-24T05:31:29-05:00 | commit 2014-01-24T05:31:29-05:00 | update tests for arrays
+7ee93e6 | author 2014-01-24T05:31:19-05:00 | commit 2014-01-24T05:31:19-05:00 | build readme
+30a1714 | author 2014-01-24T05:31:12-05:00 | commit 2014-01-24T05:31:12-05:00 | add better array checking
+0eda3e1 | author 2014-01-24T05:30:41-05:00 | commit 2014-01-24T05:30:41-05:00 | add isArray benchmark
+3adbd1e | author 2014-01-24T05:13:54-05:00 | commit 2014-01-24T05:13:54-05:00 | 1.0.0
+aa96686 | author 2014-01-24T05:13:49-05:00 | commit 2014-01-24T05:13:49-05:00 | update copyrights
+8beb103 | author 2014-01-24T05:13:08-05:00 | commit 2014-01-24T05:13:08-05:00 | rename verbfile
+d6b62b0 | author 2014-01-24T05:12:52-05:00 | commit 2014-01-24T05:12:58-05:00 | benchmarks
+ac96c5b | author 2013-09-21T23:40:33-04:00 | commit 2013-09-21T23:40:33-04:00 | run verb
+14f7193 | author 2013-09-21T22:42:26-04:00 | commit 2013-09-21T22:42:26-04:00 | start over
+24681c4 | author 2013-09-18T15:11:23-04:00 | commit 2013-09-18T15:11:23-04:00 | first commit

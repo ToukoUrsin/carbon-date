@@ -1,0 +1,300 @@
+1146b3a | author 2026-09-27T21:21:39+08:00 | commit 2026-09-27T15:21:39+02:00 | Add `remark-arrow` to list of plugins
+49c74f3 | author 2026-09-24T12:45:00+02:00 | commit 2026-09-24T12:45:00+02:00 | Add `types` to `tsconfig.json` (#1499)
+fe87e7c | author 2026-09-01T20:15:11+01:00 | commit 2026-09-01T21:15:11+02:00 | Add `remark-insert-headings` to list of plugins
+334415d | author 2026-07-01T19:01:37+08:00 | commit 2026-07-01T13:01:37+02:00 | Fix typo in JSDoc comment (#1492)
+6c18384 | author 2026-02-24T22:08:59+03:00 | commit 2026-02-24T20:08:59+01:00 | Add `@it-service-npm/remark-include` to list of plugins
+b8f5045 | author 2026-02-05T23:37:39+03:00 | commit 2026-02-05T21:37:39+01:00 | Add `remark-plugin-autonbsp` to list of plugins
+f1f9321 | author 2025-12-09T01:43:03+09:00 | commit 2025-12-08T17:43:03+01:00 | Update `remark-docx` in list of plugins
+ed7b185 | author 2025-04-18T19:22:24+03:30 | commit 2025-04-18T17:52:24+02:00 | Remove `remark-unwrap-images`
+2854525 | author 2025-04-10T18:44:22+09:00 | commit 2025-04-10T11:44:22+02:00 | Add `remark-cjk-friendly` to list of plugins
+40b8a37 | author 2025-04-09T18:24:27+05:30 | commit 2025-04-09T14:54:27+02:00 | Add `@m2d/remark-docx` to list of plugins
+06ac0b5 | author 2025-02-27T10:28:51+01:00 | commit 2025-02-27T10:28:51+01:00 | Add `remark-merge-data` to list of plugins
+ebeefa3 | author 2025-02-24T18:49:27+08:00 | commit 2025-02-24T11:49:27+01:00 | Add `remark-refer-plantuml` to list of plugins
+cdab8fa | author 2025-02-12T16:52:25+01:00 | commit 2025-02-12T16:52:25+01:00 | Add paragraph on security
+360840f | author 2025-02-12T16:03:44+01:00 | commit 2025-02-12T16:03:44+01:00 | Refactor `package.json`s
+167d11c | author 2025-02-12T15:43:26+01:00 | commit 2025-02-12T15:43:51+01:00 | Fix typo
+9e5b334 | author 2025-02-12T15:42:20+01:00 | commit 2025-02-12T15:42:20+01:00 | Refactor docs
+a3cc87c | author 2025-02-04T15:20:52+01:00 | commit 2025-02-04T15:20:52+01:00 | Remove references to twitter
+9b50f38 | author 2025-01-31T20:14:52+08:00 | commit 2025-01-31T13:14:52+01:00 | Add `remark-directive-sugar` to list of plugins
+f9a5e87 | author 2025-01-07T15:46:38+01:00 | commit 2025-01-07T15:46:38+01:00 | Refactor examples
+b89bb82 | author 2025-01-07T13:45:46+01:00 | commit 2025-01-07T13:45:46+01:00 | Update dev-dependencies
+48b9222 | author 2025-01-07T13:45:15+01:00 | commit 2025-01-07T13:45:15+01:00 | Update Actions
+7bd0191 | author 2025-01-02T15:55:13+01:00 | commit 2025-01-02T15:55:13+01:00 | Add `@adobe/remark-grid-tables` to list of plugins
+5fff1e4 | author 2025-01-01T06:52:58-05:00 | commit 2025-01-01T12:52:58+01:00 | Add `remark-prosemirror` to list of plugins
+4c90d84 | author 2024-12-09T20:46:48+08:00 | commit 2024-12-09T13:46:48+01:00 | Add `remark-footnotes-extra` to list of plugins
+18ff827 | author 2024-12-02T16:44:00+01:00 | commit 2024-12-02T16:44:00+01:00 | Remove plugin from list of plugins
+1334327 | author 2024-10-15T13:29:54+02:00 | commit 2024-10-15T13:29:54+02:00 | Refactor SVG
+a46f655 | author 2024-10-15T13:28:03+02:00 | commit 2024-10-15T13:28:03+02:00 | Add declaration maps
+6ca24dc | author 2024-10-15T13:26:58+02:00 | commit 2024-10-15T13:26:58+02:00 | Refactor `.gitignore`
+5295ae3 | author 2024-10-15T13:26:31+02:00 | commit 2024-10-15T13:26:31+02:00 | Refactor `.editorconfig`
+b2ac9e1 | author 2024-10-15T13:25:24+02:00 | commit 2024-10-15T13:25:24+02:00 | Refactor Actions
+5b528b3 | author 2024-10-15T13:24:48+02:00 | commit 2024-10-15T13:24:48+02:00 | Remove license year
+04474da | author 2024-10-15T13:24:09+02:00 | commit 2024-10-15T13:24:09+02:00 | Refactor to remove some `ts-expect-error`s
+3c609d7 | author 2024-10-03T11:20:49+02:00 | commit 2024-10-03T11:20:49+02:00 | Add square logo
+820e616 | author 2024-10-03T10:24:37+02:00 | commit 2024-10-03T10:24:37+02:00 | Add `remark-prepend-url` to list of plugins
+97e6f14 | author 2024-09-12T17:34:52+02:00 | commit 2024-09-12T17:34:52+02:00 | Add `.tsbuildinfo` to `.gitignore`
+10665d7 | author 2024-09-10T13:48:25+02:00 | commit 2024-09-10T13:48:25+02:00 | Fix typo
+256767d | author 2024-08-12T13:31:40+02:00 | commit 2024-08-12T13:31:40+02:00 | Refactor another `@import`
+10c8244 | author 2024-08-12T13:30:59+02:00 | commit 2024-08-12T13:30:59+02:00 | Refactor Actions
+0e9e347 | author 2024-08-12T13:30:55+02:00 | commit 2024-08-12T13:30:55+02:00 | Update dev-dependencies
+8ca9469 | author 2024-06-24T11:31:27+02:00 | commit 2024-06-24T11:31:27+02:00 | Refactor to use `@import`s
+43b5554 | author 2024-06-24T11:27:52+02:00 | commit 2024-06-24T11:27:52+02:00 | Add canary action again
+3c58d94 | author 2024-06-24T11:27:38+02:00 | commit 2024-06-24T11:27:38+02:00 | Refactor code-style
+aceef69 | author 2024-06-24T11:26:40+02:00 | commit 2024-06-24T11:26:40+02:00 | Add `remark-api` to list of plugins
+d2d4380 | author 2024-06-24T11:25:29+02:00 | commit 2024-06-24T11:25:29+02:00 | Update dev-dependencies
+bd1c556 | author 2024-06-24T11:51:51+03:00 | commit 2024-06-24T10:51:51+02:00 | Add `remark-flexible-toc` to list of plugins
+cb8fdd2 | author 2024-05-02T09:36:01+02:00 | commit 2024-05-02T09:36:01+02:00 | Add some plugins to list of plugins
+84a2c41 | author 2024-04-30T14:30:48+02:00 | commit 2024-04-30T14:30:48+02:00 | remark-cli: 12.0.1
+884e14d | author 2024-04-30T14:25:27+02:00 | commit 2024-04-30T14:25:27+02:00 | Fix build by downgrading Node
+f9c1a41 | author 2024-04-30T11:50:59+02:00 | commit 2024-04-30T11:50:59+02:00 | Update Actions
+1d706ed | author 2024-04-24T16:48:20+07:00 | commit 2024-04-24T11:48:20+02:00 | Add `remark-custom-header-id` to list of plugins
+a185821 | author 2024-04-10T14:55:44+02:00 | commit 2024-04-10T14:55:44+02:00 | cli: update `import-meta-resolve`
+95a6156 | author 2024-04-10T14:53:52+02:00 | commit 2024-04-10T14:55:35+02:00 | Update dev-dependencies
+6e0a70b | author 2024-04-10T20:42:47+08:00 | commit 2024-04-10T14:42:47+02:00 | Add `remark-github-blockquote-alert` to list of plugins
+d0886dc | author 2024-03-06T17:08:44+01:00 | commit 2024-03-06T17:08:44+01:00 | Add `remark-github-admonitions-to-directives` to list of plugins
+618a9ad | author 2023-10-25T11:26:31+02:00 | commit 2023-10-25T11:26:31+02:00 | Add `remark-hexo` to list of plugins
+5017a27 | author 2023-09-18T12:20:33+02:00 | commit 2023-09-18T12:20:33+02:00 | 15.0.1
+54ee687 | author 2023-09-18T12:20:09+02:00 | commit 2023-09-18T12:20:09+02:00 | Fix typo
+d993c7f | author 2023-09-18T11:45:09+02:00 | commit 2023-09-18T11:45:09+02:00 | remark-cli: 12.0.0
+516a5d1 | author 2023-09-18T11:44:28+02:00 | commit 2023-09-18T11:44:28+02:00 | 15.0.0
+51e094e | author 2023-09-18T11:43:02+02:00 | commit 2023-09-18T11:43:02+02:00 | remark-stringify: 11.0.0
+de740c7 | author 2023-09-18T11:41:55+02:00 | commit 2023-09-18T11:41:55+02:00 | remark-parse: 11.0.0
+1a769dd | author 2023-09-18T11:29:55+02:00 | commit 2023-09-18T11:29:55+02:00 | Fix TS generating broken definitions
+98a2560 | author 2023-09-13T18:04:35+02:00 | commit 2023-09-13T18:04:35+02:00 | Change to require Node.js 16
+350645a | author 2023-09-13T18:03:06+02:00 | commit 2023-09-13T18:03:06+02:00 | Fix license
+6a43da8 | author 2023-09-13T17:58:59+02:00 | commit 2023-09-13T17:58:59+02:00 | Refactor docs
+c348aec | author 2023-09-13T10:22:47+02:00 | commit 2023-09-13T10:22:47+02:00 | Refactor some metadata
+a3e6d54 | author 2023-09-12T17:42:00+02:00 | commit 2023-09-12T17:42:00+02:00 | Change to use `exports`
+bd8c922 | author 2023-09-12T17:39:29+02:00 | commit 2023-09-12T17:39:29+02:00 | Add typed settings
+63e6ef9 | author 2023-09-12T17:24:01+02:00 | commit 2023-09-12T17:24:01+02:00 | Refactor code-style
+d5a134d | author 2023-09-12T16:49:00+02:00 | commit 2023-09-12T16:51:14+02:00 | Remove tests for things in micromark, mdast utilities
+9519248 | author 2023-09-12T16:33:21+02:00 | commit 2023-09-12T16:33:21+02:00 | Add `ignore-scripts` to `.npmrc`s
+458114a | author 2023-09-12T16:32:39+02:00 | commit 2023-09-12T16:32:39+02:00 | Refactor `package.json`s
+3032ab2 | author 2023-09-12T16:28:15+02:00 | commit 2023-09-12T16:28:15+02:00 | Remove broken canary tests for now
+0342a29 | author 2023-09-12T16:27:41+02:00 | commit 2023-09-12T16:27:41+02:00 | Refactor `tsconfig.json`s
+943f6ac | author 2023-09-12T16:23:27+02:00 | commit 2023-09-12T16:23:27+02:00 | Update `@types/mdast`, `mdast-util-{from,to}-markdown`, `unified`, etc
+13542c3 | author 2023-09-12T16:08:16+02:00 | commit 2023-09-12T16:08:58+02:00 | Update dev-dependencies
+7cc0432 | author 2023-08-16T19:55:36+02:00 | commit 2023-08-16T19:55:36+02:00 | Add `remark-link-rewrite` to list of plugins
+1c6e5ba | author 2023-08-05T22:37:33+02:00 | commit 2023-08-05T22:37:33+02:00 | Add `markdown-extensions` back
+e72d91a | author 2023-08-01T18:20:16+02:00 | commit 2023-08-01T18:20:16+02:00 | Add `remark-mentions` to list of plugins
+26dc58a | author 2023-05-17T17:23:08+02:00 | commit 2023-05-17T17:23:08+02:00 | Add sponsor
+43542c3 | author 2023-05-16T19:20:16+02:00 | commit 2023-05-16T19:20:16+02:00 | 14.0.3
+4178acc | author 2023-05-16T19:19:16+02:00 | commit 2023-05-16T19:19:16+02:00 | remark-parse: 10.0.2
+652ad19 | author 2023-05-16T19:18:47+02:00 | commit 2023-05-16T19:18:47+02:00 | remark-stringify: 10.0.3
+aa0b05b | author 2023-05-16T19:07:05+02:00 | commit 2023-05-16T19:07:05+02:00 | Update Node in Actions
+5953d61 | author 2023-05-16T19:05:55+02:00 | commit 2023-05-16T19:05:55+02:00 | Refactor script
+f4ac350 | author 2023-05-16T19:05:12+02:00 | commit 2023-05-16T19:05:12+02:00 | Use Node test runner
+f6bd64e | author 2023-05-16T18:53:29+02:00 | commit 2023-05-16T18:53:29+02:00 | Refactor `tsconfig`s for perf and strictness
+e69e55f | author 2023-05-09T12:20:11+02:00 | commit 2023-05-09T12:20:11+02:00 | Update dev-dependencies
+bb4c814 | author 2023-05-09T12:16:20+02:00 | commit 2023-05-09T12:16:20+02:00 | Add improved docs on what this project is
+1e488d0 | author 2023-03-30T13:00:35+03:00 | commit 2023-03-30T12:00:35+02:00 | Add `remark-ins` to list of plugins
+e456dc5 | author 2023-03-10T16:28:34+03:00 | commit 2023-03-10T14:28:34+01:00 | Add `remark-flexible-markers` to list of plugins
+42114fc | author 2023-02-28T16:00:07+03:00 | commit 2023-02-28T14:00:07+01:00 | Add `remark-flexible-paragraphs` to list of plugins
+6aa638a | author 2023-02-26T18:50:50+03:00 | commit 2023-02-26T16:50:50+01:00 | Add `remark-flexible-containers` to list of plugins
+20e7543 | author 2023-02-10T19:04:58+03:00 | commit 2023-02-10T17:04:58+01:00 | Add `remark-flexible-code-titles` to list of plugins
+32d6948 | author 2023-02-10T21:33:57+05:30 | commit 2023-02-10T17:03:57+01:00 | Add `remark-cloudinary-docusaurus` to list of plugins
+bec44aa | author 2023-01-17T03:19:30-07:00 | commit 2023-01-17T11:19:30+01:00 | Update `tsconfig.json` to use node16 module resolution
+f07f413 | author 2023-01-12T02:11:44-07:00 | commit 2023-01-12T10:11:44+01:00 | Add `ignore-scripts` to `.npmrc`
+28aa8b9 | author 2022-12-26T10:03:41+01:00 | commit 2022-12-26T10:03:41+01:00 | update tests for changes in `mdast-util-to-markdown`
+9af1a87 | author 2022-12-26T03:49:50-05:00 | commit 2022-12-26T09:49:50+01:00 | Add `remark-code-title` to list of plugins
+134ece2 | author 2022-11-17T08:15:51-07:00 | commit 2022-11-17T16:15:51+01:00 | Update Actions
+974f893 | author 2022-11-17T16:06:46+01:00 | commit 2022-11-17T16:06:46+01:00 | Fix internal types for TS 4.9
+dc51075 | author 2022-11-17T16:04:27+01:00 | commit 2022-11-17T16:04:27+01:00 | Update dev-dependencies
+0d1eb09 | author 2022-10-31T02:20:28-07:00 | commit 2022-10-31T10:20:28+01:00 | Add 3 plugins to list of plugins
+c7e8171 | author 2022-10-09T19:13:56+01:00 | commit 2022-10-09T20:13:56+02:00 | Remove deprecated `remark-jargon`
+99179c6 | author 2022-06-25T19:04:13+02:00 | commit 2022-06-25T19:04:18+02:00 | remark-cli: 11.0.0
+f20f9d5 | author 2022-06-25T18:59:51+02:00 | commit 2022-06-25T18:59:51+02:00 | Add example of typing a plugin
+cba99d6 | author 2022-06-25T18:58:09+02:00 | commit 2022-06-25T18:58:09+02:00 | Update dev-dependencies
+145019c | author 2022-06-24T10:20:53+02:00 | commit 2022-06-24T10:20:53+02:00 | Update `unified-args`
+56eb9ed | author 2022-06-24T09:44:05+02:00 | commit 2022-06-24T09:44:05+02:00 | Remove support for Node.js 12 in CLI
+fba413a | author 2022-05-29T18:02:20+08:00 | commit 2022-05-29T12:02:20+02:00 | Add `remark-github-beta-blockquote-admonitions` to list of plugins
+acce1ab | author 2022-05-29T11:58:46+02:00 | commit 2022-05-29T11:58:46+02:00 | Update dev-dependencies
+c0e8586 | author 2022-04-01T20:21:03+02:00 | commit 2022-04-01T20:21:03+02:00 | Replace skypack w/ esm.sh
+1a9e75c | author 2022-04-01T20:17:09+02:00 | commit 2022-04-01T20:17:09+02:00 | Update dev-dependencies
+5730ad2 | author 2022-02-25T10:34:42-07:00 | commit 2022-02-25T18:34:42+01:00 | Add canary workflow
+5fcde5d | author 2022-01-29T13:56:06+01:00 | commit 2022-01-29T13:56:06+01:00 | Update sponsors
+d22f9d5 | author 2022-01-29T13:53:33+01:00 | commit 2022-01-29T13:53:33+01:00 | Update dev-dependencies
+68ea9f4 | author 2022-01-19T16:47:51+01:00 | commit 2022-01-19T16:47:51+01:00 | Fix typos
+9dfc5cb | author 2022-01-13T22:40:46+09:00 | commit 2022-01-13T14:40:46+01:00 | Add `remark-docx` and `remark-pdf` to list of plugins
+13734ff | author 2021-12-23T03:09:34-05:00 | commit 2021-12-23T09:09:34+01:00 | Add `@vcarl/remark-headings` to list of plugins
+dc54789 | author 2021-11-28T18:59:04+01:00 | commit 2021-11-28T18:59:04+01:00 | Add `remark-mermaidjs` to list of plugins
+f679aa2 | author 2021-11-24T12:47:02+01:00 | commit 2021-11-24T12:47:02+01:00 | Fix typo
+39b680e | author 2021-11-23T18:35:34+01:00 | commit 2021-11-23T18:35:34+01:00 | Add `remark-prettier` to list of plugin
+3d37955 | author 2021-11-18T19:26:15+01:00 | commit 2021-11-18T19:26:15+01:00 | remark-cli: 10.0.1
+41fbfba | author 2021-11-18T19:25:59+01:00 | commit 2021-11-18T19:25:59+01:00 | 14.0.2
+30d5f84 | author 2021-11-18T19:25:24+01:00 | commit 2021-11-18T19:25:24+01:00 | remark-stringify: 10.0.2
+5a2a5c9 | author 2021-11-18T19:24:47+01:00 | commit 2021-11-18T19:24:47+01:00 | remark-parse: 10.0.1
+c98e00f | author 2021-11-18T19:21:07+01:00 | commit 2021-11-18T19:21:07+01:00 | Update dev-dependencies
+87c50a5 | author 2021-11-18T19:14:37+01:00 | commit 2021-11-18T19:14:37+01:00 | Add improved docs
+941baa4 | author 2021-11-15T15:30:45+03:00 | commit 2021-11-15T13:30:45+01:00 | Add `remark-directive-rehype` to list of plugins (#901)
+c55be0f | author 2021-11-11T16:40:05+01:00 | commit 2021-11-11T16:40:05+01:00 | Update dev-dependencies
+20dd056 | author 2021-11-01T16:58:30+09:00 | commit 2021-11-01T08:58:30+01:00 | Add `remark-extended-table` to list of plugins
+053a077 | author 2021-10-24T15:41:09+02:00 | commit 2021-10-24T15:41:09+02:00 | Remove legacy plugins from list of plugins
+5544810 | author 2021-10-13T17:16:44+02:00 | commit 2021-10-13T17:16:44+02:00 | remark-stringify: 10.0.1
+a0ef353 | author 2021-10-13T23:03:21+08:00 | commit 2021-10-13T17:03:21+02:00 | remark-stringify: fix types to disallow `options.extensions`
+d0d6f29 | author 2021-10-03T21:32:42+02:00 | commit 2021-10-03T21:32:42+02:00 | Fix typo
+0274817 | author 2021-10-03T21:26:53+02:00 | commit 2021-10-03T21:26:53+02:00 | Remove reference to `remark-footnotes`
+5866663 | author 2021-10-03T21:25:38+02:00 | commit 2021-10-03T21:25:38+02:00 | Update dev-dependencies
+a9a3a46 | author 2021-09-19T00:30:58-07:00 | commit 2021-09-19T09:30:58+02:00 | Update test for change in upstream dependencies
+6894d27 | author 2021-09-12T07:40:45+02:00 | commit 2021-09-12T07:40:45+02:00 | Add `remark-definition-list` to list of plugins
+92a8e14 | author 2021-09-05T19:28:25+09:00 | commit 2021-09-05T12:28:25+02:00 | Add `remark-cite` to list of plugins
+383871e | author 2021-08-29T10:41:32-05:00 | commit 2021-08-29T17:41:32+02:00 | Add `remark-torchlight` to list of plugins
+35811dc | author 2021-08-26T06:45:43-07:00 | commit 2021-08-26T15:45:43+02:00 | Use npm workspaces
+5c79b32 | author 2021-08-26T10:07:30+02:00 | commit 2021-08-26T10:07:37+02:00 | Update tests for changes in `mdast-util-to-markdown`
+b767382 | author 2021-08-09T10:56:00+02:00 | commit 2021-08-09T10:56:00+02:00 | Update dev-dependencies
+b2e7bfb | author 2021-08-09T10:54:35+02:00 | commit 2021-08-09T10:54:39+02:00 | Update internals
+54fe5ac | author 2021-08-03T16:33:01+02:00 | commit 2021-08-03T16:33:01+02:00 | 14.0.1
+9026568 | author 2021-08-03T16:31:46+02:00 | commit 2021-08-03T16:31:46+02:00 | Add missing types dependency
+1c2058e | author 2021-08-03T16:31:04+02:00 | commit 2021-08-03T16:31:04+02:00 | Update dev-dependencies
+9a09d09 | author 2021-08-03T13:05:01+02:00 | commit 2021-08-03T13:05:01+02:00 | 14.0.0
+b2a890c | author 2021-08-03T12:54:25+02:00 | commit 2021-08-03T12:54:25+02:00 | Update `xo`
+bc55caa | author 2021-08-03T12:53:17+02:00 | commit 2021-08-03T12:53:17+02:00 | Add JSDoc based types
+727b687 | author 2021-08-03T11:53:53+02:00 | commit 2021-08-03T11:53:53+02:00 | Update `xo`
+6d5f78e | author 2021-08-03T11:48:49+02:00 | commit 2021-08-03T11:48:49+02:00 | Update docs
+273a9b9 | author 2021-08-03T11:21:03+02:00 | commit 2021-08-03T11:21:03+02:00 | Refactor code-style
+234bc9b | author 2021-08-03T11:15:45+02:00 | commit 2021-08-03T11:15:45+02:00 | Update dev-dependencies
+42d1b21 | author 2021-08-03T11:12:32+02:00 | commit 2021-08-03T11:12:32+02:00 | Update dependencies
+b7afd25 | author 2021-08-03T11:09:53+02:00 | commit 2021-08-03T11:09:53+02:00 | Use ESM
+16baa4f | author 2021-08-03T10:52:24+02:00 | commit 2021-08-03T10:52:24+02:00 | Remove browser build
+8db149f | author 2021-08-03T10:50:14+02:00 | commit 2021-08-03T10:50:14+02:00 | Replace `nyc` with `c8`
+735df46 | author 2021-08-03T10:48:37+02:00 | commit 2021-08-03T10:48:37+02:00 | Update Node in Actions
+bdda1a6 | author 2021-08-03T10:48:27+02:00 | commit 2021-08-03T10:48:27+02:00 | Remove release job
+05ade34 | author 2021-08-03T10:48:13+02:00 | commit 2021-08-03T10:48:13+02:00 | Add bb
+ae2cef9 | author 2021-08-03T10:47:48+02:00 | commit 2021-08-03T10:47:48+02:00 | Refactor code-style
+f183839 | author 2021-05-04T23:52:40-07:00 | commit 2021-05-05T08:52:40+02:00 | Add `remark-img-links` to list of plugins
+80658e9 | author 2021-04-23T16:48:53+02:00 | commit 2021-04-23T16:48:53+02:00 | Remove `remark-fenced-divs` from list of plugins
+30dbc37 | author 2021-04-23T11:17:29+02:00 | commit 2021-04-23T11:17:29+02:00 | Update list of plugins
+25c7a32 | author 2021-03-08T01:37:00-06:00 | commit 2021-03-08T08:37:00+01:00 | Add `remark-typedoc-symbol-links` to list of plugins
+b8014bf | author 2021-02-14T14:01:32+01:00 | commit 2021-02-14T14:01:32+01:00 | Update references to `logo.svg`
+1f338e7 | author 2021-02-14T14:01:11+01:00 | commit 2021-02-14T14:01:11+01:00 | Update `logo.svg`
+5f68241 | author 2021-02-05T16:00:48+01:00 | commit 2021-02-05T16:00:48+01:00 | Update list of plugins
+37e0df2 | author 2021-02-05T15:53:19+01:00 | commit 2021-02-05T15:53:19+01:00 | Update tests for changes in dependencies
+d150cfc | author 2021-02-05T15:53:12+01:00 | commit 2021-02-05T15:53:12+01:00 | Update dev-dependencies
+df1ab68 | author 2020-12-28T18:09:05+01:00 | commit 2020-12-28T18:09:05+01:00 | Add `remark-remove-comments` to list of plugins
+d51d1c7 | author 2020-12-09T18:54:15+01:00 | commit 2020-12-09T18:54:15+01:00 | remark-stringify: 9.0.1
+eb6eeca | author 2020-12-09T18:53:34+01:00 | commit 2020-12-09T18:53:34+01:00 | stringify: update `mdast-util-to-markdown`
+4814354 | author 2020-12-09T18:53:08+01:00 | commit 2020-12-09T18:53:08+01:00 | Update dev-dependencies
+18652c8 | author 2020-11-18T16:56:28+01:00 | commit 2020-11-18T16:56:28+01:00 | Fix Actions
+4372112 | author 2020-11-18T16:01:26+01:00 | commit 2020-11-18T16:01:26+01:00 | Add `license` to each package
+2dc2b10 | author 2020-11-18T16:00:14+01:00 | commit 2020-11-18T16:00:14+01:00 | Use Actions
+4ee46a5 | author 2020-10-27T17:38:01+09:00 | commit 2020-10-27T09:38:01+01:00 | Add `remark-slate-transformer` to list of plugins
+821e975 | author 2020-10-26T09:28:36+01:00 | commit 2020-10-26T09:28:36+01:00 | Update list of plugins
+9b60e4c | author 2020-10-26T16:20:41+08:00 | commit 2020-10-26T09:20:41+01:00 | Update list of plugins emoji legend for deuteranopia
+e02d117 | author 2020-10-26T09:01:22+01:00 | commit 2020-10-26T09:01:22+01:00 | Update tests
+a453e3a | author 2020-10-26T09:01:06+01:00 | commit 2020-10-26T09:01:06+01:00 | Update dev-dependencies
+3066cd1 | author 2020-10-14T10:50:24+02:00 | commit 2020-10-14T10:50:24+02:00 | remark-cli: 9.0.0
+ea4fd81 | author 2020-10-14T10:49:50+02:00 | commit 2020-10-14T10:49:50+02:00 | 13.0.0
+6ce31d5 | author 2020-10-14T10:49:09+02:00 | commit 2020-10-14T10:49:09+02:00 | remark-stringify: 9.0.0
+aa598dc | author 2020-10-14T10:48:11+02:00 | commit 2020-10-14T10:48:11+02:00 | remark-parse: 9.0.0
+a8448b0 | author 2020-10-14T10:32:19+02:00 | commit 2020-10-14T10:32:19+02:00 | Update list of plugins w/ status
+2e808d4 | author 2020-10-14T09:31:09+02:00 | commit 2020-10-14T09:31:09+02:00 | stringify: fix security section
+bd4ed11 | author 2020-10-14T09:18:49+02:00 | commit 2020-10-14T09:21:37+02:00 | Refactor prose
+61a3446 | author 2020-10-14T09:14:39+02:00 | commit 2020-10-14T09:14:39+02:00 | Update types
+05d3e77 | author 2020-10-13T19:12:19+02:00 | commit 2020-10-13T19:12:19+02:00 | Refactor prose
+7ccaf99 | author 2020-10-13T18:53:01+02:00 | commit 2020-10-13T18:53:01+02:00 | Update (dev-)dependencies
+48b1278 | author 2020-10-03T19:24:11+02:00 | commit 2020-10-13T18:30:24+02:00 | remark-cli: 9.0.0-alpha.1
+7c7283a | author 2020-10-03T19:23:33+02:00 | commit 2020-10-13T18:30:24+02:00 | 13.0.0-alpha.1
+f6c7177 | author 2020-10-03T19:22:54+02:00 | commit 2020-10-13T18:30:24+02:00 | remark-stringify: 9.0.0-alpha.1
+3dbe10d | author 2020-10-03T19:21:41+02:00 | commit 2020-10-13T18:30:24+02:00 | remark-parse: 9.0.0-alpha.1
+3daf5a4 | author 2020-10-03T19:11:45+02:00 | commit 2020-10-13T18:30:24+02:00 | Update hooks for extensions
+e1e3077 | author 2020-10-03T18:55:52+02:00 | commit 2020-10-13T18:30:24+02:00 | Remove ancient plugins
+94c0e0d | author 2020-10-02T13:00:03+02:00 | commit 2020-10-13T18:30:24+02:00 | remark-cli: 9.0.0-alpha.0
+17a231b | author 2020-10-02T12:59:16+02:00 | commit 2020-10-13T18:30:24+02:00 | 13.0.0-alpha.0
+0451723 | author 2020-10-02T12:58:26+02:00 | commit 2020-10-13T18:30:24+02:00 | remark-stringify: 9.0.0-alpha.0
+413c327 | author 2020-10-02T12:57:05+02:00 | commit 2020-10-13T18:30:24+02:00 | remark-parse: 9.0.0-alpha.0
+6b42465 | author 2020-10-01T16:22:09+02:00 | commit 2020-10-13T18:30:24+02:00 | Change to use `micromark`
+9ce4ae1 | author 2020-09-29T20:54:45+02:00 | commit 2020-09-29T20:54:45+02:00 | Update dev-dependencies
+e618fa0 | author 2020-09-29T14:30:14+01:00 | commit 2020-09-29T15:30:14+02:00 | Add more plugins to list of plugins
+8d8e3bc | author 2020-08-22T15:14:27+02:00 | commit 2020-08-22T15:14:27+02:00 | Update sponsors
+891c7cf | author 2020-08-22T15:10:33+02:00 | commit 2020-08-22T15:10:33+02:00 | Add Discussions
+4a76bc1 | author 2020-08-22T15:08:32+02:00 | commit 2020-08-22T15:08:32+02:00 | Update dev-dependencies
+fbbc3a9 | author 2020-07-24T10:23:18+02:00 | commit 2020-07-24T10:23:18+02:00 | Fix using remark in typescript directly
+19a27c3 | author 2020-07-22T21:01:19+08:00 | commit 2020-07-22T06:01:19-07:00 | Add missing type to typescript .d.ts (#516)
+205c23d | author 2020-07-20T10:25:14+02:00 | commit 2020-07-20T10:25:14+02:00 | Fix to make all remark options optional
+e1c9e80 | author 2020-07-20T10:17:10+02:00 | commit 2020-07-20T10:17:10+02:00 | Add `package-lock.json` to `.gitignore`
+da82032 | author 2020-07-17T16:17:52+02:00 | commit 2020-07-17T16:17:52+02:00 | remark-cli: 8.0.1
+b3a8d49 | author 2020-07-17T16:17:23+02:00 | commit 2020-07-17T16:17:23+02:00 | 12.0.1
+ca5a985 | author 2020-07-17T16:16:52+02:00 | commit 2020-07-17T16:16:52+02:00 | remark-stringify: 8.1.1
+daddcb4 | author 2020-07-17T16:15:54+02:00 | commit 2020-07-17T16:15:54+02:00 | remark-parse: 8.0.3
+4a49fbc | author 2020-07-17T15:28:55+02:00 | commit 2020-07-17T15:30:44+02:00 | stringify: add deprecation note for `entities` options
+4673f75 | author 2020-07-17T14:52:36+02:00 | commit 2020-07-17T14:52:36+02:00 | cli: add another link to `unified-args`
+837ae96 | author 2020-07-17T14:52:30+02:00 | commit 2020-07-17T14:52:30+02:00 | Update dev-dependencies
+e8e65ce | author 2020-06-23T12:04:31+02:00 | commit 2020-06-23T12:04:31+02:00 | Refactor scripts
+963292f | author 2020-06-23T12:02:52+02:00 | commit 2020-06-23T12:02:52+02:00 | Change `master` in links
+c533103 | author 2020-06-15T14:09:42+02:00 | commit 2020-06-15T14:09:42+02:00 | Update tests
+63888af | author 2020-06-15T14:09:06+02:00 | commit 2020-06-15T14:09:06+02:00 | Update sponsors
+7e07de0 | author 2020-06-08T20:29:03+02:00 | commit 2020-06-08T20:29:03+02:00 | stringify: 8.1.0
+659f4fb | author 2020-06-08T20:28:27+02:00 | commit 2020-06-08T20:28:27+02:00 | Update dev-dependencies
+31ac691 | author 2020-06-08T20:24:42+02:00 | commit 2020-06-08T20:24:42+02:00 | stringify: add support for tight definitions
+31905d1 | author 2020-05-30T11:04:16+02:00 | commit 2020-05-30T11:04:16+02:00 | Update dev-dependencies
+68d6e68 | author 2020-05-03T09:17:31+02:00 | commit 2020-05-03T09:17:31+02:00 | Add `remark-fenced-divs` to the list of plugins
+72fcabc | author 2020-04-24T10:40:32+02:00 | commit 2020-04-24T10:40:32+02:00 | Change nully to nullish
+6ac9e13 | author 2020-04-23T15:35:29+02:00 | commit 2020-04-23T15:35:29+02:00 | remark-parse: 8.0.2
+726dc9a | author 2020-04-23T15:19:35+02:00 | commit 2020-04-23T15:19:35+02:00 | Fix numbered lists interrupting paragraphs
+4e613fb | author 2020-04-23T13:44:50+02:00 | commit 2020-04-23T13:44:50+02:00 | Refactor to loosen list parsing
+c30fff5 | author 2020-04-22T22:10:30+02:00 | commit 2020-04-22T22:10:30+02:00 | Change ZEIT -> Vercel
+58464b6 | author 2020-04-21T03:49:16+08:00 | commit 2020-04-20T21:49:16+02:00 | Add `remark-join-cjk-lines` to list of plugins
+f6fe8b8 | author 2020-04-20T22:48:24+03:00 | commit 2020-04-20T21:48:24+02:00 | Add `remark-typograf` to list of plugins
+2c13dfd | author 2020-04-19T09:57:47+02:00 | commit 2020-04-19T09:57:47+02:00 | remark-parse: 8.0.1
+48828c6 | author 2020-04-19T09:54:14+02:00 | commit 2020-04-19T09:54:14+02:00 | Update dev-dependencies
+0697d46 | author 2020-04-19T09:46:45+02:00 | commit 2020-04-19T09:46:45+02:00 | Fix lists with mixed indentation
+ac90c03 | author 2020-03-30T10:22:54-07:00 | commit 2020-03-30T19:22:54+02:00 | Add `remark-slate` to list of plugins (#484)
+30e9ac8 | author 2020-03-30T11:55:51+02:00 | commit 2020-03-30T11:55:51+02:00 | cli: 8.0.0
+910cf69 | author 2020-03-30T11:55:38+02:00 | commit 2020-03-30T11:55:38+02:00 | cli: update `remark`
+8fa4ffb | author 2020-03-30T11:54:45+02:00 | commit 2020-03-30T11:54:45+02:00 | 12.0.0
+2841e47 | author 2020-03-30T11:54:38+02:00 | commit 2020-03-30T11:54:38+02:00 | Update `remark-parse`
+1baae5e | author 2020-03-30T11:54:30+02:00 | commit 2020-03-30T11:54:30+02:00 | Update `remark-stringify`
+77c2380 | author 2020-03-30T11:53:31+02:00 | commit 2020-03-30T11:53:31+02:00 | parse: 8.0.0
+70bf4e8 | author 2020-03-30T11:52:59+02:00 | commit 2020-03-30T11:52:59+02:00 | stringify: 8.0.0
+f9f84fc | author 2020-03-30T11:48:59+02:00 | commit 2020-03-30T11:48:59+02:00 | cli: update `unified-args`
+6543d08 | author 2020-03-30T11:48:46+02:00 | commit 2020-03-30T11:48:46+02:00 | Update `unified`
+7f9312d | author 2020-03-30T11:48:18+02:00 | commit 2020-03-30T11:48:18+02:00 | Update dev-dependencies
+065561b | author 2020-03-29T20:38:21+02:00 | commit 2020-03-29T20:38:21+02:00 | Move footnotes to `remark-footnotes`
+510ceeb | author 2020-03-29T20:31:59+02:00 | commit 2020-03-29T20:32:12+02:00 | Update list of plugins
+9dad4e7 | author 2020-03-29T19:55:26+02:00 | commit 2020-03-29T20:32:12+02:00 | Update sponsors
+f275176 | author 2020-03-29T19:54:02+02:00 | commit 2020-03-29T20:32:12+02:00 | Refactor prose
+771d3e3 | author 2020-03-29T19:21:58+02:00 | commit 2020-03-29T20:32:12+02:00 | Update metadata
+0cec4d8 | author 2020-03-29T19:04:46+02:00 | commit 2020-03-29T19:04:46+02:00 | parse: add support for emails without protocol
+512cd7a | author 2020-03-29T18:30:20+02:00 | commit 2020-03-29T18:30:20+02:00 | parse: fix support for literal URLs
+7be53be | author 2020-03-28T09:35:04+01:00 | commit 2020-03-28T09:35:04+01:00 | stringify: improve table format
+5f9114f | author 2020-03-28T01:28:57-07:00 | commit 2020-03-28T09:28:57+01:00 | parse: add tsdocs for parser options, note `pedantic` is deprecated
+4a6dcc9 | author 2020-03-28T09:27:53+01:00 | commit 2020-03-28T09:27:53+01:00 | Add deprecation note for `pedantic` mode
+a029045 | author 2020-03-27T15:27:28+01:00 | commit 2020-03-27T15:27:28+01:00 | stringify: update `stringify-entities`
+326cbef | author 2020-03-27T15:27:16+01:00 | commit 2020-03-27T15:27:16+01:00 | stringify: update `parse-entities`
+5cad535 | author 2020-03-27T15:27:02+01:00 | commit 2020-03-27T15:27:02+01:00 | stringify: update `mdast-util-compact`
+41be615 | author 2020-03-27T15:26:37+01:00 | commit 2020-03-27T15:26:37+01:00 | parse: update `vfile-location`
+51d42ea | author 2020-03-27T15:26:21+01:00 | commit 2020-03-27T15:26:21+01:00 | parse: update `unist-util-remove-position`
+42fb1b1 | author 2020-03-27T15:25:57+01:00 | commit 2020-03-27T15:25:57+01:00 | parse: update `parse-entities`
+f1a6c83 | author 2020-03-27T15:15:08+01:00 | commit 2020-03-27T15:15:08+01:00 | Update dev-dependencies
+b7ba847 | author 2020-02-21T12:49:52+01:00 | commit 2020-03-27T14:46:24+01:00 | parse: fix exception on footnote with blank line
+4f2a1d4 | author 2020-03-27T09:22:27-04:00 | commit 2020-03-27T14:22:27+01:00 | parse: fix whitespace between link label and destination
+b4c993e | author 2020-03-27T22:19:53+09:00 | commit 2020-03-27T14:19:53+01:00 | parse: fix parsing of non-empty blank lines
+121688c | author 2020-02-10T17:02:42+00:00 | commit 2020-02-10T18:02:42+01:00 | Add `remark-twemoji` to the list of plugins
+5d50ebf | author 2020-01-27T00:59:31-05:00 | commit 2020-01-27T06:59:31+01:00 | Add `remark-heading-id` to list of plugins
+fb40034 | author 2020-01-05T08:58:33-05:00 | commit 2020-01-05T14:58:33+01:00 | Add `remark-truncate-links` to list of plugins
+d1d4fe6 | author 2019-12-18T02:31:29+05:30 | commit 2019-12-17T22:01:29+01:00 | Fix URL to the “Create a plugin”
+24cd52d | author 2019-12-09T21:48:21+01:00 | commit 2019-12-09T21:48:21+01:00 | Add partial interface exports to types
+de3de6d | author 2019-11-09T20:49:12+01:00 | commit 2019-11-09T20:49:12+01:00 | remark-cli: 7.0.1
+927305b | author 2019-11-09T20:48:39+01:00 | commit 2019-11-09T20:48:39+01:00 | 11.0.2
+4ccb5ac | author 2019-11-09T20:47:57+01:00 | commit 2019-11-09T20:47:57+01:00 | remark-stringify: 7.0.4
+c58f09d | author 2019-11-09T20:47:19+01:00 | commit 2019-11-09T20:47:19+01:00 | remark-parse: 7.0.2
+22d9d0a | author 2019-11-09T20:44:58+01:00 | commit 2019-11-09T20:44:58+01:00 | Update dev-dependencies
+8b2a3ff | author 2019-11-09T20:40:02+01:00 | commit 2019-11-09T20:40:02+01:00 | Add `funding` fields to packages
+0114ff9 | author 2019-10-12T19:04:44+02:00 | commit 2019-10-12T19:04:44+02:00 | Add `remark-jargon` to list of plugins
+81b24ec | author 2019-10-02T16:23:45-03:00 | commit 2019-10-03T09:44:35+02:00 | Fix to not add multiple line feeds at end of file
+4e020e8 | author 2019-10-03T09:15:50+02:00 | commit 2019-10-03T09:15:50+02:00 | Fix dtslint
+c90dd84 | author 2019-10-03T09:09:39+02:00 | commit 2019-10-03T09:09:39+02:00 | Update dev-dependencies
+66cd49f | author 2019-08-25T12:04:26+02:00 | commit 2019-08-25T12:04:26+02:00 | remark-stringify: 7.0.3
+7bb4042 | author 2019-08-25T12:01:29+02:00 | commit 2019-08-25T12:01:29+02:00 | Fix line feeds in tables breaking them (#435)
+aeee1a6 | author 2019-08-14T23:02:03+02:00 | commit 2019-08-14T23:02:03+02:00 | Update website
+99a6930 | author 2019-08-10T19:16:57+02:00 | commit 2019-08-10T19:16:57+02:00 | Update sponsors
+049b403 | author 2019-08-04T09:54:22+02:00 | commit 2019-08-04T09:54:22+02:00 | remark-stringify: 7.0.2
+144fcc8 | author 2019-08-04T09:52:51+02:00 | commit 2019-08-04T09:54:03+02:00 | remark-parse: 7.0.1
+166d2f7 | author 2019-08-04T00:30:47-07:00 | commit 2019-08-04T09:30:47+02:00 | Fix types for parse, stringify without settings
+391078f | author 2019-08-01T22:44:33+02:00 | commit 2019-08-01T22:44:33+02:00 | 11.0.1
+d282fef | author 2019-08-01T11:55:30-07:00 | commit 2019-08-01T20:55:30+02:00 | Fix export of remark options type
+795d8d5 | author 2019-07-24T13:58:11-04:00 | commit 2019-07-24T19:58:11+02:00 | Fix GitHub help article links
+3be12a1 | author 2019-07-24T12:29:22+02:00 | commit 2019-07-24T12:29:22+02:00 | Add notes on security
+e5843f5 | author 2019-07-23T11:29:24+02:00 | commit 2019-07-23T11:29:24+02:00 | remark-stringify: 7.0.1
+cc6c961 | author 2019-07-23T11:28:54+02:00 | commit 2019-07-23T11:28:54+02:00 | Update dev-dependencies
+c036464 | author 2019-07-23T11:08:21+02:00 | commit 2019-07-23T11:08:21+02:00 | remark-stringify: fix unneeded escape of exclamation mark

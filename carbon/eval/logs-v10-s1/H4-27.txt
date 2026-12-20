@@ -1,0 +1,58 @@
+b511e45 | author 2026-05-27T18:06:03-04:00 | commit 2026-05-27T18:06:03-04:00 | docs: refresh CLAUDE.md for the refactored module layout
+a701252 | author 2026-05-27T18:02:11-04:00 | commit 2026-05-27T18:02:11-04:00 | chore(deps): bump ratatui 0.30, crossterm 0.29, vt100 0.16
+914ba23 | author 2026-05-27T17:57:10-04:00 | commit 2026-05-27T17:57:10-04:00 | chore(deps): bump reqwest 0.12 → 0.13
+62daf2d | author 2026-05-24T22:09:25-04:00 | commit 2026-05-24T22:09:25-04:00 | chore(deps): bump calamine 0.24 → 0.35
+8941131 | author 2026-05-24T13:56:33-04:00 | commit 2026-05-24T13:56:33-04:00 | chore(deps): bump signal-hook 0.3 → 0.4 and portable-pty 0.8 → 0.9
+5487d1f | author 2026-05-24T13:39:04-04:00 | commit 2026-05-24T13:39:04-04:00 | chore(deps): bump lockfile to latest in-semver versions
+1e81332 | author 2026-05-24T13:30:52-04:00 | commit 2026-05-24T13:30:52-04:00 | refactor: decouple csv export's file write from infrastructure
+ff8e5cb | author 2026-05-24T13:26:32-04:00 | commit 2026-05-24T13:26:32-04:00 | refactor: split god modules, fix vim-o cancel, clear clippy + tech-debt batch
+e938c9e | author 2026-05-24T06:06:45-04:00 | commit 2026-05-24T06:06:45-04:00 | fix(calc): NOW/TODAY clock at autofill/paste/command, formatted-value tests
+807b54d | author 2026-05-24T05:53:17-04:00 | commit 2026-05-24T05:53:17-04:00 | chore: codebase polish — TRUE/FALSE literals, abs_range helper, must_use
+59d2abd | author 2026-05-24T01:46:46-04:00 | commit 2026-05-24T01:46:46-04:00 | test: 6 new scenarios + SLOPE/INTERCEPT/RSQ + executor parity fuzz
+0d5fd2f | author 2026-05-24T01:31:14-04:00 | commit 2026-05-24T01:31:14-04:00 | fix(calc): NOW/TODAY sync + lift iterative-calc settings to workbook
+9ea3b2c | author 2026-05-24T01:16:19-04:00 | commit 2026-05-24T01:16:19-04:00 | chore: tier-1 cleanup — zero compiler warnings, tighter visibility
+f0d56ac | author 2026-05-23T20:09:58-04:00 | commit 2026-05-23T20:09:58-04:00 | refactor(calc): unify engine — delete legacy per-sheet cascade (-810 LOC)
+7ca3a7e | author 2026-05-23T23:44:55+03:00 | commit 2026-05-23T23:44:55+03:00 | test: scenario framework + hermetic GET() async-contract tests
+9dd60f0 | author 2026-05-23T22:48:08+03:00 | commit 2026-05-23T22:48:08+03:00 | fix(calc): close stale-graph leaks across structural edits + imports
+ded4ab7 | author 2026-05-23T22:12:03+03:00 | commit 2026-05-23T22:12:03+03:00 | feat(calc): perf/UX pass — smart auto-seed, single-snapshot, non-convergence UX
+492247a | author 2026-05-23T21:15:35+03:00 | commit 2026-05-23T21:15:35+03:00 | feat(calc): close the three known limits of the MTC engine
+d0341ec | author 2026-05-23T20:31:11+03:00 | commit 2026-05-23T20:31:11+03:00 | feat(calc): multi-threaded calculation engine
+7510c9f | author 2026-05-22T23:27:01+03:00 | commit 2026-05-22T23:27:01+03:00 | fix: correctness, architecture, security, and UX sweep (pass 2)
+1482b7e | author 2026-05-22T13:34:47+03:00 | commit 2026-05-22T13:34:47+03:00 | fix: holistic correctness, security, persistence, and UX sweep
+7321ee7 | author 2026-05-22T12:16:19+03:00 | commit 2026-05-22T12:16:19+03:00 | refactor(undo): per-variant apply/revert on UndoAction
+71e9e21 | author 2026-05-22T12:13:20+03:00 | commit 2026-05-22T12:13:20+03:00 | refactor(workbook): centralized cell-mutation API
+7621a40 | author 2026-05-22T12:09:03+03:00 | commit 2026-05-22T12:09:03+03:00 | refactor(eval): single-constructor + builder; one sheet-resolution path
+cc0f5ff | author 2026-05-22T11:22:26+03:00 | commit 2026-05-22T11:22:26+03:00 | chore(deps): reqwest 0.11→0.12, zip 0.6→2.x
+835af35 | author 2026-05-22T11:19:18+03:00 | commit 2026-05-22T11:19:18+03:00 | fix: holistic correctness, usability, security, perf sweep
+357df9f | author 2026-05-22T03:24:59+03:00 | commit 2026-05-22T03:24:59+03:00 | fix: code-review sweep + first-class error literals
+58e046a | author 2026-05-20T02:01:17+03:00 | commit 2026-05-20T02:01:17+03:00 | refactor(parser): redistribute parser tests by layer
+b93b7c7 | author 2026-05-20T01:57:39+03:00 | commit 2026-05-20T01:57:39+03:00 | refactor(input): redistribute tests by handler mode
+8840013 | author 2026-05-20T01:54:17+03:00 | commit 2026-05-20T01:54:17+03:00 | refactor(domain): redistribute services + models tests by type
+b713819 | author 2026-05-20T01:43:59+03:00 | commit 2026-05-20T01:43:59+03:00 | refactor(state): redistribute tests into per-submodule blocks
+fdee659 | author 2026-05-20T01:41:18+03:00 | commit 2026-05-20T01:41:18+03:00 | refactor(parser): split FunctionRegistry by function category
+a8f2fd3 | author 2026-05-19T20:21:37+03:00 | commit 2026-05-19T20:21:37+03:00 | feat(ui): dedicated sheet-tabs row + semantic test helpers
+8ea1a30 | author 2026-05-19T00:46:45+03:00 | commit 2026-05-19T00:46:45+03:00 | refactor(domain): split services.rs and models.rs by type
+779a83b | author 2026-05-19T00:14:15+03:00 | commit 2026-05-19T00:14:15+03:00 | refactor(parser): split parser.rs by structural layer
+2217c04 | author 2026-05-18T23:42:19+03:00 | commit 2026-05-18T23:42:19+03:00 | refactor(ui): split ui.rs by rendering concern
+cae5d74 | author 2026-05-18T23:35:08+03:00 | commit 2026-05-18T23:35:08+03:00 | refactor(input): split input.rs by handler mode
+0b83b4a | author 2026-05-18T23:29:36+03:00 | commit 2026-05-18T23:29:36+03:00 | refactor(state): split monolithic state.rs into 11 submodules
+8afd5bd | author 2026-05-18T22:22:04+03:00 | commit 2026-05-18T22:22:04+03:00 | add vim mode + PTY test harness on top of fabb869 refactor
+fabb869 | author 2026-04-17T09:32:25-04:00 | commit 2026-04-17T09:32:25-04:00 | refactor: absolute refs, FormulaError enum, sheet tabs, split state.rs
+eacb14b | author 2026-02-20T22:51:31-05:00 | commit 2026-02-20T22:51:31-05:00 | fix 13 bugs: data loss, case-sensitive replace, formula functions, circ refs, perf
+3c32f53 | author 2026-02-19T15:05:54-05:00 | commit 2026-02-19T15:05:54-05:00 | implement 9-phase feature completeness plan
+8221825 | author 2026-02-19T13:37:58-05:00 | commit 2026-02-19T13:37:58-05:00 | fix 8 bugs: search input, multi-byte chars, dependency ordering, and more
+1732e8d | author 2025-12-23T14:47:32-06:00 | commit 2025-12-23T14:47:32-06:00 | Merge pull request #1 from SamuelSchlesinger/samschles/improved-autofill
+f3ca884 | author 2025-12-23T14:45:42-06:00 | commit 2025-12-23T14:45:42-06:00 | improved autofill
+1415dc4 | author 2025-06-02T09:36:04-04:00 | commit 2025-06-02T09:36:04-04:00 | Create rust.yml
+0f6a411 | author 2025-05-31T20:58:33-04:00 | commit 2025-05-31T20:58:33-04:00 | lots of fixes
+19971cb | author 2025-05-31T20:11:58-04:00 | commit 2025-05-31T20:11:58-04:00 | added get requests and other stuff
+81c939b | author 2025-05-31T07:40:55-04:00 | commit 2025-05-31T07:40:55-04:00 | screenshot
+17b3a00 | author 2025-05-30T23:17:50-04:00 | commit 2025-05-30T23:17:50-04:00 | fixed installation instructions
+6508c24 | author 2025-05-30T23:13:44-04:00 | commit 2025-05-30T23:13:44-04:00 | removed build badge
+9b32ec5 | author 2025-05-30T22:58:12-04:00 | commit 2025-05-30T22:58:12-04:00 | boop
+3302708 | author 2025-05-30T22:36:31-04:00 | commit 2025-05-30T22:36:31-04:00 | export,import
+b708f32 | author 2025-05-30T22:14:11-04:00 | commit 2025-05-30T22:14:11-04:00 | row,column highlighting
+03d6a94 | author 2025-05-30T22:09:18-04:00 | commit 2025-05-30T22:09:18-04:00 | license
+af8451d | author 2025-05-30T22:06:50-04:00 | commit 2025-05-30T22:06:50-04:00 | refactor 2
+3f367fc | author 2025-05-30T21:30:59-04:00 | commit 2025-05-30T21:30:59-04:00 | refactor
+3062bf5 | author 2025-05-30T21:17:17-04:00 | commit 2025-05-30T21:17:17-04:00 | first cut

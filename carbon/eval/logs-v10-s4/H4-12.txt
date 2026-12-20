@@ -1,0 +1,23 @@
+3e93812 | author 2026-12-18T00:55:13+05:00 | commit 2026-12-18T00:55:13+05:00 | docs: replace placeholder security contact email
+d445b54 | author 2026-12-18T00:54:53+05:00 | commit 2026-12-18T00:54:53+05:00 | docs: write a proper README (encryption design, setup, security)
+acdee5f | author 2026-12-18T00:54:01+05:00 | commit 2026-12-18T00:54:01+05:00 | docs: move screenshot guide to docs/screenshots
+b5056d1 | author 2026-07-04T23:12:07+05:00 | commit 2026-07-04T23:12:07+05:00 | fix: bugs
+431f51f | author 2026-06-19T06:51:58+05:00 | commit 2026-06-19T06:51:58+05:00 | fix: load TOTP entries on view switch, wrap handlers with notifications
+aa80c34 | author 2026-06-19T04:44:26+05:00 | commit 2026-06-19T04:44:26+05:00 | added: readme.md
+bc7aee1 | author 2026-06-19T04:26:00+05:00 | commit 2026-06-19T04:26:00+05:00 | added: readme.md
+966b99d | author 2026-06-19T04:23:26+05:00 | commit 2026-06-19T04:23:26+05:00 | added: Screenshots
+9a7876e | author 2026-06-19T04:11:58+05:00 | commit 2026-06-19T04:11:58+05:00 | added: Screenshots
+ce4afdb | author 2026-06-19T04:00:22+05:00 | commit 2026-06-19T04:00:22+05:00 | added: Screenshots
+e0757a9 | author 2026-06-19T03:42:01+05:00 | commit 2026-06-19T03:42:01+05:00 | fix: server.js
+d46a8fa | author 2026-06-19T03:17:54+05:00 | commit 2026-06-19T03:17:54+05:00 | fix: regenerate package-lock for cross-platform CI
+3512fbb | author 2026-06-19T03:05:50+05:00 | commit 2026-06-19T03:05:50+05:00 | fix: server.js
+d254482 | author 2026-06-19T02:43:04+05:00 | commit 2026-06-19T02:43:04+05:00 | fix: server.js
+ee1b828 | author 2026-06-18T05:36:18+05:00 | commit 2026-06-18T05:36:18+05:00 | fix: vault.js
+e48bca0 | author 2026-06-17T18:20:47+05:00 | commit 2026-06-17T18:20:47+05:00 | Fix CI: reword comment to avoid /api/ grep match
+1cf1f05 | author 2026-06-17T18:14:32+05:00 | commit 2026-06-17T18:14:32+05:00 | fix: vault.js
+62b7cfc | author 2026-06-17T17:56:09+05:00 | commit 2026-06-17T17:56:09+05:00 | Merge remote README, LICENSE, and .gitignore
+6572b03 | author 2026-06-17T17:42:44+05:00 | commit 2026-06-17T17:42:44+05:00 | Initial commit
+332196c | author 2026-06-17T05:01:49+05:00 | commit 2026-06-17T05:01:49+05:00 | Add files via upload
+707e742 | author 2026-06-17T04:59:13+05:00 | commit 2026-06-17T04:59:13+05:00 | Create LICENSE
+7601307 | author 2026-06-17T04:58:15+05:00 | commit 2026-06-17T04:58:15+05:00 | Add files via upload
+b11aece | author 2026-06-17T04:55:50+05:00 | commit 2026-06-17T04:55:50+05:00 | Add files via upload

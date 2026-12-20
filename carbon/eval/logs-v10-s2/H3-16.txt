@@ -1,0 +1,300 @@
+2ddc5138 | author 2026-07-15T21:59:46-04:00 | commit 2026-07-15T21:59:46-04:00 | [ci] FreeBSD update dependency to scons-py312
+4e32e96a | author 2026-07-15T21:09:11-04:00 | commit 2026-07-15T21:55:08-04:00 | [cmake] workaround msvc cmake misdetect of lemon
+64b50d69 | author 2026-07-15T12:13:11-04:00 | commit 2026-07-15T21:55:08-04:00 | [cmake] quote args for REPLACE; var might be empty
+ed3aee3a | author 2026-07-15T11:42:34-04:00 | commit 2026-07-15T21:55:08-04:00 | [ci] msvc using vcpkg for pcre2 and zlib
+c723ebbe | author 2026-07-15T10:55:54-04:00 | commit 2026-07-15T21:55:08-04:00 | [ci] replace github action for msvc build
+7c7fd681 | author 2026-07-14T20:43:05-04:00 | commit 2026-07-14T23:33:23-04:00 | [h2] fix custom error handler w/ req body (fixes #3316)
+66e0f824 | author 2026-07-14T20:40:44-04:00 | commit 2026-07-14T20:41:11-04:00 | [h2] adjust data accounting higher in h2_recv_data
+2ff754cc | author 2026-07-14T09:31:36-04:00 | commit 2026-07-14T09:31:36-04:00 | [h2] remote window size comments and update
+78624eb2 | author 2026-07-09T09:15:25-04:00 | commit 2026-07-09T09:15:25-04:00 | [lemon] build w/ Visual Studio
+39c8389e | author 2026-07-08T23:39:17-04:00 | commit 2026-07-08T23:40:02-04:00 | [build] packdist.sh adjust wiki template
+0cc9e7c1 | author 2026-07-08T22:40:43-04:00 | commit 2026-07-08T22:40:43-04:00 | - next is 1.4.86
+4852959e | author 2026-07-08T22:27:40-04:00 | commit 2026-07-08T22:27:40-04:00 | [doc] NEWS
+d2c73681 | author 2026-07-08T11:15:07-04:00 | commit 2026-07-08T11:15:07-04:00 | [core] http_request_parse_target() comment
+eb714b54 | author 2026-07-08T01:57:59-04:00 | commit 2026-07-08T01:57:59-04:00 | [lemon] quiet coverity warning
+c6015bb6 | author 2026-07-07T04:00:11-04:00 | commit 2026-07-08T00:52:32-04:00 | [core] _WIN32: "url-path-backslash-trans" %5C->%2F
+9fffcf56 | author 2026-07-07T01:18:17-04:00 | commit 2026-07-08T00:43:34-04:00 | [core] buffer_path_simplify() comments and indent
+b92f416e | author 2024-01-04T00:53:50-05:00 | commit 2026-07-04T20:30:11-04:00 | [lemon] quiet compiler warnings in LEMON parser
+5b5f61d0 | author 2023-01-09T00:39:09-05:00 | commit 2026-07-04T20:30:11-04:00 | [lemon] build configparser.y w/ -Werror workarounds
+7266738b | author 2026-07-04T19:42:26-04:00 | commit 2026-07-04T20:30:11-04:00 | [lemon] refresh LEMON parser to SQLite maint ver
+a09d9773 | author 2026-07-01T01:52:53+00:00 | commit 2026-07-04T18:58:35-04:00 | Bump actions/cache from 5 to 6
+173fd1bc | author 2026-07-01T01:52:58+00:00 | commit 2026-07-04T18:58:24-04:00 | Bump actions/checkout from 6 to 7
+05c8591b | author 2026-06-30T14:38:16+05:30 | commit 2026-07-04T18:45:19-04:00 | [core] _WIN32: check reparse tag in win32 readdir
+828cd0cd | author 2026-07-01T14:50:48+05:30 | commit 2026-07-04T18:17:46-04:00 | [core] burl_normalize() query string offset parse
+9576c98c | author 2026-07-04T18:05:45-04:00 | commit 2026-07-04T18:07:50-04:00 | [core] mark burl.c routines cold if modify URL
+905ddaf6 | author 2026-07-04T18:03:55-04:00 | commit 2026-07-04T18:07:50-04:00 | [core] check utf8 the same way in burl.c
+9d624317 | author 2026-06-27T03:21:53-04:00 | commit 2026-06-28T01:22:02-04:00 | [core] server.http-parseopts option interaction
+61a0f88e | author 2026-06-24T15:54:39-04:00 | commit 2026-06-24T15:54:39-04:00 | [core] quiet coverity short-sightedness
+07a59e9e | author 2026-06-23T07:08:22+00:00 | commit 2026-06-24T15:20:44-04:00 | [mod_alias] expand alias.url config order check
+11a0df9b | author 2026-06-23T20:22:38-04:00 | commit 2026-06-23T23:07:15-04:00 | [mbedtls] use mbedtls_ssl_iana_tls_group_info_t
+9ce32e73 | author 2026-06-23T17:31:03-04:00 | commit 2026-06-23T17:31:03-04:00 | [core] fix large file uploads to fastcgi (fixes #3314)
+2f0997f6 | author 2026-06-22T18:37:18-04:00 | commit 2026-06-23T03:20:44-04:00 | [mod_magnet] fix custom response with 4xx and 5xx (fixes #3313)
+e286cec3 | author 2026-06-17T22:51:08-04:00 | commit 2026-06-17T22:51:08-04:00 | - next is 1.4.85
+3c90e4e5 | author 2026-06-17T08:13:29-04:00 | commit 2026-06-17T19:07:59-04:00 | [doc] NEWS
+95fb4226 | author 2026-06-17T15:32:53-04:00 | commit 2026-06-17T19:07:55-04:00 | [core] _WIN32: support stat() on local device path root
+99be3d07 | author 2026-06-17T12:35:21+05:30 | commit 2026-06-17T03:44:18-04:00 | [core] _WIN32: fix stat() on drive and directory roots in fs_win32_stati64UTF8
+1079ba2f | author 2026-06-17T12:10:34+05:30 | commit 2026-06-17T03:36:39-04:00 | [core] _WIN32: support directory symlinks in fs_win32_readlinkUTF8
+1d2e25d4 | author 2026-06-16T13:50:29-04:00 | commit 2026-06-16T14:01:47-04:00 | [mod_staticfile] do not handle QUERY method
+a4b6d897 | author 2026-06-16T13:44:49-04:00 | commit 2026-06-16T13:44:49-04:00 | [core] remove byte-range support for QUERY
+643ac52c | author 2026-06-15T14:07:51-04:00 | commit 2026-06-15T14:07:51-04:00 | [mod_deflate] fix 1.4.83 regression (fixes #3311)
+5d45acd4 | author 2026-06-15T04:14:01-04:00 | commit 2026-06-15T04:32:05-04:00 | [mod_mbedtls] build if mbedtls w/ reduced ciphers
+95a0a1a1 | author 2026-06-15T04:01:03-04:00 | commit 2026-06-15T04:01:03-04:00 | [mod_authn_gssapi] cast to avoid compiler warning
+f44d0165 | author 2026-06-14T23:39:28-04:00 | commit 2026-06-14T23:40:03-04:00 | [ci] use lua5.5-dev pacakge on alpine linux
+5413700d | author 2026-06-14T16:42:06-04:00 | commit 2026-06-14T16:42:06-04:00 | - next is 1.4.84
+421079a5 | author 2026-06-14T15:47:14-04:00 | commit 2026-06-14T15:47:14-04:00 | [doc] NEWS
+4dbb8f50 | author 2026-06-14T15:45:15-04:00 | commit 2026-06-14T15:46:45-04:00 | [ci] NetBSD pkg_add -u
+367cf8c4 | author 2026-06-14T02:00:18-04:00 | commit 2026-06-14T02:01:04-04:00 | [ci] use default FreeBSD package source
+3d95cd01 | author 2026-06-14T01:59:26-04:00 | commit 2026-06-14T02:01:04-04:00 | [ci] use windows-2025-vs2026 and VS 2026
+d265031c | author 2026-06-13T22:29:54-04:00 | commit 2026-06-14T01:50:54-04:00 | [mod_gnutls] test for PQC hybrid group support
+3fcb2e22 | author 2026-06-13T18:40:48-04:00 | commit 2026-06-14T01:50:54-04:00 | [mod_mbedtls] session tkts psa_alg w/ mbedtls 4.x
+b360db39 | author 2026-06-13T11:55:30-04:00 | commit 2026-06-14T01:50:54-04:00 | [mod_mbedtls] workaround mbedtls 4.1.0 bug
+1dfda46b | author 2026-06-13T11:48:10-04:00 | commit 2026-06-14T01:50:54-04:00 | [TLS] debug.log-ssl-noise set TLS lib debug level
+e5964de5 | author 2026-06-13T02:36:53-04:00 | commit 2026-06-14T01:50:54-04:00 | [mod_mbedtls] disable DHParameters w/ PSA crypto
+35a776db | author 2026-06-13T02:07:13-04:00 | commit 2026-06-14T01:50:54-04:00 | [mod_wolfssl] workaround wolfssl code smells
+67598e30 | author 2026-06-12T23:37:43-04:00 | commit 2026-06-12T23:38:26-04:00 | [core] update rand.c for nettle 4.x digest funcs
+00cd723b | author 2026-06-10T21:56:35-04:00 | commit 2026-06-10T21:56:35-04:00 | [core] check another cond before calling cold func
+6005c1a1 | author 2026-06-10T12:19:10-04:00 | commit 2026-06-10T12:21:38-04:00 | [core] propagate backend errs for HTTP/1.1 chunked
+33de4c63 | author 2026-06-09T20:08:21-04:00 | commit 2026-06-09T20:12:11-04:00 | [core] propagate backend errs for h2 to RST_STREAM
+c6fe3e8a | author 2026-06-09T12:39:35-04:00 | commit 2026-06-09T12:39:35-04:00 | [mod_wstunnel] optimize unmasking client payload
+654f5907 | author 2026-06-08T23:43:44-04:00 | commit 2026-06-08T23:56:49-04:00 | [mod_wstunnel] stricter RFC 6455 compliance
+80b73b83 | author 2026-06-08T21:52:16-04:00 | commit 2026-06-08T21:52:43-04:00 | [mod_wstunnel] reduce handler_ctx struct size
+f862af92 | author 2026-06-08T21:41:15-04:00 | commit 2026-06-08T21:41:15-04:00 | [cmake] fix typos for mbedtls, tfpsacrypto libs
+5e861cfd | author 2026-06-08T21:12:57-04:00 | commit 2026-06-08T21:13:26-04:00 | [mod_wstunnel] adjust parsing extended frame lens
+e0bb41ac | author 2026-06-08T10:32:32-04:00 | commit 2026-06-08T10:32:32-04:00 | [mod_wstunnel] disable hybi-00; obsolete
+73825840 | author 2026-06-07T13:41:03-04:00 | commit 2026-06-07T13:41:03-04:00 | [doc] update doc/initscripts.txt
+06a1b996 | author 2026-06-07T12:44:03-04:00 | commit 2026-06-07T12:44:03-04:00 | [core] adjust trace for server.max-connections
+6f200c9d | author 2026-06-06T22:42:52-04:00 | commit 2026-06-06T22:47:30-04:00 | [core] use tempfiles for HTTP/1.1 upgraded backend
+18013313 | author 2026-06-06T22:18:06-04:00 | commit 2026-06-06T22:47:30-04:00 | [multiple] limit queue size to slow backends
+d26eee6d | author 2026-06-05T12:04:29-04:00 | commit 2026-06-06T22:47:30-04:00 | [ci] remove wolfssl from CI on Debian/Ubuntu
+6f9df3da | author 2026-05-27T11:26:59-04:00 | commit 2026-06-06T22:47:30-04:00 | [mod_wstunnel] RFC 6455 §5 compliance
+17fcf555 | author 2026-06-02T08:13:21-04:00 | commit 2026-06-06T22:47:30-04:00 | [core] reduce struct gw_plugin_config size
+02cb696a | author 2026-06-01T23:16:30-04:00 | commit 2026-06-06T22:47:30-04:00 | [mod_wstunnel] code size reduction
+afcdd1d1 | author 2026-05-29T16:27:35-04:00 | commit 2026-05-30T02:22:22-04:00 | [tests] add tests for http_cgi.c varname encoding
+0ae23fe6 | author 2026-05-26T20:31:54-04:00 | commit 2026-05-28T01:54:14-04:00 | [core] allow server.max-fds up to 1048576
+991dfd90 | author 2026-05-26T05:51:19-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_proxy] config opt for urlpath map resp hdrs (fixes #3300)
+0663d4bf | author 2026-05-26T05:47:49-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_proxy] adjust proxy.header config parsing
+b8147a7e | author 2026-05-25T00:44:29-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_dirlisting] additional minor javascript optim
+b2f4fbc7 | author 2026-05-24T09:44:42-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_dirlisting] faster client-side sort on huge listings
+39f9b5e6 | author 2026-05-24T03:41:34-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_openssl] use OSSL_STORE_open for alt schemas
+c9c06a9b | author 2026-05-24T02:00:16-04:00 | commit 2026-05-28T01:54:14-04:00 | [h2] update ls-hpack
+46fe1cc4 | author 2026-01-26T16:52:39+01:00 | commit 2026-05-28T01:54:14-04:00 | [cmake] use find_package() with PCRE2
+b480c883 | author 2026-05-23T09:00:43-04:00 | commit 2026-05-28T01:54:14-04:00 | [core] option to close unused socket after restart
+965cf6c9 | author 2026-05-23T05:41:01-04:00 | commit 2026-05-28T01:54:14-04:00 | [core] attempt recovery on stat_cache EMFILE (fixes #3308)
+a3d70ea9 | author 2026-05-21T07:54:12-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_deflate] more precisely match If-None-Match
+de7bc3f2 | author 2026-05-18T19:54:12-04:00 | commit 2026-05-28T01:54:14-04:00 | [core] update for nettle 4.x digest func signatures
+9080f615 | author 2026-05-18T17:05:32-04:00 | commit 2026-05-28T01:54:14-04:00 | [mod_gnutls] avoid double-free in error path (unlikely)
+7db9162b | author 2026-05-18T15:22:48-04:00 | commit 2026-05-28T01:54:14-04:00 | [core] security: reject invalid Content-Length from backend (fixes #3309)
+170db8fe | author 2026-05-17T01:51:10-04:00 | commit 2026-05-28T01:53:52-04:00 | [core] security: reject req header CGI conflicts
+63e59420 | author 2026-04-29T00:35:14+02:00 | commit 2026-05-08T18:16:32-04:00 | [core] add sanity check to li_hex2bin()
+6104d515 | author 2026-05-08T03:40:24-04:00 | commit 2026-05-08T03:40:24-04:00 | [mod_sockproxy] configure after TLS SNI (fixes #3304)
+2d2e9a43 | author 2026-05-04T00:06:03-04:00 | commit 2026-05-04T00:07:14-04:00 | [multiple] add some 'const' for gcc 16 warnings
+904a2671 | author 2026-05-03T13:45:54-04:00 | commit 2026-05-04T00:07:09-04:00 | [mod_maxminddb] sanity check snprintf of flt, dbl
+3651e9be | author 2026-03-30T11:58:09-04:00 | commit 2026-03-30T12:00:04-04:00 | spelling suggestions from codespell (fixes #3303)
+5c10e602 | author 2026-03-22T22:05:57-04:00 | commit 2026-03-25T14:41:10-04:00 | [TLS] add PQC hybrid KEM to default TLS groups
+cab1f9fd | author 2026-03-22T16:08:11-04:00 | commit 2026-03-22T16:08:11-04:00 | [mod_openssl] update openssl version EOL message
+9e663858 | author 2026-03-14T08:44:49-04:00 | commit 2026-03-14T08:44:49-04:00 | [mod_openssl] add more const
+abc61c0f | author 2026-03-14T08:44:32-04:00 | commit 2026-03-14T08:44:32-04:00 | [mod_boringssl] add more const
+106b2064 | author 2026-02-24T05:44:21-05:00 | commit 2026-02-24T05:44:21-05:00 | [core] quiet coverity false positive
+f33eb424 | author 2026-02-24T02:51:16-05:00 | commit 2026-02-24T04:03:35-05:00 | [core] adjust safety factor for max-connections (fixes #3299)
+12824fe9 | author 2026-02-17T03:42:50-05:00 | commit 2026-02-24T04:01:25-05:00 | [core] fix Range requests with dynamic backends
+b4325259 | author 2026-02-14T02:46:05-05:00 | commit 2026-02-14T02:46:05-05:00 | [mod_extforward] adjust reading 'verify' from PROXY (#3298)
+80d6e498 | author 2026-02-09T00:11:28-05:00 | commit 2026-02-09T00:11:28-05:00 | [mod_extforward] fix reading 'verify' from PROXY (fixes #3298)
+a7b5d185 | author 2026-02-09T00:11:09-05:00 | commit 2026-02-09T00:11:09-05:00 | [core] __attribute_packed__
+22c59dd7 | author 2025-12-23T18:53:23+01:00 | commit 2026-01-13T11:32:08-05:00 | [build] support lua 5.5
+27e03198 | author 2026-01-12T01:22:24-05:00 | commit 2026-01-13T01:40:12-05:00 | [core] add .rst .xsl .xslt to builtin mimetype.assign (fixes #3295)
+a083de46 | author 2025-12-31T23:48:49-05:00 | commit 2026-01-13T01:40:12-05:00 | [doc] add comment to lighttpd.service
+e70f334d | author 2025-12-31T23:03:23-05:00 | commit 2026-01-13T01:40:12-05:00 | [ci] Bump actions/cache from 4 to 5
+e95f7bef | author 2025-12-21T20:55:11+01:00 | commit 2026-01-13T01:40:12-05:00 | [mod_auth] HTTP/2 response w/ multiple auth methods (fixes #3296)
+9d21bc81 | author 2025-12-13T02:19:22-05:00 | commit 2026-01-13T01:40:12-05:00 | [multiple] C99 designated initializers
+0d50097a | author 2025-12-13T01:24:00-05:00 | commit 2025-12-13T22:05:20-05:00 | [multiple] make most plugin objects instance-safe
+f6d643d1 | author 2025-12-06T17:31:07-05:00 | commit 2025-12-06T17:31:07-05:00 | [mod_extforward] HAProxy PROXY protocol extensions
+e4cea1bf | author 2025-12-02T11:18:46-05:00 | commit 2025-12-02T11:18:46-05:00 | [multiple] quiet minor coverity warnings
+128664e4 | author 2025-12-02T01:56:09-05:00 | commit 2025-12-02T01:56:09-05:00 | [ci] Bump actions/checkout from 5 to 6 (#147)
+37fe7397 | author 2025-11-29T00:41:28-05:00 | commit 2025-11-29T00:41:28-05:00 | [mod_mbedtls] EC certs require drbg init
+dc1d44e1 | author 2025-11-25T14:22:45-05:00 | commit 2025-11-25T17:35:12-05:00 | [ci] tune build on freebsd
+7d8bb54d | author 2025-11-18T11:00:51-05:00 | commit 2025-11-22T23:53:14-05:00 | [multiple] make most module config thread-safe
+a8665d0c | author 2025-11-17T05:49:58-05:00 | commit 2025-11-17T05:54:19-05:00 | [core] support Range for QUERY
+69af32e8 | author 2025-11-14T02:30:58-05:00 | commit 2025-11-14T02:30:58-05:00 | [mod_authn_gssapi] mod_authn_gssapi_construct_sprinc()
+29734433 | author 2025-11-14T02:28:42-05:00 | commit 2025-11-14T02:29:16-05:00 | [mod_authn_gssapi] warn if principal not in config
+7af0a64f | author 2025-11-13T17:00:08-05:00 | commit 2025-11-13T17:00:08-05:00 | [mod_deflate] mod_deflate_finished() shared code
+455f6227 | author 2025-11-13T15:42:52-05:00 | commit 2025-11-13T15:47:13-05:00 | [mod_deflate] translate '/' in etag to '~' for fn
+dc11cc35 | author 2025-11-12T08:09:02-05:00 | commit 2025-11-12T20:36:37-05:00 | [mod_ajp13] error if backend include LF in headers
+57421927 | author 2025-11-12T08:08:12-05:00 | commit 2025-11-12T20:36:37-05:00 | [mod_ajp13] skip empty string (len == 65535)
+0f7092c7 | author 2025-11-12T08:05:23-05:00 | commit 2025-11-12T20:36:37-05:00 | [mod_*_dbi] proceed if third reconnect retry succeeds
+f680fe5e | author 2025-11-12T08:02:03-05:00 | commit 2025-11-12T20:36:37-05:00 | [mod_openssl] check openssl func for NULL if mem err
+46c62770 | author 2025-11-12T07:59:41-05:00 | commit 2025-11-12T20:36:37-05:00 | [mod_magnet] modify reqbody_length after file append
+5de8ef0d | author 2025-11-12T07:07:44-05:00 | commit 2025-11-12T20:32:51-05:00 | [core] security: missing return on non-default path
+c9b37a1b | author 2025-11-11T01:20:32-05:00 | commit 2025-11-11T01:20:32-05:00 | [core] static_assert sanity check for 64-bit off_t
+380d9074 | author 2025-11-11T00:40:18-05:00 | commit 2025-11-11T00:40:18-05:00 | [core] clear trailer whitelist at startup
+d129e94f | author 2025-11-10T19:36:30-05:00 | commit 2025-11-10T19:42:16-05:00 | [h2] disable HTTP/1.1 upgrade: h2c by default
+36b2f923 | author 2025-11-10T19:33:26-05:00 | commit 2025-11-10T19:34:15-05:00 | [h2] combine h2c code into h2_upgrade_h2c()
+163b2acd | author 2025-11-10T19:28:50-05:00 | commit 2025-11-10T19:28:50-05:00 | [h2] fix HTTP/1.1 upgrade: h2c
+d3542df4 | author 2025-11-10T17:23:59-05:00 | commit 2025-11-10T17:23:59-05:00 | [core] minor code tighten
+365dbc1a | author 2025-11-06T00:57:08-05:00 | commit 2025-11-06T00:57:08-05:00 | [core] do not generate no-longer-used plugin funcs
+db71d154 | author 2025-11-05T06:05:53-05:00 | commit 2025-11-05T06:05:53-05:00 | [core] remove small bit of commented out code
+004713cc | author 2025-11-05T02:47:43-05:00 | commit 2025-11-05T02:47:43-05:00 | [mod_magnet] revert recent HANDLER_COMEBACK change
+6840488a | author 2025-11-03T14:19:51+08:00 | commit 2025-11-04T02:49:25-05:00 | [h2] add comment about zero-length payloads in padded frames
+fcf0f67d | author 2025-11-04T00:09:25-05:00 | commit 2025-11-04T00:30:27-05:00 | [core] add continuation framework for response prep
+2777bba1 | author 2025-11-04T00:01:16-05:00 | commit 2025-11-04T00:30:27-05:00 | [core] http_response_prepare() smaller funcs
+3309ac20 | author 2025-11-03T20:49:31-05:00 | commit 2025-11-04T00:30:27-05:00 | [mod_magnet] http_response_reset() before HANDLER_COMEBACK
+7704f86e | author 2025-11-03T20:15:05-05:00 | commit 2025-11-04T00:30:25-05:00 | [core] http_status_set_fin() handler_module = NULL
+05d5a7e1 | author 2025-11-03T19:50:46-05:00 | commit 2025-11-03T21:58:44-05:00 | [tests] t/test_http_status.c stub
+8a0a25ce | author 2025-11-02T20:58:49-05:00 | commit 2025-11-03T21:58:42-05:00 | [core] remove request_st member async_callback (unused)
+135dc991 | author 2025-10-31T13:28:27-04:00 | commit 2025-10-31T13:28:27-04:00 | [core] minor code tighten
+dea55b50 | author 2025-10-29T16:08:39-04:00 | commit 2025-10-29T16:08:39-04:00 | [mod_magnet] resp_body_finished w/ r.resp_body:set()
+3d30de28 | author 2025-10-27T04:49:01-04:00 | commit 2025-10-29T16:08:26-04:00 | [core] support Incremental header
+7249fe44 | author 2025-10-16T07:37:24-04:00 | commit 2025-10-27T06:00:34-04:00 | [core] check for OTHER response headers earlier
+bfde22ea | author 2025-10-15T18:52:15-04:00 | commit 2025-10-27T06:00:34-04:00 | [core] X-Sendfile shared code
+b6f62456 | author 2025-10-12T03:37:34-04:00 | commit 2025-10-12T03:37:34-04:00 | [core] single internal define for fs monitoring
+65e89149 | author 2025-09-30T04:21:43-04:00 | commit 2025-10-06T00:54:54-04:00 | [multiple] http_status.[ch]
+111854f5 | author 2025-09-25T15:37:07-04:00 | commit 2025-09-25T22:55:08-04:00 | [core] clarify warning message
+5aa79652 | author 2025-09-24T17:30:43-04:00 | commit 2025-09-24T17:32:32-04:00 | [mod_mbedtls] mbedtls 4.x removes ECDH ciph suites
+0ae81d2e | author 2025-09-24T17:30:00-04:00 | commit 2025-09-24T17:30:00-04:00 | [mod_mbedtls] mbedtls 4.x removes mbedtls/ecp.h
+54a7c38c | author 2025-09-21T14:20:29-04:00 | commit 2025-09-22T14:04:28-04:00 | [multiple] rename plugin_data statics per module
+435bf6e5 | author 2025-09-18T03:29:20-04:00 | commit 2025-09-18T21:52:38-04:00 | [TLS] skip cert_is_active warnings for unset clock
+e09c2a5d | author 2025-09-12T20:47:54-04:00 | commit 2025-09-12T20:47:54-04:00 | [systemd] add RestrictAddressFamilies AF_NETLINK
+564dd880 | author 2025-09-12T15:12:28-04:00 | commit 2025-09-12T15:12:28-04:00 | - next is 1.4.83
+95a86758 | author 2025-09-12T15:08:20-04:00 | commit 2025-09-12T15:08:20-04:00 | [doc] NEWS
+48c5d482 | author 2025-09-10T12:32:44-04:00 | commit 2025-09-10T12:38:44-04:00 | [core] avoid chunk mem reallocation on read/recv
+dc0cadef | author 2025-09-01T03:18:53+00:00 | commit 2025-09-10T02:21:53-04:00 | [ci] Bump actions/checkout from 4 to 5
+29928223 | author 2025-09-09T02:42:31-04:00 | commit 2025-09-09T02:45:42-04:00 | [build] mod_mbedtls: use tfpsacrypto if found
+185f8373 | author 2025-09-09T02:39:25-04:00 | commit 2025-09-09T02:39:25-04:00 | [mod_mbedtls] psa_crypto_init() for MBEDTLS_USE_PSA_CRYPTO (fixes #3288)
+6403952c | author 2025-09-08T02:46:15-04:00 | commit 2025-09-08T02:46:15-04:00 | [cmake,mod_mbedtls] mbedx509 mbedcrypto order
+b82a7a71 | author 2025-09-08T02:42:04-04:00 | commit 2025-09-08T02:42:04-04:00 | [mod_redirect,mod_rewrite] ${authority.noport} tok
+2ab82105 | author 2025-09-07T16:51:21-04:00 | commit 2025-09-08T02:19:21-04:00 | [core] fix logic inversion in "toupper:" modifier
+ddde78d5 | author 2025-08-18T03:33:17-04:00 | commit 2025-09-08T02:18:49-04:00 | [core] restrict request trailers to configured list
+985914fe | author 2025-08-17T02:57:12-04:00 | commit 2025-08-17T02:57:12-04:00 | - next is 1.4.82
+89ecb4e8 | author 2025-08-17T02:48:56-04:00 | commit 2025-08-17T02:48:56-04:00 | [doc] NEWS
+35cb89c1 | author 2025-08-16T06:01:04-04:00 | commit 2025-08-17T02:39:30-04:00 | [core] security: fix to reject disallowed trailers
+743d0bcd | author 2025-08-13T09:15:08-04:00 | commit 2025-08-13T09:15:08-04:00 | - next is 1.4.81
+b2bdd270 | author 2025-08-13T09:07:22-04:00 | commit 2025-08-13T09:07:22-04:00 | [doc] NEWS
+8442ca4c | author 2025-08-13T08:52:15-04:00 | commit 2025-08-13T08:54:23-04:00 | [h2] attempt to detect HTTP/2 MadeYouReset DoS
+1bbe7ddd | author 2025-08-11T05:07:51-04:00 | commit 2025-08-11T05:09:35-04:00 | [doc] command line -f - to read config from stdin (fixes #3286)
+bae3fe61 | author 2025-08-06T16:31:49-04:00 | commit 2025-08-07T04:06:12-04:00 | [mod_mbedtls] mbedtls 4.x makes oid private
+9dff5d6d | author 2025-08-06T16:28:59-04:00 | commit 2025-08-07T04:05:51-04:00 | [mod_mbedtls] mbedtls 4.x curve_info,list private
+98ed599b | author 2025-08-06T16:27:05-04:00 | commit 2025-08-06T16:27:05-04:00 | [mod_mbedtls] mbedtls 4.x removes RSA key exch
+90d7ed59 | author 2025-08-06T16:22:24-04:00 | commit 2025-08-06T16:23:12-04:00 | [mod_mbedtls] mbedtls 4.x PSA crypto handles RNG
+32d5cf54 | author 2025-08-06T16:19:33-04:00 | commit 2025-08-06T16:20:27-04:00 | [mod_mbedtls] mbedtls 4.x removes MBEDTLS_DHM_C
+2f0d0765 | author 2025-08-06T16:13:30-04:00 | commit 2025-08-06T16:13:30-04:00 | [mod_wolfssl] handle additional wolfssl socket err
+ea97baca | author 2025-08-05T18:18:39-04:00 | commit 2025-08-06T15:48:54-04:00 | [TLS] skip SSL_shutdown after non-recoverable error
+1dfd2337 | author 2025-08-05T04:58:28-04:00 | commit 2025-08-06T15:48:20-04:00 | [mod_wolfssl] check for WOLFSSL_SHUTDOWN_NOT_DONE
+96253ddd | author 2025-08-05T03:44:29-04:00 | commit 2025-08-06T15:48:20-04:00 | [mod_openssl] workaround OpenSSL 3 SSL_sendfile bug
+679f0f83 | author 2025-08-03T06:49:25-04:00 | commit 2025-08-06T15:48:20-04:00 | [mod_openssl] update lib version EOL warning
+e49b053f | author 2025-08-03T06:45:24-04:00 | commit 2025-08-06T15:48:19-04:00 | [TLS] SSL error handling improvements
+33b6a86a | author 2025-07-31T01:11:45-04:00 | commit 2025-07-31T01:11:45-04:00 | [mod_openssl] build against ancient openssl libs
+f9fc4a95 | author 2025-07-25T23:39:19-04:00 | commit 2025-07-25T23:58:43-04:00 | [ci] explicit compiler install on github ubuntu workflows
+b27a4c11 | author 2025-07-25T22:41:45-04:00 | commit 2025-07-25T22:41:45-04:00 | [ci] run apt-get update on github ubuntu workflows
+ed35e02c | author 2025-07-21T20:52:44-04:00 | commit 2025-07-21T20:52:44-04:00 | [core] connections_pool_clear() unless in jobqueue
+9040a8af | author 2025-07-03T14:00:02-04:00 | commit 2025-07-03T14:00:02-04:00 | [core] disable mmap for < QNX 8.0.0
+f2ce91aa | author 2025-06-23T11:35:37-04:00 | commit 2025-06-23T11:35:37-04:00 | [mod_setenv] quiet coverity noise
+6e1da901 | author 2025-06-23T00:58:56-04:00 | commit 2025-06-23T00:58:56-04:00 | [mod_proxy] sketch out streaming and trailers
+b10e94b0 | author 2025-06-22T20:06:29-04:00 | commit 2025-06-22T21:51:56-04:00 | [tests] trailers
+f826ee29 | author 2025-06-22T03:20:54-04:00 | commit 2025-06-22T19:57:38-04:00 | [mod_setenv] warn if setenv.* incl invalid chars
+64ea817b | author 2025-06-22T02:45:31-04:00 | commit 2025-06-22T19:57:38-04:00 | [mod_staticfile] reject pathinfo on static files
+d139e6ad | author 2025-06-21T03:17:06-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] merge request trailers into request headers
+0b9454e8 | author 2025-06-20T01:28:44-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] fix stat_cache inotify for files in rootdir
+f8612012 | author 2025-06-19T14:50:25-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] strict validate request headers end w/ CRLF
+d94e81da | author 2025-06-19T14:49:00-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] validate BACKEND_PROXY headers end w/ CRLF
+9a447a7f | author 2025-06-19T00:58:03-04:00 | commit 2025-06-22T19:57:38-04:00 | [h2] stricter validation of HTTP/2 trailers
+43ecb481 | author 2025-06-19T00:53:35-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] unfold fields in http_header_parse_hoff()
+e1662591 | author 2025-06-18T17:14:25-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] check HTTP/1.x field block fully consumed
+545bf351 | author 2025-06-18T17:10:06-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] simplify hoff[] access when hoff[1] == 0
+36ee1956 | author 2025-06-18T17:00:22-04:00 | commit 2025-06-22T19:57:38-04:00 | [h2] fill in hoff[] for ":status: XXX\r\n\r\n"
+d594e4b8 | author 2025-06-14T01:08:55-04:00 | commit 2025-06-22T19:57:38-04:00 | [mod_magnet] stricter validation of request/response
+0bdae879 | author 2025-06-14T01:07:52-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] stricter validation of backend response
+56eb0f49 | author 2025-06-11T01:09:26-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] http_request_field_check_name() code reuse
+94d3b257 | author 2025-06-11T01:06:10-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] http_request_field_check_value() code reuse
+4d5f7675 | author 2025-06-09T11:43:00-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] http_header_str_contains_token() comment
+c72e9e4a | author 2025-06-09T11:41:15-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] remove deprecated Expect-CT from enum
+edd6b5c4 | author 2025-06-09T11:26:44-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] check Transfer-Encoding: chunked from backends
+90002f4f | author 2025-06-09T05:33:26-04:00 | commit 2025-06-22T19:57:38-04:00 | [core] stricter validate of trailers from backends
+070317d7 | author 2025-06-08T22:13:51-04:00 | commit 2025-06-22T11:38:58-04:00 | [h2] h2_send_headers_hoff() to reduce stack use
+ab959ae6 | author 2025-06-05T18:27:44-04:00 | commit 2025-06-22T11:38:58-04:00 | [core] http_chunk_decode_append_* code reuse
+88340566 | author 2025-06-04T16:37:29-04:00 | commit 2025-06-04T16:37:29-04:00 | [mod_nss] more generic pkey read from PEM
+a22ffeea | author 2025-06-04T16:37:17-04:00 | commit 2025-06-04T16:37:17-04:00 | [mod_wolfssl] more generic pkey read from PEM
+167bc6d8 | author 2025-06-04T16:22:37-04:00 | commit 2025-06-04T16:22:37-04:00 | [mod_boringssl] more generic pkey read from PEM
+9639e858 | author 2025-06-04T16:03:55-04:00 | commit 2025-06-04T16:05:10-04:00 | [mod_boringssl] wipe tmp_buf used to decode pkey
+f3b0dc6d | author 2025-06-04T15:09:14-04:00 | commit 2025-06-04T15:09:14-04:00 | [mod_boringssl] typo
+e54143c6 | author 2025-06-04T03:09:23-04:00 | commit 2025-06-04T03:09:23-04:00 | [mod_boringssl] shared code for parsing PEM files
+09035352 | author 2025-06-03T01:05:59-04:00 | commit 2025-06-03T01:37:41-04:00 | [mod_boringssl] skip BIO copy if pkey already DER
+061d2b53 | author 2025-06-01T06:51:24-04:00 | commit 2025-06-01T07:02:07-04:00 | [mod_openssl] revert commits; re-support AWS-LC
+efafdaed | author 2025-06-01T06:42:34-04:00 | commit 2025-06-01T07:02:05-04:00 | [mod_boringssl] load CRLs into STACK_OF(X509_CRL)
+1a50a1d6 | author 2025-06-01T00:45:08-04:00 | commit 2025-06-01T00:45:08-04:00 | [ci] add package for SCONS "fullstatic" build
+8e4a03ba | author 2025-06-01T00:20:01-04:00 | commit 2025-06-01T00:20:59-04:00 | [ci] bump actions/cache from 3 to 4
+f3fb78dc | author 2025-06-01T00:19:22-04:00 | commit 2025-06-01T00:19:22-04:00 | [mod_boringssl] remove verify_callback (replaced)
+bae58913 | author 2025-06-01T00:18:08-04:00 | commit 2025-06-01T00:18:08-04:00 | [mod_boringssl] alt callbacks for client cert vfy
+da1ec107 | author 2025-05-31T19:43:58-04:00 | commit 2025-05-31T19:45:44-04:00 | [mod_boringssl] elide excess time() calls
+048f046a | author 2025-05-29T02:05:28-04:00 | commit 2025-05-29T02:11:27-04:00 | [mod_boringssl] more CRYPTO_BUFFER code, less X509
+2f27f4d4 | author 2025-05-28T15:13:31-04:00 | commit 2025-05-28T15:15:01-04:00 | [mod_boringssl] code reuse
+4014f26d | author 2025-05-27T23:37:43-04:00 | commit 2025-05-27T23:37:43-04:00 | [mod_boringssl] using AWS-LC does not build
+88eaf707 | author 2025-05-26T16:34:23-04:00 | commit 2025-05-26T23:15:32-04:00 | [mod_boringssl] use SSL_get0_peer_certificates()
+dbd050fc | author 2025-05-26T05:34:21-04:00 | commit 2025-05-26T05:34:21-04:00 | [mod_boringssl] init/enable CRYPTO_BUFFER_POOL
+4f7bad71 | author 2025-05-25T10:55:12-04:00 | commit 2025-05-26T04:26:10-04:00 | [mod_boringssl] TLS_with_buffers_method() optim
+9af69c9e | author 2025-05-24T02:50:16-04:00 | commit 2025-05-26T01:28:32-04:00 | [mod_boringssl] ignore ssl.read-ahead
+49b2eb69 | author 2025-05-24T00:50:25-04:00 | commit 2025-05-26T01:28:32-04:00 | [mod_openssl] remove code specific to boringssl
+d9a2a893 | author 2025-05-24T00:49:15-04:00 | commit 2025-05-26T01:28:29-04:00 | [mod_boringssl] remove openssl/libressl code
+3ce0bc38 | author 2025-05-23T02:57:58-04:00 | commit 2025-05-25T10:00:33-04:00 | [mod_boringssl] rename plugin init func
+c359f5ef | author 2025-05-23T02:16:44-04:00 | commit 2025-05-25T10:00:33-04:00 | [build] build support for mod_boringssl
+2550e650 | author 2025-05-23T02:15:12-04:00 | commit 2025-05-25T10:00:30-04:00 | [mod_boringssl] cp mod_openssl.c mod_boringssl.c
+df091e3e | author 2025-05-22T22:38:03-04:00 | commit 2025-05-25T10:00:09-04:00 | [mod_openssl] use BoringSSL APIs w/ SSL_CREDENTIAL
+daeda030 | author 2025-05-19T00:14:21-04:00 | commit 2025-05-19T00:14:58-04:00 | [ci] use actions/cache@v3 to cache Cygwin install
+5ac7eecb | author 2025-05-17T00:57:35-04:00 | commit 2025-05-17T01:18:20-04:00 | [mod_openssl] AWS-LC limitations/compatibility (#3282)
+c010afe1 | author 2025-05-17T00:55:22-04:00 | commit 2025-05-17T01:13:34-04:00 | [mod_openssl] avoid BoringSSL/AWS-LC compiler warn
+0e258b9c | author 2025-05-11T17:03:39-04:00 | commit 2025-05-11T17:03:39-04:00 | [ci] set SHELL=/bin/sh for builds on alpine
+45918e7a | author 2025-05-11T16:59:43-04:00 | commit 2025-05-11T17:02:07-04:00 | [mod_ssi] set tmp file length if ssi exec fails
+5f598366 | author 2025-05-11T13:09:24-04:00 | commit 2025-05-11T13:09:24-04:00 | [build] check for C23 memset_explicit()
+85e4a993 | author 2025-05-06T23:47:41-04:00 | commit 2025-05-10T21:52:43-04:00 | [mod_webdav] log trace for EACCES on PUT
+351971da | author 2025-05-06T18:14:17-04:00 | commit 2025-05-10T21:52:43-04:00 | [core] h1_chunked_400_bad_request()
+37093ccf | author 2025-05-06T18:13:44-04:00 | commit 2025-05-10T21:52:43-04:00 | [core] http_chunk_decode_append_error()
+464eb65e | author 2025-05-10T21:52:02-04:00 | commit 2025-05-10T21:52:43-04:00 | [tests] reject stray \r or \n in chunked headers
+71e7c299 | author 2025-05-06T17:30:09-04:00 | commit 2025-05-06T17:57:07-04:00 | [core] reject stray \r in chunked headers
+ac91a6b1 | author 2025-04-21T01:00:15-04:00 | commit 2025-04-21T01:00:15-04:00 | [doc] systemd lighttpd.service SystemCallFilter
+2a6975ab | author 2025-04-19T02:54:57-04:00 | commit 2025-04-19T02:57:51-04:00 | [autotools] LIGHTTPD_STATIC in config.h if static build
+3d550097 | author 2025-04-17T21:39:39-04:00 | commit 2025-04-17T21:39:58-04:00 | [TLS] 0-init plugin_ssl_ctx (fixes #3281)
+5ff8bb3e | author 2025-04-16T17:01:56+02:00 | commit 2025-04-16T21:42:23-04:00 | workaround unsupported PR_CAP_AMBIENT_CLEAR_ALL on Cloud Run
+e7f50ad8 | author 2025-04-16T02:01:37-04:00 | commit 2025-04-16T02:11:08-04:00 | [multiple] stricter string init without trail '\0'
+88595bd4 | author 2025-04-09T23:06:26-04:00 | commit 2025-04-10T07:09:12-04:00 | [build] remove references to libev; no longer used
+9e674979 | author 2025-04-09T07:42:36-04:00 | commit 2025-04-10T00:13:39-04:00 | [core] adjust malloc_top_pad after srv->srvconf.max_conns
+35a5d914 | author 2025-04-07T04:38:34-04:00 | commit 2025-04-10T00:13:39-04:00 | [doc] refresh INSTALL
+4b8282ef | author 2025-04-06T03:59:01-04:00 | commit 2025-04-10T00:13:39-04:00 | [doc] move comments in systemd lighttpd.service
+5e30bbe9 | author 2025-04-04T01:32:32-04:00 | commit 2025-04-04T01:32:32-04:00 | - next is 1.4.80
+59797af1 | author 2025-04-04T01:28:20-04:00 | commit 2025-04-04T01:28:20-04:00 | [doc] NEWS
+530edb04 | author 2025-04-03T20:09:02-04:00 | commit 2025-04-03T20:20:33-04:00 | [ci] fix meson build execution selection
+6d9cd8b0 | author 2025-04-03T16:35:25-04:00 | commit 2025-04-03T16:35:25-04:00 | [core] default listen() backlog to SOMAXCONN
+a49af04d | author 2025-04-03T14:36:02-04:00 | commit 2025-04-03T14:46:01-04:00 | [doc] systemd lighttpd*.socket activation examples
+9de9a660 | author 2025-04-03T14:36:48-04:00 | commit 2025-04-03T14:37:22-04:00 | [doc] systemd lighttpd.service hardening addition
+53b13667 | author 2025-04-02T14:17:44-04:00 | commit 2025-04-02T17:31:33-04:00 | [doc] move TLS config to separate file tls.conf
+cfb332b2 | author 2025-04-02T05:21:49-04:00 | commit 2025-04-02T17:31:30-04:00 | [doc] systemd lighttpd.service hardening
+3591836d | author 2025-04-02T05:13:58-04:00 | commit 2025-04-02T05:54:26-04:00 | [core] retry pidfile open on Linux
+af8fe1bf | author 2025-04-02T04:58:26-04:00 | commit 2025-04-02T05:54:26-04:00 | [core] rename remove_pid_file() -> server_pid_file_remove()
+e06c8b5a | author 2025-04-02T02:48:33-04:00 | commit 2025-04-02T05:54:21-04:00 | [core] clear Linux ambient capabilities, if any
+2c982c19 | author 2025-04-01T22:59:02-04:00 | commit 2025-04-01T22:59:02-04:00 | [core] set server.max-fds = 4096 if not specified
+be24e01b | author 2025-03-27T01:20:22-04:00 | commit 2025-03-27T01:22:09-04:00 | [ci] Cygwin remove redundant call to setup.exe
+1ed5a31c | author 2025-03-27T01:05:41-04:00 | commit 2025-03-27T01:22:09-04:00 | [ci] Cygwin prefer D:\ drive
+73626ffe | author 2025-03-26T08:07:17-04:00 | commit 2025-03-27T01:21:59-04:00 | [ci] Cygwin Invoke-WebRequest -MaximumRetryCount 3
+069971fb | author 2025-03-26T00:28:05-04:00 | commit 2025-03-26T00:28:05-04:00 | [TLS] issue trace if unable to check/refresh cert
+9e60222c | author 2025-03-25T17:01:05-04:00 | commit 2025-03-25T17:01:05-04:00 | [mod_openssl] spelling in comment
+cd4460f6 | author 2025-03-25T16:05:19-04:00 | commit 2025-03-25T16:19:58-04:00 | [mod_openssl] revert SSL_CTX default cert assign
+6eb07afe | author 2025-03-23T00:24:39-04:00 | commit 2025-03-23T00:24:39-04:00 | [autotools] spelling Couldn't => Could not
+7f48bdc9 | author 2025-03-22T21:56:27-04:00 | commit 2025-03-22T23:21:16-04:00 | [ci] MSYS detection kludge in tests/LightyTest.pm
+7cdb3fdd | author 2025-03-22T21:41:44-04:00 | commit 2025-03-22T21:41:44-04:00 | [ci] update deps pkg names for lighttpd on Cygwin
+406187a7 | author 2025-03-22T19:27:55-04:00 | commit 2025-03-22T19:27:55-04:00 | - next is 1.4.79
+ebcfc929 | author 2025-03-17T00:29:46-04:00 | commit 2025-03-22T15:40:18-04:00 | [doc] NEWS
+ad913e3c | author 2025-03-22T15:39:39-04:00 | commit 2025-03-22T15:40:18-04:00 | [ci] ci-build.sh adjust cov-int/ dir for coverity
+4bc6295c | author 2025-03-22T15:28:09-04:00 | commit 2025-03-22T15:29:31-04:00 | [ci] use meson build with cov-build for coverity
+6216dfaf | author 2025-03-21T10:36:09-04:00 | commit 2025-03-21T10:37:00-04:00 | [meson] set default buildtype=debugoptimized
+1e141cf2 | author 2025-03-17T00:07:42-04:00 | commit 2025-03-18T03:54:42-04:00 | [core] yield after HTTP/1.x response end
+4e672642 | author 2025-03-08T12:12:38-05:00 | commit 2025-03-08T12:12:38-05:00 | [mod_dirlisting] fix JS date sorting (fixes #3279)
+230a4f53 | author 2025-02-16T17:57:12+01:00 | commit 2025-03-06T04:47:01-05:00 | [mod_dirlisting] Swap A(scending) and D(escending) values (A=0, D=1)
+8803fba9 | author 2025-02-16T17:55:05+01:00 | commit 2025-03-06T04:47:01-05:00 | [mod_dirlisting] Fix off-by-one error in date conversion for sorting on mtime
+d83fead5 | author 2025-03-03T08:09:08-05:00 | commit 2025-03-03T10:55:00-05:00 | [multiple] check EAGAIN and EWOULDBLOCK, if diff
+4ce9a483 | author 2025-03-02T13:09:38-05:00 | commit 2025-03-02T13:11:10-05:00 | [mod_openssl] reload CRLs for openssl >= 1.1.0
+25bcb3e2 | author 2025-03-02T09:24:16-05:00 | commit 2025-03-02T09:28:31-05:00 | [core] _WIN32: cast fd to SOCKET for FD_SET,FD_CLR
+7af1adca | author 2025-03-02T09:11:57-05:00 | commit 2025-03-02T09:28:31-05:00 | [cmake] use execute_process()
+9c266b80 | author 2025-03-02T07:10:10-05:00 | commit 2025-03-02T07:11:22-05:00 | [mod_gnutls] free kp if cert chain invalid
+1a2d2a72 | author 2025-03-02T07:00:07-05:00 | commit 2025-03-02T07:11:22-05:00 | [ci] macOS quiet brew install if pkg already inst
+2217042e | author 2025-03-02T05:40:11-05:00 | commit 2025-03-02T05:43:29-05:00 | [mod_openssl] fix type mismatch fn run w/ libressl
+aded5fb9 | author 2025-03-02T05:20:12-05:00 | commit 2025-03-02T05:41:57-05:00 | [ci] FreeBSD package mbedtls3
+1d50a9a7 | author 2025-03-02T05:23:39-05:00 | commit 2025-03-02T05:29:17-05:00 | [mod_accesslog] quiet unused var on Windows warning
+120de99c | author 2025-03-02T04:08:38-05:00 | commit 2025-03-02T05:03:33-05:00 | [mod_mbedtls] mbedtls 4.x removes DHE-RSA key exch
+8d897ce2 | author 2025-03-02T04:07:06-05:00 | commit 2025-03-02T05:03:26-05:00 | [mod_mbedtls] mbedtls 4.x mbedtls_ssl_ticket_setup

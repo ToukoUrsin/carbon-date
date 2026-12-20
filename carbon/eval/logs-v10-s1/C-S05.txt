@@ -1,0 +1,178 @@
+b74a57e | author 2025-01-21T02:46:49+08:00 | commit 2025-01-20T13:46:49-05:00 | Update LICENSE-MIT (#146)
+a550cfe | author 2024-07-07T18:26:24+05:30 | commit 2024-07-07T08:56:24-04:00 | Add vxworks implementation (#140)
+2875dce | author 2024-05-30T14:59:34-04:00 | commit 2024-05-30T14:59:34-04:00 | v1.17.0
+519d163 | author 2024-05-30T21:56:18+03:00 | commit 2024-05-30T14:56:18-04:00 | Bump hermit-abi version (#144)
+b39885a | author 2024-01-30T15:41:26+01:00 | commit 2024-01-30T09:41:26-05:00 | Update LICENSE-MIT (#143)
+03e7005 | author 2023-11-12T11:37:26-05:00 | commit 2023-11-12T08:57:31-08:00 | ci: worker cpus has been increased
+c53c0fb | author 2023-11-12T11:13:21-05:00 | commit 2023-11-12T08:57:31-08:00 | ci: remove asmjs job
+298021e | author 2023-11-12T11:10:27-05:00 | commit 2023-11-12T08:57:31-08:00 | ci: mips is not tier 3, remove CI jobs
+ca47598 | author 2023-11-12T09:11:40-05:00 | commit 2023-11-12T08:57:31-08:00 | remove special support for nacl
+c1d05f8 | author 2023-11-12T08:58:45-05:00 | commit 2023-11-12T08:57:31-08:00 | ci: pin libc for msrv job
+b732647 | author 2022-06-29T08:57:47-04:00 | commit 2022-06-29T08:57:47-04:00 | v1.16.0
+35c7e52 | author 2022-06-05T17:32:00-04:00 | commit 2022-06-05T17:32:00-04:00 | add funding file
+d7c7d2d | author 2022-05-17T02:28:28+08:00 | commit 2022-05-16T14:28:28-04:00 | Support AIX operating system (#123)
+60572ce | author 2022-04-08T04:02:34-07:00 | commit 2022-04-08T07:02:34-04:00 | Update CI badges (#132)
+abc3a51 | author 2022-01-31T21:32:42+01:00 | commit 2022-01-31T15:32:42-05:00 | Bump hermit-abi to 0.3.0 and don't restrict hermit-abi architectures (#128)
+b0c6205 | author 2021-12-20T11:11:43-05:00 | commit 2021-12-20T11:11:43-05:00 | v1.15.0
+dfbf645 | author 2021-11-28T17:00:09+00:00 | commit 2021-11-28T12:00:09-05:00 | chore: update hermit-abi to 0.2.6 (#127)
+b842aaa | author 2021-11-04T12:37:41+01:00 | commit 2021-11-04T07:37:41-04:00 | ci: update actions/checkout in GitHub Actions workflows to v3 (#126)
+cab6b39 | author 2021-11-03T11:20:32-07:00 | commit 2021-11-03T11:20:32-07:00 | v1.14.0
+592caeb | author 2021-09-27T20:13:01-05:00 | commit 2021-09-27T18:13:01-07:00 | Support reading cpu.max from cgroups v2 (#125)
+8b8ad11 | author 2021-09-26T16:28:30+02:00 | commit 2021-09-26T07:28:30-07:00 | do not attempt to open files in Miri (#121)
+ea49455 | author 2020-12-20T11:36:47-08:00 | commit 2020-12-20T11:36:47-08:00 | v1.13.1
+3ea1932 | author 2020-12-21T03:32:16+08:00 | commit 2020-12-20T11:32:16-08:00 | fix(cgroup): fix parse zero or multi optional fields in mountinfo (#113)
+fe51a94 | author 2020-12-14T12:06:28-08:00 | commit 2020-12-14T12:06:28-08:00 | ci: merge ci files into 1 (#116)
+31d8033 | author 2020-12-15T02:49:27+08:00 | commit 2020-12-14T10:49:27-08:00 | ci: set up github action workflow for rust (#114)
+b3774f2 | author 2020-08-02T20:29:19-07:00 | commit 2020-08-02T20:29:19-07:00 | Fix crates.io badge (#110)
+01e8631 | author 2020-03-16T21:02:00+01:00 | commit 2020-03-16T13:02:00-07:00 | Document always returning at least 1 core (#106)
+9001e67 | author 2019-09-09T09:37:07-07:00 | commit 2019-09-09T09:37:07-07:00 | Cull unused libc dependency on windows (#101)
+5907a9f | author 2019-08-27T16:29:41+02:00 | commit 2019-08-27T07:29:41-07:00 | Update license field (#100)
+8265b3d | author 2019-04-16T09:15:12-07:00 | commit 2019-04-16T09:15:12-07:00 | v1.13.0
+d4aaf38 | author 2019-03-31T15:08:17-07:00 | commit 2019-04-10T12:49:16-07:00 | Add docker CI
+639100c | author 2019-03-31T11:51:23-07:00 | commit 2019-04-10T12:49:16-07:00 | Add cgroups support for Linux targets
+1ca7630 | author 2019-04-02T11:36:46-07:00 | commit 2019-04-02T11:36:46-07:00 | Add MSRV to CI (#98)
+70d1d1b | author 2019-03-31T14:47:41-07:00 | commit 2019-03-31T14:47:41-07:00 | Remove un-supported macOS/iOS targets from CI (#97)
+b9f8b13 | author 2019-01-16T12:55:23-08:00 | commit 2019-01-16T12:55:23-08:00 | v1.12.0
+e063b15 | author 2019-01-16T21:51:56+01:00 | commit 2019-01-16T12:51:56-08:00 | Tweak OpenBSD cpu detection (#92)
+8e9274b | author 2018-11-12T10:20:38-08:00 | commit 2018-11-12T10:20:38-08:00 | v1.11.1
+82d1065 | author 2018-11-09T15:40:49-05:00 | commit 2018-11-09T12:40:49-08:00 | Replace `mem::uninitialized()` with `mem::zeroed()` (#83)
+ece267d | author 2018-10-30T14:39:58-07:00 | commit 2018-10-30T14:39:58-07:00 | v1.11.0
+9f2e7df | author 2018-10-30T17:36:26-04:00 | commit 2018-10-30T14:36:26-07:00 | add support of the unikernel RustyHermit (#88)
+7341a10 | author 2018-10-30T00:57:30+00:00 | commit 2018-10-29T17:57:30-07:00 | Refactor get_physical to sum 'cpu cores' per 'physical id' (#86)
+15dd960 | author 2018-10-24T03:14:51+02:00 | commit 2018-10-23T18:14:51-07:00 | Avoid allocating a vector and double trimming in get_num_physical_cpus (#87)
+403fb19 | author 2018-08-31T02:24:30+09:00 | commit 2018-08-30T10:24:30-07:00 | Use ptr::null_mut instead of 0 as *mut (#84)
+d0ef86c | author 2018-06-18T10:59:29+09:00 | commit 2018-06-17T18:59:29-07:00 | Remove bitrig support (#78)
+4fc1515 | author 2018-06-10T09:02:56-07:00 | commit 2018-06-10T09:02:56-07:00 | v1.10.1
+326d6aa | author 2018-06-01T19:33:24+00:00 | commit 2018-06-03T16:05:47-07:00 | Add an example displaying the current number of CPUs
+8482a0f | author 2018-06-01T19:32:52+00:00 | commit 2018-06-03T16:05:47-07:00 | Actually add Haiku support
+f6cd60f | author 2018-04-29T19:39:54+02:00 | commit 2018-04-29T10:39:54-07:00 | Automatically check if README.md examples are working when running "cargo test" (#75)
+b72d870 | author 2018-02-11T10:15:52-08:00 | commit 2018-02-11T10:15:52-08:00 | v1.10.0
+fe36c80 | author 2018-02-11T12:12:23-06:00 | commit 2018-02-11T10:12:23-08:00 | Add illumos support (#72)
+e8a3580 | author 2018-01-24T09:18:35-08:00 | commit 2018-01-24T09:18:35-08:00 | Default to 1 cpu on unknown target. (#71)
+ad1a629 | author 2017-12-11T11:26:46-08:00 | commit 2017-12-11T11:26:46-08:00 | disable fuchsia in CI for now
+8fd34d1 | author 2017-12-11T11:07:42-08:00 | commit 2017-12-11T11:07:42-08:00 | v1.9.0
+35162ce | author 2017-12-12T00:35:16+05:30 | commit 2017-12-11T11:05:16-08:00 | Add support for x86_64-fortanix-unknown-sgx target  (#70)
+9d47578 | author 2016-12-28T17:04:18-08:00 | commit 2016-12-28T17:04:18-08:00 | v1.8.0
+befcbd8 | author 2016-12-27T15:06:46-08:00 | commit 2016-12-27T15:06:46-08:00 | Merge pull request #66 from oldmammuth/wasm-unknown-unknown
+59adb3c | author 2016-12-27T21:26:59+01:00 | commit 2016-12-27T21:26:59+01:00 | added dummy wasm-unknown-unknown backend
+a37f227 | author 2016-11-07T17:19:09-08:00 | commit 2016-11-07T17:19:09-08:00 | Merge pull request #64 from GabrielMajeri/fallback
+1fb14ac | author 2016-10-21T08:01:03+03:00 | commit 2016-10-21T08:01:03+03:00 | Change `fallback` to `fall back`
+768f950 | author 2016-10-20T14:28:04-07:00 | commit 2016-10-20T14:28:04-07:00 | Merge pull request #63 from bobbo/issue-59
+9e3e185 | author 2016-10-20T20:15:54+01:00 | commit 2016-10-20T20:15:54+01:00 | Add note about platforms supporting true physical counts for get_physical() (Issue #59)
+f5cb718 | author 2016-10-18T23:23:27+01:00 | commit 2016-10-18T15:23:27-07:00 | Add more documentation (#61)
+81deb09 | author 2016-09-28T10:53:33-07:00 | commit 2016-09-28T10:53:33-07:00 | v1.7.0
+1b01a8d | author 2016-09-28T10:47:58-07:00 | commit 2016-09-28T10:47:58-07:00 | add readme to Cargo.toml
+acd632c | author 2016-09-28T10:39:53-07:00 | commit 2016-09-28T10:39:53-07:00 | improve readme
+e12c744 | author 2016-09-28T10:38:58-07:00 | commit 2016-09-28T10:38:58-07:00 | add a changelog
+9b4e03d | author 2016-09-16T18:41:19+00:00 | commit 2016-09-16T11:41:19-07:00 | Add test for Travis CPU counts (#53)
+c56e2df | author 2016-07-20T16:38:53-07:00 | commit 2016-07-20T16:38:53-07:00 | Merge pull request #51 from GuildMasterInfinite/fix-android
+808e22b | author 2016-07-20T15:34:27-07:00 | commit 2016-07-20T15:34:27-07:00 | fix netbsd ci
+337c812 | author 2016-07-20T15:09:58-07:00 | commit 2016-07-20T15:09:58-07:00 | add fuchsia, netbsd, and emscripten to CI
+768c763 | author 2016-07-20T07:25:46+03:00 | commit 2016-07-20T07:25:46+03:00 | Fix build
+578a363 | author 2016-07-20T07:22:24+03:00 | commit 2016-07-20T07:22:24+03:00 | Make fix work only on ARM targets
+d1b2f65 | author 2016-07-20T07:22:13+03:00 | commit 2016-07-20T07:22:13+03:00 | Don't use '^' in Cargo.toml
+b957f69 | author 2016-07-19T08:02:26+03:00 | commit 2016-07-19T08:02:26+03:00 | Use semver versioning
+d120038 | author 2016-07-19T08:00:14+03:00 | commit 2016-07-19T08:00:14+03:00 | Use `_SC_NPROCESSORS_CONF` on Unix targets
+9231ce8 | author 2016-07-18T11:54:44-07:00 | commit 2016-07-18T11:54:44-07:00 | Merge pull request #49 from lambdaupb/master
+0783e1d | author 2016-07-18T21:53:11+03:00 | commit 2016-07-18T11:53:11-07:00 | Add more targets to CI (#50)
+d173473 | author 2016-07-16T20:08:34+02:00 | commit 2016-07-17T20:14:53+02:00 | Implement get_physical() for macOS using the libc::sysctlbyname API.
+a76556a | author 2016-07-17T09:32:35-07:00 | commit 2016-07-17T09:32:35-07:00 | Merge pull request #48 from GuildMasterInfinite/improve-ci
+17f3193 | author 2016-07-16T09:55:44+03:00 | commit 2016-07-16T09:55:44+03:00 | Add OS X environment for Travis CI
+08dc6d6 | author 2016-06-22T18:37:37-07:00 | commit 2016-06-22T18:37:37-07:00 | v1.6.2
+2d9b733 | author 2016-06-22T18:35:55-07:00 | commit 2016-06-22T18:35:55-07:00 | revert to using _SC_NPROCESSORS_ONLN
+76aac06 | author 2016-06-22T13:03:45-07:00 | commit 2016-06-22T13:03:45-07:00 | v1.6.1
+6deaf81 | author 2016-06-22T08:51:41-07:00 | commit 2016-06-22T08:51:41-07:00 | Merge pull request #45 from GuildMasterInfinite/master
+07720a0 | author 2016-06-22T17:48:42+03:00 | commit 2016-06-22T17:48:42+03:00 | Use PROCESSORS_CONF instead of PROCESSORS_ONLN to fix ARM bug
+e98bfb6 | author 2016-06-20T23:36:43-07:00 | commit 2016-06-20T23:36:43-07:00 | v1.6.0
+a69cf35 | author 2016-06-20T14:43:24-07:00 | commit 2016-06-20T14:43:24-07:00 | add ability to use env vars to adjust tests
+ef7f1af | author 2016-06-20T14:42:20-07:00 | commit 2016-06-20T14:42:20-07:00 | Merge pull request #44 from GuildMasterInfinite/master
+ead0223 | author 2016-06-20T08:06:15+03:00 | commit 2016-06-20T08:06:15+03:00 | Add get_num_physical for Windows.
+304d154 | author 2016-06-02T13:52:26-07:00 | commit 2016-06-02T13:52:26-07:00 | v1.5.1
+a5c98d6 | author 2016-05-29T11:31:11-07:00 | commit 2016-05-29T11:31:11-07:00 | Merge pull request #41 from kubo39/return-1-if-sysconf-failed
+c54cdc7 | author 2016-05-27T19:22:57+09:00 | commit 2016-05-27T20:52:23+09:00 | Return 1 if sysconf(_SC_NPROCESSORS_ONLN) failed
+17b9c03 | author 2016-05-26T14:58:55-07:00 | commit 2016-05-26T14:58:55-07:00 | v1.5.0
+efed1d5 | author 2016-05-26T12:11:19-07:00 | commit 2016-05-26T12:11:19-07:00 | improve docs a little
+78b87ed | author 2016-05-26T12:11:09-07:00 | commit 2016-05-26T12:11:09-07:00 | add travis and appveyor badges
+8b81337 | author 2016-05-25T16:37:26-07:00 | commit 2016-05-25T16:37:26-07:00 | add appveyor ci
+cb6096f | author 2016-05-25T12:20:01-07:00 | commit 2016-05-25T12:20:01-07:00 | update minimum libc version that has CPU_ISSET
+e59dc95 | author 2016-05-25T12:18:19-07:00 | commit 2016-05-25T12:18:19-07:00 | Merge pull request #38 from kubo39/cpu-affinity
+dde821a | author 2016-05-23T16:11:03+09:00 | commit 2016-05-23T16:11:03+09:00 | Fix: count bits via libc::CPU_ISSET
+0493373 | author 2016-05-23T09:55:25+09:00 | commit 2016-05-23T09:55:25+09:00 | Use  instead handcrafted one
+17bc871 | author 2016-05-22T08:38:40+09:00 | commit 2016-05-22T21:45:12+09:00 | Count processors via affinity mask on linux
+638b57c | author 2016-04-25T19:58:39-07:00 | commit 2016-04-25T19:58:39-07:00 | v1.4.0
+b0741a0 | author 2016-04-25T19:58:20-07:00 | commit 2016-04-25T19:58:20-07:00 | update README description
+cc1165e | author 2016-04-25T09:14:43-07:00 | commit 2016-04-25T09:14:43-07:00 | Merge pull request #37 from jessicah/haiku-support
+d9e9e02 | author 2016-04-22T13:56:22+12:00 | commit 2016-04-22T13:56:22+12:00 | Add initial Haiku support.
+8e9b6e2 | author 2016-02-29T17:07:02-08:00 | commit 2016-02-29T17:07:02-08:00 | Merge pull request #36 from nabijaczleweli/master
+04ab74a | author 2016-03-01T02:04:25+01:00 | commit 2016-03-01T02:04:25+01:00 | Add syntax highlighting to README
+26e32b5 | author 2016-02-29T15:42:51-08:00 | commit 2016-02-29T15:42:51-08:00 | v1.3.0
+ae793e2 | author 2016-02-29T12:45:24-08:00 | commit 2016-02-29T12:45:24-08:00 | Merge pull request #35 from ids1024/redox
+60748a3 | author 2016-02-29T11:32:21-08:00 | commit 2016-02-29T11:32:21-08:00 | Redox support
+c3b3935 | author 2016-01-21T11:18:53-08:00 | commit 2016-01-21T11:18:53-08:00 | Merge pull request #33 from shepmaster/patch-2
+0fe59ea | author 2016-01-21T11:31:33-05:00 | commit 2016-01-21T11:31:33-05:00 | Add categories to Cargo.toml
+11b8244 | author 2016-01-04T13:39:33-08:00 | commit 2016-01-04T13:39:33-08:00 | v1.2.1
+a9392f6 | author 2016-01-04T13:36:03-08:00 | commit 2016-01-04T13:36:03-08:00 | add 'cpu' tag for Cargo.toml
+0bb4965 | author 2016-01-04T13:32:50-08:00 | commit 2016-01-04T13:32:50-08:00 | add travis ci
+e6fe3d2 | author 2016-01-04T13:32:39-08:00 | commit 2016-01-04T13:32:39-08:00 | use hashset in get_physical
+a383ae5 | author 2016-01-04T13:25:05-08:00 | commit 2016-01-04T13:25:05-08:00 | Merge pull request #31 from pedrocr/new_core_parser
+d1b3f51 | author 2015-12-21T21:17:03+00:00 | commit 2015-12-21T21:46:40+00:00 | Count physical cores properly on linux
+9c9b3d8 | author 2015-11-30T09:20:31-08:00 | commit 2015-11-30T09:20:31-08:00 | v1.2.0
+f78b19b | author 2015-11-30T09:19:22-08:00 | commit 2015-11-30T09:19:22-08:00 | Merge pull request #28 from antiagainst/fuchsia
+a02fd1b | author 2015-11-30T11:20:26-05:00 | commit 2015-11-30T11:20:26-05:00 | Add support for Fuchsia.
+4f2734e | author 2015-10-14T14:27:25-07:00 | commit 2015-10-14T14:27:25-07:00 | Merge pull request #27 from LukasKalbertodt/master
+c3051fc | author 2015-10-14T20:52:48+02:00 | commit 2015-10-14T20:52:48+02:00 | Add dummy implementation for emscripten targets
+fd25d4e | author 2015-09-25T07:39:56-07:00 | commit 2015-09-25T07:39:56-07:00 | Merge pull request #25 from lilianmoraru/master
+00fde43 | author 2015-09-25T09:54:41+00:00 | commit 2015-09-25T09:54:41+00:00 | A little bit of refactoring of the new get_physical function
+3e17827 | author 2015-09-17T10:22:39-07:00 | commit 2015-09-17T10:22:39-07:00 | v1.1.0
+2b2de7e | author 2015-09-07T10:59:24-07:00 | commit 2015-09-07T10:59:24-07:00 | Merge pull request #24 from pedrocr/master
+acba741 | author 2015-09-05T19:01:26+01:00 | commit 2015-09-05T19:04:49+01:00 | Implement get_physical() by parsing /proc/cpuinfo
+0d64c77 | author 2015-07-29T12:49:36-07:00 | commit 2015-07-29T12:49:36-07:00 | update readme for 1.0
+aff5b17 | author 2015-07-29T12:46:36-07:00 | commit 2015-07-29T12:46:36-07:00 | v1.0.0
+c480a74 | author 2015-06-15T03:41:26-07:00 | commit 2015-06-15T03:41:26-07:00 | v0.2.13
+0e04ecc | author 2015-06-15T12:26:41+02:00 | commit 2015-06-15T12:26:41+02:00 | Merge pull request #22 from nbaksalyar/master
+c2ca12d | author 2015-06-10T09:02:26+05:00 | commit 2015-06-10T09:02:26+05:00 | Fix compilation on Solaris/Illumos
+6486dcd | author 2015-05-12T10:08:04-07:00 | commit 2015-05-12T10:08:04-07:00 | v0.2.12
+26766ac | author 2015-05-12T09:45:09-07:00 | commit 2015-05-12T09:45:09-07:00 | Merge pull request #21 from frewsxcv/license
+6bf549a | author 2015-05-12T09:37:18-04:00 | commit 2015-05-12T09:37:18-04:00 | Relicense as MIT/Apache-2.0.
+2b4fbbb | author 2015-02-22T11:20:02-08:00 | commit 2015-02-22T11:20:02-08:00 | v0.2.11
+ea4018f | author 2015-02-21T18:30:47-08:00 | commit 2015-02-21T18:30:47-08:00 | Merge pull request #20 from alexcrichton/updates
+debf77b | author 2015-02-21T09:43:28-08:00 | commit 2015-02-21T09:43:28-08:00 | Sync BSD definitions with libtest
+d8eee17 | author 2015-02-21T09:41:37-08:00 | commit 2015-02-21T09:41:37-08:00 | Move android back to normal unix definitions
+73a2016 | author 2015-02-21T09:40:00-08:00 | commit 2015-02-21T09:41:14-08:00 | Drop the winapi/kernel32 dependencies
+70e6a37 | author 2014-11-27T10:11:13-08:00 | commit 2014-11-27T10:11:13-08:00 | v0.2.10
+0b5c9e0 | author 2014-11-27T10:10:15-08:00 | commit 2014-11-27T10:10:15-08:00 | Merge pull request #17 from mneumann/fix_bsd
+83f699f | author 2014-11-26T12:35:33+01:00 | commit 2014-11-26T12:35:33+01:00 | Fixes compilation on *BSD for recent version of libc
+76c1dc9 | author 2014-11-20T10:50:58-08:00 | commit 2014-11-20T10:50:58-08:00 | v0.2.9
+2456c07 | author 2014-11-20T09:07:44-08:00 | commit 2014-11-20T09:07:44-08:00 | Merge pull request #16 from Connorcpu/use-winapi
+23cd5aa | author 2014-11-19T18:22:11-08:00 | commit 2014-11-19T18:22:11-08:00 | Fix compiling on windows
+fd99269 | author 2014-11-19T14:44:09-08:00 | commit 2014-11-19T14:44:09-08:00 | update example to not use * dependencies
+6547083 | author 2014-11-19T14:42:07-08:00 | commit 2014-11-19T14:42:07-08:00 | Merge pull request #14 from mbrubeck/libc0.2
+e56607a | author 2014-11-19T11:43:43-08:00 | commit 2014-11-19T11:43:43-08:00 | Upgrade to libc 0.2
+e3c6472 | author 2014-10-19T14:15:25-07:00 | commit 2014-10-19T14:15:25-07:00 | v0.2.7
+9c0b87c | author 2014-10-19T13:44:55-07:00 | commit 2014-10-19T13:44:55-07:00 | Merge pull request #13 from steveklabnik/rumprun
+9f10245 | author 2014-10-19T16:21:17-04:00 | commit 2014-10-19T16:21:17-04:00 | Fix the build on rumprun
+2cba437 | author 2014-05-25T09:02:57-07:00 | commit 2014-05-25T09:02:57-07:00 | v0.2.6
+89a5ccb | author 2014-05-25T09:02:25-07:00 | commit 2014-05-25T09:02:25-07:00 | Merge pull request #11 from semarie/build-bsd
+183b66e | author 2014-05-24T18:31:51+02:00 | commit 2014-05-24T18:31:51+02:00 | correct mismatched types on sysctl
+dc36913 | author 2014-05-07T08:51:17-07:00 | commit 2014-05-07T08:51:17-07:00 | v0.2.5
+62b913e | author 2014-05-07T08:49:59-07:00 | commit 2014-05-07T08:49:59-07:00 | Merge pull request #10 from Ms2ger/const
+acea65c | author 2014-05-07T10:55:46+02:00 | commit 2014-05-07T10:56:17+02:00 | Use libc::_SC_NPROCESSORS_ONLN where libc provides the constant.
+bc50959 | author 2014-05-03T15:24:43-07:00 | commit 2014-05-03T15:24:43-07:00 | v0.2.4
+51be49d | author 2014-05-03T11:54:43-07:00 | commit 2014-05-03T11:54:43-07:00 | Merge pull request #9 from larsbergstrom/Android
+c1e7a18 | author 2014-05-03T09:00:53-05:00 | commit 2014-05-03T09:00:53-05:00 | Add Android version of get_num_cpus
+2b002f3 | author 2014-04-25T22:48:59-07:00 | commit 2014-04-25T22:48:59-07:00 | v0.2.3
+a4fb4b5 | author 2014-04-25T22:47:28-07:00 | commit 2014-04-25T22:47:28-07:00 | v0.2.2
+3524690 | author 2014-04-25T22:20:41-07:00 | commit 2014-04-25T22:20:41-07:00 | Merge pull request #7 from jgallagher/fix-ios
+1f4b899 | author 2014-04-26T00:03:08-04:00 | commit 2014-04-26T00:03:08-04:00 | Fix cfg checks for iOS and other BSDs
+a10cf67 | author 2014-04-18T21:19:19-07:00 | commit 2014-04-18T21:19:19-07:00 | Merge pull request #6 from DiamondLovesYou/master
+d0b8ed2 | author 2014-04-18T21:15:00-05:00 | commit 2014-04-18T21:15:00-05:00 | Impl for NativeClient
+558c03e | author 2014-04-13T09:32:35-07:00 | commit 2014-04-13T09:32:35-07:00 | v0.2.1
+a44c5bd | author 2014-04-13T09:31:59-07:00 | commit 2014-04-13T09:31:59-07:00 | change comma to underscore
+0d40bc7 | author 2014-04-13T09:31:11-07:00 | commit 2014-04-13T09:31:11-07:00 | Merge pull request #4 from lambdaburrito/master
+bd0ba26 | author 2014-04-13T12:07:46+01:00 | commit 2014-04-13T12:07:46+01:00 | fixed get() for macos
+843b288 | author 2014-04-13T10:52:37+01:00 | commit 2014-04-13T10:52:37+01:00 | add upper bound test
+a6a24b8 | author 2014-04-12T21:14:10-07:00 | commit 2014-04-12T21:14:10-07:00 | v0.2.0
+99d1db2 | author 2014-04-12T21:02:42-07:00 | commit 2014-04-12T21:02:42-07:00 | Merge pull request #1 from seanmonstar/pure-rust
+8a17a02 | author 2014-04-10T13:26:43-07:00 | commit 2014-04-12T21:00:01-07:00 | remove need for C code
+2a4d2a4 | author 2014-03-16T11:44:06-07:00 | commit 2014-03-16T11:44:06-07:00 | add description
+888ebff | author 2014-03-16T11:42:22-07:00 | commit 2014-03-16T11:42:22-07:00 | v0.1.0

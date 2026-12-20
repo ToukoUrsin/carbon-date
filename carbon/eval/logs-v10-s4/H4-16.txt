@@ -1,0 +1,24 @@
+791148a | author 2025-02-13T09:46:50+00:00 | commit 2025-02-13T09:46:50+00:00 | PH info edited
+9118cf3 | author 2025-02-10T13:15:43+00:00 | commit 2025-02-10T13:15:43+00:00 | PH info added
+c0d9f1e | author 2025-01-29T22:07:17+00:00 | commit 2025-01-29T22:07:17+00:00 | deploy info added
+6b54578 | author 2025-01-29T18:54:03+00:00 | commit 2025-01-29T18:54:03+00:00 | deploy info added
+0d59ee1 | author 2025-01-29T18:12:45+00:00 | commit 2025-01-29T18:12:45+00:00 | usage examples added
+ed14e6a | author 2025-01-29T17:43:28+00:00 | commit 2025-01-29T17:43:28+00:00 | cleanup
+ad7c80a | author 2025-01-29T17:19:41+00:00 | commit 2025-01-29T17:19:41+00:00 | additional rendering options added
+380b4e5 | author 2025-01-29T16:19:19+00:00 | commit 2025-01-29T16:19:19+00:00 | csrf checks added for production
+8cd3441 | author 2025-01-26T19:49:34+00:00 | commit 2025-01-26T19:49:34+00:00 | migrations moved to Dockerfile
+ed51298 | author 2025-01-26T16:22:35+00:00 | commit 2025-01-26T16:22:35+00:00 | append slash fix for production
+3672e69 | author 2025-01-26T16:17:31+00:00 | commit 2025-01-26T16:17:31+00:00 | csrf_exempt production fix
+d07bda2 | author 2025-01-26T14:01:18+00:00 | commit 2025-01-26T14:01:18+00:00 | live demo link added
+ab82eae | author 2025-01-26T13:55:55+00:00 | commit 2025-01-26T13:55:55+00:00 | collect static in Dockerfile
+c19a4be | author 2025-01-26T13:28:29+00:00 | commit 2025-01-26T13:28:29+00:00 | web container restart step added
+1a2f25a | author 2025-01-26T13:20:14+00:00 | commit 2025-01-26T13:20:14+00:00 | do not remove .git
+c99211d | author 2025-01-26T13:03:17+00:00 | commit 2025-01-26T13:03:17+00:00 | static files management
+ab05acd | author 2025-01-25T16:50:44+00:00 | commit 2025-01-25T16:50:44+00:00 | automatic migrations added
+3ef073c | author 2025-01-25T15:24:08+00:00 | commit 2025-01-25T15:24:08+00:00 | demo added
+afea6f5 | author 2025-01-25T15:23:55+00:00 | commit 2025-01-25T15:23:55+00:00 | media tracking enabled
+d3b3b83 | author 2025-01-25T15:09:56+00:00 | commit 2025-01-25T15:09:56+00:00 | README updated
+459723c | author 2025-01-25T14:46:16+00:00 | commit 2025-01-25T14:46:16+00:00 | favicon added
+526488d | author 2025-01-25T12:31:08+00:00 | commit 2025-01-25T12:31:08+00:00 | debug mode off
+1698612 | author 2025-01-25T12:25:21+00:00 | commit 2025-01-25T12:25:21+00:00 | prototype ready
+e3fc97d | author 2025-01-25T12:22:48+00:00 | commit 2025-01-25T12:22:48+00:00 | init

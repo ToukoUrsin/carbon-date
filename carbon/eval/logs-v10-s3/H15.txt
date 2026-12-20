@@ -1,0 +1,187 @@
+18c32d8 | author 2025-08-31T19:29:08+01:00 | commit 2025-08-31T19:29:08+01:00 | feat: expose Function type in the public API
+3f9ec7a | author 2025-06-08T16:13:36+01:00 | commit 2025-06-28T08:15:53+01:00 | refactor: simplify stack manipulation in return and endFunction instructions
+9850198 | author 2025-06-21T10:21:49+01:00 | commit 2025-06-21T10:21:49+01:00 | chore(master): release 0.7.1 (#12)
+0c0a2a4 | author 2025-06-08T11:55:25+01:00 | commit 2025-06-08T12:13:51+01:00 | fix: resolve function names to index on program build
+b9f9345 | author 2025-06-08T11:45:28+01:00 | commit 2025-06-08T11:45:28+01:00 | chore(master): release 0.7.0 (#10)
+447e286 | author 2025-06-08T11:43:22+01:00 | commit 2025-06-08T11:43:22+01:00 | feat: Refactored instruction execution for increased performance (#11)
+6b4ebdd | author 2025-06-01T22:14:55+01:00 | commit 2025-06-01T22:14:55+01:00 | ci: add pull_request trigger for master branch in GitHub Actions
+4762fc4 | author 2025-06-01T00:38:39+01:00 | commit 2025-06-01T00:38:39+01:00 | feat: add end_function instruction and corresponding test case
+1d1406c | author 2025-05-29T09:58:37+01:00 | commit 2025-05-29T09:58:37+01:00 | chore(master): release 0.6.1 (#9)
+6d6adfd | author 2025-05-29T16:56:18+08:00 | commit 2025-05-29T09:56:18+01:00 | fix: fix resolving function name to index (#8)
+8c5c590 | author 2025-04-19T20:37:40+01:00 | commit 2025-04-19T20:37:40+01:00 | chore(master): release 0.6.0 (#7)
+3f52e24 | author 2025-04-19T11:39:49+01:00 | commit 2025-04-19T11:39:49+01:00 | docs: update README badges for improved visibility and clarity
+589acdb | author 2025-04-19T11:30:18+01:00 | commit 2025-04-19T11:30:18+01:00 | docs: update README badges for improved visibility and clarity
+79d6cd0 | author 2025-04-19T11:11:51+01:00 | commit 2025-04-19T11:11:51+01:00 | chore: add example
+e83d438 | author 2025-04-19T11:11:26+01:00 | commit 2025-04-19T11:11:26+01:00 | feat: refactored to improve performance
+0688371 | author 2025-04-15T22:31:50+01:00 | commit 2025-04-15T22:31:50+01:00 | feat: add push_index method and update array operations to use Index variant
+1b66a7d | author 2025-04-15T22:24:17+01:00 | commit 2025-04-15T22:24:17+01:00 | refactor: simplify boolean operations in Or and And instructions
+80a2c46 | author 2025-04-15T22:23:27+01:00 | commit 2025-04-15T22:23:27+01:00 | refactor: improve error handling for JumpIfFalse instruction by enforcing boolean type
+b8e3abb | author 2025-04-15T20:49:48+01:00 | commit 2025-04-15T20:50:13+01:00 | chore: add benchmarking for loop function using Criterion
+8808601 | author 2025-04-15T20:49:31+01:00 | commit 2025-04-15T20:49:31+01:00 | refactor: update test_jumps to use a configurable target value for assertions
+dc92310 | author 2025-04-15T20:29:03+01:00 | commit 2025-04-15T20:29:03+01:00 | refactor: optimize local variable handling by removing unnecessary resizing and cloning
+f72d9d5 | author 2025-04-14T22:02:22+01:00 | commit 2025-04-14T22:02:22+01:00 | refactor: adjust argument capacity in get_function_call_args to match arity
+c47c0ea | author 2025-04-14T13:19:08+01:00 | commit 2025-04-14T13:19:08+01:00 | refactor: use Rc<Function> for function storage in Program and Vm
+a6b72a8 | author 2025-04-14T10:56:11+01:00 | commit 2025-04-14T10:56:36+01:00 | docs: add section on AI tool usage in README.md
+ffa4072 | author 2025-04-14T09:17:26+01:00 | commit 2025-04-14T10:56:36+01:00 | refactor: simplify function argument handling by moving get_function_call_args to a standalone function
+310999f | author 2025-04-14T09:17:02+01:00 | commit 2025-04-14T10:56:36+01:00 | chore: add benchmarks for Fibonacci and function call implementations
+ca60376 | author 2025-04-13T21:53:53+01:00 | commit 2025-04-13T21:53:53+01:00 | chore(master): release 0.5.0 (#6)
+b48ece0 | author 2025-04-13T21:40:11+01:00 | commit 2025-04-13T21:40:11+01:00 | refactor: update program loading in README.md to use built program instance
+51a9b1c | author 2025-04-13T21:39:45+01:00 | commit 2025-04-13T21:39:45+01:00 | refactor: simplify program loading in README.md by passing the program directly
+963f693 | author 2025-04-13T21:38:47+01:00 | commit 2025-04-13T21:38:47+01:00 | docs: update Fibonacci function implementation with ProgramBuilder and streamline function calls
+30f583d | author 2025-04-13T21:32:47+01:00 | commit 2025-04-13T21:32:47+01:00 | refactor: streamline native function registration and argument handling in runtime.rs
+2ca2561 | author 2025-04-13T21:17:45+01:00 | commit 2025-04-13T21:17:45+01:00 | refactor: remove FunctionPointer variant and simplify function call handling in builder.rs
+ef5fdcb | author 2025-04-13T19:38:19+01:00 | commit 2025-04-13T19:38:19+01:00 | refactor: enhance function call handling with CallTarget enum in builder.rs and runtime.rs
+2766a88 | author 2025-04-13T14:59:06+01:00 | commit 2025-04-13T14:59:06+01:00 | refactor: improve array handling in SetArrayItem instruction in runtime.rs
+b35b256 | author 2025-04-13T14:30:42+01:00 | commit 2025-04-13T14:30:42+01:00 | refactor: enhance function management with FunctionBuilder and improve add_function logic in builder.rs
+0d0ef86 | author 2025-04-13T09:22:46+01:00 | commit 2025-04-13T09:22:46+01:00 | refactor: introduce runtime_error macro for simplified error handling in runtime.rs
+bbda096 | author 2025-04-12T22:20:52+01:00 | commit 2025-04-12T22:20:52+01:00 | refactor: move StackFrame to runtime module
+b3fc254 | author 2025-04-11T19:20:05+01:00 | commit 2025-04-11T19:20:05+01:00 | refactor: rename globals to symbols for clarity in runtime.rs
+aaf0551 | author 2025-04-09T21:44:18+01:00 | commit 2025-04-09T21:44:18+01:00 | refactor: change module visibility from public to private in lib.rs
+6cd0113 | author 2025-04-09T21:43:49+01:00 | commit 2025-04-09T21:43:49+01:00 | refactor: simplify build method signature in builder.rs
+ff568f0 | author 2025-04-09T21:38:15+01:00 | commit 2025-04-09T21:38:15+01:00 | docs: update README examples to use ProgramBuilder and function references
+9471f37 | author 2025-04-09T21:22:45+01:00 | commit 2025-04-09T21:29:29+01:00 | feat: introduce ProgramBuilder for improved program construction
+ec76ad2 | author 2025-04-09T15:28:17+01:00 | commit 2025-04-09T15:28:17+01:00 | feat: introduct prelude
+dcb4878 | author 2025-04-07T22:53:13+01:00 | commit 2025-04-07T22:53:13+01:00 | refactor: reorganize binary and unary operation instructions in runtime.rs
+0f6c549 | author 2025-04-07T22:02:22+01:00 | commit 2025-04-07T22:02:22+01:00 | docs: update README example to use a fixed input value for Fibonacci function
+e2f502d | author 2025-04-07T21:15:50+01:00 | commit 2025-04-07T21:15:50+01:00 | docs: correct argument count for Fibonacci function in README example
+4fa9056 | author 2025-04-07T21:12:59+01:00 | commit 2025-04-07T21:12:59+01:00 | docs: implement Fibonacci function in BlockEncoder with local variable handling
+4b69a47 | author 2025-04-07T21:08:32+01:00 | commit 2025-04-07T21:08:32+01:00 | refactor: simplify release configuration by removing unused config file path
+015e59a | author 2025-04-07T21:00:55+01:00 | commit 2025-04-07T21:00:55+01:00 | refactor: update release configuration file path
+f44902c | author 2025-04-07T20:56:38+01:00 | commit 2025-04-07T20:56:38+01:00 | feat: introduce BlockEncoder for building instruction blocks
+d451e37 | author 2025-04-07T20:52:47+01:00 | commit 2025-04-07T20:52:47+01:00 | refactor: remove Assert instruction from Instruction enum and its handling in runtime
+289b462 | author 2025-04-07T20:52:15+01:00 | commit 2025-04-07T20:52:15+01:00 | refactor: enhance Instruction, SymbolEntry, Function, and Program structs with PartialEq derives
+18a867d | author 2025-04-07T20:51:29+01:00 | commit 2025-04-07T20:51:29+01:00 | refactor: enhance VmExecutionResult and VmError structs with Clone and PartialEq derives
+3ed791b | author 2025-04-07T20:49:18+01:00 | commit 2025-04-07T20:49:18+01:00 | refactor: simplify StackFrame struct by deriving Default and removing custom implementation
+da703c2 | author 2025-04-06T20:05:50+01:00 | commit 2025-04-06T20:05:50+01:00 | ci: remove benchmarks
+9aa6802 | author 2025-04-06T20:00:48+01:00 | commit 2025-04-06T20:00:48+01:00 | refactor: simplify operand handling in arithmetic and comparison instructions
+02ee4e6 | author 2025-04-06T19:13:23+01:00 | commit 2025-04-06T19:13:23+01:00 | refactor: clean up Cargo.lock and Cargo.toml by removing unused dependencies and benchmarks
+15c3c65 | author 2025-04-05T22:27:09+01:00 | commit 2025-04-05T22:27:09+01:00 | feat: add add_symbol method to insert entries into the symbol table
+8591f0f | author 2025-04-05T22:25:09+01:00 | commit 2025-04-05T22:25:09+01:00 | refactor: rename GlobalReference to SymbolReference in variant and update usages
+d3f0962 | author 2025-04-05T22:14:28+01:00 | commit 2025-04-05T22:14:28+01:00 | refactor: derive Default for Vm struct and remove manual implementation
+f378a44 | author 2025-04-05T11:30:52+01:00 | commit 2025-04-05T11:30:52+01:00 | refactor: rename GlobalEntry to SymbolEntry and update references in Program and Vm
+f122ec8 | author 2025-04-05T10:35:08+01:00 | commit 2025-04-05T10:35:08+01:00 | refactor: simplify Program struct by deriving Default and removing manual implementation
+4d991d6 | author 2025-04-05T08:02:21+01:00 | commit 2025-04-05T08:02:21+01:00 | fix: correct syntax for config-file in release.yml
+7fafaaf | author 2025-04-05T07:59:36+01:00 | commit 2025-04-05T07:59:36+01:00 | ci: add release configuration for changelog sections in release-please
+ac559f2 | author 2025-04-04T23:59:42+01:00 | commit 2025-04-04T23:59:42+01:00 | fix: update function arity in test cases for variable operations
+9e411ab | author 2025-04-04T23:58:06+01:00 | commit 2025-04-04T23:58:06+01:00 | refactor: replace Identifier variant with GlobalReference in function calls
+cf98251 | author 2025-04-04T23:50:40+01:00 | commit 2025-04-04T23:50:40+01:00 | feat: add support for addition of Array and Dictionary variants
+c47171e | author 2025-04-04T23:50:17+01:00 | commit 2025-04-04T23:50:17+01:00 | feat: implement equality checks for Array and Dictionary variants
+267a05a | author 2025-04-04T23:45:56+01:00 | commit 2025-04-04T23:45:56+01:00 | refactor: optimize return handling in function execution
+3b94f94 | author 2025-04-04T23:20:46+01:00 | commit 2025-04-04T23:20:46+01:00 | refactor: simplify boolean operations in runtime.rs
+578ee41 | author 2025-04-04T23:12:06+01:00 | commit 2025-04-04T23:12:06+01:00 | fix: change run_time type to Duration in VmExecutionResult
+f5994cb | author 2025-04-04T19:42:36+01:00 | commit 2025-04-04T19:42:36+01:00 | test: add benchmarking for variable instructions in bytecode
+a338770 | author 2025-04-04T19:33:28+01:00 | commit 2025-04-04T19:33:28+01:00 | refactor: update keywords in Cargo.toml for better discoverability
+2c47ce1 | author 2025-04-04T19:31:39+01:00 | commit 2025-04-04T19:31:39+01:00 | docs: update example in README
+391872d | author 2025-04-04T19:30:21+01:00 | commit 2025-04-04T19:30:21+01:00 | docs: update instruction to use GlobalReference for function calls
+57c3a65 | author 2025-04-04T19:28:32+01:00 | commit 2025-04-04T19:28:32+01:00 | feat: Add GlobalReference and FunctionPointer for function calls
+9a23fa0 | author 2025-04-04T19:19:30+01:00 | commit 2025-04-04T19:19:30+01:00 | refactor: rename benchmark function for clarity
+6c46ba2 | author 2025-04-04T18:56:21+01:00 | commit 2025-04-04T18:56:21+01:00 | refactor: simplify function registration in test
+45b673a | author 2025-04-04T18:52:47+01:00 | commit 2025-04-04T18:52:47+01:00 | refactor: replace add_main_function with add_function for consistency
+bfe9640 | author 2025-04-02T23:36:28+01:00 | commit 2025-04-04T17:09:41+01:00 | refactor: reorganize GlobalEntry enum definition in program.rs
+f420b82 | author 2025-04-03T23:31:09+01:00 | commit 2025-04-03T23:31:09+01:00 | chore(master): release 0.4.1 (#5)
+646cb5b | author 2025-04-02T23:34:50+01:00 | commit 2025-04-02T23:34:50+01:00 | refactor: update package description for clarity
+8a31e8e | author 2025-04-02T22:59:26+01:00 | commit 2025-04-02T22:59:37+01:00 | fix: handle invalid instruction pointer in runtime loop
+004943a | author 2025-04-02T22:55:07+01:00 | commit 2025-04-02T22:59:37+01:00 | refactor: enhance trace logging for function execution and return
+1642423 | author 2025-04-02T21:54:44+01:00 | commit 2025-04-02T22:59:37+01:00 | fix: handle optional returned result from function
+5f8823a | author 2025-04-02T20:01:43+01:00 | commit 2025-04-02T20:01:43+01:00 | chore(master): release 0.4.0 (#4)
+464806a | author 2025-04-02T19:42:22+01:00 | commit 2025-04-02T19:42:22+01:00 | refactor: remove unused with_main function from Program implementation
+ddac3a6 | author 2025-04-02T19:41:38+01:00 | commit 2025-04-02T19:41:38+01:00 | refactor: rename address field to index in UserDefinedFunction
+70a76e0 | author 2025-04-02T19:39:03+01:00 | commit 2025-04-02T19:39:03+01:00 | refactor: add trace logging for function execution completion
+e9e4464 | author 2025-04-02T19:32:36+01:00 | commit 2025-04-02T19:32:36+01:00 | refactor: add tracing for function execution and return instructions
+2c5a72a | author 2025-04-02T18:31:50+01:00 | commit 2025-04-02T18:31:50+01:00 | refactor: modify return instruction to include execution result and runtime duration
+278d63a | author 2025-04-02T18:24:17+01:00 | commit 2025-04-02T18:24:17+01:00 | refactor: remove redundant halt instructions in function calls and replace with return
+ebf0b1e | author 2025-04-02T18:20:51+01:00 | commit 2025-04-02T18:20:51+01:00 | refactor: replace loop with while let for instruction execution in runtime
+7c68183 | author 2025-04-02T18:04:27+01:00 | commit 2025-04-02T18:04:27+01:00 | feat: enhance program structure with function-based approach for main and user-defined functions
+b7e605f | author 2025-03-29T22:35:38+00:00 | commit 2025-03-29T22:35:38+00:00 | refactor: streamline StackFrame initialization with new constructor
+d21ba47 | author 2025-03-29T22:29:14+00:00 | commit 2025-03-29T22:29:14+00:00 | refactor: replace pop_operands with manual operand retrieval in FunctionCall
+fd5c61c | author 2025-03-29T10:09:31+00:00 | commit 2025-03-29T10:09:31+00:00 | fix: remove redundant semicolon in function call instruction
+f631b5b | author 2025-03-28T13:48:07+00:00 | commit 2025-03-28T13:48:07+00:00 | chore: rename CI workflow to Release
+42cd7d0 | author 2025-03-28T13:47:05+00:00 | commit 2025-03-28T13:47:05+00:00 | chore: update CI trigger to push and modify badge links in README
+36aadf3 | author 2025-03-28T13:41:43+00:00 | commit 2025-03-28T13:41:43+00:00 | chore: rename CI workflow to Benchmark
+c7330a7 | author 2025-03-28T13:41:15+00:00 | commit 2025-03-28T13:41:15+00:00 | chore: add CI configuration for testing and benchmarking
+8891b5c | author 2025-03-28T13:37:05+00:00 | commit 2025-03-28T13:37:05+00:00 | chore: add CI job for benchmarking using cargo bench
+9776e56 | author 2025-03-28T13:33:54+00:00 | commit 2025-03-28T13:33:54+00:00 | feat: add benchmarking for while loop using Criterion
+013b944 | author 2025-03-28T13:29:10+00:00 | commit 2025-03-28T13:29:10+00:00 | refactor: replace StackFrame initialization with default method and optimize stack capacity
+775e959 | author 2025-03-28T13:28:09+00:00 | commit 2025-03-28T13:28:09+00:00 | feat: add Fibonacci benchmark using Criterion
+3c57f0b | author 2025-03-28T11:56:42+00:00 | commit 2025-03-28T11:56:42+00:00 | refactor: remove id parameter from StackFrame initialization in tests
+887ad13 | author 2025-03-27T23:55:32+00:00 | commit 2025-03-27T23:55:32+00:00 | refactor: streamline function call argument handling by introducing pop_operands method
+16a8244 | author 2025-03-27T23:20:19+00:00 | commit 2025-03-27T23:20:19+00:00 | refactor: simplify StackFrame initialization by removing id parameter
+51641c3 | author 2025-03-27T23:07:52+00:00 | commit 2025-03-27T23:07:52+00:00 | fix: update jump instruction handling to use base address for correct program counter calculation
+79b43db | author 2025-03-26T18:50:32+00:00 | commit 2025-03-26T18:50:32+00:00 | test: refactor foreach loop instructions for array and dictionary handling
+4b9020d | author 2025-03-26T18:49:58+00:00 | commit 2025-03-26T18:49:58+00:00 | chore: add simplelog as a dev-dependency and update Cargo.lock
+f28658f | author 2025-03-26T18:49:24+00:00 | commit 2025-03-26T18:49:24+00:00 | fix: improve error message for missing dictionary key
+ceb8981 | author 2025-03-26T17:58:01+00:00 | commit 2025-03-26T17:58:01+00:00 | feat: add GetDictionaryKeys instruction and corresponding tests
+ccb722b | author 2025-03-26T17:57:45+00:00 | commit 2025-03-26T17:57:45+00:00 | test: add test for GetArrayLength instruction in array handling
+bb93536 | author 2025-03-26T17:46:21+00:00 | commit 2025-03-26T17:46:21+00:00 | feat: add GetArrayLength instruction and corresponding tests for array handling
+9e98d0e | author 2025-03-26T17:45:21+00:00 | commit 2025-03-26T17:45:21+00:00 | feat: enhance tracing in runtime loop for better debugging
+c70c56d | author 2025-03-26T15:30:27+00:00 | commit 2025-03-26T15:30:27+00:00 | feat: add tracing for program execution details in runtime
+4556625 | author 2025-03-26T15:29:59+00:00 | commit 2025-03-26T15:29:59+00:00 | fix: update string addition handling in Variant to support different types
+24d2259 | author 2025-03-26T13:17:47+00:00 | commit 2025-03-26T13:17:47+00:00 | chore: update CI configuration to prevent canceling in-progress jobs
+37c9767 | author 2025-03-26T12:29:33+00:00 | commit 2025-03-26T12:29:33+00:00 | feat: add Print instruction for output handling
+4b5c116 | author 2025-03-26T11:29:34+00:00 | commit 2025-03-26T11:29:34+00:00 | docs: update README with global variable examples for function calls
+3fa61e1 | author 2025-03-26T11:15:04+00:00 | commit 2025-03-26T11:15:04+00:00 | feat: add global table for functions
+09b845b | author 2025-03-25T23:18:52+00:00 | commit 2025-03-25T23:18:52+00:00 | chore: remove unused logging imports from vm.rs
+2d2e939 | author 2025-03-25T23:17:33+00:00 | commit 2025-03-25T23:17:43+00:00 | fix: handle unexpected cases in function pointer execution
+abba802 | author 2025-03-25T22:52:18+00:00 | commit 2025-03-25T22:52:18+00:00 | chore(master): release 0.3.0 (#3)
+2277c49 | author 2025-03-25T22:48:39+00:00 | commit 2025-03-25T22:48:39+00:00 | feat: streamline function call handling
+3a927ec | author 2025-03-25T22:10:43+00:00 | commit 2025-03-25T22:10:43+00:00 | fix: correct capacity allocation for function call arguments
+1d75b76 | author 2025-03-25T21:59:04+00:00 | commit 2025-03-25T21:59:04+00:00 | chore: remove publish-dry-run step from CI configuration
+116cfe5 | author 2025-03-25T21:55:39+00:00 | commit 2025-03-25T21:58:51+00:00 | chore: update log dependency to version 0.4.27
+7e1b340 | author 2025-03-25T21:54:25+00:00 | commit 2025-03-25T21:54:25+00:00 | feat: update function calls to use Variant::Identifier for consistency
+7f814ab | author 2025-03-25T21:52:12+00:00 | commit 2025-03-25T21:52:12+00:00 | feat: unify push instructions to use Variant enum for improved type handling
+1931cc8 | author 2025-03-25T21:20:50+00:00 | commit 2025-03-25T21:20:50+00:00 | refactor: enhance Variant enum with detailed comments for clarity
+dacda03 | author 2025-03-25T17:08:37+00:00 | commit 2025-03-25T17:08:48+00:00 | refactor: remove unnecessary trace logging for cleaner execution flow
+d53f7c7 | author 2025-03-23T23:36:33+00:00 | commit 2025-03-23T23:36:33+00:00 | chore(master): release 0.2.0 (#2)
+eebba67 | author 2025-03-23T23:21:41+00:00 | commit 2025-03-23T23:21:41+00:00 | refactor: change function arity type from u8 to usize for better compatibility
+fb7162f | author 2025-03-23T23:12:19+00:00 | commit 2025-03-23T23:12:19+00:00 | docs: add license section to README to specify distribution terms
+4c70643 | author 2025-03-23T23:11:20+00:00 | commit 2025-03-23T23:11:20+00:00 | docs: add status section to README to clarify development stage
+7936446 | author 2025-03-23T23:10:06+00:00 | commit 2025-03-23T23:10:06+00:00 | docs: update README with example of calling a function to add two numbers
+9e9a045 | author 2025-03-23T23:05:01+00:00 | commit 2025-03-23T23:05:01+00:00 | ci: add dependency on cargo-test for release-please job
+b0eedcf | author 2025-03-23T23:02:47+00:00 | commit 2025-03-23T23:02:47+00:00 | feat: initialize default symbols with user-defined main function and update tests to use default program state
+a52a490 | author 2025-03-23T22:37:55+00:00 | commit 2025-03-23T22:37:55+00:00 | fix: improve entry point resolution by checking for user-defined main function
+8fdc3aa | author 2025-03-23T22:23:51+00:00 | commit 2025-03-23T22:23:51+00:00 | test: add fibonacci test
+9d3cf7f | author 2025-03-23T21:59:23+00:00 | commit 2025-03-23T21:59:23+00:00 | feat: add push_local method to stack and improve function call argument handling
+c593731 | author 2025-03-23T20:18:47+00:00 | commit 2025-03-23T20:18:47+00:00 | refactor: remove unused import of vm module in functions.rs
+ad77bfb | author 2025-03-23T20:18:20+00:00 | commit 2025-03-23T20:18:20+00:00 | feat: update FunctionCall instruction to use u8 for argument count and add PushIdentifier instruction
+490c5a2 | author 2025-03-23T20:18:02+00:00 | commit 2025-03-23T20:18:02+00:00 | fix: change run_time type from f64 to u128 for improved precision
+a8a9f37 | author 2025-03-21T13:07:52+00:00 | commit 2025-03-21T13:07:52+00:00 | test: rename test function for clarity and specificity
+c67a6c4 | author 2025-03-21T12:36:10+00:00 | commit 2025-03-21T12:36:10+00:00 | feat: add VmOptions to VM struct for configurable options
+bd849fd | author 2025-03-21T12:35:48+00:00 | commit 2025-03-21T12:35:48+00:00 | feat: implement Display trait for Variant type
+6d85262 | author 2025-03-21T11:47:22+00:00 | commit 2025-03-21T11:47:22+00:00 | docs: update example section in README for clarity
+ac5c422 | author 2025-03-13T14:30:54+00:00 | commit 2025-03-13T14:30:54+00:00 | fix: update Panic instruction to remove String parameter and handle message extraction
+ffeba6b | author 2025-03-13T00:53:02+00:00 | commit 2025-03-13T00:53:02+00:00 | fix: rename Equals instruction to Equal for consistency
+0bf855d | author 2025-03-10T23:42:36+00:00 | commit 2025-03-10T23:51:53+00:00 | feat: introduce VmOptions
+7147a9d | author 2025-03-10T23:50:45+00:00 | commit 2025-03-10T23:51:20+00:00 | tests: update dictionary keys to use variables for consistency
+a15c7a6 | author 2025-03-10T22:50:15+00:00 | commit 2025-03-10T22:50:15+00:00 | refactor: reorganize instruction set for improved clarity and consistency
+2b62e5f | author 2025-03-10T22:47:24+00:00 | commit 2025-03-10T22:47:24+00:00 | fix: rename Greater instruction to GreaterThan for consistency
+6569be9 | author 2025-03-10T22:18:26+00:00 | commit 2025-03-10T22:18:26+00:00 | chore: simplify badge layout in README.md
+9a6dabb | author 2025-03-10T22:16:49+00:00 | commit 2025-03-10T22:16:49+00:00 | chore: update README.md to improve badge alignment
+882cb9f | author 2025-03-10T22:15:07+00:00 | commit 2025-03-10T22:15:07+00:00 | chore: update README.md with badges for CI, documentation, Crates.io, and license
+36055b6 | author 2025-03-10T22:07:06+00:00 | commit 2025-03-10T22:07:06+00:00 | chore: remove code coverage job and add release-please action for automated releases
+6f550b3 | author 2025-03-10T22:04:50+00:00 | commit 2025-03-10T22:04:50+00:00 | chore: add Codecov integration for test coverage reporting
+26c5942 | author 2025-03-10T22:04:40+00:00 | commit 2025-03-10T22:04:40+00:00 | chore: add release workflow for automated versioning and publishing
+f0eb377 | author 2025-03-10T21:57:55+00:00 | commit 2025-03-10T21:57:55+00:00 | chore: add code coverage job to CI workflow using cargo-tarpaulin
+45be1c2 | author 2025-03-10T21:47:01+00:00 | commit 2025-03-10T21:47:01+00:00 | chore: add categories field to Cargo.toml for better package classification
+e871430 | author 2025-03-10T21:42:21+00:00 | commit 2025-03-10T21:42:35+00:00 | chore: rename release.yml to ci.yml and add publish dry run step
+846faf6 | author 2025-03-10T21:36:06+00:00 | commit 2025-03-10T21:36:06+00:00 | chore: Create LICENSE
+50ec36b | author 2025-03-10T21:23:50+00:00 | commit 2025-03-10T21:23:50+00:00 | chore: update publish workflow to trigger on workflow_dispatch and versioned tags
+20fce5a | author 2025-03-10T21:18:17+00:00 | commit 2025-03-10T21:18:39+00:00 | chore: update permissions in publish workflow for package management
+22c9fe0 | author 2025-03-10T21:15:28+00:00 | commit 2025-03-10T21:15:28+00:00 | Merge pull request #1 from burdockcascade/release-please--branches--master--components--bytevm
+5568f7b | author 2025-03-10T21:13:52+00:00 | commit 2025-03-10T21:13:52+00:00 | chore: update publish step to remove dry run from cargo publish
+4c7196b | author 2025-03-10T21:05:46+00:00 | commit 2025-03-10T21:05:46+00:00 | chore: remove unused imports and variables from multiple tests
+73a5278 | author 2025-03-10T21:02:32+00:00 | commit 2025-03-10T21:02:32+00:00 | chore: add publish workflow with testing and dry run steps
+e027d46 | author 2025-03-10T21:02:21+00:00 | commit 2025-03-10T21:02:21+00:00 | chore: rename CI configuration to release and simplify workflow dependencies
+13c0e84 | author 2025-03-10T20:57:36+00:00 | commit 2025-03-10T20:57:36+00:00 | chore: update release-please dependencies to use array syntax in CI configuration
+04fbd49 | author 2025-03-10T20:56:37+00:00 | commit 2025-03-10T20:56:37+00:00 | chore: update CI configuration to ensure release-please runs after tests and publish dry run
+a642131 | author 2025-03-10T20:54:27+00:00 | commit 2025-03-10T20:54:27+00:00 | chore: add cargo login step to CI configuration
+660759f | author 2025-03-10T20:26:11+00:00 | commit 2025-03-10T20:26:11+00:00 | chore: add dry run step for cargo publish in CI configuration
+bce2c4c | author 2025-03-10T20:24:03+00:00 | commit 2025-03-10T20:24:03+00:00 | chore: update package metadata in Cargo.toml
+ce856c2 | author 2025-03-10T20:17:33+00:00 | commit 2025-03-10T20:17:33+00:00 | chore: rename CI workflow to Test
+4897a06 | author 2025-03-10T20:16:48+00:00 | commit 2025-03-10T20:16:48+00:00 | chore: add CI configuration for testing on pull requests
+b50ca93 | author 2025-03-10T19:54:16+00:00 | commit 2025-03-10T19:54:16+00:00 | docs: add CI badge to README
+2681f76 | author 2025-03-10T19:50:11+00:00 | commit 2025-03-10T19:50:11+00:00 | chore(master): release 0.1.0
+a20e436 | author 2025-03-10T19:47:43+00:00 | commit 2025-03-10T19:47:43+00:00 | chore: remove permissions settings from CI configuration
+c7fa91d | author 2025-03-10T19:42:48+00:00 | commit 2025-03-10T19:42:48+00:00 | chore: remove specific paths from CI push configuration
+e409d41 | author 2025-03-10T19:42:10+00:00 | commit 2025-03-10T19:42:10+00:00 | chore: update CI configuration to set permissions for contents and pull requests
+bd260ca | author 2025-03-10T19:39:36+00:00 | commit 2025-03-10T19:39:36+00:00 | feat: add initial implementation of a simple bytecode virtual machine with CI configuration
+b156c98 | author 2025-03-10T19:12:10+00:00 | commit 2025-03-10T19:12:10+00:00 | chore: init

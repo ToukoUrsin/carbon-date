@@ -1,0 +1,300 @@
+d31ea48 | author 2026-12-05T23:28:41-08:00 | commit 2026-12-05T23:28:41-08:00 | Merge pull request #473 from ThomasJenkinson/floyd-ensure-newline-test
+f1ee30d | author 2026-11-09T15:51:47+00:00 | commit 2026-12-05T14:55:18+00:00 | Test ensure fallback when Debug output contains newline
+c89c9b8 | author 2026-11-22T22:20:16-08:00 | commit 2026-11-22T22:20:16-08:00 | Release 1.0.105
+4850430 | author 2026-11-22T22:19:44-08:00 | commit 2026-11-22T22:19:44-08:00 | Merge pull request #467 from patrick-immometrica/ensure-err-path
+3503a2c | author 2026-11-22T22:16:59-08:00 | commit 2026-11-22T22:18:55-08:00 | Touch up PR 468
+90d3b9c | author 2026-11-22T22:18:51-08:00 | commit 2026-11-22T22:18:55-08:00 | Format PR 468 with rustfmt
+1c8e613 | author 2026-11-22T22:14:39-08:00 | commit 2026-11-22T22:14:39-08:00 | Merge pull request #468 from patrick-immometrica/boxed-reallocate
+dd0c0a6 | author 2026-11-15T21:06:48-08:00 | commit 2026-11-15T21:06:48-08:00 | Pull in trybuild parallel frontend fix
+b55388b | author 2026-11-15T19:40:58+01:00 | commit 2026-11-15T19:40:58+01:00 | Make reallocated boxed errors downcastable
+7a8cc52 | author 2026-11-15T19:39:51+01:00 | commit 2026-11-15T19:39:51+01:00 | Refer to Err by absolute path in ensure!
+87c8571 | author 2026-11-03T00:23:00-08:00 | commit 2026-11-03T00:23:00-08:00 | Update ui test suite to nightly-2026-11-03
+bb1b0f9 | author 2026-10-24T19:04:12-07:00 | commit 2026-10-24T19:04:12-07:00 | Update ui test suite to nightly-2026-10-25
+2cbb4e1 | author 2026-09-28T21:29:07-07:00 | commit 2026-09-28T21:29:07-07:00 | Update ui test suite to nightly-2026-09-29
+c63b279 | author 2026-08-21T19:43:38-07:00 | commit 2026-08-21T19:43:38-07:00 | Update ui test suite to nightly-2026-08-22
+bf3ed91 | author 2026-08-07T23:36:32-07:00 | commit 2026-08-07T23:36:37-07:00 | Resolve nonnull_unchecked_on_box_ptr clippy lint
+30e1a6f | author 2026-08-02T22:10:32-07:00 | commit 2026-08-02T22:10:32-07:00 | Update ui test suite to nightly-2026-08-03
+cfcc279 | author 2026-08-02T22:09:32-07:00 | commit 2026-08-02T22:10:11-07:00 | Raise minimum tested compiler to rust 1.88
+1dbe186 | author 2026-07-18T13:59:28-07:00 | commit 2026-07-18T13:59:28-07:00 | Release 1.0.104
+f6479f8 | author 2026-07-18T13:57:32-07:00 | commit 2026-07-18T13:57:32-07:00 | Update to syn 3
+5bdb0e2 | author 2026-06-25T13:43:15-07:00 | commit 2026-06-25T13:43:15-07:00 | Release 1.0.103
+e621bd3 | author 2026-06-25T13:42:49-07:00 | commit 2026-06-25T13:42:49-07:00 | Merge pull request #452 from dtolnay/downcast
+6e8c000 | author 2026-06-25T13:15:53-07:00 | commit 2026-06-25T13:40:59-07:00 | Eliminate pointer->reference->pointer during downcast
+67c4abd | author 2026-06-25T13:40:25-07:00 | commit 2026-06-25T13:40:33-07:00 | Add regression test for issue 451
+917a169 | author 2026-06-23T20:02:23-07:00 | commit 2026-06-23T20:02:23-07:00 | Update actions/upload-artifact@v6 -> v7
+d9dc3fa | author 2026-06-20T15:19:32-07:00 | commit 2026-06-20T15:19:32-07:00 | Update actions/checkout@v6 -> v7
+841522b | author 2026-03-23T19:44:29-07:00 | commit 2026-03-23T19:44:29-07:00 | Raise minimum tested compiler to rust 1.85
+5c657b3 | author 2026-02-19T18:37:07-08:00 | commit 2026-02-19T18:37:07-08:00 | Release 1.0.102
+e737fb6 | author 2026-02-19T10:33:09-08:00 | commit 2026-02-19T10:33:09-08:00 | Merge pull request #442 from dtolnay/backtrace
+7fe62b5 | author 2026-02-19T10:28:22-08:00 | commit 2026-02-19T10:28:32-08:00 | Further simply backtrace conditional compilation
+c8cb5ca | author 2026-02-19T10:16:12-08:00 | commit 2026-02-19T10:16:12-08:00 | Merge pull request #441 from dtolnay/backtrace
+de27df7 | author 2026-02-19T10:09:23-08:00 | commit 2026-02-19T10:09:39-08:00 | Delete CI use of --features=backtrace
+9b67e5d | author 2026-02-19T10:09:29-08:00 | commit 2026-02-19T10:09:29-08:00 | Merge pull request #440 from dtolnay/backtrace
+efdb11a | author 2026-02-19T10:05:17-08:00 | commit 2026-02-19T10:07:32-08:00 | Simplify `std_backtrace` conditional code
+b8a9a70 | author 2026-02-19T10:01:58-08:00 | commit 2026-02-19T10:01:58-08:00 | Merge pull request #439 from dtolnay/backtrace
+a42fc2c | author 2026-02-19T07:59:31-08:00 | commit 2026-02-19T09:59:31-08:00 | Remove `feature = "backtrace"` conditional code
+2a2a3ce | author 2026-02-19T07:54:55-08:00 | commit 2026-02-19T07:57:25-08:00 | Re-word backtrace feature comment
+51a48bc | author 2026-02-19T07:53:38-08:00 | commit 2026-02-19T07:53:38-08:00 | Merge pull request #438 from DanielEScherzer/patch-1
+a597188 | author 2026-02-18T23:54:09-08:00 | commit 2026-02-18T23:54:09-08:00 | Add feature
+d00c682 | author 2026-02-18T23:51:22-08:00 | commit 2026-02-18T23:51:22-08:00 | Remove backtrace dependency, always unused
+d5bb36e | author 2026-02-15T19:05:01-08:00 | commit 2026-02-15T19:05:01-08:00 | Unpin CI miri toolchain
+769cba0 | author 2026-02-11T19:24:11-08:00 | commit 2026-02-11T19:24:11-08:00 | Pin CI miri to nightly-2026-02-11
+80bfe29 | author 2026-02-05T11:20:03-08:00 | commit 2026-02-05T11:20:03-08:00 | Release 1.0.101
+dff8c43 | author 2026-02-05T11:19:33-08:00 | commit 2026-02-05T11:19:33-08:00 | Merge pull request #437 from Ibitier/inline-ok-helper
+85d9ea9 | author 2026-02-05T19:39:04+01:00 | commit 2026-02-05T19:39:04+01:00 | Add #[inline] to anyhow::Ok helper
+54036cc | author 2026-01-20T18:44:03-08:00 | commit 2026-01-20T18:44:03-08:00 | Update ui test suite to nightly-2026-01-21
+cce0579 | author 2025-12-19T21:08:07-08:00 | commit 2025-12-19T21:08:07-08:00 | Update actions/upload-artifact@v5 -> v6
+f2c598c | author 2025-12-18T18:58:07-08:00 | commit 2025-12-18T18:58:07-08:00 | Update actions/upload-artifact@v4 -> v5
+2c0bda4 | author 2025-12-13T23:06:03-08:00 | commit 2025-12-13T23:06:03-08:00 | Update to 2021 edition
+0d82268 | author 2025-12-12T21:01:15-08:00 | commit 2025-12-12T21:01:15-08:00 | Remove rustc version requirement from readme
+67df012 | author 2025-12-12T20:29:49-08:00 | commit 2025-12-12T20:29:49-08:00 | Merge pull request #436 from dtolnay/up
+c898488 | author 2025-12-12T19:54:14-08:00 | commit 2025-12-12T20:28:02-08:00 | Raise required compiler to Rust 1.68
+148c7ac | author 2025-12-12T19:53:38-08:00 | commit 2025-12-12T20:15:29-08:00 | Resolve ptr_cast_constness pedantic clippy lint
+a14e2ca | author 2025-12-12T19:51:09-08:00 | commit 2025-12-12T20:15:29-08:00 | Resolve manual_let_else pedantic clippy lint
+eea2acc | author 2025-12-12T19:50:15-08:00 | commit 2025-12-12T20:15:29-08:00 | Raise required compiler to Rust 1.65
+08d2c4b | author 2025-12-12T19:45:31-08:00 | commit 2025-12-12T20:15:29-08:00 | Ignore uninlined_format_args pedantic clippy lint in test
+cb40ffb | author 2025-12-12T19:44:31-08:00 | commit 2025-12-12T20:15:29-08:00 | Raise required compiler to Rust 1.58
+544797c | author 2025-12-12T20:09:03-08:00 | commit 2025-12-12T20:15:29-08:00 | Remove support for compilers without core UnwindSafe
+0df956b | author 2025-12-12T20:08:47-08:00 | commit 2025-12-12T20:15:28-08:00 | Raise required compiler to Rust 1.56
+84f22a2 | author 2025-12-12T20:07:10-08:00 | commit 2025-12-12T20:15:28-08:00 | Remove support for compilers without unsafe_op_in_unsafe_fn
+69c1ea2 | author 2025-12-12T20:04:32-08:00 | commit 2025-12-12T20:15:28-08:00 | Remove support for compilers without Arguments::as_str
+7e533c7 | author 2025-12-12T20:03:34-08:00 | commit 2025-12-12T20:15:28-08:00 | Raise required compiler to Rust 1.52
+b86c3c8 | author 2025-12-12T20:15:20-08:00 | commit 2025-12-12T20:15:20-08:00 | Merge pull request #435 from dtolnay/up
+b155115 | author 2025-12-12T19:55:33-08:00 | commit 2025-12-12T20:06:18-08:00 | Remove support for compilers without ptr::addr_of
+521dd15 | author 2025-12-12T19:55:18-08:00 | commit 2025-12-12T20:02:18-08:00 | Raise required compiler to Rust 1.51
+3f9978f | author 2025-11-20T10:02:37-08:00 | commit 2025-11-20T10:02:37-08:00 | Update actions/checkout@v5 -> v6
+eac70d7 | author 2025-11-01T22:20:26-07:00 | commit 2025-11-01T22:20:26-07:00 | Update ui test suite to nightly-2025-11-02
+a0a7edb | author 2025-10-21T07:28:56-07:00 | commit 2025-10-21T07:28:56-07:00 | Merge pull request #432 from wyrapeseed/master
+0e1f724 | author 2025-10-21T15:19:53+08:00 | commit 2025-10-21T15:19:53+08:00 | chore: Fix problematic comment
+0df99b4 | author 2025-09-30T20:49:20-07:00 | commit 2025-09-30T20:49:20-07:00 | Update ui test suite to nightly-2025-10-01
+18c2598 | author 2025-09-19T07:21:37-07:00 | commit 2025-09-19T07:21:37-07:00 | Release 1.0.100
+f271988 | author 2025-09-18T23:37:47-07:00 | commit 2025-09-18T23:37:47-07:00 | Merge pull request #426 from dtolnay/clippyfmt
+52f2115 | author 2025-09-18T23:34:18-07:00 | commit 2025-09-18T23:34:18-07:00 | Mark macros with clippy::format_args
+da5fd9d | author 2025-09-18T19:36:15-07:00 | commit 2025-09-18T19:36:15-07:00 | Raise minimum tested compiler to rust 1.76
+211e409 | author 2025-09-16T16:29:14-07:00 | commit 2025-09-16T16:29:14-07:00 | Opt in to generate-macro-expansion when building on docs.rs
+b48fc02 | author 2025-09-10T17:35:49-07:00 | commit 2025-09-10T17:35:49-07:00 | Enforce trybuild >= 1.0.108
+d5f59fb | author 2025-09-06T20:13:41-07:00 | commit 2025-09-06T20:13:41-07:00 | Update ui test suite to nightly-2025-09-07
+238415d | author 2025-08-23T19:47:05-07:00 | commit 2025-08-23T19:47:05-07:00 | Update ui test suite to nightly-2025-08-24
+3bab070 | author 2025-08-22T17:31:25-07:00 | commit 2025-08-22T17:31:25-07:00 | Update actions/checkout@v4 -> v5
+4249254 | author 2025-08-20T07:32:48-07:00 | commit 2025-08-20T07:32:50-07:00 | Order cap-lints flag in the same order as thiserror build script
+f2b963a | author 2025-08-11T16:06:34-07:00 | commit 2025-08-11T16:06:34-07:00 | Release 1.0.99
+2c64c15 | author 2025-08-11T16:05:36-07:00 | commit 2025-08-11T16:05:36-07:00 | Merge pull request #420 from dtolnay/enotempty
+8cf66f7 | author 2025-08-11T15:57:37-07:00 | commit 2025-08-11T15:57:37-07:00 | Allow build-script cleanup failure with NFSv3 output directory to be non-fatal
+f5e145c | author 2025-08-07T21:35:58-07:00 | commit 2025-08-07T21:35:58-07:00 | Revert "Pin nightly toolchain used for miri job"
+1d7ef1d | author 2025-06-29T19:42:24-07:00 | commit 2025-06-29T19:42:24-07:00 | Update ui test suite to nightly-2025-06-30
+6929572 | author 2025-06-18T00:03:12-07:00 | commit 2025-06-18T00:03:12-07:00 | Update ui test suite to nightly-2025-06-18
+37224e3 | author 2025-06-05T21:59:08-07:00 | commit 2025-06-05T21:59:08-07:00 | Ignore mismatched_lifetime_syntaxes lint
+11f0e81 | author 2025-05-17T23:03:47+02:00 | commit 2025-05-17T23:03:47+02:00 | Pin nightly toolchain used for miri job
+d04c999 | author 2025-05-06T21:39:10-07:00 | commit 2025-05-06T21:39:10-07:00 | Raise required compiler for backtrace feature to rust 1.82
+219d163 | author 2025-04-30T19:39:22-07:00 | commit 2025-04-30T19:39:22-07:00 | Update test suite to nightly-2025-05-01
+709fe86 | author 2025-04-13T17:39:08-07:00 | commit 2025-04-13T17:39:08-07:00 | Release 1.0.98
+cbc1ad2 | author 2025-04-13T17:38:03-07:00 | commit 2025-04-13T17:38:03-07:00 | Merge pull request #415 from dtolnay/intodyn
+e1a2017 | author 2025-04-13T15:57:42-07:00 | commit 2025-04-13T17:35:30-07:00 | Add 2 different conversions to Box<dyn Error + Send + Sync + 'static>
+29f2edd | author 2025-04-13T17:33:19-07:00 | commit 2025-04-13T17:33:19-07:00 | Merge pull request #416 from dtolnay/oldnostd
+2244db8 | author 2025-04-13T17:30:47-07:00 | commit 2025-04-13T17:30:47-07:00 | Omit unused object_boxed from vtable in old no-std rustc
+213a9c2 | author 2025-04-13T15:41:43-07:00 | commit 2025-04-13T15:41:43-07:00 | Merge pull request #414 from dtolnay/nightly
+02aa6b6 | author 2025-04-13T15:11:20-07:00 | commit 2025-04-13T15:39:00-07:00 | Make all nightly go through the module that was probed
+bfb89ef | author 2025-03-02T20:49:45-08:00 | commit 2025-03-02T20:49:45-08:00 | Release 1.0.97
+c7fca9b | author 2025-03-02T20:49:24-08:00 | commit 2025-03-02T20:49:24-08:00 | Ignore elidable_lifetime_names pedantic clippy lint
+427c0bb | author 2025-02-19T23:08:19-08:00 | commit 2025-02-19T23:08:19-08:00 | Point standard library links to stable
+f0aa0d3 | author 2025-02-19T18:50:08-08:00 | commit 2025-02-19T18:50:08-08:00 | Release 1.0.96
+bc33c24 | author 2025-02-19T18:49:20-08:00 | commit 2025-02-19T18:49:20-08:00 | Convert html links to intra-doc links
+1cff785 | author 2025-02-09T17:52:30-08:00 | commit 2025-02-09T17:52:30-08:00 | Unset doc-scrape-examples for lib target
+d71c806 | author 2025-01-22T20:18:05-08:00 | commit 2025-01-22T20:18:05-08:00 | More precise gitignore patterns
+3e40975 | author 2025-01-22T19:29:51-08:00 | commit 2025-01-22T19:29:51-08:00 | Remove **/*.rs.bk from project-specific gitignore
+b880dd0 | author 2025-01-22T19:15:08-08:00 | commit 2025-01-22T19:15:08-08:00 | Ignore Cargo-generated tests/crate/target directory
+8891ce3 | author 2025-01-15T18:38:17-08:00 | commit 2025-01-15T18:38:17-08:00 | Merge pull request #404 from dtolnay/missingabi
+51a173e | author 2025-01-15T18:35:52-08:00 | commit 2025-01-15T18:36:00-08:00 | Ignore missing_abi lint in nightly-2025-01-16
+4d71a84 | author 2025-01-10T19:35:08-08:00 | commit 2025-01-10T19:35:12-08:00 | Ignore double_ended_iterator_last clippy lint
+af0937e | author 2025-01-01T18:20:00-08:00 | commit 2025-01-01T18:20:00-08:00 | Update ui test suite to nightly-2025-01-02
+9c0fb8b | author 2024-12-26T18:29:05-08:00 | commit 2024-12-26T18:29:10-08:00 | Ignore literal_string_with_formatting_args clippy lint in test
+48be1ca | author 2024-12-22T03:26:36-08:00 | commit 2024-12-22T03:26:36-08:00 | Release 1.0.95
+a03d6d6 | author 2024-12-22T03:26:09-08:00 | commit 2024-12-22T03:26:09-08:00 | Merge pull request #402 from dtolnay/fromboxed
+52e4abb | author 2024-12-22T03:19:46-08:00 | commit 2024-12-22T03:23:59-08:00 | Add Error::from_boxed with documentation about bidirectional `?`
+ffecefc | author 2024-12-22T03:13:46-08:00 | commit 2024-12-22T03:13:46-08:00 | Merge pull request #401 from dtolnay/construct
+671f700 | author 2024-12-22T03:11:30-08:00 | commit 2024-12-22T03:11:33-08:00 | Add construct_ prefix to name of private construct functions
+8ceb5e9 | author 2024-12-03T11:02:58-08:00 | commit 2024-12-03T11:02:58-08:00 | Release 1.0.94
+b9009ab | author 2024-12-03T11:02:29-08:00 | commit 2024-12-03T11:02:29-08:00 | Merge pull request #399 from dtolnay/okvalue
+863791a | author 2024-12-03T11:00:19-08:00 | commit 2024-12-03T11:00:20-08:00 | Align naming between Ok function argument and its documentation
+2081692 | author 2024-12-03T10:59:41-08:00 | commit 2024-12-03T10:59:41-08:00 | Merge pull request #398 from zertosh/ok_doc_format
+cc2cecb | author 2024-12-03T13:45:39-05:00 | commit 2024-12-03T13:48:38-05:00 | Fix anyhow::Ok rustdoc code formatting
+8852dc3 | author 2024-11-08T21:36:59-05:00 | commit 2024-11-08T21:37:01-05:00 | Prevent upload-artifact from causing CI failure
+713bda9 | author 2024-11-06T00:08:23-05:00 | commit 2024-11-06T00:08:23-05:00 | Release 1.0.93
+f91c247 | author 2024-11-06T00:07:52-05:00 | commit 2024-11-06T00:07:52-05:00 | Merge pull request #391 from dtolnay/thiserror
+2a3901c | author 2024-11-05T20:57:33-08:00 | commit 2024-11-06T00:04:52-05:00 | Isolate old rustc version tests from needing anyhow dev-dependencies in lockfile
+3ca2cdd | author 2024-11-05T20:50:58-08:00 | commit 2024-11-05T20:50:58-08:00 | Update dev-dependencies to thiserror v2
+fd03a8e | author 2024-10-31T22:39:15-07:00 | commit 2024-10-31T22:39:15-07:00 | Release 1.0.92
+a16252b | author 2024-10-31T22:38:45-07:00 | commit 2024-10-31T22:38:45-07:00 | Merge pull request #390 from dtolnay/rawaddr
+fcf2ef8 | author 2024-10-31T22:32:50-07:00 | commit 2024-10-31T22:36:31-07:00 | Compile &raw test on Rust 1.82+ only
+1e7e9fe | author 2024-10-31T22:30:43-07:00 | commit 2024-10-31T22:30:43-07:00 | Parse raw address expression syntax
+7d1a8f9 | author 2024-10-31T22:26:27-07:00 | commit 2024-10-31T22:26:41-07:00 | Add test of raw addr expression syntax
+6c52daa | author 2024-10-22T10:51:30-07:00 | commit 2024-10-22T10:51:30-07:00 | Release 1.0.91
+4986853 | author 2024-10-22T10:51:12-07:00 | commit 2024-10-22T10:51:12-07:00 | Merge pull request #388 from dtolnay/outdir
+f130b76 | author 2024-10-22T10:48:47-07:00 | commit 2024-10-22T10:48:47-07:00 | Clean up dep-info files from OUT_DIR
+a0b868a | author 2024-10-18T07:37:50-07:00 | commit 2024-10-18T07:37:50-07:00 | Release 1.0.90
+0f74169 | author 2024-10-18T07:37:21-07:00 | commit 2024-10-18T07:37:21-07:00 | Improve rendering of inline code in macros documentation
+8ce4560 | author 2024-10-06T12:58:12-07:00 | commit 2024-10-06T12:58:25-07:00 | Ignore needless_lifetimes clippy lint
+be64707 | author 2024-09-27T09:32:07-07:00 | commit 2024-09-27T09:32:12-07:00 | Resolve used_underscore_items pedantic clippy lint
+9d3fb6d | author 2024-09-14T19:46:21-07:00 | commit 2024-09-14T19:46:21-07:00 | Release 1.0.89
+830c399 | author 2024-09-14T19:45:01-07:00 | commit 2024-09-14T19:45:01-07:00 | Merge pull request #386 from dtolnay/unwindsafe
+8454be3 | author 2024-09-14T19:38:52-07:00 | commit 2024-09-14T19:38:56-07:00 | Ensure UnwindSafe even with "backtrace" feature enabled and old Rust
+a85e414 | author 2024-09-14T19:31:49-07:00 | commit 2024-09-14T19:31:49-07:00 | Add more autotraits tests
+139f266 | author 2024-09-11T11:07:29-07:00 | commit 2024-09-11T11:07:29-07:00 | Release 1.0.88
+aa3ab2b | author 2024-09-11T11:07:11-07:00 | commit 2024-09-11T11:07:11-07:00 | Merge pull request #385 from dtolnay/docnostd
+44c3767 | author 2024-09-11T10:06:51-07:00 | commit 2024-09-11T10:06:56-07:00 | Update documentation on no-std error type conversions
+afe93e7 | author 2024-09-06T13:03:21-07:00 | commit 2024-09-06T13:03:21-07:00 | Release 1.0.87
+d58fa4b | author 2024-09-06T13:03:01-07:00 | commit 2024-09-06T13:03:01-07:00 | Fix outdated html_root_url
+c18d807 | author 2024-09-06T13:02:16-07:00 | commit 2024-09-06T13:02:16-07:00 | Disable unused doc_cfg feature
+8ecfcdf | author 2024-09-06T13:01:44-07:00 | commit 2024-09-06T13:01:44-07:00 | Merge pull request #383 from dtolnay/nostd
+bee814a | author 2024-09-06T11:54:23-07:00 | commit 2024-09-06T12:52:43-07:00 | Support error sources in no-std on Rust 1.81+
+1eabf69 | author 2024-09-06T12:07:43-07:00 | commit 2024-09-06T12:07:43-07:00 | Merge pull request #382 from dtolnay/corerequest
+3e70139 | author 2024-09-06T12:00:20-07:00 | commit 2024-09-06T12:00:25-07:00 | Access generic_member_access APIs through core
+c378a2c | author 2024-08-25T12:12:19-07:00 | commit 2024-08-25T12:12:19-07:00 | Upload CI Cargo.lock for reproducing failures
+e38edc0 | author 2024-07-08T20:34:45-07:00 | commit 2024-07-08T20:34:51-07:00 | Raise rustc required for backtrace feature to 1.67
+eb976a4 | author 2024-06-13T09:37:07-07:00 | commit 2024-06-13T09:37:07-07:00 | Merge pull request #378 from dtolnay/ttpretty
+a9d952e | author 2024-06-13T09:33:34-07:00 | commit 2024-06-13T09:33:34-07:00 | Update test suite to nightly-2024-06-12
+5a88bc4 | author 2024-06-01T21:54:28-07:00 | commit 2024-06-01T22:00:04-07:00 | Fill in ignore reasons in all #[ignore] attributes
+a3f7436 | author 2024-06-02T00:59:52-04:00 | commit 2024-06-02T00:59:52-04:00 | Merge pull request #377 from dtolnay/debugtest
+5ca01c7 | author 2024-06-01T21:56:45-07:00 | commit 2024-06-01T21:57:50-07:00 | Enable {:?} test regardless of backtrace support
+e6c730e | author 2024-05-18T21:29:54-07:00 | commit 2024-05-18T21:29:54-07:00 | Merge pull request #374 from dtolnay/docsrs
+004e701 | author 2024-05-18T21:26:52-07:00 | commit 2024-05-18T21:26:52-07:00 | Rely on docs.rs to define --cfg=docsrs by default
+8ea1819 | author 2024-05-18T04:54:21-07:00 | commit 2024-05-18T04:54:21-07:00 | Release 1.0.86
+0a1b405 | author 2024-05-18T04:53:59-07:00 | commit 2024-05-18T04:53:59-07:00 | Merge pull request #373 from dtolnay/minusneg
+e0c74f2 | author 2024-05-18T04:36:47-07:00 | commit 2024-05-18T04:51:42-07:00 | Ensure $:literal never matches negative literal
+013c66e | author 2024-05-18T04:33:45-07:00 | commit 2024-05-18T04:33:45-07:00 | Fix parse error with non-literal after minus sign
+ca7aff7 | author 2024-05-18T04:26:41-07:00 | commit 2024-05-18T04:32:42-07:00 | Add binary operator ensure tests
+2737bbe | author 2024-05-17T15:03:42-07:00 | commit 2024-05-17T15:03:42-07:00 | Release 1.0.85
+82b8b34 | author 2024-05-17T15:03:12-07:00 | commit 2024-05-17T15:03:12-07:00 | Merge pull request #371 from dtolnay/split
+ad78d70 | author 2024-05-17T13:29:21-07:00 | commit 2024-05-17T14:59:51-07:00 | Preserve more token spans in expression parser
+5cce406 | author 2024-05-17T14:58:38-07:00 | commit 2024-05-17T14:59:06-07:00 | Parse comparison operators before other binary operators
+7205394 | author 2024-05-17T13:10:26-07:00 | commit 2024-05-17T13:10:26-07:00 | Merge pull request #369 from dtolnay/tokensplit
+5001d1d | author 2024-05-17T13:02:39-07:00 | commit 2024-05-17T13:02:50-07:00 | Mark rules that lose spacing information new pretty printer
+dd9781e | author 2024-05-17T12:48:49-07:00 | commit 2024-05-17T12:48:49-07:00 | Merge pull request #368 from dtolnay/stringify
+895e393 | author 2024-05-17T11:56:13-07:00 | commit 2024-05-17T12:43:58-07:00 | Work around upcoming stringify pretty-printer changes
+c952393 | author 2024-05-17T12:43:36-07:00 | commit 2024-05-17T12:43:57-07:00 | Ignore unnecessary_cast clippy lint in test
+4802253 | author 2024-05-17T12:42:54-07:00 | commit 2024-05-17T12:43:57-07:00 | Ignore erasing_op clippy lint in test
+3578823 | author 2024-05-17T12:42:27-07:00 | commit 2024-05-17T12:43:57-07:00 | Ignore deref_addrof clippy lint in test
+d1742a8 | author 2024-05-17T12:41:39-07:00 | commit 2024-05-17T12:43:57-07:00 | Ignore char_lit_as_u8 clippy lint in test
+368f3e9 | author 2024-05-17T10:52:03-07:00 | commit 2024-05-17T10:52:03-07:00 | Release 1.0.84
+20a9ff7 | author 2024-05-17T10:51:44-07:00 | commit 2024-05-17T10:51:44-07:00 | Merge pull request #367 from dtolnay/notbool
+cbd91b8 | author 2024-05-17T10:46:21-07:00 | commit 2024-05-17T10:48:44-07:00 | Switch to custom Not trait instead of '!' operator
+79d1684 | author 2024-05-17T10:42:12-07:00 | commit 2024-05-17T10:42:12-07:00 | Add test of ensure through a Not impl
+2b42f62 | author 2024-05-17T10:40:41-07:00 | commit 2024-05-17T10:40:41-07:00 | Simplify nonbool ensure test
+3f9c220 | author 2024-05-17T10:39:23-07:00 | commit 2024-05-17T10:39:23-07:00 | Merge pull request #366 from dtolnay/derefbool
+85f0a69 | author 2024-05-17T10:35:38-07:00 | commit 2024-05-17T10:35:38-07:00 | Add ensure test with a Deref to bool
+52a46eb | author 2024-05-17T10:33:07-07:00 | commit 2024-05-17T10:33:07-07:00 | Merge pull request #365 from dtolnay/ensuretype
+eb8becf | author 2024-05-17T10:29:37-07:00 | commit 2024-05-17T10:29:42-07:00 | Ignore match_single_binding clippy lint in test
+f1cd62c | author 2024-05-17T10:27:11-07:00 | commit 2024-05-17T10:27:11-07:00 | Add ui test for incorrect type of ensure argument
+5152c1d | author 2024-05-17T10:25:52-07:00 | commit 2024-05-17T10:26:10-07:00 | Add test of ensure with a &bool argument
+96f0392 | author 2024-05-06T11:13:41-07:00 | commit 2024-05-06T11:13:41-07:00 | Release 1.0.83
+17bbd1e | author 2024-05-06T11:12:58-07:00 | commit 2024-05-06T11:12:58-07:00 | Merge pull request #363 from dtolnay/checkcfg
+3ab3c3b | author 2024-05-06T10:54:57-07:00 | commit 2024-05-06T11:06:09-07:00 | Resolve unexpected_cfgs warning
+8e62244 | author 2024-04-20T20:52:08-07:00 | commit 2024-04-20T20:52:10-07:00 | Discard CI coverage of backtrace feature on toolchains older than 1.63
+e77374f | author 2024-04-09T21:14:51-07:00 | commit 2024-04-09T21:14:51-07:00 | Mirror PR 343 changes from readme to rustdoc
+cb47d7c | author 2024-04-09T21:13:57-07:00 | commit 2024-04-09T21:13:57-07:00 | Reword no-std documentation change from PR 343
+6b5bdb1 | author 2024-04-09T21:13:48-07:00 | commit 2024-04-09T21:13:48-07:00 | Wrap PR 343 to 80 columns
+f01080b | author 2024-04-09T21:11:25-07:00 | commit 2024-04-09T21:11:25-07:00 | Merge pull request #343 from Arthur-Milchior/readme1
+074bdea | author 2024-04-09T19:25:22-07:00 | commit 2024-04-09T19:25:22-07:00 | Release 1.0.82
+47a4fbf | author 2024-04-09T19:25:01-07:00 | commit 2024-04-09T19:25:01-07:00 | Merge pull request #360 from dtolnay/docensure
+c5af1db | author 2024-04-09T19:18:59-07:00 | commit 2024-04-09T19:22:10-07:00 | Make ensure's doc comment apply to the cfg(not(doc)) macro too
+bebc7a2 | author 2024-04-08T11:49:11-07:00 | commit 2024-04-08T11:49:11-07:00 | Revert "Temporarily disable miri on doctests"
+f2c4db9 | author 2024-03-30T19:39:03-07:00 | commit 2024-03-30T19:39:03-07:00 | Update ui test suite to nightly-2024-03-31
+028cbee | author 2024-03-25T22:20:39-07:00 | commit 2024-03-25T22:20:39-07:00 | Explicitly install a Rust toolchain for cargo-outdated job
+7a4cac5 | author 2024-03-25T22:12:27-07:00 | commit 2024-03-25T22:12:27-07:00 | Merge pull request #358 from dtolnay/workspacewrapper
+939db01 | author 2024-03-25T22:10:40-07:00 | commit 2024-03-25T22:10:40-07:00 | Apply RUSTC_WORKSPACE_WRAPPER
+9f84a37 | author 2024-03-24T19:57:06-07:00 | commit 2024-03-24T19:57:06-07:00 | Temporarily disable miri on doctests
+45e5a58 | author 2024-03-23T19:53:45-07:00 | commit 2024-03-23T19:53:51-07:00 | Ignore dead code lint in test
+b3ceb70 | author 2024-03-22T15:06:32-07:00 | commit 2024-03-22T15:06:32-07:00 | Merge pull request #357 from dtolnay/transparent
+7676a69 | author 2024-03-22T15:04:27-07:00 | commit 2024-03-22T15:04:27-07:00 | Remove conditional on repr(transparent)
+e18826b | author 2024-03-16T20:11:10-07:00 | commit 2024-03-16T20:12:18-07:00 | Avoid 1.60 through 1.64 in CI
+d7dbd53 | author 2024-03-16T19:57:30-07:00 | commit 2024-03-16T20:00:37-07:00 | Add CI for backtrace feature on old toolchain
+fe5fb2f | author 2024-03-16T20:00:31-07:00 | commit 2024-03-16T20:00:37-07:00 | Fix alloc imports for old backtrace implementation
+2b7d969 | author 2024-03-16T19:53:17-07:00 | commit 2024-03-16T19:53:19-07:00 | Retire 1.42.0 build from CI
+8ad81c2 | author 2024-03-16T19:49:15-07:00 | commit 2024-03-16T19:49:15-07:00 | Raise minimum tested compiler to 1.70
+4aad4ed | author 2024-03-11T19:45:23-07:00 | commit 2024-03-11T19:45:23-07:00 | Release 1.0.81
+8be9091 | author 2024-03-11T19:43:17-07:00 | commit 2024-03-11T19:43:17-07:00 | Merge pull request #354 from dtolnay/deadcode
+a2eb7dd | author 2024-03-11T19:30:29-07:00 | commit 2024-03-11T19:38:47-07:00 | Make compatible with -Dwarnings
+5443719 | author 2024-02-18T20:49:24-08:00 | commit 2024-02-18T20:49:24-08:00 | Release 1.0.80
+dfc7bc0 | author 2024-02-18T20:29:45-08:00 | commit 2024-02-18T20:48:39-08:00 | Work around prelude redundant import warnings
+6e4f86b | author 2024-02-18T20:36:29-08:00 | commit 2024-02-18T20:36:29-08:00 | Import from alloc not std, where possible
+f885a13 | author 2024-02-09T18:52:51-08:00 | commit 2024-02-09T18:52:57-08:00 | Ignore incompatible_msrv clippy false positives in test
+fefbcbc | author 2024-02-09T18:39:08-08:00 | commit 2024-02-09T18:39:13-08:00 | Ignore incompatible_msrv clippy lint
+78f2d81 | author 2024-02-07T21:21:28-08:00 | commit 2024-02-07T21:21:28-08:00 | Update ui test suite to nightly-2024-02-08
+edd88d3 | author 2024-01-30T22:18:10-08:00 | commit 2024-01-30T22:18:10-08:00 | Update ui test suite to nightly-2024-01-31
+59b4e79 | author 2024-01-11T05:10:28+01:00 | commit 2024-01-11T05:10:28+01:00 | Update README.md with a link and a typo correction
+71ab53d | author 2024-01-01T20:40:22-08:00 | commit 2024-01-01T20:40:22-08:00 | Release 1.0.79
+60705a5 | author 2024-01-01T20:39:56-08:00 | commit 2024-01-01T20:39:56-08:00 | Merge pull request #340 from dtolnay/depinfo
+17e252b | author 2024-01-01T20:37:27-08:00 | commit 2024-01-01T20:37:27-08:00 | Include env-dep:RUSTC_BOOTSTRAP in dep-info for sccache
+04774c0 | author 2023-12-30T18:42:51-08:00 | commit 2023-12-30T18:42:51-08:00 | Merge pull request #338 from dtolnay/nightlyci
+1fd290c | author 2023-12-30T18:37:05-08:00 | commit 2023-12-30T18:40:31-08:00 | Make CI verify that error_generic_member_access works in latest nightly
+ee41470 | author 2023-12-30T16:45:08-08:00 | commit 2023-12-30T16:45:08-08:00 | RUSTC must be set by Cargo for build script
+38c79ef | author 2023-12-30T15:01:42-08:00 | commit 2023-12-30T15:01:42-08:00 | Release 1.0.78
+ded2295 | author 2023-12-30T15:01:23-08:00 | commit 2023-12-30T15:01:23-08:00 | Merge pull request #337 from dtolnay/bootstrap
+ae45b67 | author 2023-12-30T14:58:10-08:00 | commit 2023-12-30T14:58:10-08:00 | Do not rebuild on RUSTC_BOOTSTRAP changes on nightly compiler
+2d32366 | author 2023-12-30T14:52:19-08:00 | commit 2023-12-30T14:52:25-08:00 | Update crate name used for build script probe
+d10baed | author 2023-12-30T14:51:42-08:00 | commit 2023-12-30T14:51:42-08:00 | Move ExitStatus::success check into compile_probe()
+290c450 | author 2023-12-30T14:39:06-08:00 | commit 2023-12-30T14:39:06-08:00 | Merge pull request #336 from dtolnay/optionifletelse
+6b231dd | author 2023-12-30T14:36:09-08:00 | commit 2023-12-30T14:36:52-08:00 | Remove option_if_let_else clippy suppression from build script
+eb66ff5 | author 2023-12-30T14:36:14-08:00 | commit 2023-12-30T14:36:14-08:00 | Merge pull request #335 from dtolnay/cargoenvvar
+b1590b1 | author 2023-12-30T14:33:04-08:00 | commit 2023-12-30T14:33:48-08:00 | Require cargo promised environment variables to be present
+15646f4 | author 2023-12-30T14:33:39-08:00 | commit 2023-12-30T14:33:39-08:00 | Merge pull request #334 from dtolnay/probe
+b332769 | author 2023-12-30T14:30:11-08:00 | commit 2023-12-30T14:30:11-08:00 | Move probe.rs out of build script string literal into file
+199c625 | author 2023-12-26T15:25:45-08:00 | commit 2023-12-26T15:25:45-08:00 | Release 1.0.77
+b6ac995 | author 2023-12-26T15:18:36-08:00 | commit 2023-12-26T15:23:21-08:00 | Touch up PR 293
+684c231 | author 2023-12-26T15:11:05-08:00 | commit 2023-12-26T15:13:06-08:00 | Merge pull request 293 from LukasKalbertodt/use-stable-backtrace
+43f4af0 | author 2023-12-26T15:10:32-08:00 | commit 2023-12-26T15:10:32-08:00 | Merge pull request #333 from dtolnay/stablebacktrace
+26b0a26 | author 2023-12-26T15:05:38-08:00 | commit 2023-12-26T15:05:38-08:00 | Turn on cfg(std_backtrace) on new enough stable rustc
+ad30865 | author 2023-12-26T14:58:15-08:00 | commit 2023-12-26T14:58:15-08:00 | Format with rustfmt
+1a5f7c8 | author 2023-12-26T14:56:38-08:00 | commit 2023-12-26T14:58:06-08:00 | backtrace -> std_backtrace
+53109e6 | author 2023-12-26T14:54:30-08:00 | commit 2023-12-26T14:54:30-08:00 | Merge pull request #332 from dtolnay/stdbacktrace
+df47705 | author 2023-12-26T14:50:03-08:00 | commit 2023-12-26T14:52:24-08:00 | Rename cfg(backtrace) -> cfg(std_backtrace)
+cf66194 | author 2023-12-26T14:48:39-08:00 | commit 2023-12-26T14:48:39-08:00 | Merge pull request #331 from dtolnay/backtrace
+53d6076 | author 2023-12-26T14:31:37-08:00 | commit 2023-12-26T14:45:37-08:00 | Separate apart cfgs for Backtrace vs Error::provide
+2b79af8 | author 2023-12-26T14:29:42-08:00 | commit 2023-12-26T14:29:42-08:00 | provide_api -> error_generic_member_access
+d6acd22 | author 2023-12-26T14:25:29-08:00 | commit 2023-12-26T14:25:29-08:00 | Merge pull request 293 from LukasKalbertodt/use-stable-backtrace
+5121cd2 | author 2023-12-25T13:11:43-08:00 | commit 2023-12-25T13:11:43-08:00 | Merge pull request #330 from dtolnay/bootstrap
+b91db55 | author 2023-12-25T13:08:48-08:00 | commit 2023-12-25T13:08:48-08:00 | Rerun build script on RUSTC_BOOTSTRAP change
+5cad3bf | author 2023-12-20T16:51:09-08:00 | commit 2023-12-20T16:51:09-08:00 | Release 1.0.76
+d371a49 | author 2023-12-20T16:50:36-08:00 | commit 2023-12-20T16:50:36-08:00 | Merge pull request #329 from dtolnay/unsafeop
+07aac81 | author 2023-12-20T16:27:28-08:00 | commit 2023-12-20T16:48:02-08:00 | Fill in unsafe blocks inside unsafe functions
+5ea720d | author 2023-12-20T16:26:02-08:00 | commit 2023-12-20T16:26:07-08:00 | Turn on deny(unsafe_op_in_unsafe_fn)
+539e831 | author 2023-12-20T16:25:18-08:00 | commit 2023-12-20T16:25:18-08:00 | Detect whether unsafe_op_in_unsafe_fn lint is available
+afb298e | author 2023-12-20T16:22:00-08:00 | commit 2023-12-20T16:22:00-08:00 | Label the compiler versions in build.rs with a comment and link
+a205cc9 | author 2023-12-20T15:52:58-08:00 | commit 2023-12-20T15:52:58-08:00 | Add a funding file
+05e4132 | author 2023-10-21T21:54:51-07:00 | commit 2023-10-21T21:54:58-07:00 | Ignore struct_field_names pedantic clippy lint
+98921f8 | author 2023-10-17T21:05:13-07:00 | commit 2023-10-17T21:05:13-07:00 | Remove 'remember to update' reminder from Cargo.toml
+1ae9905 | author 2023-09-26T19:15:30-07:00 | commit 2023-09-26T19:15:35-07:00 | Ignore needless_raw_string_hashes clippy lint
+4fa56b6 | author 2023-09-23T17:27:55-07:00 | commit 2023-09-23T17:32:40-07:00 | Test docs.rs documentation build in CI
+7ecec7a | author 2023-09-04T22:31:48-07:00 | commit 2023-09-04T22:31:48-07:00 | Update actions/checkout@v3 -> v4
+4475129 | author 2023-08-22T19:10:10-07:00 | commit 2023-08-22T19:10:11-07:00 | Raise minimum rustc for backtrace feature to 1.65
+6485cae | author 2023-08-16T18:13:02-07:00 | commit 2023-08-16T18:13:02-07:00 | Release 1.0.75
+238223a | author 2023-08-16T17:14:33-07:00 | commit 2023-08-16T17:19:13-07:00 | Work around ridiculous rust-analyzer behavior
+cbade7d | author 2023-08-15T08:25:26-07:00 | commit 2023-08-15T08:25:26-07:00 | Release 1.0.74
+0798a9a | author 2023-08-15T08:25:05-07:00 | commit 2023-08-15T08:25:05-07:00 | Reword bootstrap comment
+61d8676 | author 2023-08-15T08:24:31-07:00 | commit 2023-08-15T08:24:31-07:00 | Merge pull request #320 from RalfJung/bootstrap
+663c663 | author 2023-08-15T09:44:47+02:00 | commit 2023-08-15T09:44:47+02:00 | don't run build probes in rustc bootstrap
+e471b2b | author 2023-08-14T23:58:36-07:00 | commit 2023-08-14T23:58:36-07:00 | Release 1.0.73
+8cf1d15 | author 2023-08-14T23:58:17-07:00 | commit 2023-08-14T23:58:17-07:00 | Merge pull request #319 from dtolnay/errorprovide
+31c8dff | author 2023-08-14T23:26:38-07:00 | commit 2023-08-14T23:54:27-07:00 | Update to nightly's new Error::provide API
+496b958 | author 2023-08-11T20:14:41-07:00 | commit 2023-08-11T20:14:45-07:00 | Ignore ignored_unit_patterns pedantic clippy lint in test suite
+7fc0c07 | author 2023-07-22T18:37:54-07:00 | commit 2023-07-22T18:39:09-07:00 | Revert "Temporarily disable -Zrandomize-layout due to rustc ICE"
+a1f510e | author 2023-07-21T20:22:37-07:00 | commit 2023-07-21T20:22:37-07:00 | Temporarily disable -Zrandomize-layout due to rustc ICE
+e458996 | author 2023-07-15T12:53:08-07:00 | commit 2023-07-15T12:53:08-07:00 | Release 1.0.72
+660fb0f | author 2023-07-15T12:43:41-07:00 | commit 2023-07-15T12:43:41-07:00 | Opt in to generate-link-to-definition when building on docs.rs
+24d9166 | author 2023-07-04T10:20:33-07:00 | commit 2023-07-04T10:20:33-07:00 | Add CI job using minimal-versions
+2c913b3 | author 2023-06-15T18:34:27-07:00 | commit 2023-06-15T18:34:27-07:00 | Remove .clippy.toml in favor of respecting rust-version from Cargo.toml
+1f17666 | author 2023-06-02T19:32:51-07:00 | commit 2023-06-02T19:32:57-07:00 | Ignore needless_else clippy lint in test suite
+6046674 | author 2023-05-23T08:29:26-07:00 | commit 2023-05-23T08:29:26-07:00 | Show error details during miri setup in CI
+dffcb4b | author 2023-05-06T19:26:05-07:00 | commit 2023-05-06T19:26:05-07:00 | Revert "Temporarily disable miri CI"
+438fec6 | author 2023-05-04T19:32:47-07:00 | commit 2023-05-04T19:32:47-07:00 | Temporarily disable miri CI
+8b4fc43 | author 2023-04-29T12:20:40-07:00 | commit 2023-04-29T12:20:40-07:00 | Release 1.0.71
+3c33b4b | author 2023-04-29T12:19:51-07:00 | commit 2023-04-29T12:19:51-07:00 | Merge pull request #306 from dtolnay/noinline
+d491b88 | author 2023-04-29T12:14:58-07:00 | commit 2023-04-29T12:14:58-07:00 | Mark format_err macro as doc(no_inline)
+e4db1f9 | author 2023-03-17T18:02:05-07:00 | commit 2023-03-17T18:02:05-07:00 | Release 1.0.70
+10f5994 | author 2023-03-17T18:01:38-07:00 | commit 2023-03-17T18:01:38-07:00 | Merge pull request #302 from dtolnay/syn
+4a6b90c | author 2023-03-08T13:06:42-08:00 | commit 2023-03-17T17:57:24-07:00 | Update to syn 2
+553ed38 | author 2023-02-26T22:44:20-07:00 | commit 2023-02-26T22:44:20-07:00 | Update clippy.toml msrv to match rust-version in Cargo.toml
+d30b027 | author 2023-02-26T21:42:39-07:00 | commit 2023-02-26T21:42:47-07:00 | Ignore let_underscore_untyped pedantic clippy lint
+2c2803f | author 2023-02-20T14:23:08-08:00 | commit 2023-02-20T14:23:08-08:00 | Merge pull request #298 from dtolnay/constblock
+b249287 | author 2023-02-20T13:39:31-08:00 | commit 2023-02-20T14:18:38-08:00 | Support const block syntax in ensure! macro
+80d4c8d | author 2023-02-18T17:35:11-08:00 | commit 2023-02-18T17:35:15-08:00 | Retitle the randomize-layout CI step

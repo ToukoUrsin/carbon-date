@@ -1,0 +1,80 @@
+b1f6b97 | author 2026-12-17T19:29:09+00:00 | commit 2026-12-17T19:29:09+00:00 | UI testing (#75)
+3e693bf | author 2026-12-05T19:04:24+00:00 | commit 2026-12-05T19:04:24+00:00 | Remove email from jwt contents and use id instead (#72)
+4a17a8b | author 2026-12-02T00:45:01+00:00 | commit 2026-12-02T00:45:01+00:00 | Make docs consistent, improve devx (#71)
+a9ac07d | author 2026-12-01T23:23:45+00:00 | commit 2026-12-01T23:23:45+00:00 | Improvements (#70)
+34766e9 | author 2026-07-05T18:36:39+01:00 | commit 2026-07-05T18:36:39+01:00 | Update readme with alembic migrations
+4e20af3 | author 2026-05-13T18:37:03+01:00 | commit 2026-05-13T18:37:03+01:00 | Update documentation and Caddyfile (#68)
+cbd068b | author 2026-05-11T18:12:49+01:00 | commit 2026-05-11T18:12:49+01:00 | add proxy awareness
+f9ae853 | author 2026-05-10T15:29:24+01:00 | commit 2026-05-10T15:29:24+01:00 | Improve build and push workflow (#67)
+64d05ff | author 2026-05-10T14:48:26+01:00 | commit 2026-05-10T14:48:26+01:00 | Container build (#52)
+e071b62 | author 2026-04-22T08:02:01+01:00 | commit 2026-04-22T08:02:01+01:00 | Bump softprops/action-gh-release from 2.6.1 to 3.0.0 (#60)
+54c100a | author 2026-03-28T17:16:49+00:00 | commit 2026-03-28T17:16:49+00:00 | Bump softprops/action-gh-release from 2.5.0 to 2.6.1 (#49)
+82d1ab0 | author 2026-03-05T23:01:26+00:00 | commit 2026-03-05T23:01:26+00:00 | User features (#46)
+00aa8c7 | author 2026-03-05T22:43:16+00:00 | commit 2026-03-05T22:43:16+00:00 | Account membership (#45)
+1e03caf | author 2026-03-05T21:04:52+00:00 | commit 2026-03-05T21:04:52+00:00 | Bump cryptography from 46.0.4 to 46.0.5 (#44)
+6a4f00d | author 2026-01-30T18:08:55+00:00 | commit 2026-01-30T18:08:55+00:00 | Bump actions/checkout from 4 to 6 (#35)
+c5d76a4 | author 2026-01-30T18:07:08+00:00 | commit 2026-01-30T18:07:08+00:00 | Create dependabot.yml
+3365bb4 | author 2026-01-30T18:03:16+00:00 | commit 2026-01-30T18:03:16+00:00 | update packages (#34)
+4c1700c | author 2026-01-26T16:41:52+00:00 | commit 2026-01-26T16:41:52+00:00 | Add dependency between transactions and categories (#32)
+b90d6c8 | author 2026-01-25T21:37:52+00:00 | commit 2026-01-25T21:37:52+00:00 | Unit tests for categories (#31)
+1489ddd | author 2026-01-25T12:15:10+00:00 | commit 2026-01-25T12:15:10+00:00 | Crud categories (#28)
+1829769 | author 2026-01-20T18:53:16+00:00 | commit 2026-01-20T18:53:16+00:00 | Fix model consistency (#27)
+d3dd0d9 | author 2026-01-20T17:41:06+00:00 | commit 2026-01-20T17:41:06+00:00 | Standardise exception handling (#22)
+23a1da5 | author 2026-01-09T16:22:25+00:00 | commit 2026-01-09T16:22:25+00:00 | Update README and create release workflow (#25)
+ce58751 | author 2026-01-09T15:36:13+00:00 | commit 2026-01-09T15:36:13+00:00 | Start working on the CONTRIBUTING file (#23)
+347b679 | author 2026-01-03T16:55:28+00:00 | commit 2026-01-03T16:55:28+00:00 | Change get accounts endpoint to return only user accounts (#21)
+1df2a33 | author 2026-01-03T12:43:51+00:00 | commit 2026-01-03T12:43:51+00:00 | Get account transactions (#20)
+dbd632d | author 2025-12-30T16:45:04+00:00 | commit 2025-12-30T16:45:04+00:00 | Transaction endpoint operations (#14)
+b346fb8 | author 2025-12-28T17:09:51+00:00 | commit 2025-12-28T17:09:51+00:00 | Update accounts (#11)
+9f30596 | author 2025-12-17T18:52:00+00:00 | commit 2025-12-17T18:52:00+00:00 | Forgot one reference :p (#13)
+2c9a969 | author 2025-12-17T18:43:27+00:00 | commit 2025-12-17T18:43:27+00:00 | Rename project to Pexa! (#12)
+1749ff8 | author 2025-12-13T22:38:49+00:00 | commit 2025-12-13T22:38:49+00:00 | Fix tests (#9)
+6b03101 | author 2025-12-13T22:35:50+00:00 | commit 2025-12-13T22:35:50+00:00 | Logout endpoint was incorrectly implemented and incomplete (#10)
+d8de351 | author 2025-12-12T18:23:28+00:00 | commit 2025-12-12T18:23:28+00:00 | Fix function call for verify_refresh_token (#8)
+649e4e8 | author 2025-12-12T17:30:32+00:00 | commit 2025-12-12T17:30:32+00:00 | Revoke refresh token on logout endpoint (#7)
+4141431 | author 2025-12-12T17:11:20+00:00 | commit 2025-12-12T17:11:20+00:00 | Fix refresh token payload: (#6)
+6ee7f5d | author 2025-12-12T16:31:05+00:00 | commit 2025-12-12T16:31:05+00:00 | Remove TODO file (#5)
+0e24871 | author 2025-12-12T15:17:44+00:00 | commit 2025-12-12T15:17:44+00:00 | Merge pull request #4 from TiagoMauricio/opening
+9cf4825 | author 2025-12-12T15:15:54+00:00 | commit 2025-12-12T15:15:54+00:00 | wip
+39cb913 | author 2025-12-12T15:13:10+00:00 | commit 2025-12-12T15:13:10+00:00 | wip
+6e41db4 | author 2025-12-12T15:12:17+00:00 | commit 2025-12-12T15:12:17+00:00 | wip
+7ad853b | author 2025-12-12T15:11:13+00:00 | commit 2025-12-12T15:11:13+00:00 | wip
+aba63a3 | author 2025-12-12T15:08:00+00:00 | commit 2025-12-12T15:08:00+00:00 | wip
+460a1fa | author 2025-12-12T15:01:16+00:00 | commit 2025-12-12T15:01:16+00:00 | wip
+17f280f | author 2025-12-12T15:00:43+00:00 | commit 2025-12-12T15:00:43+00:00 | wip
+cd79273 | author 2025-12-12T14:56:40+00:00 | commit 2025-12-12T14:56:40+00:00 | wip
+2f1dc27 | author 2025-12-12T14:33:45+00:00 | commit 2025-12-12T14:33:45+00:00 | wip
+013522b | author 2025-12-12T14:25:51+00:00 | commit 2025-12-12T14:25:51+00:00 | Update README for opening
+3be26b7 | author 2025-12-12T14:14:40+00:00 | commit 2025-12-12T14:14:40+00:00 | Merge pull request #3 from TiagoMauricio/protect-enpoints-2
+b3dfd1f | author 2025-12-12T14:14:17+00:00 | commit 2025-12-12T14:14:17+00:00 | Pydantic v2
+7ac89ff | author 2025-12-12T13:33:46+00:00 | commit 2025-12-12T13:33:46+00:00 | Migrate to pydantic v2
+e83a723 | author 2025-12-12T13:31:38+00:00 | commit 2025-12-12T13:31:38+00:00 | Migrate to pydantic v2
+8e32e75 | author 2025-12-11T17:02:56+00:00 | commit 2025-12-11T17:02:56+00:00 | Improve get current user
+5bf1efe | author 2025-12-11T15:10:24+00:00 | commit 2025-12-11T15:10:24+00:00 | Remove plan, not needed aymore, ditched AI
+c244aa8 | author 2025-12-11T15:08:55+00:00 | commit 2025-12-11T15:08:55+00:00 | Merge pull request #2 from TiagoMauricio/protect-endpoints
+bb9872a | author 2025-12-11T15:07:42+00:00 | commit 2025-12-11T15:07:42+00:00 | Lock endpoints with authentication
+00b9243 | author 2025-12-09T10:42:03+00:00 | commit 2025-12-09T10:42:03+00:00 | step
+77bd5cc | author 2025-10-25T12:58:04+01:00 | commit 2025-10-25T12:58:04+01:00 | Add refresh token endpoints and logic
+8f611dc | author 2025-10-25T12:24:09+01:00 | commit 2025-10-25T12:24:09+01:00 | Add functions for jwt refresh token handeling
+cc805b5 | author 2025-10-25T11:30:53+01:00 | commit 2025-10-25T11:30:53+01:00 | Update last login
+c7a3b30 | author 2025-10-24T22:31:40+01:00 | commit 2025-10-24T22:31:40+01:00 | Start working on api auth lockdown
+ba6380c | author 2025-10-24T21:44:39+01:00 | commit 2025-10-24T21:44:39+01:00 | Merge pull request #1 from TiagoMauricio/refactor-budgeting
+32d7d3c | author 2025-10-24T21:44:15+01:00 | commit 2025-10-24T21:44:15+01:00 | Register and login working
+08d39ea | author 2025-10-24T21:16:05+01:00 | commit 2025-10-24T21:16:05+01:00 | Install pyjwt
+09a1941 | author 2025-10-24T21:07:14+01:00 | commit 2025-10-24T21:07:14+01:00 | Clean requirements, format
+4de1c38 | author 2025-10-24T14:54:35+01:00 | commit 2025-10-24T14:54:35+01:00 | Auth endpoint for user registration
+902137f | author 2025-10-24T14:26:09+01:00 | commit 2025-10-24T14:26:09+01:00 | Router changes
+70c4fd8 | author 2025-09-16T08:11:32+01:00 | commit 2025-09-16T08:11:32+01:00 | Update makefile
+e05d216 | author 2025-09-12T19:14:07+01:00 | commit 2025-09-12T19:14:07+01:00 | Working user and account creation
+fd18fee | author 2025-09-11T23:49:17+01:00 | commit 2025-09-11T23:49:17+01:00 | Install precommit
+b37aff5 | author 2025-09-11T23:47:35+01:00 | commit 2025-09-11T23:47:35+01:00 | Add makefile and precommit
+9e43c3f | author 2025-09-11T23:40:11+01:00 | commit 2025-09-11T23:40:11+01:00 | Add basic unit tests and alter primary key for tables
+5a39b65 | author 2025-09-11T23:30:32+01:00 | commit 2025-09-11T23:30:32+01:00 | House keeping
+e974f9b | author 2025-09-11T23:23:20+01:00 | commit 2025-09-11T23:23:20+01:00 | Complete rework
+3b6f668 | author 2025-09-11T19:12:42+01:00 | commit 2025-09-11T19:12:42+01:00 | Rework how database is populated migrated from sqlalchemy to sqlmodel changed how sessions are done added lifespan configuration for app startup and shutdown
+651378e | author 2025-09-10T23:34:52+01:00 | commit 2025-09-10T23:34:52+01:00 | Rework continues
+c0ee7a7 | author 2025-09-10T22:58:45+01:00 | commit 2025-09-10T22:58:45+01:00 | Rework comences
+a591d5f | author 2025-08-04T23:14:22+01:00 | commit 2025-08-04T23:14:22+01:00 | Refactor
+830d003 | author 2025-08-04T22:48:07+01:00 | commit 2025-08-04T22:48:07+01:00 | Db minor
+2706866 | author 2025-08-04T22:28:39+01:00 | commit 2025-08-04T22:28:39+01:00 | First commit
+8e88b0e | author 2025-08-04T22:25:34+01:00 | commit 2025-08-04T22:25:34+01:00 | Initial commit

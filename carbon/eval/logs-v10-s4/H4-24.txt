@@ -1,0 +1,242 @@
+f47419f | author 2026-12-17T22:23:36+03:00 | commit 2026-12-17T22:23:36+03:00 | Merge pull request #67 from Maksim-Gr/fix/go-1.27.5-security
+e1eaf1d | author 2026-12-17T22:10:20+03:00 | commit 2026-12-17T22:10:20+03:00 | fix: require Go 1.27.5 security fixes
+949e3e9 | author 2026-12-04T09:23:36+03:00 | commit 2026-12-04T09:23:36+03:00 | Merge pull request #59 from Maksim-Gr/dependabot/github_actions/main/actions/upload-artifact-7.0.2
+37844f4 | author 2026-11-24T18:17:43+03:00 | commit 2026-11-24T18:17:43+03:00 | Merge pull request #65 from Maksim-Gr/fix/otel-vulnerability
+e75a4b3 | author 2026-11-24T18:13:58+03:00 | commit 2026-11-24T18:13:58+03:00 | fix: upgrade OpenTelemetry to address GO-2026-6974
+3524408 | author 2026-11-24T18:12:12+03:00 | commit 2026-11-24T18:12:12+03:00 | Merge pull request #62 from Maksim-Gr/ci/pr-only-integration
+f9e2d40 | author 2026-11-24T13:43:01+03:00 | commit 2026-11-24T13:43:01+03:00 | Merge pull request #64 from Maksim-Gr/dependabot/github_actions/main/actions/setup-go-7.1.0
+5f3af5f | author 2026-11-22T23:42:21+00:00 | commit 2026-11-22T23:42:21+00:00 | deps(ci): bump actions/setup-go from 7.0.0 to 7.1.0
+7417e0e | author 2026-11-16T13:28:08+03:00 | commit 2026-11-16T13:28:08+03:00 | Merge pull request #63 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-837b308fac
+964fbb8 | author 2026-11-15T23:42:36+00:00 | commit 2026-11-15T23:42:36+00:00 | deps(go): bump the go-minor-and-patch group across 1 directory with 2 updates
+39191d7 | author 2026-11-09T22:50:44+03:00 | commit 2026-11-09T22:50:44+03:00 | ci: limit change to PR-only integration tests
+b78afa3 | author 2026-11-09T22:48:57+03:00 | commit 2026-11-09T22:48:57+03:00 | ci: keep path filtering directly in the workflow
+1378deb | author 2026-11-09T22:43:00+03:00 | commit 2026-11-09T22:43:00+03:00 | ci: select validation jobs from changed paths
+fa82fa5 | author 2026-11-09T22:37:42+03:00 | commit 2026-11-09T22:37:42+03:00 | ci: run Docker integration tests only on pull requests
+d3f3dfe | author 2026-11-09T22:33:30+03:00 | commit 2026-11-09T22:33:30+03:00 | Merge pull request #61 from Maksim-Gr/feat/schema-registry
+03e5286 | author 2026-11-09T22:28:30+03:00 | commit 2026-11-09T22:28:30+03:00 | feat: add Schema Registry workflows
+bd35fd0 | author 2026-11-08T23:42:19+00:00 | commit 2026-11-08T23:42:19+00:00 | deps(ci): bump actions/upload-artifact from 6.0.0 to 7.0.2
+d9f8448 | author 2026-11-08T15:08:35+03:00 | commit 2026-11-08T15:08:35+03:00 | Merge pull request #58 from Maksim-Gr/ci/harden-validation-and-releases
+3bac735 | author 2026-11-07T15:28:17+03:00 | commit 2026-11-07T15:28:17+03:00 | test: isolate config home directory on Windows
+0f2a485 | author 2026-11-07T15:19:24+03:00 | commit 2026-11-07T15:19:24+03:00 | ci: gate releases and strengthen cross-platform validation
+ca146f4 | author 2026-11-01T22:03:25+03:00 | commit 2026-11-01T22:03:25+03:00 | Merge pull request #57 from Maksim-Gr/docs/remove-readme-banner
+4307ff3 | author 2026-11-01T22:01:00+03:00 | commit 2026-11-01T22:01:00+03:00 | docs: remove banner and simplify README
+c79c332 | author 2026-10-30T23:10:36+03:00 | commit 2026-10-30T23:10:36+03:00 | Merge pull request #56 from Maksim-Gr/fix/operational-safeguards
+435ac90 | author 2026-10-30T23:00:27+03:00 | commit 2026-10-30T23:00:27+03:00 | fix: harden connector operations and credential persistence
+bb39733 | author 2026-10-23T10:18:01+03:00 | commit 2026-10-23T10:18:01+03:00 | Merge pull request #55 from Maksim-Gr/chore/release-v2.0.0
+477559a | author 2026-10-23T10:15:22+03:00 | commit 2026-10-23T10:15:22+03:00 | docs: changelog for v2.0.0
+587e2fa | author 2026-10-23T09:44:02+03:00 | commit 2026-10-23T09:44:02+03:00 | Merge pull request #51 from Maksim-Gr/refactor/connector-submission
+bf045bc | author 2026-10-22T20:29:07+03:00 | commit 2026-10-22T20:29:07+03:00 | refactor(connector): own the create request body in the client
+c355ecc | author 2026-10-19T07:28:12+03:00 | commit 2026-10-19T07:28:12+03:00 | Merge pull request #50 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-f24abe0c1b
+e4655ce | author 2026-10-18T23:42:29+00:00 | commit 2026-10-18T23:42:29+00:00 | deps(go): bump golang.org/x/term
+963e3e2 | author 2026-10-13T10:37:38+03:00 | commit 2026-10-13T10:37:38+03:00 | Merge pull request #49 from Maksim-Gr/fix/review-findings
+3b9af68 | author 2026-10-11T15:52:41+03:00 | commit 2026-10-11T15:52:41+03:00 | revert: drop health-check --fail-on-unhealthy
+48eaace | author 2026-10-10T14:41:52+03:00 | commit 2026-10-10T14:41:52+03:00 | style: trim explanatory comments to essentials
+8fd1a35 | author 2026-10-10T14:33:58+03:00 | commit 2026-10-10T14:33:58+03:00 | ci: bump golangci-lint to v2.14.0
+9c15dc7 | author 2026-10-10T14:23:24+03:00 | commit 2026-10-10T14:23:24+03:00 | docs: update changelog
+ddb4f31 | author 2026-10-10T14:21:36+03:00 | commit 2026-10-10T14:21:36+03:00 | ci: run tests before releasing; check go.mod tidiness in CI
+cda00bf | author 2026-10-10T14:21:12+03:00 | commit 2026-10-10T14:21:12+03:00 | fix(create): wrap flat config files before POST /connectors
+f2ca1dc | author 2026-10-10T14:17:41+03:00 | commit 2026-10-10T14:17:41+03:00 | fix(create): mask more credential-like fields in the plugin wizard
+b6eb3e2 | author 2026-10-10T14:17:25+03:00 | commit 2026-10-10T14:17:25+03:00 | fix(update): stop waiting for the connector on Ctrl+C
+049b5c9 | author 2026-10-10T14:17:10+03:00 | commit 2026-10-10T14:17:10+03:00 | fix(spinner): don't draw when stderr is not a terminal
+27ed24a | author 2026-10-10T14:17:00+03:00 | commit 2026-10-10T14:17:00+03:00 | fix(api): show Kafka Connect's error message instead of raw JSON
+80767a7 | author 2026-10-10T14:16:30+03:00 | commit 2026-10-10T14:16:30+03:00 | feat: align task restart, connector update and task get with other commands
+997ec08 | author 2026-10-10T14:16:20+03:00 | commit 2026-10-10T14:16:20+03:00 | style: drop unneeded nolint directive
+84616cf | author 2026-10-10T14:15:15+03:00 | commit 2026-10-10T14:15:15+03:00 | test: skip integration tests in -short mode or without Docker
+3cbc42d | author 2026-10-10T14:15:04+03:00 | commit 2026-10-10T14:15:04+03:00 | perf(health-check): read task traces from the status response
+2825aff | author 2026-10-10T14:14:22+03:00 | commit 2026-10-10T14:14:22+03:00 | feat(health-check): add --fail-on-unhealthy for CI and monitoring
+c985a2a | author 2026-10-10T14:13:46+03:00 | commit 2026-10-10T14:13:46+03:00 | fix: print health-check and wizard field list in sorted order
+c0a8bc0 | author 2026-10-10T14:10:55+03:00 | commit 2026-10-10T14:10:55+03:00 | fix(root): report malformed config instead of re-running setup
+9ffb5ef | author 2026-10-10T14:10:22+03:00 | commit 2026-10-10T14:10:22+03:00 | fix(config): keep Schema Registry URL when re-running config set
+ac4f9c8 | author 2026-10-10T14:05:37+03:00 | commit 2026-10-10T14:05:37+03:00 | fix(api): escape connector names and plugin classes in URL paths
+73f1e07 | author 2026-09-25T10:51:03+03:00 | commit 2026-09-25T10:51:03+03:00 | Merge pull request #48 from Maksim-Gr/feature/env-var-config
+0f10f45 | author 2026-09-25T10:43:08+03:00 | commit 2026-09-25T10:43:08+03:00 | feat: override config with KKON_* environment variables
+a451265 | author 2026-09-22T15:42:42+03:00 | commit 2026-09-22T15:42:42+03:00 | Merge pull request #47 from Maksim-Gr/chore/go-1.27
+6d3acf3 | author 2026-09-22T15:33:26+03:00 | commit 2026-09-22T15:33:26+03:00 | ci: bump golangci-lint to v2.13.2
+8dc2a10 | author 2026-09-22T15:23:19+03:00 | commit 2026-09-22T15:23:19+03:00 | chore: bump Go to 1.27
+5694d82 | author 2026-09-03T14:41:14+03:00 | commit 2026-09-03T14:41:14+03:00 | Merge pull request #46 from Maksim-Gr/feature/schema-registry-support
+c81231a | author 2026-08-29T11:33:03+03:00 | commit 2026-08-29T11:33:03+03:00 | style: trim explanatory comments to essentials
+9e294ea | author 2026-08-29T11:27:28+03:00 | commit 2026-08-29T11:27:28+03:00 | feat: add Schema Registry converter prompt to the create wizard
+c59cb76 | author 2026-08-29T08:43:25+03:00 | commit 2026-08-29T08:43:25+03:00 | Merge pull request #45 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-3a2e2cb45c
+acd5057 | author 2026-08-23T23:42:53+00:00 | commit 2026-08-23T23:42:53+00:00 | deps(go): bump github.com/stretchr/testify
+8326540 | author 2026-08-22T11:10:23+03:00 | commit 2026-08-22T11:10:23+03:00 | Merge pull request #44 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-4f196b73c4
+bcaafc4 | author 2026-08-16T23:42:43+00:00 | commit 2026-08-16T23:42:43+00:00 | deps(go): bump github.com/testcontainers/testcontainers-go
+8ad19bf | author 2026-07-21T23:08:21+03:00 | commit 2026-07-21T23:08:21+03:00 | Merge pull request #43 from Maksim-Gr/dependabot/github_actions/main/actions/setup-go-7
+7e763d4 | author 2026-07-20T02:14:48+00:00 | commit 2026-07-20T02:14:48+00:00 | deps(ci): bump actions/setup-go from 6 to 7
+2ac41e4 | author 2026-07-11T13:33:42+03:00 | commit 2026-07-11T13:33:42+03:00 | Merge pull request #42 from Maksim-Gr/docs/help-examples
+c57150d | author 2026-07-10T14:48:33+03:00 | commit 2026-07-10T14:48:33+03:00 | docs: add examples and polish help text across all commands
+1907a75 | author 2026-07-07T10:06:14+03:00 | commit 2026-07-07T10:06:14+03:00 | Merge pull request #41 from Maksim-Gr/chore/v2.0.0-release-notes
+de4d647 | author 2026-07-03T15:20:56+03:00 | commit 2026-07-03T15:20:56+03:00 | chore: prepare v2.0.0 release notes
+d3391fb | author 2026-07-03T14:50:35+03:00 | commit 2026-07-03T14:50:35+03:00 | Merge pull request #38 from Maksim-Gr/fix/dry-run-json-output-consistency
+8a0deae | author 2026-07-03T14:50:16+03:00 | commit 2026-07-03T14:50:16+03:00 | Merge pull request #39 from Maksim-Gr/docs/readme-plugin-create-update
+8a47d30 | author 2026-07-03T14:47:51+03:00 | commit 2026-07-03T14:47:51+03:00 | Merge pull request #40 from Maksim-Gr/feat/prompt-all-required-plugin-fields
+c9565fa | author 2026-07-03T14:29:19+03:00 | commit 2026-07-03T14:29:19+03:00 | feat: surface every required field in the plugin create wizard
+8a39b9b | author 2026-07-03T14:15:01+03:00 | commit 2026-07-03T14:15:01+03:00 | docs: update README for bulk ops/plugin-create/exit codes, refresh demo gif
+546a484 | author 2026-07-03T13:52:40+03:00 | commit 2026-07-03T13:52:40+03:00 | fix: make --dry-run respect --output json, add backup json support
+e404ea9 | author 2026-07-03T13:34:30+03:00 | commit 2026-07-03T13:34:30+03:00 | Merge pull request #37 from Maksim-Gr/feat/create-from-plugin
+591cd3c | author 2026-07-03T13:19:17+03:00 | commit 2026-07-03T13:19:17+03:00 | Merge pull request #33 from Maksim-Gr/chore/exit-codes-and-output
+3617a16 | author 2026-07-02T21:12:27+03:00 | commit 2026-07-02T21:12:27+03:00 | feat: create connector from any installed plugin
+25b7393 | author 2026-07-02T20:58:59+03:00 | commit 2026-07-02T20:58:59+03:00 | feat: bulk operations for pause, resume, restart, delete
+c4bc127 | author 2026-07-02T20:54:21+03:00 | commit 2026-07-02T20:54:21+03:00 | feat: resilient restore with per-connector results
+f93337f | author 2026-07-02T20:50:22+03:00 | commit 2026-07-02T20:50:22+03:00 | feat: exit codes, consistent dry-run, clean JSON output
+a8ff947 | author 2026-07-01T15:37:37+03:00 | commit 2026-07-01T15:37:37+03:00 | Merge pull request #32 from Maksim-Gr/feat/connector-restore-and-plugins
+699ad7e | author 2026-07-01T15:32:44+03:00 | commit 2026-07-01T15:32:44+03:00 | feat: add connector restore and plugins commands
+54e8f84 | author 2026-07-01T15:08:27+03:00 | commit 2026-07-01T15:08:27+03:00 | Merge pull request #31 from Maksim-Gr/feat/single-call-list-with-status-action
+d1b5d84 | author 2026-07-01T15:01:07+03:00 | commit 2026-07-01T15:01:07+03:00 | feat: remove Show status from list menu; update demo gif
+3af84bd | author 2026-07-01T14:35:25+03:00 | commit 2026-07-01T14:35:25+03:00 | fix: rename ConnectorExpanded to ExpandedEntry; loop action menu after show status/config
+f9b9c45 | author 2026-07-01T14:28:50+03:00 | commit 2026-07-01T14:28:50+03:00 | feat: collapse connector list to single API call and add Show status action
+3535da7 | author 2026-06-30T14:24:24+03:00 | commit 2026-06-30T14:24:24+03:00 | Merge pull request #29 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-40de81924e
+390fd7e | author 2026-06-28T23:42:28+00:00 | commit 2026-06-28T23:42:28+00:00 | deps(go): bump github.com/testcontainers/testcontainers-go
+ec0efee | author 2026-06-27T14:33:51+03:00 | commit 2026-06-27T14:33:51+03:00 | Merge pull request #30 from Maksim-Gr/docs/readme-banner-demo
+a5c6bd0 | author 2026-06-27T14:06:14+03:00 | commit 2026-06-27T14:06:14+03:00 | docs: add banner image and demo gif to README
+deaee11 | author 2026-06-22T10:24:57+03:00 | commit 2026-06-22T10:24:57+03:00 | Merge pull request #28 from Maksim-Gr/dependabot/github_actions/main/golangci/golangci-lint-action-9
+fbfdca9 | author 2026-06-22T10:24:32+03:00 | commit 2026-06-22T10:24:32+03:00 | Merge pull request #27 from Maksim-Gr/dependabot/github_actions/main/actions/checkout-7
+72da233 | author 2026-06-21T23:42:07+00:00 | commit 2026-06-21T23:42:07+00:00 | deps(ci): bump golangci/golangci-lint-action from 7 to 9
+8c7a538 | author 2026-06-21T23:42:05+00:00 | commit 2026-06-21T23:42:05+00:00 | deps(ci): bump actions/checkout from 6 to 7
+ff00822 | author 2026-06-15T14:38:06+03:00 | commit 2026-06-15T14:38:06+03:00 | Merge pull request #26 from Maksim-Gr/feat/edit-from-list
+e7ba6ae | author 2026-06-15T12:54:27+03:00 | commit 2026-06-15T12:54:41+03:00 | feat(connector): add edit option to list and verify-or-revert on update
+fddfce2 | author 2026-06-15T08:34:56+03:00 | commit 2026-06-15T08:34:56+03:00 | Merge pull request #25 from Maksim-Gr/chore/readiness-tier1-tier2
+6c0afc1 | author 2026-06-15T08:31:29+03:00 | commit 2026-06-15T08:31:29+03:00 | ci: drop removed exclude-use-default key for golangci-lint v2
+96129d5 | author 2026-06-15T08:05:44+03:00 | commit 2026-06-15T08:05:44+03:00 | ci: use golangci-lint-action@v7 for golangci-lint v2
+f2cd0ec | author 2026-06-15T07:48:15+03:00 | commit 2026-06-15T07:48:37+03:00 | chore: production readiness improvements (tier 1 & 2)
+ed5ec01 | author 2026-06-14T20:39:36+03:00 | commit 2026-06-14T20:39:36+03:00 | Merge pull request #24 from Maksim-Gr/docs/connector-lifecycle-commands
+4b038e0 | author 2026-06-14T20:38:08+03:00 | commit 2026-06-14T20:38:08+03:00 | docs: document connector pause/resume/restart commands
+412c643 | author 2026-06-14T20:33:05+03:00 | commit 2026-06-14T20:33:05+03:00 | Merge pull request #23 from Maksim-Gr/rebrand/kkon
+576aa42 | author 2026-06-14T20:26:17+03:00 | commit 2026-06-14T20:26:17+03:00 | refactor: rename project to kkon for discoverability
+d5812eb | author 2026-06-12T09:47:18+03:00 | commit 2026-06-12T09:47:18+03:00 | Merge pull request #22 from Maksim-Gr/chore/release-v1.0.1
+16afc47 | author 2026-06-12T09:43:48+03:00 | commit 2026-06-12T09:43:48+03:00 | chore: prepare v1.0.1 release notes
+75a55fc | author 2026-06-12T09:41:36+03:00 | commit 2026-06-12T09:41:36+03:00 | Merge pull request #21 from Maksim-Gr/feat/connector-lifecycle-and-quickwins
+91b5864 | author 2026-06-11T23:24:56+03:00 | commit 2026-06-11T23:24:56+03:00 | feat: connector lifecycle ops, version cmd, state filter, config validation
+086c5a0 | author 2026-05-28T23:09:26+03:00 | commit 2026-05-28T23:09:26+03:00 | Merge pull request #20 from Maksim-Gr/fix/context-propagation-create
+bbae199 | author 2026-05-28T23:05:30+03:00 | commit 2026-05-28T23:05:30+03:00 | fix: propagate cobra command context to SubmitConnector calls
+08f27c7 | author 2026-05-18T14:22:50+03:00 | commit 2026-05-18T14:22:50+03:00 | Merge pull request #19 from Maksim-Gr/feat/output-json-test-improvements
+a164c09 | author 2026-05-18T14:15:59+03:00 | commit 2026-05-18T14:15:59+03:00 | fix(tests): correctly deserialize nested task id from Kafka Connect API
+aa10025 | author 2026-05-18T14:04:46+03:00 | commit 2026-05-18T14:05:37+03:00 | feat: add --output json flag, fix integration tests, update README
+225a8cd | author 2026-05-07T19:35:37+03:00 | commit 2026-05-07T19:35:49+03:00 | docs: update README for v0.2.0
+783c9cb | author 2026-04-27T09:27:18+03:00 | commit 2026-04-27T09:27:18+03:00 | Merge pull request #18 from Maksim-Gr/ux/cli-improvements-v2
+5d8a36c | author 2026-04-27T09:21:31+03:00 | commit 2026-04-27T09:21:31+03:00 | fix(ux): clarify full trace hint message in health-check
+e68a94e | author 2026-04-27T09:20:20+03:00 | commit 2026-04-27T09:20:20+03:00 | fix(ux): show full trace hint in health-check for failed tasks
+6ff4c7c | author 2026-04-27T09:16:29+03:00 | commit 2026-04-27T09:16:29+03:00 | fix(ux): move cancel option to bottom of select prompts
+392107f | author 2026-04-27T09:14:58+03:00 | commit 2026-04-27T09:14:58+03:00 | fix(ux): add cancel option to all interactive select prompts
+dba98bb | author 2026-04-27T09:05:13+03:00 | commit 2026-04-27T09:05:13+03:00 | feat(ux): add status badges, spinners, diff view, and test-connection
+c8769fd | author 2026-04-18T14:00:29+03:00 | commit 2026-04-18T14:00:29+03:00 | Merge pull request #17 from Maksim-Gr/fix/lint-issues
+c327832 | author 2026-04-18T13:50:51+03:00 | commit 2026-04-18T13:52:49+03:00 | fix(lint): resolve all 63 golangci-lint issues
+52e9c30 | author 2026-04-13T20:32:34+03:00 | commit 2026-04-13T20:32:34+03:00 | Merge pull request #16 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-5235e8292c
+9bc1133 | author 2026-04-12T23:42:39+00:00 | commit 2026-04-12T23:42:39+00:00 | deps(go): bump github.com/testcontainers/testcontainers-go
+8b7f31c | author 2026-04-06T22:11:49+03:00 | commit 2026-04-06T22:11:49+03:00 | Merge pull request #15 from Maksim-Gr/refactor/model-improvements
+c91163e | author 2026-04-04T13:28:41+03:00 | commit 2026-04-04T14:21:15+03:00 | refactor(model): extract named types and fix config map types
+58411d5 | author 2026-03-23T11:15:59+03:00 | commit 2026-03-23T11:15:59+03:00 | Merge pull request #14 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-26e3e32f06
+cad7680 | author 2026-03-22T23:42:32+00:00 | commit 2026-03-22T23:42:32+00:00 | deps(go): bump github.com/fatih/color in the go-minor-and-patch group
+881f560 | author 2026-03-19T12:57:26+03:00 | commit 2026-03-19T12:57:26+03:00 | Merge pull request #13 from Maksim-Gr/dev/pr-temlate
+4c70f49 | author 2026-03-19T12:52:05+03:00 | commit 2026-03-19T12:52:05+03:00 | dev/create pr template
+777cfa4 | author 2026-03-18T18:30:49+03:00 | commit 2026-03-18T18:30:49+03:00 | Merge pull request #12 from Maksim-Gr/refactor/error-handler-impr
+b0d1790 | author 2026-03-18T15:03:43+03:00 | commit 2026-03-18T15:03:43+03:00 | refactor/change erorr handler
+e6b04e6 | author 2026-03-17T23:06:00+03:00 | commit 2026-03-17T23:06:00+03:00 | fix: formatting issue
+3500bf3 | author 2026-03-16T13:12:02+03:00 | commit 2026-03-16T13:12:02+03:00 | chore: add new tempaltes for create
+c716666 | author 2026-03-16T13:02:39+03:00 | commit 2026-03-16T13:07:26+03:00 | chore: remove old one
+072063e | author 2026-03-16T13:02:27+03:00 | commit 2026-03-16T13:07:26+03:00 | chore: update linter config
+ad1299d | author 2026-03-16T09:54:05+03:00 | commit 2026-03-16T09:54:05+03:00 | Merge pull request #11 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-c1b85cb431
+ec1c34e | author 2026-03-15T23:42:33+00:00 | commit 2026-03-15T23:42:33+00:00 | deps(go): bump github.com/testcontainers/testcontainers-go
+8116f5d | author 2026-03-15T12:53:53+03:00 | commit 2026-03-15T12:53:53+03:00 | chore: use maps copy instead of for loop
+45dde09 | author 2026-03-15T12:50:48+03:00 | commit 2026-03-15T12:50:48+03:00 | chore: update golint rules && apply autofix
+542904b | author 2026-03-13T19:16:37+03:00 | commit 2026-03-13T19:16:37+03:00 | Merge pull request #10 from Maksim-Gr/refactor/codebase-improvements
+b417a3c | author 2026-03-13T19:09:41+03:00 | commit 2026-03-13T19:09:59+03:00 | refactor: context propagation, error handling, output polish, dead code removal, task ID validation
+98b883a | author 2026-03-13T10:51:49+03:00 | commit 2026-03-13T10:51:49+03:00 | chore: update README.md
+8ccb93c | author 2026-03-12T14:53:28+03:00 | commit 2026-03-12T14:53:28+03:00 | Merge pull request #9 from Maksim-Gr/refactor/config-group-restructure
+72b1082 | author 2026-03-12T13:50:23+03:00 | commit 2026-03-12T13:50:30+03:00 | refactor: restructure config subcommand group
+a4659c2 | author 2026-03-12T12:38:59+03:00 | commit 2026-03-12T12:38:59+03:00 | Merge pull request #8 from Maksim-Gr/feat/connector-update
+f5bc0aa | author 2026-03-12T12:38:22+03:00 | commit 2026-03-12T12:38:22+03:00 | Merge pull request #7 from Maksim-Gr/ux/cli-improvements
+f355757 | author 2026-03-12T11:06:33+03:00 | commit 2026-03-12T11:06:33+03:00 | feat: add interactive connector update command
+c4cd0e2 | author 2026-03-12T10:53:34+03:00 | commit 2026-03-12T10:53:34+03:00 | docs: update README to reflect interactive delete and removed stub templates
+78eaef9 | author 2026-03-12T10:48:40+03:00 | commit 2026-03-12T10:48:40+03:00 | chore: change minir ux imporvmnets
+43f599f | author 2026-03-12T10:40:05+03:00 | commit 2026-03-12T10:40:13+03:00 | ux: improve CLI output consistency and interactivity
+74f53ad | author 2026-03-11T11:04:18+03:00 | commit 2026-03-11T11:04:18+03:00 | Merge pull request #6 from Maksim-Gr/dependabot/github_actions/main/goreleaser/goreleaser-action-7
+1f236f0 | author 2026-03-08T23:42:26+00:00 | commit 2026-03-08T23:42:26+00:00 | deps(ci): bump goreleaser/goreleaser-action from 6 to 7
+c374402 | author 2026-03-08T08:38:55+03:00 | commit 2026-03-08T08:38:55+03:00 | chore: update releaser
+87b5ddc | author 2026-03-08T08:16:52+03:00 | commit 2026-03-08T08:16:52+03:00 | devops: update releaser
+fc964d1 | author 2026-03-07T23:09:43+03:00 | commit 2026-03-07T23:09:43+03:00 | chore: fix release issues
+323837f | author 2026-03-07T23:06:06+03:00 | commit 2026-03-07T23:06:06+03:00 | chore: udpate readme
+200803c | author 2026-03-07T23:01:06+03:00 | commit 2026-03-07T23:01:06+03:00 | chore: prep for pre-release
+037328e | author 2026-03-07T22:45:40+03:00 | commit 2026-03-07T22:45:40+03:00 | fix: udpate utils for failing tests
+c940138 | author 2026-03-07T22:33:56+03:00 | commit 2026-03-07T22:33:56+03:00 | chore: fix config && style fixes
+094d155 | author 2026-03-07T09:14:42+03:00 | commit 2026-03-07T09:15:20+03:00 | fix: resolve bugs and code quality issues from review
+06c8b7e | author 2026-03-05T21:55:21+03:00 | commit 2026-03-05T21:55:21+03:00 | Merge pull request #4 from Maksim-Gr/dependabot/github_actions/main/actions/checkout-6
+b4a9a08 | author 2026-03-05T21:54:31+03:00 | commit 2026-03-05T21:54:31+03:00 | Merge pull request #5 from Maksim-Gr/dependabot/go_modules/main/go-minor-and-patch-244d5018e0
+99a22c7 | author 2026-03-05T05:56:07+00:00 | commit 2026-03-05T05:56:07+00:00 | deps(ci): bump actions/checkout from 5 to 6
+f4a541b | author 2026-03-05T08:55:56+03:00 | commit 2026-03-05T08:55:56+03:00 | devops: bump setup version for workflow
+9b56ae2 | author 2026-03-05T08:54:49+03:00 | commit 2026-03-05T08:54:49+03:00 | devops: modify ci
+b7383eb | author 2026-03-05T05:47:19+00:00 | commit 2026-03-05T05:47:19+00:00 | deps(go): bump the go-minor-and-patch group with 3 updates
+ff46b91 | author 2026-03-05T08:46:20+03:00 | commit 2026-03-05T08:46:20+03:00 | chore: chore add dependabot.yml
+89c1783 | author 2026-02-15T23:08:28+03:00 | commit 2026-02-15T23:08:28+03:00 | chore: update  version for 1.26
+d6b5f84 | author 2026-02-15T22:48:39+03:00 | commit 2026-02-15T22:48:39+03:00 | chore: minor changes for CLI tool
+9580a14 | author 2026-02-12T21:43:41+03:00 | commit 2026-02-12T21:43:41+03:00 | chore: change config for V2 version
+b2ca079 | author 2026-02-11T20:09:22+03:00 | commit 2026-02-11T20:09:22+03:00 | chore: create docs files for repo
+8e04c17 | author 2026-02-09T23:05:11+03:00 | commit 2026-02-09T23:05:11+03:00 | chore: update workflow
+2dd13d4 | author 2026-02-09T22:59:37+03:00 | commit 2026-02-09T22:59:37+03:00 | Enhance Go workflow for multi-version support
+20ce1c8 | author 2026-02-09T22:52:00+03:00 | commit 2026-02-09T22:52:00+03:00 | fix: tests && flag option
+0b62bfa | author 2026-02-09T22:43:41+03:00 | commit 2026-02-09T22:43:41+03:00 | chore: add create from file
+19e296f | author 2026-02-09T22:36:17+03:00 | commit 2026-02-09T22:36:17+03:00 | chore: remove tui and related files && add basic auth in case
+c112208 | author 2026-02-05T21:37:52+03:00 | commit 2026-02-05T21:37:52+03:00 | chore: update Changelog
+1b8650d | author 2026-02-05T21:29:18+03:00 | commit 2026-02-05T21:29:18+03:00 | chore: change structure for cmd && add task commands
+2ef7b3d | author 2026-02-05T10:42:29+03:00 | commit 2026-02-05T10:42:29+03:00 | fix: update tui version for the client
+130e82c | author 2026-02-05T10:30:11+03:00 | commit 2026-02-05T10:30:11+03:00 | chore: make structure a bit more modular with new client and status handling
+0e271ab | author 2026-02-05T09:16:14+03:00 | commit 2026-02-05T09:16:14+03:00 | chore: prepare for task commnads && implement client
+799919b | author 2026-02-04T23:23:47+03:00 | commit 2026-02-04T23:23:47+03:00 | chore: change name for the tool
+eb6b2a7 | author 2026-02-04T23:20:39+03:00 | commit 2026-02-04T23:20:39+03:00 | fix: change minor conflicting flag
+261facd | author 2026-02-01T18:52:26+03:00 | commit 2026-02-01T18:52:26+03:00 | Merge pull request #2 from Maksim-Gr/chore/add-edit-functionality
+8885ef4 | author 2026-02-01T18:51:15+03:00 | commit 2026-02-01T18:51:15+03:00 | chore: add tui view mode as exp
+0b6fef4 | author 2026-02-01T15:28:51+03:00 | commit 2026-02-01T15:28:51+03:00 | chore: make terminal width and height
+5db0d39 | author 2026-02-01T15:25:52+03:00 | commit 2026-02-01T15:25:52+03:00 | chore: update footer style
+72c59ef | author 2026-02-01T15:23:50+03:00 | commit 2026-02-01T15:23:50+03:00 | fix: chore change style
+53a6c63 | author 2026-01-31T22:57:52+03:00 | commit 2026-01-31T22:57:52+03:00 | chore: add spinner delay for tests
+4878bd9 | author 2026-01-31T22:46:44+03:00 | commit 2026-01-31T22:46:44+03:00 | chore: add some tui functionality for backup
+aeab5f6 | author 2026-01-31T20:15:36+03:00 | commit 2026-01-31T20:15:36+03:00 | chore: add tui functionality for cli backup as a test
+854f937 | author 2025-12-06T22:42:49+03:00 | commit 2025-12-06T22:42:49+03:00 | chore: change command structure for cli
+cf7a81c | author 2025-12-05T08:22:28+03:00 | commit 2025-12-05T08:22:28+03:00 | feature: add CODEOWNERS
+98a1ef8 | author 2025-12-05T08:18:09+03:00 | commit 2025-12-05T08:18:09+03:00 | upgrade: README.md
+7c48da5 | author 2025-12-04T21:40:08+03:00 | commit 2025-12-04T21:40:08+03:00 | Merge pull request #1 from Maksim-Gr/chore/change-project-structure
+4ce7443 | author 2025-12-04T21:38:46+03:00 | commit 2025-12-04T21:38:46+03:00 | chore: remove redundant structure
+ee257a1 | author 2025-12-04T20:26:31+03:00 | commit 2025-12-04T20:26:31+03:00 | chore: move structs to the different file
+445fe6d | author 2025-12-04T20:24:40+03:00 | commit 2025-12-04T20:24:40+03:00 | chore: reorder structure for tests
+c96ec84 | author 2025-12-03T23:08:13+03:00 | commit 2025-12-03T23:08:13+03:00 | chore: fix missing imports
+97b0718 | author 2025-12-03T23:05:38+03:00 | commit 2025-12-03T23:05:38+03:00 | chore: refactor project structure
+16eeeb4 | author 2025-12-02T19:39:49+03:00 | commit 2025-12-02T19:39:49+03:00 | chore: change project structure
+d4b204b | author 2025-12-01T19:56:21+03:00 | commit 2025-12-01T19:56:21+03:00 | chore: add test for config
+031c3e7 | author 2025-12-01T19:50:12+03:00 | commit 2025-12-01T19:50:12+03:00 | chore: show connector configs
+a68445b | author 2025-11-22T14:11:57+03:00 | commit 2025-11-22T14:11:57+03:00 | chore: add username && password for config
+467cd54 | author 2025-11-21T20:17:05+03:00 | commit 2025-11-21T20:17:05+03:00 | chore: add keep current config
+cee9def | author 2025-10-18T16:57:57+03:00 | commit 2025-10-18T16:57:57+03:00 | tests: update incorrect endpoint for submit/delete/dump methods
+eb27f33 | author 2025-10-18T14:29:23+03:00 | commit 2025-10-18T14:29:23+03:00 | chore: delete command with required flag
+e8a428e | author 2025-10-16T09:25:37+03:00 | commit 2025-10-16T09:25:37+03:00 | chore: scaffold delete command
+1b8aa97 | author 2025-10-15T22:33:39+03:00 | commit 2025-10-15T22:33:39+03:00 | chore: add static checks for makefile
+5ab4260 | author 2025-10-15T22:02:20+03:00 | commit 2025-10-15T22:02:20+03:00 | test: add testing for validate url method
+92773d4 | author 2025-10-15T21:58:40+03:00 | commit 2025-10-15T21:58:40+03:00 | chore: add validate url option
+8743dc6 | author 2025-10-14T23:06:10+03:00 | commit 2025-10-14T23:06:10+03:00 | chore: add validation for host
+9ba9216 | author 2025-10-14T22:55:58+03:00 | commit 2025-10-14T22:55:58+03:00 | chore: add global dry-run option
+1ea2e2b | author 2025-08-25T22:30:58+03:00 | commit 2025-08-25T22:30:58+03:00 | chore: start making dry-run mode for configure.go
+c6d67d3 | author 2025-08-25T22:19:47+03:00 | commit 2025-08-25T22:19:47+03:00 | chore: add testing for dump connector
+8cffc7b | author 2025-07-22T22:39:20+03:00 | commit 2025-07-22T22:39:20+03:00 | chore: add test cases for dump
+9802ee2 | author 2025-07-20T21:41:47+03:00 | commit 2025-07-20T21:41:47+03:00 | chore: update structure && make config.json be dynamic
+f0acf36 | author 2025-07-20T09:15:25+03:00 | commit 2025-07-20T09:15:25+03:00 | todo: add command for showing current config for tool
+ce7b724 | author 2025-07-20T09:05:20+03:00 | commit 2025-07-20T09:05:20+03:00 | chore: change description for the command
+ded7b8c | author 2025-07-19T20:13:28+03:00 | commit 2025-07-19T20:13:28+03:00 | chore: add dump logic for retrieving config
+3051bdd | author 2025-06-21T22:55:43+03:00 | commit 2025-06-21T22:55:43+03:00 | chore: dump param
+ac47690 | author 2025-06-01T22:37:07+03:00 | commit 2025-06-01T22:37:07+03:00 | chore: dump method for storing config from api
+cec69d2 | author 2025-06-01T22:22:51+03:00 | commit 2025-06-01T22:22:51+03:00 | fix: rename file
+944bdff | author 2025-05-24T14:31:43+03:00 | commit 2025-05-24T14:31:43+03:00 | chore: change slightly project structure
+353e3cf | author 2025-05-17T14:38:27+03:00 | commit 2025-05-17T14:38:27+03:00 | chore(test): change makefile && adjust methods
+2f50036 | author 2025-05-17T14:02:24+03:00 | commit 2025-05-17T14:02:24+03:00 | test(list): remove obsolete hostnames
+ebd8eaf | author 2025-05-16T23:27:18+03:00 | commit 2025-05-16T23:27:18+03:00 | test(list): refactor test containers
+e9754ed | author 2025-05-16T14:48:35+03:00 | commit 2025-05-16T14:48:35+03:00 | test(kafkaconnect): test method for interacting with kafka connect api
+0f6b895 | author 2025-05-13T12:38:30+03:00 | commit 2025-05-13T12:38:30+03:00 | chore(statusCmd): update roadmap for tool
+1ca427b | author 2025-05-13T09:18:41+03:00 | commit 2025-05-13T09:18:41+03:00 | chore(statusCmd): get all statuses for kafka connect api
+5dd6aae | author 2025-05-11T20:55:52+03:00 | commit 2025-05-11T20:55:52+03:00 | chore(statusCmd): add status command for checking status connector
+4d87911 | author 2025-05-06T10:59:04+03:00 | commit 2025-05-06T10:59:04+03:00 | chore(README): update roadmap for connector
+96553e4 | author 2025-05-06T10:56:10+03:00 | commit 2025-05-06T10:56:10+03:00 | chore(list): add list command to get running connectors
+5871f66 | author 2025-04-28T22:23:57+03:00 | commit 2025-04-28T22:23:57+03:00 | chore(configure): save api endpoint to file for submitting connector
+c95bbef | author 2025-04-28T20:31:40+03:00 | commit 2025-04-28T20:31:40+03:00 | chore(configure): add configure command for setting up REST API URL
+2a98f9a | author 2025-04-28T09:51:40+03:00 | commit 2025-04-28T09:51:40+03:00 | chore(list-connectors): add boilerplate code for first connector
+12d79bf | author 2025-04-27T20:33:20+03:00 | commit 2025-04-27T20:33:20+03:00 | chore(list-connectors): add README.md && survey
+9838324 | author 2025-04-27T20:32:11+03:00 | commit 2025-04-27T20:32:11+03:00 | remove .idea
+13f0422 | author 2025-04-27T14:53:33+03:00 | commit 2025-04-27T14:53:33+03:00 | chore(list-connectors): replace for using survey lib
+a52947c | author 2025-04-27T14:48:51+03:00 | commit 2025-04-27T14:48:51+03:00 | chore: create simple structure for cli tool
+4d22de1 | author 2025-04-27T14:14:50+03:00 | commit 2025-04-27T14:14:50+03:00 | Initial commit

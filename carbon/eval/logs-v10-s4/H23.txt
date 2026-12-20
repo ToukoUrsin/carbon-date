@@ -1,0 +1,205 @@
+b060d3a | author 2026-12-12T06:20:38-05:00 | commit 2026-12-12T06:26:49-05:00 | chore(release): 3.1.1
+970235e | author 2026-12-12T11:18:57+00:00 | commit 2026-12-12T06:18:57-05:00 | fix: relax windows-sys dependency version constraints (#235)
+bb6dbca | author 2026-12-08T21:25:29-05:00 | commit 2026-12-08T21:31:07-05:00 | chore(release): 3.1.0
+10863c9 | author 2026-12-08T20:33:59-05:00 | commit 2026-12-08T21:22:09-05:00 | feat: add new shallow directory cursor API
+1c7788f | author 2026-12-08T16:44:15-05:00 | commit 2026-12-08T17:02:41-05:00 | chore: rejigger module definition
+a2b43cf | author 2026-12-08T16:22:56-05:00 | commit 2026-12-08T17:02:41-05:00 | fix: add support for `statx` on Linux (#228)
+e84e2e7 | author 2026-12-08T15:44:10-05:00 | commit 2026-12-08T15:48:43-05:00 | fix: build on `i686-linux-android` and `armv7-linux-androideabi`
+c9b5568 | author 2026-12-07T21:27:43-05:00 | commit 2026-12-07T21:27:43-05:00 | chore: remove old breadcrumbs
+5afe4c8 | author 2026-12-07T21:24:48-05:00 | commit 2026-12-07T21:26:18-05:00 | chore(release): 3.0.0
+85a9d66 | author 2019-05-07T18:15:29-04:00 | commit 2026-12-07T21:21:08-05:00 | feat!: rewrite the entire crate
+c00aa73 | author 2026-11-20T22:06:21-05:00 | commit 2026-11-20T22:06:21-05:00 | chore(release): 2.5.1
+3247c3a | author 2026-11-20T22:03:33-05:00 | commit 2026-11-20T22:03:33-05:00 | chore: fix warnings
+efd1012 | author 2026-11-20T21:22:51-05:00 | commit 2026-11-20T21:22:51-05:00 | fix: detect symlink loops above the root of the walk (#220)
+6fd031c | author 2024-12-31T08:27:47-05:00 | commit 2024-12-31T08:29:38-05:00 | ci: tweak pinned testing
+7745546 | author 2024-09-25T16:45:14-04:00 | commit 2024-09-25T16:45:14-04:00 | github: add FUNDING
+4f26be4 | author 2024-03-01T12:55:08-05:00 | commit 2024-03-01T12:55:08-05:00 | 2.5.0
+3be5734 | author 2024-03-02T02:54:50+09:00 | commit 2024-03-01T12:54:50-05:00 | api: implement `FusedIterator`
+b0d16b7 | author 2023-10-05T21:47:14-04:00 | commit 2023-10-05T21:47:14-04:00 | ci: fix it
+037c5e1 | author 2023-09-05T10:02:13-04:00 | commit 2023-09-05T10:02:13-04:00 | 2.4.0
+dcc527d | author 2023-09-05T16:01:38+02:00 | commit 2023-09-05T10:01:38-04:00 | api: add follow_root_links() option to WalkDir
+61a185f | author 2023-05-23T12:46:14-04:00 | commit 2023-05-23T12:46:14-04:00 | ci: use latest OS versions
+1547668 | author 2023-03-16T08:56:01-04:00 | commit 2023-03-16T08:56:01-04:00 | 2.3.3
+21be522 | author 2023-03-16T13:55:45+01:00 | commit 2023-03-16T08:55:45-04:00 | impl: use shorthand initialization, remove old work-around
+abf3a15 | author 2021-03-22T10:30:29-04:00 | commit 2021-03-22T10:30:29-04:00 | 2.3.2
+461f4a8 | author 2021-03-02T12:09:23+01:00 | commit 2021-03-22T10:30:20-04:00 | api: add convenience sort routines
+3d1f2f2 | author 2020-12-13T09:15:44-08:00 | commit 2020-12-13T12:15:44-05:00 | readme: use HTTPS for links
+0b3ff12 | author 2020-05-07T14:06:55+02:00 | commit 2020-05-07T08:06:55-04:00 | tests: replace "cfg(test)" with "cfg(doctest)" for readme testing
+bab4066 | author 2020-01-11T14:07:44-05:00 | commit 2020-01-11T14:07:55-05:00 | ci: set override to force selected Rust version
+00df609 | author 2020-01-11T13:56:19-05:00 | commit 2020-01-11T13:56:19-05:00 | 2.3.1
+ed87b1e | author 2020-01-11T13:38:37-05:00 | commit 2020-01-11T13:39:17-05:00 | edition: switch to Rust 2018
+c584a1d | author 2020-01-11T13:31:13-05:00 | commit 2020-01-11T13:31:49-05:00 | style: switch to rustfmt
+dc7499a | author 2020-01-11T13:31:43-05:00 | commit 2020-01-11T13:31:49-05:00 | ci: switch to actions-rs/toolchain
+003ee83 | author 2020-01-11T12:29:15-05:00 | commit 2020-01-11T12:29:15-05:00 | 2.3.0
+6436702 | author 2020-01-11T12:27:20-05:00 | commit 2020-01-11T12:28:57-05:00 | style: use 'dyn' for trait objects
+580acab | author 2020-01-11T12:20:47-05:00 | commit 2020-01-11T12:23:58-05:00 | msrv: bump to 1.34.0
+901cada | author 2020-01-11T12:14:30-05:00 | commit 2020-01-11T12:23:58-05:00 | ci: switch to GitHub Actions
+8e757b1 | author 2020-01-11T12:16:57-05:00 | commit 2020-01-11T12:23:58-05:00 | readme: document MSRV policy
+7c70132 | author 2019-07-20T13:37:12-04:00 | commit 2019-07-20T13:37:12-04:00 | 2.2.9
+30e91a7 | author 2019-07-20T13:22:06-04:00 | commit 2019-07-20T13:37:00-04:00 | bug: fastidiously increment oldest_opened
+7e0754a | author 2019-07-20T12:49:34-04:00 | commit 2019-07-20T13:37:00-04:00 | bug: fix use of skip_current_dir
+e09ce1c | author 2019-05-25T09:12:57-04:00 | commit 2019-07-20T13:37:00-04:00 | internals: re-arrange implementation
+4235b63 | author 2019-05-05T13:20:59-04:00 | commit 2019-07-20T13:37:00-04:00 | tests: rewrite them
+011973f | author 2019-05-05T10:34:04-04:00 | commit 2019-07-20T13:37:00-04:00 | tests: restructure them
+5d16163 | author 2019-05-02T20:50:54-04:00 | commit 2019-07-20T13:37:00-04:00 | deps: drop quickcheck and rand
+526d70b | author 2019-05-01T15:25:48-04:00 | commit 2019-07-20T13:37:00-04:00 | list: add new walkdir-list binary
+8deb700 | author 2019-05-01T15:28:02-04:00 | commit 2019-07-20T13:37:00-04:00 | deps: bump rand and quickcheck
+f85554d | author 2019-06-09T09:28:49-04:00 | commit 2019-06-09T09:28:49-04:00 | 2.2.8
+4eb176f | author 2019-06-09T09:27:57-04:00 | commit 2019-06-09T09:27:57-04:00 | style: allow bare trait objects
+b0809ee | author 2019-06-09T09:27:36-04:00 | commit 2019-06-09T09:27:36-04:00 | ci: remove minimal version check
+71c5437 | author 2019-06-09T09:27:09-04:00 | commit 2019-06-09T09:27:19-04:00 | deps: update rand to 0.6
+a457894 | author 2019-06-09T10:01:42+02:00 | commit 2019-06-09T09:25:23-04:00 | deps: update quickcheck to 0.8
+b8bdc06 | author 2019-05-01T13:32:43-04:00 | commit 2019-05-01T13:32:43-04:00 | cleanup: remove unused files from the old days
+4c4fdb2 | author 2019-05-01T16:52:20+02:00 | commit 2019-05-01T10:52:20-04:00 | test: check examples in README
+830fc25 | author 2019-04-30T13:31:08-04:00 | commit 2019-04-30T13:32:15-04:00 | ci: stop testing on MSRV, build only
+45deac4 | author 2019-04-30T13:30:48-04:00 | commit 2019-04-30T13:30:48-04:00 | code: remove unnecessary mut
+705d06c | author 2018-11-11T09:37:20-05:00 | commit 2018-11-11T09:37:20-05:00 | 2.2.7
+83b7a24 | author 2018-11-11T09:14:27-05:00 | commit 2018-11-11T09:32:29-05:00 | walkdir: fix root symlink bug
+4879ce2 | author 2018-11-07T07:17:55-05:00 | commit 2018-11-07T07:17:55-05:00 | ci: pin to lazy_static 1.1 in CI
+9931572 | author 2018-10-29T06:59:16-04:00 | commit 2018-10-29T06:59:16-04:00 | 2.2.6
+8093604 | author 2018-10-29T11:58:59+01:00 | commit 2018-10-29T06:58:59-04:00 | ci: exclude CI files
+e6fe17c | author 2018-08-25T10:46:35-04:00 | commit 2018-08-25T10:46:35-04:00 | 2.2.5
+80a0804 | author 2018-08-25T10:46:33-04:00 | commit 2018-08-25T10:46:33-04:00 | deps: update to quickcheck 0.7
+07a38b2 | author 2018-08-24T23:38:31-04:00 | commit 2018-08-24T23:38:31-04:00 | 2.2.4
+8b72d93 | author 2018-08-24T23:20:33-04:00 | commit 2018-08-24T23:38:09-04:00 | windows: replace winapi ffi with winapi-util
+6439979 | author 2018-08-24T18:55:32-04:00 | commit 2018-08-24T18:55:32-04:00 | 2.2.3
+ddf3f29 | author 2018-08-24T18:55:24-04:00 | commit 2018-08-24T18:55:24-04:00 | deps: update for minimal-versions
+edea9ea | author 2018-08-22T20:47:51-04:00 | commit 2018-08-22T20:47:51-04:00 | 2.2.2
+9a29218 | author 2018-08-22T20:18:48-04:00 | commit 2018-08-22T20:46:56-04:00 | walkdir: add option to stay on same file system
+ddbbe48 | author 2018-08-22T18:46:58-04:00 | commit 2018-08-22T18:46:58-04:00 | DirEntry: add into_path method
+987642c | author 2018-08-21T21:49:16-04:00 | commit 2018-08-21T21:49:16-04:00 | 2.2.1
+6f72fce | author 2018-08-21T21:41:48-04:00 | commit 2018-08-21T21:41:48-04:00 | path_is_symlink: fix false positive
+7033d12 | author 2018-08-21T21:30:51-04:00 | commit 2018-08-21T21:30:51-04:00 | deps: update docopt to 1.0
+dbe269c | author 2018-08-04T22:44:37-04:00 | commit 2018-08-04T22:44:37-04:00 | 2.2.0
+19f24b8 | author 2018-08-04T22:44:04-04:00 | commit 2018-08-04T22:44:04-04:00 | msrv: bump minimum Rust to 1.23
+4b21b55 | author 2018-06-13T12:13:02-04:00 | commit 2018-06-13T12:13:02-04:00 | redox: remove uses of Unix-only things
+40d2f56 | author 2018-06-13T09:47:37-06:00 | commit 2018-06-13T09:47:37-06:00 | Fix compilation on Redox
+e1f7637 | author 2018-05-27T14:59:26+02:00 | commit 2018-05-27T08:59:26-04:00 | doc: use syntax highlighting in README
+73eb575 | author 2018-04-09T23:35:43+02:00 | commit 2018-04-09T23:38:40+02:00 | add DirEntry::into_path
+26dc0f5 | author 2018-02-20T19:24:27-05:00 | commit 2018-02-20T19:24:27-05:00 | 2.1.4
+ddac44a | author 2018-02-20T19:07:29-05:00 | commit 2018-02-20T19:24:05-05:00 | performance: fix regression
+e322396 | author 2018-02-20T19:05:31-05:00 | commit 2018-02-20T19:24:05-05:00 | compile: clean up cfgs
+44a5dfe | author 2018-02-10T13:35:49-05:00 | commit 2018-02-10T13:35:49-05:00 | doc: improve stdout in contents_first example
+aa8b154 | author 2018-02-01T22:50:59-05:00 | commit 2018-02-01T22:50:59-05:00 | 2.1.3
+2863f28 | author 2018-02-01T22:50:55-05:00 | commit 2018-02-01T22:50:55-05:00 | windows: more carefuly is_dir checking
+dc4c1cc | author 2018-02-01T22:49:59-05:00 | commit 2018-02-01T22:49:59-05:00 | windows: use entry file type
+01ee572 | author 2018-02-01T22:49:07-05:00 | commit 2018-02-01T22:49:07-05:00 | gitignore: add tmp dir
+a838cd6 | author 2018-02-01T21:08:20-05:00 | commit 2018-02-01T21:08:20-05:00 | 2.1.2
+0f4441f | author 2018-02-01T21:08:16-05:00 | commit 2018-02-01T21:08:16-05:00 | windows: fix OneDrive traversals
+42a5b95 | author 2018-02-01T17:03:47-05:00 | commit 2018-02-01T17:03:47-05:00 | 2.1.1
+e2b8983 | author 2018-02-01T17:01:08-05:00 | commit 2018-02-01T17:01:08-05:00 | traversal: more robust error handling
+3485764 | author 2018-01-30T20:25:20-05:00 | commit 2018-01-30T20:25:20-05:00 | 2.1.0
+b03670e | author 2018-01-30T18:24:28-07:00 | commit 2018-01-30T20:24:28-05:00 | errors: keep context when converting to io::Error
+9775f53 | author 2018-01-17T05:58:56-08:00 | commit 2018-01-17T08:58:56-05:00 | docs: fix a couple broken links
+791d603 | author 2017-12-31T18:51:18+01:00 | commit 2017-12-31T19:44:50-05:00 | deps: bump quickcheck to 0.6 and rand to 0.4
+cf6d422 | author 2017-10-21T18:55:02-04:00 | commit 2017-10-21T18:55:02-04:00 | 2.0.1
+286bb1f | author 2017-10-21T18:54:21-04:00 | commit 2017-10-21T18:54:21-04:00 | doc: formatting
+a9f4140 | author 2017-10-21T08:19:18-04:00 | commit 2017-10-21T08:19:18-04:00 | deps: remove winapi and kernel32
+99fe056 | author 2017-10-21T00:08:23-04:00 | commit 2017-10-21T08:10:18-04:00 | doc: bump version number to 2
+bfd917f | author 2017-10-21T00:07:32-04:00 | commit 2017-10-21T08:10:18-04:00 | deps: upgrade to same-file 1.0
+3d4c9f7 | author 2017-10-20T23:50:13-04:00 | commit 2017-10-21T08:10:18-04:00 | symlinks: optimize check loop on Windows
+5ce6b10 | author 2017-10-20T22:35:59-04:00 | commit 2017-10-21T08:10:18-04:00 | style: switch from try! to ?
+2b4e508 | author 2017-10-20T22:32:52-04:00 | commit 2017-10-21T08:10:18-04:00 | doc: touchups
+a5de1ec | author 2017-10-20T22:32:42-04:00 | commit 2017-10-21T08:10:18-04:00 | unix: actually export DirEntryExt
+45d2f69 | author 2017-10-20T22:21:10-04:00 | commit 2017-10-21T08:10:18-04:00 | formatting: misc and wrap to 80 cols
+8a18c8a | author 2017-10-20T21:39:28-04:00 | commit 2017-10-21T08:10:18-04:00 | ci: bump to Rust 1.17
+9c4adad | author 2017-10-20T21:34:26-04:00 | commit 2017-10-21T08:10:18-04:00 | symlink: rename symbolic_link to symlink
+bc0ff47 | author 2017-10-20T21:34:02-04:00 | commit 2017-10-21T08:10:18-04:00 | examples: upgrade to docopt 0.8
+f49cb03 | author 2017-10-07T08:21:18-04:00 | commit 2017-10-07T08:21:18-04:00 | fix formatting
+64e50c8 | author 2017-10-01T17:59:20+00:00 | commit 2017-10-07T07:48:18-04:00 | add `io_error` to inspect the underlying `io::Error`
+364e232 | author 2017-10-04T12:54:23-05:00 | commit 2017-10-05T06:43:51-04:00 | Duplicate rust beta being run, should be nightly
+5be43be | author 2017-09-24T22:31:09+03:00 | commit 2017-09-30T08:22:58-04:00 | Revert changes in README
+f1f9a35 | author 2017-09-22T14:41:23+03:00 | commit 2017-09-30T08:22:58-04:00 | executing try_main function is useless in no_run blocks
+13fdfb4 | author 2017-09-22T14:29:09+03:00 | commit 2017-09-30T08:22:58-04:00 | no_run attribute instead of rust,no_run
+fcbb831 | author 2017-09-22T14:20:11+03:00 | commit 2017-09-30T08:22:58-04:00 | text annotation is better
+c4af8e6 | author 2017-08-04T08:30:16+10:00 | commit 2017-08-03T18:52:10-04:00 | Use doc from std::os::unix::fs::DirEntryExt for trait walkdir::unix::DirEntryExt. Moved trait implementation for DirEntry in module unix.
+9d55d29 | author 2017-08-04T08:27:26+10:00 | commit 2017-08-03T18:52:10-04:00 | Move DirEntry::ino method to an extension trait
+107750f | author 2017-08-04T08:19:09+10:00 | commit 2017-08-03T18:46:26-04:00 | Make WalkDir Send + Sync
+079d145 | author 2017-07-31T05:08:59-06:00 | commit 2017-07-31T07:08:59-04:00 | Derive Debug for public structs
+a4cc6e8 | author 2017-07-24T23:57:14+02:00 | commit 2017-07-24T18:47:17-04:00 | doc: do not repeat the efficient-ness of it all
+d28c399 | author 2017-06-28T09:06:25-04:00 | commit 2017-07-21T08:04:52-04:00 | Document why unwraps won't fail
+3cc8e9e | author 2017-07-09T13:02:12+05:30 | commit 2017-07-17T08:25:19-04:00 | Correct walkdir docs
+f21855c | author 2017-07-18T00:24:55+12:00 | commit 2017-07-17T08:24:55-04:00 | Add osx build to .travis.yml (#72)
+2ca0b13 | author 2017-07-18T00:23:47+12:00 | commit 2017-07-17T08:23:47-04:00 | Added links to documentation (#71)
+86238d6 | author 2017-07-06T15:05:56+02:00 | commit 2017-07-15T13:09:58-04:00 | Removed is_same_file deprecated function.
+f4de7b9 | author 2017-06-22T21:13:39+02:00 | commit 2017-07-15T13:09:58-04:00 | Remove re-export of is_same_file
+378cb07 | author 2017-07-03T12:00:55-07:00 | commit 2017-07-15T12:58:20-04:00 | Extended documentation to include Errors section for `Iter` (`Iterator::next()`), `FilterEntry` (`Iterator::next()`), and `DirEntry::metadata()`
+f216fcb | author 2017-07-03T12:48:31-07:00 | commit 2017-07-15T12:56:09-04:00 | Added links to .into_iter() and .filter_entry() into respective Types.
+71ceae7 | author 2017-07-15T18:54:56+02:00 | commit 2017-07-15T12:54:56-04:00 | WalkDir sorter should accept whole dir entries instead of just file names (#70)
+009be82 | author 2017-07-15T18:49:46+02:00 | commit 2017-07-15T12:49:46-04:00 | Add links to other walkdir items in WalkDirIterator docs (#73)
+c55dc9f | author 2017-07-01T23:05:06+10:00 | commit 2017-07-01T09:05:06-04:00 | Add links to other walkdir items in WalkDir docs
+938b0fa | author 2017-06-16T14:15:58+02:00 | commit 2017-06-30T06:49:41-04:00 | Use `?` in docs instead of unwrapping
+4e4c9c4 | author 2017-06-29T10:21:28-04:00 | commit 2017-06-29T10:21:28-04:00 | add example for contents_first
+532e56d | author 2017-06-28T22:20:35-04:00 | commit 2017-06-29T09:35:26-04:00 | point to IntoIter's `filter_entry` instead
+a88d02c | author 2017-06-28T20:34:05-04:00 | commit 2017-06-29T09:35:26-04:00 | Add links to DirEntry docs. Fixes #27
+92cec65 | author 2017-06-28T20:59:25-04:00 | commit 2017-06-29T09:34:54-04:00 | add links to IntoIter and FilterEntry docs
+dbc7827 | author 2017-06-27T09:22:52+02:00 | commit 2017-06-29T09:32:17-04:00 | Bumped the minimal required rust version to 1.16.0
+fb40eaf | author 2017-06-27T13:58:19+03:00 | commit 2017-06-27T06:58:19-04:00 | Remove WalkDirIterator (#58)
+133a11d | author 2017-06-24T22:52:20-06:00 | commit 2017-06-26T19:43:49-04:00 | Add badges for travis-ci and appveyor to Cargo.toml
+032f669 | author 2017-06-14T16:33:45+02:00 | commit 2017-06-26T19:32:07-04:00 | Added html_root_url attribute
+debdf7e | author 2017-06-14T16:16:34+02:00 | commit 2017-06-26T19:30:41-04:00 | Renamed IterFilterEntry to FilterEntry
+6a03164 | author 2017-06-14T16:21:37+02:00 | commit 2017-06-26T19:29:57-04:00 | Added categories to Cargo.toml
+8d2b984 | author 2017-06-14T16:20:18+02:00 | commit 2017-06-26T19:29:19-04:00 | Renamed Iter to IntoIter
+c43a71f | author 2017-05-09T00:03:58+01:00 | commit 2017-05-08T19:03:58-04:00 | Added contents_first option (#19)
+9f25bb2 | author 2017-03-20T18:55:35+01:00 | commit 2017-03-20T15:02:07-04:00 | Fix typos in comments.
+8143850 | author 2017-01-08T21:40:26-05:00 | commit 2017-01-08T21:40:26-05:00 | 1.0.7
+d25d673 | author 2017-01-08T21:40:24-05:00 | commit 2017-01-08T21:40:24-05:00 | bump same-file dep to 0.1.1
+9885991 | author 2017-01-08T20:39:53-05:00 | commit 2017-01-08T20:39:53-05:00 | 1.0.6
+6a49e22 | author 2017-01-08T20:39:36-05:00 | commit 2017-01-08T20:39:36-05:00 | Expose inode number on DirEntry.
+9695bbc | author 2017-01-08T19:12:55-05:00 | commit 2017-01-08T19:12:55-05:00 | 1.0.5
+88566c4 | author 2017-01-08T19:11:27-05:00 | commit 2017-01-08T19:12:48-05:00 | Use new same-file crate.
+c2bbd8e | author 2017-01-08T18:03:20-05:00 | commit 2017-01-08T18:03:20-05:00 | tweak when CI runs
+0cff940 | author 2017-01-08T16:20:43-05:00 | commit 2017-01-08T16:20:43-05:00 | Fix minimum Rust version.
+dd51eec | author 2017-01-08T12:42:03-05:00 | commit 2017-01-08T12:42:03-05:00 | 1.0.4
+e9b3c58 | author 2017-01-08T12:41:46-05:00 | commit 2017-01-08T12:41:46-05:00 | Merge pull request #17 from BurntSushi/cleanup
+6bc65dd | author 2017-01-08T12:29:16-05:00 | commit 2017-01-08T12:33:16-05:00 | Various Windows related cleanups.
+77fcf15 | author 2016-12-05T20:02:47-05:00 | commit 2016-12-05T20:02:47-05:00 | 1.0.3
+658f414 | author 2016-12-05T20:02:27-05:00 | commit 2016-12-05T20:02:27-05:00 | Merge pull request #15 from BurntSushi/fix-root-symlink
+3732789 | author 2016-12-05T19:53:43-05:00 | commit 2016-12-05T19:53:43-05:00 | Fix bug reading root symlink.
+a36d60f | author 2016-11-24T10:15:15-05:00 | commit 2016-11-24T10:15:15-05:00 | 1.0.2
+c40025c | author 2016-11-24T10:14:59-05:00 | commit 2016-11-24T10:14:59-05:00 | Use docs.rs in documentation link.
+6ed0173 | author 2016-10-31T19:12:59-04:00 | commit 2016-10-31T19:12:59-04:00 | Merge pull request #12 from Ryman/old-bugref
+da8c02d | author 2016-10-31T22:52:10+00:00 | commit 2016-10-31T22:52:13+00:00 | Remove reference to a bug which has been fixed
+f03bbd3 | author 2016-10-29T12:32:39-04:00 | commit 2016-10-29T12:32:39-04:00 | 1.0.1
+15e2fb7 | author 2016-10-29T12:32:38-04:00 | commit 2016-10-29T12:32:38-04:00 | update Cargo.toml directions
+29c86b2 | author 2016-10-29T12:31:58-04:00 | commit 2016-10-29T12:31:58-04:00 | 1.0.0
+5ecbde1 | author 2016-10-29T12:30:11-04:00 | commit 2016-10-29T12:30:11-04:00 | update readme
+442cc23 | author 2016-10-29T12:28:31-04:00 | commit 2016-10-29T12:28:31-04:00 | Bump minimum Rust version.
+737af4f | author 2016-10-29T12:27:41-04:00 | commit 2016-10-29T12:28:02-04:00 | Expose `is_same_file` function.
+47271fb | author 2016-10-29T12:27:46-04:00 | commit 2016-10-29T12:27:46-04:00 | Merge pull request #7 from azdle/master
+790b7a5 | author 2016-09-16T17:54:53-04:00 | commit 2016-09-16T17:54:53-04:00 | 0.1.8
+7b73fde | author 2016-09-16T17:54:43-04:00 | commit 2016-09-16T17:54:43-04:00 | Stop storing the underlying fs::DirEntry.
+66e9c05 | author 2016-09-16T10:32:43-04:00 | commit 2016-09-16T10:32:43-04:00 | 0.1.7
+9360266 | author 2016-09-16T10:32:25-04:00 | commit 2016-09-16T10:32:25-04:00 | Force internal iterator to inline.
+585ef59 | author 2016-08-30T20:18:47-04:00 | commit 2016-08-30T20:18:47-04:00 | 0.1.6
+2a77048 | author 2016-08-30T20:16:43-04:00 | commit 2016-08-30T20:16:43-04:00 | When was #![no_std] stabilized?
+e7f9435 | author 2016-08-30T20:11:18-04:00 | commit 2016-08-30T20:11:18-04:00 | Bump Rust version.
+3fa7b1b | author 2016-08-30T20:07:56-04:00 | commit 2016-08-30T20:07:56-04:00 | Fix bug with sort_by.
+0b829d7 | author 2016-08-02T16:59:32-04:00 | commit 2016-08-02T16:59:32-04:00 | Merge pull request #6 from vandenoever/sort
+28c1fc7 | author 2016-06-13T17:37:18+02:00 | commit 2016-08-02T22:44:05+02:00 | Add ability to sort the walked entries
+7fc4ba5 | author 2016-06-13T22:09:13-05:00 | commit 2016-06-13T22:09:13-05:00 | only depend on windows deps on windows
+29d4ea9 | author 2015-11-07T21:02:59-05:00 | commit 2015-11-07T21:02:59-05:00 | 0.1.5
+b110cd8 | author 2015-11-07T21:02:58-05:00 | commit 2015-11-07T21:02:58-05:00 | bump kernel32-sys
+6d98d0b | author 2015-11-05T18:24:02-05:00 | commit 2015-11-05T18:24:02-05:00 | 0.1.4
+bdd4893 | author 2015-11-05T18:23:58-05:00 | commit 2015-11-05T18:23:58-05:00 | Remove libc in favor of winapi.
+69cb16c | author 2015-09-27T09:19:41-04:00 | commit 2015-09-27T09:19:41-04:00 | s/$HOME/$DIR/ in most places
+457ed4e | author 2015-09-27T01:47:12-04:00 | commit 2015-09-27T01:47:12-04:00 | 0.1.3
+4c44dae | author 2015-09-27T01:45:48-04:00 | commit 2015-09-27T01:45:48-04:00 | use svg
+cbc03fb | author 2015-09-27T01:44:56-04:00 | commit 2015-09-27T01:44:56-04:00 | add appveyor badge
+9eb2abd | author 2015-09-27T01:41:58-04:00 | commit 2015-09-27T01:41:58-04:00 | update docs
+b5c643a | author 2015-09-27T01:27:24-04:00 | commit 2015-09-27T01:27:24-04:00 | 0.1.2
+0964a44 | author 2015-09-27T01:27:18-04:00 | commit 2015-09-27T01:27:18-04:00 | Tweak when max depth pruning happens.
+8a8a892 | author 2015-09-27T01:21:20-04:00 | commit 2015-09-27T01:21:20-04:00 | 0.1.1
+188c06d | author 2015-09-27T01:21:12-04:00 | commit 2015-09-27T01:21:12-04:00 | Only skip when entry is a directory.
+ca0702c | author 2015-09-27T01:06:33-04:00 | commit 2015-09-27T01:06:33-04:00 | Don't interpret TOML as Rust, please.
+09b1f8a | author 2015-09-27T01:03:56-04:00 | commit 2015-09-27T01:03:56-04:00 | tweak
+daf1ee1 | author 2015-09-27T00:59:19-04:00 | commit 2015-09-27T00:59:19-04:00 | Lots of polish. Docs. Refactoring. Simplifying.
+4918e08 | author 2015-09-23T20:50:27-04:00 | commit 2015-09-23T20:50:27-04:00 | Test min/max depth and skip_current_dir.
+aae97f5 | author 2015-09-22T21:38:42-04:00 | commit 2015-09-22T21:38:42-04:00 | remove print
+a25285e | author 2015-09-22T21:35:03-04:00 | commit 2015-09-22T21:35:03-04:00 | Custom DirEntry type.
+ec511ef | author 2015-09-20T21:10:38-04:00 | commit 2015-09-20T21:10:38-04:00 | Start testing.
+76e3ffd | author 2015-09-20T12:29:56-04:00 | commit 2015-09-20T12:29:56-04:00 | more polishing, support depths
+3e5a22f | author 2015-09-20T02:00:12-04:00 | commit 2015-09-20T02:00:12-04:00 | another tweak
+07d4aef | author 2015-09-20T01:59:27-04:00 | commit 2015-09-20T01:59:27-04:00 | small touchup
+eaf24e4 | author 2015-09-20T01:47:07-04:00 | commit 2015-09-20T01:47:14-04:00 | initial prototype, basic functionality
+688f267 | author 2015-09-17T18:40:28-04:00 | commit 2015-09-17T18:40:28-04:00 | initial commit

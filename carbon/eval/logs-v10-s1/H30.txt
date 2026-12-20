@@ -1,0 +1,300 @@
+e36dbec8 | author 2026-12-15T23:26:41+00:00 | commit 2026-12-15T23:26:41+00:00 | Release 8.8.0
+414c2c73 | author 2026-12-15T23:24:55+00:00 | commit 2026-12-15T23:24:55+00:00 | Raise minimum psr7 version to 3.6.2 (#4233)
+7c8fbfd8 | author 2026-12-15T23:15:56+00:00 | commit 2026-12-15T23:15:56+00:00 | Keep URI credentials out of the request line on the stream handler (#4230)
+52311484 | author 2026-12-15T22:40:26+00:00 | commit 2026-12-15T22:40:26+00:00 | Merge branch '8.7' into 8.8
+53353714 | author 2026-12-15T22:38:25+00:00 | commit 2026-12-15T22:38:25+00:00 | Release 8.7.1
+0d11cc0d | author 2026-12-15T19:41:35+00:00 | commit 2026-12-15T19:41:35+00:00 | Document which PSR-7 requests the handlers should validate (#4226)
+ac619735 | author 2026-12-15T18:40:04+00:00 | commit 2026-12-15T18:40:04+00:00 | Merge branch '8.7' into 8.8
+f3cbf493 | author 2026-12-15T18:39:26+00:00 | commit 2026-12-15T18:39:26+00:00 | Fix the stream handler giving up after a refused address without a timeout (#4225)
+bb4b6ba1 | author 2026-12-15T18:30:06+00:00 | commit 2026-12-15T18:30:06+00:00 | Test against more libcurl versions in CI (#4224)
+4b1d13d8 | author 2026-12-15T14:02:02+00:00 | commit 2026-12-15T14:02:02+00:00 | Correct misleading var name in example (#4217)
+f80aedf1 | author 2026-12-15T03:16:23+00:00 | commit 2026-12-15T03:16:23+00:00 | Stop the stream handler mistaking a missing TLS file path for a network error (#4212)
+a9a77a91 | author 2026-12-15T02:52:40+00:00 | commit 2026-12-15T02:52:40+00:00 | Merge branch '8.7' into 8.8
+b3fc6200 | author 2026-12-15T02:52:17+00:00 | commit 2026-12-15T02:52:17+00:00 | Check the libcurl version for `CURLOPT_SSL_OPTIONS` before reading the body (#4213)
+16286336 | author 2026-12-15T02:51:46+00:00 | commit 2026-12-15T02:51:46+00:00 | Remove every `Content-Encoding` casing from decoded stream handler responses (#4210)
+5d9062fe | author 2026-12-15T00:16:34+00:00 | commit 2026-12-15T00:16:34+00:00 | Name 7.19 as the maintained 7.x version in the README (#4215)
+921838ff | author 2026-12-15T00:15:43+00:00 | commit 2026-12-15T00:15:43+00:00 | Reject a port of more than five characters in a stream handler HTTP proxy URL (#4209)
+62b96a8f | author 2026-12-15T00:13:03+00:00 | commit 2026-12-15T00:13:03+00:00 | Allow the raw cURL `CURLOPT_PATH_AS_IS` option on libcurl 7.84.0 or newer (#4203)
+63640d5f | author 2026-12-14T16:55:48+00:00 | commit 2026-12-14T16:55:48+00:00 | Report the caller's request on stream handler rejections (#4208)
+24cb8c3c | author 2026-12-14T13:44:23+00:00 | commit 2026-12-14T13:44:23+00:00 | Use the system resolver for `force_ip_resolve` in the stream handler (#4207)
+aea411c9 | author 2026-12-14T13:42:07+00:00 | commit 2026-12-14T13:42:07+00:00 | Decode `x-gzip` responses in the stream handler (#4205)
+31cdf2b6 | author 2026-12-14T13:36:46+00:00 | commit 2026-12-14T13:36:46+00:00 | Merge branch '8.7' into 8.8
+27e92b5e | author 2026-12-14T13:36:14+00:00 | commit 2026-12-14T13:36:14+00:00 | Stop the stream handler writing debug output for an empty `debug` value (#4206)
+e9272930 | author 2026-12-14T13:36:11+00:00 | commit 2026-12-14T13:36:11+00:00 | Accept a CA directory for the `verify` option on the stream handler (#4204)
+60152bb9 | author 2026-12-13T02:00:51+00:00 | commit 2026-12-13T02:00:51+00:00 | Reject HTTPS requests through a stream handler TLS proxy before connecting (#4202)
+5b2c9dc9 | author 2026-12-13T01:50:48+00:00 | commit 2026-12-13T01:50:48+00:00 | Wrap stream handler `progress` callback exceptions as the cURL handlers do (#4200)
+b0d6937c | author 2026-12-13T01:44:01+00:00 | commit 2026-12-13T01:44:01+00:00 | Leave the `sink` untouched when a Digest response fails before its body (#4201)
+3d2ceadd | author 2026-12-13T01:28:55+00:00 | commit 2026-12-13T01:28:55+00:00 | Merge branch '8.7' into 8.8
+d86665b8 | author 2026-12-13T01:21:21+00:00 | commit 2026-12-13T01:21:21+00:00 | Document what to catch in the exception guidelines (#4199)
+99d8c546 | author 2026-12-12T16:59:21+00:00 | commit 2026-12-12T16:59:21+00:00 | Name 7.18 as the maintained 7.x version in the README (#4198)
+3e53517c | author 2026-12-12T15:39:09+00:00 | commit 2026-12-12T15:39:09+00:00 | Add `proxy_tls` request option to control proxy certificate verification (#4194)
+178723de | author 2026-12-12T15:29:27+00:00 | commit 2026-12-12T15:29:27+00:00 | Verify a stream handler TLS proxy against the proxy host name (#4193)
+57bc3e67 | author 2026-12-12T15:24:26+00:00 | commit 2026-12-12T15:24:26+00:00 | Merge branch '8.7' into 8.8
+8ff919d4 | author 2026-12-12T15:23:08+00:00 | commit 2026-12-12T15:23:08+00:00 | Document which stream handler proxies get a default port and URL credentials (#4197)
+04d49bbb | author 2026-12-12T05:05:16+00:00 | commit 2026-12-12T05:05:16+00:00 | Merge branch '8.7' into 8.8
+8181754e | author 2026-12-12T05:04:24+00:00 | commit 2026-12-12T05:04:24+00:00 | Remove every `Content-Encoding` casing from decoded cURL handler responses (#4192)
+6fb31111 | author 2026-12-12T04:59:36+00:00 | commit 2026-12-12T04:59:36+00:00 | Reclassify the stream handler connection close changelog line as changed (#4195)
+25c6d170 | author 2026-12-12T04:58:40+00:00 | commit 2026-12-12T04:58:40+00:00 | Document the libcurl version needed to suppress proxy URL credentials (#4191)
+a4b52d2e | author 2026-12-12T04:58:00+00:00 | commit 2026-12-12T04:58:00+00:00 | Keep retried response bodies out of the `sink` during Digest authentication (#4190)
+8a669147 | author 2026-12-12T04:56:18+00:00 | commit 2026-12-12T04:56:18+00:00 | Close stream handler connections when response creation or `on_headers` fails (#4189)
+7d5bcd8b | author 2026-12-12T03:01:49+00:00 | commit 2026-12-12T03:01:49+00:00 | Merge branch '8.7' into 8.8
+4dc6df25 | author 2026-12-12T03:01:19+00:00 | commit 2026-12-12T03:01:19+00:00 | Correct which TLS options a stream handler TLS proxy receives in the docs (#4188)
+eaf98f49 | author 2026-12-11T22:41:27+00:00 | commit 2026-12-11T22:41:27+00:00 | Bump version to 8.8 (#4186)
+a3ffebc7 | author 2026-12-10T17:25:11+00:00 | commit 2026-12-10T17:25:11+00:00 | Release 8.7.0
+3b4e0972 | author 2026-12-10T17:22:35+00:00 | commit 2026-12-10T17:22:35+00:00 | Fail `CurlMultiHandler` transfers in flight when a throwable interrupts them (#4181)
+b5740e96 | author 2026-12-10T17:18:32+00:00 | commit 2026-12-10T17:18:32+00:00 | Free `CurlHandler` transfers when a raw cURL callback throws (#4180)
+eab9e318 | author 2026-12-10T15:38:50+00:00 | commit 2026-12-10T15:38:50+00:00 | Redact the URL credentials in the stream handler's `debug` output (#4178)
+73eae561 | author 2026-12-10T01:48:00+00:00 | commit 2026-12-10T01:48:00+00:00 | Remove the Early Hints API remark from the upgrading guide (#4177)
+7755ddfd | author 2026-12-10T01:41:25+00:00 | commit 2026-12-10T01:41:25+00:00 | Stop reusing cURL connections when a 2xx response precedes the request body (#4173)
+30a8f086 | author 2026-12-10T01:36:31+00:00 | commit 2026-12-10T01:36:31+00:00 | Stop treating the `101` of libcurl's cleartext HTTP/2 upgrade as the response (#4165)
+75e5c17d | author 2026-12-09T22:07:54+00:00 | commit 2026-12-09T22:07:54+00:00 | Stop the cURL handlers keeping an earlier response when the next never arrives (#4168)
+5cfbb560 | author 2026-12-09T18:00:18+00:00 | commit 2026-12-09T18:00:18+00:00 | Merge branch '8.6' into 8.7
+b8918938 | author 2026-12-09T17:49:50+00:00 | commit 2026-12-09T17:49:50+00:00 | Release 8.6.5 (#4175)
+17c4b673 | author 2026-12-09T17:01:15+00:00 | commit 2026-12-09T17:01:15+00:00 | Redact the URL credentials in the cURL handlers' `on_stats` handler statistics (#4164)
+400d0f46 | author 2026-12-09T16:55:43+00:00 | commit 2026-12-09T16:55:43+00:00 | Merge branch '8.6' into 8.7
+c94f7e20 | author 2026-12-09T16:50:51+00:00 | commit 2026-12-09T16:50:51+00:00 | Hide the request URI query in stream handler errors when PHP rewrites the URL (#4169)
+368ad398 | author 2026-12-09T14:12:15+00:00 | commit 2026-12-09T14:12:15+00:00 | Stop reusing cURL connections after a 417 response to `Expect: 100-continue` (#4144)
+4e8d45ff | author 2026-12-09T03:43:24+00:00 | commit 2026-12-09T03:43:24+00:00 | Merge branch '8.6' into 8.7
+f8154273 | author 2026-12-09T03:42:51+00:00 | commit 2026-12-09T03:42:51+00:00 | Stop the stream handler mistaking `getaddrinfo` in a URL for a DNS failure (#4162)
+7b1ff284 | author 2026-12-09T03:09:17+00:00 | commit 2026-12-09T03:09:17+00:00 | Redact the request body in stream handler exception traces on PHP 8.2+ (#4166)
+ecfe320d | author 2026-12-09T02:53:56+00:00 | commit 2026-12-09T02:53:56+00:00 | Add `crypto_groups` request option to restrict TLS key exchange groups (#4156)
+0f70bbf9 | author 2026-12-09T02:47:21+00:00 | commit 2026-12-09T02:47:21+00:00 | Allow TLS 1.3 for stream handler HTTPS requests sent through a proxy (#4153)
+8bf7e6b4 | author 2026-12-09T02:14:54+00:00 | commit 2026-12-09T02:14:54+00:00 | Reject whitespace between a response header name and the colon (#4141)
+7adc5392 | author 2026-12-08T18:13:49+00:00 | commit 2026-12-08T18:13:49+00:00 | Stop the cURL handlers returning an earlier response when the next is cut off (#4151)
+74a0974f | author 2026-12-08T12:25:27+00:00 | commit 2026-12-08T12:25:27+00:00 | Fix the stream handler returning an interim response as the final response (#4112)
+ac58bc09 | author 2026-12-08T12:21:49+00:00 | commit 2026-12-08T12:21:49+00:00 | Reject stream handler response headers cut off by a closed connection (#4137)
+905e2845 | author 2026-12-08T12:19:07+00:00 | commit 2026-12-08T12:19:07+00:00 | Classify unanswered stream handler requests as `NetworkException` (#4136)
+14493601 | author 2026-12-08T12:17:21+00:00 | commit 2026-12-08T12:17:21+00:00 | Classify cURL responses cut off inside the header block as `NetworkException` (#4131)
+c34d4c69 | author 2026-12-07T20:44:49+00:00 | commit 2026-12-07T20:44:49+00:00 | Stop libcurl resending streamed request bodies without rewinding them (#4135)
+e248373c | author 2026-12-07T19:55:17+00:00 | commit 2026-12-07T19:55:17+00:00 | Merge branch '8.6' into 8.7
+b76ffda3 | author 2026-12-07T19:43:42+00:00 | commit 2026-12-07T19:43:42+00:00 | Reject a TLS 1.3 `crypto_method` on the stream handler when PHP lacks TLS 1.3 (#4128)
+a12ec54b | author 2026-12-07T18:12:37+00:00 | commit 2026-12-07T18:12:37+00:00 | Document which connection the TLS request options configure (#4154)
+aa1dada5 | author 2026-12-07T16:09:10+00:00 | commit 2026-12-07T16:09:10+00:00 | Merge branch '8.6' into 8.7
+43a877ae | author 2026-12-07T16:07:08+00:00 | commit 2026-12-07T16:07:08+00:00 | Fix every later request failing with cURL error 65 on libcurl 8.14 and 8.15 (#4123)
+5cb8fdcc | author 2026-12-07T16:06:53+00:00 | commit 2026-12-07T16:06:53+00:00 | Document the cURL `body_as_string` key (#4139)
+017a2818 | author 2026-12-07T03:08:52+00:00 | commit 2026-12-07T03:08:52+00:00 | Merge branch '8.6' into 8.7
+f2ac974d | author 2026-12-07T03:06:47+00:00 | commit 2026-12-07T03:06:47+00:00 | Release 8.6.4
+a1b158ed | author 2026-12-07T03:05:44+00:00 | commit 2026-12-07T03:05:44+00:00 | Prevent folded or malformed response header lines from being parsed as headers (#4133)
+d96f2fa8 | author 2026-12-07T02:59:24+00:00 | commit 2026-12-07T02:59:24+00:00 | Release 8.6.3
+3759edc9 | author 2026-12-07T02:51:53+00:00 | commit 2026-12-07T02:51:53+00:00 | Merge branch '8.6' into 8.7
+fd32f628 | author 2026-12-07T00:05:35+00:00 | commit 2026-12-07T00:05:35+00:00 | Correct the `decode_content`, proxy and `sink` documentation (#4126)
+ad941df9 | author 2026-12-07T00:04:43+00:00 | commit 2026-12-07T00:04:43+00:00 | Stop the cURL handlers replaying unanswered tunneled requests (#4125)
+a121268f | author 2026-12-06T19:31:33+00:00 | commit 2026-12-06T19:31:33+00:00 | Stop the cURL handlers adding a stale `Content-Length` to decoded responses (#4118)
+daaa5d02 | author 2026-12-06T18:28:04+00:00 | commit 2026-12-06T18:28:04+00:00 | Merge branch '8.6' into 8.7
+5e6df688 | author 2026-12-06T18:27:47+00:00 | commit 2026-12-06T18:27:47+00:00 | Decode stream handler gzip and deflate bodies regardless of case (#4116)
+72c91869 | author 2026-12-06T04:58:19+00:00 | commit 2026-12-06T04:58:19+00:00 | Raise minimum psr7 version to 3.6.1 (#4120)
+df7f09df | author 2026-12-06T04:18:12+00:00 | commit 2026-12-06T04:18:12+00:00 | Stop the cURL handlers replaying requests when a response header block is cut off (#4114)
+738c557b | author 2026-12-05T18:15:03+00:00 | commit 2026-12-05T18:15:03+00:00 | Merge branch '8.6' into 8.7
+02c5a3ad | author 2026-12-05T17:25:31+00:00 | commit 2026-12-05T17:25:31+00:00 | Restore the overrun margin in the header drip deadline tests (#4110)
+d55f64af | author 2026-12-01T23:28:28+00:00 | commit 2026-12-01T23:28:28+00:00 | Release 8.6.2
+3254c3d1 | author 2026-12-01T23:27:37+00:00 | commit 2026-12-01T23:27:37+00:00 | Ignore `Name` and `Value` attributes in `SetCookie::fromString()` (#4104)
+e1afb6de | author 2026-12-01T23:11:25+00:00 | commit 2026-12-01T23:11:25+00:00 | Remove outdated information from the README (#4101)
+d287d487 | author 2026-12-01T23:05:25+00:00 | commit 2026-12-01T23:05:25+00:00 | Correct the stream handler proxy tunnel documentation (#4099)
+13f45523 | author 2026-12-01T20:10:04+00:00 | commit 2026-12-01T20:10:04+00:00 | Stop libcurl replaying `Expect: 100-continue` requests after a 417 response (#4098)
+5ce735a0 | author 2026-12-01T16:51:01+00:00 | commit 2026-12-01T16:51:01+00:00 | Release 8.6.1
+2e492812 | author 2026-12-01T16:50:18+00:00 | commit 2026-12-01T16:50:18+00:00 | Stop the stream handler sending proxy credentials to tunneled origins (#4096)
+5a11ef9b | author 2026-11-22T16:51:02+00:00 | commit 2026-11-22T16:51:02+00:00 | Merge branch '8.6' into 8.7
+ba6574fd | author 2026-11-22T16:48:13+00:00 | commit 2026-11-22T16:48:13+00:00 | Release 8.6.0
+f4a5294a | author 2026-11-22T16:33:43+00:00 | commit 2026-11-22T16:33:43+00:00 | Deprecate proxy URLs with non-ASCII hosts (#4088)
+80ae709f | author 2026-11-22T00:16:29+00:00 | commit 2026-11-22T00:16:29+00:00 | Merge branch '8.6' into 8.7
+0d178427 | author 2026-11-22T00:16:15+00:00 | commit 2026-11-22T00:16:15+00:00 | Merge branch '8.5' into 8.6
+b9cd624e | author 2026-11-22T00:02:27+00:00 | commit 2026-11-22T00:02:27+00:00 | Raise minimum psr7 version to 3.6 (#4080)
+646c36f8 | author 2026-11-21T23:55:14+00:00 | commit 2026-11-21T23:55:14+00:00 | Bump version to 8.7 (#4085)
+03f55658 | author 2026-11-21T23:54:57+00:00 | commit 2026-11-21T23:54:57+00:00 | Release 8.5.6
+24dfe910 | author 2026-11-21T23:22:10+00:00 | commit 2026-11-21T23:22:10+00:00 | Merge branch '8.5' into 8.6
+422780d1 | author 2026-11-21T23:18:50+00:00 | commit 2026-11-21T23:18:50+00:00 | Wrap redirect URIs that psr7 rejects in BadResponseException (#4083)
+4556e534 | author 2026-11-21T21:15:40+00:00 | commit 2026-11-21T21:15:40+00:00 | Merge branch '8.5' into 8.6
+d1a26e6c | author 2026-11-21T21:14:02+00:00 | commit 2026-11-21T21:14:02+00:00 | Release 8.5.5
+87b9f745 | author 2026-11-21T21:13:34+00:00 | commit 2026-11-21T21:13:34+00:00 | Reject invalid hosts that a second URI parse can misread (#4084)
+e25a4e8b | author 2026-11-21T15:13:29+00:00 | commit 2026-11-21T15:13:29+00:00 | Deprecate URIs that start with a host and port (#4077)
+2867e621 | author 2026-11-21T13:43:24+00:00 | commit 2026-11-21T13:43:24+00:00 | Convert internationalized hosts while parsing URI strings (#4074)
+de714853 | author 2026-11-21T03:53:46+00:00 | commit 2026-11-21T03:53:46+00:00 | Bump `guzzlehttp/promises` to `^3.2` (#4076)
+cc7f1fc5 | author 2026-11-20T22:59:48+00:00 | commit 2026-11-20T22:59:48+00:00 | Merge branch '8.5' into 8.6
+047202b4 | author 2026-11-20T22:56:36+00:00 | commit 2026-11-20T22:56:36+00:00 | Release 8.5.4
+e5fcb5a3 | author 2026-11-20T22:55:40+00:00 | commit 2026-11-20T22:55:40+00:00 | Reject proxy URLs that libcurl silently skips or misreads (#4073)
+3f6d1c54 | author 2026-11-20T22:36:02+00:00 | commit 2026-11-20T22:36:02+00:00 | Reject cURL multi handler waits with `HandlerClosedException` after its destructor has run (#4069)
+a2fa5e23 | author 2026-11-20T22:23:22+00:00 | commit 2026-11-20T22:23:22+00:00 | Document `connect_timeout` for transfers queued behind a connection cap (#4071)
+9117d52f | author 2026-11-20T19:21:07+00:00 | commit 2026-11-20T19:21:07+00:00 | Redact proxy credentials that libcurl names as the proxy host in cURL errors (#4063)
+36da8354 | author 2026-11-20T18:14:44+00:00 | commit 2026-11-20T18:14:44+00:00 | Merge branch '8.5' into 8.6
+599dfaa8 | author 2026-11-20T18:11:51+00:00 | commit 2026-11-20T18:11:51+00:00 | Release 8.5.3
+f2973fc3 | author 2026-11-20T18:07:17+00:00 | commit 2026-11-20T18:07:17+00:00 | Decode percent-encoded proxy credentials in the stream handler (#4067)
+b6e07a35 | author 2026-11-20T17:37:29+00:00 | commit 2026-11-20T17:37:29+00:00 | Allow CURLOPT_SSL_OPTIONS in cURL handlers on libcurl 7.83.1 or newer (#4058)
+d9da7848 | author 2026-11-20T17:29:00+00:00 | commit 2026-11-20T17:29:00+00:00 | Pin that Digest authentication passes connection errors through (#4065)
+4f0960af | author 2026-11-20T16:27:17+00:00 | commit 2026-11-20T16:27:17+00:00 | Redact proxy credentials that libcurl cuts off in cURL errors (#4056)
+3952f270 | author 2026-11-20T16:24:24+00:00 | commit 2026-11-20T16:24:24+00:00 | Pin that a rejected Digest retry restores the original sink (#4060)
+15912788 | author 2026-11-20T16:23:23+00:00 | commit 2026-11-20T16:23:23+00:00 | Merge branch '8.5' into 8.6
+913978d7 | author 2026-11-20T16:22:49+00:00 | commit 2026-11-20T16:22:49+00:00 | Stop servers from raising the psr7 host deprecation (#4042)
+be10a4c1 | author 2026-11-20T02:17:12+00:00 | commit 2026-11-20T02:17:12+00:00 | Merge branch '8.5' into 8.6
+2341f2b8 | author 2026-11-20T00:57:40+00:00 | commit 2026-11-20T00:57:40+00:00 | Raise minimum promises version to 3.1.1 (#4052)
+6a474b23 | author 2026-11-19T22:50:18+00:00 | commit 2026-11-19T22:50:18+00:00 | Merge branch '8.5' into 8.6
+72da7335 | author 2026-11-19T22:49:21+00:00 | commit 2026-11-19T22:49:21+00:00 | Recommend rawurlencode() for untrusted input in relative URIs (#4049)
+ec5b9373 | author 2026-11-19T22:45:05+00:00 | commit 2026-11-19T22:45:05+00:00 | Document that a host and port URI replaces the base URI host (#4048)
+dafa2e5c | author 2026-11-19T20:54:59+00:00 | commit 2026-11-19T20:54:59+00:00 | Merge branch '8.5' into 8.6
+c1b35fbf | author 2026-11-19T20:51:45+00:00 | commit 2026-11-19T20:51:45+00:00 | Raise minimum psr7 version to 3.5.1 (#4045)
+7abec5c7 | author 2026-11-19T02:15:18+00:00 | commit 2026-11-19T02:15:18+00:00 | Remove dead check after curl_multi_init() (#4035)
+19c6a1a2 | author 2026-11-18T16:11:44+00:00 | commit 2026-11-18T16:11:44+00:00 | Merge branch '8.5' into 8.6
+929b66b4 | author 2026-11-18T16:10:07+00:00 | commit 2026-11-18T16:10:07+00:00 | Bound IDN conversion and wrap its failures (#4030)
+41bcbda8 | author 2026-11-18T15:34:26+00:00 | commit 2026-11-18T15:34:26+00:00 | Raise minimum psr7 version to 3.5 (#4029)
+3e926e5e | author 2026-11-17T23:25:14+00:00 | commit 2026-11-17T23:25:14+00:00 | Merge branch '8.5' into 8.6
+67e0a006 | author 2026-11-17T23:24:46+00:00 | commit 2026-11-17T23:24:46+00:00 | Run the IDN tests that required a nonexistent extension (#4027)
+4d3c3694 | author 2026-11-17T19:52:47+00:00 | commit 2026-11-17T19:52:47+00:00 | Reject invalid request methods (#4026)
+f1457ea9 | author 2026-11-17T19:02:23+00:00 | commit 2026-11-17T19:02:23+00:00 | Reject invalid request header names (#4024)
+e8fe9736 | author 2026-11-17T18:40:59+00:00 | commit 2026-11-17T18:40:59+00:00 | Reject inconsistent URI string forms (#4022)
+a355b9c6 | author 2026-11-17T18:18:39+00:00 | commit 2026-11-17T18:18:39+00:00 | Remove cURL header case variants (#4020)
+e00abe42 | author 2026-11-17T16:25:04+00:00 | commit 2026-11-17T16:25:04+00:00 | Merge branch '8.5' into 8.6
+8e893188 | author 2026-11-17T16:24:00+00:00 | commit 2026-11-17T16:24:00+00:00 | Release 8.5.2
+86a5d528 | author 2026-11-17T16:22:28+00:00 | commit 2026-11-17T16:22:28+00:00 | Exclude URI fragments from stream handler request targets (#4017)
+904fdf65 | author 2026-11-17T03:28:34+00:00 | commit 2026-11-17T03:28:34+00:00 | Merge branch '8.5' into 8.6
+5509cc84 | author 2026-11-17T03:22:13+00:00 | commit 2026-11-17T03:22:13+00:00 | Release 8.5.1
+5694f389 | author 2026-11-17T03:17:43+00:00 | commit 2026-11-17T03:17:43+00:00 | Reject CR, LF and NUL in request header fields (#4008)
+9fd6ea1f | author 2026-11-17T02:54:45+00:00 | commit 2026-11-17T02:54:45+00:00 | Reject CR, LF and NUL in request methods (#4009)
+d170e383 | author 2026-11-17T01:35:46+00:00 | commit 2026-11-17T01:35:46+00:00 | Cancel cURL multi transfers whose wait throws (#4007)
+fd1c65b7 | author 2026-11-17T00:15:32+00:00 | commit 2026-11-17T00:15:32+00:00 | List 7.17 as the maintained 7.x version (#4005)
+2c9f1398 | author 2026-11-17T00:09:03+00:00 | commit 2026-11-17T00:09:03+00:00 | Bump version to 8.6 (#4003)
+b75b0c54 | author 2026-11-16T19:51:58+00:00 | commit 2026-11-16T19:51:58+00:00 | Document that cookie jars do not consult the Public Suffix List (#4001)
+f8aca40e | author 2026-11-13T03:12:32+00:00 | commit 2026-11-13T03:12:32+00:00 | Release 8.5.0
+16a041cc | author 2026-11-13T03:11:42+00:00 | commit 2026-11-13T03:11:42+00:00 | Deprecate the remaining focused Utils helpers and adopt psr7 3.4 (#3983)
+1339729b | author 2026-11-12T21:48:17+00:00 | commit 2026-11-12T21:48:17+00:00 | Add a hook for replacing the default handler (#3998)
+5943ccd0 | author 2026-11-12T21:45:03+00:00 | commit 2026-11-12T21:45:03+00:00 | Bump version to 8.5 (#3999)
+d3d6055e | author 2026-11-12T18:55:45+00:00 | commit 2026-11-12T18:55:45+00:00 | Release 8.4.0
+4e2b6abf | author 2026-11-12T18:55:22+00:00 | commit 2026-11-12T18:55:22+00:00 | Leave an unset from ini setting untouched in the stream handler (#3997)
+ec363290 | author 2026-11-12T18:39:09+00:00 | commit 2026-11-12T18:39:09+00:00 | Scope stream handler error capture to the current transfer (#3996)
+f72bb4cf | author 2026-11-12T16:43:10+00:00 | commit 2026-11-12T16:43:10+00:00 | Merge branch '8.3' into 8.4
+e65824bd | author 2026-11-12T16:35:38+00:00 | commit 2026-11-12T16:35:38+00:00 | Release 8.3.2
+7849540c | author 2026-11-12T16:31:57+00:00 | commit 2026-11-12T16:31:57+00:00 | Restore the from ini setting after overlapping stream handler transfers (#3995)
+7d9b1f43 | author 2026-10-25T21:35:34+00:00 | commit 2026-10-25T21:35:34+00:00 | Release 8.3.1
+c9b7a66c | author 2026-10-25T15:44:22+00:00 | commit 2026-10-25T15:44:22+00:00 | Merge branch '8.3' into 8.4
+ba8613b3 | author 2026-10-25T15:43:54+00:00 | commit 2026-10-25T15:43:54+00:00 | Add configurable idle cURL handle retention (#3993)
+2567cb48 | author 2026-10-25T15:43:16+00:00 | commit 2026-10-25T15:43:16+00:00 | Time only the attach in the ticking delayed request test (#3994)
+39d17ec0 | author 2026-10-25T11:53:10+00:00 | commit 2026-10-25T11:53:10+00:00 | Sort the Cookie header by path length and replace cookies in place (#3992)
+644f934e | author 2026-10-25T01:44:43+00:00 | commit 2026-10-25T01:44:43+00:00 | Merge branch '8.3' into 8.4
+89f42931 | author 2026-10-25T01:43:47+00:00 | commit 2026-10-25T01:43:47+00:00 | Keep the stored expiry when rebuilding Max-Age cookies (#3991)
+efe4a880 | author 2026-10-25T01:36:10+00:00 | commit 2026-10-25T01:36:10+00:00 | Merge branch '8.3' into 8.4
+3236dc48 | author 2026-10-25T01:35:34+00:00 | commit 2026-10-25T01:35:34+00:00 | Replace same-value cookies whose expiry or flags change (#3990)
+0b3016c7 | author 2026-10-25T01:30:25+00:00 | commit 2026-10-25T01:30:25+00:00 | Drop expired cookies instead of storing them (#3987)
+80c1fb54 | author 2026-10-18T17:10:53+01:00 | commit 2026-10-18T17:10:53+01:00 | Bump version to 8.4 (#3982)
+b920e5fc | author 2026-10-18T14:38:43+01:00 | commit 2026-10-18T14:38:43+01:00 | Release 8.3.0
+1e0396c2 | author 2026-10-18T14:36:58+01:00 | commit 2026-10-18T14:36:58+01:00 | Decode stream handler gzip and deflate bodies like libcurl (#3972)
+e3ec3464 | author 2026-10-18T14:10:16+01:00 | commit 2026-10-18T14:10:16+01:00 | Replace the deprecated promises Is with State (#3975)
+1b3c5d3f | author 2026-10-18T14:05:57+01:00 | commit 2026-10-18T14:05:57+01:00 | List 7.16 as the maintained 7.x version (#3979)
+453adce3 | author 2026-10-18T14:05:31+01:00 | commit 2026-10-18T14:05:31+01:00 | Raise minimum psr7 version to 3.2 (#3980)
+546e0b9e | author 2026-10-18T13:59:40+01:00 | commit 2026-10-18T13:59:40+01:00 | Merge branch '8.2' into 8.3
+1113a544 | author 2026-10-18T13:57:15+01:00 | commit 2026-10-18T13:57:15+01:00 | Release 8.2.1
+f3a730e9 | author 2026-10-18T13:56:12+01:00 | commit 2026-10-18T13:56:12+01:00 | Raise minimum psr7 version (#3977)
+e7d15e76 | author 2026-10-18T13:33:09+01:00 | commit 2026-10-18T13:33:09+01:00 | Classify cURL errors 8 and 23 with a response as ResponseTransferException (#3971)
+3a168331 | author 2026-10-18T13:17:04+01:00 | commit 2026-10-18T13:17:04+01:00 | End stream handler response bodies at their declared Content-Length (#3970)
+6d57d34d | author 2026-10-18T13:14:16+01:00 | commit 2026-10-18T13:14:16+01:00 | Decode chunked stream handler response bodies as they arrive (#3969)
+a5622b82 | author 2026-10-18T02:46:11+01:00 | commit 2026-10-18T02:46:11+01:00 | Bump version to 8.3 (#3968)
+24ca473f | author 2026-10-18T02:43:18+01:00 | commit 2026-10-18T02:43:18+01:00 | Decode stream handler gzip and deflate bodies as they arrive (#3967)
+974765de | author 2026-10-17T16:06:24+01:00 | commit 2026-10-17T16:06:24+01:00 | Read stream handler response headers from the opened stream (#3945)
+0f238fb3 | author 2026-10-17T15:34:59+01:00 | commit 2026-10-17T15:34:59+01:00 | Keep stream handler deadlines local to each request (#3944)
+14f2244a | author 2026-10-17T15:13:36+01:00 | commit 2026-10-17T15:13:36+01:00 | Sleep in slices while waiting for long delayed transfers (#3943)
+0b5cf14d | author 2026-10-17T15:12:28+01:00 | commit 2026-10-17T15:12:28+01:00 | Sleep in slices for delays beyond the usleep limit (#3939)
+fc630f65 | author 2026-10-17T15:05:01+01:00 | commit 2026-10-17T15:05:01+01:00 | Avoid PHP 8.6 notices for oversized numeric host parts (#3941)
+9f2006c4 | author 2026-10-17T13:33:06+01:00 | commit 2026-10-17T13:33:06+01:00 | Reference the security maintainers in the readme and docs (#3938)
+93939470 | author 2026-09-06T14:55:09+01:00 | commit 2026-09-06T14:55:09+01:00 | Release 8.2.0 (#3932)
+cf540741 | author 2026-09-06T14:54:20+01:00 | commit 2026-09-06T14:54:20+01:00 | Merge branch '8.1' into 8.2
+7ffed98b | author 2026-09-06T14:53:07+01:00 | commit 2026-09-06T14:53:07+01:00 | Update CHANGELOG.md
+316a505b | author 2026-09-06T14:51:04+01:00 | commit 2026-09-06T14:51:04+01:00 | Allow connection caps with persistent sharing on libcurl 8.22+ (#3866)
+6a7728d5 | author 2026-08-24T18:11:19+01:00 | commit 2026-08-24T18:11:19+01:00 | Merge remote-tracking branch 'origin/8.1' into 8.2
+7b7b04a0 | author 2026-08-24T18:10:45+01:00 | commit 2026-08-24T18:10:45+01:00 | Adjust versions (#3931)
+2cdae51a | author 2026-08-24T12:07:02+01:00 | commit 2026-08-24T12:07:02+01:00 | Bump versions (#3930)
+2c2660b8 | author 2026-08-24T12:02:19+01:00 | commit 2026-08-24T12:02:19+01:00 | Merge remote-tracking branch 'origin/8.0' into 8.1
+b690be73 | author 2026-08-24T11:59:58+01:00 | commit 2026-08-24T11:59:58+01:00 | Release 8.0.3
+3ffe68d1 | author 2026-08-24T11:59:18+01:00 | commit 2026-08-24T11:59:18+01:00 | Adjusted `guzzlehttp/psr7` version constraint to `^3.0.1` (#3929)
+57f5e4ff | author 2026-08-24T02:00:57+01:00 | commit 2026-08-24T02:00:57+01:00 | Merge branch '8.1' into 8.2
+450b9a5d | author 2026-08-24T01:55:36+01:00 | commit 2026-08-24T01:55:36+01:00 | Add PHP 8.6 to the supported versions and version guidance (#3927)
+13f7b537 | author 2026-08-24T00:42:15+01:00 | commit 2026-08-24T00:42:15+01:00 | Merge branch '8.1' into 8.2
+31d536d6 | author 2026-08-24T00:41:59+01:00 | commit 2026-08-24T00:41:59+01:00 | Treat a deferred resolved with a pending retry promise as wait progress (#3925)
+29ef0437 | author 2026-08-24T00:38:41+01:00 | commit 2026-08-24T00:38:41+01:00 | Merge branch '8.1' into 8.2
+a43bf798 | author 2026-08-24T00:37:03+01:00 | commit 2026-08-24T00:37:03+01:00 | Invoke the static TLS range assertion without an object for PHP 8.6 (#3926)
+47bbd68f | author 2026-08-09T22:20:25+01:00 | commit 2026-08-09T22:20:25+01:00 | Bump version to 8.2 (#3923)
+67c1b87d | author 2026-08-09T22:17:42+01:00 | commit 2026-08-09T22:17:42+01:00 | Bump psr7 references in the docs (#3922)
+494e06a1 | author 2026-08-05T21:06:15+01:00 | commit 2026-08-05T21:06:15+01:00 | Harden automatic URI diagnostics (#3916)
+6c48c8f0 | author 2026-08-05T20:52:40+01:00 | commit 2026-08-05T20:52:40+01:00 | Merge branch '8.0' into 8.1
+d1cbca76 | author 2026-08-05T20:50:26+01:00 | commit 2026-08-05T20:50:26+01:00 | Release 8.0.2
+017daf65 | author 2026-08-05T20:47:26+01:00 | commit 2026-08-05T20:47:26+01:00 | Adjust the guzzlehttp/promises version constraint to ^3.0.1 (#3921)
+8e06bf00 | author 2026-08-05T20:41:53+01:00 | commit 2026-08-05T20:41:53+01:00 | Merge branch '8.0' into 8.1
+501a06cd | author 2026-08-05T20:41:20+01:00 | commit 2026-08-05T20:41:20+01:00 | Harden cURL handler bookkeeping against native handle ID reuse (#3919)
+822d0675 | author 2026-08-05T20:41:15+01:00 | commit 2026-08-05T20:41:15+01:00 | Settle cURL multi transfers displaced by native handle ID reuse (#3918)
+fe939799 | author 2026-07-27T21:13:13+01:00 | commit 2026-07-27T21:13:13+01:00 | Register a libcurl seek callback for streamed request bodies (#3853)
+a6af7a97 | author 2026-07-27T21:05:38+01:00 | commit 2026-07-27T21:05:38+01:00 | Reject user-managed TLS early data options (#3906)
+119285ba | author 2026-07-27T20:21:14+01:00 | commit 2026-07-27T20:21:14+01:00 | Add stream TLS session sharing (#3584)
+f8da10f1 | author 2026-07-27T19:37:15+01:00 | commit 2026-07-27T19:37:15+01:00 | Bump version to 8.1
+757fc39e | author 2026-07-27T19:35:45+01:00 | commit 2026-07-27T19:35:45+01:00 | Merge branch '8.0' into 8.1
+9b200fc5 | author 2026-07-27T19:35:17+01:00 | commit 2026-07-27T19:35:17+01:00 | Scope cURL option capture clears to the owning handle (#3915)
+458a8986 | author 2026-07-27T04:04:51+01:00 | commit 2026-07-27T04:04:51+01:00 | Report stream open failures against the caller's request (#3914)
+7918637d | author 2026-07-27T02:43:41+01:00 | commit 2026-07-27T02:43:41+01:00 | Match no_proxy rules against numeric IPv4 shorthand hosts (#3913)
+5088a56e | author 2026-07-27T02:04:39+01:00 | commit 2026-07-27T02:04:39+01:00 | Capture structured stream errors (#3594)
+263baeef | author 2026-07-27T01:40:07+01:00 | commit 2026-07-27T01:40:07+01:00 | Fold numeric IPv4 hosts in the stream handler (#3910)
+302f798a | author 2026-07-27T01:21:21+01:00 | commit 2026-07-27T01:21:21+01:00 | Reject waits on transfers the cURL multi handler stopped tracking (#3912)
+3aeea040 | author 2026-07-27T00:23:24+01:00 | commit 2026-07-27T00:23:24+01:00 | Security fixes 8.0 (#3908)
+604492e3 | author 2026-07-20T15:00:27+01:00 | commit 2026-07-20T15:00:27+01:00 | Switch to stable `guzzlehttp/test-server`
+64335676 | author 2026-07-20T14:53:10+01:00 | commit 2026-07-20T14:53:10+01:00 | Release 8.0.0
+669dfef4 | author 2026-07-18T22:42:17+01:00 | commit 2026-07-18T22:42:17+01:00 | Redact sensitive parameters in stack traces (#3902)
+81abce5c | author 2026-07-18T12:25:28+01:00 | commit 2026-07-18T12:25:28+01:00 | Merge branch '7.15' into 8.0
+61443dfb | author 2026-07-18T12:23:11+01:00 | commit 2026-07-18T12:23:11+01:00 | Release 7.15.1
+7b68220d | author 2026-07-18T12:22:33+01:00 | commit 2026-07-18T12:22:33+01:00 | Security fixes 7.15 (#3901)
+b6726df3 | author 2026-07-17T23:21:00+01:00 | commit 2026-07-17T23:21:00+01:00 | Correct host-only cookie deletion coverage
+3ebb9d74 | author 2026-07-17T18:39:39+01:00 | commit 2026-07-17T18:39:39+01:00 | Bound cookie admission and output
+db000dc7 | author 2026-07-17T18:29:22+01:00 | commit 2026-07-17T18:29:22+01:00 | Preserve host-only cookie scope
+a29ecac3 | author 2026-07-17T18:16:10+01:00 | commit 2026-07-17T18:16:10+01:00 | Exclude fragments from generated Referer headers
+39d891da | author 2026-07-17T16:54:06+01:00 | commit 2026-07-17T16:54:06+01:00 | Stabilize cookie expiry tests (#3900)
+b0a1037b | author 2026-07-17T16:48:54+01:00 | commit 2026-07-17T16:48:54+01:00 | Merge branch '7.15' into 8.0
+eb26db02 | author 2026-07-17T16:36:44+01:00 | commit 2026-07-17T16:36:44+01:00 | Escape unsafe values in generated exceptions (#3899)
+90bd104a | author 2026-07-17T13:26:48+01:00 | commit 2026-07-17T13:26:48+01:00 | Release 7.15.0
+e8c879ea | author 2026-07-16T23:26:54+01:00 | commit 2026-07-16T23:26:54+01:00 | Require `guzzlehttp/psr7` `^2.13` (#3870)
+43b0d9f0 | author 2026-07-16T23:17:16+01:00 | commit 2026-07-16T23:17:16+01:00 | Merge branch '7.15' into 8.0
+0d578f59 | author 2026-07-16T23:15:23+01:00 | commit 2026-07-16T23:15:23+01:00 | Trigger runtime deprecations for legacy functions and methods (#3896)
+4416ad35 | author 2026-07-16T22:08:18+01:00 | commit 2026-07-16T22:08:18+01:00 | Validate Basic authentication credentials (#3895)
+7f8b93d1 | author 2026-07-16T22:03:39+01:00 | commit 2026-07-16T22:03:39+01:00 | Enforce secure cookie name prefixes (#3894)
+ecfbeb7a | author 2026-07-16T21:53:25+01:00 | commit 2026-07-16T21:53:25+01:00 | Protect secure cookies from insecure responses (#3893)
+e96e0192 | author 2026-07-16T20:30:41+01:00 | commit 2026-07-16T20:30:41+01:00 | Widen live timeout test margins against header-phase jitter (#3892)
+5422c554 | author 2026-07-16T20:18:58+01:00 | commit 2026-07-16T20:18:58+01:00 | Move internal `Utils` helpers and rename `ProxyEnvironment` (#3891)
+6003e910 | author 2026-07-16T19:45:11+01:00 | commit 2026-07-16T19:45:11+01:00 | Merge branch '7.15' into 8.0
+d5fcd1ec | author 2026-07-16T19:44:34+01:00 | commit 2026-07-16T19:44:34+01:00 | Deprecate JSON utility methods (#3889)
+9d8bca39 | author 2026-07-16T19:44:22+01:00 | commit 2026-07-16T19:44:22+01:00 | Validate cookie persistence and remove JSON helpers (#3887)
+eb8cbdf3 | author 2026-07-16T19:36:58+01:00 | commit 2026-07-16T19:36:58+01:00 | Merge branch '7.15' into 8.0
+3281fe22 | author 2026-07-16T19:36:18+01:00 | commit 2026-07-16T19:36:18+01:00 | Go with `"guzzlehttp/test-server": "^0.7"` (#3890)
+6df3f2d5 | author 2026-07-16T19:03:38+01:00 | commit 2026-07-16T19:03:38+01:00 | Canonicalize IPv6 hosts in Digest and cookie identities (#3888)
+f715ed5d | author 2026-07-16T02:45:02+01:00 | commit 2026-07-16T02:45:02+01:00 | Reject ambiguous response framing in built-in handlers (#3885)
+9f5d4a88 | author 2026-07-15T22:41:10+01:00 | commit 2026-07-15T22:41:10+01:00 | Document pre-encoded chunk handling (#3884)
+e18dcc62 | author 2026-07-15T22:17:09+01:00 | commit 2026-07-15T22:17:09+01:00 | Merge branch '7.15' into 8.0
+19ba1598 | author 2026-07-15T22:16:43+01:00 | commit 2026-07-15T22:16:43+01:00 | Remove backported framing changes from Guzzle 8 notes (#3883)
+ba662c9f | author 2026-07-15T22:13:36+01:00 | commit 2026-07-15T22:13:36+01:00 | Remove stale framing from redirected requests (#3881)
+dd32f841 | author 2026-07-15T22:13:01+01:00 | commit 2026-07-15T22:13:01+01:00 | Bound cURL uploads to declared lengths (#3882)
+9d069697 | author 2026-07-15T21:36:57+01:00 | commit 2026-07-15T21:36:57+01:00 | Enforce consistent request framing throughout Guzzle (#3880)
+48552399 | author 2026-07-15T16:18:28+01:00 | commit 2026-07-15T16:18:28+01:00 | Validate encoded response lengths before decoding (#3879)
+1eb791fd | author 2026-07-14T19:16:11+01:00 | commit 2026-07-14T19:16:11+01:00 | Merge branch '7.15' into 8.0
+a29e961d | author 2026-07-14T19:15:36+01:00 | commit 2026-07-14T19:15:36+01:00 | Merge branch '7.14' into 7.15
+fa88c578 | author 2026-07-14T19:15:01+01:00 | commit 2026-07-14T19:15:01+01:00 | Release 7.14.2
+561f9dbc | author 2026-07-14T19:14:24+01:00 | commit 2026-07-14T19:14:24+01:00 | Never send first-class `Proxy-Authorization` headers to origins (#3878)
+067c09e3 | author 2026-07-14T19:14:20+01:00 | commit 2026-07-14T19:14:20+01:00 | Never send first-class `Proxy-Authorization` headers to origins (#3877)
+9e4580d4 | author 2026-07-14T19:14:18+01:00 | commit 2026-07-14T19:14:18+01:00 | Never send first-class `Proxy-Authorization` headers to origins (#3876)
+ed97dbaf | author 2026-07-14T15:05:43+01:00 | commit 2026-07-14T15:05:43+01:00 | Fix `delay` affecting unrelated waits and followed redirects (#3875)
+1ec1ee08 | author 2026-07-14T15:05:35+01:00 | commit 2026-07-14T15:05:35+01:00 | Fix `delay` affecting unrelated waits and followed redirects (#3874)
+74df5f7b | author 2026-07-13T02:40:19+01:00 | commit 2026-07-13T02:40:19+01:00 | Merge branch '7.15' into 8.0
+429a11fa | author 2026-07-13T02:39:48+01:00 | commit 2026-07-13T02:39:48+01:00 | Fix the CookieJar Psr7 import and reword the 7.15.0 changelog (#3869)
+34949256 | author 2026-07-13T02:37:58+01:00 | commit 2026-07-13T02:37:58+01:00 | Merge branch '7.15' into 8.0
+ac4475c6 | author 2026-07-13T02:37:27+01:00 | commit 2026-07-13T02:37:27+01:00 | Merge branch '7.14' into 7.15
+6b1d2429 | author 2026-07-13T02:32:54+01:00 | commit 2026-07-13T02:32:54+01:00 | Release 7.14.1
+ecc7e538 | author 2026-07-13T02:32:25+01:00 | commit 2026-07-13T02:32:25+01:00 | Bump `guzzlehttp/psr7` to `^2.12.5` (#3868)
+afbfbb61 | author 2026-07-12T23:40:49+01:00 | commit 2026-07-12T23:40:49+01:00 | Simplify the caps and connection sharing FAQ (#3867)
+0d96a2cd | author 2026-07-12T18:25:00+01:00 | commit 2026-07-12T18:25:00+01:00 | Merge branch '7.15' into 8.0
+b93407fa | author 2026-07-12T17:37:51+01:00 | commit 2026-07-12T17:37:51+01:00 | Isolate HTTP proxy tunnels from opaque connection shares (#3865)
+6b4bc614 | author 2026-07-12T17:37:48+01:00 | commit 2026-07-12T17:37:48+01:00 | Isolate HTTP proxy tunnels from opaque connection shares (#3864)
+05e060b9 | author 2026-07-12T15:04:20+01:00 | commit 2026-07-12T15:04:20+01:00 | Merge branch '7.15' into 8.0
+6776c075 | author 2026-07-12T15:03:49+01:00 | commit 2026-07-12T15:03:49+01:00 | Merge branch '7.14' into 7.15
+c45ab286 | author 2026-07-12T15:02:58+01:00 | commit 2026-07-12T15:02:58+01:00 | Isolate anonymous SOCKS requests under opaque share handles (#3863)
+21c1a00b | author 2026-07-12T15:02:44+01:00 | commit 2026-07-12T15:02:44+01:00 | Complete old-libcurl SOCKS connection isolation (#3861)
+f8e8f4dc | author 2026-07-12T15:02:28+01:00 | commit 2026-07-12T15:02:28+01:00 | Reject ambiguous raw proxy option types (#3862)
+c8256d25 | author 2026-07-12T14:48:30+01:00 | commit 2026-07-12T14:48:30+01:00 | Correct the composed handler stack return annotation (#3860)
+fbcea7bd | author 2026-07-12T00:41:54+01:00 | commit 2026-07-12T00:41:54+01:00 | Merge branch '7.15' into 8.0
+bf42119f | author 2026-07-12T00:40:54+01:00 | commit 2026-07-12T00:40:54+01:00 | Merge branch '7.14' into 7.15
+89e3d125 | author 2026-07-12T00:38:22+01:00 | commit 2026-07-12T00:38:22+01:00 | Tidy the 7.14.1 changelog (#3859)
+912be053 | author 2026-07-12T00:18:17+01:00 | commit 2026-07-12T00:18:17+01:00 | Add Multiplexing::NONE handler, client, and request support (#3836)
+aac916ec | author 2026-07-12T00:18:10+01:00 | commit 2026-07-12T00:18:10+01:00 | Add Multiplexing::NONE handler, client, and request support (#3835)
+ecc3d988 | author 2026-07-11T19:22:39+01:00 | commit 2026-07-11T19:22:39+01:00 | Merge branch '7.15' into 8.0
+c124a5ad | author 2026-07-11T19:22:09+01:00 | commit 2026-07-11T19:22:09+01:00 | Merge branch '7.14' into 7.15
+3ebe5d83 | author 2026-07-11T19:21:50+01:00 | commit 2026-07-11T19:21:50+01:00 | Fix the multiplex conflict check for non-array multi options (#3858)
+9eed8a9f | author 2026-07-11T17:54:35+01:00 | commit 2026-07-11T17:54:35+01:00 | Skip futile failed-rewind retries after challenge responses (#3857)

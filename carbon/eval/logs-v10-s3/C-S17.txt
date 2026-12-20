@@ -1,0 +1,163 @@
+4fe2f99 | author 2026-04-17T20:57:14+02:00 | commit 2026-12-16T10:00:08+00:00 | Add bracketed paste folding
+6b1fc22 | author 2026-04-07T10:35:44+02:00 | commit 2026-12-16T10:00:08+00:00 | Add test for ANSI CSI escape sequences in the prompt.
+e0f08da | author 2026-04-07T10:13:13+02:00 | commit 2026-12-16T10:00:08+00:00 | Treat ANSI CSI escape sequences as zero-width in utf8StrWidth().
+26a8b0e | author 2026-01-31T13:11:08+01:00 | commit 2026-12-16T10:00:07+00:00 | Fix tab handling when no completion is available.
+f882d03 | author 2026-01-31T12:51:53+01:00 | commit 2026-12-16T10:00:07+00:00 | Fix ARM unsigned char warning.
+5e371a6 | author 2025-12-24T23:33:27+01:00 | commit 2026-12-16T10:00:07+00:00 | Document test suite in README
+65f8893 | author 2025-12-24T23:26:48+01:00 | commit 2026-12-16T10:00:07+00:00 | Fix VT100 emulator orphaned continuation cell bug
+1abf698 | author 2025-12-24T23:22:06+01:00 | commit 2026-12-16T10:00:07+00:00 | Reduce test terminal size from 80x24 to 60x15
+66e3db7 | author 2025-12-24T22:49:15+01:00 | commit 2026-12-16T10:00:07+00:00 | Rename linenoise_example to linenoise-example
+9d77abd | author 2025-12-24T21:58:30+01:00 | commit 2026-12-16T10:00:07+00:00 | Add test framework with VT100 terminal emulator
+fad87da | author 2025-12-24T21:58:20+01:00 | commit 2026-12-16T10:00:07+00:00 | Add UTF-8 and grapheme cluster support
+e401532 | author 2025-11-13T17:27:46+01:00 | commit 2026-12-16T10:00:07+00:00 | Merge pull request #245 from matthewnourse/make-linenoiseEditFeed-handle-zero-available-bytes
+fd3d8c5 | author 2025-11-13T20:47:36+11:00 | commit 2026-12-16T10:00:07+00:00 | Fit coding style guidelines
+e61f8b8 | author 2025-11-13T16:35:10+11:00 | commit 2026-12-16T10:00:07+00:00 | Multiplexing: if lineNoiseEditFeed is called when there are no bytes available on the open input fd then return linenoiseEditMore rather than NULL.
+459e086 | author 2025-08-27T17:27:26+02:00 | commit 2026-12-16T10:00:07+00:00 | Merge pull request #240 from gtwilliams/patch-1
+d916bb8 | author 2025-08-27T09:48:24-04:00 | commit 2026-12-16T10:00:07+00:00 | Fix CVE-2025-9810
+238755b | author 2024-02-09T08:59:30+01:00 | commit 2026-12-16T10:00:07+00:00 | Merge pull request #221 from 9Ajiang/master
+7e63cb7 | author 2024-02-09T15:44:25+08:00 | commit 2026-12-16T10:00:07+00:00 | advance enableRawMode() before getColumns()
+8edb6a8 | author 2023-03-13T13:17:49+02:00 | commit 2026-12-16T10:00:07+00:00 | Multiplexing: documentation improved.
+e208048 | author 2023-03-13T10:36:03+02:00 | commit 2026-12-16T10:00:07+00:00 | Multiplexing: README updated.
+ee652f5 | author 2023-03-13T10:07:44+02:00 | commit 2026-12-16T10:00:07+00:00 | Multiline: just remember last num of rows, not max.
+c903a58 | author 2023-03-13T09:36:31+02:00 | commit 2026-12-16T10:00:07+00:00 | Multiplexing: fix line refresh in completion mode.
+b49a045 | author 2023-03-13T09:21:31+02:00 | commit 2026-12-16T10:00:07+00:00 | Multiplexing: make completion non-blocking as well.
+3a2697c | author 2023-03-12T23:27:33+02:00 | commit 2026-12-16T10:00:06+00:00 | Some documentation and comments updates.
+9a58409 | author 2023-03-12T22:22:40+02:00 | commit 2026-12-16T10:00:06+00:00 | Multiplexing: API refactoring, no TTY support.
+5681ca3 | author 2023-03-12T16:44:29+02:00 | commit 2026-12-16T10:00:06+00:00 | Multiplexing: fix refreshMultiLine().
+e51afe7 | author 2023-03-12T16:42:22+02:00 | commit 2026-12-16T10:00:06+00:00 | Multiplexing: implement example using it.
+03537cf | author 2023-03-12T13:23:59+02:00 | commit 2026-12-16T10:00:06+00:00 | Multiplexing: hide/show current line.
+b649740 | author 2023-03-12T11:04:08+02:00 | commit 2026-12-16T10:00:06+00:00 | Multiplexing: code refactored into calls for each step.
+47ad664 | author 2020-02-27T15:51:45+01:00 | commit 2026-12-16T10:00:06+00:00 | Use unsigned int instead of uint like rest of code base.
+e96c3f3 | author 2020-02-27T15:48:04+01:00 | commit 2026-12-16T10:00:06+00:00 | Merge pull request #185 from yossigo/fix-c99-warning
+33cb2d7 | author 2020-02-27T14:48:36+02:00 | commit 2026-12-16T10:00:06+00:00 | Fix compilation in non C99/C11 mode.
+94a330b | author 2020-02-20T10:44:35+01:00 | commit 2026-12-16T10:00:06+00:00 | Merge pull request #183 from lifubang/fixmasking
+2844dd9 | author 2020-02-18T08:35:19+08:00 | commit 2026-12-16T10:00:06+00:00 | fix masking input when there is no hintsCallback
+ab55ebd | author 2020-02-17T17:06:38+01:00 | commit 2026-12-16T10:00:06+00:00 | A few improvements to mask mode.
+24e39b5 | author 2020-02-17T16:56:27+01:00 | commit 2026-12-16T10:00:06+00:00 | Merge pull request #182 from lifubang/masking
+5c2fae2 | author 2020-02-15T12:30:55+08:00 | commit 2026-12-16T10:00:06+00:00 | add mask input mode
+27ad803 | author 2018-07-04T18:29:05+02:00 | commit 2026-12-16T10:00:06+00:00 | Merge pull request #151 from hoelzro/master
+85c29aa | author 2018-07-04T18:27:56+02:00 | commit 2026-12-16T10:00:06+00:00 | Merge pull request #152 from fbrusch/master
+d3ca2d8 | author 2018-02-01T22:38:41-06:00 | commit 2026-12-16T10:00:06+00:00 | Set seq to empty string if color/bold not used
+53e48b0 | author 2018-04-08T12:43:43+02:00 | commit 2026-12-16T10:00:06+00:00 | Update README.markdown
+1f01900 | author 2017-06-06T11:30:07+02:00 | commit 2026-12-16T10:00:06+00:00 | README: add related projects section.
+60207c7 | author 2016-07-15T11:25:35+02:00 | commit 2026-12-16T10:00:06+00:00 | Fix insecure history file creation.
+5fa3c5c | author 2016-03-30T12:19:04+02:00 | commit 2026-12-16T10:00:05+00:00 | Clear hints after newline.
+987da31 | author 2016-03-29T18:44:46+02:00 | commit 2026-12-16T10:00:05+00:00 | Hints: when only bold is set, use color 37 (white).
+20c5768 | author 2016-03-29T18:35:43+02:00 | commit 2026-12-16T10:00:05+00:00 | Linenoise API documented.
+8fc83ce | author 2016-03-29T18:35:12+02:00 | commit 2026-12-16T10:00:05+00:00 | Use sane defaults for hints color and bold.
+d0b28db | author 2016-03-29T18:08:33+02:00 | commit 2026-12-16T10:00:05+00:00 | linenoiseFree() API introduced.
+e935622 | author 2016-03-29T17:59:33+02:00 | commit 2026-12-16T10:00:05+00:00 | Hints WIP
+c520f7e | author 2016-03-23T13:40:15+02:00 | commit 2026-12-16T10:00:05+00:00 | Copyright info updated.
+9f27f53 | author 2016-03-23T13:39:09+02:00 | commit 2026-12-16T10:00:05+00:00 | 4096 bytes line limit removed when STDIN is not a tty.
+c3f637d | author 2015-06-29T16:04:24+02:00 | commit 2026-12-16T10:00:05+00:00 | Reported to work with Emacs comint mode.
+f6e5788 | author 2015-03-30T09:38:43+02:00 | commit 2026-12-16T10:00:05+00:00 | Version 1.0
+20da3ca | author 2014-09-23T15:22:48+02:00 | commit 2026-12-16T10:00:05+00:00 | License file added.
+f414a45 | author 2014-08-20T11:49:43+02:00 | commit 2026-12-16T10:00:05+00:00 | Move to end before return when in multi-line mode.
+f51e2a1 | author 2014-08-20T11:38:19+02:00 | commit 2026-12-16T10:00:05+00:00 | Replace ESC 999D with CR.
+ae13c52 | author 2014-08-20T10:11:31+02:00 | commit 2026-12-16T10:00:05+00:00 | Don't emit ESC [ n C with n=0.
+96d376d | author 2014-08-20T09:51:29+02:00 | commit 2026-12-16T10:00:05+00:00 | Better specify the set of escapes used.
+ad3eab4 | author 2014-08-20T09:30:32+02:00 | commit 2026-12-16T10:00:05+00:00 | Avoid CHA sequence for ANSI.SYS compatibility.
+ae395c8 | author 2014-08-20T00:02:09+02:00 | commit 2026-12-16T10:00:05+00:00 | Remove trailing spaces from source code.
+da10b41 | author 2014-04-04T17:47:49+02:00 | commit 2026-12-16T10:00:05+00:00 | Multi line editing is no longer experimental.
+871bbcc | author 2014-04-04T17:46:47+02:00 | commit 2026-12-16T10:00:05+00:00 | Fixed yet another 1000 lines claim.
+2ac6fb9 | author 2014-04-04T17:45:40+02:00 | commit 2026-12-16T10:00:05+00:00 | Linenoise is now ~ 1100 lines of code ;-)
+7ba8900 | author 2014-02-27T12:40:02+01:00 | commit 2026-12-16T10:00:04+00:00 | linenoiseHistoryAdd() reworked + duplicated lines prevented.
+dfff28f | author 2014-02-27T12:27:53+01:00 | commit 2026-12-16T10:00:04+00:00 | Check read() return value in getCursorPosition().
+e123fe8 | author 2014-02-27T12:25:14+01:00 | commit 2026-12-16T10:00:04+00:00 | Support for Home / End keys.
+ecdb330 | author 2014-02-27T12:20:11+01:00 | commit 2026-12-16T10:00:04+00:00 | Fix right arrow handling.
+76bdd2e | author 2014-02-27T12:04:36+01:00 | commit 2026-12-16T10:00:04+00:00 | If ioctl() fails get num of columns querying the terminal.
+ee3a8d7 | author 2014-02-27T11:08:37+01:00 | commit 2026-12-16T10:00:04+00:00 | linenoiseEdit() escapes processing refactor.
+69fbf70 | author 2014-02-27T10:30:31+01:00 | commit 2026-12-16T10:00:04+00:00 | Compare human readable key codes with chars literals.
+b03892e | author 2014-02-27T10:19:07+01:00 | commit 2026-12-16T10:00:04+00:00 | linenoisePrintKeyCodes(): show character if printable.
+4e648cd | author 2014-02-27T10:08:39+01:00 | commit 2026-12-16T10:00:04+00:00 | Rename Scan codes -> Key codes.
+8fcf4d8 | author 2014-02-26T23:49:54+01:00 | commit 2026-12-16T10:00:04+00:00 | Fix Del key processing + minor cleanup.
+8100858 | author 2014-02-26T23:38:40+01:00 | commit 2026-12-16T10:00:04+00:00 | Scan codes debugging functionality.
+581a498 | author 2014-02-26T23:25:27+01:00 | commit 2026-12-16T10:00:04+00:00 | Use the two-reads fix for the additional escapes as well.
+7552cd5 | author 2014-02-26T23:10:48+01:00 | commit 2026-12-16T10:00:04+00:00 | Arrow scancodes replaced with enums in linenoiseEdit().
+35aa9c9 | author 2013-12-23T11:04:02+00:00 | commit 2026-12-16T10:00:04+00:00 | Fix escape sequence processing when only one byte available
+0533075 | author 2014-02-26T16:28:32+01:00 | commit 2026-12-16T10:00:04+00:00 | Merge branch 'master' of github.com:/antirez/linenoise
+158c788 | author 2013-12-23T11:01:41+00:00 | commit 2026-12-16T10:00:04+00:00 | Add extern "C" around linenoise.h when compiled as C++
+ad1ccc1 | author 2014-02-26T16:23:24+01:00 | commit 2026-12-16T10:00:04+00:00 | Merge pull request #48 from nickg/emacs
+7769f89 | author 2014-02-26T16:22:13+01:00 | commit 2026-12-16T10:00:04+00:00 | Merge pull request #49 from polch/master_fixes
+0cb5a11 | author 2013-12-23T11:19:36+00:00 | commit 2026-12-16T10:00:04+00:00 | Add "emacs" to unsupported_term
+2c458fc | author 2014-01-01T22:52:18+01:00 | commit 2026-12-16T10:00:04+00:00 | fix linenoiseEdit buflen decreasing.
+ea8481c | author 2014-02-26T16:19:51+01:00 | commit 2026-12-16T10:00:03+00:00 | Merge pull request #51 from MartinNowak/const
+04b41fc | author 2014-02-26T16:18:18+01:00 | commit 2026-12-16T10:00:03+00:00 | Don't assume STDIN_FD and STDOUT_FD are interchangeable.
+e3c9443 | author 2014-01-14T00:53:26+01:00 | commit 2026-12-16T10:00:03+00:00 | use const char * when modification isn't necessary
+821210a | author 2014-01-02T22:26:24+08:00 | commit 2026-12-16T10:00:03+00:00 | Add the key enumeration
+ea8ea97 | author 2014-02-26T15:38:37+01:00 | commit 2026-12-16T10:00:03+00:00 | Debugging code cleanup.
+97ec700 | author 2014-02-26T13:12:29+01:00 | commit 2026-12-16T10:00:03+00:00 | Merge branch 'master' of git://github.com/antirez/linenoise
+3dae3ab | author 2014-02-26T13:10:44+01:00 | commit 2026-12-16T10:00:03+00:00 | Handle malloc error in linenoiseAddCompletion().
+8ee76eb | author 2014-02-07T10:48:29+01:00 | commit 2026-12-16T10:00:03+00:00 | Merge pull request #53 from insop/master
+e68d4c8 | author 2014-02-26T13:04:22+01:00 | commit 2026-12-16T10:00:03+00:00 | Refresh line with single write to avoid flickering.
+55455c6 | author 2014-02-07T01:21:13-08:00 | commit 2026-12-16T10:00:03+00:00 | fix incorrect type caused issue on 64bit powerpc
+ec999d3 | author 2013-01-25T03:33:05-08:00 | commit 2026-12-16T10:00:03+00:00 | Merge pull request #31 from fperrad/buildroot
+aea86ab | author 2013-01-25T12:24:07+01:00 | commit 2026-12-16T10:00:03+00:00 | Example app improved.
+64f37f0 | author 2012-09-19T09:33:04+02:00 | commit 2026-12-16T10:00:03+00:00 | fix getColumns() for Buildroot
+3614fc0 | author 2013-01-25T12:18:42+01:00 | commit 2026-12-16T10:00:03+00:00 | linenoiseHistorySetMaxLen() was broken and never tested. Fixed.
+1adc687 | author 2013-01-25T00:12:39+01:00 | commit 2026-12-16T10:00:03+00:00 | Merge branch 'master' of git://github.com/antirez/linenoise
+ecbb119 | author 2013-01-25T00:12:01+01:00 | commit 2026-12-16T10:00:03+00:00 | Completion fixed (broken during refactoring).
+8520f1f | author 2013-01-24T15:05:56-08:00 | commit 2026-12-16T10:00:03+00:00 | Merge pull request #30 from shvechikov/patch-1
+20cc7bb | author 2013-01-24T17:31:25+01:00 | commit 2026-12-16T10:00:03+00:00 | Merge branch 'master' of git://github.com/antirez/linenoise
+427258f | author 2012-08-10T20:44:20+04:00 | commit 2026-12-16T10:00:03+00:00 | Typo: readl -> real
+51614f1 | author 2013-01-24T08:18:29-08:00 | commit 2026-12-16T10:00:03+00:00 | Merge pull request #37 from spullara/patch-1
+bddad61 | author 2013-01-24T17:30:49+01:00 | commit 2026-12-16T10:00:02+00:00 | Fix to multi-line mode when deleting cross-line with cursor at EOL.
+476751a | author 2013-01-24T08:17:39-08:00 | commit 2026-12-16T10:00:02+00:00 | Reducing the lines of code from 1 million to 1 thousand
+c8cae09 | author 2013-01-24T17:02:48+01:00 | commit 2026-12-16T10:00:02+00:00 | Linenoise is now ~1000 lines of code, not 400.
+f5a7b58 | author 2013-01-24T16:59:43+01:00 | commit 2026-12-16T10:00:02+00:00 | README updated.
+5563366 | author 2013-01-24T16:57:09+01:00 | commit 2026-12-16T10:00:02+00:00 | Better option parsing for the example program.
+c7552f6 | author 2013-01-24T16:06:16+01:00 | commit 2026-12-16T10:00:02+00:00 | Experimental multi-line editing capabilities.
+d0e2372 | author 2013-01-23T12:49:06+01:00 | commit 2026-12-16T10:00:02+00:00 | Update year in copyright notice.
+4792656 | author 2013-01-23T12:41:15+01:00 | commit 2026-12-16T10:00:02+00:00 | Escapes dispatching better documented.
+c5e5f55 | author 2013-01-23T12:38:36+01:00 | commit 2026-12-16T10:00:02+00:00 | Ctrl-w refactored into linenoiseEditDeletePrevWord().
+072db1a | author 2013-01-23T12:32:42+01:00 | commit 2026-12-16T10:00:02+00:00 | Clarified with ctrl-t does in comments.
+31564b4 | author 2013-01-23T12:28:29+01:00 | commit 2026-12-16T10:00:02+00:00 | Backspace functionality refactored into linenoiseEditBackspace() function.
+bfd223c | author 2013-01-23T12:20:01+01:00 | commit 2026-12-16T10:00:02+00:00 | Delete and ctrl-d refactored into linenoiseEditDelete()
+007d700 | author 2013-01-23T12:08:19+01:00 | commit 2026-12-16T10:00:02+00:00 | Off-by-one overflow fixed. Was a silent bug before refactoring.
+a7d08a8 | author 2013-01-22T23:01:32+01:00 | commit 2026-12-16T10:00:02+00:00 | Refactoring WIP #1: split in functions.
+e103a70 | author 2013-01-22T19:52:01+01:00 | commit 2026-12-16T10:00:02+00:00 | More stuff on .gitignore
+b3f045a | author 2013-01-22T19:51:03+01:00 | commit 2026-12-16T10:00:02+00:00 | Refactoring: code split into sections. Chars insertion as a function.
+7780c06 | author 2013-01-22T19:34:10+01:00 | commit 2026-12-16T10:00:02+00:00 | linenosePrompt() -> linenoiseEdit().
+e9e27ce | author 2013-01-22T19:26:07+01:00 | commit 2026-12-16T10:00:02+00:00 | README updated (we know have completion).
+30c3c5a | author 2013-01-22T19:25:08+01:00 | commit 2026-12-16T10:00:02+00:00 | All functions commented.
+e899329 | author 2013-01-22T18:49:19+01:00 | commit 2026-12-16T10:00:02+00:00 | Refactoring: editing state is now a structure.
+e2d308c | author 2012-09-18T11:22:59-07:00 | commit 2026-12-16T10:00:01+00:00 | Merge pull request #18 from gsserge/master
+5b887cc | author 2011-06-16T22:03:46+03:00 | commit 2026-12-16T10:00:01+00:00 | Add ctrl-w: delete previous word
+44adddf | author 2011-03-16T17:08:20+02:00 | commit 2026-12-16T10:00:01+00:00 | switched to two-clause simplified BSD license
+d93b841 | author 2011-02-08T17:38:49+01:00 | commit 2026-12-16T10:00:01+00:00 | Support for ctrl-d deleting the char at right of the cursor added
+6fcc6c2 | author 2010-11-26T19:21:28+01:00 | commit 2026-12-16T10:00:01+00:00 | suppress a warning on Linux adding some truly stupid code
+0e36b8a | author 2010-11-17T11:11:55+01:00 | commit 2026-12-16T10:00:01+00:00 | Ctrl-l support to clear the screen. New sequences added documented.
+87cab5e | author 2010-11-16T11:37:48+01:00 | commit 2026-12-16T10:00:01+00:00 | gitignore added
+0a6b00b | author 2010-11-16T11:34:06+01:00 | commit 2026-12-16T10:00:01+00:00 | Pieter Noordhuis copyright notice added, since this was a major contribution. README updated.
+610ff87 | author 2010-11-15T20:35:20+01:00 | commit 2026-12-16T10:00:01+00:00 | Show original buffer when completion is aborted
+016811f | author 2010-11-15T18:52:55+01:00 | commit 2026-12-16T10:00:01+00:00 | Minimal framework for autocompletion
+0a1b218 | author 2010-09-10T17:05:18+02:00 | commit 2026-12-16T10:00:01+00:00 | support for delete key, thanks to jgriffiths (on github)
+c7191cf | author 2010-06-23T18:26:23+02:00 | commit 2026-12-16T10:00:01+00:00 | Support API to save/load history on file
+6ddf996 | author 2010-06-23T18:05:11+02:00 | commit 2026-12-16T10:00:01+00:00 | Fixed another mem leak
+c4294cf | author 2010-06-23T13:28:26+02:00 | commit 2026-12-16T10:00:01+00:00 | enabled debugging symbols in Make, used NULL instead of 0 introduced for a typo
+5e542b4 | author 2010-06-23T13:19:29+02:00 | commit 2026-12-16T10:00:01+00:00 | Fixed one memleak, investigating the next one
+fe3fe9f | author 2010-05-19T03:21:03+02:00 | commit 2026-12-16T10:00:01+00:00 | README modified, again
+94614bc | author 2010-05-19T03:19:42+02:00 | commit 2026-12-16T10:00:01+00:00 | README modified
+12b7a04 | author 2010-04-16T09:19:04+02:00 | commit 2026-12-16T10:00:01+00:00 | Revert to fgets if stdin is not a tty
+46da207 | author 2010-03-10T22:13:51+01:00 | commit 2026-12-16T10:00:01+00:00 | eterm removed from the blacklist
+e3f90e4 | author 2010-03-10T09:59:34+01:00 | commit 2026-12-16T10:00:01+00:00 | support for blacklist terminals, reverting to fgets.
+132b036 | author 2010-03-09T20:10:06+01:00 | commit 2026-12-16T10:00:00+00:00 | README changes
+956445a | author 2010-03-09T13:49:32+01:00 | commit 2026-12-16T10:00:00+00:00 | now the API to add an history entry has a const argument
+2a9beaf | author 2010-03-08T19:54:24+01:00 | commit 2026-12-16T10:00:00+00:00 | ctrl-t implemented
+1003a30 | author 2010-03-08T19:49:56+01:00 | commit 2026-12-16T10:00:00+00:00 | supported more emacs bindings, don't wrap history forever but blocks on first and last item
+9396bc6 | author 2010-03-08T17:26:58+01:00 | commit 2026-12-16T10:00:00+00:00 | minor doc update
+7c31696 | author 2010-03-08T17:24:28+01:00 | commit 2026-12-16T10:00:00+00:00 | API converted to be readline alike. Ctrl-d behavior fixed.
+3051fe5 | author 2010-03-08T02:55:22+01:00 | commit 2026-12-16T10:00:00+00:00 | minor doc update
+b4e8440 | author 2010-03-08T02:40:53+01:00 | commit 2026-12-16T10:00:00+00:00 | More precise motivations in README
+b8239df | author 2010-03-08T02:30:34+01:00 | commit 2026-12-16T10:00:00+00:00 | Ctrl-h problem fixed
+61f6d3a | author 2010-03-08T01:25:21+01:00 | commit 2026-12-16T10:00:00+00:00 | More internals documentation
+9c05c9d | author 2010-03-08T01:09:25+01:00 | commit 2026-12-16T10:00:00+00:00 | references comments updated with more links to escape sequences documentation
+473a7ec | author 2010-03-07T22:27:09+01:00 | commit 2026-12-16T10:00:00+00:00 | Fix for an history bug
+c3dada0 | author 2010-03-07T22:16:46+01:00 | commit 2026-12-16T10:00:00+00:00 | README changes
+66155f5 | author 2010-03-07T11:10:54+01:00 | commit 2026-12-16T10:00:00+00:00 | Ctrl+a and Ctrl+e support
+01d6e90 | author 2010-03-07T11:06:56+01:00 | commit 2026-12-16T10:00:00+00:00 | Support for Ctrl+u added
+d650594 | author 2010-03-07T11:03:33+01:00 | commit 2026-12-16T10:00:00+00:00 | Ctrl+K support
+61319b5 | author 2010-03-07T10:29:32+01:00 | commit 2026-12-16T10:00:00+00:00 | README changes
+dd5a82d | author 2010-03-07T10:27:51+01:00 | commit 2026-12-16T10:00:00+00:00 | README changes
+fac3902 | author 2010-03-07T10:26:10+01:00 | commit 2026-12-16T10:00:00+00:00 | README added
+1fea19e | author 2010-03-07T00:01:52+01:00 | commit 2026-12-16T10:00:00+00:00 | first commit

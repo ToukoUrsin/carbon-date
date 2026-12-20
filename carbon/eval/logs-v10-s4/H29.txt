@@ -1,0 +1,300 @@
+8a4758d | author 2025-09-15T15:43:52+01:00 | commit 2025-09-15T15:43:52+01:00 | Release 1.7.2
+9cd721d | author 2025-09-15T15:41:29+01:00 | commit 2025-09-15T15:41:29+01:00 | Update installation instructions in README
+73badda | author 2025-09-15T15:40:22+01:00 | commit 2025-09-15T15:40:22+01:00 | Update copyright year in README
+dbe96b7 | author 2025-09-15T15:38:59+01:00 | commit 2025-09-15T15:38:59+01:00 | Add Clojure 1.12 test profile
+0636ce6 | author 2025-09-15T15:36:36+01:00 | commit 2025-09-15T15:36:38+01:00 | Update dependencies
+ef8d8cb | author 2025-09-15T15:33:54+01:00 | commit 2025-09-15T15:33:54+01:00 | Add .clj-kondo to .gitignore
+852eb29 | author 2025-09-15T15:33:11+01:00 | commit 2025-09-15T15:33:21+01:00 | Replace Travis CI with GitHub Actions
+22c56a6 | author 2024-01-31T18:54:32+00:00 | commit 2024-01-31T18:54:32+00:00 | Release 1.7.1
+089a20f | author 2024-01-31T18:52:38+00:00 | commit 2024-01-31T18:52:38+00:00 | Update copyright year in README
+2d794d7 | author 2024-01-31T18:51:43+00:00 | commit 2024-01-31T18:51:43+00:00 | Update minimum Clojure version to 1.9.0
+ec84e65 | author 2024-01-31T18:51:07+00:00 | commit 2024-01-31T18:51:07+00:00 | Update dependencies
+1f92196 | author 2023-05-07T17:36:16+01:00 | commit 2023-05-07T17:36:16+01:00 | Merge pull request #215 from AriPaaWun/feature/ring-1.10.0
+1bc0e60 | author 2023-04-19T10:01:27+09:00 | commit 2023-04-19T10:01:27+09:00 | Update Ring to 1.10.0
+cd9536e | author 2022-05-21T00:49:34+01:00 | commit 2022-05-21T00:49:34+01:00 | Release 1.7.0
+e79672f | author 2022-05-19T17:41:09+01:00 | commit 2022-05-19T17:41:09+01:00 | Add test profile for Clojure 1.11
+ba58607 | author 2022-05-19T17:39:23+01:00 | commit 2022-05-19T17:39:23+01:00 | Update dependencies
+3ef7d5f | author 2022-05-12T20:47:52+01:00 | commit 2022-05-12T20:47:52+01:00 | Merge pull request #212 from circleci/feature/route-context
+6ae24d4 | author 2022-05-11T15:47:17-04:00 | commit 2022-05-12T09:50:42-04:00 | Add :compojure/route-context to the request map
+409b14b | author 2022-05-12T01:48:36+01:00 | commit 2022-05-12T01:48:36+01:00 | Release 1.6.3
+1ed80d0 | author 2022-05-12T01:48:17+01:00 | commit 2022-05-12T01:48:17+01:00 | Update copyright year in README
+d8f39af | author 2022-04-21T14:34:08+01:00 | commit 2022-04-21T14:34:08+01:00 | Merge pull request #206 from stevejmp/205-warning-medley-clojure-1.11
+aa83158 | author 2022-04-01T12:59:00+09:00 | commit 2022-04-01T12:59:00+09:00 | Update Medley to 1.4.0 to fix Clojure 1.11 warning
+a22e0fe | author 2021-04-20T15:26:17+01:00 | commit 2021-04-20T15:26:17+01:00 | Merge pull request #201 from audriu/patch-1
+14fdbcc | author 2021-04-20T16:00:11+03:00 | commit 2021-04-20T16:00:11+03:00 | Fix API Docs link
+bdf6c8c | author 2020-08-04T19:41:01+01:00 | commit 2020-08-04T19:41:01+01:00 | Release 1.6.2
+dbef0cc | author 2020-08-04T19:39:37+01:00 | commit 2020-08-04T19:39:37+01:00 | Update copyright year in README
+152686a | author 2020-08-03T18:14:33+01:00 | commit 2020-08-03T18:14:33+01:00 | Merge pull request #198 from semsorock/update-dependencies
+e70ff53 | author 2020-08-03T13:44:29+03:00 | commit 2020-08-03T13:49:13+03:00 | Update dependencies
+34f801d | author 2020-07-30T14:52:36+01:00 | commit 2020-07-30T14:52:36+01:00 | Merge pull request #196 from semsorock/ring-version-update
+ab80caa | author 2020-07-30T14:51:55+01:00 | commit 2020-07-30T14:51:55+01:00 | Merge pull request #197 from semsorock/add-clojure-1.10-profile
+e0eccf8 | author 2020-07-28T21:06:47+03:00 | commit 2020-07-30T12:28:54+03:00 | Update Ring dependencies
+1b16243 | author 2020-07-30T12:24:06+03:00 | commit 2020-07-30T12:24:06+03:00 | Add Clojure 1.10 test profile
+bb2fcc7 | author 2019-06-05T21:10:59+01:00 | commit 2019-06-05T21:10:59+01:00 | Add CONTRIBUTING.md (fixes #188)
+484f58c | author 2019-06-05T21:10:02+01:00 | commit 2019-06-05T21:10:04+01:00 | Replace LICENSE.html with LICENSE.txt
+c7cbfd1 | author 2018-08-20T22:11:25+01:00 | commit 2018-08-20T22:11:25+01:00 | Merge pull request #184 from svdm/master
+7d43e11 | author 2018-08-09T12:10:02+02:00 | commit 2018-08-20T12:55:12+02:00 | Avoid exception when coercion in context fails
+7c4de64 | author 2018-04-15T02:43:56+01:00 | commit 2018-04-15T02:43:56+01:00 | Release 1.6.1
+72a0be9 | author 2018-04-15T02:43:13+01:00 | commit 2018-04-15T02:43:13+01:00 | Update copyright year in README
+100a788 | author 2018-04-15T02:33:50+01:00 | commit 2018-04-15T02:33:50+01:00 | Update dependencies
+074a688 | author 2018-01-27T23:15:43+00:00 | commit 2018-01-27T23:15:43+00:00 | Merge pull request #178 from joephayes/jph-update-dependencies
+f404fde | author 2018-01-27T16:51:07-05:00 | commit 2018-01-27T17:09:07-05:00 | Update Ring to 1.6.3
+7252206 | author 2017-05-03T15:26:01+01:00 | commit 2017-05-03T15:26:01+01:00 | Release 1.6.0
+9451234 | author 2017-05-03T15:21:14+01:00 | commit 2017-05-03T15:21:14+01:00 | Fix typo in CHANGELOG
+7f5dbff | author 2017-05-03T15:14:31+01:00 | commit 2017-05-03T15:14:31+01:00 | Update copyright year in README
+282d57e | author 2017-05-03T15:13:38+01:00 | commit 2017-05-03T15:13:38+01:00 | Update Codox to 0.10.3
+9e40f01 | author 2017-05-03T15:13:16+01:00 | commit 2017-05-03T15:13:16+01:00 | Update Ring to 1.6.0
+0ab4b43 | author 2017-05-03T15:12:39+01:00 | commit 2017-05-03T15:12:39+01:00 | Update Medley to 1.0.0
+189337c | author 2017-05-03T15:11:46+01:00 | commit 2017-05-03T15:11:46+01:00 | Rename HISTORY.md to CHANGELOG.md
+3896ca0 | author 2017-05-03T01:27:03+01:00 | commit 2017-05-03T01:27:03+01:00 | Merge pull request #167 from xiongtx/159-renderable-map
+06be3e2 | author 2017-04-28T20:49:54-07:00 | commit 2017-05-02T15:24:04-07:00 | Change Renderable to extend IPersistentMap
+3bdbc2f | author 2017-01-31T14:58:20+00:00 | commit 2017-01-31T14:58:20+00:00 | Merge pull request #157 from Deraen/master
+0920456 | author 2017-01-30T12:39:43+02:00 | commit 2017-01-31T10:26:32+02:00 | Fix middleware ordering for nested wrap-routes
+b4fd659 | author 2017-01-10T23:07:51+00:00 | commit 2017-01-10T23:07:51+00:00 | Release 1.6.0-beta3
+a179bae | author 2017-01-10T23:05:09+00:00 | commit 2017-01-10T23:05:09+00:00 | Update Ring version to 1.6.0-beta7
+0a770d3 | author 2017-01-10T23:04:33+00:00 | commit 2017-01-10T23:04:33+00:00 | Merge branch '1.5'
+1a0fb45 | author 2017-01-10T22:48:10+00:00 | commit 2017-01-10T22:48:10+00:00 | Release 1.5.2
+2093b3d | author 2017-01-10T22:34:26+00:00 | commit 2017-01-10T22:34:28+00:00 | Update Ring version to 1.5.1
+d5fadbf | author 2016-12-03T14:49:55+00:00 | commit 2016-12-03T14:49:55+00:00 | Release 1.6.0-beta2
+97f131c | author 2016-12-03T14:49:38+00:00 | commit 2016-12-03T14:49:38+00:00 | Update other dependencies
+9ade690 | author 2016-12-03T14:49:15+00:00 | commit 2016-12-03T14:49:15+00:00 | Update Ring dependency to 1.6.0-beta6
+966260b | author 2016-12-03T14:46:09+00:00 | commit 2016-12-03T14:46:09+00:00 | Add async arity to not-found route
+39346e4 | author 2016-12-03T14:38:55+00:00 | commit 2016-12-03T14:42:39+00:00 | Fix missing respond when method not matched
+46cc0a8 | author 2016-07-22T22:43:17+01:00 | commit 2016-07-22T22:43:17+01:00 | Release 1.6.0-beta1
+be472d8 | author 2016-07-20T14:30:34+01:00 | commit 2016-07-20T14:30:34+01:00 | Add Sendable protocol
+6046602 | author 2016-07-20T13:38:52+01:00 | commit 2016-07-20T13:38:52+01:00 | Add async support to wrap-canonical-redirect
+2936aad | author 2016-07-20T02:54:06+01:00 | commit 2016-07-20T02:54:06+01:00 | Add async support to wrap-routes
+b8fe7eb | author 2016-07-20T01:44:54+01:00 | commit 2016-07-20T01:44:54+01:00 | Add async support to context macro
+f39ee2c | author 2016-07-20T00:55:44+01:00 | commit 2016-07-20T00:55:44+01:00 | Add async support to rfn macro
+0d9e74f | author 2016-07-18T18:17:30+01:00 | commit 2016-07-18T18:17:30+01:00 | Add async support to routes function
+5026fe9 | author 2016-07-18T17:43:08+01:00 | commit 2016-07-18T17:43:08+01:00 | Add async support to routing macros
+cdefce3 | author 2016-07-18T15:37:45+01:00 | commit 2016-07-18T15:37:50+01:00 | Refactor route matching into one middleware
+f48fdbf | author 2016-07-18T04:07:34+01:00 | commit 2016-07-18T04:07:34+01:00 | Update Ring dependency to 1.6.0-beta4
+a9e31ed | author 2016-06-19T12:07:25+01:00 | commit 2016-06-19T12:07:25+01:00 | Release 1.5.1
+1441017 | author 2016-06-19T12:00:42+01:00 | commit 2016-06-19T12:00:42+01:00 | Update dependencies
+5fc870b | author 2016-06-19T11:58:57+01:00 | commit 2016-06-19T11:59:01+01:00 | Treat context for '/' the same as a blank string
+d093486 | author 2016-06-19T11:16:25+01:00 | commit 2016-06-19T11:16:32+01:00 | Don't ignore coercions that return false
+46384c7 | author 2016-03-07T13:46:31+00:00 | commit 2016-03-07T13:46:31+00:00 | Release 1.5.0
+1aa3886 | author 2016-03-07T13:40:38+00:00 | commit 2016-03-07T13:40:38+00:00 | Update build status image in README to SVG
+40201af | author 2016-03-07T13:36:53+00:00 | commit 2016-03-07T13:36:53+00:00 | Simplify Travis configuration
+f8c4208 | author 2016-03-07T02:27:29+00:00 | commit 2016-03-07T02:27:29+00:00 | Update Medley to 0.7.3
+aa3e0cb | author 2016-03-07T00:49:29+00:00 | commit 2016-03-07T00:49:29+00:00 | Update Codox plugin to 0.9.4
+0042d36 | author 2016-03-07T00:49:13+00:00 | commit 2016-03-07T00:49:13+00:00 | Change docstrings to markdown format
+a59b252 | author 2016-02-05T03:23:56+00:00 | commit 2016-02-05T03:23:56+00:00 | Update project dependencies
+6cbc8a9 | author 2016-02-05T03:20:33+00:00 | commit 2016-02-05T03:20:33+00:00 | Update copyright year to 2016
+20005f4 | author 2016-02-05T03:20:03+00:00 | commit 2016-02-05T03:20:03+00:00 | Update Codox plugin to 0.9.3
+9dcc91c | author 2015-12-11T23:57:15+00:00 | commit 2015-12-11T23:57:15+00:00 | Don't apply wrap-routes middleware to route/not-found
+d5ca4de | author 2015-12-11T23:52:29+00:00 | commit 2015-12-11T23:52:29+00:00 | Add :compojure/path key for internal routing overrides
+4ee0153 | author 2015-12-11T14:03:34+00:00 | commit 2015-12-11T14:03:34+00:00 | Add wrap-canonical-redirect middleware (fixes #142)
+620bc58 | author 2015-12-11T12:42:01+00:00 | commit 2015-12-11T12:42:01+00:00 | Merge pull request #147 from gsnewmark/feature-render-multimethod
+63c470d | author 2015-12-10T18:17:25+02:00 | commit 2015-12-10T18:17:25+02:00 | Add support for multimethods as render functions
+7bd602d | author 2015-07-30T20:56:25+01:00 | commit 2015-07-30T20:56:25+01:00 | Merge pull request #141 from mjroghelia/matched-route-middleware
+cc1cf18 | author 2015-07-29T15:55:00-04:00 | commit 2015-07-30T12:55:28-04:00 | Make matched route info available to middleware
+61d8061 | author 2015-07-14T23:46:38+01:00 | commit 2015-07-14T23:46:38+01:00 | Release 1.4.0
+7010049 | author 2015-07-14T23:02:42+01:00 | commit 2015-07-14T23:02:42+01:00 | Fix unnecessary 'and' in macro expand of routes
+4e8e89b | author 2015-07-14T22:55:08+01:00 | commit 2015-07-14T22:55:08+01:00 | Add docstring to coercions namespace
+0412479 | author 2015-07-14T22:53:55+01:00 | commit 2015-07-14T22:53:55+01:00 | Remove unused require (fixes #139)
+465d3a3 | author 2015-07-14T22:24:24+01:00 | commit 2015-07-14T22:24:24+01:00 | Update Codox plugin to 0.8.13
+d00dcf1 | author 2015-07-14T22:03:42+01:00 | commit 2015-07-14T22:03:42+01:00 | Routes fall through on nil :<< bindings
+c74c98a | author 2015-07-14T20:41:29+01:00 | commit 2015-07-14T20:41:29+01:00 | Add coercions namespace
+2f70a28 | author 2015-07-09T19:30:55+01:00 | commit 2015-07-09T19:30:55+01:00 | Update Codox to 0.8.12
+e71ee2f | author 2015-07-09T19:30:25+01:00 | commit 2015-07-09T19:30:31+01:00 | Update ring-core to 1.4.0
+725b450 | author 2015-07-06T20:59:03+01:00 | commit 2015-07-06T20:59:03+01:00 | Update ring-core to 1.4.0-RC2
+ddea02a | author 2015-07-06T20:40:49+01:00 | commit 2015-07-06T20:40:49+01:00 | Add :<< bindings (fixes #131)
+c0e42d5 | author 2015-07-06T19:53:25+01:00 | commit 2015-07-06T19:53:25+01:00 | Update Clojure 1.7 profile to full release
+fad10ea | author 2015-07-05T21:42:56+01:00 | commit 2015-07-05T21:42:56+01:00 | Merge pull request #140 from Christopher-Bui/route-information
+fdef421 | author 2015-06-02T11:23:28-05:00 | commit 2015-07-05T15:37:36-05:00 | Add route information to request
+d4bd824 | author 2015-05-08T18:42:30+01:00 | commit 2015-05-08T18:42:30+01:00 | Release 1.3.4
+b9f0728 | author 2015-05-08T17:28:52+01:00 | commit 2015-05-08T17:28:52+01:00 | Update Medley dependency to 0.6.0
+e6db583 | author 2015-05-08T17:28:33+01:00 | commit 2015-05-08T17:28:33+01:00 | Update Clout dependency for Instaparse 1.4.0
+957473e | author 2015-05-08T17:26:00+01:00 | commit 2015-05-08T17:26:00+01:00 | Update Clojure 1.7 test profile to 1.7.0-beta2
+694225d | author 2015-04-01T19:33:08+01:00 | commit 2015-04-01T19:33:08+01:00 | Release 1.3.3
+737fd2e | author 2015-04-01T19:30:22+01:00 | commit 2015-04-01T19:30:22+01:00 | Update Clout to 2.1.1 (fixes #137)
+d213a61 | author 2015-02-19T16:10:01+00:00 | commit 2015-02-19T16:10:01+00:00 | Release 1.3.2
+f573fee | author 2015-02-19T00:26:49+00:00 | commit 2015-02-19T00:26:49+00:00 | Update copyright year in README
+1344056 | author 2015-02-19T00:08:44+00:00 | commit 2015-02-19T00:08:44+00:00 | Update Clojure 1.7 test dependency to alpha5
+639fffd | author 2015-02-19T00:06:39+00:00 | commit 2015-02-19T00:06:39+00:00 | Don't recompile clout routes in closures
+f8ee3e5 | author 2015-02-18T22:33:58+00:00 | commit 2015-02-18T22:34:15+00:00 | Update medley to 0.5.5
+c402ddf | author 2015-02-18T22:33:28+00:00 | commit 2015-02-18T22:33:28+00:00 | Update ring-mock dep to official Ring version
+e57225d | author 2014-12-05T10:02:29+00:00 | commit 2014-12-05T10:02:29+00:00 | Release 1.3.1
+ac78ce5 | author 2014-12-04T14:14:01+00:00 | commit 2014-12-04T14:14:01+00:00 | Ensure wrap-routes middleware initiated only once
+2a0c271 | author 2014-12-04T11:36:26+00:00 | commit 2014-12-04T11:36:26+00:00 | Add criterium to dev profile
+a3ccaba | author 2014-12-04T10:14:43+00:00 | commit 2014-12-04T10:14:43+00:00 | Release 1.3.0
+67bee34 | author 2014-12-04T10:10:21+00:00 | commit 2014-12-04T10:10:21+00:00 | Update Clout to 2.1.0 for inline regexs
+a963e00 | author 2014-12-02T18:53:42+00:00 | commit 2014-12-02T18:53:42+00:00 | Merge pull request #130 from mvitz/fix-context-list-with-regex
+13bea7b | author 2014-12-02T11:54:15+01:00 | commit 2014-12-02T11:54:15+01:00 | Fix context use with list and regex.
+2ae60a4 | author 2014-11-29T20:35:31+00:00 | commit 2014-11-29T20:35:31+00:00 | Release 1.2.2
+5e999f6 | author 2014-11-29T20:29:50+00:00 | commit 2014-11-29T20:29:50+00:00 | Fix test line length
+5421959 | author 2014-11-29T20:04:14+00:00 | commit 2014-11-29T20:04:14+00:00 | Update Ring dependency to 1.3.2
+a4ed6e1 | author 2014-11-29T17:42:10+00:00 | commit 2014-11-29T17:42:10+00:00 | Merge pull request #129 from immoh/improve_error_message_for_vectors
+6a82920 | author 2014-11-17T07:54:21+02:00 | commit 2014-11-18T07:26:19+02:00 | Ensure that vectors are not treated as functions
+160c9d1 | author 2014-10-24T15:24:05+01:00 | commit 2014-10-24T15:24:05+01:00 | Release 1.2.1
+89fe1c3 | author 2014-10-24T14:20:15+01:00 | commit 2014-10-24T14:20:19+01:00 | Fix index file mimetypes (fixes #124)
+0b8b9ec | author 2014-10-19T22:06:16+03:00 | commit 2014-10-24T13:55:52+01:00 | Add failing test for (route/files "/")
+c82239c | author 2014-10-20T23:07:47+01:00 | commit 2014-10-20T23:07:47+01:00 | Merge pull request #120 from atroche/atroche/fix-whitespace
+20931cd | author 2014-10-20T23:07:06+01:00 | commit 2014-10-20T23:07:23+01:00 | Fix Medley warning in Clojure 1.7 (fixes #123)
+21989d3 | author 2014-10-12T14:43:22+11:00 | commit 2014-10-12T14:43:22+11:00 | Fix trailing whitespace
+791c035 | author 2014-10-12T04:42:25+01:00 | commit 2014-10-12T04:42:25+01:00 | Merge pull request #119 from atroche/atroche/fix-typo-in-tests
+0f3c882 | author 2014-10-12T14:24:14+11:00 | commit 2014-10-12T14:24:14+11:00 | Fix tautological test (from typo)
+ab3afef | author 2014-10-01T22:24:41+01:00 | commit 2014-10-01T22:24:41+01:00 | Release 1.2.0
+8a30b19 | author 2014-10-01T22:12:05+01:00 | commit 2014-10-01T22:12:05+01:00 | Fix some doc metadata
+6bc1b1b | author 2014-10-01T22:05:44+01:00 | commit 2014-10-01T22:05:44+01:00 | Make warn-on-*-bindings! function private
+76097fd | author 2014-09-28T21:22:59+01:00 | commit 2014-09-28T21:22:59+01:00 | Add warning message when using '*' as a binding
+2b65ad9 | author 2014-09-28T14:27:23+01:00 | commit 2014-09-28T14:27:23+01:00 | Update route docstrings
+b092e84 | author 2014-09-28T13:55:34+01:00 | commit 2014-09-28T13:55:34+01:00 | Make decode-route-params more efficient with Medley
+dea9404 | author 2014-09-28T00:00:02+01:00 | commit 2014-09-28T00:00:02+01:00 | Add rfn (route function) macro
+a5ac657 | author 2014-09-27T21:18:53+01:00 | commit 2014-09-27T21:18:53+01:00 | Remove some unnecessary private docstrings
+9e2731b | author 2014-09-27T21:17:34+01:00 | commit 2014-09-27T21:17:34+01:00 | Update minimum supported Clojure version to 1.5.1
+20d3398 | author 2014-09-27T18:04:24+01:00 | commit 2014-09-27T18:04:24+01:00 | Update ring-mock and tools.macro dependencies
+ce368c4 | author 2014-09-27T18:03:20+01:00 | commit 2014-09-27T18:03:20+01:00 | Rename test/resources to test/test_files
+959898e | author 2014-09-27T17:55:14+01:00 | commit 2014-09-27T17:55:14+01:00 | Rename test/*.clj to *_test.clj
+b0eb452 | author 2014-09-27T17:29:44+01:00 | commit 2014-09-27T17:29:44+01:00 | Add route middleware
+aba22a1 | author 2014-09-26T21:11:14+01:00 | commit 2014-09-26T21:11:14+01:00 | Remove unnecessary wrap-head middleware
+e00de23 | author 2014-09-26T01:00:43+01:00 | commit 2014-09-26T01:00:43+01:00 | Tidy up compojure.route ns declaration
+be2a0ff | author 2014-09-26T00:18:10+01:00 | commit 2014-09-26T00:18:10+01:00 | Remove deprecated wrap-file-info middleware
+d689bab | author 2014-09-25T23:05:15+01:00 | commit 2014-09-25T23:05:15+01:00 | Correct deprecation version for compojure.handler
+13d0fd5 | author 2014-09-25T22:33:37+01:00 | commit 2014-09-25T22:33:37+01:00 | Add test for file responses
+c1238ac | author 2014-09-25T22:33:20+01:00 | commit 2014-09-25T22:33:20+01:00 | Fix bug in file responses
+b82f0fb | author 2014-09-25T22:10:51+01:00 | commit 2014-09-25T22:10:51+01:00 | Add content-type guess for URL and File responses
+1d9601c | author 2014-09-25T21:46:10+01:00 | commit 2014-09-25T21:46:10+01:00 | Replace upper-case compare with .equalsIgnoreCase
+71b92f1 | author 2014-09-25T21:40:15+01:00 | commit 2014-09-25T21:40:15+01:00 | Tidy compojure.core ns declaration
+ab7ec23 | author 2014-09-25T21:26:12+01:00 | commit 2014-09-25T21:26:15+01:00 | Fix context urlencode issue (fixes #112)
+34ae0c9 | author 2014-09-24T19:27:10+01:00 | commit 2014-09-24T19:27:49+01:00 | Use Ring's file-response and url-response in Renderable
+0e64cd3 | author 2014-09-07T16:19:36+01:00 | commit 2014-09-07T16:19:36+01:00 | Merge branch '1.1'
+9b9d7b7 | author 2014-09-07T16:15:24+01:00 | commit 2014-09-07T16:15:24+01:00 | Release 1.1.9
+7d787d5 | author 2014-09-07T14:22:35+01:00 | commit 2014-09-07T14:22:35+01:00 | Remove single-part namespace in README
+60372dc | author 2014-09-07T14:21:08+01:00 | commit 2014-09-07T14:21:14+01:00 | Remove :use from usage example in README
+a4402ea | author 2014-09-07T04:23:35+01:00 | commit 2014-09-07T04:28:04+01:00 | Update ring-core dependency to 1.3.1
+2bbdeb6 | author 2014-09-07T04:27:45+01:00 | commit 2014-09-07T04:27:45+01:00 | Update Codox plugin to 0.8.10
+5d821d2 | author 2014-09-07T04:23:35+01:00 | commit 2014-09-07T04:27:10+01:00 | Update ring-core dependency to 1.3.1
+7320a14 | author 2014-09-07T04:21:49+01:00 | commit 2014-09-07T04:25:48+01:00 | Use _method parameter in multipart forms (fixes #113)
+1eaff27 | author 2014-06-12T19:03:09+01:00 | commit 2014-09-07T04:25:35+01:00 | Update ring-core dependency to 1.3.0
+ff4ed93 | author 2014-09-07T04:21:49+01:00 | commit 2014-09-07T04:21:49+01:00 | Use _method parameter in multipart forms (fixes #113)
+e6681da | author 2014-07-16T21:25:37+01:00 | commit 2014-07-16T21:25:37+01:00 | Merge pull request #65 from toofuu/master
+cf3043c | author 2014-07-16T21:24:56+01:00 | commit 2014-07-16T21:24:56+01:00 | Deprecate compojure.handler in favor of ring-defaults
+cc85608 | author 2014-06-12T19:03:09+01:00 | commit 2014-06-12T19:03:09+01:00 | Update ring-core dependency to 1.3.0
+1597cc8 | author 2014-05-11T00:29:00+01:00 | commit 2014-05-11T00:29:00+01:00 | Released 1.1.8
+a1aefe1 | author 2014-05-11T00:20:36+01:00 | commit 2014-05-11T00:20:36+01:00 | Some improvements to the docstrings
+793eb95 | author 2014-05-10T23:59:30+01:00 | commit 2014-05-10T23:59:30+01:00 | Removed core.incubator dependency
+7991b11 | author 2014-05-10T23:47:48+01:00 | commit 2014-05-10T23:47:48+01:00 | Fixed context encoding bug (#76)
+52ffd3f | author 2014-05-10T22:18:06+01:00 | commit 2014-05-10T22:18:06+01:00 | Replaced .gitignore with latest Lein defaults
+26729df | author 2014-05-09T22:31:48+01:00 | commit 2014-05-09T22:31:48+01:00 | Updated Codox to 0.8.0
+7abce2a | author 2014-05-08T16:06:24+01:00 | commit 2014-05-08T16:06:24+01:00 | Workaround for Codox source bug
+3ad5c62 | author 2014-05-08T16:02:35+01:00 | commit 2014-05-08T16:02:35+01:00 | Updated Codox to 0.7.4
+df20a73 | author 2014-05-07T17:49:11+01:00 | commit 2014-05-07T17:49:11+01:00 | Released 1.1.7
+7c41193 | author 2014-05-07T17:46:47+01:00 | commit 2014-05-07T17:46:47+01:00 | Updated copyright year
+1fe7411 | author 2014-05-07T17:45:35+01:00 | commit 2014-05-07T17:45:35+01:00 | Added Clojure 1.6.0 test profile
+3cde8a5 | author 2014-05-07T17:42:48+01:00 | commit 2014-05-07T17:42:48+01:00 | Updated ring-core dependency to 1.2.2
+d2869b0 | author 2014-05-07T17:42:26+01:00 | commit 2014-05-07T17:42:26+01:00 | Updated Codox plugin
+956fe58 | author 2014-05-05T14:39:25+01:00 | commit 2014-05-05T14:39:25+01:00 | Added servlet-api dev dependency
+932344a | author 2014-05-05T14:39:12+01:00 | commit 2014-05-05T14:39:12+01:00 | Fixed source links doc config
+5791c73 | author 2013-10-30T01:57:02+00:00 | commit 2013-10-30T01:57:02+00:00 | Released 1.1.6
+e8b2abf | author 2013-10-30T01:52:50+00:00 | commit 2013-10-30T01:52:50+00:00 | Updated Ring dependency to 1.2.1
+53412c7 | author 2013-10-30T01:48:49+00:00 | commit 2013-10-30T01:48:49+00:00 | Updated Codox plugin to 0.6.6
+c1c17dd | author 2013-10-30T01:48:05+00:00 | commit 2013-10-30T01:48:11+00:00 | Updated HISTORY to version 1.1.5
+2d01820 | author 2013-10-30T01:47:02+00:00 | commit 2013-10-30T01:47:02+00:00 | Added .lein-repl-history to .gitignore
+0af52ad | author 2013-05-20T13:41:03-07:00 | commit 2013-05-20T13:41:03-07:00 | Merge pull request #81 from rodnaph/case-insensitive-verbs
+9f7c836 | author 2013-05-13T22:07:02+01:00 | commit 2013-05-13T22:07:02+01:00 | made _method parameter case-insensitive
+c6f7cfd | author 2013-05-13T22:06:44+01:00 | commit 2013-05-13T22:06:44+01:00 | removed trailing whitespace
+9c2d66c | author 2013-04-13T16:12:36-07:00 | commit 2013-04-13T16:12:36-07:00 | Merge pull request #80 from jafingerhut/master
+c2e5d68 | author 2013-04-13T15:12:48-07:00 | commit 2013-04-13T15:12:48-07:00 | Eliminate one occurrence of reflection via a type hint
+b01c116 | author 2013-03-14T12:41:40-07:00 | commit 2013-03-14T12:41:40-07:00 | Merge pull request #77 from josephwilk/master
+2a67265 | author 2013-03-14T20:25:26+01:00 | commit 2013-03-14T20:25:26+01:00 | Test against Clojure 1.5 on TravisCI.
+596a0da | author 2013-01-13T14:25:36+00:00 | commit 2013-01-13T14:25:36+00:00 | Updated copyright year
+2d066cf | author 2013-01-13T14:20:39+00:00 | commit 2013-01-13T14:21:15+00:00 | Merge branch '1.1'
+dbbd97a | author 2013-01-13T14:14:13+00:00 | commit 2013-01-13T14:14:13+00:00 | Released 1.1.5
+12764b1 | author 2013-01-13T14:11:03+00:00 | commit 2013-01-13T14:13:21+00:00 | Updated ring-core dependency to 1.1.7
+e0215de | author 2013-01-13T14:11:03+00:00 | commit 2013-01-13T14:11:03+00:00 | Updated ring-core dependency to 1.1.7
+a4b3390 | author 2013-01-13T14:10:35+00:00 | commit 2013-01-13T14:10:35+00:00 | Updated Codox plugin to 0.6.4
+7598655 | author 2013-01-11T16:56:14+00:00 | commit 2013-01-11T16:56:14+00:00 | Merge branch '1.1'
+9152016 | author 2013-01-11T16:55:46+00:00 | commit 2013-01-11T16:55:46+00:00 | Updated HISTORY
+41ebb15 | author 2013-01-11T16:49:52+00:00 | commit 2013-01-11T16:49:52+00:00 | Set version to 1.2.0-SNAPSHOT
+5c2f7a5 | author 2013-01-11T16:48:45+00:00 | commit 2013-01-11T16:48:45+00:00 | Updated README to use latest Compojure version
+a910a45 | author 2013-01-11T16:48:12+00:00 | commit 2013-01-11T16:48:12+00:00 | Released 1.1.4
+087cbe9 | author 2012-12-14T09:53:58-05:00 | commit 2013-01-11T16:46:44+00:00 | Ensure that `render` retains the metadata on any provided response map
+0662171 | author 2012-12-16T03:40:11-08:00 | commit 2012-12-16T03:40:11-08:00 | Merge pull request #73 from cemerick/master
+4729b4e | author 2012-12-14T09:53:58-05:00 | commit 2012-12-14T11:50:57-05:00 | Ensure that `render` retains the metadata on any provided response map
+66e9573 | author 2012-11-17T12:15:35-05:00 | commit 2012-11-17T12:15:35-05:00 | Added Codox plugin for generating documentation
+6e7daca | author 2012-11-15T08:26:04-08:00 | commit 2012-11-15T08:26:04-08:00 | Merge pull request #67 from ptaoussanis/patch-1
+c3b4428 | author 2012-11-13T20:14:33+07:00 | commit 2012-11-13T20:14:33+07:00 | Update clout dependency (1.1.0)
+8e0d910 | author 2012-10-19T13:08:21+03:00 | commit 2012-10-19T13:08:21+03:00 | make compile-route public
+24fe43a | author 2012-09-03T14:47:49+01:00 | commit 2012-09-03T14:47:49+01:00 | Released 1.1.3
+8262466 | author 2012-09-03T14:46:37+01:00 | commit 2012-09-03T14:46:37+01:00 | Updated Ring to 1.1.5
+bea6196 | author 2012-09-03T00:16:56+01:00 | commit 2012-09-03T00:16:56+01:00 | Fixed Travis script
+319bb69 | author 2012-09-03T00:14:54+01:00 | commit 2012-09-03T00:14:54+01:00 | Added test envs for Clojure 1.3 and 1.4
+c97713b | author 2012-09-03T00:10:00+01:00 | commit 2012-09-03T00:10:00+01:00 | Added link to build status image
+84bed37 | author 2012-09-03T00:07:02+01:00 | commit 2012-09-03T00:07:02+01:00 | Added Travis build status to README
+5dec1f9 | author 2012-09-03T00:02:24+01:00 | commit 2012-09-03T00:02:24+01:00 | Added basic .travis.yml file
+7e8eb18 | author 2012-09-02T22:26:29+01:00 | commit 2012-09-02T22:26:29+01:00 | Released 1.1.2
+2cef3f7 | author 2012-09-02T22:25:07+01:00 | commit 2012-09-02T22:25:14+01:00 | Updated dependencies
+62abd3c | author 2012-08-29T10:35:47-07:00 | commit 2012-08-29T10:35:47-07:00 | Merge pull request #62 from abp/patch-1
+e7a78df | author 2012-08-29T20:29:54+03:00 | commit 2012-08-29T20:29:54+03:00 | "Ring" should point to the ring-repository
+62b04eb | author 2012-07-13T17:53:08+01:00 | commit 2012-07-13T17:53:08+01:00 | Added pom.xml.asc to .gitignore
+85935a8 | author 2012-07-13T17:51:17+01:00 | commit 2012-07-13T17:51:17+01:00 | Released 1.1.1
+e45a71a | author 2012-07-13T17:43:36+01:00 | commit 2012-07-13T17:43:36+01:00 | Changed project description
+014cbf5 | author 2012-07-13T17:42:37+01:00 | commit 2012-07-13T17:42:37+01:00 | Added EPL license to project.clj
+898da59 | author 2012-07-13T17:41:11+01:00 | commit 2012-07-13T17:41:11+01:00 | Updated Ring dependency to 1.1.1
+1dcc038 | author 2012-07-13T17:40:24+01:00 | commit 2012-07-13T17:40:24+01:00 | Removed unused test namespace
+0acd002 | author 2012-07-13T17:39:11+01:00 | commit 2012-07-13T17:39:11+01:00 | Removed clojure.contrib dev dependency
+30c1f1b | author 2012-07-13T17:32:58+01:00 | commit 2012-07-13T17:32:58+01:00 | Added target to .gitignore
+14cc355 | author 2012-05-24T14:30:16+01:00 | commit 2012-05-24T14:30:16+01:00 | Released 1.1.0
+501017c | author 2012-05-20T02:54:35+01:00 | commit 2012-05-20T02:54:35+01:00 | Released 1.1.0-RC1
+212209e | author 2012-05-09T21:09:18+01:00 | commit 2012-05-09T21:09:18+01:00 | Added support for PATCH method
+155176e | author 2012-04-07T12:11:19-03:00 | commit 2012-05-09T21:07:32+01:00 | Added support for OPTIONS method
+ec4e6ad | author 2012-05-09T21:04:22+01:00 | commit 2012-05-09T21:04:22+01:00 | Added make-route function for low-level route creation
+99544ec | author 2012-05-06T21:08:42+01:00 | commit 2012-05-06T21:08:42+01:00 | Updated HISTORY
+96a7a5c | author 2012-05-06T21:07:29+01:00 | commit 2012-05-06T21:07:29+01:00 | More modern README
+fb88c19 | author 2012-05-06T20:52:41+01:00 | commit 2012-05-06T20:52:41+01:00 | Released 1.0.4
+4cf73d6 | author 2012-05-06T20:50:07+01:00 | commit 2012-05-06T20:50:22+01:00 | Support for lists in context macro (fixes #56)
+34a9687 | author 2012-05-06T08:05:01-07:00 | commit 2012-05-06T08:05:01-07:00 | Merge pull request #58 from ldenman/master
+dc3114c | author 2012-05-04T17:28:23-03:00 | commit 2012-05-04T17:28:23-03:00 | Update README.md
+52a40f3 | author 2012-04-28T17:01:50+01:00 | commit 2012-04-28T17:02:11+01:00 | Released 1.0.3
+b077ee4 | author 2012-04-28T16:47:05+01:00 | commit 2012-04-28T17:02:11+01:00 | Preserve headers on HEAD requests to routes (fixes #49)
+e5d8768 | author 2012-04-28T16:45:13+01:00 | commit 2012-04-28T17:02:11+01:00 | Updated Ring core dependency to 1.1.0
+fe21d0d | author 2012-04-28T16:51:56+01:00 | commit 2012-04-28T17:02:11+01:00 | Added 1.0.2 version to HISTORY
+541223a | author 2012-04-06T22:02:16+01:00 | commit 2012-04-06T22:02:16+01:00 | Released 1.0.2
+8746a2a | author 2012-04-06T22:01:10+01:00 | commit 2012-04-06T22:01:10+01:00 | Updated ring-core dependency to 1.0.2
+8291343 | author 2012-04-06T22:00:50+01:00 | commit 2012-04-06T22:00:50+01:00 | Added .lein-env to .gitignore
+16322fd | author 2012-04-06T21:58:46+01:00 | commit 2012-04-06T21:58:46+01:00 | Fixed not-found route to accept response maps
+aaa3a4b | author 2012-03-15T21:14:29+00:00 | commit 2012-03-15T21:15:30+00:00 | context macro can take symbols for paths (fixes #51)
+3b203a2 | author 2012-03-15T21:11:27+00:00 | commit 2012-03-15T21:15:30+00:00 | Keyword regex context test
+1040098 | author 2012-03-15T21:05:01+00:00 | commit 2012-03-15T21:15:30+00:00 | Lein 2 project.clj changes
+533c311 | author 2012-03-03T15:23:32-08:00 | commit 2012-03-03T15:23:32-08:00 | Merge pull request #50 from paulbutcher/master
+7d33ca5 | author 2012-03-03T23:15:58+00:00 | commit 2012-03-03T23:15:58+00:00 | Fix broken link.
+0da7c7b | author 2012-01-08T22:48:26+00:00 | commit 2012-01-08T22:48:26+00:00 | Released 1.0.1
+6861493 | author 2012-01-08T22:44:26+00:00 | commit 2012-01-08T22:44:26+00:00 | Updated Clout to 1.0.1 (fixes #47)
+a5784f2 | author 2011-12-25T17:41:36+00:00 | commit 2011-12-25T17:41:36+00:00 | Released 1.0.0
+c7f8972 | author 2011-12-25T17:41:07+00:00 | commit 2011-12-25T17:41:07+00:00 | Added codox dependency for api docs
+527dfa4 | author 2011-12-18T18:30:52+00:00 | commit 2011-12-18T18:30:52+00:00 | Updated HISTORY
+00ad698 | author 2011-12-18T18:13:01+00:00 | commit 2011-12-18T18:13:01+00:00 | Released 1.0.0-RC2
+8bf72b9 | author 2011-12-18T17:32:03+00:00 | commit 2011-12-18T17:32:03+00:00 | Updated versions of Clout and Ring
+e0bf0c0 | author 2011-12-12T19:48:07+00:00 | commit 2011-12-12T19:48:54+00:00 | Released 1.0.0-RC1
+a0cd543 | author 2011-12-12T19:46:14+00:00 | commit 2011-12-12T19:48:54+00:00 | Updated Ring version to 1.0.0
+de39902 | author 2011-12-02T12:50:38-08:00 | commit 2011-12-02T12:50:38-08:00 | Merge pull request #45 from misfo/patch-1
+39077c9 | author 2011-12-02T13:17:40-06:00 | commit 2011-12-02T13:17:40-06:00 | Typo fix
+44e73ba | author 2011-12-02T00:04:20+00:00 | commit 2011-12-02T00:04:20+00:00 | Updated Ring to 1.0.0-RC4
+0d0d21c | author 2011-12-02T00:03:31+00:00 | commit 2011-12-02T00:03:31+00:00 | Added let-routes macro
+4ddcd50 | author 2011-11-21T00:55:47+00:00 | commit 2011-11-21T00:55:47+00:00 | Added a docstring to the context macro
+a94eaf7 | author 2011-11-20T23:20:38+00:00 | commit 2011-11-20T23:20:38+00:00 | Updated versions of Clout and Ring
+bdf350c | author 2011-11-20T23:19:54+00:00 | commit 2011-11-20T23:19:54+00:00 | Added wrap-flash middleware to compojure.handler/site function
+28e5115 | author 2011-10-17T23:31:46+01:00 | commit 2011-10-17T23:31:46+01:00 | Updated Ring version to 1.0.0 beta
+95f6797 | author 2011-10-17T23:18:36+01:00 | commit 2011-10-17T23:18:36+01:00 | Removed deprecated wrap! function
+7b14468 | author 2011-09-21T13:24:25-07:00 | commit 2011-09-21T13:24:25-07:00 | Merge pull request #41 from onycloud/master
+8f18d51 | author 2011-08-15T13:12:12+08:00 | commit 2011-08-15T13:13:33+08:00 | add content-type header for (render seq)
+01271e3 | author 2011-08-04T11:43:52-07:00 | commit 2011-08-04T11:43:52-07:00 | Merge pull request #40 from zuzkins/fix-test-charset-header
+36e5b22 | author 2011-08-02T12:45:20+02:00 | commit 2011-08-02T12:48:28+02:00 | fixes failing test ("with string") in response.clj
+8035e89 | author 2011-07-17T19:25:25+01:00 | commit 2011-07-17T19:25:25+01:00 | Released 0.6.5
+edf7406 | author 2011-07-17T19:21:04+01:00 | commit 2011-07-17T19:21:04+01:00 | Added default character encoding of UTF-8
+f10e9c1 | author 2011-07-17T19:18:37+01:00 | commit 2011-07-17T19:18:37+01:00 | Added multipart options to handler/site function
+b80d003 | author 2011-07-17T19:17:07+01:00 | commit 2011-07-17T19:17:07+01:00 | Added .lein-failures to .gitignore
+512b03e | author 2011-07-17T19:16:36+01:00 | commit 2011-07-17T19:16:36+01:00 | Updated Ring and Compojure versions
+6758ee0 | author 2011-06-28T23:15:11+01:00 | commit 2011-06-28T23:15:11+01:00 | Released 0.6.4
+4795650 | author 2011-06-28T23:13:56+01:00 | commit 2011-06-28T23:13:56+01:00 | Updated Ring dependency to 0.3.10
+b43716b | author 2011-05-28T17:31:51+01:00 | commit 2011-05-28T17:31:51+01:00 | Removed handling of servlet-resources in favor of Ring's resource handling
+72fdc10 | author 2011-05-28T17:08:38+01:00 | commit 2011-05-28T17:08:38+01:00 | Fixed GitHub URL
+32bd0e1 | author 2011-05-04T22:33:43+01:00 | commit 2011-05-04T22:33:43+01:00 | Released 0.6.3
+ff0c1c7 | author 2011-05-04T22:31:02+01:00 | commit 2011-05-04T22:31:02+01:00 | Updated Ring dependency to 0.3.8
+0c1a87b | author 2011-05-04T22:30:38+01:00 | commit 2011-05-04T22:30:38+01:00 | Removing autodoc as a dependency until it works with Leiningen 1.5
+18a2c2a | author 2011-05-04T13:23:46-04:00 | commit 2011-05-04T13:23:46-04:00 | Removing dependencies on old contrib for normal use
+352a286 | author 2011-03-13T19:55:24+00:00 | commit 2011-03-13T19:55:24+00:00 | Released 0.6.2
+5716687 | author 2011-03-13T19:47:03+00:00 | commit 2011-03-13T19:47:03+00:00 | not-found route does not output body on HEAD requests

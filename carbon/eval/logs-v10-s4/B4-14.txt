@@ -1,0 +1,37 @@
+4582090 | author 2026-12-15T17:44:13+01:00 | commit 2026-12-15T17:48:28+01:00 | Update README
+6500434 | author 2026-12-15T16:56:06+01:00 | commit 2026-12-15T16:56:06+01:00 | Docs: add usage notes
+8cad14e | author 2026-12-15T15:47:57+01:00 | commit 2026-12-15T15:47:57+01:00 | Add documentation
+85b2f0c | author 2026-10-07T15:50:03+01:00 | commit 2026-10-07T15:50:03+01:00 | Update README
+224775b | author 2026-10-07T14:57:04+01:00 | commit 2026-10-07T14:57:04+01:00 | Update README
+dfad8ea | author 2026-08-24T14:02:30+01:00 | commit 2026-08-24T14:02:30+01:00 | Update README
+425d1ef | author 2026-05-29T23:17:14+01:00 | commit 2026-05-29T23:17:14+01:00 | Write docs for import-dialog
+f321dab | author 2026-05-29T22:38:27+01:00 | commit 2026-05-29T22:38:27+01:00 | Docs: add usage notes
+83e83dd | author 2026-05-29T22:16:09+01:00 | commit 2026-05-29T22:16:09+01:00 | Add documentation
+d796df2 | author 2026-05-29T21:20:14+01:00 | commit 2026-05-29T21:20:14+01:00 | Update README
+f5e0a04 | author 2026-05-29T20:54:00+01:00 | commit 2026-05-29T20:54:00+01:00 | Add CI workflow
+efea54f | author 2025-07-01T19:31:55+01:00 | commit 2025-07-01T19:31:55+01:00 | Update README
+f31d10b | author 2025-02-14T23:17:12+01:00 | commit 2025-02-14T23:17:12+01:00 | Add documentation
+b355c8a | author 2025-02-14T21:49:24+01:00 | commit 2025-02-14T21:49:24+01:00 | Docs: add usage notes
+6a63e9d | author 2025-02-14T20:16:47+01:00 | commit 2025-02-14T20:16:47+01:00 | Tests: cover harness-light-reference
+88020f0 | author 2025-02-14T18:47:16+01:00 | commit 2025-02-14T18:47:16+01:00 | Tests: cover harness-dark-replacement
+dea670f | author 2025-02-14T17:53:00+01:00 | commit 2025-02-14T17:53:00+01:00 | Add sources.test tests
+3097147 | author 2025-02-04T10:58:44+01:00 | commit 2025-02-04T10:58:44+01:00 | More tests
+59004ca | author 2025-02-04T10:12:25+01:00 | commit 2025-02-04T10:12:25+01:00 | Tests: cover client-import.test
+505dd20 | author 2025-02-04T09:19:37+01:00 | commit 2025-02-04T09:19:37+01:00 | Add static assets
+8f97f50 | author 2025-01-03T17:22:06+01:00 | commit 2025-01-03T17:22:06+01:00 | Add assets
+50dcd55 | author 2024-12-19T20:12:25+01:00 | commit 2024-12-19T20:12:25+01:00 | Add static assets
+c596236 | author 2024-11-25T15:17:18+01:00 | commit 2024-11-25T15:17:18+01:00 | Add static assets
+c3c84b5 | author 2024-06-05T20:02:26+01:00 | commit 2024-06-05T20:02:26+01:00 | Add icons
+6ed470b | author 2024-06-05T18:42:24+01:00 | commit 2024-06-05T18:42:24+01:00 | Add console
+54aa692 | author 2024-06-05T17:14:52+01:00 | commit 2024-06-05T17:14:52+01:00 | Continue harness
+767bb1c | author 2024-05-23T11:14:05+01:00 | commit 2024-05-23T11:14:05+01:00 | harness: add harness
+3b4c6b0 | author 2024-04-25T19:30:51+01:00 | commit 2024-04-25T19:30:51+01:00 | Add harness (wip)
+78cab06 | author 2024-03-19T15:02:24+01:00 | commit 2024-03-19T15:02:24+01:00 | Start harness
+0769cf3 | author 2023-12-21T20:14:34+01:00 | commit 2023-12-21T20:14:34+01:00 | Implement locale
+b47b239 | author 2023-10-25T09:28:09+01:00 | commit 2023-10-25T09:28:09+01:00 | launch: initial implementation
+292f3ec | author 2023-04-20T14:14:57+01:00 | commit 2023-04-20T14:14:57+01:00 | project: add market-index
+8376b09 | author 2023-04-20T12:43:42+01:00 | commit 2023-04-20T12:43:42+01:00 | WIP project
+accc63c | author 2023-04-20T11:51:57+01:00 | commit 2023-04-20T11:56:11+01:00 | project: add cordis.patch
+bac147b | author 2023-04-20T10:23:00+01:00 | commit 2023-04-20T10:23:00+01:00 | Add client module
+0731c04 | author 2023-02-22T14:10:59+01:00 | commit 2023-02-22T14:10:59+01:00 | Add package config and lock file
+9b54a32 | author 2023-02-10T09:06:48+01:00 | commit 2023-02-10T09:06:48+01:00 | Initial commit

@@ -1,0 +1,195 @@
+3a42862 | author 2020-12-31T23:47:29+01:00 | commit 2020-12-31T23:47:29+01:00 | chore(deps): update all non-major dependencies (#150)
+0c4679b | author 2020-12-27T21:17:28+01:00 | commit 2020-12-27T21:17:28+01:00 | chore(deps): update autofix-ci/action digest to 7a166d7 (#153)
+794a04c | author 2020-12-24T22:59:25+01:00 | commit 2020-12-24T22:59:25+01:00 | chore(deps): update all non-major dependencies (#147)
+e60329f | author 2020-12-20T21:17:52+01:00 | commit 2020-12-20T21:17:52+01:00 | chore(deps): update all non-major dependencies (#145)
+a3af73d | author 2020-12-16T22:47:21+01:00 | commit 2020-12-16T22:47:21+01:00 | chore(deps): update all non-major dependencies (#143)
+b4a6cf6 | author 2020-12-12T22:58:11+01:00 | commit 2020-12-12T22:58:11+01:00 | chore(deps): update autofix-ci/action digest to 635ffb0 (#142)
+91e697a | author 2020-12-09T18:32:17+01:00 | commit 2020-12-09T18:32:17+01:00 | chore(deps): update all non-major dependencies (#140)
+21cdf67 | author 2020-12-05T23:47:24+01:00 | commit 2020-12-05T23:47:24+01:00 | chore(release): v2.0.5
+f6de6db | author 2020-12-01T19:49:50+01:00 | commit 2020-12-01T19:49:50+01:00 | build: downgrade unbuild to avoid cjs type regression
+209c96a | author 2020-11-27T21:41:28+01:00 | commit 2020-11-27T21:41:28+01:00 | chore(release): v2.0.4
+b5deec5 | author 2020-11-24T20:47:30+01:00 | commit 2020-11-24T20:47:30+01:00 | chore: update deps
+11d08c9 | author 2020-11-20T20:44:06+01:00 | commit 2020-11-20T20:44:06+01:00 | perf: faster plain string and known value checks (#136)
+83b8eac | author 2020-11-16T20:15:48+01:00 | commit 2020-11-16T20:15:48+01:00 | build: add `sideEffects` to package.json (#137)
+1e42e72 | author 2020-11-12T18:11:47+01:00 | commit 2020-11-12T18:11:47+01:00 | chore(deps): update codecov/codecov-action action to v5 (#128)
+1848efa | author 2020-11-09T19:21:14+01:00 | commit 2020-11-09T19:21:14+01:00 | chore: update eslint
+353cefc | author 2020-11-05T18:47:44+01:00 | commit 2020-11-05T18:47:44+01:00 | chore: update ci
+66d2f5c | author 2020-11-01T22:19:40+01:00 | commit 2020-11-01T22:19:40+01:00 | chore: update deps
+5f829da | author 2020-10-28T19:27:00+01:00 | commit 2020-10-28T19:27:00+01:00 | chore(deps): update autofix-ci/action digest to 551dded (#133)
+7a93252 | author 2020-10-25T23:50:27+01:00 | commit 2020-10-25T23:50:27+01:00 | chore(deps): update autofix-ci/action digest to ff86a55
+6f0c77e | author 2020-10-21T18:33:20+02:00 | commit 2020-10-21T18:33:20+02:00 | chore(deps): update autofix-ci/action digest to 2891949
+4a56e4c | author 2020-10-17T22:57:48+02:00 | commit 2020-10-17T22:57:48+02:00 | chore(deps): update all non-major dependencies
+d6099ed | author 2020-10-13T18:54:32+02:00 | commit 2020-10-13T18:54:32+02:00 | chore(deps): update all non-major dependencies
+0ada9a7 | author 2020-10-10T21:06:47+02:00 | commit 2020-10-10T21:06:47+02:00 | chore(deps): update all non-major dependencies
+5c5104b | author 2020-10-06T18:27:35+02:00 | commit 2020-10-06T18:27:35+02:00 | chore(deps): update all non-major dependencies
+6b57c9f | author 2020-10-02T23:07:37+02:00 | commit 2020-10-02T23:07:37+02:00 | chore(deps): update devdependency typescript to ^5.4.2
+df6a802 | author 2020-09-28T18:09:59+02:00 | commit 2020-09-28T18:09:59+02:00 | chore(deps): update all non-major dependencies
+0c49737 | author 2020-09-25T20:46:49+02:00 | commit 2020-09-25T20:46:49+02:00 | chore: update lock
+84c3f16 | author 2020-09-21T21:48:03+02:00 | commit 2020-09-21T21:48:03+02:00 | chore(release): v2.0.3
+1f3fca5 | author 2020-09-17T21:06:31+02:00 | commit 2020-09-17T21:06:31+02:00 | chore: lint
+cc607f7 | author 2020-09-13T22:36:12+02:00 | commit 2020-09-13T22:36:12+02:00 | chore: update readme
+368593f | author 2020-09-10T21:22:33+02:00 | commit 2020-09-10T21:22:33+02:00 | chore: update bench
+62d6f48 | author 2020-09-06T20:54:42+02:00 | commit 2020-09-06T20:54:42+02:00 | test: test with node 20
+9a18589 | author 2020-09-02T20:47:37+02:00 | commit 2020-09-02T20:47:37+02:00 | chore: update lockfile
+47ec4e9 | author 2020-08-29T23:28:07+02:00 | commit 2020-08-29T23:28:07+02:00 | chore(deps): update codecov/codecov-action action to v4 (#105)
+f23787a | author 2020-08-26T20:34:10+02:00 | commit 2020-08-26T20:34:10+02:00 | chore(deps): update all non-major dependencies
+a234dff | author 2020-08-22T18:48:04+02:00 | commit 2020-08-22T18:48:04+02:00 | chore(deps): update devdependency prettier to ^3.2.5
+f18cc53 | author 2020-08-18T23:28:29+02:00 | commit 2020-08-18T23:28:29+02:00 | chore(deps): update all non-major dependencies
+3c0aa4f | author 2020-08-14T22:50:38+02:00 | commit 2020-08-14T22:50:38+02:00 | chore(deps): update autofix-ci/action digest to ea32e3a
+33dbd65 | author 2020-08-11T18:22:52+02:00 | commit 2020-08-11T18:22:52+02:00 | chore(deps): update vitest monorepo to v1 (#100)
+5d8dbbb | author 2020-08-07T19:17:33+02:00 | commit 2020-08-07T19:17:33+02:00 | fix: improve compatibility with runtimes not supporting `String.prototype.at()` (#102)
+ddb41f9 | author 2020-08-03T21:00:20+02:00 | commit 2020-08-03T21:00:20+02:00 | chore(deps): update all non-major dependencies
+9fb6b51 | author 2020-07-31T22:59:57+02:00 | commit 2020-07-31T22:59:57+02:00 | chore(deps): update all non-major dependencies
+6f91509 | author 2020-07-27T19:25:26+02:00 | commit 2020-07-27T19:25:26+02:00 | chore(deps): update autofix-ci/action digest to bee19d7
+6e65d2e | author 2020-07-23T22:52:41+02:00 | commit 2020-07-23T22:52:41+02:00 | chore(deps): update all non-major dependencies
+2271efa | author 2020-07-19T18:03:16+02:00 | commit 2020-07-19T18:03:16+02:00 | chore(release): v2.0.2
+a351b82 | author 2020-07-16T19:19:58+02:00 | commit 2020-07-16T19:19:58+02:00 | chore: add bun to the bench results
+bab08e9 | author 2020-07-12T22:52:44+02:00 | commit 2020-07-12T22:52:44+02:00 | fix: avoid fast path with possible escape chars (closes #89)
+76dac02 | author 2020-07-08T23:27:46+02:00 | commit 2020-07-08T23:27:46+02:00 | chore: update benchmarks
+06ab30c | author 2020-07-04T21:55:49+02:00 | commit 2020-07-04T21:55:49+02:00 | chore: update lockfile
+c331fbc | author 2020-07-01T23:12:19+02:00 | commit 2020-07-01T23:12:19+02:00 | chore(deps): update devdependency unbuild to v2 (#83)
+0828e63 | author 2020-06-27T18:05:30+02:00 | commit 2020-06-27T18:05:30+02:00 | chore(deps): update actions/checkout action to v4 (#85)
+fb95998 | author 2020-06-23T23:13:22+02:00 | commit 2020-06-23T23:13:22+02:00 | chore(deps): update actions/setup-node action to v4 (#92)
+ee6c2bb | author 2020-06-19T19:09:03+02:00 | commit 2020-06-19T19:09:03+02:00 | chore(deps): update all non-major dependencies (#91)
+a6cf1aa | author 2020-06-16T23:29:16+02:00 | commit 2020-06-16T23:29:16+02:00 | fix: parsing decimals and scientific notation (#94)
+74b5880 | author 2020-06-12T18:39:28+02:00 | commit 2020-06-12T18:39:28+02:00 | chore(deps): update autofix-ci/action digest to d3e5915
+44af038 | author 2020-06-08T18:48:20+02:00 | commit 2020-06-08T18:48:20+02:00 | chore(deps): update all non-major dependencies
+a79d48c | author 2020-06-04T19:50:24+02:00 | commit 2020-06-04T19:50:24+02:00 | docs: fix typo (#86)
+76d310f | author 2020-06-01T20:44:35+02:00 | commit 2020-06-01T20:44:35+02:00 | chore(deps): update all non-major dependencies
+27931b8 | author 2020-05-28T21:48:29+02:00 | commit 2020-05-28T21:48:29+02:00 | docs: fix typos (#82)
+0c9b1a2 | author 2020-05-24T20:11:34+02:00 | commit 2020-05-24T20:11:34+02:00 | chore: update benchmarks
+84d4282 | author 2020-05-20T23:01:11+02:00 | commit 2020-05-20T23:01:11+02:00 | chore(release): v2.0.1
+a24c79c | author 2020-05-17T23:51:09+02:00 | commit 2020-05-17T23:51:09+02:00 | style: format code
+5b54c5f | author 2020-05-13T22:06:42+02:00 | commit 2020-05-13T22:06:42+02:00 | chore: add autofix ci
+ed8275a | author 2020-05-09T19:05:29+02:00 | commit 2020-05-09T19:05:29+02:00 | chore: update dependencies
+d66251c | author 2020-05-05T18:23:44+02:00 | commit 2020-05-05T18:23:44+02:00 | perf: avoid lowercasing long strings (#81)
+d095ca0 | author 2020-05-02T18:14:19+02:00 | commit 2020-05-02T18:14:19+02:00 | chore(deps): update all non-major dependencies
+7f10d82 | author 2020-04-28T22:46:02+02:00 | commit 2020-04-28T22:46:02+02:00 | chore(deps): update all non-major dependencies to ^0.33.0
+d798b14 | author 2020-04-24T20:07:46+02:00 | commit 2020-04-24T20:07:46+02:00 | chore(deps): update all non-major dependencies
+ac5719c | author 2020-04-20T18:54:55+02:00 | commit 2020-04-20T18:54:55+02:00 | docs: correct `safeDestr` example usage and tests (#75)
+a74cf00 | author 2020-04-17T18:21:36+02:00 | commit 2020-04-17T18:21:36+02:00 | chore(deps): update all non-major dependencies
+6ad4834 | author 2020-04-13T21:17:16+02:00 | commit 2020-04-13T21:17:16+02:00 | chore(deps): update all non-major dependencies
+7745a5d | author 2020-04-09T23:05:59+02:00 | commit 2020-04-09T23:05:59+02:00 | chore(release): v2.0.0
+dae83f2 | author 2020-04-05T18:44:26+02:00 | commit 2020-04-05T18:44:26+02:00 | chore: update readme
+09a861e | author 2020-04-02T19:26:42+02:00 | commit 2020-04-02T19:26:42+02:00 | chore: update readme
+53c5e98 | author 2020-03-29T19:06:30+02:00 | commit 2020-03-29T19:06:30+02:00 | feat: parse double-quoted string with fast path (#71)
+70b8969 | author 2020-03-25T19:10:14+01:00 | commit 2020-03-25T19:10:14+01:00 | chore: add `codecov.yml`
+7f99535 | author 2020-03-21T20:09:43+01:00 | commit 2020-03-21T20:09:43+01:00 | feat: support `safeDestr` (#70)
+86fd426 | author 2020-03-18T23:19:41+01:00 | commit 2020-03-18T23:19:41+01:00 | chore: update benchmark script
+f6e9e11 | author 2020-03-14T21:18:22+01:00 | commit 2020-03-14T21:18:22+01:00 | chore: run ci with node 18
+c1b8c0d | author 2020-03-10T22:37:55+01:00 | commit 2020-03-10T22:37:55+01:00 | chore: use `changelogen` for release
+0069bf8 | author 2020-03-07T19:19:29+01:00 | commit 2020-03-07T19:19:29+01:00 | refactor!: use named `destr` export (#69)
+6faa179 | author 2020-03-03T22:43:31+01:00 | commit 2020-03-03T22:43:31+01:00 | perf: move common check earlier
+a6e867f | author 2020-02-28T19:52:09+01:00 | commit 2020-02-28T19:52:09+01:00 | feat: support minus infinity (#67)
+11b211a | author 2020-02-24T18:55:36+01:00 | commit 2020-02-24T18:55:36+01:00 | feat: show warning when dropping unsafe keys (#57)
+4c87aac | author 2020-02-21T19:40:57+01:00 | commit 2020-02-21T19:40:57+01:00 | feat!: support generic type with `unkown` default (#68)
+6405bdf | author 2020-02-17T18:06:23+01:00 | commit 2020-02-17T18:06:23+01:00 | chore: update coverage package
+33c3a3b | author 2020-02-13T23:46:56+01:00 | commit 2020-02-13T23:46:56+01:00 | chore(deps): update pnpm to v8 (#64)
+02d6103 | author 2020-02-09T23:22:27+01:00 | commit 2020-02-09T23:22:27+01:00 | chore: fix lint issue
+c1a74c2 | author 2020-02-06T22:58:52+01:00 | commit 2020-02-06T22:58:52+01:00 | chore: lint with prettier
+92947d6 | author 2020-02-02T23:41:30+01:00 | commit 2020-02-02T23:41:30+01:00 | chore: update dev dependencies
+2ed3586 | author 2020-01-29T20:19:12+01:00 | commit 2020-01-29T20:19:12+01:00 | chore(deps): update all non-major dependencies
+9a7df45 | author 2020-01-25T21:16:16+01:00 | commit 2020-01-25T21:16:16+01:00 | chore(deps): update all non-major dependencies
+28692e4 | author 2020-01-22T18:37:21+01:00 | commit 2020-01-22T18:37:21+01:00 | chore(deps): update all non-major dependencies
+b47c741 | author 2020-01-18T22:20:53+01:00 | commit 2020-01-18T22:20:53+01:00 | chore(deps): update all non-major dependencies
+de77f0b | author 2020-01-14T20:02:57+01:00 | commit 2020-01-14T20:02:57+01:00 | chore(readme): badges update
+98328f8 | author 2020-01-10T18:20:12+01:00 | commit 2020-01-10T18:20:12+01:00 | chore(deps): update all non-major dependencies to ^0.29.2
+fb300ce | author 2020-01-07T23:41:40+01:00 | commit 2020-01-07T23:41:40+01:00 | chore(deps): update all non-major dependencies
+84478cd | author 2020-01-03T18:33:41+01:00 | commit 2020-01-03T18:33:41+01:00 | chore(deps): update all non-major dependencies
+a8588eb | author 2019-12-30T20:11:04+01:00 | commit 2019-12-30T20:11:04+01:00 | chore(deps): update all non-major dependencies
+0fbf9a1 | author 2019-12-26T20:34:06+01:00 | commit 2019-12-26T20:34:06+01:00 | chore(deps): update all non-major dependencies to ^0.27.2
+9e2d0e6 | author 2019-12-23T22:05:36+01:00 | commit 2019-12-23T22:05:36+01:00 | chore(deps): update devdependency eslint to ^8.32.0
+36171d3 | author 2019-12-19T18:23:14+01:00 | commit 2019-12-19T18:23:14+01:00 | chore(deps): update all non-major dependencies
+b89cc0c | author 2019-12-15T21:29:18+01:00 | commit 2019-12-15T21:29:18+01:00 | chore(deps): update all non-major dependencies to ^0.27.1
+2a83054 | author 2019-12-11T18:56:49+01:00 | commit 2019-12-11T18:56:49+01:00 | chore(deps): update pnpm to v7.24.3
+47744d3 | author 2019-12-08T21:24:42+01:00 | commit 2019-12-08T21:24:42+01:00 | chore(deps): update all non-major dependencies
+9d954a2 | author 2019-12-04T20:53:17+01:00 | commit 2019-12-04T20:53:17+01:00 | chore(deps): update all non-major dependencies to ^0.27.0
+51edede | author 2019-11-30T23:35:07+01:00 | commit 2019-11-30T23:35:07+01:00 | chore(deps): update pnpm to v7.23.0
+fd83737 | author 2019-11-26T23:58:52+01:00 | commit 2019-11-26T23:58:52+01:00 | chore(deps): update pnpm to v7.22.0
+e39b034 | author 2019-11-23T22:23:06+01:00 | commit 2019-11-23T22:23:06+01:00 | chore(deps): update all non-major dependencies to ^0.26.3
+618b0db | author 2019-11-19T20:58:57+01:00 | commit 2019-11-19T20:58:57+01:00 | chore(deps): update devdependency eslint to ^8.31.0
+13bd54a | author 2019-11-15T23:52:51+01:00 | commit 2019-11-15T23:52:51+01:00 | chore(deps): update pnpm to v7.21.0
+8310da6 | author 2019-11-11T20:11:15+01:00 | commit 2019-11-11T20:11:15+01:00 | chore(deps): update pnpm to v7.20.0
+f17d243 | author 2019-11-08T21:36:37+01:00 | commit 2019-11-08T21:36:37+01:00 | chore(deps): update all non-major dependencies
+f860246 | author 2019-11-04T22:44:23+01:00 | commit 2019-11-04T22:44:23+01:00 | chore(deps): update devdependency vitest to ^0.26.1
+79b8caf | author 2019-10-31T23:23:38+01:00 | commit 2019-10-31T23:23:38+01:00 | chore(deps): update all non-major dependencies to ^0.26.0
+9604cdf | author 2019-10-27T20:12:07+01:00 | commit 2019-10-27T20:12:07+01:00 | chore(deps): update devdependency eslint to ^8.30.0
+cc48bfd | author 2019-10-24T18:04:00+02:00 | commit 2019-10-24T18:04:00+02:00 | chore(deps): update all non-major dependencies
+44f242b | author 2019-10-20T22:13:18+02:00 | commit 2019-10-20T22:13:18+02:00 | chore(deps): update pnpm to v7.18.2
+4f04bde | author 2019-10-16T21:09:55+02:00 | commit 2019-10-16T21:09:55+02:00 | chore(deps): update all non-major dependencies to ^0.25.7
+d1e5bef | author 2019-10-13T18:15:31+02:00 | commit 2019-10-13T18:15:31+02:00 | chore(deps): update all non-major dependencies to ^0.25.6
+0566dcb | author 2019-10-09T23:50:34+02:00 | commit 2019-10-09T23:50:34+02:00 | chore(deps): update devdependency typescript to ^4.9.4
+9be20d7 | author 2019-10-05T23:41:28+02:00 | commit 2019-10-05T23:41:28+02:00 | chore(deps): update all non-major dependencies
+7b92db2 | author 2019-10-01T23:24:30+02:00 | commit 2019-10-01T23:24:30+02:00 | chore(deps): update all non-major dependencies to ^0.25.4
+5500be6 | author 2019-09-28T21:57:11+02:00 | commit 2019-09-28T21:57:11+02:00 | chore(release): 1.2.2
+f99efd8 | author 2019-09-24T22:17:36+02:00 | commit 2019-09-24T22:17:36+02:00 | fix: support surrounding whitespaces (resolves #21)
+0617b76 | author 2019-09-20T20:59:55+02:00 | commit 2019-09-20T20:59:55+02:00 | chore(deps): update devdependency secure-json-parse to ^2.6.0
+cc21caa | author 2019-09-16T19:05:21+02:00 | commit 2019-09-16T19:05:21+02:00 | chore(deps): update pnpm to v7.18.0
+a562fec | author 2019-09-13T22:45:43+02:00 | commit 2019-09-13T22:45:43+02:00 | chore(deps): update devdependency eslint to ^8.29.0
+de96bf4 | author 2019-09-09T22:30:19+02:00 | commit 2019-09-09T22:30:19+02:00 | fix: only purge `constructor.prototype` keys (#26)
+a045018 | author 2019-09-05T21:06:43+02:00 | commit 2019-09-05T21:06:43+02:00 | chore(deps): update devdependency unbuild to v1 (#19)
+7cc72d5 | author 2019-09-01T19:06:15+02:00 | commit 2019-09-01T19:06:15+02:00 | chore(deps): update codecov/codecov-action action to v3 (#27)
+b834950 | author 2019-08-29T19:24:43+02:00 | commit 2019-08-29T19:24:43+02:00 | test: add unit tests (#23)
+5c07126 | author 2019-08-25T23:44:43+02:00 | commit 2019-08-25T23:44:43+02:00 | chore(deps): update pnpm to v7.17.1
+aa40e6f | author 2019-08-21T22:06:21+02:00 | commit 2019-08-21T22:06:21+02:00 | chore(deps): update all non-major dependencies
+a1aaf73 | author 2019-08-17T18:05:56+02:00 | commit 2019-08-17T18:05:56+02:00 | chore: update renovate config (#20)
+d0cd517 | author 2019-08-14T20:14:26+02:00 | commit 2019-08-14T20:14:26+02:00 | chore(release): 1.2.1
+a1625e2 | author 2019-08-10T20:34:06+02:00 | commit 2019-08-10T20:34:06+02:00 | refactor: update repository
+fb86638 | author 2019-08-06T23:20:42+02:00 | commit 2019-08-06T23:20:42+02:00 | chore(deps): update all non-major dependencies (#17)
+6bbb355 | author 2019-08-02T18:51:03+02:00 | commit 2019-08-02T18:51:03+02:00 | chore: update article link for prototype pollution
+ea96b8f | author 2019-07-30T19:46:42+02:00 | commit 2019-07-30T19:46:42+02:00 | chore: update readme
+73da920 | author 2019-07-26T21:52:37+02:00 | commit 2019-07-26T21:52:37+02:00 | chore(deps): update actions/setup-node action to v3 (#15)
+a322217 | author 2019-07-22T21:53:36+02:00 | commit 2019-07-22T21:53:36+02:00 | chore(deps): update pnpm to v7 (#16)
+c515510 | author 2019-07-18T21:18:36+02:00 | commit 2019-07-18T21:18:36+02:00 | chore(release): 1.2.0
+692db5b | author 2019-07-15T20:04:06+02:00 | commit 2019-07-15T20:04:06+02:00 | build: add `types` field to exports
+5830b51 | author 2019-07-11T21:08:06+02:00 | commit 2019-07-11T21:08:06+02:00 | chore(deps): update pnpm to v6.34.0 (#12)
+c6a44de | author 2019-07-07T23:41:30+02:00 | commit 2019-07-07T23:41:30+02:00 | chore(deps): update actions/checkout action to v3 (#13)
+ff69fe1 | author 2019-07-03T23:58:59+02:00 | commit 2019-07-03T23:58:59+02:00 | chore: update benchmarks
+c9dd8b2 | author 2019-06-30T22:30:47+02:00 | commit 2019-06-30T22:30:47+02:00 | chore: update dev dependencies
+cbf4a09 | author 2019-06-26T18:36:47+02:00 | commit 2019-06-26T18:36:47+02:00 | feat: add option `strict` that throws an error if the input is not valid JSON (#11)
+f46ae78 | author 2019-06-22T19:40:46+02:00 | commit 2019-06-22T19:40:46+02:00 | chore(release): 1.1.1
+54a6a11 | author 2019-06-18T21:25:15+02:00 | commit 2019-06-18T21:25:15+02:00 | feat!(pkg): add esm exports
+1c338bb | author 2019-06-15T18:36:51+02:00 | commit 2019-06-15T18:36:51+02:00 | chore(npm): update repository to unjs orgnization (#6)
+cb93ab5 | author 2019-06-11T23:54:57+02:00 | commit 2019-06-11T23:54:57+02:00 | chore(readme): fix typo (#5)
+ad3400f | author 2019-06-07T18:19:26+02:00 | commit 2019-06-07T18:19:26+02:00 | docs: fix small typo (#4)
+5ede38f | author 2019-06-03T19:43:33+02:00 | commit 2019-06-03T19:43:33+02:00 | chore(release): 1.1.0
+ae80137 | author 2019-05-31T18:51:34+02:00 | commit 2019-05-31T18:51:34+02:00 | feat(pkg): expose mjs format
+3a2b50a | author 2019-05-27T21:35:06+02:00 | commit 2019-05-27T21:35:06+02:00 | chore(release): 1.0.1
+9d9b170 | author 2019-05-23T21:15:03+02:00 | commit 2019-05-23T21:15:03+02:00 | fix: don't parse numbers if potential to exceed 15 digits
+ef9a358 | author 2019-05-20T22:57:53+02:00 | commit 2019-05-20T22:57:53+02:00 | chore(release): 1.0.0
+30fb1fd | author 2019-05-16T19:19:27+02:00 | commit 2019-05-16T19:19:27+02:00 | chore(release): 0.1.9
+f12979b | author 2019-05-12T19:24:25+02:00 | commit 2019-05-12T19:24:25+02:00 | fix: fix number regex
+71f4322 | author 2019-05-08T18:17:18+02:00 | commit 2019-05-08T18:17:18+02:00 | chore(release): 0.1.8
+d2c334a | author 2019-05-05T18:47:16+02:00 | commit 2019-05-05T18:47:16+02:00 | fix(types): remove strict types
+7dc17c6 | author 2019-05-01T21:39:44+02:00 | commit 2019-05-01T21:39:44+02:00 | chore(release): 0.1.7
+0cf6e40 | author 2019-04-27T19:32:19+02:00 | commit 2019-04-27T19:32:19+02:00 | fix: don't throw error on parse fail
+043c081 | author 2019-04-23T23:52:18+02:00 | commit 2019-04-23T23:52:18+02:00 | chore(release): 0.1.6
+156f9f1 | author 2019-04-20T20:14:54+02:00 | commit 2019-04-20T20:14:54+02:00 | perf: simplify jsonSig regex
+f75caf8 | author 2019-04-16T22:26:02+02:00 | commit 2019-04-16T22:26:02+02:00 | chore(release): 0.1.5
+5b69d41 | author 2019-04-12T18:33:24+02:00 | commit 2019-04-12T18:33:24+02:00 | fix: use JsonSigRx to also match numbers
+64bea95 | author 2019-04-08T22:36:01+02:00 | commit 2019-04-08T22:36:01+02:00 | chore(release): 0.1.4
+273a196 | author 2019-04-05T19:12:59+02:00 | commit 2019-04-05T19:12:59+02:00 | chore: update bench.js and yarn.lock
+082f17f | author 2019-04-01T19:10:09+02:00 | commit 2019-04-01T19:10:09+02:00 | chore(readme): use deno.land link
+82437bc | author 2019-03-28T19:16:29+01:00 | commit 2019-03-28T19:16:29+01:00 | chore: add deno example
+56d3b14 | author 2019-03-24T22:36:28+01:00 | commit 2019-03-24T22:36:28+01:00 | chore: ignore package-lock.json
+e64e532 | author 2019-03-21T20:08:22+01:00 | commit 2019-03-21T20:08:22+01:00 | chore: add @hapi/bourne benchmark (#1)
+4f5b728 | author 2019-03-17T20:52:04+01:00 | commit 2019-03-17T20:52:04+01:00 | chore(release): 0.1.3
+0884eb8 | author 2019-03-13T23:52:52+01:00 | commit 2019-03-13T23:52:52+01:00 | chore: unnecessary check
+2fc419d | author 2019-03-09T19:55:16+01:00 | commit 2019-03-09T19:55:16+01:00 | fix: remove unused code
+ce723c8 | author 2019-03-06T21:59:41+01:00 | commit 2019-03-06T21:59:41+01:00 | chore: update benchmarks and readme
+ee318e0 | author 2019-03-02T23:35:18+01:00 | commit 2019-03-02T23:35:18+01:00 | perf: don't use object lookup
+03de712 | author 2019-02-26T22:07:21+01:00 | commit 2019-02-26T22:07:21+01:00 | chore(release): 0.1.2
+84440a9 | author 2019-02-22T21:12:55+01:00 | commit 2019-02-22T21:12:55+01:00 | perf: use suspectRx before going to check prototype pollution
+11272b2 | author 2019-02-19T18:21:25+01:00 | commit 2019-02-19T18:21:25+01:00 | chore(release): 0.1.1
+4fda746 | author 2019-02-15T23:13:39+01:00 | commit 2019-02-15T23:13:39+01:00 | refactor: make return value type more readable
+47e1fae | author 2019-02-11T22:56:01+01:00 | commit 2019-02-11T22:56:01+01:00 | chore: use standard-version
+7f900d5 | author 2019-02-07T18:56:28+01:00 | commit 2019-02-07T18:56:28+01:00 | Release 0.1.0
+6d7087b | author 2019-02-04T21:27:17+01:00 | commit 2019-02-04T21:27:17+01:00 | chore: update package.json
+bb75cc5 | author 2019-01-31T22:21:42+01:00 | commit 2019-01-31T22:21:42+01:00 | update package.json
+5035342 | author 2019-01-27T23:28:50+01:00 | commit 2019-01-27T23:28:50+01:00 | chore: update bench and add perf caviates
+e7eb437 | author 2019-01-23T22:12:28+01:00 | commit 2019-01-23T22:12:28+01:00 | chore: improve readme and add deno
+0be6dfa | author 2019-01-20T20:44:21+01:00 | commit 2019-01-20T20:44:21+01:00 | chore: update badges
+e004763 | author 2019-01-16T22:49:20+01:00 | commit 2019-01-16T22:49:20+01:00 | chore: lint and ci
+c60a23f | author 2019-01-12T21:02:49+01:00 | commit 2019-01-12T21:02:49+01:00 | chore: improve readme
+9daa14e | author 2019-01-08T19:41:03+01:00 | commit 2019-01-08T19:41:03+01:00 | chore: improve types
+e8413af | author 2019-01-05T21:39:09+01:00 | commit 2019-01-05T21:39:09+01:00 | initial commit

@@ -1,0 +1,22 @@
+4561ae6 | author 2025-12-02T04:55:19-06:00 | commit 2025-12-02T04:55:19-06:00 | Merge pull request #10 from marksantiago290/dev
+59088f2 | author 2025-12-02T04:54:59-06:00 | commit 2025-12-02T04:54:59-06:00 | [chore] updated the username
+69dceb8 | author 2025-01-16T21:08:32-06:00 | commit 2025-01-16T21:08:32-06:00 | Merge pull request #9 from BTC415/btc
+f61a81b | author 2025-01-16T13:20:22-06:00 | commit 2025-01-16T13:20:22-06:00 | [fix] fixed forex panels
+b317975 | author 2025-01-15T05:30:19-06:00 | commit 2025-01-15T05:30:19-06:00 | Merge pull request #8 from BTC415/btc
+82bb3b7 | author 2025-01-15T05:29:28-06:00 | commit 2025-01-15T05:29:28-06:00 | [fix] fixed channel sidebar comps
+bfa82a7 | author 2025-01-15T05:13:56-06:00 | commit 2025-01-15T05:13:56-06:00 | Merge pull request #7 from BTC415/btc
+24ace64 | author 2025-01-15T05:13:24-06:00 | commit 2025-01-15T05:13:24-06:00 | [fix] fixed env.local
+179ea6a | author 2025-01-15T05:09:02-06:00 | commit 2025-01-15T05:09:02-06:00 | Merge pull request #6 from BTC415/btc
+3531e4a | author 2025-01-15T05:08:18-06:00 | commit 2025-01-15T05:08:18-06:00 | [fix] fixed the alert components
+101533d | author 2025-01-15T05:05:13-06:00 | commit 2025-01-15T05:05:13-06:00 | Merge pull request #5 from BTC415/btc
+ffefa2f | author 2025-01-15T05:03:50-06:00 | commit 2025-01-15T05:03:50-06:00 | [fix] fixed the channel Controller logic
+dc46fd9 | author 2025-01-04T16:04:15-06:00 | commit 2025-01-04T16:04:15-06:00 | Merge pull request #4 from BTC415/btc
+7865f68 | author 2025-01-04T16:03:08-06:00 | commit 2025-01-04T16:03:08-06:00 | [fix] fixed the role update logic
+c791e00 | author 2024-12-30T05:45:51-06:00 | commit 2024-12-30T05:45:51-06:00 | Merge pull request #3 from BTC415/btc
+38e4db0 | author 2024-12-30T05:44:47-06:00 | commit 2024-12-30T05:44:47-06:00 | [fix] fixed delete channel notification logic
+f9ab7b5 | author 2024-12-30T00:20:36-06:00 | commit 2024-12-30T00:20:36-06:00 | Merge pull request #2 from BTC415/btc
+9e7ece2 | author 2024-12-29T23:57:57-06:00 | commit 2024-12-29T23:57:57-06:00 | Merge branch 'btc' of https://github.com/BTC415/Real-time-Forex-MERN into btc
+34cf56b | author 2024-12-29T23:49:44-06:00 | commit 2024-12-29T23:57:53-06:00 | [feat] created basic project structure
+f017568 | author 2024-12-29T23:57:02-06:00 | commit 2024-12-29T23:57:02-06:00 | Merge pull request #1 from BTC415/btc
+d7b6a06 | author 2024-12-29T23:49:44-06:00 | commit 2024-12-29T23:49:44-06:00 | [readme] updated the readme
+83a43f5 | author 2024-12-30T05:23:15+00:00 | commit 2024-12-30T05:23:15+00:00 | Initial commit

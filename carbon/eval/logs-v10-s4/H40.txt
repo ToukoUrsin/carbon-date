@@ -1,0 +1,300 @@
+620582c | author 2026-12-08T16:43:07-05:00 | commit 2026-12-08T16:43:07-05:00 | Bump Apache Commons Parent from 107 to 108 (#461)
+b7bcd13 | author 2026-12-08T16:42:31-05:00 | commit 2026-12-08T16:42:31-05:00 | Bump Apache Commons Parent from 107 to 108 (#461)
+ef1162e | author 2026-11-30T12:47:11+00:00 | commit 2026-11-30T12:47:11+00:00 | Bump github/codeql-action/init from 4.39.4 to 4.39.5
+113170d | author 2026-11-28T08:49:20-05:00 | commit 2026-11-28T08:49:20-05:00 | Bump actions/dependency-review-action from 5.0.0 to 5.0.1
+bb7a329 | author 2026-11-25T07:03:36-05:00 | commit 2026-11-25T07:03:36-05:00 | Bump ossf/scorecard-action from 2.5.0 to 2.6.0
+da2a34d | author 2026-11-23T08:48:13-05:00 | commit 2026-11-23T08:48:13-05:00 | Bump github/codeql-action/init from 4.39.3 to 4.39.4
+c922656 | author 2026-11-22T10:11:15-05:00 | commit 2026-11-22T10:11:15-05:00 | Always run Scorecards supply-chain security
+62afb6f | author 2026-11-22T10:02:42-05:00 | commit 2026-11-22T10:02:42-05:00 | Always run CodeQL
+aec9bb2 | author 2026-11-18T06:32:23-05:00 | commit 2026-11-18T06:32:23-05:00 | Javadoc: Fix the dead Builder pattern wiki link (#453)
+8d48071 | author 2026-11-18T17:01:28+05:30 | commit 2026-11-18T06:31:28-05:00 | Javadoc: Fix the dead Builder pattern wiki link (#453)
+03b21f5 | author 2026-11-17T08:17:05-05:00 | commit 2026-11-17T08:17:05-05:00 | Bump actions/setup-java from 6.2.0 to 6.3.0
+d677248 | author 2026-11-17T08:15:56-05:00 | commit 2026-11-17T08:15:56-05:00 | Bump actions/setup-java from 6.2.0 to 6.3.0
+3a53a35 | author 2026-11-09T07:34:46-05:00 | commit 2026-11-09T07:34:46-05:00 | Bump github/codeql-action/init from 4.39.2 to 4.39.3
+cc47410 | author 2026-11-08T17:06:32+00:00 | commit 2026-11-08T17:06:32+00:00 | Merge pull request #423 from apache/infrastructure-ruleset-bot/default-branch-protection
+667684f | author 2026-11-08T17:06:17+00:00 | commit 2026-11-08T17:06:17+00:00 | Refactor notification entries in .asf.yaml
+65692bf | author 2026-11-08T08:47:41-05:00 | commit 2026-11-08T08:47:41-05:00 | Bump actions/setup-java from 6.1.0 to 6.2.0
+e3db284 | author 2026-11-06T17:04:19-05:00 | commit 2026-11-06T17:04:19-05:00 | Bump github/codeql-action/init from 4.39.1 to 4.39.2
+4cbf70c | author 2026-10-31T15:45:04-04:00 | commit 2026-10-31T15:45:04-04:00 | Bump org.apache.commons:commons-parent from 106 to 107
+3270820 | author 2026-10-31T08:56:51-04:00 | commit 2026-10-31T08:56:51-04:00 | Add AGENTS.md
+7383171 | author 2026-10-30T06:16:41-04:00 | commit 2026-10-30T06:16:41-04:00 | Document: Javadoc improvements (#446, #447, #448, #449)
+df669bd | author 2026-10-30T11:09:46+01:00 | commit 2026-10-30T06:09:46-04:00 | Test how '!' marks a required option in PatternOptionBuilder (#449)
+7dfda5b | author 2026-10-29T07:45:26-04:00 | commit 2026-10-29T07:45:26-04:00 | Javadoc
+1abdc3b | author 2026-10-29T12:40:24+01:00 | commit 2026-10-29T07:40:24-04:00 | Javadoc: Document how FileInputStream option values are opened (#448)
+cf22582 | author 2026-10-29T12:34:24+01:00 | commit 2026-10-29T07:34:24-04:00 | Javadoc: Fix swapped '@' and '+' descriptions in PatternOptionBuilder (#446)
+ee81cda | author 2026-10-28T21:52:14-04:00 | commit 2026-10-28T21:52:14-04:00 | Javadoc improvement follow up to PR #447
+1e89544 | author 2026-10-29T02:50:55+01:00 | commit 2026-10-28T21:50:55-04:00 | Javadoc: Note that parsed option values are converted on every call (#447)
+e04b9bc | author 2026-10-29T01:58:47+01:00 | commit 2026-10-28T20:58:47-04:00 | Fix DefaultParser keeping property values across parses (#450)
+d959de8 | author 2026-10-28T09:07:05-04:00 | commit 2026-10-28T09:07:05-04:00 | Add DefaultParserTest.testPropertiesPreserveExistingOptionValue()
+131d59b | author 2026-10-26T09:26:34-04:00 | commit 2026-10-26T09:26:34-04:00 | Bump github/codeql-action from 4.39.0 to 4.39.1
+03ff117 | author 2026-10-21T09:25:36-04:00 | commit 2026-10-21T09:25:36-04:00 | Bump ossf/scorecard-action from 2.4.4 to 2.5.0- #760
+41d6ccf | author 2026-10-20T16:24:41-04:00 | commit 2026-10-20T16:24:41-04:00 | Bump github/codeql-action from 4.38.3 to 4.39.0
+bc23215 | author 2026-10-17T15:49:38-04:00 | commit 2026-10-17T15:49:38-04:00 | Bump actions/setup-java from 6.0.1 to 6.1.0
+e75fd40 | author 2026-10-17T12:28:05-04:00 | commit 2026-10-17T12:28:05-04:00 | Bump org.apache.commons:commons-parent from 91 to 106
+aef5f77 | author 2026-10-17T12:27:19-04:00 | commit 2026-10-17T12:27:19-04:00 | Bump Apache Commons Parent from 105 to 106 (#444)
+58c64b5 | author 2026-10-15T08:31:58-04:00 | commit 2026-10-15T08:31:58-04:00 | Bump github/codeql-action from 4.38.2 to 4.38.33
+b2ac004 | author 2026-10-15T08:29:04-04:00 | commit 2026-10-15T08:29:04-04:00 | Revert "Bump github/codeql-action/analyze from 4.37.5 to 4.38.3 (#161)"
+eb15ae6 | author 2026-10-15T06:31:22-04:00 | commit 2026-10-15T06:31:22-04:00 | Bump github/codeql-action/analyze from 4.37.5 to 4.38.3 (#161)
+d4b9908 | author 2026-10-15T06:20:24-04:00 | commit 2026-10-15T06:20:24-04:00 | Bump actions/upload-artifact from 7.0.1 to 7.0.2
+4405398 | author 2026-10-09T09:05:46-04:00 | commit 2026-10-09T09:05:46-04:00 | Add github.autolink_jira
+d95484f | author 2026-10-03T08:19:15-04:00 | commit 2026-10-03T08:19:15-04:00 | Revert "Revert: Replace GH CI Java 26 with 27."
+340b50c | author 2026-09-24T15:53:03+00:00 | commit 2026-09-24T15:53:03+00:00 | Bump github/codeql-action from 4.38.1 to 4.38.2
+3d33356 | author 2026-09-22T07:26:15-04:00 | commit 2026-09-22T07:26:15-04:00 | Protect main branches
+c99cb28 | author 2026-09-19T08:48:31-07:00 | commit 2026-09-19T08:48:31-07:00 | Revert: Replace GH CI Java 26 with 27.
+192c57e | author 2026-09-19T08:35:08-07:00 | commit 2026-09-19T08:35:08-07:00 | Replace GH CI Java 26 with 27.
+7ff53c8 | author 2026-09-19T08:13:10-07:00 | commit 2026-09-19T08:13:10-07:00 | Bump github/codeql-action/* from 4.37.9 to 4.38.1
+24ebfcd | author 2026-09-19T11:06:58-04:00 | commit 2026-09-19T11:06:58-04:00 | Bump actions/setup-java from 6.0.0 to 6.0.1
+e171117 | author 2026-09-07T09:14:24-04:00 | commit 2026-09-07T09:14:24-04:00 | Bump org.apache.commons:commons-parent from 104 to 105.
+226e2a5 | author 2026-08-31T06:29:36-04:00 | commit 2026-08-31T06:29:36-04:00 | Bump github/codeql-action/analyze from 4.37.8 to 4.37.9.
+03960a4 | author 2026-08-29T07:55:52-04:00 | commit 2026-08-29T07:55:52-04:00 | Load classes without initializing them in Converter.CLASS (#432).
+f755c61 | author 2026-08-29T07:55:39-04:00 | commit 2026-08-29T07:55:39-04:00 | Sort members.
+69381d0 | author 2026-08-27T11:37:45-04:00 | commit 2026-08-27T11:37:45-04:00 | Bump actions/setup-java from 5.7.0 to 6.6.0.
+e03cf93 | author 2026-08-25T14:07:17-04:00 | commit 2026-08-25T14:07:17-04:00 | Bump github/codeql-action/init from 4.37.7 to 4.37.8
+0a68ae0 | author 2026-08-22T10:20:21-04:00 | commit 2026-08-22T10:20:21-04:00 | [CLI-354] Fix HelpFormatter wrapped description indent (#439).
+0f561e5 | author 2026-08-22T21:18:51+07:00 | commit 2026-08-22T10:18:51-04:00 | [CLI-354] Fix HelpFormatter wrapped description indent (#439)
+105ca3f | author 2026-08-22T07:58:49-04:00 | commit 2026-08-22T07:58:49-04:00 | Bump org.apache.commons:commons-parent from 103 to 104.
+32ac5ba | author 2026-08-18T15:55:21-04:00 | commit 2026-08-18T15:55:21-04:00 | Bump codeql-action from 4.37.6 to 4.37.7
+edb471f | author 2026-08-18T15:51:49-04:00 | commit 2026-08-18T15:51:49-04:00 | Bump codeql-action from 4.37.6 to 4.37.7
+1aaa321 | author 2026-08-12T11:45:27-04:00 | commit 2026-08-12T11:45:27-04:00 | Reject UTF-16 surrogate values in Character converter (#438).
+de0bd57 | author 2026-08-12T15:43:24+00:00 | commit 2026-08-12T11:43:24-04:00 | Reject UTF-16 surrogate values in Character converter (#438)
+a98d307 | author 2026-08-08T09:10:10-04:00 | commit 2026-08-08T09:10:10-04:00 | Javadoc
+a6fb2b6 | author 2026-08-08T08:58:32-04:00 | commit 2026-08-08T08:58:32-04:00 | Add missing action in changes.xml.
+aa0d4d3 | author 2026-08-08T08:50:35-04:00 | commit 2026-08-08T08:50:35-04:00 | Fix integer overflow in TextHelpAppendable.indexOfWrap (#437).
+dc69e84 | author 2026-08-08T12:47:36+00:00 | commit 2026-08-08T08:47:36-04:00 | Fix integer overflow in TextHelpAppendable.indexOfWrap (#437)
+f8f1a28 | author 2026-08-05T14:11:47-04:00 | commit 2026-08-05T14:11:47-04:00 | Bump actions/setup-java from 5.6.0 to 5.7.0
+2d90efa | author 2026-08-04T13:56:49-04:00 | commit 2026-08-04T13:56:49-04:00 | Bump github/codeql-action from 4.37.3 to 4.37.6
+05bad67 | author 2026-08-02T15:49:56-04:00 | commit 2026-08-02T15:49:56-04:00 | Javadoc
+a7da961 | author 2026-08-01T14:29:05-04:00 | commit 2026-08-01T14:29:05-04:00 | Reject trailing text after the date in Converter.DATE (#435).
+a1ee9b9 | author 2026-08-01T14:27:54-04:00 | commit 2026-08-01T14:27:54-04:00 | Add sanity check assertions in ConverterTests
+7d77ecc | author 2026-08-01T23:56:36+05:30 | commit 2026-08-01T14:26:36-04:00 | Reject trailing text after the date in Converter.DATE (#435)
+4dec263 | author 2026-08-01T14:19:00-04:00 | commit 2026-08-01T14:19:00-04:00 | Refactor stream processing
+c9ffd67 | author 2026-08-01T14:11:57-04:00 | commit 2026-08-01T14:11:57-04:00 | Reject an empty option name in getMatchingOptions (#434).
+db57942 | author 2026-08-01T23:40:24+05:30 | commit 2026-08-01T14:10:24-04:00 | Reject an empty option name in getMatchingOptions (#434)
+bf05124 | author 2026-08-01T13:48:21-04:00 | commit 2026-08-01T13:48:21-04:00 | Fix formatting of examples in the user guide.
+e17738b | author 2026-07-29T07:50:56-04:00 | commit 2026-07-29T07:50:56-04:00 | Bump ossf/scorecard-action from 2.4.3 to 2.4.4.
+eb12edb | author 2026-07-29T07:48:45-04:00 | commit 2026-07-29T07:48:45-04:00 | Bump GH CI actions/checkout from 7.0.0 to 7.0.1
+4a017ae | author 2026-07-29T07:46:17-04:00 | commit 2026-07-29T07:46:17-04:00 | Add Java 28-ea to GH CI as an experimental build.
+b00e1b8 | author 2026-07-28T10:09:45-04:00 | commit 2026-07-28T10:09:45-04:00 | Bump github/codeql-action from 4.37.1 to 4.37.3
+2fb8cb4 | author 2026-07-26T10:56:10-04:00 | commit 2026-07-26T10:56:10-04:00 | Extract into final local variable.
+07ca2bb | author 2026-07-25T09:49:05-04:00 | commit 2026-07-25T09:49:05-04:00 | Bump actions/checkout from 7.0.0 to 7.0.1
+afb0fd1 | author 2026-07-21T15:41:27-07:00 | commit 2026-07-21T15:41:27-07:00 | Bump org.apache.commons:commons-parent from 102 to 103.
+03331b7 | author 2026-07-21T10:40:24-07:00 | commit 2026-07-21T10:40:24-07:00 | Bump github/codeql-action from 4.37.0 to 4.37.2
+3c5c20e | author 2026-07-21T08:42:51-07:00 | commit 2026-07-21T08:42:51-07:00 | Bump actions/setup-java from 5.5.0 to 5.6.0
+8d56926 | author 2026-07-13T16:47:51-04:00 | commit 2026-07-13T16:47:51-04:00 | Bump actions/setup-java from 5.4.0 to 5.5.0
+48cc477 | author 2026-07-11T15:02:02-04:00 | commit 2026-07-11T15:02:02-04:00 | Fix typo in action description.
+a432574 | author 2026-07-11T15:01:44-04:00 | commit 2026-07-11T15:01:44-04:00 | Reject invalid dates in Converter.DATE (#430).
+8010193 | author 2026-07-11T19:00:50+00:00 | commit 2026-07-11T15:00:50-04:00 | reject invalid dates in Converter.DATE (#430)
+5b2558e | author 2026-07-11T11:21:45-04:00 | commit 2026-07-11T11:21:45-04:00 | Javadoc
+70c7039 | author 2026-07-11T09:08:15-04:00 | commit 2026-07-11T09:08:15-04:00 | Javadoc
+a59c44b | author 2026-07-11T08:22:25-04:00 | commit 2026-07-11T08:22:25-04:00 | Javadoc
+9705b93 | author 2026-07-11T08:20:48-04:00 | commit 2026-07-11T08:20:48-04:00 | Reject non-BMP code points in the Character type converter (#425).
+f92c4ce | author 2026-07-11T17:49:47+05:30 | commit 2026-07-11T08:19:47-04:00 | reject non-BMP code points in the Character type converter (#425)
+bbcedf6 | author 2026-07-10T16:45:28-04:00 | commit 2026-07-10T16:45:28-04:00 | Pick up Mockito version from Parent POM
+dd595c9 | author 2026-07-10T09:05:35-04:00 | commit 2026-07-10T09:05:35-04:00 | Bump github/codeql-action from 4.36.3 to 4.37.0
+6505314 | author 2026-07-08T16:11:47-04:00 | commit 2026-07-08T16:11:47-04:00 | Bump github/codeql-action from 4.36.2 to 4.36.3
+5ee80a0 | author 2026-07-01T07:31:51-04:00 | commit 2026-07-01T07:31:51-04:00 | Bump actions/checkout from 6.0.2 to 7.0.0
+29dfe71 | author 2026-07-01T00:47:53+00:00 | commit 2026-07-01T00:47:53+00:00 | Bump actions/setup-java from 5.3.0 to 5.4.0
+f174d06 | author 2026-06-29T10:57:21+00:00 | commit 2026-06-29T10:57:21+00:00 | Bump actions/cache from 6.0.0 to 6.1.0
+b7e0a8d | author 2026-06-28T15:13:45+00:00 | commit 2026-06-28T15:13:45+00:00 | Use variable arguments syntax.
+2442fa4 | author 2026-06-28T15:13:11+00:00 | commit 2026-06-28T15:13:11+00:00 | Use final.
+ee2af72 | author 2026-06-28T15:13:03+00:00 | commit 2026-06-28T15:13:03+00:00 | Use compact array notation.
+d253242 | author 2026-06-28T15:12:13+00:00 | commit 2026-06-28T15:12:13+00:00 | Use final.
+03148b8 | author 2026-06-28T15:12:02+00:00 | commit 2026-06-28T15:12:02+00:00 | Use Locale.ENGLISH when parsing dates in Converter.DATE (#426).
+f3ba9c9 | author 2026-06-28T15:08:19+00:00 | commit 2026-06-28T11:08:19-04:00 | Use Locale.ENGLISH when parsing dates in Converter.DATE (#426)
+22d985c | author 2026-06-27T12:04:52+00:00 | commit 2026-06-27T12:04:52+00:00 | Reduce vertical whitespace.
+4eed381 | author 2026-06-27T12:03:49+00:00 | commit 2026-06-27T12:03:49+00:00 | Add ConverterTests.testDateLocaleDe()
+9f540c1 | author 2026-06-27T12:00:46+00:00 | commit 2026-06-27T12:00:46+00:00 | Fix Javadoc reference
+e1dd05a | author 2026-06-27T11:58:43+00:00 | commit 2026-06-27T11:58:43+00:00 | Javadoc
+046d40a | author 2026-06-27T11:37:24+00:00 | commit 2026-06-27T11:37:24+00:00 | Use final
+1119dbb | author 2026-06-27T11:35:55+00:00 | commit 2026-06-27T11:35:55+00:00 | Sort members
+4f17487 | author 2026-06-27T11:35:16+00:00 | commit 2026-06-27T11:35:16+00:00 | Bump next release label to feature level: 1.12.0
+6f96173 | author 2026-06-27T11:34:25+00:00 | commit 2026-06-27T11:34:25+00:00 | Fix broken Javadoc links, replace deprecated methods in usage examples, and add a missing method to HelpFormatter (#424).
+5fa27ca | author 2026-06-27T13:33:21+02:00 | commit 2026-06-27T07:33:21-04:00 | Fix broken Javadoc links, replace deprecated methods in usage examples, and add a missing method to HelpFormatter (#424)
+6ed9cde | author 2026-06-25T18:23:48-04:00 | commit 2026-06-25T18:23:48-04:00 | Bump actions/cache from 5.0.5 to 6.0.0.
+f52a086 | author 2026-06-25T22:18:44+00:00 | commit 2026-06-25T22:18:44+00:00 | Bump actions/cache from 5.0.5 to 6.0.0.
+d684ba9 | author 2026-06-22T11:00:30+00:00 | commit 2026-06-22T11:00:30+00:00 | Bump actions/setup-java from 5.2.0 to 5.3.0
+91de319 | author 2026-06-19T11:23:35+00:00 | commit 2026-06-19T11:23:35+00:00 | Bump actions/checkout from 6.0.3 to 7.0.0.
+f9a0a7f | author 2026-06-11T14:23:26-04:00 | commit 2026-06-11T14:23:26-04:00 | Update legacy GitHub links in CONTRIBUTING.md
+31b9157 | author 2026-06-11T09:34:03-04:00 | commit 2026-06-11T09:34:03-04:00 | Bump org.apache.commons:commons-parent from 101 to 102.
+8301a94 | author 2026-06-07T10:12:44-04:00 | commit 2026-06-07T10:12:44-04:00 | Bump GH CI actions/dependency-review-action from 4.9.0 to 5.0.0
+6bbbfef | author 2026-06-07T10:08:50-04:00 | commit 2026-06-07T10:08:50-04:00 | Bump GH CI actions/checkout from 6.0.2 to 6.0.3
+ae44dcd | author 2026-06-05T11:39:31-04:00 | commit 2026-06-05T11:39:31-04:00 | Bump org.apache.commons:commons-parent from 100 to 101
+8cc73b2 | author 2026-06-05T07:15:08-04:00 | commit 2026-06-05T07:15:08-04:00 | Bump github/codeql-action from 4.36.0 to 4.36.2
+18b2637 | author 2026-05-27T16:48:46-04:00 | commit 2026-05-27T16:48:46-04:00 | Bump github/codeql-action from 4.35.5 to 4.36.0
+6f57cbe | author 2026-05-21T20:44:48-04:00 | commit 2026-05-21T20:44:48-04:00 | Sort members
+ea168a4 | author 2026-05-20T06:34:40-04:00 | commit 2026-05-20T06:34:40-04:00 | Bump github/codeql-action from 4.35.4 to 4.35.5
+17de580 | author 2026-05-17T08:30:29+01:00 | commit 2026-05-17T08:30:29+01:00 | COMMONSSITE-189: Correct download link to BCEL
+ca6d336 | author 2026-05-16T11:48:33+00:00 | commit 2026-05-16T11:48:33+00:00 | Internal refactoring
+96a1880 | author 2026-05-16T11:20:31+00:00 | commit 2026-05-16T11:20:31+00:00 | Add TODO comments for 2.0
+1b15033 | author 2026-05-16T11:06:36+00:00 | commit 2026-05-16T11:06:36+00:00 | Bump org.apache.commons:commons-parent from 99 to 100
+6dfbcc2 | author 2026-05-16T11:05:59+00:00 | commit 2026-05-16T11:05:59+00:00 | Use JUnit 5 conventions
+31b2574 | author 2026-05-15T14:25:44-05:00 | commit 2026-05-15T14:25:44-05:00 | Set up default protection ruleset for default and release branches
+e717fd6 | author 2026-05-12T18:46:13+00:00 | commit 2026-05-12T18:46:13+00:00 | Bump github/codeql-action from 4.35.3 to 4.35.4
+29df694 | author 2026-05-12T18:44:28+00:00 | commit 2026-05-12T18:44:28+00:00 | Bump github/codeql-action from 4.35.3 to 4.35.4
+a014c11 | author 2026-05-09T09:22:25-04:00 | commit 2026-05-09T09:22:25-04:00 | Bump experimental build from Java 26-ea to 27-ea and add Java 26 production build
+a15bf01 | author 2026-05-05T11:19:15-04:00 | commit 2026-05-05T11:19:15-04:00 | Bump github/codeql-action from 4.35.2 to 4.35.3
+7be3807 | author 2026-04-26T07:31:08-04:00 | commit 2026-04-26T07:31:08-04:00 | Bump org.apache.commons:commons-parent from 98 to 99
+edc00c5 | author 2026-04-23T06:42:03-04:00 | commit 2026-04-23T06:42:03-04:00 | Bump commons-io:commons-io from 2.21.0 to 2.22.0.
+97dc4be | author 2026-04-16T07:10:09-04:00 | commit 2026-04-16T07:10:09-04:00 | Bump github/codeql-action from 4.35.1 to 4.35.2
+8c1640b | author 2026-04-14T07:52:31-04:00 | commit 2026-04-14T07:52:31-04:00 | Bump actions/upload-artifact from 7.0.0 to 7.0.1
+ceeb3eb | author 2026-04-14T07:45:42-04:00 | commit 2026-04-14T07:45:42-04:00 | Bump action/cache from 5.0.4 to 5.0.5
+f0f3410 | author 2026-04-07T12:25:03-04:00 | commit 2026-04-07T12:25:03-04:00 | Bump org.apache.commons:commons-parent from 97 to 98
+dcf2165 | author 2026-04-03T06:52:50-04:00 | commit 2026-04-03T06:52:50-04:00 | Run builds only on push to master and pull requests
+8ba7c15 | author 2026-04-01T13:58:03-04:00 | commit 2026-04-01T13:58:03-04:00 | [Javadoc] Fix Checkstyle error
+05e38fc | author 2026-04-01T06:20:26-04:00 | commit 2026-04-01T06:20:26-04:00 | Bump actions/checkout from 6.0.1 to 6.0.2
+5c0b94f | author 2026-03-31T21:44:10-04:00 | commit 2026-03-31T21:44:10-04:00 | Bump github/codeql-action from 4.34.1 to 4.35.1
+0880a17 | author 2026-03-31T11:48:08-04:00 | commit 2026-03-31T11:48:08-04:00 | Bump actions/dependency-review-action from 4.8.2 to 4.9.0
+c6880c1 | author 2026-03-30T07:12:18-04:00 | commit 2026-03-30T07:12:18-04:00 | Bump actions/cache from 5.0.3 to 5.0.4
+4d1a166 | author 2026-03-27T14:48:44-04:00 | commit 2026-03-27T14:48:44-04:00 | Bump github/codeql-action from 4.34.0 to 4.34.1
+eb84f54 | author 2026-03-22T22:19:48-07:00 | commit 2026-03-22T22:19:48-07:00 | Javadoc
+6f4a473 | author 2026-03-22T22:19:17-07:00 | commit 2026-03-22T22:19:17-07:00 | Javadoc
+77824e5 | author 2026-03-20T17:28:53-07:00 | commit 2026-03-20T17:28:53-07:00 | Bump github/codeql-action from 4.32.6 to 4.34.0
+609bfa2 | author 2026-03-19T23:46:27+00:00 | commit 2026-03-19T23:46:27+00:00 | Add a reference to safe deserlialization
+f32b5b5 | author 2026-03-09T08:43:32-04:00 | commit 2026-03-09T08:43:32-04:00 | Bump actions/upload-artifact from 6.0.0 to 7.0.0
+1809ba5 | author 2026-03-06T07:32:28-05:00 | commit 2026-03-06T07:32:28-05:00 | Bump github/codeql-action from 4.32.5 to 4.32.6
+b9cf0c6 | author 2026-03-02T08:31:21-05:00 | commit 2026-03-02T08:31:21-05:00 | Bump github/codeql-action from 4.32.4 to 4.32.5.
+0744d63 | author 2026-02-27T20:41:39-05:00 | commit 2026-02-27T20:41:39-05:00 | Bump org.apache.commons:commons-parent from 96 to 97.
+2eeb4d9 | author 2026-02-25T08:09:18-05:00 | commit 2026-02-25T08:09:18-05:00 | File should end in an empty line
+ea45a12 | author 2026-02-23T10:55:22-05:00 | commit 2026-02-23T10:55:22-05:00 | Bump github/codeql-action from 4.32.3 to 4.32.4
+5cb14e4 | author 2026-02-20T07:39:35-05:00 | commit 2026-02-20T07:39:35-05:00 | Bump github/codeql-action from 4.32.2 to 4.32.3
+5dcf060 | author 2026-02-09T13:11:27+00:00 | commit 2026-02-09T13:11:27+00:00 | Bump actions/cache from 5.0.2 to 5.0.3
+7c443ae | author 2026-02-06T09:22:14-05:00 | commit 2026-02-06T09:22:14-05:00 | Use 	max-parallel: 20 as asked by Apache Infra
+63c3812 | author 2026-02-06T07:32:16-05:00 | commit 2026-02-06T07:32:16-05:00 | Bump github/codeql-action from 4.32.0 to 4.32.2
+02beefc | author 2026-01-28T15:41:32-05:00 | commit 2026-01-28T15:41:32-05:00 | Bump github/codeql-action from 4.31.11 to 4.32.0
+4b148cd | author 2026-01-26T09:36:52-05:00 | commit 2026-01-26T09:36:52-05:00 | Bump github/codeql-action from 4.31.10 to 4.31.11
+cbdc030 | author 2026-01-23T07:42:53-05:00 | commit 2026-01-23T07:42:53-05:00 | Bump actions/checkout from 6.0.1 to 6.0.2
+85fe47b | author 2026-01-22T18:22:33-05:00 | commit 2026-01-22T18:22:33-05:00 | Bump org.apache.commons:commons-parent from 95 to 96.
+6fb5d04 | author 2026-01-22T15:39:14+00:00 | commit 2026-01-22T15:39:14+00:00 | Bump actions/setup-java from 5.1.0 to 5.2.0
+5c025a2 | author 2026-01-12T11:45:24-05:00 | commit 2026-01-12T11:45:24-05:00 | Bump org.apache.commons:commons-parent from 94 to 95.
+a3a9c66 | author 2026-01-12T10:49:15-05:00 | commit 2026-01-12T10:49:15-05:00 | Bump github/codeql-action from 4.31.9 to 4.31.10
+4f8117e | author 2026-01-04T10:58:44-05:00 | commit 2026-01-04T10:58:44-05:00 | Javadoc
+ff13bdd | author 2026-01-04T10:56:13-05:00 | commit 2026-01-04T10:56:13-05:00 | Javadoc
+b2a2a76 | author 2026-01-02T17:05:03-05:00 | commit 2026-01-02T17:05:03-05:00 | Bump org.apache.commons:commons-parent from 93 to 94
+4afd336 | author 2026-01-01T07:53:10-05:00 | commit 2026-01-01T07:53:10-05:00 | Fix XML Schema xsi:schemaLocation name (as opposed to URI)
+a8fbba0 | author 2026-01-01T05:20:36-05:00 | commit 2026-01-01T05:20:36-05:00 | Bump actions/upload-artifact from 5.0.0 to 6.0.0 (#420)
+7424fd3 | author 2026-01-01T05:10:23-05:00 | commit 2026-01-01T05:10:23-05:00 | Bump actions/checkout from 5.0.0 to 6.0.1 (#419)
+83dc204 | author 2025-12-31T18:34:09-05:00 | commit 2025-12-31T18:34:09-05:00 | Javadoc: The @deprecated tag should be last.
+fd45988 | author 2025-12-31T17:39:49-05:00 | commit 2025-12-31T17:39:49-05:00 | Javadoc: Empty Javadoc line before the 1st tag.
+bae3c6d | author 2025-12-31T10:38:04-05:00 | commit 2025-12-31T10:38:04-05:00 | [CLI-352] Correct HelpFormatter Javadoc #418
+c4dddc7 | author 2025-12-31T09:35:51-06:00 | commit 2025-12-31T10:35:51-05:00 | [CLI-352] Correct HelpFormatter Javadoc (#418)
+5c24f49 | author 2025-12-29T08:51:22-05:00 | commit 2025-12-29T08:51:22-05:00 | Bump notice file end year from 2025 to 2026
+ab0ff34 | author 2025-12-26T16:14:14-05:00 | commit 2025-12-26T16:14:14-05:00 | Javadoc: Fix double the
+e91b9d8 | author 2025-12-21T09:50:06-05:00 | commit 2025-12-21T09:50:06-05:00 | Comment out: Add Java 27-ea as an experimental build
+f749f82 | author 2025-12-21T09:49:06-05:00 | commit 2025-12-21T09:49:06-05:00 | Add Java 27-ea as an experimental build
+8974818 | author 2025-12-17T07:50:32-05:00 | commit 2025-12-17T07:50:32-05:00 | Bump github/codeql-action from 4.31.8 to 4.31.9
+a652610 | author 2025-12-13T08:59:46-05:00 | commit 2025-12-13T08:59:46-05:00 | Fix malformed Javadoc comments
+7f8c35c | author 2025-12-12T14:26:58-05:00 | commit 2025-12-12T14:26:58-05:00 | Bump actions/cache from 4.3.0 to 5.0.1
+9b4acee | author 2025-12-12T08:16:43-05:00 | commit 2025-12-12T08:16:43-05:00 | Bump github/codeql-action from 4.31.7 to 4.31.8
+a837ae1 | author 2025-12-07T18:03:40-05:00 | commit 2025-12-07T18:03:40-05:00 | [test] Bump org.apache.commons:commons-text from 1.14.0 to 1.15.0
+b596ffe | author 2025-12-06T11:39:34-05:00 | commit 2025-12-06T11:39:34-05:00 | Add NetBean IDE metadata files to .gitignore
+2e7aeb1 | author 2025-12-05T17:02:39-05:00 | commit 2025-12-05T17:02:39-05:00 | Ask for details on AI usage in creating a pull request
+c11af27 | author 2025-12-05T15:06:14-05:00 | commit 2025-12-05T15:06:14-05:00 | Bump github/codeql-action from 4.31.6 to 4.31.7
+db41907 | author 2025-12-04T07:39:32-05:00 | commit 2025-12-04T07:39:32-05:00 | Bump actions/setup-java from 5.0.0 to 5.1.0
+d040379 | author 2025-12-03T16:08:45-05:00 | commit 2025-12-03T16:08:45-05:00 | Bump actions/checkout from 5.0.0 to 6.0.1
+bd923d1 | author 2025-12-03T16:01:48-05:00 | commit 2025-12-03T16:01:48-05:00 | Bump actions/checkout from 6.0.0 to 6.0.1
+13d7f9c | author 2025-12-03T10:48:08-05:00 | commit 2025-12-03T10:48:08-05:00 | Javadoc
+c03cec9 | author 2025-12-03T06:41:58-05:00 | commit 2025-12-03T06:41:58-05:00 | Javadoc: Fix spelling
+32c2134 | author 2025-12-01T16:10:10-05:00 | commit 2025-12-01T16:10:10-05:00 | Bump github/codeql-action from 4.31.5 to 4.31.6
+f009e7b | author 2025-12-01T09:56:00-05:00 | commit 2025-12-01T09:56:00-05:00 | Bump github/codeql-action from 4.31.5 to 4.31.6
+3a97cb9 | author 2025-11-30T15:50:36-05:00 | commit 2025-11-30T15:50:36-05:00 | Fix broken Introduction links on the website #417
+46e26e0 | author 2025-11-30T21:49:32+01:00 | commit 2025-11-30T15:49:32-05:00 | Fix broken Introduction links on the cli doc site (#417)
+9ffc6cb | author 2025-11-28T21:41:08+00:00 | commit 2025-11-28T21:41:08+00:00 | Bump github/codeql-action from 4.31.4 to 4.31.5
+ad3f14d | author 2025-11-28T21:26:43+00:00 | commit 2025-11-28T21:26:43+00:00 | Bump github/codeql-action from 4.31.4 to 4.31.5
+b3a5ce3 | author 2025-11-22T17:43:15-05:00 | commit 2025-11-22T17:43:15-05:00 | Bump org.apache.commons:commons-parent from 92 to 93 #416
+d41627a | author 2025-11-22T17:42:42-05:00 | commit 2025-11-22T17:42:42-05:00 | Revert "Bump org.apache.commons:commons-parent from 92 to 93 #416"
+8d35bd2 | author 2025-11-22T17:42:06-05:00 | commit 2025-11-22T17:42:06-05:00 | Bump org.apache.commons:commons-parent from 92 to 93 #416
+f707b44 | author 2025-11-22T17:41:34-05:00 | commit 2025-11-22T17:41:34-05:00 | Bump org.apache.commons:commons-parent from 92 to 93 (#416)
+cb4d439 | author 2025-11-21T19:41:31+00:00 | commit 2025-11-21T19:41:31+00:00 | Bump actions/checkout from v5.0.0 to v6.0.0
+219b00b | author 2025-11-21T14:39:14+00:00 | commit 2025-11-21T14:39:14+00:00 | Bump CodeQL 4.31.4
+fb4daea | author 2025-11-21T14:13:15+00:00 | commit 2025-11-21T14:13:15+00:00 | Use HTTPS to download XML Schema
+d744546 | author 2025-11-15T17:45:46+00:00 | commit 2025-11-15T17:45:46+00:00 | Dependabot => quarterly
+a7c65c3 | author 2025-11-14T08:18:56-05:00 | commit 2025-11-14T08:18:56-05:00 | Bump org.apache.commons:commons-parent from 91 to 92 #414
+2d0a98b | author 2025-11-14T08:18:21-05:00 | commit 2025-11-14T08:18:21-05:00 | Bump org.apache.commons:commons-parent from 91 to 92 (#414)
+4788abb | author 2025-11-14T05:23:07-05:00 | commit 2025-11-14T05:23:07-05:00 | Bump github/codeql-action from 4.31.2 to 4.31.3 (#413)
+df82bc3 | author 2025-11-14T05:22:33-05:00 | commit 2025-11-14T05:22:33-05:00 | Bump actions/dependency-review-action from 4.8.1 to 4.8.2 (#412)
+515b761 | author 2025-11-13T01:51:55+00:00 | commit 2025-11-13T01:51:55+00:00 | Updates for the next release
+c6e9367 | author 2025-11-12T21:39:02+00:00 | commit 2025-11-12T21:39:02+00:00 | Updates for the next release
+b06458d | author 2025-11-12T21:38:00+00:00 | commit 2025-11-12T21:38:00+00:00 | Bump to next development version
+d746133 | author 2025-11-08T22:39:23+00:00 | commit 2025-11-08T22:39:23+00:00 | Prepare for the release candidate 1.11.0 RC1
+966ddd6 | author 2025-11-08T22:38:07+00:00 | commit 2025-11-08T22:38:07+00:00 | Prepare for the next release candidate
+234a34d | author 2025-11-08T17:33:31-05:00 | commit 2025-11-08T17:33:31-05:00 | Use ternary to reduce duplication
+ef98fc4 | author 2025-11-08T17:27:58-05:00 | commit 2025-11-08T17:27:58-05:00 | Better test assertions
+a9baf80 | author 2025-11-08T17:24:35-05:00 | commit 2025-11-08T17:25:56-05:00 | No need to create an intermediary array
+4c46459 | author 2025-11-08T17:21:37-05:00 | commit 2025-11-08T17:21:37-05:00 | Reduce returns
+7108379 | author 2025-11-08T15:35:12-05:00 | commit 2025-11-08T15:35:12-05:00 | Javadoc
+7199a70 | author 2025-11-08T15:30:03-05:00 | commit 2025-11-08T15:30:03-05:00 | Use forEachRemaining
+e852acf | author 2025-11-08T15:08:23-05:00 | commit 2025-11-08T15:20:39-05:00 | Reuse constants
+395346c | author 2025-11-08T15:05:52-05:00 | commit 2025-11-08T15:05:52-05:00 | Better exception message
+c0d1018 | author 2025-11-08T14:40:19-05:00 | commit 2025-11-08T14:40:19-05:00 | Javadoc
+107acd4 | author 2025-11-08T14:39:10-05:00 | commit 2025-11-08T14:39:10-05:00 | Use forEach()
+b65ef1c | author 2025-11-08T11:40:14-05:00 | commit 2025-11-08T11:40:14-05:00 | Remove dead comment
+035555e | author 2025-11-08T11:37:21-05:00 | commit 2025-11-08T11:37:21-05:00 | Javadoc
+7c3ce6c | author 2025-11-08T11:33:32-05:00 | commit 2025-11-08T11:33:32-05:00 | Remove dead comment
+81b5f76 | author 2025-11-08T11:29:29-05:00 | commit 2025-11-08T11:29:29-05:00 | Fix Javadoc archive link
+e94d1cf | author 2025-11-08T11:26:58-05:00 | commit 2025-11-08T11:26:58-05:00 | Javadoc
+0aa2127 | author 2025-11-08T11:21:29-05:00 | commit 2025-11-08T11:21:29-05:00 | No need to override project/issueManagement/system
+396130c | author 2025-11-08T10:58:34-05:00 | commit 2025-11-08T10:58:34-05:00 | Use oak leaf logo
+f689752 | author 2025-11-08T10:58:14-05:00 | commit 2025-11-08T10:58:14-05:00 | Javadoc
+e0f97af | author 2025-11-08T08:13:40-05:00 | commit 2025-11-08T08:13:40-05:00 | Use FileUtils.current()
+a2c3617 | author 2025-11-08T07:24:00-05:00 | commit 2025-11-08T07:24:00-05:00 | Remove plugin configuration that is no longer needed
+62ae38b | author 2025-11-08T07:22:07-05:00 | commit 2025-11-08T07:22:07-05:00 | Remove properties that are no longer needed
+3877847 | author 2025-11-07T15:15:46-05:00 | commit 2025-11-07T15:15:46-05:00 | Typo
+3dc3cff | author 2025-11-07T07:02:38-05:00 | commit 2025-11-07T07:02:38-05:00 | Set POM SCM tag
+b2d6900 | author 2025-11-07T06:33:46-05:00 | commit 2025-11-07T06:33:46-05:00 | Javadoc
+4585d64 | author 2025-11-07T05:56:01-05:00 | commit 2025-11-07T05:56:01-05:00 | Bump commons-io:commons-io from 2.20.0 to 2.21.0
+e9e23f4 | author 2025-11-06T16:42:44-05:00 | commit 2025-11-06T16:42:44-05:00 | Fix typos
+a476f5c | author 2025-11-05T08:27:31-05:00 | commit 2025-11-05T08:27:31-05:00 | Fix Javadoc error on Java 11 only
+1669210 | author 2025-11-05T07:50:34-05:00 | commit 2025-11-05T07:50:34-05:00 | Use oak leaf logo
+99682bc | author 2025-11-05T07:30:39-05:00 | commit 2025-11-05T07:30:39-05:00 | ix issue with groups not being reported in help output. #411
+13c57f3 | author 2025-11-05T07:29:17-05:00 | commit 2025-11-05T07:29:17-05:00 | Sort method
+ded2696 | author 2025-11-05T07:29:09-05:00 | commit 2025-11-05T07:29:09-05:00 | Restore method order
+d4cead7 | author 2025-11-05T13:28:04+01:00 | commit 2025-11-05T07:28:04-05:00 | Fix issue with groups not being reported in help output. (#411)
+1be4ff9 | author 2025-11-02T10:06:41-05:00 | commit 2025-11-02T10:06:41-05:00 | Use HTTPS in URL
+2061b33 | author 2025-11-01T16:46:36+00:00 | commit 2025-11-01T16:46:36+00:00 | Add dependabot email [skip ci]
+5ba20ae | author 2025-10-31T05:39:57-04:00 | commit 2025-10-31T05:39:57-04:00 | Bump github/codeql-action from 4.30.9 to 4.31.2 (#409)
+613c6a6 | author 2025-10-31T05:39:12-04:00 | commit 2025-10-31T05:39:12-04:00 | Bump actions/upload-artifact from 4.6.2 to 5.0.0 (#410)
+9eb0298 | author 2025-10-30T12:08:17+00:00 | commit 2025-10-30T12:08:17+00:00 | Prepare for the next release candidate
+2ff5d7b | author 2025-10-30T08:03:40-04:00 | commit 2025-10-30T08:03:40-04:00 | Bump org.apache.commons:commons-parent from 90 to 91
+8121dab | author 2025-10-30T08:03:35-04:00 | commit 2025-10-30T08:03:35-04:00 | Use new Oak leaf logotype
+1e9ebae | author 2025-10-25T07:43:56-04:00 | commit 2025-10-25T07:43:56-04:00 | Javadoc
+bbc7001 | author 2025-10-25T07:42:29-04:00 | commit 2025-10-25T07:42:29-04:00 | Internal refactoring
+a7849ae | author 2025-10-24T14:52:27-04:00 | commit 2025-10-24T14:52:27-04:00 | Bump org.apache.commons:commons-parent from 89 to 90
+337f56d | author 2025-10-24T06:56:44-04:00 | commit 2025-10-24T06:56:44-04:00 | Bump org.apache.commons:commons-parent from 89 to 90 (#407)
+1f120b6 | author 2025-10-24T06:56:14-04:00 | commit 2025-10-24T06:56:14-04:00 | Bump github/codeql-action from 4.30.8 to 4.30.9 (#408)
+961b0fa | author 2025-10-19T08:55:34-04:00 | commit 2025-10-19T08:55:34-04:00 | Fix grammar
+b4dbe68 | author 2025-10-17T05:06:29-04:00 | commit 2025-10-17T05:06:29-04:00 | Bump actions/dependency-review-action from 4.8.0 to 4.8.1 (#405)
+45258ac | author 2025-10-17T05:05:45-04:00 | commit 2025-10-17T05:05:45-04:00 | Bump github/codeql-action from 4.30.7 to 4.30.8 (#406)
+932e094 | author 2025-10-10T06:00:49-04:00 | commit 2025-10-10T06:00:49-04:00 | Bump github/codeql-action from 3.30.6 to 4.30.7 (#404)
+ce6432e | author 2025-10-08T14:34:34-04:00 | commit 2025-10-08T14:34:34-04:00 | Bump org.apache.commons:commons-parent from 88 to 89
+472bdd5 | author 2025-10-07T08:57:31-04:00 | commit 2025-10-07T08:57:31-04:00 | Javadoc
+95f2d83 | author 2025-10-07T08:57:23-04:00 | commit 2025-10-07T08:57:23-04:00 | Javadoc
+f53ab49 | author 2025-10-07T08:57:16-04:00 | commit 2025-10-07T08:57:16-04:00 | Javadoc
+9c41b90 | author 2025-10-07T08:30:27-04:00 | commit 2025-10-07T08:30:27-04:00 | Call static APIs directly
+6f48238 | author 2025-10-07T08:26:53-04:00 | commit 2025-10-07T08:28:06-04:00 | Call static APIs directly
+c7de56e | author 2025-10-04T09:04:10-04:00 | commit 2025-10-04T09:04:10-04:00 | The next release will be 1.11.0
+95bb098 | author 2025-10-04T09:02:42-04:00 | commit 2025-10-04T09:02:42-04:00 | Javadoc
+b2948a6 | author 2025-10-04T09:02:10-04:00 | commit 2025-10-04T09:02:10-04:00 | Use Stream.findFirst()
+aede31b | author 2025-10-04T08:57:36-04:00 | commit 2025-10-04T08:57:36-04:00 | Javadoc
+d244231 | author 2025-10-04T08:55:17-04:00 | commit 2025-10-04T08:55:17-04:00 | Use Stream.count()
+8cb790a | author 2025-10-04T08:52:37-04:00 | commit 2025-10-04T08:52:37-04:00 | Sort members
+bda9a3b | author 2025-10-04T08:52:22-04:00 | commit 2025-10-04T08:52:22-04:00 | Add CommandLine.getOptionCount() to measure option repetition #396
+f6c45f8 | author 2025-10-04T14:50:31+02:00 | commit 2025-10-04T08:50:31-04:00 | feat: add option counting functions (#396)
+5969448 | author 2025-10-03T03:48:13-04:00 | commit 2025-10-03T03:48:13-04:00 | Bump github/codeql-action from 3.30.4 to 3.30.6 (#401)
+b723ac5 | author 2025-10-03T03:47:52-04:00 | commit 2025-10-03T03:47:52-04:00 | Bump actions/dependency-review-action from 4.7.3 to 4.8.0 (#402)
+fe851d6 | author 2025-10-03T03:47:34-04:00 | commit 2025-10-03T03:47:34-04:00 | Bump ossf/scorecard-action from 2.4.2 to 2.4.3 (#403)
+d77d8da | author 2025-09-30T07:02:18-04:00 | commit 2025-09-30T07:02:18-04:00 | Use new Apache Oak leaf logotype
+760357f | author 2025-09-30T06:51:38-04:00 | commit 2025-09-30T06:55:55-04:00 | Sort members
+dcc169b | author 2025-09-30T06:51:14-04:00 | commit 2025-09-30T06:51:14-04:00 | [CLI-351] Multiple trailing BREAK_CHAR_SET characters cause infinite loop in HelpFormatter
+beef673 | author 2025-09-30T12:45:00+02:00 | commit 2025-09-30T06:45:00-04:00 | Fixed CLI-351 (#400)
+5d14bd0 | author 2025-09-26T10:03:20-04:00 | commit 2025-09-26T10:03:20-04:00 | Merge branch 'master' of https://github.com/apache/commons-cli.git
+9dff22b | author 2025-09-26T10:02:54-04:00 | commit 2025-09-26T10:02:54-04:00 | Revert "Revert "Replace GH CI Java 24 with 25""
+9d186db | author 2025-09-26T03:26:51-04:00 | commit 2025-09-26T03:26:51-04:00 | Bump github/codeql-action from 3.30.3 to 3.30.4 (#398)
+bbce07f | author 2025-09-26T03:26:34-04:00 | commit 2025-09-26T03:26:34-04:00 | Bump actions/cache from 4.2.4 to 4.3.0 (#399)
+87ec596 | author 2025-09-21T16:23:49-04:00 | commit 2025-09-21T16:23:49-04:00 | Revert "Replace GH CI Java 24 with 25"
+d059d37 | author 2025-09-21T16:23:04-04:00 | commit 2025-09-21T16:23:04-04:00 | Replace GH CI Java 24 with 25
+a44819c | author 2025-09-20T09:05:27-04:00 | commit 2025-09-20T09:05:27-04:00 | Bump commons-parent from 87 to 88
+b40f784 | author 2025-09-20T08:56:00-04:00 | commit 2025-09-20T08:56:00-04:00 | Use @DefaultLocale on TypeHandlerTest.testCreateDate(Date)
+f69e5c4 | author 2025-09-19T17:19:28-04:00 | commit 2025-09-19T17:19:28-04:00 | Merge branch 'master' of https://github.com/apache/commons-cli.git
+f92a056 | author 2025-09-19T17:19:17-04:00 | commit 2025-09-19T17:19:17-04:00 | Use @DefaultLocale on TypeHandlerTest.testCreateDate(Date)
+f5930a0 | author 2025-09-19T09:18:31-04:00 | commit 2025-09-19T09:18:31-04:00 | Bump org.apache.commons:commons-parent from 85 to 87 #393
+198ede3 | author 2025-09-19T09:17:36-04:00 | commit 2025-09-19T09:17:36-04:00 | Bump org.apache.commons:commons-parent from 85 to 87 (#393)

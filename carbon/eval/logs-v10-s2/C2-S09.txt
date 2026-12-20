@@ -1,0 +1,58 @@
+07d8828 | author 2021-11-07T22:59:58+01:00 | commit 2021-11-07T22:59:58+01:00 | chore(bench): include `deep-equal` candidate (#29)
+0d9a525 | author 2021-01-20T18:32:02+01:00 | commit 2021-01-20T18:32:02+01:00 | fix(ci): update versions
+1cb6561 | author 2021-01-20T18:31:32+01:00 | commit 2021-01-20T18:31:32+01:00 | chore: add licenses badge
+176f338 | author 2019-07-13T00:29:02+01:00 | commit 2019-07-13T00:29:02+01:00 | 2.0.3
+9821ecb | author 2019-07-13T00:27:34+01:00 | commit 2019-07-13T00:27:34+01:00 | chore: add "types" conditions for typescript "nodenext" resolver (#20)
+b5ffee6 | author 2017-08-20T05:25:15+01:00 | commit 2017-08-20T05:25:15+01:00 | 2.0.2
+a0b372d | author 2017-08-20T05:24:14+01:00 | commit 2017-08-20T05:24:14+01:00 | fix(types): provide own `d.ts` per mode (#14)
+208d1e8 | author 2017-08-18T19:55:11+01:00 | commit 2017-08-18T19:55:11+01:00 | 2.0.1
+62039eb | author 2017-08-18T19:52:05+01:00 | commit 2017-08-18T19:52:05+01:00 | fix(types): declare module per entry;
+c937b1b | author 2017-08-14T18:15:46+01:00 | commit 2017-08-14T18:15:46+01:00 | chore: update readme example
+2162909 | author 2017-08-14T00:25:21+01:00 | commit 2017-08-14T00:25:21+01:00 | 2.0.0
+9f8a3ab | author 2017-08-14T00:21:35+01:00 | commit 2017-08-14T00:21:35+01:00 | chore(action): set `branches` config
+ecc7d3f | author 2017-08-14T00:19:18+01:00 | commit 2017-08-14T00:19:18+01:00 | chore(action): fix paths meta
+9c4b954 | author 2017-08-14T00:16:11+01:00 | commit 2017-08-14T00:16:11+01:00 | chore: enable sponsor button
+236a41f | author 2017-08-14T00:13:52+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: misc cleanup
+ddaf3cd | author 2017-08-14T00:05:33+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: update readme intro
+15ea431 | author 2017-08-14T00:00:04+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: update benchmark results
+ec9c3f5 | author 2017-08-13T23:50:21+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: update benchmark
+506be16 | author 2017-08-12T23:10:31+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: fix table; add notice
+4989b70 | author 2017-08-12T23:06:58+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: table changes
+3d91c1c | author 2017-08-12T22:55:43+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: preview modes table
+2da1c38 | author 2017-08-12T22:26:09+01:00 | commit 2017-08-14T00:14:49+01:00 | feat: add "exports" map
+5dd4d39 | author 2017-08-12T22:16:42+01:00 | commit 2017-08-14T00:14:49+01:00 | feat: add `ArrayBuffer` and `TypeArray` support
+7041bcf | author 2017-08-12T21:04:27+01:00 | commit 2017-08-14T00:14:49+01:00 | feat: add "lite" mode;
+e5e3b46 | author 2017-08-12T20:50:42+01:00 | commit 2017-08-14T00:14:49+01:00 | fix: use value equality for Maps and Sets;
+b48e0fa | author 2017-08-12T02:34:38+01:00 | commit 2017-08-14T00:14:49+01:00 | feat: add `Map` and `Set` support;
+b12cc3a | author 2017-08-12T00:52:40+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: rename build output paths
+ecac44e | author 2017-08-12T00:51:55+01:00 | commit 2017-08-14T00:14:49+01:00 | chore: update module size
+c866578 | author 2017-08-12T00:51:26+01:00 | commit 2017-08-14T00:14:49+01:00 | fix(bench): update `dequal` import
+69e3c3d | author 2017-08-12T00:48:24+01:00 | commit 2017-08-14T00:14:49+01:00 | chore(action): add trigger paths & ignores
+30ab77d | author 2017-08-12T00:46:39+01:00 | commit 2017-08-14T00:14:49+01:00 | break: export named function
+d91883a | author 2017-08-12T00:43:10+01:00 | commit 2017-08-12T00:43:10+01:00 | chore: bump uvu version
+05fff9b | author 2017-07-22T18:43:00+01:00 | commit 2017-07-22T18:43:00+01:00 | chore(bench): bump `lodash` version (#10)
+ed49116 | author 2017-07-16T19:32:08+01:00 | commit 2017-07-16T19:32:08+01:00 | 1.0.1
+7798342 | author 2017-07-16T19:31:40+01:00 | commit 2017-07-16T19:31:40+01:00 | chore: update benchmarks
+d7d632a | author 2017-07-16T19:24:54+01:00 | commit 2017-07-16T19:24:54+01:00 | chore: update module size
+1032439 | author 2017-07-16T01:40:47+01:00 | commit 2017-07-16T19:15:05+01:00 | chore: bump uvu version
+05360d0 | author 2017-07-16T01:40:41+01:00 | commit 2017-07-16T19:15:05+01:00 | chore: ensure constructors must match
+7856167 | author 2017-07-16T01:36:34+01:00 | commit 2017-07-16T19:15:05+01:00 | fix: support object dictionary
+7982d7e | author 2017-07-16T01:33:47+01:00 | commit 2017-07-16T19:15:05+01:00 | chore: add `Classes` test suite
+c7e8968 | author 2017-07-16T01:32:57+01:00 | commit 2017-07-16T19:15:05+01:00 | chore: split tests into suites
+4e4078f | author 2017-07-16T01:32:09+01:00 | commit 2017-07-16T19:15:05+01:00 | fix: support custom classes
+c17b5d5 | author 2017-07-16T01:31:28+01:00 | commit 2017-07-16T19:15:05+01:00 | fix: don't use array length as precondition
+f0137d1 | author 2017-07-05T20:49:12+01:00 | commit 2017-07-05T20:49:12+01:00 | chore: include benchmark suite;
+c114159 | author 2017-07-05T20:39:20+01:00 | commit 2017-07-05T20:39:20+01:00 | chore: update module size & badge
+afd9ed9 | author 2017-07-05T20:37:34+01:00 | commit 2017-07-05T20:37:34+01:00 | chore: import Action script
+b82b1e6 | author 2017-07-05T06:07:38+01:00 | commit 2017-07-05T06:07:38+01:00 | chore: update test runner
+5fd48e3 | author 2017-02-23T02:27:56+01:00 | commit 2017-02-23T02:27:56+01:00 | chore: update dev deps
+7c7828d | author 2016-03-07T22:21:54+01:00 | commit 2016-03-07T22:21:54+01:00 | 1.0.0
+4715a5b | author 2016-03-07T22:21:26+01:00 | commit 2016-03-07T22:21:37+01:00 | chore: typos
+13f7e7c | author 2016-03-07T22:19:53+01:00 | commit 2016-03-07T22:19:53+01:00 | chore: fix count
+1013c3c | author 2016-03-07T22:18:00+01:00 | commit 2016-03-07T22:18:00+01:00 | chore: add typings
+6cd058e | author 2016-03-07T22:15:55+01:00 | commit 2016-03-07T22:15:55+01:00 | chore: include benchmarks
+c109b2a | author 2016-03-07T22:14:07+01:00 | commit 2016-03-07T22:14:07+01:00 | chore: add readme docs
+38e6540 | author 2016-03-07T21:56:08+01:00 | commit 2016-03-07T21:56:08+01:00 | chore: add code-golfed alternatives
+63519dc | author 2016-03-07T21:55:51+01:00 | commit 2016-03-07T21:55:51+01:00 | import module logic
+d617ea8 | author 2016-03-07T21:55:39+01:00 | commit 2016-03-07T21:55:39+01:00 | chore: import tests
+7a9cf5d | author 2016-03-07T21:43:39+01:00 | commit 2016-03-07T21:43:39+01:00 | initial commit

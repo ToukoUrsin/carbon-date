@@ -1,0 +1,300 @@
+471bfbc | author 2026-07-09T11:30:38+02:00 | commit 2026-07-09T11:35:56+02:00 | chore: eza v0.23.5 changelogs, version bump
+2ff7f1a | author 2026-07-09T11:27:28+02:00 | commit 2026-07-09T11:28:22+02:00 | chore(template): update issue template labels
+1b91514 | author 2026-07-09T10:14:17+02:00 | commit 2026-07-09T11:26:29+02:00 | feat: add --short-nix to abbreviate Nix store hashes
+0864331 | author 2026-07-09T10:16:49+02:00 | commit 2026-07-09T10:36:34+02:00 | fix: adapt Windows git2 path handling and refresh --help powertest
+a0c4117 | author 2026-07-09T09:56:29+02:00 | commit 2026-07-09T10:36:34+02:00 | build(deps): bump plist 1.8.0 -> 1.10.0
+6f26fa0 | author 2026-07-09T09:56:00+02:00 | commit 2026-07-09T10:36:34+02:00 | build(deps): bump git2 0.20 -> 0.21
+7ab2119 | author 2026-07-09T09:38:26+02:00 | commit 2026-07-09T10:36:34+02:00 | build(deps): bump crossbeam-epoch 0.9.18 -> 0.9.20
+ac5830d | author 2026-07-09T09:38:26+02:00 | commit 2026-07-09T10:36:34+02:00 | build: fix yamlfmt exclude pattern in treefmt.nix
+b0fdb0d | author 2026-07-09T09:38:26+02:00 | commit 2026-07-09T10:36:34+02:00 | fix(loc): satisfy newer clippy and stabilise powertest.yaml
+4a7bfa5 | author 2026-07-09T09:21:05+02:00 | commit 2026-07-09T10:36:34+02:00 | feat: add lines-of-code counting and summary
+247fb8e | author 2026-05-22T14:10:19-03:00 | commit 2026-05-31T19:55:05+02:00 | docs(install): Update Fedora install instructions
+eed27ed | author 2025-10-05T11:39:56-04:00 | commit 2026-04-07T17:54:55+02:00 | test: check sort by extension
+4f1ba6f | author 2025-03-14T11:18:46-04:00 | commit 2026-04-07T17:54:55+02:00 | fix: ignore extensions for directories when sorting
+f822450 | author 2026-03-30T21:11:38+08:00 | commit 2026-03-30T16:16:59+02:00 | test: Update powertests
+72e3231 | author 2026-03-18T10:27:19+08:00 | commit 2026-03-30T16:16:59+02:00 | feat: Implement `--hyperlink=auto`
+1e82e86 | author 2026-02-01T18:07:50+01:00 | commit 2026-03-30T14:59:31+02:00 | fix(itest): update integration tests
+0521448 | author 2026-02-01T18:07:50+01:00 | commit 2026-03-30T14:59:31+02:00 | fix(itest): enable powertest tests in the CI
+744d166 | author 2026-03-05T03:33:50+01:00 | commit 2026-03-08T03:20:56+01:00 | chore: update .git-blame-ignore-revs
+ec46fbf | author 2026-03-05T03:12:51+01:00 | commit 2026-03-08T03:20:56+01:00 | chore: update to Rust edition 2024
+0bd1f46 | author 2026-02-18T19:42:29+01:00 | commit 2026-03-08T03:20:56+01:00 | fix(ci): use secret GitHub token to avoid rate limiting
+dd6628b | author 2026-02-18T01:04:12+01:00 | commit 2026-03-08T03:20:56+01:00 | chore: replace #[allow(unused)] by `#[cfg(unix)]` when appropriate
+c0fe456 | author 2026-02-18T01:02:44+01:00 | commit 2026-03-08T03:20:56+01:00 | chore: remove some leftover, unused code
+898bae3 | author 2026-02-17T17:31:25+01:00 | commit 2026-03-08T03:20:56+01:00 | chore: clean global lint attributes and remove `clippy::pedantic`
+e038643 | author 2026-02-17T17:31:25+01:00 | commit 2026-03-08T03:20:56+01:00 | chore: fix a few Clippy warnings
+01f370b | author 2026-02-17T17:31:25+01:00 | commit 2026-03-08T03:20:56+01:00 | chore(deps): update crates, Rust version and flake.lock
+005170f | author 2026-02-17T17:28:38+01:00 | commit 2026-03-08T03:20:56+01:00 | build(deps): palette v0.7.6 -> v0.7.5 (again)
+08152f8 | author 2026-01-28T18:38:02+03:00 | commit 2026-02-09T22:46:25+01:00 | fix: color code parsing in theme.yml
+33a6626 | author 2025-09-13T18:59:09+03:30 | commit 2026-01-30T22:44:44+01:00 | fix(icons): fix yaml icon
+0b543ca | author 2025-05-06T21:02:28+03:00 | commit 2026-01-30T03:17:14+01:00 | feat(icons): add csv icon
+b2eb0d8 | author 2025-12-09T21:37:45+01:00 | commit 2026-01-29T16:06:10+01:00 | feat(options): use version string from file for --version flag
+fc0ba14 | author 2025-04-04T02:08:26+02:00 | commit 2026-01-29T16:06:10+01:00 | feat(cli): use Clap instead of manual cli args parsing
+d6579fc | author 2026-01-28T16:48:41+01:00 | commit 2026-01-29T12:32:32+01:00 | chore: Update CODEOWNERS to remove stale entries
+58b98cf | author 2025-12-29T20:39:17+01:00 | commit 2026-01-04T20:31:08+01:00 | test(trycmd): update time in long_time_style_relative_nix.stdout
+3d85aaa | author 2026-01-04T18:06:32+01:00 | commit 2026-01-04T20:31:08+01:00 | ci(unit-tests/netbsd): let curl/git installation update dependencies
+1fdd754 | author 2025-12-10T23:56:21+01:00 | commit 2026-01-04T15:03:54+01:00 | ci: Relax warnings for OpenBSD.
+d539dda | author 2025-12-07T11:19:02+01:00 | commit 2026-01-04T15:03:54+01:00 | ci: Bump FreeBSD version.
+1aa4573 | author 2025-11-24T01:09:44+01:00 | commit 2026-01-04T15:03:54+01:00 | chore: Upgrade OpenBSD to 7.8 in CI.
+31b9a56 | author 2025-12-05T16:40:58+00:00 | commit 2025-12-05T17:59:08+01:00 | build(deps): bump actions/checkout from 4 to 6
+6e6b87b | author 2025-12-03T06:51:53-05:00 | commit 2025-12-05T17:39:53+01:00 | chore: Apply reviewer (ariasuni) supplied patch
+939b79d | author 2025-11-27T04:56:37-05:00 | commit 2025-12-05T17:39:53+01:00 | ci(unit-tests/freebsd/netbsd): use rust 1.82 (required by cargo-hack)
+a949863 | author 2025-11-27T03:48:52-05:00 | commit 2025-12-05T17:39:53+01:00 | build(rustc): 1.82 -> 1.83
+12a0cb0 | author 2025-10-09T08:35:13+02:00 | commit 2025-10-28T07:31:07+01:00 | fix: update cargo/nix deps
+5b7bc61 | author 2025-10-03T22:09:00+02:00 | commit 2025-10-03T22:36:55+02:00 | chore: eza v0.23.4 changelogs, version bump
+0e47631 | author 2025-10-03T21:52:08+02:00 | commit 2025-10-03T22:07:49+02:00 | fix: update nixpkgs/cargo dependencies
+05d20d1 | author 2025-09-13T12:31:24+02:00 | commit 2025-09-14T15:17:21+02:00 | chore: eza v0.23.3 changelogs, version bump
+4b5d6a9 | author 2025-09-13T09:49:29+02:00 | commit 2025-09-13T12:29:50+02:00 | build(deps): update cargo deps
+335e4ec | author 2025-09-13T09:48:25+02:00 | commit 2025-09-13T12:29:50+02:00 | feat: update flake inputs
+79f044d | author 2025-05-28T20:11:52+03:00 | commit 2025-09-06T17:19:44+02:00 | docs(man): corrected "user_executable_file" option
+96a4c82 | author 2025-09-05T17:35:45+00:00 | commit 2025-09-06T15:08:49+02:00 | chore(snap): update snapcraft manifest for core24
+810135f | author 2025-09-05T15:58:56+02:00 | commit 2025-09-06T11:23:21+02:00 | chore: eza v0.23.2 changelogs, version bump
+efdc2d5 | author 2025-09-04T18:18:10+02:00 | commit 2025-09-05T15:51:56+02:00 | style: update nix style
+bd394ad | author 2025-09-04T18:13:19+02:00 | commit 2025-09-05T15:51:56+02:00 | build(deps): update flake
+65d4341 | author 2025-09-04T18:11:56+02:00 | commit 2025-09-05T15:51:56+02:00 | build(deps): update cargo
+27fe395 | author 2025-08-29T22:09:34+02:00 | commit 2025-08-31T15:53:55+02:00 | chore: eza v0.23.1 changelogs, version bump
+8dcb3a0 | author 2025-08-12T08:29:32-04:00 | commit 2025-08-29T22:05:57+02:00 | docs: "default behavior" means eza's default behavior, not an option's default value
+f7c6363 | author 2025-08-12T06:07:36-04:00 | commit 2025-08-29T22:05:57+02:00 | docs: Improve man page description of flags with default values
+6baa736 | author 2025-08-28T17:46:04+02:00 | commit 2025-08-29T22:03:32+02:00 | fix: `cargo deb` metadata to `LICENSE.txt`
+97f9f36 | author 2025-07-19T05:23:30+02:00 | commit 2025-07-19T05:52:13+02:00 | build(deps): flake bump 2025-07-19
+8115ac5 | author 2025-07-19T05:23:08+02:00 | commit 2025-07-19T05:52:13+02:00 | build(deps): cargo bump 2025-07-19
+640ee13 | author 2025-07-01T10:54:51-07:00 | commit 2025-07-19T05:49:13+02:00 | fix(file): restore unsafe blocks for libc major/minor device id
+537c952 | author 2025-06-14T22:40:02+02:00 | commit 2025-07-19T05:28:54+02:00 | feat(pwsh): added completion
+7a2b266 | author 2025-07-18T16:03:17+02:00 | commit 2025-07-18T16:25:27+02:00 | chore: eza v0.23.0 changelogs, version bump
+6e28d8b | author 2025-07-13T11:08:05-04:00 | commit 2025-07-18T15:59:10+02:00 | docs: Add `--smart-group` option to README
+3dea300 | author 2025-07-16T22:15:15-05:00 | commit 2025-07-18T15:57:18+02:00 | feat(icons): use CHANGES icon for CHANGELOG as well
+2b690d5 | author 2025-07-16T21:45:56-05:00 | commit 2025-07-18T15:57:18+02:00 | feat(icons): add icons for changelog and todo files
+c015350 | author 2025-01-18T15:38:41-05:00 | commit 2025-07-18T15:54:53+02:00 | fix: stdin behavior
+1fc3cf3 | author 2025-07-17T10:47:58+02:00 | commit 2025-07-18T15:19:21+02:00 | chore: Remove unused dependency
+7746830 | author 2025-07-16T16:17:52+02:00 | commit 2025-07-17T23:11:59+02:00 | fix(view)!: make --grid work when not in TTY
+a362025 | author 2025-07-12T09:39:06+02:00 | commit 2025-07-12T21:30:11+02:00 | chore: eza v0.22.1 changelogs, version bump
+a64a9da | author 2025-07-06T10:27:49+02:00 | commit 2025-07-06T10:47:55+02:00 | feat(icons): refresh icon set with new glyphs and additions
+fa2f321 | author 2025-07-03T18:11:08+00:00 | commit 2025-07-05T23:28:30+02:00 | build(deps): bump windows-sys from 0.59.0 to 0.60.2
+77d8b53 | author 2025-07-03T18:57:59+02:00 | commit 2025-07-03T20:09:54+02:00 | chore: eza v0.22.0 changelogs, version bump
+cf8669e | author 2025-07-03T06:14:30+02:00 | commit 2025-07-03T07:01:17+02:00 | ci(deps): automate dependency updates
+02e3ff3 | author 2025-07-03T05:56:46+02:00 | commit 2025-07-03T06:09:36+02:00 | build(deps): flake bump 2025-07-03
+984f032 | author 2025-07-03T05:55:31+02:00 | commit 2025-07-03T06:09:36+02:00 | build(deps): cargo bump 2025-07-03
+b92399c | author 2025-07-01T01:40:44+00:00 | commit 2025-07-01T05:02:45+02:00 | build(deps): bump phf from 0.11.3 to 0.12.1
+71c24c3 | author 2025-05-31T10:00:40+02:00 | commit 2025-07-01T04:53:15+02:00 | docs(typo): "cheks" should be "checks"
+7f08133 | author 2025-06-27T11:38:30+02:00 | commit 2025-06-30T19:34:33+02:00 | feat!: define -d/--treat-dirs-as-files behavior, tests
+2864323 | author 2025-06-19T17:12:22-04:00 | commit 2025-06-30T19:34:33+02:00 | fix: replace default_input_path check with "." check
+a1469eb | author 2025-06-26T08:29:09+02:00 | commit 2025-06-26T10:44:25+02:00 | chore: eza v0.21.6 changelogs, version bump
+876eead | author 2025-06-26T06:33:57+02:00 | commit 2025-06-26T08:26:05+02:00 | build(deps): flake bump 2025-06-26
+68b2105 | author 2025-06-26T06:31:31+02:00 | commit 2025-06-26T08:26:04+02:00 | build(deps): cargo bump 2025-06-26
+3cc1e33 | author 2025-06-20T04:22:46-07:00 | commit 2025-06-26T08:26:04+02:00 | feat: add prettier icon for `.prettierrc.{json,json5,toml,yaml,yml}`
+4a779e8 | author 2025-06-20T21:39:42-07:00 | commit 2025-06-26T08:26:04+02:00 | docs(man): add missing --absolute option to man page
+1d94be1 | author 2025-06-21T13:13:16-04:00 | commit 2025-06-26T08:26:04+02:00 | chore: Upgrade FreeBSD to 14.3-RELEASE in unit tests workflow
+c88849e | author 2025-06-24T00:39:05+00:00 | commit 2025-06-26T08:26:04+02:00 | build(deps): bump libc from 0.2.172 to 0.2.174
+3bca7d5 | author 2025-06-20T11:29:39+02:00 | commit 2025-06-20T11:29:39+02:00 | chore: eza v0.21.5 changelogs, version bump
+102de14 | author 2025-06-14T00:05:51+02:00 | commit 2025-06-14T01:37:31+02:00 | style(main): remove unnecessary semicolon
+a602161 | author 2025-05-09T02:56:50+02:00 | commit 2025-06-14T01:37:31+02:00 | fix: missing word in comment
+52cdb37 | author 2025-05-03T18:42:35+01:00 | commit 2025-06-14T01:37:31+02:00 | fix: clippy warnings
+e577b75 | author 2025-05-03T18:35:37+01:00 | commit 2025-06-14T01:37:31+02:00 | fix: unreadables format style
+57ec57f | author 2025-05-01T23:54:19+01:00 | commit 2025-06-14T01:37:31+02:00 | fix: impl desirable behaviour for unreadables
+8285837 | author 2025-03-15T12:50:46+01:00 | commit 2025-06-14T01:37:31+02:00 | fix: typo
+6221a63 | author 2025-03-15T12:44:24+01:00 | commit 2025-06-14T01:37:31+02:00 | fix: excessive open file descriptors
+67970d6 | author 2025-06-13T00:04:30+02:00 | commit 2025-06-13T06:15:51+01:00 | style: fix various clippy warnings for rust 1.86
+1517dca | author 2025-06-09T22:21:36+02:00 | commit 2025-06-13T06:15:51+01:00 | fix(ci): use OpenBSD 7.7 that has MSRV, instead of 7.6
+a72d4fd | author 2025-05-30T15:28:40+02:00 | commit 2025-05-30T15:03:09+01:00 | chore: eza v0.21.4 changelogs, version bump
+fe82442 | author 2025-05-29T16:03:30+02:00 | commit 2025-05-30T14:26:00+01:00 | style: update formatting
+718d0f7 | author 2025-05-29T15:49:26+02:00 | commit 2025-05-30T14:26:00+01:00 | refactor: clippy lints
+765807b | author 2025-05-29T15:45:30+02:00 | commit 2025-05-30T14:26:00+01:00 | build(rustc): 1.81 -> 1.82
+22bd228 | author 2025-05-29T15:32:33+02:00 | commit 2025-05-30T14:26:00+01:00 | build(deps): cargo bump 2025-05-29
+3ef925b | author 2025-05-29T15:28:54+02:00 | commit 2025-05-30T14:26:00+01:00 | build(deps): flake bump 2025-05-29
+a8d19ab | author 2025-01-05T22:09:21+08:00 | commit 2025-05-24T07:58:02+01:00 | chore: add dropbox icon
+6af53be | author 2025-01-05T22:49:25+08:00 | commit 2025-05-24T07:56:56+01:00 | chore: add swift icon for *.xcplayground
+4288d14 | author 2025-01-05T22:48:13+08:00 | commit 2025-05-24T07:56:07+01:00 | chore: add Visual Studio icon for *.suo
+e04bdba | author 2025-03-29T01:52:34+01:00 | commit 2025-05-16T00:42:18+02:00 | fix(git): ignore incorrect Unicode path instead of crashing on Windows
+7910ef7 | author 2025-05-11T01:25:45+02:00 | commit 2025-05-13T15:51:21+01:00 | fix(cli): list inside working dir with `--list-dirs` and no path passed
+dc60754 | author 2025-05-12T19:46:11+02:00 | commit 2025-05-13T15:28:51+01:00 | fix(hyperlink): escape spaces in file path to make them work correctly
+5bf6e3d | author 2025-05-01T21:19:11+02:00 | commit 2025-05-02T07:07:17+01:00 | chore: eza v0.21.3 changelogs, version bump
+3715dc3 | author 2025-05-01T17:56:30+02:00 | commit 2025-05-01T20:15:33+01:00 | style(rust): unbreak formatting
+92c9408 | author 2025-05-01T17:42:18+02:00 | commit 2025-05-01T20:15:33+01:00 | build(deps): flake bump 2025-05-01
+ce2c15e | author 2025-05-01T17:38:39+02:00 | commit 2025-05-01T20:15:33+01:00 | build(deps): cargo bump 2025-05-01
+a420c8d | author 2025-04-29T00:21:14+00:00 | commit 2025-05-01T16:29:51+01:00 | build(deps): bump DeterminateSystems/nix-installer-action from 16 to 17
+40e0315 | author 2025-04-30T11:16:49-04:00 | commit 2025-05-01T16:29:28+01:00 | feat(icons): add support for .ipynb file icons
+ac2ed4d | author 2025-04-25T08:53:58+02:00 | commit 2025-04-25T08:06:27+01:00 | chore: eza v0.21.2 changelogs, version bump
+0e40702 | author 2025-04-19T00:45:38+02:00 | commit 2025-04-23T04:03:08+01:00 | fix(pre-commit): make clippy work again
+e9201aa | author 2025-04-20T22:25:46-05:00 | commit 2025-04-21T05:29:59+01:00 | chore(output): add icon for '.stowrc' files
+7db3c7b | author 2025-04-10T18:46:44+02:00 | commit 2025-04-20T09:43:04+01:00 | feat(once_cell): remove dependency on once_cell
+0f0d99c | author 2025-04-20T08:08:19+02:00 | commit 2025-04-20T09:13:35+01:00 | docs(theme): specify perf improvements
+5b158f1 | author 2025-04-10T10:56:38+01:00 | commit 2025-04-20T09:13:35+01:00 | style: clean up glob matching code
+42ffb5f | author 2025-03-16T09:10:44+00:00 | commit 2025-04-20T09:13:35+01:00 | perf: use a hashmap when possible for file extension matching
+45ea61c | author 2025-04-19T06:18:12+00:00 | commit 2025-04-20T06:51:18+01:00 | build(deps): bump uutils_term_grid from 0.6.0 to 0.7.0
+57618a4 | author 2025-04-19T21:31:06+02:00 | commit 2025-04-20T06:40:44+01:00 | docs: update Fedora install instructions for Fedora 42
+62a4609 | author 2025-04-19T08:01:46+02:00 | commit 2025-04-19T07:16:56+01:00 | chore: eza v0.21.1 changelogs, version bump
+2201d4e | author 2025-04-19T06:46:47+02:00 | commit 2025-04-19T06:06:19+01:00 | build(deps): cargo bump 2025-04-19
+d22d1e5 | author 2025-04-19T06:46:01+02:00 | commit 2025-04-19T06:06:19+01:00 | build(deps): flake bump 2025-04-19
+ad7bbdd | author 2025-01-05T22:33:03+08:00 | commit 2025-04-19T06:05:52+01:00 | chore: add clojure icon for *.cljc and *.edn
+87c00d2 | author 2025-01-05T22:38:06+08:00 | commit 2025-04-19T06:04:31+01:00 | chore: add fsharp icon for *.f# and *.fsscript
+4528612 | author 2025-01-05T22:43:35+08:00 | commit 2025-04-19T06:01:50+01:00 | chore: add markdown icon for *.mdx
+041e5ee | author 2025-01-05T22:46:21+08:00 | commit 2025-04-19T06:00:58+01:00 | chore: add python icon for *.pxd and *.pyx
+9fb9d02 | author 2025-03-13T11:22:19+01:00 | commit 2025-04-19T06:00:08+01:00 | docs: Add crates.io link for README.md badge
+170650c | author 2025-04-15T13:51:28-04:00 | commit 2025-04-15T20:15:05+01:00 | docs: update README.md
+5fdeb19 | author 2025-01-05T22:00:14+08:00 | commit 2025-04-10T23:58:29+02:00 | chore: add ruby icon for config.ru, Gemfile, Gemfile.lock, procfile, rake, rakefile and change ruby icon
+670923a | author 2025-01-05T21:54:11+08:00 | commit 2025-04-10T19:26:24+02:00 | chore: add MS DOS icon for *.com
+ea5da98 | author 2025-04-02T22:24:44+02:00 | commit 2025-04-04T09:05:50+01:00 | fix(icons): hi extension icon wasnt working as it was in the wrong aray
+2b879d0 | author 2023-09-09T01:32:04+02:00 | commit 2025-04-02T14:24:20+01:00 | fix(git-repo): Don’t truncate branch name
+974cde1 | author 2025-03-31T10:04:53+02:00 | commit 2025-03-31T10:18:18+02:00 | chore: eza v0.21.0 changelogs, version bump
+c0e97f5 | author 2025-03-30T15:50:06+02:00 | commit 2025-03-31T09:56:22+02:00 | build(deps): bump cargo deps 2025-03-30
+a5189e7 | author 2025-03-30T15:49:14+02:00 | commit 2025-03-31T09:56:22+02:00 | build(deps): bump flake deps 2025-03-30
+5500c4e | author 2025-03-30T07:31:53+02:00 | commit 2025-03-30T10:30:21+02:00 | fix(windows): fix unused PermissionsPlus fields
+fa1ab13 | author 2025-03-20T10:40:45+01:00 | commit 2025-03-30T10:30:21+02:00 | fix(dependabot): formatting issue
+17443f0 | author 2025-03-20T10:39:53+01:00 | commit 2025-03-30T10:30:21+02:00 | fix(file): unwrap -> expect on libc deviceid calls
+e3c5fa7 | author 2025-03-20T10:38:40+01:00 | commit 2025-03-30T10:30:21+02:00 | fix(file): remove unnescesarry unsafe blocks for libc major/minor device id
+370c1c0 | author 2025-03-20T10:20:15+01:00 | commit 2025-03-30T10:30:21+02:00 | build(cargo)!: change MSRV 1.78.0 -> 1.81.0
+c9facd8 | author 2025-03-20T09:41:16+01:00 | commit 2025-03-30T10:30:21+02:00 | build(deps): cargo deps 2025-03-20
+a4eeadb | author 2025-03-20T09:38:56+01:00 | commit 2025-03-30T10:30:21+02:00 | fix(deps): flake bump 2025-03-20
+3ad8132 | author 2025-03-13T07:48:02+01:00 | commit 2025-03-13T08:41:46+01:00 | chore: eza v0.20.24 changelogs, version bump
+1756f03 | author 2025-01-05T21:49:45+08:00 | commit 2025-03-13T07:30:52+01:00 | chore: add fennel icon for ~/.fennelrc and ~/.config/fennel/fennelrc
+049ebb9 | author 2025-03-09T15:44:18+01:00 | commit 2025-03-13T06:17:05+01:00 | docs(man): more precise temp files color description
+4ee7f3c | author 2025-03-09T15:32:32+01:00 | commit 2025-03-13T06:17:05+01:00 | fix(theme): make temp files visible on white background
+63627c2 | author 2025-03-13T04:41:26+00:00 | commit 2025-03-13T06:07:31+01:00 | build(deps): bump chrono from 0.4.39 to 0.4.40
+58d93cd | author 2025-01-05T21:52:23+08:00 | commit 2025-03-13T06:05:43+01:00 | chore: add vim icon for .gvimrc, _vimrc and _gvimrc
+9326f48 | author 2025-01-05T22:30:06+08:00 | commit 2025-03-13T05:59:03+01:00 | chore: add gcloud icon for .gcloudignore
+835a776 | author 2025-03-04T19:07:03+01:00 | commit 2025-03-13T05:57:57+01:00 | feat(icons): add `.opam` folder icon
+357caee | author 2025-03-04T19:03:00+01:00 | commit 2025-03-13T05:57:57+01:00 | feat(icons): add `.ocamlinit` icon
+36f04d1 | author 2025-03-04T19:27:43+01:00 | commit 2025-03-13T05:52:36+01:00 | feat(icons): add `.exercism` folder icon
+017a362 | author 2025-03-10T22:34:03+00:00 | commit 2025-03-13T05:41:05+01:00 | build(deps): bump serde from 1.0.218 to 1.0.219
+bdc6431 | author 2025-03-10T22:34:11+00:00 | commit 2025-03-13T05:40:32+01:00 | build(deps): bump terminal_size from 0.4.1 to 0.4.2
+a1a1af6 | author 2025-03-10T22:34:24+00:00 | commit 2025-03-13T05:40:14+01:00 | build(deps): bump once_cell from 1.20.3 to 1.21.0
+6ff233a | author 2025-02-27T10:23:11+01:00 | commit 2025-02-27T10:36:43+01:00 | chore: eza v0.20.23 changelogs, version bump
+2a9892a | author 2025-02-27T10:06:35+01:00 | commit 2025-02-27T10:22:15+01:00 | ci: remove magic nix cache
+98d87a7 | author 2025-02-22T10:55:17-08:00 | commit 2025-02-27T10:15:33+01:00 | fix(docs): add Pixi installation instructions
+dce3b3b | author 2025-02-27T06:38:16+00:00 | commit 2025-02-27T07:51:01+01:00 | build(deps): bump trycmd from 0.15.8 to 0.15.9
+e5e4452 | author 2025-02-24T23:03:08+00:00 | commit 2025-02-27T07:37:50+01:00 | build(deps): bump log from 0.4.25 to 0.4.26
+556e89f | author 2025-02-24T23:03:02+00:00 | commit 2025-02-27T07:37:35+01:00 | build(deps): bump serde from 1.0.217 to 1.0.218
+4ff80aa | author 2025-02-24T23:02:53+00:00 | commit 2025-02-27T07:37:02+01:00 | build(deps): bump libc from 0.2.169 to 0.2.170
+8692b1b | author 2025-02-20T06:33:38+01:00 | commit 2025-02-20T06:49:00+01:00 | chore: eza v0.20.22 changelogs, version bump
+53ae30d | author 2025-01-05T22:11:27+08:00 | commit 2025-02-20T06:32:33+01:00 | feat: add elixir icon for *.eex, *.leex and mix.lock
+f369798 | author 2025-01-05T22:31:15+08:00 | commit 2025-02-20T06:32:30+01:00 | feat: add renovate icon for renovate.json
+f29040b | author 2025-01-05T22:53:33+08:00 | commit 2025-02-20T06:32:27+01:00 | feat: add eslint icon for .eslintignore
+a65d48b | author 2025-01-05T22:44:45+08:00 | commit 2025-02-20T06:32:23+01:00 | feat: add photoshop icon for *.psb
+6404431 | author 2025-01-05T22:51:35+08:00 | commit 2025-02-20T06:32:20+01:00 | feat: add icon for *.hrl
+df23f92 | author 2025-01-05T22:52:33+08:00 | commit 2025-02-20T06:32:15+01:00 | feat: add prettier icon for *.prettierignore
+6eb6451 | author 2025-02-13T13:51:08+00:00 | commit 2025-02-14T11:20:43+01:00 | build(deps): bump once_cell from 1.20.2 to 1.20.3
+f41887b | author 2025-02-13T14:33:54+01:00 | commit 2025-02-13T14:49:53+01:00 | chore: eza v0.20.21 changelogs, version bump
+519cb37 | author 2025-02-13T14:33:09+01:00 | commit 2025-02-13T14:33:09+01:00 | fix: start publishing libgit arm builds
+a481225 | author 2025-02-10T21:43:31+01:00 | commit 2025-02-10T22:04:51+01:00 | build(release): add libgit alternative for arm builds
+745444b | author 2025-02-07T07:02:27+01:00 | commit 2025-02-07T07:32:40+01:00 | chore: eza v0.20.20 changelogs, version bump
+8393842 | author 2025-02-06T12:37:34+01:00 | commit 2025-02-07T07:01:46+01:00 | fix(icons): make `flake.lock` icon the nix logo
+f526208 | author 2025-01-30T08:58:02+01:00 | commit 2025-01-30T09:08:42+01:00 | chore: eza v0.20.19 changelogs, version bump
+64cd46f | author 2025-01-29T13:07:56+01:00 | commit 2025-01-30T08:54:17+01:00 | build(deps): bump cargo
+f82992b | author 2025-01-29T13:07:00+01:00 | commit 2025-01-30T08:54:17+01:00 | build(deps): bump flake
+667fa91 | author 2025-01-09T15:30:05+01:00 | commit 2025-01-29T13:18:07+01:00 | fix(icons): wrong file name for Brewfile
+3da2d2c | author 2025-01-24T08:40:52+00:00 | commit 2025-01-29T13:13:07+01:00 | build(deps): bump NexusPHP/no-merge-commits from 2.1.0 to 2.2.1
+4bb2c0f | author 2025-01-27T08:45:46-05:00 | commit 2025-01-28T09:26:01+01:00 | fix: regression in theme config location, simplify path
+a7c8e95 | author 2025-01-24T01:07:05+01:00 | commit 2025-01-24T09:39:56+01:00 | docs(rust-toolchain): add note regarding ci msrv update
+8e4cab0 | author 2025-01-24T00:56:37+01:00 | commit 2025-01-24T09:39:56+01:00 | ci(unit-tests): fix and unify msrv and add matrix to free/netbsd
+21d6024 | author 2025-01-23T16:19:33+01:00 | commit 2025-01-23T16:30:30+01:00 | fix(windows): rustc false positives in tests
+7a7393d | author 2025-01-23T15:57:30+01:00 | commit 2025-01-23T16:30:30+01:00 | fix(windows): rustc false dead code positives
+bf2bc59 | author 2025-01-23T14:15:33+01:00 | commit 2025-01-23T16:30:30+01:00 | fix: update MSRV to 1.78 to solve rust malfunction
+1780411 | author 2025-01-23T14:31:20+01:00 | commit 2025-01-23T15:09:03+01:00 | feat: add `.norg` icon
+c3e2963 | author 2025-01-23T06:23:58+00:00 | commit 2025-01-23T14:02:36+01:00 | build(deps): bump dirs from 5.0.1 to 6.0.0
+1f882d8 | author 2025-01-23T06:57:40+01:00 | commit 2025-01-23T07:22:45+01:00 | chore: eza v0.20.18 changelogs, version bump
+7ca5d32 | author 2025-01-23T06:44:44+01:00 | commit 2025-01-23T06:56:20+01:00 | build(deps): flake bump 2025-01-23
+dfe81cf | author 2025-01-23T06:36:39+01:00 | commit 2025-01-23T06:56:20+01:00 | build(deps): cargo bump 2025-01-23
+72c2c74 | author 2025-01-12T13:09:36-05:00 | commit 2025-01-21T10:17:36-05:00 | fix: support additional yaml file extension, clippy
+5ac404e | author 2025-01-20T11:13:05+01:00 | commit 2025-01-20T16:33:52+01:00 | ci(unit-tests/freebsd): use rust 1.74 instead of latest via rustup
+2353c15 | author 2025-01-16T08:10:34+01:00 | commit 2025-01-16T08:10:34+01:00 | chore: eza v0.20.17 changelogs, version bump
+e34b430 | author 2025-01-16T07:46:23+01:00 | commit 2025-01-16T08:08:40+01:00 | build(deps): flake bump 2025-01-16
+c5d5876 | author 2025-01-16T07:45:01+01:00 | commit 2025-01-16T08:08:39+01:00 | build(deps): cargo bump 2025-01-16
+9c7d756 | author 2025-01-05T22:04:19+08:00 | commit 2025-01-16T08:08:23+01:00 | feat: add editorconfig icon for .editorconfig
+3f72de8 | author 2025-01-09T05:12:36+01:00 | commit 2025-01-09T05:24:20+01:00 | chore: eza v0.20.16 changelogs, version bump
+2fbd528 | author 2025-01-05T22:54:31+08:00 | commit 2025-01-09T05:11:28+01:00 | feat: add brew icon for brewfile and brewfile.lock.json
+7241ea4 | author 2025-01-08T06:57:47+00:00 | commit 2025-01-08T08:45:44+01:00 | build(deps): bump git2 from 0.19.0 to 0.20.0
+d468c05 | author 2025-01-08T07:34:33+01:00 | commit 2025-01-08T07:56:35+01:00 | build(deps): update cargo inputs 2025-01-08
+aa54ff3 | author 2025-01-08T07:32:48+01:00 | commit 2025-01-08T07:56:35+01:00 | build(deps): update flake inputs 2025-01-08
+bea5b28 | author 2025-01-02T06:15:50+01:00 | commit 2025-01-02T06:34:05+01:00 | chore: eza v0.20.15 changelogs, version bump
+8d17115 | author 2023-12-12T15:13:23-06:00 | commit 2024-12-28T21:06:24+01:00 | feat(icons): add new icons, extensive list
+f16929c | author 2024-03-10T12:19:37-06:00 | commit 2024-12-28T20:07:49+01:00 | feat(icons): add icons from nerd fonts 3.3.0 release & more
+581d0e3 | author 2024-12-28T19:41:24+01:00 | commit 2024-12-28T19:52:54+01:00 | build(deps): we switch to our own fork of natord
+4bf005e | author 2024-12-25T06:20:51+01:00 | commit 2024-12-28T19:50:43+01:00 | ci: bump FreeBSD / NetBSD versions.
+f8408ae | author 2024-12-26T10:01:18+01:00 | commit 2024-12-26T10:10:47+01:00 | chore: eza v0.20.14 changelogs, version bump
+5b8209b | author 2024-12-26T09:36:49+01:00 | commit 2024-12-26T09:59:47+01:00 | fix: remove audit workflow
+b184d3b | author 2024-12-26T09:35:01+01:00 | commit 2024-12-26T09:59:47+01:00 | feat: audit checks in main CI
+6a86aaa | author 2024-12-26T09:33:20+01:00 | commit 2024-12-26T09:59:47+01:00 | fix: remove separate bsd tests
+99f7c57 | author 2024-12-26T09:33:04+01:00 | commit 2024-12-26T09:59:47+01:00 | refactor: move BSD unit tests to main flow
+a1c43ca | author 2024-12-26T09:32:10+01:00 | commit 2024-12-26T09:59:47+01:00 | style: ci checks formatted
+d925fec | author 2024-12-26T09:28:38+01:00 | commit 2024-12-26T09:59:47+01:00 | ci: only do no-merge-commits on PR
+8e97525 | author 2024-12-26T09:12:09+01:00 | commit 2024-12-26T09:21:01+01:00 | style: format workflows
+86ef658 | author 2024-12-26T09:11:19+01:00 | commit 2024-12-26T09:21:01+01:00 | ci: flakes on latest ubuntu
+3a34ee9 | author 2024-12-26T09:09:10+01:00 | commit 2024-12-26T09:21:01+01:00 | ci: faster flake checks... maybe?
+87f37ba | author 2024-12-26T09:05:49+01:00 | commit 2024-12-26T09:21:01+01:00 | ci: only run big checks on PRs to main
+493e1d3 | author 2024-12-26T09:01:30+01:00 | commit 2024-12-26T09:21:01+01:00 | fix: ...those pesky workflow targets
+239c141 | author 2024-12-26T09:00:10+01:00 | commit 2024-12-26T09:21:01+01:00 | ci: let's just always run em'
+3c07044 | author 2024-12-26T08:59:03+01:00 | commit 2024-12-26T09:21:01+01:00 | ci: simplify
+4320ec9 | author 2024-12-26T08:51:25+01:00 | commit 2024-12-26T09:21:01+01:00 | refactor(nix): move eza, trycmd packages
+70681a7 | author 2024-12-25T19:29:19+01:00 | commit 2024-12-25T19:51:21+01:00 | build(deps): cargo 2024-12-25
+500cd4f | author 2024-12-18T18:35:19+01:00 | commit 2024-12-18T18:50:22+01:00 | ci: update to PRESENT DAY, PRESENT TIME
+5027e9e | author 2024-12-18T18:00:34+01:00 | commit 2024-12-18T18:50:22+01:00 | chore: eza v0.20.13 changelogs, version bump
+4cd3af8 | author 2024-12-06T17:33:48+00:00 | commit 2024-12-16T18:18:23+01:00 | fix: remove stray description (originally from `--decay-mode`)
+33f44c5 | author 2024-12-16T17:28:12+01:00 | commit 2024-12-16T17:50:02+01:00 | fix: pre-commit-hooks.nix trying to be too clever
+5330392 | author 2024-12-16T17:23:55+01:00 | commit 2024-12-16T17:50:02+01:00 | build(deps): update flake deps Mon Dec 16
+3a347c4 | author 2024-12-16T17:22:31+01:00 | commit 2024-12-16T17:50:02+01:00 | build(deps): update crate deps Mon Dec 16
+59462f6 | author 2024-12-11T17:22:08+01:00 | commit 2024-12-11T17:41:25+01:00 | chore: eza v0.20.12 changelogs, version bump
+20392a5 | author 2024-12-06T19:21:57+01:00 | commit 2024-12-06T20:23:20+01:00 | feat(icons): add Gleam lang icon
+0edfa4e | author 2024-12-06T12:33:44+01:00 | commit 2024-12-06T16:10:02+01:00 | fix(windows): use terminal_size_of with borrowed raw handle
+7caab5f | author 2024-12-06T12:02:58+01:00 | commit 2024-12-06T16:10:02+01:00 | fix: use safe terminal_size_of
+d805c1f | author 2024-12-05T19:20:49+00:00 | commit 2024-12-06T16:10:02+01:00 | build(deps): bump terminal_size from 0.3.0 to 0.4.1
+412e537 | author 2024-12-05T20:09:11+01:00 | commit 2024-12-05T20:19:33+01:00 | ci(bsd): openbsd 7.4 -> 7.6
+4d022c6 | author 2024-12-05T20:02:33+01:00 | commit 2024-12-05T20:19:33+01:00 | test: regen for 1.74
+74ec00c | author 2024-12-05T19:35:13+01:00 | commit 2024-12-05T20:19:33+01:00 | fix(deny): add unicode-3.0 license
+c6c77fa | author 2024-12-05T19:31:55+01:00 | commit 2024-12-05T20:19:33+01:00 | feat(deps): move MSRV to 1.74 and deep bump cargo deps
+9399eb9 | author 2024-12-05T10:50:03+01:00 | commit 2024-12-05T11:07:05+01:00 | chore: eza v0.20.11 changelogs, version bump
+5d39362 | author 2024-12-02T23:50:17+00:00 | commit 2024-12-05T10:48:50+01:00 | fix(deps): bump libc from 0.2.165 to 0.2.167
+0862493 | author 2024-11-28T07:55:19+01:00 | commit 2024-11-28T08:05:49+01:00 | chore: eza v0.20.10 changelogs, version bump
+4925d53 | author 2024-11-28T07:49:59+01:00 | commit 2024-11-28T07:49:59+01:00 | fix(README): people dislike the phrasing "maintained" on hackernews
+66ad5ae | author 2024-11-25T22:55:22+00:00 | commit 2024-11-28T07:37:47+01:00 | build(deps): bump libc from 0.2.164 to 0.2.165
+83ca7b3 | author 2024-11-21T07:52:15+01:00 | commit 2024-11-21T08:06:36+01:00 | chore: eza v0.20.9 changelogs, version bump
+2190b1b | author 2024-11-15T11:29:28+01:00 | commit 2024-11-21T07:48:22+01:00 | fix(just): Remove newline after doc comment of `regen` recipe
+ab637a9 | author 2024-11-15T11:28:23+01:00 | commit 2024-11-21T07:48:22+01:00 | refactor(just): Group related recipes
+04b247c | author 2024-11-15T11:21:58+01:00 | commit 2024-11-21T07:48:22+01:00 | refactor(just): List all recipes by default
+d7661a1 | author 2024-11-18T23:02:03+00:00 | commit 2024-11-20T07:55:03+01:00 | build(deps): bump DeterminateSystems/nix-installer-action from 15 to 16
+0ad6e13 | author 2024-11-18T22:12:36+00:00 | commit 2024-11-20T07:54:45+01:00 | build(deps): bump libc from 0.2.162 to 0.2.164
+2945fd0 | author 2024-11-14T06:29:55+01:00 | commit 2024-11-14T07:04:36+01:00 | chore: eza v0.20.8 changelogs, version bump
+4250d34 | author 2024-11-11T13:27:18+01:00 | commit 2024-11-14T06:27:48+01:00 | fix: Cross-compiling by updating to libz-sys to 1.1.20
+b558c1b | author 2024-11-11T22:59:35+00:00 | commit 2024-11-14T06:26:25+01:00 | build(deps): bump serde from 1.0.214 to 1.0.215
+5d2e0e2 | author 2024-11-11T22:59:43+00:00 | commit 2024-11-14T06:26:17+01:00 | build(deps): bump libc from 0.2.161 to 0.2.162
+60ed2f6 | author 2024-11-11T22:59:49+00:00 | commit 2024-11-14T06:26:02+01:00 | build(deps): bump palette from 0.7.5 to 0.7.6
+29afcb5 | author 2024-11-07T10:02:51+01:00 | commit 2024-11-07T10:16:54+01:00 | chore: eza v0.20.7 changelogs, version bump
+eaceb66 | author 2024-10-28T14:21:48+01:00 | commit 2024-11-07T10:01:58+01:00 | fix(deps): palette v0.7.6 -> v0.7.5
+ddef58a | author 2024-11-04T22:19:29+00:00 | commit 2024-11-07T09:42:31+01:00 | build(deps): bump trycmd from 0.15.7 to 0.15.8
+cb33d33 | author 2024-11-04T22:19:35+00:00 | commit 2024-11-07T09:35:32+01:00 | build(deps): bump serde_norway from 0.9.38 to 0.9.39
+0682b2a | author 2024-11-04T22:47:49+00:00 | commit 2024-11-07T09:35:14+01:00 | build(deps): bump DeterminateSystems/nix-installer-action from 14 to 15
+2a4fde2 | author 2024-10-28T14:38:42+01:00 | commit 2024-11-04T12:10:21+01:00 | chore: update package.exclude list in Cargo.toml
+1065c6d | author 2024-10-31T14:32:47+01:00 | commit 2024-10-31T14:45:25+01:00 | chore: eza v0.20.6 changelogs, version bump
+f9e1ed1 | author 2024-10-28T18:52:35+01:00 | commit 2024-10-31T14:31:17+01:00 | fix: changelog spelling
+b20f985 | author 2024-10-28T22:25:55+00:00 | commit 2024-10-31T14:27:45+01:00 | build(deps): bump serde from 1.0.210 to 1.0.214
+2aa5191 | author 2024-10-29T13:06:55+09:00 | commit 2024-10-29T14:31:34+01:00 | docs: Fix typo `--get-repos-no-status` to `--git-repos-no-status`
+ab57f46 | author 2024-10-25T06:17:42+02:00 | commit 2024-10-25T06:36:42+02:00 | chore: eza v0.20.5 changelogs, version bump
+3d33756 | author 2024-10-18T18:10:44+02:00 | commit 2024-10-25T06:13:47+02:00 | build(deps): chrono v0.4.34 -> v0.4.38
+674090d | author 2024-10-18T16:52:12+02:00 | commit 2024-10-25T06:13:47+02:00 | fix: remove depricated `chrono` `from_timestamp_opt`
+4d43683 | author 2024-10-21T22:26:04+00:00 | commit 2024-10-25T06:13:21+02:00 | build(deps): bump libc from 0.2.159 to 0.2.161
+e53a043 | author 2024-10-15T17:57:02+02:00 | commit 2024-10-18T16:39:09+02:00 | chore: Update generated test files
+6883088 | author 2024-10-15T17:28:22+02:00 | commit 2024-10-18T16:39:09+02:00 | fix(tree-view): Ensure nested tree parts align under item name
+f607325 | author 2024-10-18T04:49:40+02:00 | commit 2024-10-18T05:10:54+02:00 | chore: eza v0.20.4 changelogs, version bump
+f80b882 | author 2024-10-18T04:31:05+02:00 | commit 2024-10-18T04:31:05+02:00 | fix: filetype, coloring for executables and folder
+7dbf234 | author 2024-10-17T06:32:38+02:00 | commit 2024-10-17T06:43:25+02:00 | chore: eza v0.20.3 changelogs, version bump
+f9f82ee | author 2024-10-17T06:31:21+02:00 | commit 2024-10-17T06:31:21+02:00 | fix: git cliff docs issue
+d1df86e | author 2024-02-09T18:20:00+01:00 | commit 2024-10-11T16:48:03+02:00 | perf: reuse filetype from DirEntry
+c1d7dd6 | author 2024-10-09T09:24:26+02:00 | commit 2024-10-09T09:34:51+02:00 | chore: eza v0.20.2 changelogs, version bump
+1725903 | author 2024-10-06T15:24:13+01:00 | commit 2024-10-09T09:23:30+02:00 | fix: do not print parent filename with --absolute=on
+feda329 | author 2024-10-05T21:44:52-06:00 | commit 2024-10-09T09:03:07+02:00 | chore: add fox installation option
+c4cfdc7 | author 2024-10-07T23:02:17+00:00 | commit 2024-10-09T09:01:58+02:00 | build(deps): bump once_cell from 1.20.1 to 1.20.2
+425aea7 | author 2024-10-05T16:06:13+02:00 | commit 2024-10-05T16:57:41+02:00 | fix: bring help text in line with available flags
+9859548 | author 2024-09-04T02:19:10+10:00 | commit 2024-10-04T09:17:07+02:00 | fix(theme): colors in old ms command prompt
+74fed8c | author 2024-10-03T08:01:24+02:00 | commit 2024-10-03T08:12:56+02:00 | chore: eza v0.20.1 changelogs, version bump
+c86edc5 | author 2024-10-01T22:34:37+02:00 | commit 2024-10-03T07:43:40+02:00 | fix: rustfmt errors
+0529538 | author 2024-10-01T22:31:04+02:00 | commit 2024-10-03T07:43:40+02:00 | fix: move options into flags
+e978b3e | author 2024-10-01T22:12:32+02:00 | commit 2024-10-03T07:43:40+02:00 | feat: show directories last
+13554fa | author 2024-10-01T11:07:58-07:00 | commit 2024-10-03T07:08:20+02:00 | docs(man): document that exit 13 == permission denied
+c067990 | author 2024-09-30T22:46:47+00:00 | commit 2024-10-01T04:54:02+02:00 | build(deps): bump once_cell from 1.19.0 to 1.20.1
+2d1c966 | author 2024-09-29T05:08:21+02:00 | commit 2024-09-29T05:22:49+02:00 | build(flake): fix manual version
+41ac88b | author 2024-09-28T17:09:31-04:00 | commit 2024-09-29T05:22:49+02:00 | docs(man): update file type colors
+b586dce | author 2024-09-28T17:05:29-04:00 | commit 2024-09-29T05:22:49+02:00 | docs(man): fix cross-references
+1ab432d | author 2024-09-28T17:43:28-04:00 | commit 2024-09-29T05:22:28+02:00 | feat: add autocomplete for --follow-symlinks
+92fea94 | author 2024-09-28T10:43:49+02:00 | commit 2024-09-29T05:22:28+02:00 | test: regenerate tests broken by line number changes
+f97a1d6 | author 2024-09-22T20:00:02-04:00 | commit 2024-09-29T05:22:28+02:00 | test: Add cases for -T and --follow-symlinks
+da5d198 | author 2024-09-22T19:33:58-04:00 | commit 2024-09-29T05:22:28+02:00 | feat: Add --follow-symlinks option
+5de69ae | author 2024-08-31T21:47:02-04:00 | commit 2024-09-29T05:22:28+02:00 | feat: recursively walk symlinks pointing at dirs
+957362d | author 2024-09-28T12:16:36-08:00 | commit 2024-09-29T04:52:04+02:00 | feat(icons): update just, add more formats

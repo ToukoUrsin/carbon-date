@@ -1,0 +1,300 @@
+3403c4e | author 2026-12-14T13:41:19+01:00 | commit 2026-12-14T13:41:19+01:00 | Add llms.txt
+41cbe4d | author 2026-12-11T09:21:07+01:00 | commit 2026-12-11T09:21:07+01:00 | Replace orjson with msgspec in examples
+fe17a87 | author 2026-12-11T07:51:06+01:00 | commit 2026-12-11T07:51:06+01:00 | Clarify some more
+8f13009 | author 2026-12-01T07:38:52+01:00 | commit 2026-12-01T07:38:52+01:00 | RIP Tidelift
+dcbc7b4 | author 2026-11-27T10:20:24+01:00 | commit 2026-11-27T10:20:24+01:00 | Slim is plenty
+7304746 | author 2026-11-27T10:07:01+01:00 | commit 2026-11-27T09:07:01+00:00 | Lock down contributions (#863)
+90a1a66 | author 2026-11-26T15:16:07+01:00 | commit 2026-11-26T15:16:07+01:00 | Update sponsors
+f49c2cf | author 2026-11-25T16:42:54+01:00 | commit 2026-11-25T16:42:54+01:00 | Use a fully locked Python environment (#862)
+a314db4 | author 2026-11-25T11:35:36+01:00 | commit 2026-11-25T11:35:36+01:00 | Kill dead code
+1d2f3a2 | author 2026-11-25T11:32:30+01:00 | commit 2026-11-25T11:32:30+01:00 | Clean up design
+2a20212 | author 2026-11-25T11:15:38+01:00 | commit 2026-11-25T11:15:38+01:00 | Update & lock GHA
+87dae0c | author 2026-11-25T11:00:52+01:00 | commit 2026-11-25T11:00:59+01:00 | dev: talk in whole sentences
+08a42b4 | author 2026-11-22T20:20:22+08:00 | commit 2026-11-22T13:20:22+01:00 | docs: fix typo in docs and comments (#859)
+81779f0 | author 2026-11-02T20:56:03+01:00 | commit 2026-11-02T20:56:03+01:00 | [pre-commit.ci] pre-commit autoupdate (#854)
+8f9e36a | author 2026-11-01T13:39:33+01:00 | commit 2026-11-01T13:39:33+01:00 | build(deps): bump the github-actions group with 10 updates (#853)
+19c4f21 | author 2026-10-17T15:27:22+02:00 | commit 2026-10-17T15:27:22+02:00 | Make imports lazy on Python 3.15 (#849)
+57a7422 | author 2026-10-17T15:19:42+02:00 | commit 2026-10-17T15:19:42+02:00 | Benchmark import, switch to 3.15 in dev (#848)
+5686b0a | author 2026-10-05T20:00:27+02:00 | commit 2026-10-05T20:00:27+02:00 | [pre-commit.ci] pre-commit autoupdate (#846)
+91f44ae | author 2026-10-01T15:22:36+02:00 | commit 2026-10-01T15:22:36+02:00 | build(deps): bump the github-actions group with 4 updates (#845)
+73393f3 | author 2026-09-05T14:54:36+02:00 | commit 2026-09-05T14:54:36+02:00 | Better bankruptcy
+d8e321a | author 2026-09-05T14:31:53+02:00 | commit 2026-09-05T14:31:53+02:00 | Use built-in product
+2a18290 | author 2026-09-04T05:42:39+02:00 | commit 2026-09-04T05:42:39+02:00 | update
+e26945d | author 2026-09-04T06:29:06+03:00 | commit 2026-09-04T05:29:06+02:00 | fix: PytestRemovedIn10Warning: Passing a non-Collection iterable to parametrize is deprecated. (#841)
+e54d0a4 | author 2026-09-01T17:36:10+02:00 | commit 2026-09-01T17:36:10+02:00 | build(deps): bump the github-actions group with 7 updates (#840)
+ab24a26 | author 2026-08-06T15:02:15+02:00 | commit 2026-08-06T15:02:29+02:00 | update sponsors
+0da7e10 | author 2026-08-04T10:08:22+02:00 | commit 2026-08-04T10:08:22+02:00 | Dedup RTD Python version
+a317173 | author 2026-08-04T10:06:25+02:00 | commit 2026-08-04T10:06:25+02:00 | Amend AI policy
+d0adcb4 | author 2026-08-04T09:37:24+02:00 | commit 2026-08-04T09:37:28+02:00 | Only run codspeed on PRs
+cef727e | author 2026-08-04T09:33:40+02:00 | commit 2026-08-04T09:33:40+02:00 | [pre-commit.ci] pre-commit autoupdate (#836)
+99c62f3 | author 2026-08-04T06:56:31+02:00 | commit 2026-08-04T06:56:31+02:00 | docs
+7b04229 | author 2026-08-03T10:52:01+02:00 | commit 2026-08-03T10:52:01+02:00 | Move typing tests out of tests
+bf3cfd0 | author 2026-07-30T19:24:24+03:00 | commit 2026-07-30T18:24:24+02:00 | Avoid kwargs unpacking in _process_event hot path (#821)
+e3ae36a | author 2026-07-30T18:05:59+02:00 | commit 2026-07-30T18:05:59+02:00 | Add codspeed benchmarks (#834)
+625ad82 | author 2026-07-30T11:08:03+02:00 | commit 2026-07-30T11:08:03+02:00 | update sponsors
+56d6a9d | author 2026-07-30T07:35:12+02:00 | commit 2026-07-30T07:35:12+02:00 | update (#833)
+6651ae6 | author 2026-07-27T14:18:10+02:00 | commit 2026-07-27T14:18:10+02:00 | Enforce 100% type coverage in CI with Pyrefly (#831)
+68ad7de | author 2026-07-25T13:54:42+02:00 | commit 2026-07-25T13:54:42+02:00 | 100% type coverage (#828)
+6c0bad7 | author 2026-07-25T13:45:57+02:00 | commit 2026-07-25T13:45:57+02:00 | update actions (#830)
+4b10c94 | author 2026-07-18T10:49:20+02:00 | commit 2026-07-18T10:49:20+02:00 | Explicit attribute type annotations (#825)
+628bffc | author 2026-07-11T13:39:31+02:00 | commit 2026-07-11T13:39:31+02:00 | doc: use global logger name in getting started
+fbbea9d | author 2026-07-06T19:39:11+02:00 | commit 2026-07-06T19:39:11+02:00 | [pre-commit.ci] pre-commit autoupdate (#824)
+e2316ea | author 2026-07-02T15:27:20+02:00 | commit 2026-07-02T15:27:23+02:00 | Fix AI policy link
+1e98ae2 | author 2026-07-01T14:41:11+02:00 | commit 2026-07-01T14:41:11+02:00 | build(deps): bump the github-actions group with 3 updates (#822)
+a0dc652 | author 2026-06-23T11:01:30+02:00 | commit 2026-06-23T11:01:30+02:00 | docs
+025edaf | author 2026-06-06T09:52:40+02:00 | commit 2026-06-06T09:52:45+02:00 | docs: remove Zenodo
+f64e2ec | author 2026-06-06T09:24:14+02:00 | commit 2026-06-06T09:24:14+02:00 | Start new development cycle
+8174a86 | author 2026-06-06T09:18:48+02:00 | commit 2026-06-06T09:18:48+02:00 | Prepare 26.1.0
+f168bda | author 2026-06-06T09:13:55+02:00 | commit 2026-06-06T09:13:55+02:00 | docs: fix msgspec URL
+34abbd9 | author 2026-06-06T09:04:57+02:00 | commit 2026-06-06T09:04:57+02:00 | update dev
+212a694 | author 2026-06-01T19:52:46+02:00 | commit 2026-06-01T19:52:46+02:00 | [pre-commit.ci] pre-commit autoupdate (#820)
+0eef50d | author 2026-06-01T10:19:48+02:00 | commit 2026-06-01T10:19:48+02:00 | stdlib: Add snake_case shims for isEnabledFor & getEffectiveLevel (#818)
+f194271 | author 2026-05-31T15:31:06+02:00 | commit 2026-05-31T15:31:06+02:00 | docs/stdlib: be direct w/ advising against AsyncBoundLogger
+72943b3 | author 2026-05-31T06:55:19-05:00 | commit 2026-05-31T11:55:19+00:00 | Add a recipe for customizing exc dict formatting (#817)
+fcdca9f | author 2026-05-27T08:19:54+02:00 | commit 2026-05-27T08:19:54+02:00 | update dev
+fe9858d | author 2026-05-27T08:17:03+02:00 | commit 2026-05-27T08:17:03+02:00 | docs: remove italics
+ba1a178 | author 2026-05-19T15:33:14-07:00 | commit 2026-05-19T15:33:14-07:00 | Add CallsiteParameter.QUAL_MODULE (#812)
+3922dda | author 2026-05-11T09:12:52+02:00 | commit 2026-05-11T09:12:52+02:00 | update dev (#814)
+e527b55 | author 2026-05-10T20:52:04+02:00 | commit 2026-05-10T20:52:22+02:00 | tests: use modern fixture in both fixed tests
+30dd7d7 | author 2026-05-10T20:49:47+02:00 | commit 2026-05-10T20:49:47+02:00 | tests: fix file leak
+5575a70 | author 2026-05-10T20:31:40+02:00 | commit 2026-05-10T20:31:40+02:00 | Add 3.15 to CI (#813)
+ba04ac2 | author 2026-05-11T00:13:47+08:00 | commit 2026-05-10T18:13:47+02:00 | Fix thread name CallsiteParameterAdder in async methods (issue #710) (#805)
+c6e7cad | author 2026-05-10T16:29:09+02:00 | commit 2026-05-10T16:29:09+02:00 | Correctly unpickle WriteLogger (#811)
+de5dcd4 | author 2026-05-10T15:42:11+02:00 | commit 2026-05-10T15:42:11+02:00 | Let ty analyze everything, but report only tests/typing
+3763c62 | author 2026-05-10T06:32:40-07:00 | commit 2026-05-10T15:32:40+02:00 | Add name attribute to BytesLogger (#786)
+2796b22 | author 2026-05-10T14:46:02+02:00 | commit 2026-05-10T14:46:02+02:00 | Monochrome Rich traceback rendering w/ ConsoleRenderer(colors=False) (#794)
+b2f3daf | author 2026-05-05T11:30:36+02:00 | commit 2026-05-05T11:30:36+02:00 | [pre-commit.ci] pre-commit autoupdate (#809)
+5af55b1 | author 2026-05-02T11:36:28+02:00 | commit 2026-05-02T11:36:28+02:00 | build(deps): bump the github-actions group with 4 updates (#808)
+79032b3 | author 2026-05-02T10:21:07+01:00 | commit 2026-05-02T11:21:07+02:00 | Use WeakKeyDictionary for WRITE_LOCKS to prevent file object leaks (#807)
+92fd882 | author 2026-04-06T19:45:37+02:00 | commit 2026-04-06T19:45:37+02:00 | [pre-commit.ci] pre-commit autoupdate (#803)
+0f0150a | author 2026-04-01T13:51:41+02:00 | commit 2026-04-01T13:51:41+02:00 | Mypy error changed
+572ce58 | author 2026-04-01T13:51:33+02:00 | commit 2026-04-01T13:51:33+02:00 | Update dev
+c27a528 | author 2026-04-01T13:49:35+02:00 | commit 2026-04-01T13:49:35+02:00 | Update contributing guide
+ff61647 | author 2026-03-30T19:56:01+02:00 | commit 2026-03-30T19:56:01+02:00 | Upload to PyPI with attestations
+0465576 | author 2026-03-30T19:13:02+02:00 | commit 2026-03-30T19:13:02+02:00 | Add Klaviyo
+fe4ded1 | author 2026-03-29T15:51:41+02:00 | commit 2026-03-29T15:51:41+02:00 | Fix ignore
+413a4f5 | author 2026-03-29T15:39:49+02:00 | commit 2026-03-29T15:39:49+02:00 | typing: remove pointless union
+f0b2487 | author 2026-03-29T09:31:53-04:00 | commit 2026-03-29T15:31:53+02:00 | Deprecate better-exceptions integration (#802)
+2c059a0 | author 2026-03-29T09:01:39-04:00 | commit 2026-03-29T15:01:39+02:00 | Build docs on 3.14 (#801)
+372b702 | author 2026-03-29T14:42:10+02:00 | commit 2026-03-29T14:42:10+02:00 | Fix coverage
+75d65cf | author 2026-03-29T14:36:37+02:00 | commit 2026-03-29T14:36:37+02:00 | dev: use new-style tox versions
+15a4c48 | author 2026-03-29T08:34:55-04:00 | commit 2026-03-29T14:34:55+02:00 | Drop 3.9 (#800)
+41b008f | author 2026-03-29T11:32:12+02:00 | commit 2026-03-29T11:32:12+02:00 | dev: simplify by modernizing tox
+d0e0f84 | author 2026-03-29T08:31:18+02:00 | commit 2026-03-29T08:31:18+02:00 | Consistent endashes
+599fb22 | author 2026-03-27T11:48:09+01:00 | commit 2026-03-27T11:48:09+01:00 | update dev
+0fff862 | author 2026-03-27T04:40:41-04:00 | commit 2026-03-27T09:40:41+01:00 | ci: make workflows pass Zizmor in pedantic mode (#798)
+0dd8ca5 | author 2026-03-27T08:55:24+01:00 | commit 2026-03-27T08:57:30+01:00 | ci: clamp concurrency
+294849e | author 2026-03-27T08:53:12+01:00 | commit 2026-03-27T08:53:12+01:00 | Update dev
+8da6449 | author 2026-03-27T08:48:21+01:00 | commit 2026-03-27T08:48:21+01:00 | docs: tell about tags
+32da603 | author 2026-03-19T11:16:40-04:00 | commit 2026-03-19T11:16:44-04:00 | docs
+a2d3103 | author 2026-03-19T16:09:24+01:00 | commit 2026-03-19T16:09:24+01:00 | Update dev (#796)
+0d8c140 | author 2026-03-17T00:21:42-04:00 | commit 2026-03-17T05:21:42+01:00 | fix: Issue with std lib integration schema in darkmode (documentation) (#795)
+67886c2 | author 2026-03-09T07:52:38+01:00 | commit 2026-03-09T07:52:38+01:00 | docs: tighten
+a5bb473 | author 2026-03-04T06:43:39+01:00 | commit 2026-03-04T06:47:47+01:00 | docs: use public LWN link
+abd2638 | author 2026-03-04T06:46:42+01:00 | commit 2026-03-04T06:46:42+01:00 | dev: don't raise warning on rendered exceptions (#790)
+7401cc4 | author 2026-03-03T07:12:25+01:00 | commit 2026-03-03T07:12:25+01:00 | [pre-commit.ci] pre-commit autoupdate (#792)
+c0a3a30 | author 2026-03-01T16:00:54+01:00 | commit 2026-03-01T16:00:54+01:00 | build(deps): bump github/codeql-action in the github-actions group (#791)
+1c24de6 | author 2026-02-23T16:30:53+01:00 | commit 2026-02-23T16:30:53+01:00 | Link prominently
+3192da8 | author 2026-02-23T16:10:33+01:00 | commit 2026-02-23T16:10:33+01:00 | Add AI policy
+65ceffd | author 2026-02-21T15:46:12+01:00 | commit 2026-02-21T15:48:32+01:00 | update dev
+a223a65 | author 2026-02-10T17:43:17+01:00 | commit 2026-02-10T17:43:17+01:00 | Actually update
+0c331c3 | author 2026-02-10T17:41:53+01:00 | commit 2026-02-10T17:41:53+01:00 | sponsors: update URL
+811245f | author 2026-02-04T10:21:44+01:00 | commit 2026-02-04T10:21:44+01:00 | build(deps): bump the github-actions group with 2 updates (#784)
+e1eb888 | author 2026-02-04T10:17:58+01:00 | commit 2026-02-04T10:17:58+01:00 | [pre-commit.ci] pre-commit autoupdate (#785)
+db43525 | author 2026-01-22T11:36:43+01:00 | commit 2026-01-22T11:36:43+01:00 | sponsors: pure-SVG logo
+a06c89b | author 2026-01-22T06:44:02+01:00 | commit 2026-01-22T06:44:02+01:00 | sponsors: LambdaTest is now TestMu AI
+d68669c | author 2026-01-21T12:49:51+01:00 | commit 2026-01-21T12:49:51+01:00 | update dev
+1090fe3 | author 2026-01-21T12:49:44+01:00 | commit 2026-01-21T12:49:44+01:00 | Add sphinx<9 pin
+b7fce31 | author 2026-01-06T06:08:14+01:00 | commit 2026-01-06T06:08:14+01:00 | tox: use version ranges
+b57405e | author 2026-01-06T06:06:07+01:00 | commit 2026-01-06T06:06:07+01:00 | [pre-commit.ci] pre-commit autoupdate (#781)
+615af52 | author 2026-01-02T13:17:08+01:00 | commit 2026-01-02T13:17:08+01:00 | build(deps): bump the github-actions group with 4 updates (#780)
+19d6987 | author 2025-12-16T09:51:00+01:00 | commit 2025-12-16T09:51:00+01:00 | Add @kraken-tech to sponsors
+0c21532 | author 2025-12-16T09:39:21+01:00 | commit 2025-12-16T09:39:21+01:00 | Optimize sponsor SVGs
+11e651e | author 2025-12-01T20:01:51+01:00 | commit 2025-12-01T20:01:51+01:00 | build(deps): bump the github-actions group with 2 updates (#773)
+130372d | author 2025-12-01T08:44:12-10:00 | commit 2025-12-01T08:44:12-10:00 | Raise cooldown
+d157cfd | author 2025-12-01T08:43:22-10:00 | commit 2025-12-01T08:43:22-10:00 | Align CoC with PSF
+ba303ff | author 2025-12-01T19:42:32+01:00 | commit 2025-12-01T19:42:32+01:00 | [pre-commit.ci] pre-commit autoupdate (#774)
+e15dd8f | author 2025-11-03T21:09:07+01:00 | commit 2025-11-03T21:09:07+01:00 | [pre-commit.ci] pre-commit autoupdate (#770)
+94fd041 | author 2025-10-28T09:59:11+01:00 | commit 2025-10-28T09:59:11+01:00 | sponsors: make Polar fit better
+3b80ab7 | author 2025-10-28T09:21:27+01:00 | commit 2025-10-28T09:21:27+01:00 | sponsors: add LambdaTest
+8c5dbfc | author 2025-10-28T08:56:56+01:00 | commit 2025-10-28T08:56:56+01:00 | Clean up unused logos
+de1a79e | author 2025-10-27T10:34:15+01:00 | commit 2025-10-27T10:34:15+01:00 | Drop Python 3.8 (#768)
+53051f1 | author 2025-10-27T10:12:02+01:00 | commit 2025-10-27T10:12:02+01:00 | Make tests order-independent (#767)
+3cc86e6 | author 2025-10-27T09:35:37+01:00 | commit 2025-10-27T09:35:37+01:00 | docs: remove forgotten resource
+67f478a | author 2025-10-27T09:17:40+01:00 | commit 2025-10-27T09:17:40+01:00 | Start new development cycle
+c0ef9e0 | author 2025-10-27T09:10:09+01:00 | commit 2025-10-27T09:10:09+01:00 | Prepare 25.5.0
+9cb662f | author 2025-10-27T09:07:22+01:00 | commit 2025-10-27T09:07:22+01:00 | docs: nit
+5400612 | author 2025-10-27T08:35:38+01:00 | commit 2025-10-27T08:35:38+01:00 | docs/stdlib: add warning about ProcessorFormatter
+1c2c19a | author 2025-10-27T07:53:35+01:00 | commit 2025-10-27T07:53:35+01:00 | Try validating pyproject.toml
+aca10f2 | author 2025-10-27T07:24:44+01:00 | commit 2025-10-27T07:24:44+01:00 | Drop pretend dependency (#766)
+3800d40 | author 2025-10-26T19:10:03+01:00 | commit 2025-10-26T19:10:03+01:00 | docs: use native
+ecaa15a | author 2025-10-25T14:47:46+02:00 | commit 2025-10-25T14:47:46+02:00 | stdlib: add support for stacklevel (#763)
+7f7a221 | author 2025-10-25T13:00:50+02:00 | commit 2025-10-25T13:00:50+02:00 | update dev (#765)
+5acfc85 | author 2025-10-24T07:13:03+02:00 | commit 2025-10-24T07:13:06+02:00 | docs: 5% bigger still
+c102862 | author 2025-10-23T17:27:53+02:00 | commit 2025-10-23T17:27:53+02:00 | docs: bigger font
+98a27a4 | author 2025-10-18T12:01:03+02:00 | commit 2025-10-18T12:01:03+02:00 | update dev
+c16c2ea | author 2025-10-16T07:48:32+02:00 | commit 2025-10-16T07:48:32+02:00 | Clarify callsite flow
+a786cc0 | author 2025-10-16T07:29:45+02:00 | commit 2025-10-16T07:29:45+02:00 | Add explanation
+d4bb98c | author 2025-10-16T07:07:27+02:00 | commit 2025-10-16T07:07:27+02:00 | Make Dr. Zizmor happy
+005ce73 | author 2025-10-16T07:04:27+02:00 | commit 2025-10-16T07:04:27+02:00 | Add CallsiteParameter.QUAL_NAME (#761)
+f002806 | author 2025-10-15T09:49:56+02:00 | commit 2025-10-15T09:49:56+02:00 | Custom, too
+cb4ddda | author 2025-10-15T09:49:25+02:00 | commit 2025-10-15T09:49:25+02:00 | Add thanks.dev
+bef0e25 | author 2025-10-14T09:45:31+02:00 | commit 2025-10-14T09:45:31+02:00 | Update FastAPI URL
+141c15d | author 2025-10-14T09:44:41+02:00 | commit 2025-10-14T09:44:41+02:00 | Remove broken link
+ee29b71 | author 2025-10-14T09:32:56+02:00 | commit 2025-10-14T09:32:56+02:00 | Update demo screenshot
+8002370 | author 2025-10-14T08:53:00+02:00 | commit 2025-10-14T08:53:00+02:00 | cl
+af571c8 | author 2025-10-14T08:51:38+02:00 | commit 2025-10-14T08:52:38+02:00 | dev: add repr_native_str property
+ad85c52 | author 2025-10-14T08:34:38+02:00 | commit 2025-10-14T08:34:38+02:00 | dev: add event_key and timestamp_key properties
+f2992ea | author 2025-10-14T08:01:39+02:00 | commit 2025-10-14T08:01:39+02:00 | Markup
+59e5a77 | author 2025-10-14T08:00:33+02:00 | commit 2025-10-14T08:00:33+02:00 | grammar
+95f6ce3 | author 2025-10-14T08:00:08+02:00 | commit 2025-10-14T08:00:08+02:00 | docs
+8b3b270 | author 2025-10-14T07:57:14+02:00 | commit 2025-10-14T07:57:14+02:00 | dev: add pad_event_to property, rename argument
+bac5212 | author 2025-10-14T06:58:18+02:00 | commit 2025-10-14T06:58:18+02:00 | dev: add pad_level property
+6c11ae9 | author 2025-10-14T06:43:42+02:00 | commit 2025-10-14T06:43:42+02:00 | Add type assertions for ConsoleRenderer properties
+52898bf | author 2025-10-14T06:35:41+02:00 | commit 2025-10-14T06:35:41+02:00 | Expand API type-checking (#760)
+90cd203 | author 2025-10-14T06:20:18+02:00 | commit 2025-10-14T06:20:18+02:00 | Add AI statement
+567c4c1 | author 2025-10-13T15:00:26+02:00 | commit 2025-10-13T15:00:26+02:00 | docs
+9ac5612 | author 2025-10-13T11:17:28+02:00 | commit 2025-10-13T11:17:28+02:00 | dev: add level-styles properties
+1e51f5f | author 2025-10-13T10:38:15+02:00 | commit 2025-10-13T10:38:15+02:00 | dev: add colors and force_colors properties (#759)
+bf51b4a | author 2025-10-13T09:07:59+02:00 | commit 2025-10-13T09:09:48+02:00 | dev: always store all configuration
+19ad6c7 | author 2025-10-13T09:00:28+02:00 | commit 2025-10-13T09:01:10+02:00 | dev: refactor column re-creation
+f3a0d11 | author 2025-10-13T08:49:22+02:00 | commit 2025-10-13T08:49:22+02:00 | docs: clarify
+635621b | author 2025-10-13T08:46:53+02:00 | commit 2025-10-13T08:46:53+02:00 | Refactor terminal initialization into separate function (#758)
+bc67e8a | author 2025-10-13T07:50:28+02:00 | commit 2025-10-13T07:50:28+02:00 | dev: get_active_console_renderer → ConsoleRenderer.get_active
+d3e15eb | author 2025-10-13T07:30:33+02:00 | commit 2025-10-13T07:30:33+02:00 | docs: update console rendering
+b0081ac | author 2025-10-13T06:42:27+02:00 | commit 2025-10-13T06:42:27+02:00 | dev: allow columns to be got and set (#757)
+509902c | author 2025-10-12T16:17:21+02:00 | commit 2025-10-12T16:17:21+02:00 | dev: refactor default columns configuration into a method
+acc17ed | author 2025-10-12T15:59:13+02:00 | commit 2025-10-12T15:59:13+02:00 | dev: make Styles public for easier customization
+3a9d88a | author 2025-10-12T15:45:04+02:00 | commit 2025-10-12T15:45:04+02:00 | dev: make ConsoleRenderer.get_default_column_styles more explicit
+cd71eb4 | author 2025-10-12T15:36:05+02:00 | commit 2025-10-12T15:36:05+02:00 | Whitespace
+6df51b0 | author 2025-10-12T15:06:59+02:00 | commit 2025-10-12T15:06:59+02:00 | Add PR#
+7935efe | author 2025-10-12T15:05:41+02:00 | commit 2025-10-12T15:05:41+02:00 | Allow setting sort_keys on current ConsoleRenderer (#756)
+17f4023 | author 2025-10-12T14:59:04+02:00 | commit 2025-10-12T14:59:04+02:00 | dev: use property to set exception formatter
+26e9e09 | author 2025-10-12T08:42:28+02:00 | commit 2025-10-12T08:42:28+02:00 | Fix Starlette case
+d517cde | author 2025-10-12T08:38:24+02:00 | commit 2025-10-12T08:38:24+02:00 | Improve ConsoleRenderer ergonomics (#749)
+11e0872 | author 2025-10-11T13:56:27+02:00 | commit 2025-10-11T13:59:18+02:00 | Switch docs to sphinx-book-theme
+b4edc34 | author 2025-10-11T12:28:55+02:00 | commit 2025-10-11T12:28:55+02:00 | Update dev deps (#755)
+fda3039 | author 2025-10-06T19:40:13+02:00 | commit 2025-10-06T19:40:13+02:00 | [pre-commit.ci] pre-commit autoupdate (#753)
+9594c53 | author 2025-10-06T08:45:37+02:00 | commit 2025-10-06T08:45:37+02:00 | Fix python-json-logger URL to new maintainer
+7e92f4b | author 2025-10-01T12:28:21+02:00 | commit 2025-10-01T12:28:21+02:00 | Group dependabot updates
+0662886 | author 2025-10-01T06:47:50+02:00 | commit 2025-10-01T06:47:50+02:00 | Update dev
+c76d079 | author 2025-09-26T10:55:11+02:00 | commit 2025-09-26T10:55:11+02:00 | Update sponsors
+5204bc3 | author 2025-09-18T09:10:39+02:00 | commit 2025-09-18T09:10:39+02:00 | Add support for dict-based interpolation in native loggers (#748)
+fa231cf | author 2025-09-12T15:28:30+02:00 | commit 2025-09-12T15:28:30+02:00 | Add missing versionadded tag
+9d4022c | author 2025-09-12T19:01:26+08:00 | commit 2025-09-12T13:01:26+02:00 | refactor: extract styles configuration to separate method (#741)
+83d7cdc | author 2025-09-12T10:34:10+02:00 | commit 2025-09-12T10:34:10+02:00 | Run docs-build locally to catch errors before RTD
+01794b7 | author 2025-09-11T14:07:05+02:00 | commit 2025-09-11T14:07:05+02:00 | ci: pin all actions
+addf622 | author 2025-09-11T12:33:13+02:00 | commit 2025-09-11T12:33:13+02:00 | Fix unbounded recursion when traceback contains an exception that has a reference to itself in its cause chain (#739)
+01ae286 | author 2025-09-11T11:44:43+02:00 | commit 2025-09-11T11:44:43+02:00 | Update Ruff
+0c0a9b5 | author 2025-09-11T11:29:42+02:00 | commit 2025-09-11T11:29:42+02:00 | Silence pytest-asyncio ResourceWarning
+4bf0562 | author 2025-09-11T11:09:15+02:00 | commit 2025-09-11T11:09:15+02:00 | local dev: fix parallel race condition in tox
+c44431c | author 2025-09-11T02:22:00-04:00 | commit 2025-09-11T08:22:00+02:00 | MaybeTimeStamper: Fix custom keys always being overwritten (#747)
+99bd5a9 | author 2025-09-02T07:42:18+02:00 | commit 2025-09-02T07:42:18+02:00 | [pre-commit.ci] pre-commit autoupdate (#742)
+d8fc180 | author 2025-09-02T07:40:01+02:00 | commit 2025-09-02T07:40:01+02:00 | Bump actions/checkout from 4 to 5 (#743)
+5f84c12 | author 2025-09-02T07:35:02+02:00 | commit 2025-09-02T07:35:02+02:00 | Bump actions/download-artifact from 4 to 5 (#744)
+56a5592 | author 2025-08-18T16:08:31+02:00 | commit 2025-08-18T16:08:47+02:00 | docs: fix default logger
+9f06561 | author 2025-08-18T11:19:37+02:00 | commit 2025-08-18T14:51:31+02:00 | tests: migrate from freezegun to time-machine
+3ac0ae5 | author 2025-08-05T09:01:56+02:00 | commit 2025-08-05T09:01:56+02:00 | Simplify coverage config
+d5e9bf2 | author 2025-08-04T20:24:46+02:00 | commit 2025-08-04T20:24:46+02:00 | [pre-commit.ci] pre-commit autoupdate (#737)
+5a0eb1d | author 2025-08-04T10:03:05+02:00 | commit 2025-08-04T10:03:05+02:00 | Fix tox -p coverage
+16957ea | author 2025-08-04T07:01:54+02:00 | commit 2025-08-04T07:01:54+02:00 | Let's be more legible
+3bc3268 | author 2025-07-31T12:40:39+02:00 | commit 2025-07-31T12:40:39+02:00 | typing: make BindableLogger._context read-only
+89a903b | author 2025-07-31T11:59:23+02:00 | commit 2025-07-31T11:59:23+02:00 | Bring AsyncBoundLogger closer to protocol contract
+3882f8d | author 2025-07-31T11:40:03+02:00 | commit 2025-07-31T11:40:03+02:00 | Fix nonsensical typing tests
+383ce0f | author 2025-07-31T11:21:07+02:00 | commit 2025-07-31T11:21:07+02:00 | Add typing test for contextvars.bound_contextvars
+8527f13 | author 2025-07-31T11:20:17+02:00 | commit 2025-07-31T11:20:17+02:00 | Improve install instructions
+f654adf | author 2025-07-29T17:18:57+02:00 | commit 2025-07-29T17:19:06+02:00 | Update sponsors
+1f7765e | author 2025-07-29T17:13:24+02:00 | commit 2025-07-29T17:13:24+02:00 | Raise useful error if trying to use RichTracebackFormatter w/o Rich (#735)
+65636b3 | author 2025-07-23T16:45:53+02:00 | commit 2025-07-23T16:45:53+02:00 | Update Ruff
+074b9e1 | author 2025-07-23T16:37:51+02:00 | commit 2025-07-23T16:37:51+02:00 | Update changelog
+70ca975 | author 2025-07-23T14:35:44+00:00 | commit 2025-07-23T16:35:44+02:00 | Add processors param to capture_logs() (#728)
+0cbe543 | author 2025-07-23T16:03:56+02:00 | commit 2025-07-23T16:03:56+02:00 | feat(rich): expose `code_width` and delegate full width handling to `rich` (#717)
+bc753c2 | author 2025-07-04T15:19:27+02:00 | commit 2025-07-04T15:19:27+02:00 | ci: fix Pyright job name
+480ae5f | author 2025-06-02T10:16:03+02:00 | commit 2025-06-02T10:16:03+02:00 | Start new development cycle
+d38385c | author 2025-06-02T10:06:07+02:00 | commit 2025-06-02T10:06:07+02:00 | Prepare 25.4.0
+57e165b | author 2025-05-30T10:42:56+02:00 | commit 2025-05-30T10:44:42+02:00 | Make Mypy 1.16 pass
+e941e33 | author 2025-05-30T07:33:29+02:00 | commit 2025-05-30T07:33:29+02:00 | ci: work around weird new failure in Mypy 1.16
+d948027 | author 2025-05-29T15:57:37+02:00 | commit 2025-05-29T15:57:37+02:00 | Update Ruff
+ea14fda | author 2025-05-29T15:56:53+02:00 | commit 2025-05-29T15:56:53+02:00 | Oxford!
+034f067 | author 2025-05-29T14:54:14+02:00 | commit 2025-05-29T14:54:14+02:00 | Add explanation
+5e57018 | author 2025-05-29T13:57:23+02:00 | commit 2025-05-29T13:57:23+02:00 | Make Dr Zizmor happy
+bcc2df8 | author 2025-05-29T12:17:01+02:00 | commit 2025-05-29T12:17:01+02:00 | docs: add missing link
+5d9c7f8 | author 2025-05-29T12:15:27+02:00 | commit 2025-05-29T12:15:27+02:00 | docs: clarify compat
+f07c136 | author 2025-05-29T12:02:27+02:00 | commit 2025-05-29T12:02:27+02:00 | tracebacks: Handle ExceptionGroup (#720)
+de3dfc8 | author 2025-05-29T02:13:15-07:00 | commit 2025-05-29T11:13:15+02:00 | fix ExceptionPrettyPrinter custom formatter support (#724)
+d887c00 | author 2025-05-29T11:06:04+02:00 | commit 2025-05-29T11:06:04+02:00 | Use dependency groups (#725)
+02e1243 | author 2025-05-28T14:24:28+02:00 | commit 2025-05-28T14:24:28+02:00 | update Ruff
+12494f1 | author 2025-05-28T14:23:49+02:00 | commit 2025-05-28T14:24:14+02:00 | Mention the logging fixes are for the next 3.13 point release too
+12d04df | author 2025-05-28T11:38:06+02:00 | commit 2025-05-28T11:38:06+02:00 | Add 3.14 (#723)
+2e8e34f | author 2025-05-09T09:02:12+02:00 | commit 2025-05-09T09:02:12+02:00 | docs/threadlocal: mention #591
+3c275ea | author 2025-05-05T19:26:35+02:00 | commit 2025-05-05T19:26:35+02:00 | [pre-commit.ci] pre-commit autoupdate (#722)
+4ce82b0 | author 2025-05-01T13:51:17+02:00 | commit 2025-05-01T13:51:17+02:00 | docs: fix typo
+677d00b | author 2025-04-25T17:52:52+02:00 | commit 2025-04-25T17:52:52+02:00 | Start new development cycle
+edfa953 | author 2025-04-25T17:50:14+02:00 | commit 2025-04-25T17:50:14+02:00 | Prepare 25.3.0
+637dce6 | author 2025-04-25T17:46:05+02:00 | commit 2025-04-25T17:46:05+02:00 | update ruff
+4c844e8 | author 2025-04-25T17:45:26+02:00 | commit 2025-04-25T17:45:49+02:00 | docs: polish changelog
+1b8680e | author 2025-04-25T17:38:03+02:00 | commit 2025-04-25T17:38:03+02:00 | TimeStamper now returns UTC timezone for custom format string. (#713)
+414047d | author 2025-04-08T08:02:19+02:00 | commit 2025-04-08T08:02:19+02:00 | update Ruff
+244fde4 | author 2025-03-11T18:34:25+01:00 | commit 2025-03-11T18:34:25+01:00 | Start new development cycle
+e948850 | author 2025-03-11T18:32:04+01:00 | commit 2025-03-11T18:32:04+01:00 | Prepare 25.2.0
+482fbab | author 2025-03-11T18:31:05+01:00 | commit 2025-03-11T18:31:05+01:00 | update ruff
+1600b0f | author 2025-03-08T18:13:42+01:00 | commit 2025-03-08T18:13:42+01:00 | TimeStamper() now uses TZ-aware objects (#709)
+3a7006d | author 2025-03-07T09:32:24+02:00 | commit 2025-03-07T08:32:24+01:00 | Clarify sentence about get_logger() arguments (#706)
+2f0cc42 | author 2025-03-06T10:00:24+01:00 | commit 2025-03-06T10:00:24+01:00 | run cog
+7555f0c | author 2025-03-06T09:59:17+01:00 | commit 2025-03-06T09:59:20+01:00 | sponsors: update tiers
+08aba07 | author 2025-03-06T08:20:51+01:00 | commit 2025-03-06T08:20:51+01:00 | [pre-commit.ci] pre-commit autoupdate (#704)
+768931a | author 2025-02-25T12:54:23+08:00 | commit 2025-02-25T05:54:23+01:00 | expose LogfmtRenderer for imports (#701)
+ea7cac4 | author 2025-02-19T17:47:36+08:00 | commit 2025-02-19T09:47:36+00:00 | expose RichTracebackFormatter for imports in structlog.dev (#699)
+66e22d2 | author 2025-02-03T06:23:25+01:00 | commit 2025-02-03T06:23:25+01:00 | pre-commit update
+c2de5c3 | author 2025-02-02T21:22:52-08:00 | commit 2025-02-03T06:22:52+01:00 | Include notes when logging exceptions (#684)
+d8f4e6e | author 2025-01-27T08:27:07+01:00 | commit 2025-01-27T08:27:07+01:00 | pre-commit autoupdate
+4eb2646 | author 2025-01-27T08:24:54+01:00 | commit 2025-01-27T08:24:54+01:00 | Add changelog entry for #694
+03b5143 | author 2025-01-27T08:24:07+01:00 | commit 2025-01-27T07:24:07+00:00 | Typing: return Self in stdlib.BoundLogger (#694)
+42452dc | author 2025-01-22T10:13:37+01:00 | commit 2025-01-22T10:13:37+01:00 | Fix aspect
+a35ee31 | author 2025-01-22T10:07:34+01:00 | commit 2025-01-22T10:07:34+01:00 | Add white background
+0fe9840 | author 2025-01-22T10:02:16+01:00 | commit 2025-01-22T10:02:16+01:00 | sponsors: add Privacy Solutions
+20f246f | author 2025-01-22T06:43:24+01:00 | commit 2025-01-22T06:43:24+01:00 | docset: ust --icon-2x instead of cp
+fe29e5c | author 2025-01-21T05:58:40+01:00 | commit 2025-01-21T05:58:40+01:00 | update ruff
+177f346 | author 2025-01-21T05:58:24+01:00 | commit 2025-01-21T05:58:24+01:00 | docs: stdlib polish
+2197fbc | author 2025-01-16T11:14:18+01:00 | commit 2025-01-16T11:14:18+01:00 | Start new development cycle
+a38a5ac | author 2025-01-16T11:09:21+01:00 | commit 2025-01-16T11:09:21+01:00 | Prepare 25.1.0
+c5803e8 | author 2025-01-16T11:07:12+01:00 | commit 2025-01-16T11:07:12+01:00 | Consistency
+3eab3e9 | author 2025-01-16T11:05:02+01:00 | commit 2025-01-16T11:05:02+01:00 | Fix changelog headings
+02d072a | author 2025-01-16T11:00:46+01:00 | commit 2025-01-16T11:00:46+01:00 | Makes no difference
+4350cdd | author 2025-01-16T10:55:39+01:00 | commit 2025-01-16T10:55:39+01:00 | Try if test PyPI will deduct the correct license with lower 2.3 metadata
+bc147a4 | author 2025-01-16T10:35:26+01:00 | commit 2025-01-16T10:35:26+01:00 | Only build in RTD and only doctests in CI (#691)
+e97b839 | author 2025-01-15T07:34:06+01:00 | commit 2025-01-15T07:34:06+01:00 | native loggers: add is_enabled_for & get_effective_level (#689)
+8688c32 | author 2025-01-13T10:56:27+01:00 | commit 2025-01-13T10:56:27+01:00 | docs: use uv & 3.13 for build (#690)
+c7a6a10 | author 2025-01-13T09:29:05+01:00 | commit 2025-01-13T09:30:30+01:00 | Allow make_filtering_bound_logger to receive a str for level
+d43b2cb | author 2025-01-13T08:44:21+01:00 | commit 2025-01-13T08:44:21+01:00 | Inter is cliche now
+6af2807 | author 2025-01-13T07:38:31+01:00 | commit 2025-01-13T07:38:31+01:00 | docs: write out
+51f97bf | author 2025-01-12T12:50:20+01:00 | commit 2025-01-12T12:50:20+01:00 | Remove unused warnings filter
+af4733e | author 2025-01-12T12:45:56+01:00 | commit 2025-01-12T12:45:56+01:00 | Update Ruff
+2a317b7 | author 2025-01-12T12:45:27+01:00 | commit 2025-01-12T12:45:27+01:00 | stdlib: add PositionalArgumensFormatter to recreate_defaults
+ab23bbe | author 2025-01-12T14:19:03+03:00 | commit 2025-01-12T11:19:03+00:00 | Add 'structlog.stdlib.render_to_log_args_and_kwargs' processor (#668)
+b488a8b | author 2025-01-07T06:46:04+01:00 | commit 2025-01-07T06:46:04+01:00 | [pre-commit.ci] pre-commit autoupdate (#688)
+2f7298a | author 2025-01-05T13:26:57+01:00 | commit 2025-01-05T13:26:57+01:00 | Handle Logger.exception() outside "except" block (#680)
+234b6fe | author 2025-01-04T14:45:02+01:00 | commit 2025-01-04T14:45:02+01:00 | Ruff: fix TC new name
+8ff0f8a | author 2025-01-04T12:14:39+01:00 | commit 2025-01-04T12:14:39+01:00 | Update Ruff
+df8ff63 | author 2025-01-04T12:14:26+01:00 | commit 2025-01-04T12:14:26+01:00 | Add versionchanged
+3ba1c2e | author 2025-01-04T12:09:05+01:00 | commit 2025-01-04T12:09:05+01:00 | Add changelog for #675
+6f822dc | author 2025-01-04T12:04:17+01:00 | commit 2025-01-04T12:04:17+01:00 | Make sure locals_max_{length,string} work as expected in case they are None (#675)
+e51f347 | author 2024-12-14T15:11:26+01:00 | commit 2024-12-14T15:11:26+01:00 | Run Zizmor with token
+41bf7d4 | author 2024-12-09T10:42:47+01:00 | commit 2024-12-09T10:42:51+01:00 | Sponsors: add emsys
+d03d1ef | author 2024-12-06T01:42:45-08:00 | commit 2024-12-06T10:42:45+01:00 | Fix a small typo. (#683)
+a60ce7b | author 2024-12-03T06:43:51+01:00 | commit 2024-12-03T06:43:51+01:00 | Update Ruff
+6a111d6 | author 2024-11-15T10:02:19+01:00 | commit 2024-11-15T10:02:19+01:00 | Map native fatal to critical (#677)
+51641b7 | author 2024-11-10T15:07:22+01:00 | commit 2024-11-10T15:07:22+01:00 | Go where the people are
+9590513 | author 2024-11-10T12:06:35+01:00 | commit 2024-11-10T12:08:34+01:00 | docs: new title house style
+a022e06 | author 2024-11-10T09:46:47+01:00 | commit 2024-11-10T09:46:47+01:00 | Use real methods for fatal/warn (#670)
+ea14124 | author 2024-11-09T08:18:10+01:00 | commit 2024-11-09T08:18:10+01:00 | Fix PR#
+5551c2f | author 2024-11-09T08:17:36+01:00 | commit 2024-11-09T08:17:36+01:00 | Stop mutating styles in ConsoleRenderer (#669)
+8da1ba5 | author 2024-11-09T07:50:27+01:00 | commit 2024-11-09T07:50:27+01:00 | pre-commit update
+891e351 | author 2024-11-09T07:50:14+01:00 | commit 2024-11-09T07:50:14+01:00 | ci: shorten
+d4a5a8d | author 2024-11-09T07:45:22+01:00 | commit 2024-11-09T07:45:22+01:00 | Add changelog for #657
+6f9ed85 | author 2024-11-09T08:42:58+02:00 | commit 2024-11-09T07:42:58+01:00 | handle missing exc_info in ExceptionDictTransformer (#657)
+6aaa0e2 | author 2024-11-04T18:45:50+01:00 | commit 2024-11-04T18:45:50+01:00 | [pre-commit.ci] pre-commit autoupdate (#667)
+6251d20 | author 2024-10-31T10:44:32+01:00 | commit 2024-10-31T10:44:32+01:00 | ci: more pedantry
+9b2daab | author 2024-10-31T10:37:57+01:00 | commit 2024-10-31T10:37:57+01:00 | ci: pedantry
+3c50735 | author 2024-10-31T10:07:44+01:00 | commit 2024-10-31T10:13:01+01:00 | ci: use job-wide env
+0e6b7f0 | author 2024-10-31T10:05:57+01:00 | commit 2024-10-31T10:05:57+01:00 | Thank you Doctor Zizmor! (#663)

@@ -1,0 +1,9 @@
+3a80444 | author 2019-06-21T19:42:34+08:00 | commit 2019-06-21T19:42:34+08:00 | Fixed iteration when all callback slots are occupied
+bdf297a | author 2019-06-21T15:57:53+08:00 | commit 2019-06-21T15:57:53+08:00 | Updated copyright year: 2017 => 2020
+84cd58f | author 2019-06-21T15:57:22+08:00 | commit 2019-06-21T15:57:22+08:00 | Updated README
+f3a5e6c | author 2019-06-21T15:36:28+08:00 | commit 2019-06-21T15:36:28+08:00 | Updated to use callback based system
+4afea31 | author 2017-07-21T16:45:43+08:00 | commit 2017-07-21T16:45:43+08:00 | Added use of fflush() to log_log()
+a6e3e20 | author 2016-09-27T09:13:42+08:00 | commit 2016-09-27T09:13:42+08:00 | rename helpers
+57ebebb | author 2016-06-20T07:20:18+08:00 | commit 2016-06-20T07:20:18+08:00 | update README
+9f5bf16 | author 2016-03-13T04:08:58+08:00 | commit 2016-03-13T04:08:58+08:00 | Fixed log.h license header comment
+e670964 | author 2016-03-12T22:35:25+08:00 | commit 2016-03-12T22:35:25+08:00 | Initial commit

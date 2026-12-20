@@ -1,0 +1,35 @@
+a6a5abd | author 2024-12-06T11:42:10-05:00 | commit 2024-12-06T11:42:10-05:00 | tidy up
+74c5961 | author 2024-11-28T22:48:48-05:00 | commit 2024-11-28T22:48:48-05:00 | add core module
+3d487c6 | author 2024-10-22T15:47:37-05:00 | commit 2024-10-22T15:47:37-05:00 | add tests
+5f703d1 | author 2024-10-12T19:08:34-05:00 | commit 2024-10-12T19:08:34-05:00 | cleanup
+97d41f9 | author 2024-10-09T18:09:56-05:00 | commit 2024-10-09T18:09:56-05:00 | bump version
+b2d675d | author 2024-10-08T23:04:07-05:00 | commit 2024-10-08T23:04:07-05:00 | add docs
+395a89e | author 2024-09-07T20:02:26-05:00 | commit 2024-09-07T20:02:26-05:00 | add docs
+d62e355 | author 2024-08-24T15:45:31-05:00 | commit 2024-08-24T15:45:31-05:00 | add docs
+f67b288 | author 2024-07-04T22:15:06-05:00 | commit 2024-07-04T22:15:06-05:00 | update README
+6161454 | author 2024-06-19T02:18:03-05:00 | commit 2024-06-19T02:18:03-05:00 | first working version
+1c55629 | author 2024-06-10T01:08:41-05:00 | commit 2024-06-10T01:08:41-05:00 | bump version
+a08ba85 | author 2024-04-27T22:15:10-05:00 | commit 2024-04-27T22:15:10-05:00 | add example
+6194b6b | author 2024-04-12T14:09:47-05:00 | commit 2024-04-12T14:09:47-05:00 | add tests
+ac51b7d | author 2024-03-30T21:21:22-05:00 | commit 2024-03-30T21:21:22-05:00 | improve error handling
+e4d98d6 | author 2024-03-03T13:46:00-05:00 | commit 2024-03-03T13:46:00-05:00 | fix tests
+dafb1e1 | author 2024-02-13T19:26:49-05:00 | commit 2024-02-13T19:26:49-05:00 | improve error handling
+139ad6f | author 2024-02-11T20:24:12-05:00 | commit 2024-02-11T20:24:12-05:00 | refactor
+2d88cba | author 2024-02-06T18:31:09-05:00 | commit 2024-02-06T18:31:09-05:00 | wip
+6953189 | author 2024-01-18T21:01:13-05:00 | commit 2024-01-18T21:01:13-05:00 | fix tests
+0c3fd2f | author 2024-01-16T20:20:35-05:00 | commit 2024-01-16T20:20:35-05:00 | add license
+4b0ef03 | author 2024-01-14T20:15:26-05:00 | commit 2024-01-14T20:15:26-05:00 | initial commit
+f6e740c | author 2023-11-10T15:02:43-05:00 | commit 2023-11-10T15:02:43-05:00 | add docs
+d1d5ce0 | author 2023-10-08T12:45:01-05:00 | commit 2023-10-08T12:45:01-05:00 | refactor
+5413a48 | author 2023-09-29T21:31:37-05:00 | commit 2023-09-29T21:31:37-05:00 | bump version
+94874fe | author 2023-09-28T15:52:05-05:00 | commit 2023-09-28T15:52:05-05:00 | refactor
+4c01b8e | author 2023-09-09T14:34:26-05:00 | commit 2023-09-09T14:34:26-05:00 | fix tests
+6dc6692 | author 2023-08-24T19:17:01-05:00 | commit 2023-08-24T19:17:01-05:00 | fix tests
+4a93cfe | author 2023-08-05T23:32:24-05:00 | commit 2023-08-05T23:32:24-05:00 | fix tests
+d4a3e8a | author 2023-07-05T19:55:21-05:00 | commit 2023-07-05T19:55:21-05:00 | bump version
+d547205 | author 2023-06-26T21:13:43-05:00 | commit 2023-06-26T21:13:43-05:00 | handle edge case
+eabd3a5 | author 2023-05-22T01:55:52-05:00 | commit 2023-05-22T01:55:52-05:00 | small fixes
+4220bcb | author 2023-05-10T22:11:49-05:00 | commit 2023-05-10T22:11:49-05:00 | update README
+c73f37c | author 2023-04-08T22:29:10-05:00 | commit 2023-04-08T22:29:10-05:00 | add example
+aa12468 | author 2023-01-20T18:32:24-05:00 | commit 2023-01-20T18:32:24-05:00 | handle edge case
+c5360a9 | author 2023-01-12T07:38:47-05:00 | commit 2023-01-12T07:38:47-05:00 | Initial commit

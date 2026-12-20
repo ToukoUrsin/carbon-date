@@ -1,0 +1,16 @@
+f7eead7 | author 2025-05-30T17:42:24-06:00 | commit 2025-05-30T17:42:24-06:00 | Update version to 0.1.3
+58b023b | author 2025-04-07T15:05:02-06:00 | commit 2025-04-07T15:05:02-06:00 | feat: upgrade fleet list command with Rich terminal UI
+59ddb56 | author 2025-04-07T14:41:09-06:00 | commit 2025-04-07T14:41:09-06:00 | Update version
+6330205 | author 2025-04-07T13:06:24-06:00 | commit 2025-04-07T13:06:24-06:00 | Merge pull request #9 from nachoal/fix/cli-usage-and-shortcuts
+8906691 | author 2025-04-07T12:40:50-06:00 | commit 2025-04-07T12:40:50-06:00 | update dependencies and add license
+626afe0 | author 2025-04-07T11:59:39-06:00 | commit 2025-04-07T11:59:39-06:00 | Merge pull request #7 from nachoal/add-status-tracking
+c55b659 | author 2023-05-16T12:00:51-06:00 | commit 2023-05-16T12:00:51-06:00 | style: apply automatic formatting from ruff
+7dbde4e | author 2023-05-16T11:47:46-06:00 | commit 2023-05-16T11:47:46-06:00 | fix: fix critical bugs in agent management and improve reliability
+794c380 | author 2023-01-22T14:05:54-06:00 | commit 2023-01-22T14:05:54-06:00 | Merge pull request #6 from nachoal/feat/project-based-config
+7648592 | author 2022-07-08T17:14:24-06:00 | commit 2022-07-08T17:14:24-06:00 | Merge pull request #5 from nachoal/feat/add-update-command
+a370933 | author 2020-12-31T14:19:50-06:00 | commit 2020-12-31T14:19:50-06:00 | Merge pull request #4 from nachoal/feat/implement-mvp
+d963d16 | author 2020-12-31T13:48:14-06:00 | commit 2020-12-31T13:48:14-06:00 | Merge pull request #3 from nachoal/feat/add-tests-and-ci
+daa206c | author 2020-10-30T13:37:18-06:00 | commit 2020-10-30T13:37:18-06:00 | Merge pull request #1 from nachoal/feat/mvp-implementation
+50a376f | author 2020-08-17T16:48:48-06:00 | commit 2020-08-17T16:48:48-06:00 | Merge pull request #2 from nachoal/add-claude-github-actions-1748717940459
+531542a | author 2020-08-17T16:36:10-06:00 | commit 2020-08-17T16:36:10-06:00 | Clean project and add claude
+7993017 | author 2020-08-17T15:16:30-06:00 | commit 2020-08-17T15:16:30-06:00 | Start uv

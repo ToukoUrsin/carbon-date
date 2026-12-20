@@ -1,0 +1,300 @@
+fc8f062 | author 2025-04-11T16:56:24+10:00 | commit 2025-04-11T16:56:24+10:00 | Fix GitHub coveralls being broken
+87b3761 | author 2025-04-11T16:38:31+10:00 | commit 2025-04-11T16:38:31+10:00 | Fix GitHub coveralls being broken
+d90d1a9 | author 2025-03-05T22:06:20+10:00 | commit 2025-03-05T22:06:20+10:00 | Merge pull request #814 from PeterJCLaw/add-readthedocs-config
+fbc651f | author 2025-02-19T18:43:22+00:00 | commit 2025-02-19T18:43:22+00:00 | Configure use of the Read the Docs Sphinx theme
+4bbf4a3 | author 2025-02-19T18:38:29+00:00 | commit 2025-02-19T18:38:32+00:00 | Update intersphinx_mapping format
+b71eb13 | author 2025-02-19T18:24:41+00:00 | commit 2025-02-19T18:35:03+00:00 | Add docs config
+13e9ac3 | author 2024-11-23T03:13:51+10:00 | commit 2024-11-23T03:13:51+10:00 | Merge pull request #808 from hroncok/noforkserver
+456bc10 | author 2024-11-22T16:41:55+01:00 | commit 2024-11-22T16:42:21+01:00 | Tests: Avoid the multiprocessing forkserver method
+eb2820c | author 2024-09-12T18:01:26+10:00 | commit 2024-09-12T18:01:26+10:00 | Merge pull request #794 from hroncok/nocolor
+95d09c5 | author 2024-05-29T12:21:52+02:00 | commit 2024-05-29T12:26:45+02:00 | Force NO_COLOR=1 to fix test failures with Python 3.13+ REPL
+aa98959 | author 2023-11-25T15:24:37+10:00 | commit 2023-11-25T15:24:37+10:00 | Update changelog and release version 4.9
+c534976 | author 2023-09-30T05:42:31+10:00 | commit 2023-09-30T05:42:31+10:00 | Merge pull request #769 from hugovk/master
+42cc1c1 | author 2023-09-30T05:32:01+10:00 | commit 2023-09-30T05:32:01+10:00 | Merge branch 'master' into master
+300668b | author 2023-09-30T05:30:37+10:00 | commit 2023-09-30T05:30:37+10:00 | Merge pull request #753 from scfc/clean-up-tempfiles-after-test-unicode
+c0296ca | author 2023-09-30T05:30:08+10:00 | commit 2023-09-30T05:30:08+10:00 | Merge pull request #763 from fcollonval/test/async_handling
+eb9c306 | author 2023-09-29T19:27:09+10:00 | commit 2023-09-29T19:27:09+10:00 | Merge pull request #712 from kbriggs/zsh-login-prompt
+fd228f3 | author 2023-09-29T19:21:57+10:00 | commit 2023-09-29T19:21:57+10:00 | Merge pull request #751 from kislyuk/patch-1
+ae982f6 | author 2023-09-11T22:47:22+03:00 | commit 2023-09-12T23:44:57+03:00 | Only try to upload coverage for upstream
+76d35fd | author 2023-09-11T22:45:40+03:00 | commit 2023-09-12T23:44:57+03:00 | pytest: drop the dot
+8acef7d | author 2023-09-11T22:41:19+03:00 | commit 2023-09-12T23:44:57+03:00 | Add support for Python 3.12
+6e2bbd5 | author 2023-09-12T21:51:54+10:00 | commit 2023-09-12T21:51:54+10:00 | Merge pull request #764 from musthafak/master
+0b2746e | author 2023-08-28T17:19:03+02:00 | commit 2023-08-28T17:54:25+02:00 | fix IsolatedAsyncioTestCase import error on python 3.7
+c59c991 | author 2023-08-28T16:02:29+02:00 | commit 2023-08-28T16:02:29+02:00 | rework async unittests to rely on unittest.IsolatedAsyncioTestCase
+3793706 | author 2023-08-08T14:46:53+02:00 | commit 2023-08-08T14:46:53+02:00 | Add Python 3.5, 3.6 and 3.12.0-rc.1 to test matrix
+ddd44c9 | author 2023-04-08T15:51:25+00:00 | commit 2023-04-08T15:51:25+00:00 | Clean up temporary files after UnicodeTests
+f993450 | author 2023-04-02T14:32:58-07:00 | commit 2023-04-02T14:32:58-07:00 | Use ternary inline conditional instead of glitch directive
+5d8a377 | author 2023-04-02T12:49:55-07:00 | commit 2023-04-02T12:49:55-07:00 | Install zsh in GHA
+efa4e5d | author 2023-04-02T12:47:31-07:00 | commit 2023-04-02T12:47:31-07:00 | Make args customizable
+2532721 | author 2023-04-03T02:48:18+10:00 | commit 2023-04-03T02:48:18+10:00 | Merge pull request #698 from stesser/master
+06f4ed2 | author 2023-04-03T02:04:42+10:00 | commit 2023-04-03T02:04:42+10:00 | Merge pull request #728 from rafrafek/patch-1
+dc64428 | author 2023-04-02T08:56:53-07:00 | commit 2023-04-02T08:56:53-07:00 | Disable ZLE and PROMPT_SP in zsh
+49de749 | author 2023-04-01T15:18:56-07:00 | commit 2023-04-01T15:18:56-07:00 | Add test case
+ed2dc26 | author 2023-04-01T14:59:36-07:00 | commit 2023-04-01T14:59:36-07:00 | Add zsh convenience function to replwrap module
+dd3cc5c | author 2023-03-14T07:21:54+10:00 | commit 2023-03-14T07:21:54+10:00 | Merge pull request #745 from tapple/socket_spawn
+5c59b0b | author 2023-03-14T07:07:19+10:00 | commit 2023-03-14T07:07:19+10:00 | Merge pull request #732 from karrukola/modern_async
+de59d0b | author 2023-03-13T14:14:52+01:00 | commit 2023-03-13T14:14:52+01:00 | fix(test_async.py): do not modify async tests from master
+c0bc9fd | author 2023-03-07T17:47:14+11:00 | commit 2023-03-07T17:47:14+11:00 | Merge branch 'master' into zsh-login-prompt
+8d5bfe7 | author 2023-03-07T16:40:57+11:00 | commit 2023-03-07T16:40:57+11:00 | Restore execute permission for fakessh
+571ca4b | author 2023-02-27T21:26:41+00:00 | commit 2023-02-27T21:26:41+00:00 | duplicated test_socket to test socket_spawn and fdspawn both
+5268a0f | author 2023-02-27T16:55:28+01:00 | commit 2023-02-27T16:55:28+01:00 | Merge branch 'pexpect:master' into modern_async
+c921488 | author 2023-02-21T17:02:11-05:00 | commit 2023-02-21T17:02:11-05:00 | docs
+31072de | author 2023-02-21T15:01:32-05:00 | commit 2023-02-21T15:01:32-05:00 | docs
+ce99a6b | author 2023-02-21T14:24:58-05:00 | commit 2023-02-21T14:24:58-05:00 | renamed module socket_expect to socket_pexpect
+a2ef749 | author 2023-02-21T14:19:59-05:00 | commit 2023-02-21T14:19:59-05:00 | renamed module socket_spawn to socket_expect
+693a34d | author 2023-02-21T13:41:20-05:00 | commit 2023-02-21T13:41:20-05:00 | socketspawn basic test case, copied from test_fdspawn
+dce06b3 | author 2023-02-21T11:29:22-05:00 | commit 2023-02-21T11:29:22-05:00 | unit tests can now be imported on windows
+f9ff4b9 | author 2023-02-21T10:39:26-05:00 | commit 2023-02-21T10:39:26-05:00 | socket_spawn
+4c768bd | author 2023-02-15T02:04:54+10:00 | commit 2023-02-15T02:04:54+10:00 | Merge pull request #744 from loodvn/patch-1
+5408084 | author 2023-02-14T15:27:09+02:00 | commit 2023-02-14T15:27:09+02:00 | Remove deprecated RSAAuthentication option (SSHv1), fixes #717
+eae7087 | author 2023-02-14T19:48:23+10:00 | commit 2023-02-14T19:48:23+10:00 | Merge branch 'master' into zsh-login-prompt
+afb85a7 | author 2023-02-14T19:22:42+10:00 | commit 2023-02-14T19:22:42+10:00 | Merge pull request #722 from waveform80/fix-run-tests
+33c6af5 | author 2023-02-14T19:15:05+10:00 | commit 2023-02-14T19:15:05+10:00 | Merge pull request #739 from swt2c/makeSuite
+ab13bc5 | author 2023-02-14T19:11:51+10:00 | commit 2023-02-14T19:11:51+10:00 | Merge pull request #742 from swt2c/fix_fakessh
+a547f90 | author 2023-02-14T19:11:18+10:00 | commit 2023-02-14T19:11:18+10:00 | Merge pull request #737 from swt2c/assertRaisesRegexp
+460f1e1 | author 2023-02-14T19:04:44+10:00 | commit 2023-02-14T19:04:44+10:00 | Merge pull request #743 from swt2c/travis_to_ci
+5d79950 | author 2023-02-13T09:09:09-05:00 | commit 2023-02-13T09:09:09-05:00 | test_interact: update Travis overrides to use generic CI variable
+3736790 | author 2023-02-12T21:34:51-05:00 | commit 2023-02-12T21:34:51-05:00 | Fix SyntaxWarning in fakessh by using raw string
+31fab7b | author 2023-02-02T19:59:38-05:00 | commit 2023-02-02T20:12:33-05:00 | tests: Replace deprecated unittest.makeSuite
+dae602d | author 2023-02-01T22:38:53-05:00 | commit 2023-02-01T22:38:53-05:00 | tests: Replace assertRaisesRegexp with assertRaisesRegex
+0e66830 | author 2023-01-17T11:49:16+01:00 | commit 2023-01-17T11:49:16+01:00 | Merge branch 'pexpect:master' into modern_async
+af88104 | author 2023-01-09T07:20:41+10:00 | commit 2023-01-09T07:20:41+10:00 | Merge pull request #734 from swt2c/ci_github_actions
+fe44359 | author 2022-12-27T14:44:13-05:00 | commit 2022-12-27T14:44:15-05:00 | Port CI to use GitHub Actions
+70d7355 | author 2022-11-20T16:42:55+01:00 | commit 2022-11-23T17:23:22+01:00 | refactor(_async.py): introduce modern coroutine syntax
+2e003ef | author 2022-11-10T21:45:14+10:00 | commit 2022-11-10T21:45:14+10:00 | Merge pull request #730 from kbriggs/remove-capturelog
+e57fac9 | author 2022-11-10T15:44:44+11:00 | commit 2022-11-10T15:44:44+11:00 | Remove pytest-capturelog from testing requirements
+e7cf54a | author 2022-11-10T15:06:08+11:00 | commit 2022-11-10T15:06:08+11:00 | Switch order of trying csh and zsh prompts
+36bba63 | author 2022-11-09T17:12:01+01:00 | commit 2022-11-09T17:12:01+01:00 | Update docs to use context manager
+b14f156 | author 2022-08-23T23:51:44+01:00 | commit 2022-08-23T23:51:44+01:00 | Ensure test_run.py works when system-wide bashrc produces output
+686fa6f | author 2022-02-09T16:54:12+11:00 | commit 2022-02-09T17:34:57+11:00 | Add `prompt restore` to PROMPT_SET_ZSH
+cdf1846 | author 2022-02-09T15:54:06+11:00 | commit 2022-02-09T17:34:57+11:00 | Set prompt correctly for zsh
+8708514 | author 2022-02-09T15:46:54+11:00 | commit 2022-02-09T17:34:57+11:00 | Test cases for specific shell behaviour
+acb017a | author 2022-02-06T15:05:46+10:00 | commit 2022-02-06T15:05:46+10:00 | Merge pull request #560 from EmersonPrado/coerce-regex-bytes
+638aa6b | author 2022-02-06T14:58:48+10:00 | commit 2022-02-06T14:58:48+10:00 | Merge pull request #604 from eldipa/Issue-587-Example-Pyte
+7f14b2b | author 2022-02-06T14:51:37+10:00 | commit 2022-02-06T14:51:37+10:00 | Merge pull request #663 from kulikjak/test_pager_as_cat-fix
+000a868 | author 2021-09-22T17:48:07+02:00 | commit 2021-09-22T17:48:07+02:00 | Do not fail if no alias has been defined
+242c367 | author 2021-09-22T17:26:08+02:00 | commit 2021-09-22T17:26:08+02:00 | Disable baacketed-paste mode in bash 5.1 and newer (issue #669)
+b717990 | author 2021-09-22T17:11:46+02:00 | commit 2021-09-22T17:11:46+02:00 | Replace deprecated assertRaisesRegexp with assertRaisesRegex
+a48c302 | author 2021-09-22T15:00:08+02:00 | commit 2021-09-22T15:00:08+02:00 | Do not send more characters than can be buffered by cat
+b3a11ac | author 2021-09-22T14:57:11+02:00 | commit 2021-09-22T14:57:11+02:00 | Use only POSIX commands and options
+2be6c4d | author 2021-04-17T20:40:57+10:00 | commit 2021-04-17T20:40:57+10:00 | Merge pull request #684 from tirkarthi/fix-threading
+0bc643e | author 2021-04-17T08:10:37+00:00 | commit 2021-04-17T08:10:37+00:00 | Set daemon attribute instead of using setDaemon method that was deprecated in Python 3.10
+01dd237 | author 2020-10-20T10:12:08+02:00 | commit 2020-10-20T10:12:08+02:00 | better fix of this issue
+ec5edcc | author 2020-10-19T16:57:47+02:00 | commit 2020-10-19T16:57:47+02:00 | fix test_pager_as_cat test case on Solaris
+02c3833 | author 2020-05-16T19:24:44+01:00 | commit 2020-05-16T19:24:44+01:00 | Merge pull request #643 from scop/spelling
+5da50dc | author 2020-05-16T19:20:57+01:00 | commit 2020-05-16T19:20:57+01:00 | Merge pull request #644 from scop/history-url
+f850ad5 | author 2020-05-09T13:34:40+03:00 | commit 2020-05-09T13:34:40+03:00 | Add history URL to project metadata
+787e783 | author 2020-05-09T13:32:56+03:00 | commit 2020-05-09T13:32:56+03:00 | Spelling fixes
+2cfb3fe | author 2020-04-18T16:14:26+01:00 | commit 2020-04-18T16:14:26+01:00 | Merge pull request #638 from hartwork/issue-637-fix-docs-build-for-sphinx-3
+793a659 | author 2020-04-14T19:40:37+02:00 | commit 2020-04-18T14:58:04+02:00 | doc: Unbundle sphinxcontrib_github_alt to fix build for Sphinx 3 (fixes #637)
+1793f8c | author 2020-04-07T17:47:28+10:00 | commit 2020-04-07T17:47:28+10:00 | Merge pull request #635 from raczben/patch-1
+c900634 | author 2020-04-07T09:42:26+02:00 | commit 2020-04-07T09:42:26+02:00 | fix run's docstring.
+5374d90 | author 2020-03-28T12:58:59+00:00 | commit 2020-03-28T12:58:59+00:00 | Merge pull request #632 from whitley-delamora/issue-631
+51c0b09 | author 2020-03-28T13:46:47+01:00 | commit 2020-03-28T13:46:47+01:00 | REPLWrapTestCase.test_bash_env(): export variable PS1
+ad7c6c7 | author 2020-03-14T12:11:11+01:00 | commit 2020-03-14T12:11:11+01:00 | Merge pull request #629 from scarabeusiv/master
+6f78e3b | author 2020-03-12T12:35:21+01:00 | commit 2020-03-12T12:35:21+01:00 | Do not directly call python and use sys.executable
+9ad9e86 | author 2020-03-02T00:37:10-08:00 | commit 2020-03-02T00:37:10-08:00 | Merge pull request #626 from pexpect/dluyer-patch-1
+0a24820 | author 2020-03-02T00:35:50-08:00 | commit 2020-03-02T00:35:50-08:00 | Minor typo fix.
+9e73fa8 | author 2020-02-06T13:39:59+00:00 | commit 2020-02-06T13:39:59+00:00 | Merge pull request #623 from raczben/raczben-patch-1
+2c551c7 | author 2020-02-06T12:58:42+00:00 | commit 2020-02-06T12:58:42+00:00 | Simplify reference to wexpect
+d977fdd | author 2020-02-06T11:36:08+01:00 | commit 2020-02-06T11:36:08+01:00 | Update doc: Wexpect is maintained
+87aa70e | author 2020-01-23T09:41:03+00:00 | commit 2020-01-23T09:41:03+00:00 | Merge pull request #620 from jugmac00/patch-1
+ed16e5b | author 2020-01-22T19:37:20+01:00 | commit 2020-01-22T19:37:20+01:00 | Add project urls to `setup.py`
+5eed1a3 | author 2020-01-17T17:08:15+00:00 | commit 2020-01-17T17:08:15+00:00 | Merge pull request #616 from pexpect/dluyer-patch-1
+fad9094 | author 2020-01-16T17:48:09-08:00 | commit 2020-01-16T17:48:09-08:00 | Merge pull request #617 from slel/patch-1
+65d3c80 | author 2020-01-17T00:17:11+01:00 | commit 2020-01-17T00:17:11+01:00 | Fix typos in pxssh docs
+c9d023e | author 2020-01-16T14:21:52-08:00 | commit 2020-01-16T14:21:52-08:00 | Update history.rst
+a08ed47 | author 2020-01-16T14:08:52-08:00 | commit 2020-01-16T14:08:52-08:00 | Update version # for new release
+47bcd7b | author 2020-01-16T14:06:49-08:00 | commit 2020-01-16T14:06:49-08:00 | Update version # for new release
+48a1563 | author 2020-01-16T13:59:53-08:00 | commit 2020-01-16T13:59:53-08:00 | Update history.rst
+61ce66a | author 2020-01-16T13:56:13-08:00 | commit 2020-01-16T13:56:13-08:00 | Start release notes for 4.8
+6977ee3 | author 2020-01-16T12:17:22-08:00 | commit 2020-01-16T12:17:22-08:00 | Merge pull request #615 from pexpect/dluyer-patch-1
+aad1759 | author 2020-01-16T12:16:54-08:00 | commit 2020-01-16T12:16:54-08:00 | Typo fixes in doc
+e21bae1 | author 2020-01-15T10:16:27-08:00 | commit 2020-01-15T10:16:27-08:00 | Accumulate async data correctly after future done
+f16add7 | author 2020-01-14T16:40:33+00:00 | commit 2020-01-14T16:40:33+00:00 | Merge pull request #579 from dluyer/patch-2
+ad4be95 | author 2020-01-14T08:26:12-08:00 | commit 2020-01-14T08:26:12-08:00 | Avoid calling getvalue() twice in a row
+4228cde | author 2020-01-14T08:10:58-08:00 | commit 2020-01-14T08:10:58-08:00 | Undo incorrect formatting update
+3412f4d | author 2020-01-10T16:11:45-08:00 | commit 2020-01-10T16:11:45-08:00 | Provide bad version range in regression test docstrings
+80f9820 | author 2020-01-10T15:56:43-08:00 | commit 2020-01-10T15:56:43-08:00 | Add another regression test
+5eab9f4 | author 2020-01-10T15:20:34-08:00 | commit 2020-01-10T15:20:34-08:00 | Add test for increasing searchwindowsize
+cf821ce | author 2020-01-10T14:55:11-08:00 | commit 2020-01-10T14:55:11-08:00 | Fix test_before_after_timeout for PY3.
+5daa766 | author 2020-01-10T11:55:59-08:00 | commit 2020-01-10T11:55:59-08:00 | Whitespace cleanup.
+78a62d5 | author 2020-01-10T11:54:50-08:00 | commit 2020-01-10T11:54:50-08:00 | Whitespace cleanup
+d8c01ed | author 2020-01-10T11:53:46-08:00 | commit 2020-01-10T11:53:46-08:00 | Whitespace cleanup
+51c0fb2 | author 2020-01-10T11:52:22-08:00 | commit 2020-01-10T11:52:22-08:00 | Whitespace cleanup
+2bbb684 | author 2020-01-10T11:45:35-08:00 | commit 2020-01-10T11:45:35-08:00 | Add test for truncation issue fixed in #579
+c58e7e7 | author 2020-01-09T14:44:32-08:00 | commit 2020-01-09T14:44:32-08:00 | Updated expect_loop for split new_data
+5f98ced | author 2020-01-09T14:42:30-08:00 | commit 2020-01-09T14:42:30-08:00 | Split new_data initial and subsequent calls
+b5d6e6d | author 2020-01-09T14:33:55-08:00 | commit 2020-01-09T14:33:55-08:00 | Update _async.py
+bad8a63 | author 2020-01-09T14:32:41-08:00 | commit 2020-01-09T14:32:41-08:00 | Merge pull request #5 from dluyer/master
+7db2929 | author 2020-01-09T14:31:11-08:00 | commit 2020-01-09T14:31:11-08:00 | Merge pull request #4 from pexpect/master
+e620228 | author 2020-01-09T14:27:40-08:00 | commit 2020-01-09T14:27:40-08:00 | Merge pull request #3 from dluyer/master
+692681f | author 2019-12-17T21:15:29+10:00 | commit 2019-12-17T21:15:29+10:00 | Merge pull request #606 from eldipa/Issue605-Disable-Chaining-Timeout-EOF-Exception
+fa6a556 | author 2019-12-16T09:10:42+01:00 | commit 2019-12-16T09:10:42+01:00 | Merge pull request #609 from Anders-E/patch-1
+ec43249 | author 2019-12-16T01:31:27+01:00 | commit 2019-12-16T01:31:27+01:00 | Fix typo in examples pages
+80e6702 | author 2019-12-14T16:24:38+01:00 | commit 2019-12-14T16:24:38+01:00 | Merge pull request #608 from timgates42/bugfix/typo_except
+2978c93 | author 2019-12-14T22:01:28+11:00 | commit 2019-12-14T22:01:28+11:00 | Fix simple typo: expcet -> except
+f98485a | author 2019-12-09T00:07:55+00:00 | commit 2019-12-09T00:07:55+00:00 | Disable chaining Timeout and EOF exceptions
+cdc6c47 | author 2019-12-08T21:54:30+00:00 | commit 2019-12-08T21:54:30+00:00 | Examples of how to use Pexpect and Pyte (issue #587)
+7b073bf | author 2019-11-11T08:15:44+00:00 | commit 2019-11-11T08:15:44+00:00 | Merge pull request #600 from wataash/fix-import-path
+76f3f4f | author 2019-11-10T22:32:02+09:00 | commit 2019-11-10T22:34:37+09:00 | Fix old import path
+4a64a9c | author 2019-10-31T11:04:48+00:00 | commit 2019-10-31T11:04:48+00:00 | Merge pull request #598 from Red-M/master
+e0b05a9 | author 2019-10-31T20:38:52+10:00 | commit 2019-10-31T20:38:52+10:00 | Fix last commit.
+255bd49 | author 2019-10-30T21:37:09+10:00 | commit 2019-10-30T21:37:09+10:00 | Add character read back value to allow for tracebacks to contain more data about why an error occurred.
+e99f21c | author 2019-08-08T14:54:52-07:00 | commit 2019-08-08T14:54:52-07:00 | Merge pull request #2 from pexpect/master
+ecd3a19 | author 2019-08-07T09:33:45-07:00 | commit 2019-08-07T17:33:45+01:00 | Always use self.PYTHONBIN not 'python' or sys.executable in tests (#580)
+6a4fc7c | author 2019-08-07T09:43:02+01:00 | commit 2019-08-07T09:43:02+01:00 | Merge pull request #586 from OsirisS13/master
+3eb30cf | author 2019-08-07T09:42:06+01:00 | commit 2019-08-07T09:42:06+01:00 | Merge pull request #585 from dluyer/patch-8
+e77d705 | author 2019-08-07T09:38:08+01:00 | commit 2019-08-07T09:38:08+01:00 | Merge pull request #583 from dluyer/patch-6
+8fb0c51 | author 2019-08-07T09:37:16+01:00 | commit 2019-08-07T09:37:16+01:00 | Merge pull request #584 from dluyer/patch-7
+c0f8a4c | author 2019-08-07T07:57:54+01:00 | commit 2019-08-07T07:57:54+01:00 | Merge pull request #582 from dluyer/patch-5
+12e6dde | author 2019-08-07T12:02:38+10:00 | commit 2019-08-07T12:02:38+10:00 | Update README.rst
+fccc0ab | author 2019-08-06T17:58:19-07:00 | commit 2019-08-06T17:58:19-07:00 | Merge pull request #1 from pexpect/master
+93c1f1b | author 2019-08-06T17:02:22-07:00 | commit 2019-08-06T17:02:22-07:00 | Test for Python 2 ASCII encoding, too.
+07831ae | author 2019-08-06T15:23:50-07:00 | commit 2019-08-06T15:23:50-07:00 | Fix test_which when sys.getfilesystemencoding() is ascii
+dc1a762 | author 2019-08-06T12:51:56-07:00 | commit 2019-08-06T12:51:56-07:00 | Mark disabled test as deprecated.
+61fc463 | author 2019-08-06T12:50:29-07:00 | commit 2019-08-06T12:50:29-07:00 | Fix typo in test name.
+b3ce0cd | author 2019-08-06T11:01:14-07:00 | commit 2019-08-06T11:01:14-07:00 | s/xrange/range/ for Python3
+2f9291a | author 2019-08-06T10:40:58-07:00 | commit 2019-08-06T10:40:58-07:00 | Fix copy/paste error in uploading patch
+1dd76ca | author 2019-08-06T09:58:19-07:00 | commit 2019-08-06T09:58:19-07:00 | Fix test_ansi.py when running in a non-writable directory
+5440ed2 | author 2019-08-06T08:13:39+01:00 | commit 2019-08-06T08:13:39+01:00 | Merge pull request #581 from dluyer/patch-4
+8ac4f48 | author 2019-08-05T16:43:50-07:00 | commit 2019-08-05T16:43:50-07:00 | Use IPv6 loopback if there is no IPv4 loopback available
+7ab8662 | author 2019-08-02T14:46:35-07:00 | commit 2019-08-02T14:46:35-07:00 | Updates from internal code review.
+07a46a8 | author 2019-08-02T13:17:14-07:00 | commit 2019-08-02T13:17:14-07:00 | Update expect.py
+ad3a8e9 | author 2019-08-02T13:06:42-07:00 | commit 2019-08-02T13:06:42-07:00 | Update expect.py
+8e51b1f | author 2019-08-02T12:23:25-07:00 | commit 2019-08-02T12:23:25-07:00 | Update expect.py
+2b07b63 | author 2019-08-02T12:14:15-07:00 | commit 2019-08-02T12:14:15-07:00 | Update expect.py
+1ed3ac8 | author 2019-08-02T12:07:54-07:00 | commit 2019-08-02T12:07:54-07:00 | Update spawnbase.py
+fa08445 | author 2019-08-01T14:18:15-07:00 | commit 2019-08-01T14:18:15-07:00 | Fix missing data in 'before', especially after timeouts
+af9d9d9 | author 2019-07-07T22:09:23+10:00 | commit 2019-07-07T22:09:23+10:00 | Merge pull request #575 from Red-M/master
+c7d2da9 | author 2019-07-07T21:54:49+10:00 | commit 2019-07-07T21:54:49+10:00 | Wording change.
+c8c85cf | author 2019-07-07T20:47:10+10:00 | commit 2019-07-07T20:47:10+10:00 | Add doc note about RedExpect.
+59e8768 | author 2019-07-07T20:36:49+10:00 | commit 2019-07-07T20:36:49+10:00 | Merge pull request #8 from pexpect/master
+121ca37 | author 2019-07-04T10:18:47+01:00 | commit 2019-07-04T10:18:47+01:00 | Merge pull request #574 from xtofl/class-vs-object-doc-correction
+08ef377 | author 2019-06-26T08:34:44+02:00 | commit 2019-06-26T08:34:44+02:00 | Docs: distinguish class attributes and object attributes
+a803933 | author 2019-05-16T10:58:44+01:00 | commit 2019-05-16T10:58:44+01:00 | Merge pull request #537 from giovanism/patch-1
+2877378 | author 2018-10-08T21:40:35+07:00 | commit 2019-04-16T08:13:05+07:00 | interact: Add Python 3 compatibility warning
+01f2acc | author 2019-04-07T11:53:15+10:00 | commit 2019-04-07T11:53:15+10:00 | Missed a version number.
+c172b20 | author 2019-03-24T14:08:45+10:00 | commit 2019-03-24T14:08:45+10:00 | Update change log.
+c66a557 | author 2019-03-24T13:34:01+10:00 | commit 2019-03-24T13:34:01+10:00 | Update version number, docs and release history due to #528, #562 and #563.
+6efd533 | author 2019-03-23T18:21:57+10:00 | commit 2019-03-23T18:21:57+10:00 | Merge pull request #562 from tgbugs/patch-1
+778b0f1 | author 2019-03-23T01:09:09-07:00 | commit 2019-03-23T01:09:09-07:00 | Merge branch 'master' of https://github.com/pexpect/pexpect into patch-1
+43512da | author 2019-03-20T20:21:19-07:00 | commit 2019-03-23T01:07:12-07:00 | pxssh.login require either username or ssh_config
+71784ff | author 2019-03-23T14:03:50+10:00 | commit 2019-03-23T14:03:50+10:00 | Merge pull request #563 from Trek333/pxssh_custom_cmd
+1b5ac75 | author 2019-03-23T14:00:46+10:00 | commit 2019-03-23T14:00:46+10:00 | Merge pull request #528 from tschmid/pxssh_customization
+978c58f | author 2019-03-21T20:05:18-05:00 | commit 2019-03-21T20:05:18-05:00 | Allow customized pxssh client #528
+5834c96 | author 2019-03-05T14:25:17-03:00 | commit 2019-03-05T14:25:17-03:00 | Coerce compiled regex patterns to non-bytes type in non-bytes mode
+ec916dd | author 2019-03-04T15:47:05-03:00 | commit 2019-03-05T14:14:43-03:00 | Coerce compiled regex patterns to bytes type in bytes mode
+e0cf843 | author 2019-03-05T14:13:58-03:00 | commit 2019-03-05T14:14:43-03:00 | Add integration tests for regex coercing functions
+f6d7ffa | author 2019-03-05T13:54:20-03:00 | commit 2019-03-05T13:55:26-03:00 | Add unit tests for regex coercing functions
+ffb1e0a | author 2019-03-05T13:52:58-03:00 | commit 2019-03-05T13:55:19-03:00 | Add type selection helper function for regex coercing tests
+03168dd | author 2019-02-08T17:41:56+00:00 | commit 2019-02-08T17:41:56+00:00 | Merge pull request #542 from gepoggio/pexpect-poll
+bbe53ac | author 2019-01-16T12:44:26+01:00 | commit 2019-01-16T12:44:26+01:00 | Merge pull request #551 from gsauthof/fix-logfile-example
+fb077dc | author 2019-01-16T12:08:06+01:00 | commit 2019-01-16T12:08:06+01:00 | Fix logfile example for Python 3
+f00f9c2 | author 2018-10-26T16:15:10+01:00 | commit 2018-10-26T16:15:10+01:00 | add use_poll to pxssh
+8310522 | author 2018-10-15T13:00:01+01:00 | commit 2018-10-15T13:00:01+01:00 | Merge pull request #538 from cclauss/patch-2
+5a0746f | author 2018-10-11T21:49:27+02:00 | commit 2018-10-11T21:49:27+02:00 | Travis CI: Insert the missing ':'
+15913d9 | author 2018-10-07T11:51:20+02:00 | commit 2018-10-07T11:51:20+02:00 | Merge pull request #535 from cclauss/patch-1
+f8a365c | author 2018-10-07T07:45:14+02:00 | commit 2018-10-07T07:45:14+02:00 | Travis CI: Remove Python 3.3 and add Python 3.7
+b25d39e | author 2018-09-06T15:08:51+02:00 | commit 2018-09-06T15:08:51+02:00 | Merge pull request #522 from stanislavlevin/fix_test_bash
+462cf15 | author 2018-09-06T15:06:37+02:00 | commit 2018-09-06T15:06:37+02:00 | Merge pull request #524 from stanislavlevin/fix_test_before_across_chunks
+94548e7 | author 2018-09-05T11:48:58-06:00 | commit 2018-09-05T11:48:58-06:00 | Allow customized pxssh client
+3f5b950 | author 2018-09-03T10:04:44+02:00 | commit 2018-09-03T10:04:44+02:00 | Merge pull request #525 from markmcclain/enumerate
+5529dd4 | author 2018-08-29T14:26:17-04:00 | commit 2018-08-29T14:26:17-04:00 | Use builtin enumerate method in searcher_re
+55a2e69 | author 2018-08-20T16:43:40+03:00 | commit 2018-08-20T17:22:53+03:00 | Fix "test_before_across_chunks" test
+46a4cf0 | author 2018-03-21T17:55:02+03:00 | commit 2018-08-20T17:13:51+03:00 | Fix "test_bash" test
+ec0e234 | author 2018-08-18T16:01:12+02:00 | commit 2018-08-18T16:01:12+02:00 | Merge pull request #304 from jdemeyer/read_more_bytes
+c0a0003 | author 2018-08-10T10:21:09+02:00 | commit 2018-08-10T10:21:09+02:00 | Merge pull request #514 from takluyver/doc-note-paramiko
+fa756fb | author 2018-07-12T22:13:39+02:00 | commit 2018-07-12T22:13:39+02:00 | Add note to pxssh doc inviting people to consider Paramiko
+f481dbd | author 2018-07-12T21:48:10+02:00 | commit 2018-07-12T21:48:10+02:00 | Merge pull request #501 from 6WIND/repl_async
+777ce20 | author 2018-06-29T15:13:22+02:00 | commit 2018-06-29T18:27:28+02:00 | Read more bytes in read_nonblocking()
+eb33f1b | author 2018-06-12T18:17:36+02:00 | commit 2018-06-19T17:27:20+02:00 | tests: increase replwrap coverage
+e4732bd | author 2018-06-11T17:09:42+02:00 | commit 2018-06-19T17:27:20+02:00 | replwrap: add async support
+c694853 | author 2018-06-09T18:39:18+02:00 | commit 2018-06-09T18:39:18+02:00 | Merge pull request #499 from Red-M/master
+6118f8a | author 2018-06-10T00:23:49+10:00 | commit 2018-06-10T00:23:49+10:00 | Bug fix as per #498.
+8b51c3d | author 2018-06-10T00:19:00+10:00 | commit 2018-06-10T00:19:00+10:00 | Merge pull request #7 from pexpect/master
+ab7d99a | author 2018-05-29T14:16:10+02:00 | commit 2018-05-29T14:16:10+02:00 | Version number -> 4.6
+0561588 | author 2018-05-29T14:12:36+02:00 | commit 2018-05-29T14:12:36+02:00 | Merge pull request #494 from ryanpetrello/46-relnotes
+99afe20 | author 2018-05-29T14:12:04+02:00 | commit 2018-05-29T14:12:04+02:00 | Merge pull request #490 from Red-M/master
+42e14b8 | author 2018-05-29T21:58:56+10:00 | commit 2018-05-29T21:58:56+10:00 | Grammar fix for docs as per #490.
+a2420d0 | author 2018-05-29T20:25:00+10:00 | commit 2018-05-29T20:25:00+10:00 | Update pxssh test.
+501217c | author 2018-05-29T20:19:36+10:00 | commit 2018-05-29T20:19:36+10:00 | Fix as per #490 comments.
+5530f68 | author 2018-05-24T06:41:08-04:00 | commit 2018-05-24T06:41:08-04:00 | Release notes for 4.6
+50205e3 | author 2018-05-24T10:17:37+02:00 | commit 2018-05-24T10:17:37+02:00 | Merge pull request #492 from ryanpetrello/fix-poll-timeouts
+fac0d94 | author 2018-05-23T21:40:37+02:00 | commit 2018-05-23T21:40:37+02:00 | Merge pull request #493 from jeberger/master
+ce1e181 | author 2018-05-22T16:12:31+02:00 | commit 2018-05-22T16:12:31+02:00 | Make `crlf` match the default platform behaviour in `PopenSpawn`. Fixes #488
+d57a6d9 | author 2018-05-21T13:51:50-04:00 | commit 2018-05-21T14:02:34-04:00 | properly handle read timeouts with use_poll=True
+23f84c0 | author 2018-05-20T19:32:37+10:00 | commit 2018-05-20T19:32:37+10:00 | Woops.
+e9af652 | author 2018-05-20T19:28:30+10:00 | commit 2018-05-20T19:28:30+10:00 | Add test cases for #429 and fix feature for #429.
+de75d14 | author 2018-05-20T19:19:05+10:00 | commit 2018-05-20T19:19:05+10:00 | Minor doc update.
+f353c71 | author 2018-05-20T19:16:30+10:00 | commit 2018-05-20T19:16:30+10:00 | Add docstring for SSH config as per #429.
+7fbc45e | author 2018-05-20T19:13:32+10:00 | commit 2018-05-20T19:13:32+10:00 | Add SSH configs as per #429.
+6b741f9 | author 2018-05-20T19:09:21+10:00 | commit 2018-05-20T19:09:21+10:00 | Update doc string as per #489.
+f8db030 | author 2018-05-20T19:04:39+10:00 | commit 2018-05-20T19:04:39+10:00 | Merge pull request #6 from pexpect/master
+4507924 | author 2018-04-13T19:52:04+02:00 | commit 2018-04-13T19:52:04+02:00 | Clarify release notes for 4.5
+7d9d027 | author 2018-04-13T19:51:50+02:00 | commit 2018-04-13T19:51:50+02:00 | Fix rst formatting
+3bc1314 | author 2018-04-13T19:35:38+02:00 | commit 2018-04-13T19:35:38+02:00 | Merge pull request #485 from cooperlees/master
+caad440 | author 2018-04-13T09:43:30-07:00 | commit 2018-04-13T09:43:30-07:00 | Make poll_ignore_interrupts register multiple FDs like select.select call and fix broken __interact_copy implementation
+4dad43c | author 2018-04-10T02:32:26+10:00 | commit 2018-04-10T02:32:26+10:00 | Merge pull request #5 from pexpect/master
+70027ab | author 2018-04-10T02:31:14+10:00 | commit 2018-04-10T02:31:14+10:00 | Merge branch 'master' into master
+7f80563 | author 2018-04-10T02:28:52+10:00 | commit 2018-04-10T02:28:52+10:00 | typos 3.
+f8814ea | author 2018-04-10T02:28:13+10:00 | commit 2018-04-10T02:28:13+10:00 | typos 2.
+c4e3887 | author 2018-04-10T02:27:13+10:00 | commit 2018-04-10T02:27:13+10:00 | typos.
+df1d14f | author 2018-04-10T02:22:18+10:00 | commit 2018-04-10T02:22:18+10:00 | pxssh changelog for release 4.5 (#484)
+33ff83b | author 2018-04-10T02:21:02+10:00 | commit 2018-04-10T02:21:02+10:00 | changelog.
+e82f66e | author 2018-04-10T02:19:53+10:00 | commit 2018-04-10T02:19:53+10:00 | changelog.
+bed514d | author 2018-04-10T02:18:41+10:00 | commit 2018-04-10T02:18:41+10:00 | minor fix.
+a2d0ec4 | author 2018-04-10T02:15:43+10:00 | commit 2018-04-10T02:15:43+10:00 | Update release changelog.
+e007a89 | author 2018-04-10T01:56:07+10:00 | commit 2018-04-10T01:56:07+10:00 | Merge pull request #4 from pexpect/master
+cad8b12 | author 2018-04-10T01:52:14+10:00 | commit 2018-04-10T01:52:14+10:00 | Merge pull request #474 from cooperlees/master
+f7e856b | author 2018-04-09T08:30:27-07:00 | commit 2018-04-09T08:34:26-07:00 | Combine history.rst update into one note + add more reasoning
+15cd7ba | author 2018-04-01T22:22:12+02:00 | commit 2018-04-01T22:22:12+02:00 | Merge pull request #482 from jkbecker/jkbecker-patch-1
+b18a9cb | author 2018-04-01T15:48:36-04:00 | commit 2018-04-01T15:48:36-04:00 | typo
+aa2aef0 | author 2018-03-30T17:13:54-07:00 | commit 2018-04-01T10:10:18-07:00 | Move poll_ignore_interrupts to accept a fd at a time only
+e260814 | author 2018-03-30T12:59:00+10:00 | commit 2018-03-30T12:59:00+10:00 | Merge pull request #481 from Red-M/master
+852f6bb | author 2018-03-30T12:48:37+10:00 | commit 2018-03-30T12:48:37+10:00 | Fix bug in remote SSH tunneling test.
+9dee430 | author 2018-03-30T12:41:55+10:00 | commit 2018-03-30T12:41:55+10:00 | Bug fix for tunnels.
+c3a55ed | author 2018-03-30T12:36:32+10:00 | commit 2018-03-30T12:36:32+10:00 | Add sys.
+e8e7e54 | author 2018-03-30T12:33:55+10:00 | commit 2018-03-30T12:33:55+10:00 | Add tests for using the ssh_key option.
+f98b16f | author 2018-03-30T12:28:37+10:00 | commit 2018-03-30T12:28:37+10:00 | Allow shlex to handle the quotes if running in python 3.
+4fce2c6 | author 2018-03-30T12:25:05+10:00 | commit 2018-03-30T12:25:05+10:00 | Add testing for remote tunnels and passing the SSH authentication socket to the next connection.
+a2c3ba9 | author 2018-03-30T12:18:49+10:00 | commit 2018-03-30T12:18:49+10:00 | Merge pull request #480 from Red-M/master
+45108f0 | author 2018-03-30T12:08:44+10:00 | commit 2018-03-30T12:08:44+10:00 | Bug fix unit test for SSH tunnels.
+dedfd4e | author 2018-03-30T11:58:22+10:00 | commit 2018-03-30T11:58:22+10:00 | Add output for failure in test.
+87328aa | author 2018-03-30T11:52:39+10:00 | commit 2018-03-30T11:52:39+10:00 | Fix bug in test case.
+6816975 | author 2018-03-30T11:47:15+10:00 | commit 2018-03-30T11:47:15+10:00 | Merge branch 'master' of github.com:Red-M/pexpect
+d26602d | author 2018-03-30T11:43:58+10:00 | commit 2018-03-30T11:43:58+10:00 | Fix bug with dynamic SSH tunnels. Add basic test for SSH tunneling, this can be expanded on with a proper SSH server to test the tunnels over, however this should be good enough for now.
+8a44616 | author 2018-03-30T11:18:40+10:00 | commit 2018-03-30T11:18:40+10:00 | Merge pull request #3 from pexpect/master
+aa0a2e4 | author 2018-03-29T16:06:53+02:00 | commit 2018-03-29T16:06:53+02:00 | Merge pull request #479 from ryanpetrello/fix-478
+5a2e63f | author 2018-03-27T10:17:30-04:00 | commit 2018-03-27T10:42:40-04:00 | fix a bug causing 'spawn.before' to be truncated w/ searchwindowsize use
+221cca0 | author 2018-03-26T18:22:17+10:00 | commit 2018-03-26T18:22:17+10:00 | Don't break compat of pxssh.pxssh.login() with regards to new features (#477)
+dfce37e | author 2018-03-26T18:21:05+10:00 | commit 2018-03-26T18:21:05+10:00 | reminder.
+37f0f12 | author 2018-03-26T18:05:11+10:00 | commit 2018-03-26T18:05:11+10:00 | Merge pull request #2 from Red-M/super_pxssh
+a27aa30 | author 2018-03-26T18:04:55+10:00 | commit 2018-03-26T18:04:55+10:00 | Merge branch 'master' into super_pxssh
+262d433 | author 2018-03-26T17:59:34+10:00 | commit 2018-03-26T17:59:34+10:00 | Merge pull request #476 from pexpect/revert-475-super_pxssh
+66b26e6 | author 2018-03-26T17:58:42+10:00 | commit 2018-03-26T17:58:42+10:00 | Revert "Merge pull request #1 from pexpect/master"
+59a507c | author 2018-03-26T17:58:24+10:00 | commit 2018-03-26T17:58:24+10:00 | Merge pull request #475 from Red-M/super_pxssh
+ab7895d | author 2018-03-26T17:57:49+10:00 | commit 2018-03-26T17:57:49+10:00 | Merge pull request #1 from pexpect/master
+1b84ed2 | author 2018-03-24T10:20:05+10:00 | commit 2018-03-24T10:20:05+10:00 | Merge pull request #473 from Red-M/super_pxssh
+0eeff02 | author 2018-03-23T19:55:51+00:00 | commit 2018-03-23T19:55:51+00:00 | Update doc for 4.5
+6db8d9b | author 2018-03-23T19:42:30+00:00 | commit 2018-03-23T19:42:30+00:00 | Allow for configurable select.poll() usage
+7dc29c9 | author 2018-03-23T12:51:02+10:00 | commit 2018-03-23T12:51:02+10:00 | upstream from #473
+e842e01 | author 2018-03-21T00:02:08+10:00 | commit 2018-03-21T00:02:08+10:00 | Only quote tunnels if a remote session is being used. Fix a bug with chaining SSH sessions and providing an SSH key.
+62316fd | author 2018-03-17T13:19:36+10:00 | commit 2018-03-17T13:19:36+10:00 | Add ssh tunneling.
+5a72ec9 | author 2018-03-17T12:09:46+10:00 | commit 2018-03-17T12:09:46+10:00 | Add code comments for ssh_key and spawn_local_ssh.
+025d262 | author 2018-03-17T11:52:55+10:00 | commit 2018-03-17T11:52:55+10:00 | Add doc strings for spawn_local_ssh and ssh_key.
+beb19d5 | author 2018-03-17T11:26:36+10:00 | commit 2018-03-17T11:26:36+10:00 | Allow ssh'ing from one machine that is remote to another remote machine form the first one. Allow forwarding of the ssh agent.
+b9e793a | author 2018-03-09T12:57:54+00:00 | commit 2018-03-09T12:57:54+00:00 | Merge pull request #468 from Red-M/master
+829ba63 | author 2018-03-09T22:40:04+10:00 | commit 2018-03-09T22:40:04+10:00 | Add feedback from @takluyver as per PR #468.
+9cda2ad | author 2018-02-23T22:11:17+10:00 | commit 2018-02-23T22:11:17+10:00 | Just making sure this will run.
+db88692 | author 2018-02-23T22:09:15+10:00 | commit 2018-02-23T22:09:15+10:00 | Bug fix.
+5b23822 | author 2018-02-23T22:06:54+10:00 | commit 2018-02-23T22:06:54+10:00 | Clean vars.
+496ffad | author 2018-02-23T22:04:23+10:00 | commit 2018-02-23T22:04:23+10:00 | bug fix.
+4b0e337 | author 2018-02-23T21:50:18+10:00 | commit 2018-02-23T21:50:18+10:00 | Patch that allows setting some custom regexes for pxssh and allows pxssh to be more gentle with target SSH servers and the shells they spawn.
+5a35888 | author 2018-02-12T14:14:44+00:00 | commit 2018-02-12T14:14:44+00:00 | Merge pull request #467 from JulienPalard/pattern_repr
+245ab30 | author 2018-02-12T14:16:05+01:00 | commit 2018-02-12T15:02:57+01:00 | FIX: bad representation of bytes patterns.
+606f368 | author 2018-02-10T12:45:11+00:00 | commit 2018-02-10T12:45:11+00:00 | Fix (hopefully) email address for PyPI upload
+8944656 | author 2018-02-10T12:34:56+00:00 | commit 2018-02-10T12:34:56+00:00 | Version number -> 4.4.0
+424d06e | author 2018-02-10T12:34:14+00:00 | commit 2018-02-10T12:34:14+00:00 | Release notes for 4.4
+c4d1566 | author 2018-02-10T12:03:33+00:00 | commit 2018-02-10T12:03:33+00:00 | Merge pull request #466 from takluyver/i465
+6ba1fbb | author 2018-02-08T13:59:41+00:00 | commit 2018-02-08T13:59:41+00:00 | Merge pull request #464 from ryanpetrello/optimized-read-buffer

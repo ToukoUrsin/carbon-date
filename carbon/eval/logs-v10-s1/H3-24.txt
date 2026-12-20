@@ -1,0 +1,44 @@
+20c129a | author 2017-07-16T15:46:08-07:00 | commit 2017-07-16T15:46:08-07:00 | speedup & bugfix in word2phrase
+e092540 | author 2017-06-17T11:01:34-07:00 | commit 2017-06-17T11:01:34-07:00 | Faster vocab building and fixed bug when building dictionaries from huge datasets
+d83ccfb | author 2015-01-30T19:30:30+00:00 | commit 2015-01-30T19:30:30+00:00 | bugfix in InitUnigramTable() - some words could not have been sampled as negative examples
+330c98d | author 2014-09-15T21:12:09+00:00 | commit 2014-09-15T21:12:09+00:00 | Bug fix - added questions-phrases.txt
+02c556d | author 2014-09-09T19:34:50+00:00 | commit 2014-09-09T19:34:50+00:00 | added script for training big word vector model using public corpora
+ffd46fd | author 2014-09-08T20:14:01+00:00 | commit 2014-09-08T20:14:01+00:00 | fixed minor bugs
+891d84c | author 2014-09-06T16:54:27+00:00 | commit 2014-09-06T16:54:27+00:00 | update to 0.1c version
+5815e5d | author 2013-12-19T00:16:00+00:00 | commit 2013-12-19T00:16:00+00:00 | and fixed the minimal cosine similarity to be -1 instead of 0
+ab5da71 | author 2013-12-19T00:07:23+00:00 | commit 2013-12-19T00:07:23+00:00 | updated the code so that it would run even with extremely large N (number of closest words), such as 5000
+dd2d92a | author 2013-11-28T06:12:04+00:00 | commit 2013-11-28T06:12:04+00:00 | fixed bug: the counter in K-means was updated too frequently
+445fc1e | author 2013-09-24T19:17:48+00:00 | commit 2013-09-24T19:17:48+00:00 | fixed typo back of words -> bag of words
+907cd68 | author 2013-08-23T06:03:07+00:00 | commit 2013-08-23T06:03:07+00:00 | bugfix - the vector computation was done before check for out-of-vocabulary words was performed, which resulted in accessing memory outside of the allocated block
+4896886 | author 2013-08-13T22:00:05+00:00 | commit 2013-08-13T22:00:05+00:00 | changed makefile so that the .sh scripts would become executable after 'make'
+8d17b01 | author 2013-08-12T22:19:36+00:00 | commit 2013-08-12T22:19:36+00:00 | distance -> cosine distance
+d90649a | author 2013-08-03T00:41:49+00:00 | commit 2013-08-03T00:41:49+00:00 | changed index of OOV from 0 to -1 (so that first word vector is included in search)
+7082459 | author 2013-08-01T23:29:49+00:00 | commit 2013-08-01T23:29:49+00:00 | Added comment to makefile
+ada9ca3 | author 2013-08-01T20:12:56+00:00 | commit 2013-08-01T20:12:56+00:00 | removed some specific information from README, as I just changed the scritps
+402ae80 | author 2013-08-01T19:36:25+00:00 | commit 2013-08-01T19:36:25+00:00 | aa
+b354dfc | author 2013-08-01T19:33:54+00:00 | commit 2013-08-01T19:33:54+00:00 | aa
+45da685 | author 2013-08-01T19:31:32+00:00 | commit 2013-08-01T19:31:32+00:00 | aa
+ced0164 | author 2013-08-01T19:31:17+00:00 | commit 2013-08-01T19:31:17+00:00 | aa
+e7fb781 | author 2013-08-01T19:31:03+00:00 | commit 2013-08-01T19:31:03+00:00 | aa
+c768b1d | author 2013-08-01T19:30:05+00:00 | commit 2013-08-01T19:30:05+00:00 | aa
+3cdf881 | author 2013-08-01T19:29:38+00:00 | commit 2013-08-01T19:29:38+00:00 | aa
+d8609b1 | author 2013-08-01T19:29:23+00:00 | commit 2013-08-01T19:29:23+00:00 | aa
+25b0cc6 | author 2013-08-01T19:28:55+00:00 | commit 2013-08-01T19:28:55+00:00 | aa
+9f78f72 | author 2013-08-01T19:28:42+00:00 | commit 2013-08-01T19:28:42+00:00 | aa
+d1b0954 | author 2013-08-01T19:28:23+00:00 | commit 2013-08-01T19:28:23+00:00 | aa
+3628abd | author 2013-07-31T23:02:52+00:00 | commit 2013-07-31T23:02:52+00:00 | aa
+5a7f38e | author 2013-07-31T23:02:21+00:00 | commit 2013-07-31T23:02:21+00:00 | aa
+0e3a82a | author 2013-07-31T23:01:50+00:00 | commit 2013-07-31T23:01:50+00:00 | aa
+d9ebc75 | author 2013-07-31T23:00:52+00:00 | commit 2013-07-31T23:00:52+00:00 | aa
+1bd5d7b | author 2013-07-31T23:00:30+00:00 | commit 2013-07-31T23:00:30+00:00 | demo code for comupting analogies with the word vectors
+efc5e10 | author 2013-07-30T21:41:50+00:00 | commit 2013-07-30T21:41:50+00:00 | added readme
+e2bd524 | author 2013-07-30T21:26:24+00:00 | commit 2013-07-30T21:26:24+00:00 | first commit from svn.
+485f30f | author 2013-07-30T21:21:26+00:00 | commit 2013-07-30T21:21:26+00:00 | minor bug fix
+6261414 | author 2013-07-30T20:05:43+00:00 | commit 2013-07-30T20:05:43+00:00 | removed gets() function
+c29418e | author 2013-07-30T05:37:54+00:00 | commit 2013-07-30T05:37:54+00:00 | aa
+0f9210a | author 2013-07-30T05:37:44+00:00 | commit 2013-07-30T05:37:44+00:00 | aa
+c1b2936 | author 2013-07-30T05:37:21+00:00 | commit 2013-07-30T05:37:21+00:00 | aa
+35ee3c9 | author 2013-07-30T05:37:02+00:00 | commit 2013-07-30T05:37:02+00:00 | aa
+35a3c66 | author 2013-07-30T05:36:45+00:00 | commit 2013-07-30T05:36:45+00:00 | aa
+06dca5f | author 2013-07-30T05:36:20+00:00 | commit 2013-07-30T05:36:20+00:00 | aa
+b8dccaa | author 2013-07-30T05:35:50+00:00 | commit 2013-07-30T05:35:50+00:00 | aa

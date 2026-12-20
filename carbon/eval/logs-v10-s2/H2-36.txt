@@ -1,0 +1,300 @@
+5ef7011 | author 2025-06-14T13:34:58-07:00 | commit 2025-06-14T13:34:58-07:00 | Merge branch 'stable'
+284501e | author 2025-06-14T13:10:44-07:00 | commit 2025-06-14T13:10:44-07:00 | remove slsa provenance (#2105)
+7eb5758 | author 2025-06-14T13:08:46-07:00 | commit 2025-06-14T13:08:46-07:00 | remove slsa provenance
+0514dce | author 2025-06-12T13:59:39-07:00 | commit 2025-06-12T13:59:39-07:00 | Merge branch 'stable'
+ede7905 | author 2025-06-12T13:58:36-07:00 | commit 2025-06-12T13:58:36-07:00 | svg logo
+77092a8 | author 2025-06-11T10:38:29-07:00 | commit 2025-06-11T10:38:29-07:00 | Merge branch 'stable'
+0b08e13 | author 2025-06-11T10:37:58-07:00 | commit 2025-06-11T10:37:58-07:00 | svg logo (#2102)
+8ee8f90 | author 2025-06-11T10:28:39-07:00 | commit 2025-06-11T10:32:48-07:00 | svg logo
+1030482 | author 2025-05-28T12:14:31-07:00 | commit 2025-05-28T12:14:31-07:00 | update identifier pattern for Python 3.10 (#2099)
+574565b | author 2025-05-28T12:10:09-07:00 | commit 2025-05-28T12:10:09-07:00 | update identifier pattern for Python 3.10
+0547cd6 | author 2025-05-28T12:09:42-07:00 | commit 2025-05-28T12:09:42-07:00 | add Python version comment
+9c11dd6 | author 2025-05-28T11:44:50-07:00 | commit 2025-05-28T11:44:50-07:00 | fix typo
+9e49736 | author 2025-05-28T11:43:08-07:00 | commit 2025-05-28T11:43:08-07:00 | deprecate `__version__` (#2098)
+b7ce542 | author 2025-05-28T11:39:42-07:00 | commit 2025-05-28T11:39:42-07:00 | deprecate `__version__`
+dfe82ad | author 2025-05-28T11:20:08-07:00 | commit 2025-05-28T11:20:08-07:00 | bump minimum versions of dependencies (#2097)
+9508c57 | author 2025-05-28T11:17:40-07:00 | commit 2025-05-28T11:17:40-07:00 | bump minimum versions of dependencies
+49c48a0 | author 2025-05-28T11:15:29-07:00 | commit 2025-05-28T11:15:29-07:00 | drop end of life python versions (#2096)
+ece7c27 | author 2025-05-28T11:10:30-07:00 | commit 2025-05-28T11:13:57-07:00 | fix ruff pyupgrade findings
+0cc6ff9 | author 2025-05-28T11:10:03-07:00 | commit 2025-05-28T11:13:57-07:00 | drop end of life python versions
+05f5d74 | author 2025-05-28T10:10:27-07:00 | commit 2025-05-28T10:10:27-07:00 | Updated dependency management to uv (#2093)
+a3dce7b | author 2025-05-28T10:06:54-07:00 | commit 2025-05-28T10:08:39-07:00 | fix type/lint/format findings
+51dbd89 | author 2025-05-28T10:06:18-07:00 | commit 2025-05-28T10:08:29-07:00 | use uv for dependency management
+220e67a | author 2025-03-05T12:15:40-08:00 | commit 2025-03-05T12:15:40-08:00 | Merge branch 'stable'
+01d0bab | author 2025-03-05T12:05:21-08:00 | commit 2025-03-05T12:05:21-08:00 | release version 3.1.6 (#2077)
+1520688 | author 2025-03-05T11:51:17-08:00 | commit 2025-03-05T11:51:17-08:00 | release version 3.1.6
+90457bb | author 2025-03-05T11:49:35-08:00 | commit 2025-03-05T11:49:35-08:00 | Merge commit from fork
+065334d | author 2025-03-05T10:08:48-08:00 | commit 2025-03-05T10:08:48-08:00 | attr filter uses env.getattr
+033c200 | author 2025-03-05T09:50:59-08:00 | commit 2025-03-05T09:50:59-08:00 | start version 3.1.6
+bc68d4e | author 2025-01-14T13:45:32-08:00 | commit 2025-01-14T13:45:32-08:00 | use global contributing guide (#2070)
+247de5e | author 2025-01-14T13:43:41-08:00 | commit 2025-01-14T13:43:41-08:00 | use global contributing guide
+6aeab5d | author 2024-12-21T10:47:46-08:00 | commit 2024-12-21T10:47:46-08:00 | Merge branch 'stable'
+ab8218c | author 2024-12-21T10:47:08-08:00 | commit 2024-12-21T10:47:08-08:00 | use project advisory link instead of global
+b4ffc8f | author 2024-12-21T10:30:50-08:00 | commit 2024-12-21T10:30:50-08:00 | release version 3.1.5 (#2066)
+877f6e5 | author 2024-12-21T10:16:13-08:00 | commit 2024-12-21T10:16:13-08:00 | release version 3.1.5
+8d58859 | author 2024-12-21T10:14:49-08:00 | commit 2024-12-21T10:14:49-08:00 | remove test pypi
+eda8fe8 | author 2024-12-21T10:14:25-08:00 | commit 2024-12-21T10:14:25-08:00 | update dev dependencies
+c8fdce1 | author 2024-12-21T09:46:55-08:00 | commit 2024-12-21T09:46:55-08:00 | Fix bug involving calling set on a template parameter within all branches of an if block (#1665)
+66587ce | author 2022-05-02T15:33:58-06:00 | commit 2024-12-21T09:40:06-08:00 | Fix bug where set would sometimes fail within if
+fbc3a69 | author 2024-12-20T14:52:51-08:00 | commit 2024-12-20T14:52:51-08:00 | Add support for namespaces in tuple parsing (#1664)
+b8f4831 | author 2024-12-20T14:02:31-08:00 | commit 2024-12-20T14:49:58-08:00 | more comments about nsref assignment
+ee83219 | author 2022-05-02T12:01:08-06:00 | commit 2024-12-20T14:09:40-08:00 | Add support for namespaces in tuple assignment
+1d55cdd | author 2024-12-20T08:31:34-08:00 | commit 2024-12-20T08:31:34-08:00 | Triple quotes in docs (#2064)
+8a8eafc | author 2024-12-20T08:29:04-08:00 | commit 2024-12-20T08:29:04-08:00 | edit block assignment section
+d6998ab | author 2023-12-12T20:43:36-05:00 | commit 2024-12-20T08:19:26-08:00 | Make ease of use update to template documentation
+e7cb37d | author 2024-12-20T07:58:33-08:00 | commit 2024-12-20T07:58:33-08:00 | document SandboxedNativeEnvironment pattern (#2063)
+ae68c96 | author 2024-12-20T07:57:11-08:00 | commit 2024-12-20T07:57:11-08:00 | document SandboxedNativeEnvironment pattern
+028f61d | author 2024-12-19T20:49:09-08:00 | commit 2024-12-19T20:49:09-08:00 | Pass context to test when using select (#1762)
+d05bd38 | author 2022-11-16T01:25:49+01:00 | commit 2024-12-19T20:47:24-08:00 | Pass context when using select
+7a41ddb | author 2024-12-19T20:41:36-08:00 | commit 2024-12-19T20:41:36-08:00 | don't apply `urlize` to `@a@b` (#2062)
+0cd6948 | author 2023-07-20T04:20:13+02:00 | commit 2024-12-19T20:37:58-08:00 | don't apply `urlize` to `@a@b`
+106d61c | author 2024-12-19T20:28:13-08:00 | commit 2024-12-19T20:28:13-08:00 | improve annotations for methods returning copies (#1880)
+ded9915 | author 2023-08-23T09:01:55+02:00 | commit 2024-12-19T20:26:44-08:00 | improve annotations for methods returning copies
+53c7591 | author 2024-12-19T20:17:25-08:00 | commit 2024-12-19T20:17:25-08:00 | Improve the PackageLoader error message (#1706)
+aaa083d | author 2024-12-19T20:15:10-08:00 | commit 2024-12-19T20:15:10-08:00 | separate messages, add test
+f54fa11 | author 2022-08-11T15:22:08+01:00 | commit 2024-12-19T20:02:32-08:00 | Improve the PackageLoader error message
+58a358f | author 2024-12-19T19:38:22-08:00 | commit 2024-12-19T19:38:22-08:00 | `FileSystemLoader` include paths in error (#1663)
+227edfd | author 2024-12-19T19:34:34-08:00 | commit 2024-12-19T19:34:34-08:00 | clean up message, add test
+ed5f762 | author 2022-05-02T15:42:19+03:00 | commit 2024-12-19T19:33:29-08:00 | FileSystemLoader includes search paths in error
+b4b28ec | author 2024-12-19T18:23:52-08:00 | commit 2024-12-19T18:23:52-08:00 | fix default for `Environment.overlay(enable_async)` (#2061)
+e45bc74 | author 2024-12-19T10:59:57+01:00 | commit 2024-12-19T18:22:32-08:00 | Bugfix: wrong default argument for `Environment.overlay(enable_async)` parameter
+767b236 | author 2024-12-19T18:10:28-08:00 | commit 2024-12-19T18:10:28-08:00 | fix f-string syntax error in code generation (#1852)
+56a7246 | author 2023-05-26T14:32:36+02:00 | commit 2024-12-19T18:08:42-08:00 | fix f-string syntax error in code generation
+48b0687 | author 2024-12-19T14:33:08-08:00 | commit 2024-12-19T14:33:08-08:00 | Merge commit from fork
+91a972f | author 2024-09-23T15:09:10-07:00 | commit 2024-12-19T12:34:27-08:00 | sandbox indirect calls to str.format
+0871c71 | author 2024-12-19T12:07:14-08:00 | commit 2024-12-19T12:07:14-08:00 | rearrange change entry
+91e3521 | author 2024-12-19T08:36:07-08:00 | commit 2024-12-19T08:36:07-08:00 | sandbox disallows `clear` and `pop` on mutable sequence (#2033)
+b512058 | author 2024-10-04T13:17:07-07:00 | commit 2024-12-19T08:33:38-08:00 | sandbox disallows `clear` and `pop` on mutable sequence
+1dc04bc | author 2024-12-19T08:20:38-08:00 | commit 2024-12-19T08:20:38-08:00 | Fix pickle/copy support for the `missing` singleton (#2029)
+7232b82 | author 2024-10-01T15:18:27-07:00 | commit 2024-12-19T08:19:07-08:00 | Fix pickle/copy support for the `missing` singleton
+ba8847a | author 2024-12-19T08:14:53-08:00 | commit 2024-12-19T08:14:53-08:00 | Preserve `__slots__` metadata on Undefined types (#2026)
+d4fb0e8 | author 2024-10-01T12:20:19-07:00 | commit 2024-12-19T08:11:49-08:00 | preserve `__slots__` on Undefined classes
+39d9fff | author 2024-12-19T08:05:48-08:00 | commit 2024-12-19T08:05:48-08:00 | Make compiled output deterministic for tuple unpacking in set tag (#2022)
+4936e4d | author 2024-09-03T22:16:33+01:00 | commit 2024-12-19T08:02:33-08:00 | make tuple unpacking deterministic in compiler
+3ef3ba8 | author 2024-12-19T07:59:45-08:00 | commit 2024-12-19T07:59:45-08:00 | fix how int filter handles scientific notation (#1984)
+2eb4542 | author 2024-05-20T11:02:20-04:00 | commit 2024-12-19T07:58:25-08:00 | int filter handles OverflowError to handle scientific notation
+20be10e | author 2024-12-19T07:26:24-08:00 | commit 2024-12-19T07:26:24-08:00 | make unique filter async aware (#1782)
+76af711 | author 2022-12-23T09:46:29+01:00 | commit 2024-12-19T07:19:13-08:00 | make unique filter async-aware
+a4abbfd | author 2024-12-19T07:15:37-08:00 | commit 2024-12-19T07:15:37-08:00 | Use correct concat function for blocks evaluation (#1702)
+d3a0b1a | author 2022-08-09T10:12:27+02:00 | commit 2024-12-19T07:12:43-08:00 | use env.concat when calling block reference
+791dd3b | author 2024-12-18T16:08:33-08:00 | commit 2024-12-18T16:08:33-08:00 | Simplify example for ModuleLoader (#1695)
+955d7da | author 2022-07-26T11:03:16+02:00 | commit 2024-12-18T10:07:18-08:00 | Simplify example for ModuleLoader
+13ce60b | author 2024-12-18T09:47:24-08:00 | commit 2024-12-18T09:47:24-08:00 | fix Jinja syntax in example (#2056)
+0c0a3d0 | author 2024-12-09T15:03:27+00:00 | commit 2024-12-18T09:44:30-08:00 | fix Jinja syntax in example
+3d0a7d7 | author 2024-12-18T09:39:32-08:00 | commit 2024-12-18T09:39:32-08:00 | clarify blocks docs (#2060)
+786d12b | author 2024-12-18T09:36:11-08:00 | commit 2024-12-18T09:36:11-08:00 | clarify block outer scope docs
+c667d56 | author 2024-12-18T09:33:31-08:00 | commit 2024-12-18T09:33:31-08:00 | change "per default" to "by default"
+a12789e | author 2024-12-18T09:21:09-08:00 | commit 2024-12-18T09:21:09-08:00 | fix list comprehension example (#2017)
+75f0fbf | author 2024-08-12T10:54:47+02:00 | commit 2024-12-18T09:17:18-08:00 | fix list comprehension example
+13c42b3 | author 2024-12-18T09:13:55-08:00 | commit 2024-12-18T09:13:55-08:00 | Slightly improve clarity of logical bool ops (#1938)
+64a6bd1 | author 2024-02-16T01:39:44-06:00 | commit 2024-12-18T09:11:57-08:00 | improve clarity of logical bool ops
+619d8ee | author 2024-12-18T08:54:02-08:00 | commit 2024-12-18T08:54:02-08:00 | Fix typo on filter name (#1911)
+7d023e5 | author 2023-11-17T09:04:42-03:00 | commit 2024-12-18T08:52:06-08:00 | Fix typo on filter name
+420082e | author 2024-12-18T08:50:01-08:00 | commit 2024-12-18T08:50:01-08:00 | fix a typo in docs/templates.rst (#1881)
+8a90b76 | author 2023-08-29T13:19:59+08:00 | commit 2024-12-18T08:48:25-08:00 | fix a typo in docs/templates.rst
+058e059 | author 2024-12-18T08:46:48-08:00 | commit 2024-12-18T08:46:48-08:00 | fix boolean error about whitespace control (#1819)
+9c3622c | author 2023-03-03T11:42:07+01:00 | commit 2024-12-18T08:44:58-08:00 | fix boolean error about whitespace control
+da67299 | author 2024-12-18T08:36:06-08:00 | commit 2024-12-18T08:36:06-08:00 | Clarify what operations the default "Undefined" supports (#1818)
+4e7850c | author 2023-03-02T16:53:14-05:00 | commit 2024-12-18T08:34:47-08:00 | Clarify what operations the default Undefined supports
+9849db5 | author 2024-12-18T08:29:29-08:00 | commit 2024-12-18T08:29:29-08:00 | Add link to MarkupSafe project mentioned in FAQ (#1767)
+f502aac | author 2022-12-01T01:31:40-03:00 | commit 2024-12-18T08:27:51-08:00 | Add link to MarkupSafe in FAQ
+d680a95 | author 2024-12-07T17:04:28+01:00 | commit 2024-12-07T11:04:28-05:00 | Fix nl2br example in documentation (#2054)
+ada0a9a | author 2024-10-24T14:16:05-07:00 | commit 2024-10-24T14:16:05-07:00 | update test workflow trigger
+ee6c734 | author 2024-10-24T14:14:07-07:00 | commit 2024-10-24T14:14:07-07:00 | Merge branch 'stable'
+d3d0910 | author 2024-10-24T14:13:40-07:00 | commit 2024-10-24T14:13:40-07:00 | update test workflow trigger
+1e38395 | author 2024-10-24T14:13:23-07:00 | commit 2024-10-24T14:13:23-07:00 | update dev dependencies
+af054f3 | author 2024-09-10T08:43:21-07:00 | commit 2024-09-10T08:43:21-07:00 | Improve documentation for initializing the i18n extension (#2023)
+a9a0197 | author 2024-09-10T18:23:08+03:00 | commit 2024-09-10T18:42:07+03:00 | Improve documentation for initializing the i18n extension
+eb0df04 | author 2024-09-01T09:04:14-07:00 | commit 2024-09-01T09:04:14-07:00 | set up pre-commit lite workflow
+180816e | author 2024-09-01T08:48:02-07:00 | commit 2024-09-01T08:48:02-07:00 | set up pre-commit lite workflow
+4c49d23 | author 2024-09-01T08:32:27-07:00 | commit 2024-09-01T08:32:27-07:00 | set up pre-commit lite workflow
+cd74006 | author 2024-08-23T18:06:04-07:00 | commit 2024-08-23T18:06:04-07:00 | remove pre-commit.ci update
+9949b49 | author 2024-08-23T17:16:16-07:00 | commit 2024-08-23T17:17:11-07:00 | Merge branch '3.1.x'
+3e5b5b2 | author 2024-08-23T17:15:36-07:00 | commit 2024-08-23T17:15:36-07:00 | refactor 3.7 test pins
+7f0fc0a | author 2024-08-23T16:51:25-07:00 | commit 2024-08-23T16:52:48-07:00 | Merge branch '3.1.x'
+896a1d5 | author 2024-08-23T16:50:05-07:00 | commit 2024-08-23T16:50:05-07:00 | remove dependabot
+3adf44d | author 2024-08-23T16:49:44-07:00 | commit 2024-08-23T16:49:44-07:00 | apply ruff fixes
+65b27af | author 2024-08-23T16:49:33-07:00 | commit 2024-08-23T16:49:33-07:00 | update dev dependencies
+a59744f | author 2024-08-23T16:43:52-07:00 | commit 2024-08-23T16:43:52-07:00 | add gha-update
+b490da6 | author 2024-08-06T08:30:44-07:00 | commit 2024-08-06T08:30:44-07:00 | [pre-commit.ci] pre-commit autoupdate (#2012)
+295b284 | author 2024-08-05T23:09:20+00:00 | commit 2024-08-05T23:09:20+00:00 | [pre-commit.ci] pre-commit autoupdate
+68d7513 | author 2024-08-03T07:29:33-07:00 | commit 2024-08-03T07:29:33-07:00 | Bump the python-requirements group in /requirements with 3 updates (#2007)
+0464cf8 | author 2024-08-03T07:28:10-07:00 | commit 2024-08-03T07:28:10-07:00 | Bump the github-actions group with 3 updates (#2008)
+293c8ab | author 2024-08-01T07:36:57+00:00 | commit 2024-08-01T07:36:57+00:00 | Bump the github-actions group with 3 updates
+ae8b535 | author 2024-08-01T07:18:20+00:00 | commit 2024-08-01T07:18:20+00:00 | Bump the python-requirements group in /requirements with 3 updates
+f8323cf | author 2024-07-10T17:14:52+01:00 | commit 2024-07-10T09:14:52-07:00 | Additional test coverage for async rendering of native type templates (#1807)
+d7225e6 | author 2024-07-02T04:17:37-07:00 | commit 2024-07-02T04:17:37-07:00 | [pre-commit.ci] pre-commit autoupdate (#2001)
+4e04e11 | author 2024-07-02T00:15:40+00:00 | commit 2024-07-02T00:15:40+00:00 | [pre-commit.ci] pre-commit autoupdate
+0087c5f | author 2024-07-01T16:22:58-07:00 | commit 2024-07-01T16:22:58-07:00 | Bump the python-requirements group in /requirements with 2 updates (#1998)
+e72c182 | author 2024-07-01T12:55:36-07:00 | commit 2024-07-01T12:55:36-07:00 | Bump the github-actions group with 2 updates (#1999)
+64b54f2 | author 2024-07-01T07:37:23+00:00 | commit 2024-07-01T07:37:23+00:00 | Bump the github-actions group with 2 updates
+64e6151 | author 2024-07-01T07:16:24+00:00 | commit 2024-07-01T07:16:24+00:00 | Bump the python-requirements group in /requirements with 2 updates
+9c6c319 | author 2024-06-03T15:25:15-07:00 | commit 2024-06-03T15:25:15-07:00 | [pre-commit.ci] pre-commit autoupdate (#1993)
+4b6dac1 | author 2024-06-03T22:10:44+00:00 | commit 2024-06-03T22:10:44+00:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+951868f | author 2024-06-03T22:10:36+00:00 | commit 2024-06-03T22:10:36+00:00 | [pre-commit.ci] pre-commit autoupdate
+afb577b | author 2024-06-01T06:02:39-07:00 | commit 2024-06-01T06:02:39-07:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group (#1990)
+71e374d | author 2024-06-01T07:12:42+00:00 | commit 2024-06-01T07:12:42+00:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group
+1470c17 | author 2024-05-19T15:32:56+02:00 | commit 2024-05-19T09:51:33-04:00 | Convert rST code block to Markdown in README
+8710cab | author 2024-05-19T09:48:28-04:00 | commit 2024-05-19T09:48:28-04:00 | Convert rST code block to Markdown in README (#1981)
+9075080 | author 2024-05-19T15:32:56+02:00 | commit 2024-05-19T15:32:56+02:00 | Convert rST code block to Markdown in README
+8a8e2bc | author 2024-05-13T12:34:50-07:00 | commit 2024-05-13T12:34:50-07:00 | fix test_package_zip_list on 3.13 (#1979)
+679af7f | author 2024-05-13T18:02:35+01:00 | commit 2024-05-13T20:04:38+01:00 | fix test_package_zip_list on 3.13
+b002d9c | author 2024-05-13T08:47:27-07:00 | commit 2024-05-13T08:47:27-07:00 | Merge branch '3.1.x'
+e82013c | author 2024-05-13T08:45:44-07:00 | commit 2024-05-13T08:45:44-07:00 | test with python 3.13 (#1977)
+004476c | author 2024-05-12T17:51:31-07:00 | commit 2024-05-13T08:40:44-07:00 | test on python 3.13
+1655128 | author 2024-05-11T23:01:12+01:00 | commit 2024-05-11T15:01:12-07:00 | test on trio, fix all missing aclose related warnings (#1960)
+079e831 | author 2024-05-11T13:45:07-07:00 | commit 2024-05-11T13:45:07-07:00 | use asyncio.run in Template.render (#1952)
+5bc613e | author 2024-04-07T09:05:54+01:00 | commit 2024-05-11T13:41:46-07:00 | use asyncio.run
+2fcabb5 | author 2024-05-11T13:41:03-07:00 | commit 2024-05-11T13:41:03-07:00 | start version 3.1.5
+a516a99 | author 2024-05-06T15:29:13-07:00 | commit 2024-05-06T15:29:13-07:00 | [pre-commit.ci] pre-commit autoupdate (#1975)
+a89ed5f | author 2024-05-06T22:05:37+00:00 | commit 2024-05-06T22:05:37+00:00 | [pre-commit.ci] pre-commit autoupdate
+11550f9 | author 2024-05-05T16:45:28-07:00 | commit 2024-05-05T16:45:28-07:00 | Merge branch '3.1.x'
+6e7b0fa | author 2024-05-05T16:42:40-07:00 | commit 2024-05-05T16:42:40-07:00 | release version 3.1.4 (#1974)
+dd4a8b5 | author 2024-05-05T16:36:17-07:00 | commit 2024-05-05T16:37:30-07:00 | release version 3.1.4
+0668239 | author 2024-05-05T16:35:24-07:00 | commit 2024-05-05T16:35:24-07:00 | Merge pull request from GHSA-h75v-3vvj-5mfj
+bbd5bce | author 2024-05-02T09:18:48-07:00 | commit 2024-05-02T09:18:48-07:00 | Merge branch '3.1.x'
+d655030 | author 2024-05-02T09:14:00-07:00 | commit 2024-05-02T09:14:00-07:00 | disallow invalid characters in keys to xmlattr filter
+a7863ba | author 2024-05-02T08:42:59-07:00 | commit 2024-05-02T08:42:59-07:00 | add ghsa links
+b5c98e7 | author 2024-05-02T08:41:50-07:00 | commit 2024-05-02T08:41:50-07:00 | start version 3.1.4
+c6dd4ba | author 2024-05-01T06:43:12-07:00 | commit 2024-05-01T06:43:12-07:00 | Bump the python-requirements group in /requirements with 5 updates (#1973)
+6fcf463 | author 2024-05-01T06:41:20-07:00 | commit 2024-05-01T06:41:20-07:00 | fix mypy findings
+27ea85b | author 2024-05-01T05:54:56-07:00 | commit 2024-05-01T05:54:56-07:00 | Bump the github-actions group with 2 updates (#1972)
+2e8bbca | author 2024-05-01T07:30:56+00:00 | commit 2024-05-01T07:30:56+00:00 | Bump the python-requirements group in /requirements with 5 updates
+4a7a153 | author 2024-05-01T07:10:08+00:00 | commit 2024-05-01T07:10:08+00:00 | Bump the github-actions group with 2 updates
+2a17038 | author 2024-04-23T16:22:41-07:00 | commit 2024-04-23T16:22:41-07:00 | Revert "upload/download-artifact v4"
+c8aca74 | author 2024-04-23T15:48:42-07:00 | commit 2024-04-23T15:48:42-07:00 | upload/download-artifact v4
+9b33637 | author 2024-04-23T12:35:10-07:00 | commit 2024-04-23T12:35:10-07:00 | Bump the github-actions group across 1 directory with 4 updates (#1970)
+2e3e377 | author 2024-04-23T19:33:07+00:00 | commit 2024-04-23T19:33:07+00:00 | Bump the github-actions group across 1 directory with 4 updates
+6d6a6c2 | author 2024-04-23T12:32:15-07:00 | commit 2024-04-23T12:32:15-07:00 | unignore upload/download-artifact
+a2438d2 | author 2024-04-23T12:23:07-07:00 | commit 2024-04-23T12:23:07-07:00 | update dev dependencies
+fcd3d3b | author 2024-04-23T12:09:23-07:00 | commit 2024-04-23T12:22:59-07:00 | drop support for Python 3.7
+de61312 | author 2024-04-23T12:04:51-07:00 | commit 2024-04-23T12:07:24-07:00 | Merge branch '3.1.x'
+da3a9f0 | author 2024-04-23T10:20:59-07:00 | commit 2024-04-23T10:20:59-07:00 | update project files (#1968)
+0ee5eb4 | author 2024-04-23T09:29:26-07:00 | commit 2024-04-23T09:29:26-07:00 | satisfy formatter, linter, and strict mypy
+20477c6 | author 2024-04-23T09:28:57-07:00 | commit 2024-04-23T09:28:57-07:00 | update project files (#5457)
+e491223 | author 2024-04-22T11:08:14-07:00 | commit 2024-04-22T11:08:14-07:00 | update pyyaml dev dependency
+3fd91e4 | author 2024-01-10T15:22:02-08:00 | commit 2024-01-10T15:22:02-08:00 | Merge branch '3.1.x'
+36f9885 | author 2024-01-10T15:17:32-08:00 | commit 2024-01-10T15:17:32-08:00 | fix pr link
+a0e864e | author 2024-01-10T15:12:50-08:00 | commit 2024-01-10T15:12:50-08:00 | release version 3.1.3 (#1926)
+d9de4bb | author 2024-01-10T14:33:56-08:00 | commit 2024-01-10T15:08:43-08:00 | release version 3.1.3
+50124e1 | author 2024-01-10T15:08:20-08:00 | commit 2024-01-10T15:08:33-08:00 | skip test pypi
+9ea7222 | author 2024-01-10T15:01:45-08:00 | commit 2024-01-10T15:01:45-08:00 | use trusted publishing
+da703f7 | author 2024-01-10T14:53:37-08:00 | commit 2024-01-10T14:53:37-08:00 | use trusted publishing
+bce1746 | author 2024-01-10T14:37:08-08:00 | commit 2024-01-10T14:43:52-08:00 | use trusted publishing
+7f8fb54 | author 2024-01-10T14:37:08-08:00 | commit 2024-01-10T14:37:08-08:00 | use trusted publishing
+7277d80 | author 2024-01-10T14:33:07-08:00 | commit 2024-01-10T14:33:07-08:00 | update pre-commit hooks
+5c8a105 | author 2024-01-10T14:28:47-08:00 | commit 2024-01-10T14:28:47-08:00 | Make nested-trans-block exceptions nicer (#1918)
+19a55db | author 2023-12-15T16:24:32+02:00 | commit 2024-01-10T14:27:09-08:00 | Make nested-trans-block exceptions nicer
+7167953 | author 2024-01-10T14:07:26-08:00 | commit 2024-01-10T14:07:26-08:00 | Merge pull request from GHSA-h5c8-rqwp-cp95
+7dd3680 | author 2023-10-26T12:08:53+01:00 | commit 2024-01-10T14:01:13-08:00 | xmlattr filter disallows keys with spaces
+d594969 | author 2023-09-06T08:59:20-07:00 | commit 2023-09-06T08:59:20-07:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0 (#1885)
+ec22f25 | author 2023-09-06T08:59:11-07:00 | commit 2023-09-06T08:59:11-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10 (#1884)
+21fa43c | author 2023-09-06T08:59:00-07:00 | commit 2023-09-06T08:59:00-07:00 | Bump actions/checkout from 3.5.3 to 3.6.0 (#1883)
+938e7ca | author 2023-09-01T16:03:13+00:00 | commit 2023-09-01T16:03:13+00:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0
+f068584 | author 2023-09-01T16:03:08+00:00 | commit 2023-09-01T16:03:08+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10
+fcafd50 | author 2023-09-01T16:03:03+00:00 | commit 2023-09-01T16:03:03+00:00 | Bump actions/checkout from 3.5.3 to 3.6.0
+86f28a9 | author 2023-08-01T09:50:36-07:00 | commit 2023-08-01T09:50:36-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8 (#1877)
+f272b6d | author 2023-08-01T09:50:28-07:00 | commit 2023-08-01T09:50:28-07:00 | Bump actions/setup-python from 4.6.1 to 4.7.0 (#1876)
+9db787b | author 2023-08-01T16:43:19+00:00 | commit 2023-08-01T16:43:19+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8
+f575dc7 | author 2023-08-01T16:43:15+00:00 | commit 2023-08-01T16:43:15+00:00 | Bump actions/setup-python from 4.6.1 to 4.7.0
+d84a174 | author 2023-08-01T09:17:50-07:00 | commit 2023-08-01T09:17:50-07:00 | [pre-commit.ci] pre-commit autoupdate (#1875)
+4504beb | author 2023-08-01T08:46:03+00:00 | commit 2023-08-01T08:46:03+00:00 | [pre-commit.ci] pre-commit autoupdate
+31b764e | author 2023-07-04T06:18:32-07:00 | commit 2023-07-04T06:18:32-07:00 | [pre-commit.ci] pre-commit autoupdate (#1868)
+ac57ea0 | author 2023-07-04T06:36:57+00:00 | commit 2023-07-04T06:36:57+00:00 | [pre-commit.ci] pre-commit autoupdate
+2a2bfb7 | author 2023-07-01T09:21:29-07:00 | commit 2023-07-01T09:21:29-07:00 | Bump actions/checkout from 3.5.2 to 3.5.3 (#1867)
+ec26496 | author 2023-07-01T09:21:14-07:00 | commit 2023-07-01T09:21:14-07:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0 (#1866)
+8590392 | author 2023-07-01T09:21:06-07:00 | commit 2023-07-01T09:21:06-07:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1 (#1865)
+890c8a9 | author 2023-07-01T09:20:56-07:00 | commit 2023-07-01T09:20:56-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7 (#1864)
+505effc | author 2023-07-01T16:13:15+00:00 | commit 2023-07-01T16:13:15+00:00 | Bump actions/checkout from 3.5.2 to 3.5.3
+956b1f1 | author 2023-07-01T16:13:11+00:00 | commit 2023-07-01T16:13:11+00:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0
+c4b8d06 | author 2023-07-01T16:13:08+00:00 | commit 2023-07-01T16:13:08+00:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1
+5258c9d | author 2023-07-01T16:13:06+00:00 | commit 2023-07-01T16:13:06+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7
+534c9e1 | author 2023-06-28T07:44:58-07:00 | commit 2023-06-28T07:44:58-07:00 | switch to flit build backend (#1863)
+8310b2b | author 2023-06-28T07:30:49-07:00 | commit 2023-06-28T07:31:12-07:00 | switch to flit build backend
+fed2d08 | author 2023-06-27T08:01:35-07:00 | commit 2023-06-27T08:01:35-07:00 | Merge branch '3.1.x'
+d80f186 | author 2023-06-27T08:01:19-07:00 | commit 2023-06-27T08:01:19-07:00 | simplify tox config
+c0e4f69 | author 2023-06-27T07:37:41-07:00 | commit 2023-06-27T07:37:41-07:00 | Merge branch '3.1.x'
+8d0ea74 | author 2023-06-27T07:36:34-07:00 | commit 2023-06-27T07:36:34-07:00 | update dependencies
+fd5128f | author 2023-06-06T09:31:03-07:00 | commit 2023-06-06T09:31:03-07:00 | [pre-commit.ci] pre-commit autoupdate (#1859)
+02df0da | author 2023-06-06T04:21:37+00:00 | commit 2023-06-06T04:21:37+00:00 | [pre-commit.ci] pre-commit autoupdate
+7b48764 | author 2023-06-01T11:49:14-07:00 | commit 2023-06-01T11:49:14-07:00 | Bump actions/setup-python from 4.6.0 to 4.6.1 (#1856)
+4b18fd4 | author 2023-06-01T11:47:50-07:00 | commit 2023-06-01T11:47:50-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.5 to 1.8.6 (#1855)
+3914664 | author 2023-06-01T11:46:45-07:00 | commit 2023-06-01T11:46:45-07:00 | Bump slsa-framework/slsa-github-generator from 1.5.0 to 1.6.0 (#1857)
+81a2384 | author 2023-06-01T10:49:03-07:00 | commit 2023-06-01T10:50:38-07:00 | Merge branch '3.1.x'
+ae312b3 | author 2023-06-01T10:47:07-07:00 | commit 2023-06-01T10:47:07-07:00 | update dependencies
+051df10 | author 2023-06-01T10:42:27-07:00 | commit 2023-06-01T10:42:27-07:00 | fix check for empty required block (#1858)
+37f5b05 | author 2023-06-01T10:31:10-07:00 | commit 2023-06-01T10:31:10-07:00 | start version 3.1.3
+23aab83 | author 2023-06-01T16:57:05+00:00 | commit 2023-06-01T16:57:05+00:00 | Bump slsa-framework/slsa-github-generator from 1.5.0 to 1.6.0
+7e03bef | author 2023-06-01T16:57:00+00:00 | commit 2023-06-01T16:57:00+00:00 | Bump actions/setup-python from 4.6.0 to 4.6.1
+b364f26 | author 2023-06-01T16:56:55+00:00 | commit 2023-06-01T16:56:55+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.5 to 1.8.6
+bfceede | author 2023-06-01T08:08:24-07:00 | commit 2023-06-01T08:09:59-07:00 | remove unused links
+7e691a0 | author 2023-06-01T08:06:33-07:00 | commit 2023-06-01T08:06:33-07:00 | update metadata
+235ecaf | author 2023-05-02T05:55:07-07:00 | commit 2023-05-02T05:55:07-07:00 | [pre-commit.ci] pre-commit autoupdate (#1847)
+a24a4b1 | author 2023-05-02T04:33:39+00:00 | commit 2023-05-02T04:33:39+00:00 | [pre-commit.ci] pre-commit autoupdate
+953acd6 | author 2023-05-01T10:21:49-07:00 | commit 2023-05-01T10:21:49-07:00 | Bump pypa/gh-action-pypi-publish from 1.8.4 to 1.8.5 (#1843)
+c5685b6 | author 2023-05-01T10:19:49-07:00 | commit 2023-05-01T10:19:49-07:00 | Bump actions/checkout from 3.5.0 to 3.5.2 (#1844)
+7018e3f | author 2023-05-01T17:17:29+00:00 | commit 2023-05-01T17:17:29+00:00 | Bump actions/checkout from 3.5.0 to 3.5.2
+2cd9ed2 | author 2023-05-01T10:16:55-07:00 | commit 2023-05-01T10:16:55-07:00 | Bump actions/setup-python from 4.5.0 to 4.6.0 (#1845)
+1e357f3 | author 2023-05-01T16:57:11+00:00 | commit 2023-05-01T16:57:11+00:00 | Bump actions/setup-python from 4.5.0 to 4.6.0
+055bbfd | author 2023-05-01T16:57:04+00:00 | commit 2023-05-01T16:57:04+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.4 to 1.8.5
+090a5a9 | author 2023-04-07T12:19:07-07:00 | commit 2023-04-07T12:19:07-07:00 | fix flake8 bugbear error
+6fef24c | author 2023-04-04T05:14:59-07:00 | commit 2023-04-04T05:14:59-07:00 | [pre-commit.ci] pre-commit autoupdate (#1831)
+c8c3c84 | author 2023-04-04T06:32:14+00:00 | commit 2023-04-04T06:32:14+00:00 | [pre-commit.ci] pre-commit autoupdate
+85e5ad8 | author 2023-04-03T06:13:54-07:00 | commit 2023-04-03T06:13:54-07:00 | Bump pypa/gh-action-pypi-publish from 1.6.4 to 1.8.4 (#1830)
+3067df7 | author 2023-04-03T06:13:47-07:00 | commit 2023-04-03T06:13:47-07:00 | Bump actions/cache from 3.2.6 to 3.3.1 (#1829)
+23e5cec | author 2023-04-03T06:13:34-07:00 | commit 2023-04-03T06:13:34-07:00 | Bump actions/checkout from 3.3.0 to 3.5.0 (#1828)
+c48f131 | author 2023-04-01T16:57:53+00:00 | commit 2023-04-01T16:57:53+00:00 | Bump pypa/gh-action-pypi-publish from 1.6.4 to 1.8.4
+4863d65 | author 2023-04-01T16:57:47+00:00 | commit 2023-04-01T16:57:47+00:00 | Bump actions/cache from 3.2.6 to 3.3.1
+80f4e55 | author 2023-04-01T16:57:43+00:00 | commit 2023-04-01T16:57:43+00:00 | Bump actions/checkout from 3.3.0 to 3.5.0
+be0bcb6 | author 2023-03-07T06:59:06-08:00 | commit 2023-03-07T06:59:06-08:00 | [pre-commit.ci] pre-commit autoupdate (#1822)
+832bdaa | author 2023-03-07T06:55:44-08:00 | commit 2023-03-07T06:55:44-08:00 | address flake8 findings
+f39ffa0 | author 2023-03-07T03:52:21+00:00 | commit 2023-03-07T03:52:21+00:00 | [pre-commit.ci] pre-commit autoupdate
+9dad679 | author 2023-03-01T09:04:52-08:00 | commit 2023-03-01T09:04:52-08:00 | Bump slsa-framework/slsa-github-generator from 1.4.0 to 1.5.0 (#1816)
+47957d5 | author 2023-03-01T09:02:41-08:00 | commit 2023-03-01T09:02:41-08:00 | Bump actions/cache from 3.2.4 to 3.2.6 (#1815)
+7b3cb76 | author 2023-03-01T16:57:30+00:00 | commit 2023-03-01T16:57:30+00:00 | Bump slsa-framework/slsa-github-generator from 1.4.0 to 1.5.0
+02e058d | author 2023-03-01T16:57:27+00:00 | commit 2023-03-01T16:57:27+00:00 | Bump actions/cache from 3.2.4 to 3.2.6
+b7cb6ee | author 2023-02-07T07:20:32-08:00 | commit 2023-02-07T07:20:32-08:00 | Merge branch '3.1.x'
+3e07d14 | author 2023-02-07T07:12:28-08:00 | commit 2023-02-07T07:12:28-08:00 | [pre-commit.ci] pre-commit autoupdate (#1800)
+291dfe2 | author 2023-02-07T04:43:17+00:00 | commit 2023-02-07T04:43:17+00:00 | [pre-commit.ci] auto fixes from pre-commit.com hooks
+42b3a35 | author 2023-02-07T04:43:06+00:00 | commit 2023-02-07T04:43:06+00:00 | [pre-commit.ci] pre-commit autoupdate
+37561ce | author 2023-02-01T08:59:04-08:00 | commit 2023-02-01T08:59:04-08:00 | Bump actions/cache from 3.2.3 to 3.2.4 (#1799)
+56f7c4e | author 2023-02-01T08:58:53-08:00 | commit 2023-02-01T08:58:53-08:00 | Bump actions/setup-python from 4.4.0 to 4.5.0 (#1798)
+c01f51b | author 2023-02-01T16:01:29+00:00 | commit 2023-02-01T16:01:29+00:00 | Bump actions/cache from 3.2.3 to 3.2.4
+1cc0b63 | author 2023-02-01T16:01:23+00:00 | commit 2023-02-01T16:01:23+00:00 | Bump actions/setup-python from 4.4.0 to 4.5.0
+96a83e9 | author 2023-01-20T13:35:30-08:00 | commit 2023-01-20T13:35:30-08:00 | Merge branch '3.1.x'
+795ab3d | author 2023-01-20T13:34:34-08:00 | commit 2023-01-20T13:34:34-08:00 | build, provenance, publish workflow (#1794)
+50a5fd4 | author 2023-01-20T11:07:11-08:00 | commit 2023-01-20T11:07:11-08:00 | move and update flake8 config
+102ba5d | author 2023-01-20T09:02:05-08:00 | commit 2023-01-20T09:02:05-08:00 | build, provenance, publish workflow
+05a5f81 | author 2023-01-19T18:22:50-08:00 | commit 2023-01-19T18:22:50-08:00 | switch to pyproject.toml (#1793)
+8ed8e1d | author 2023-01-19T17:49:35-08:00 | commit 2023-01-19T18:17:03-08:00 | fix mypy strict findings
+614b045 | author 2023-01-19T17:27:15-08:00 | commit 2023-01-19T18:17:03-08:00 | ignore bugbear opinion
+a9c8111 | author 2023-01-19T17:27:01-08:00 | commit 2023-01-19T18:17:03-08:00 | switch to pyproject.toml
+048a068 | author 2023-01-19T17:18:57-08:00 | commit 2023-01-19T17:18:57-08:00 | Merge remote-tracking branch 'origin/3.1.x'
+89eec1c | author 2023-01-09T14:51:55-08:00 | commit 2023-01-09T14:51:55-08:00 | set workflow permissions
+495b889 | author 2023-01-09T14:51:38-08:00 | commit 2023-01-09T14:51:38-08:00 | Merge branch '3.1.x'
+623df9b | author 2023-01-09T14:50:52-08:00 | commit 2023-01-09T14:50:52-08:00 | update tested python versions (#1790)
+7821510 | author 2023-01-09T14:47:15-08:00 | commit 2023-01-09T14:47:15-08:00 | update tested python versions
+80e7a83 | author 2023-01-03T08:23:02-07:00 | commit 2023-01-03T08:23:02-07:00 | Bump actions/cache from 3.0.11 to 3.2.2 (#1787)
+e46be11 | author 2023-01-03T08:22:53-07:00 | commit 2023-01-03T08:22:53-07:00 | Bump dessant/lock-threads from 3 to 4 (#1786)
+45c23ea | author 2023-01-01T16:01:00+00:00 | commit 2023-01-01T16:01:00+00:00 | Bump actions/cache from 3.0.11 to 3.2.2
+e026c72 | author 2023-01-01T16:00:56+00:00 | commit 2023-01-01T16:00:56+00:00 | Bump dessant/lock-threads from 3 to 4
+36b601f | author 2022-12-29T10:39:27-08:00 | commit 2022-12-29T10:39:27-08:00 | Merge branch '3.1.x'
+3fadee0 | author 2022-12-29T10:39:00-08:00 | commit 2022-12-29T10:39:00-08:00 | update dependencies
+5b13cea | author 2022-12-29T10:56:15-07:00 | commit 2022-12-29T10:56:15-07:00 | ignore flake8-bugbear B905 (#1784)
+522391c | author 2022-12-29T15:43:44+01:00 | commit 2022-12-29T09:54:02-08:00 | ignore flake8-bugbear B905
+e048605 | author 2022-12-08T09:25:47-08:00 | commit 2022-12-08T09:25:47-08:00 | [pre-commit.ci] pre-commit autoupdate (#1772)
+7e691ed | author 2022-12-06T00:35:35+00:00 | commit 2022-12-06T00:35:35+00:00 | [pre-commit.ci] pre-commit autoupdate
+6a8246b | author 2022-11-07T20:38:40-08:00 | commit 2022-11-07T20:38:40-08:00 | [pre-commit.ci] pre-commit autoupdate (#1756)
+ae53ea5 | author 2022-11-01T10:23:17-07:00 | commit 2022-11-01T10:23:17-07:00 | Bump actions/cache from 3.0.9 to 3.0.11 (#1750)
+46298e0 | author 2022-11-01T06:53:00-07:00 | commit 2022-11-01T06:53:00-07:00 | [pre-commit.ci] pre-commit autoupdate (#1748)
+1746bcd | author 2022-10-25T07:09:36-07:00 | commit 2022-10-25T07:09:36-07:00 | Update templates.rst (#1742)
+3ccc61b | author 2022-10-25T09:33:24-04:00 | commit 2022-10-25T09:33:24-04:00 | Update templates.rst
+5d9ece6 | author 2022-10-13T09:12:06-07:00 | commit 2022-10-13T09:12:06-07:00 | Merge branch '3.1.x'
+bf25151 | author 2022-10-13T09:11:38-07:00 | commit 2022-10-13T09:11:38-07:00 | Show how {% filter %} can take filter arguments (#1733)
+b1bb29d | author 2022-10-12T14:54:21-07:00 | commit 2022-10-13T09:09:49-07:00 | Show how {% filter %} can take filter arguments
+0a10079 | author 2022-10-13T09:08:56-07:00 | commit 2022-10-13T09:08:56-07:00 | update dev dependencies
+e740cc6 | author 2022-10-02T07:03:32-07:00 | commit 2022-10-02T07:03:32-07:00 | Bump actions/cache from 3.0.8 to 3.0.9 (#1729)
+c436c9f | author 2022-10-02T07:03:21-07:00 | commit 2022-10-02T07:03:21-07:00 | [pre-commit.ci] pre-commit autoupdate (#1716)
+9fde7eb | author 2022-09-02T15:11:15+02:00 | commit 2022-09-02T06:11:15-07:00 | Update pylons url in documentation (#1715)
+15e4959 | author 2022-09-01T09:09:06-07:00 | commit 2022-09-01T09:09:06-07:00 | Bump actions/cache from 3.0.5 to 3.0.8 (#1713)
+997f7f5 | author 2022-08-02T02:44:14+02:00 | commit 2022-08-01T17:44:14-07:00 | Replacing os.path.sep with os.sep in loader (#1698)

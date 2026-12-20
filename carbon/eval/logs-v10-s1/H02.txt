@@ -1,0 +1,36 @@
+8fc6d38 | author 2023-11-11T10:14:30+01:00 | commit 2023-11-11T10:14:30+01:00 | Merge pull request #45 from Ekkosun/main
+3253cc4 | author 2023-11-11T15:16:29+08:00 | commit 2023-11-11T15:16:29+08:00 | fix compile error "storage size of 'hints' isn't know"
+f63b7ae | author 2023-11-10T19:25:44+01:00 | commit 2023-11-10T19:25:44+01:00 | Merge pull request #41 from how2051/main
+82c5468 | author 2023-11-10T17:05:15+01:00 | commit 2023-11-10T17:05:24+01:00 | Clarify snprintf() check.
+d90aff3 | author 2023-11-10T17:21:14+08:00 | commit 2023-11-10T17:21:14+08:00 | fix typo in Makefile
+5bd10ad | author 2023-11-10T09:53:33+01:00 | commit 2023-11-10T09:53:33+01:00 | Merge pull request #37 from Howe829/clean
+cfea88d | author 2023-11-10T09:52:27+01:00 | commit 2023-11-10T09:52:32+01:00 | Discourage PRs that will be discarded.
+1962b33 | author 2023-11-10T09:34:16+01:00 | commit 2023-11-10T09:34:16+01:00 | Fix maxclient updating (issue #39).
+68e9362 | author 2023-11-10T11:25:35+08:00 | commit 2023-11-10T11:25:35+08:00 | Update .gitignore
+faf54ed | author 2023-11-10T09:42:21+08:00 | commit 2023-11-10T09:42:21+08:00 | Clean smallchat-client
+1721326 | author 2023-11-09T13:28:41+01:00 | commit 2023-11-09T13:28:41+01:00 | README: second episode linked.
+3b57d6e | author 2023-11-09T13:21:55+01:00 | commit 2023-11-09T13:21:55+01:00 | Initial minimal client.
+a056eee | author 2023-11-07T19:24:36+01:00 | commit 2023-11-07T19:24:36+01:00 | Unify cleanup / return from TCPConnect().
+2e50ab5 | author 2023-11-04T22:11:18+01:00 | commit 2023-11-04T22:11:18+01:00 | Implement TCPConnect().
+e6bff67 | author 2023-11-04T11:31:48+01:00 | commit 2023-11-04T11:31:48+01:00 | Name the server program more explicitly.
+2319d4f | author 2023-11-04T10:55:51+01:00 | commit 2023-11-04T10:55:59+01:00 | Put general library stuff outside smallchat.c.
+f6c3c9e | author 2023-11-03T10:53:17+01:00 | commit 2023-11-03T10:53:17+01:00 | Merge pull request #12 from pauloxnet/issues/README
+55c7544 | author 2023-11-03T10:52:23+01:00 | commit 2023-11-03T10:52:23+01:00 | Merge pull request #7 from juniorohanyere/main
+7b7e8fd | author 2023-11-03T10:51:42+01:00 | commit 2023-11-03T10:51:42+01:00 | Merge pull request #16 from zhangkai803/main
+a32ff38 | author 2023-10-30T18:37:57+08:00 | commit 2023-11-03T17:49:42+08:00 | add: .gitignore
+6fa4cf5 | author 2023-11-03T09:29:47+01:00 | commit 2023-11-03T09:29:47+01:00 | Fixes some typos in the README
+9b95129 | author 2023-11-03T00:45:09+01:00 | commit 2023-11-03T00:45:09+01:00 | corrected typographical error in line 62
+c92208f | author 2023-11-02T22:38:09+01:00 | commit 2023-11-02T22:38:09+01:00 | Merge pull request #4 from eltociear/patch-1
+e9b8ec2 | author 2023-11-02T22:37:36+01:00 | commit 2023-11-02T22:37:36+01:00 | Check snprintf() return value for overflow. Fixes #6.
+5f6f5a5 | author 2023-11-02T19:39:20+01:00 | commit 2023-11-02T19:39:20+01:00 | README: future plans.
+6ee6e4e | author 2023-11-01T17:57:41+01:00 | commit 2023-11-01T17:57:41+01:00 | Remove Redis name from cut&pasted license.
+c065606 | author 2023-11-01T17:28:34+01:00 | commit 2023-11-01T17:28:34+01:00 | README: Link to YouTube video.
+2c97954 | author 2023-11-01T12:00:40+09:00 | commit 2023-11-01T12:00:40+09:00 | Fix typo in smallchat.c
+163b048 | author 2023-10-31T21:02:33+01:00 | commit 2023-10-31T21:02:33+01:00 | README: typo.
+5a978ab | author 2023-10-31T20:51:47+01:00 | commit 2023-10-31T20:51:47+01:00 | README expanded.
+31efacd | author 2023-10-28T09:34:02+02:00 | commit 2023-10-28T09:34:02+02:00 | README: Fix a few typos.
+9d76006 | author 2023-10-28T09:22:23+02:00 | commit 2023-10-28T09:22:23+02:00 | README / Makefile added.
+23f2ce1 | author 2023-10-28T09:12:48+02:00 | commit 2023-10-28T09:12:48+02:00 | /nick command.
+89f4078 | author 2023-10-27T23:22:28+02:00 | commit 2023-10-27T23:22:28+02:00 | Basic chat server operations.
+1061212 | author 2023-10-27T22:08:41+02:00 | commit 2023-10-27T22:08:41+02:00 | Basic core of functions. Still no server logic.
+d4348ee | author 2023-10-27T17:34:55+02:00 | commit 2023-10-27T17:34:55+02:00 | Networking functions.

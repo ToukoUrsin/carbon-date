@@ -1,0 +1,166 @@
+27e3d20 | author 2024-10-15T18:04:50+01:00 | commit 2024-11-14T11:04:50-06:00 | feat: Generate V6 from custom time (#172)
+51d6404 | author 2024-07-07T10:37:17-04:00 | commit 2024-08-06T07:37:17-07:00 | feat: add error types for better validation (#166)
+179c01c | author 2024-06-01T09:23:50-07:00 | commit 2024-07-01T11:23:50-05:00 | docs: upd links to rfc9562 (#162)
+274e612 | author 2024-06-02T00:15:43+08:00 | commit 2024-07-01T11:15:43-05:00 | feat: add Compare function (#163)
+e2cd4ee | author 2024-05-05T02:39:21+09:00 | commit 2024-06-03T12:39:21-05:00 | fix: incorrect timestamp in uuid v6 (#161)
+7467edd | author 2024-01-24T01:41:49+09:00 | commit 2024-02-22T10:41:49-06:00 | fix: use MustParse("xxx") instead of Must(Parse("xxxx")) (#106)
+1cc4881 | author 2024-01-13T17:07:22+01:00 | commit 2024-02-12T10:07:22-06:00 | docs: fixing typos (#156)
+bbcf4ca | author 2023-12-24T11:54:04-07:00 | commit 2024-01-23T11:54:04-07:00 | chore(master): release 1.6.0 (#151)
+07ce727 | author 2023-12-17T23:12:18+08:00 | commit 2024-01-16T09:12:18-06:00 | chore(tests):  add strict monotonicity test case for uuid v7. (#154)
+442be51 | author 2023-12-13T20:22:15+01:00 | commit 2024-01-12T13:22:15-06:00 | fix: fix typo in version 7 uuid documentation (#153)
+34af2c0 | author 2023-12-12T16:41:20-03:00 | commit 2024-01-11T12:41:20-07:00 | ci: set token permissions to github workflows (#143)
+e39c534 | author 2023-12-13T02:16:31+08:00 | commit 2024-01-11T12:16:31-06:00 | fix: Monotonicity in UUIDv7 (#150)
+5f0ebda | author 2023-12-11T00:54:05+08:00 | commit 2024-01-09T16:54:05+00:00 | feat: add Max UUID constant (#149)
+0d17987 | author 2023-11-12T11:21:37-06:00 | commit 2023-12-12T11:21:37-06:00 | chore(master): release 1.5.0 (#145)
+2fd52ab | author 2023-11-12T01:19:23+01:00 | commit 2023-12-11T18:19:23-06:00 | feat: Validate UUID without creating new UUID (#141)
+f016e21 | author 2023-10-25T07:50:18+08:00 | commit 2023-11-23T17:50:18-06:00 | add uuid version 6 and 7 (#139)
+f2b9585 | author 2023-09-26T15:24:04+00:00 | commit 2023-10-26T15:24:04+00:00 | chore(master): release 1.4.0 (#134)
+5a59a6c | author 2023-09-26T10:12:40-05:00 | commit 2023-10-26T10:12:40-05:00 | Clarify the documentation of Parse to state its job is to parse, not validate, strings. (#135)
+c537bdc | author 2023-09-26T10:07:35-04:00 | commit 2023-10-26T09:07:35-05:00 | feat: UUIDs slice type with Strings() convenience method (#133)
+099f27b | author 2023-08-22T15:50:21+03:00 | commit 2023-09-21T07:50:21-05:00 | docs: fix a typo in CONTRIBUTING.md (#130)
+11a6bd0 | author 2023-07-23T08:58:23-07:00 | commit 2023-08-22T08:58:23-07:00 | chore(tests): add Fuzz tests (#128)
+d35e968 | author 2023-07-22T22:32:02+04:00 | commit 2023-08-21T11:32:02-07:00 | chore(tests): Add json.Unmarshal test with empty value cases (#116)
+51fa6b0 | author 2023-07-22T09:29:15-07:00 | commit 2023-08-21T09:29:15-07:00 | chore(master): release 1.3.1 (#127)
+6f3eebd | author 2023-07-19T11:25:53-07:00 | commit 2023-08-18T11:25:53-07:00 | fix(ci): switch to release-please app (#126)
+7cfdd8c | author 2023-07-19T10:07:14-07:00 | commit 2023-08-18T10:07:14-07:00 | chore(ci): configure release-please, update contrib (#122)
+98086b1 | author 2023-07-19T10:05:16-07:00 | commit 2023-08-18T10:05:16-07:00 | chore(ci): add apidiff check for API compatibility (#123)
+362ce90 | author 2023-07-19T19:00:04+03:00 | commit 2023-08-18T16:00:04+00:00 | docs: change godoc URL in README (#124)
+f5f351c | author 2023-07-18T21:32:03-05:00 | commit 2023-08-18T02:32:03+00:00 | docs: update link to RFC 4122 (#93)
+7d6d503 | author 2023-07-19T03:18:05+01:00 | commit 2023-08-18T02:18:05+00:00 | docs: shell format go tool command (#111)
+54cedfc | author 2023-07-19T02:04:03+03:00 | commit 2023-08-17T23:04:03+00:00 | docs: fix typo node_js docs (#117)
+4d7d76a | author 2023-07-18T17:18:03-04:00 | commit 2023-08-17T21:18:03+00:00 | fix: Use .EqualFold() to parse urn prefixed UUIDs (#118)
+f48ab94 | author 2023-07-18T07:29:09-05:00 | commit 2023-08-17T07:29:09-05:00 | Merge pull request #121 from noahdietz/setup-codeowners-and-actions
+5233519 | author 2023-07-17T17:00:26-07:00 | commit 2023-08-16T19:00:26-05:00 | chore(ci): add Action-based tests (#121)
+21ea6fc | author 2023-07-17T15:34:50-07:00 | commit 2023-08-16T15:34:50-07:00 | fix go1.20 resolving to go1.2
+5045494 | author 2023-07-17T15:28:36-07:00 | commit 2023-08-16T15:31:33-07:00 | chore(ci): add Action-based tests
+3e0b31b | author 2021-06-12T17:33:52-05:00 | commit 2021-07-12T17:33:52-05:00 | Minor cleanup.
+770de4d | author 2021-06-12T17:15:33-05:00 | commit 2021-07-12T17:15:33-05:00 | Remove TestConformance from null_test.go.  It was useful to demonstrate the marshaling/unmarshaling was produced the output I expected.
+3310505 | author 2021-06-12T18:10:02-04:00 | commit 2021-07-12T17:10:02-05:00 | feat(uuid): Added support for NullUUID (#76)
+565f492 | author 2021-06-08T18:05:48+03:00 | commit 2021-07-08T10:05:48-05:00 | Add randomness pool mode for V4 UUID (#80)
+d3350a3 | author 2021-03-01T08:36:51+07:00 | commit 2021-03-30T20:36:51-05:00 | feat: add public matcher function for custom error type invalidLengthError (#78)
+8bb8bb3 | author 2020-12-23T13:20:15-05:00 | commit 2021-01-22T12:20:15-06:00 | Add NewString Func (#73)
+3fc53ef | author 2020-12-16T03:27:13+03:00 | commit 2021-01-14T18:27:13-06:00 | hash.go hash error covered and linter error fixed (#71)
+2d4f55f | author 2020-12-15T18:24:32-06:00 | commit 2021-01-14T18:24:32-06:00 | Update sql.go (#72)
+1329ae3 | author 2020-12-06T04:17:18+09:00 | commit 2021-01-04T13:17:18-06:00 | Reduce custom error allocation (#70)
+d06afc7 | author 2020-11-30T20:35:21+01:00 | commit 2020-12-30T13:35:21-06:00 | Use a custom error type for invalid lengths, replacing `fmt.Errorf` (#69)
+6a615c8 | author 2020-06-02T21:56:42+03:00 | commit 2020-07-02T13:56:42-05:00 | Fix race in NewUUID() (#64)
+9cdf098 | author 2020-04-19T16:17:26+02:00 | commit 2020-05-19T09:17:26-05:00 | refactor (*UUID).UnmarshalText (#58)
+4c01577 | author 2020-03-01T09:53:17+08:00 | commit 2020-03-30T20:53:17-05:00 | Resolved code issues of gofmt and golint (#55)
+2235d4e | author 2020-02-10T20:34:31-05:00 | commit 2020-03-11T20:34:31-05:00 | Merge pull request #53 from KosToZyB/master
+0834427 | author 2020-02-03T18:59:31+04:00 | commit 2020-03-04T18:59:31+04:00 | Update README.md
+50ab50e | author 2019-03-17T12:24:45-05:00 | commit 2019-04-16T12:24:45-05:00 | Merge pull request #44 from trabetti/master
+011f72b | author 2019-02-11T22:16:45+02:00 | commit 2019-03-13T22:16:45+02:00 | remove uuid_source
+004f77f | author 2019-01-29T16:21:34+02:00 | commit 2019-02-28T16:21:34+02:00 | use strings.NewReader() instead of math/rand.Rand
+815f128 | author 2019-01-29T15:02:10+02:00 | commit 2019-02-28T15:02:10+02:00 | Merge branch 'master' of https://github.com/google/uuid
+48c2430 | author 2019-01-29T14:59:24+02:00 | commit 2019-02-28T14:59:24+02:00 | reused version4 NewRandom() and added better testing
+c0f9357 | author 2019-01-28T15:05:49-06:00 | commit 2019-02-27T15:05:49-06:00 | Add darkfeline's change to set ifname if no interface is found.
+14b5b13 | author 2019-01-27T09:40:33+02:00 | commit 2019-02-26T09:40:33+02:00 | simplify test
+b719d3a | author 2019-01-21T09:43:18+02:00 | commit 2019-02-20T09:43:18+02:00 | added source to enable concurrent reproducible usage
+bfffd96 | author 2018-08-18T09:00:05-05:00 | commit 2018-09-17T09:00:05-05:00 | Merge pull request #38 from dmitris/go-mod
+fde2fc0 | author 2018-08-18T15:06:12+02:00 | commit 2018-09-17T15:06:12+02:00 | add go.mod file
+b7bbf7c | author 2018-08-18T07:36:52-05:00 | commit 2018-09-17T07:36:52-05:00 | Merge pull request #37 from google/borman
+cef859b | author 2018-08-10T18:38:29-05:00 | commit 2018-09-09T18:38:29-05:00 | Add parsing support for:
+54f5379 | author 2018-07-29T13:15:55-05:00 | commit 2018-08-28T13:15:55-05:00 | Merge pull request #35 from OrlovEvgeny/master
+223fd00 | author 2018-07-29T13:14:23-05:00 | commit 2018-08-28T13:14:23-05:00 | Merge pull request #26 from martinlindhe/mustparse
+a298760 | author 2018-07-28T15:42:32-05:00 | commit 2018-08-27T15:42:32-05:00 | Remove leftover comment. Fix reamde to no longer say this is experimental. The API is not going to change.
+a752b28 | author 2018-07-25T16:43:38+03:00 | commit 2018-08-24T16:43:38+03:00 | edit slice
+1d9cdc0 | author 2017-10-30T11:10:14-08:00 | commit 2017-11-29T11:10:14-08:00 | Merge pull request #28 from elliott5/gopherjs
+fc267f2 | author 2017-10-30T12:54:27+00:00 | commit 2017-11-29T12:54:27+00:00 | remove net when targeting JS
+0f3f186 | author 2017-10-23T08:26:18-08:00 | commit 2017-11-22T08:26:18-08:00 | Merge pull request #27 from martinlindhe/master
+7fd14f0 | author 2017-10-23T06:47:31+01:00 | commit 2017-11-22T06:47:31+01:00 | fix some typos
+631676f | author 2017-10-23T06:30:19+01:00 | commit 2017-11-22T06:30:19+01:00 | remove false claim about NewRandom() panic, pointed out in https://github.com/google/uuid/issues/12\#issue-232965368
+cd98847 | author 2017-10-23T06:20:00+01:00 | commit 2017-11-22T06:20:00+01:00 | add MustParse(), which returns an UUID or panics
+b5b90d4 | author 2017-10-23T06:14:10+01:00 | commit 2017-11-22T06:14:10+01:00 | make 'go vet' happy
+6f9ce52 | author 2017-10-14T08:03:52-08:00 | commit 2017-11-13T08:03:52-08:00 | Merge pull request #23 from loderunner/master
+854fbee | author 2017-10-11T21:33:01+01:00 | commit 2017-11-10T21:33:01+01:00 | add FromBytes constructor
+8c9fe5b | author 2017-09-19T10:36:51-07:00 | commit 2017-10-19T10:36:51-07:00 | Merge pull request #22 from kortschak/constant
+e3bcf2e | author 2017-09-19T14:04:08+10:30 | commit 2017-10-19T15:34:32+10:30 | Remove never-true conditional
+9e45928 | author 2017-07-15T07:36:39-07:00 | commit 2017-08-14T07:36:39-07:00 | Merge pull request #17 from Kerrigan29a/patch-1
+b5937e4 | author 2017-07-13T17:57:52+01:00 | commit 2017-08-12T17:57:52+01:00 | A little error in the documentation of dce.go
+fd94854 | author 2017-06-28T10:43:18-07:00 | commit 2017-07-28T10:43:18-07:00 | Merge pull request #16 from KonstantinCodes/typos
+5c5c8f3 | author 2017-06-28T14:14:46+02:00 | commit 2017-07-28T14:14:46+02:00 | Typos suggested by @corburn
+54be6dd | author 2017-06-24T08:24:35-07:00 | commit 2017-07-24T08:24:35-07:00 | Merge pull request #15 from sjeandeaux/test/data-egals-data
+b312741 | author 2017-06-21T14:30:00+02:00 | commit 2017-07-23T17:01:55+02:00 | [test] compare two slices of bytes thanks @maknihamdi
+d20131b | author 2017-06-10T07:57:55-07:00 | commit 2017-07-10T07:57:55-07:00 | Merge pull request #13 from oreqizer/patch-1
+7494c48 | author 2017-06-07T12:56:32+02:00 | commit 2017-07-07T12:56:32+02:00 | version4: Typo in 'New' doc
+7d8dd3d | author 2017-02-04T06:51:42-08:00 | commit 2017-03-06T06:51:42-08:00 | Merge pull request #11 from thatguystone/master
+1b032e7 | author 2017-02-01T14:59:38-08:00 | commit 2017-03-03T14:59:38-08:00 | sql: Support nil values
+0f27134 | author 2017-02-01T14:58:01-08:00 | commit 2017-03-03T14:58:01-08:00 | sql: Remove redundant type asserts
+67264b1 | author 2016-10-29T11:12:14-08:00 | commit 2016-11-28T11:12:14-08:00 | Update .travis.yml
+d303d40 | author 2016-10-01T10:08:01-07:00 | commit 2016-10-31T10:08:01-07:00 | Merge pull request #9 from syohex/correct-rfc-number
+41d9e1f | author 2016-06-08T13:55:56+09:00 | commit 2016-07-08T13:55:56+09:00 | Correct RFC number
+51ed478 | author 2016-01-30T06:24:49-08:00 | commit 2016-02-29T06:24:49-08:00 | Fix type
+46d7404 | author 2016-01-30T06:19:06-08:00 | commit 2016-02-29T06:19:06-08:00 | Merge branch 'master' of https://github.com/google/uuid
+970e774 | author 2016-01-30T06:13:44-08:00 | commit 2016-02-29T06:13:44-08:00 | Merge branch 'master' of https://github.com/google/uuid
+1dec18d | author 2016-01-30T06:12:54-08:00 | commit 2016-02-29T06:12:54-08:00 | Merge pull request #5 from bmatsuo/bmatsuo/no-unsafe-parsing
+f5c5851 | author 2016-01-30T06:10:02-08:00 | commit 2016-02-29T06:10:02-08:00 | Merge pull request #7 from bmatsuo/bmatsuo/godoc-fixes
+e38dad0 | author 2016-01-30T06:07:51-08:00 | commit 2016-02-29T06:07:51-08:00 | Remove underscores form private variables.
+85cc2cd | author 2016-01-30T06:04:36-08:00 | commit 2016-02-29T06:04:36-08:00 | Bring naming of exported values inline with current Go practice.
+ed36179 | author 2016-01-29T01:20:19-08:00 | commit 2016-02-28T01:20:19-08:00 | small change to NewUUID return docs
+1ea1db3 | author 2016-01-29T01:03:09-08:00 | commit 2016-02-28T01:03:09-08:00 | make receiver names for marshal.go methods consistent with other UUID methods
+8ee7921 | author 2016-01-29T00:52:46-08:00 | commit 2016-02-28T00:52:46-08:00 | misc godoc fixes
+89da4e7 | author 2016-01-27T07:54:41-08:00 | commit 2016-02-26T07:54:41-08:00 | Merge pull request #6 from bmatsuo/bmatsuo/fix-file-perms
+e65fdba | author 2016-01-27T07:53:54-08:00 | commit 2016-02-26T07:53:54-08:00 | Merge pull request #3 from bmatsuo/bmatsuo/generic-must-function
+0a48532 | author 2016-01-26T22:43:40-08:00 | commit 2016-02-25T22:45:49-08:00 | remove the spurious executable bit from go source files
+9bd7a33 | author 2016-01-26T21:36:20-08:00 | commit 2016-02-25T21:48:37-08:00 | optimize internal parsing function -- avoid unsafe []byte parsing
+cc35708 | author 2016-01-26T20:53:24-08:00 | commit 2016-02-25T20:56:08-08:00 | cosmetic change for NIL return value
+205395c | author 2016-01-25T11:47:34-08:00 | commit 2016-02-25T20:56:08-08:00 | create NewRandom func consistent with other version constructors
+8f62510 | author 2016-01-25T11:34:15-08:00 | commit 2016-02-25T20:56:08-08:00 | replace `Must*` funcs with a single generic Must func
+cf17fb9 | author 2016-01-26T19:51:46-08:00 | commit 2016-02-25T19:51:46-08:00 | Remove json.go
+ebfba69 | author 2016-01-20T12:57:29-08:00 | commit 2016-02-19T12:57:29-08:00 | Update readme to make sure people know the API might change.
+18d00d9 | author 2016-01-20T12:30:25-08:00 | commit 2016-02-19T12:30:25-08:00 | Change a UUID from []byte to [16]byte along with other API changes.
+1661dfc | author 2016-01-17T15:19:02-08:00 | commit 2016-02-16T15:19:02-08:00 | Update paths
+fd5d088 | author 2016-01-13T08:11:50-08:00 | commit 2016-02-12T08:11:50-08:00 | Merge pull request #24 from bmatsuo/bmatsuo/array-conversions
+9f8749c | author 2016-01-13T07:59:08-08:00 | commit 2016-02-12T08:02:43-08:00 | add method Array.String()
+cf64a01 | author 2016-01-12T12:25:42-08:00 | commit 2016-02-11T12:26:40-08:00 | don't slice arrays to test their values
+51b1e9e | author 2016-01-12T12:00:09-08:00 | commit 2016-02-11T12:00:09-08:00 | define Array type to convert UUIDs to/from map keys.
+907d9ba | author 2016-01-10T11:07:13-08:00 | commit 2016-02-09T11:07:13-08:00 | Merge pull request #14 from shawnps/patch-1
+b1e42b6 | author 2016-01-10T11:06:20-08:00 | commit 2016-02-09T11:06:20-08:00 | Merge pull request #16 from theory/driver.Valuer
+13d911f | author 2016-01-10T10:59:13-08:00 | commit 2016-02-09T10:59:13-08:00 | Revert godoc link
+0fbb61d | author 2016-01-10T10:54:59-08:00 | commit 2016-02-09T10:54:59-08:00 | Add build status
+fa13d27 | author 2016-01-10T10:27:59-08:00 | commit 2016-02-09T10:27:59-08:00 | Add travis-ci configuration for testing.
+131156c | author 2016-01-10T10:14:57-08:00 | commit 2016-02-09T10:14:57-08:00 | Merge pull request #13 from bmatsuo/optimizations
+a12341c | author 2016-01-10T09:58:31-08:00 | commit 2016-02-09T09:58:31-08:00 | Fix govet issues and make node.go thread safe.
+bf12a77 | author 2016-01-10T08:02:55-08:00 | commit 2016-02-09T08:02:55-08:00 | Merge pull request #23 from jboverfelt/sql-test
+94e0579 | author 2015-09-14T15:59:59+09:00 | commit 2016-02-09T14:15:05+09:00 | use Error rather than Errorf when there are no formatting directives
+7e4fbff | author 2016-01-09T15:46:22-08:00 | commit 2016-02-08T15:47:57-08:00 | De-dupe comment.
+1eb0508 | author 2015-10-25T15:42:06-08:00 | commit 2016-02-08T15:47:57-08:00 | Value() is on UUID, not *UUID.
+4baf54d | author 2015-10-25T14:39:54-08:00 | commit 2016-02-08T15:47:57-08:00 | Add support for driver.Valuer.
+8091162 | author 2016-01-09T18:28:58-05:00 | commit 2016-02-08T18:28:58-05:00 | Fix broken test and update tests to include coverage for empty uuid scenarios
+31bbf82 | author 2016-01-09T13:05:45-08:00 | commit 2016-02-08T13:05:45-08:00 | Merge pull request #19 from dansouza/master
+c7545a9 | author 2016-01-09T08:53:31-08:00 | commit 2016-02-08T08:53:31-08:00 | Merge pull request #10 from wallclockbuilder/master
+df152c8 | author 2016-01-09T08:47:06-08:00 | commit 2016-02-08T08:47:06-08:00 | Merge pull request #17 from shawnps/patch-4
+e812d62 | author 2016-01-09T08:46:39-08:00 | commit 2016-02-08T08:46:39-08:00 | Merge pull request #20 from shawnps/patch-5
+705b14d | author 2016-01-09T08:46:13-08:00 | commit 2016-02-08T08:46:13-08:00 | Merge pull request #21 from cd1/patch-1
+39515a4 | author 2015-12-31T18:35:52-02:00 | commit 2016-01-30T18:35:52-02:00 | Fix documentation typo
+1d2f8f9 | author 2015-12-23T08:36:40-08:00 | commit 2016-01-22T08:36:40-08:00 | typo
+b69e403 | author 2015-12-22T23:52:00-05:00 | commit 2016-01-21T23:52:00-05:00 | altered uuid.Scan() so that it allows for empty UUIDs to be read properly (returning a null UUID value)
+4260dc9 | author 2015-12-01T15:05:18+09:00 | commit 2015-12-31T15:05:18+09:00 | fix typo
+d4cc195 | author 2015-11-15T07:05:54-08:00 | commit 2015-12-15T07:05:54-08:00 | Merge pull request #15 from jboverfelt/sql-byte-scan
+b85fa7d | author 2015-10-19T19:54:10-05:00 | commit 2015-11-18T19:54:10-05:00 | Attempt to scan []byte uuids larger than 16 bytes. Fixes #12
+e0d263e | author 2015-09-10T20:56:32-07:00 | commit 2015-10-10T22:08:33-07:00 | opitimize json interface methods
+545a6f9 | author 2015-09-10T19:30:43-07:00 | commit 2015-10-10T21:41:29-07:00 | remove redundant nil checks in UUID.String() and UUID.URN()
+c71ddf0 | author 2015-09-10T19:03:07-07:00 | commit 2015-10-10T21:41:29-07:00 | do not use fmt.Sprintf() in UUID.URN()
+696de7f | author 2015-09-10T18:32:16-07:00 | commit 2015-10-10T21:41:29-07:00 | do not use fmt.Sprintf() in UUID.String()
+26c87c2 | author 2015-09-10T14:00:45-07:00 | commit 2015-10-10T21:12:40-07:00 | use arrays in Parse() for reduced allocation cost and bounds checks
+158b707 | author 2015-09-10T13:59:31-07:00 | commit 2015-10-10T21:12:07-07:00 | benchmarks for Parse(), New(), String(), URN(), MarshalJSON, UnmarshalJSON()
+6c58cf3 | author 2015-07-25T14:28:02-07:00 | commit 2015-08-24T14:28:02-07:00 | Merge pull request #6 from jboverfelt/sql-scanner
+b68ad67 | author 2015-06-04T13:42:16-04:00 | commit 2015-08-24T16:47:56-04:00 | Implement database/sql's Scanner interface. Fixes #5
+ace15ce | author 2015-06-17T14:13:31+00:00 | commit 2015-07-17T14:13:31+00:00 | Create README.md
+3232d5e | author 2015-05-04T14:40:16-07:00 | commit 2015-06-03T14:40:16-07:00 | Remove unneeded lib directory
+6931f4a | author 2015-05-04T14:39:07-07:00 | commit 2015-06-03T14:39:07-07:00 | Move code up one directory
+553558a | author 2014-11-02T10:54:02-06:00 | commit 2014-12-02T10:54:02-06:00 | go-uuid: Fix JSON encoding for empty UUIDs
+45a3db8 | author 2014-11-01T10:02:42-08:00 | commit 2014-12-01T10:02:42-08:00 | Actually include the clock_seq fix
+c692c9d | author 2014-11-01T09:59:57-08:00 | commit 2014-12-01T09:59:57-08:00 | Hopefully actually add the new json files and seq_test.go file.
+65023b5 | author 2014-03-15T13:07:31-07:00 | commit 2014-04-14T13:07:31-07:00 | Cleanup
+bbdc71f | author 2014-03-15T13:05:23-07:00 | commit 2014-04-14T13:05:23-07:00 | Add locking around global time functions.
+d2f848c | author 2012-05-06T07:45:31-07:00 | commit 2012-06-05T07:45:31-07:00 | go-uuid: Make uuid_test.go independent of the system clock.
+366cfc7 | author 2012-04-29T18:05:31-05:00 | commit 2012-05-29T18:05:31-05:00 | go-uuid: Update to Go 1.
+ad9df34 | author 2011-07-11T15:23:39-07:00 | commit 2011-08-10T15:23:39-07:00 | uuid: format fix
+bbf6a0a | author 2011-07-11T15:21:56-07:00 | commit 2011-08-10T15:21:56-07:00 | uuid: fix comments
+3554b21 | author 2011-07-10T17:20:55-07:00 | commit 2011-08-09T17:20:55-07:00 | uuid: clean to use more idiomatic names
+b3f0aa6 | author 2011-07-09T23:14:13-07:00 | commit 2011-08-08T23:14:13-07:00 | Update the doc line.
+85bfb5a | author 2011-07-09T21:13:39-07:00 | commit 2011-08-08T21:13:39-07:00 | uuid: add doc.go file
+7d3c93f | author 2011-07-09T14:39:32-07:00 | commit 2011-08-08T14:39:32-07:00 | uuid: remove unneeded top level makefile
+a7ceb8c | author 2011-07-09T14:34:29-07:00 | commit 2011-08-08T14:34:29-07:00 | uuid: source re-organization
+ab3bf7f | author 2011-07-09T11:45:10-07:00 | commit 2011-08-08T11:45:10-07:00 | Initial checking of the go-uuid code.

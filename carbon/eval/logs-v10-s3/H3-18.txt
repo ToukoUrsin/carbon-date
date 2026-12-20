@@ -1,0 +1,300 @@
+4bf9500 | author 2026-12-13T07:37:36+01:00 | commit 2026-12-13T07:37:36+01:00 | Merge pull request #574 from Robotcell/docs/alternative-status-bars
+3fea13f | author 2026-12-12T01:04:23+03:00 | commit 2026-12-13T07:36:53+01:00 | TUTORIAL.md: add Alternative Status Bars section (polybar, taffybar)
+b5a4cce | author 2026-12-13T07:33:36+01:00 | commit 2026-12-13T07:33:36+01:00 | Merge pull request #575 from xmonad/haskell-ci-update
+7b83a7d | author 2026-12-12T18:06:10+00:00 | commit 2026-12-12T18:06:10+00:00 | ci: Regenerate haskell-ci
+65563df | author 2026-12-12T18:06:10+00:00 | commit 2026-12-12T18:06:10+00:00 | ci: Bump GHC patch versions in tested-with
+78bdc3b | author 2026-12-07T20:13:05+01:00 | commit 2026-12-07T20:13:05+01:00 | Merge pull request #566 from slotThe/libxcursor
+1b2e3ce | author 2026-09-11T15:03:08+02:00 | commit 2026-12-07T20:12:28+01:00 | nix: Link libXcursor in X11
+74c130e | author 2026-12-07T14:44:07+01:00 | commit 2026-12-07T14:44:07+01:00 | Merge pull request #573 from xmonad/dependabot/github_actions/cachix/install-nix-action-32
+d6fa862 | author 2026-11-29T00:02:25+00:00 | commit 2026-11-29T00:02:25+00:00 | build(deps): bump cachix/install-nix-action from 31 to 32
+1ed7242 | author 2026-11-19T06:26:20+00:00 | commit 2026-11-19T06:26:20+00:00 | man: Update
+ae71858 | author 2026-11-19T07:19:23+01:00 | commit 2026-11-19T07:19:23+01:00 | Merge pull request #572 from slotThe/rm-modernise
+cf2e5fd | author 2026-11-18T09:24:40+01:00 | commit 2026-11-18T09:36:49+01:00 | flake: Deprecate modernise
+7d51cb0 | author 2026-10-17T07:44:39+00:00 | commit 2026-10-17T11:18:26+01:00 | ci: Regenerate haskell-ci
+284dd52 | author 2026-10-03T09:07:28+00:00 | commit 2026-10-03T13:07:56+01:00 | ci: Regenerate haskell-ci
+a8055cd | author 2026-09-26T19:59:45+03:00 | commit 2026-09-27T21:16:04-04:00 | Fix a typo 'though' -> 'through'
+a9a8b5c | author 2026-06-28T00:02:25+00:00 | commit 2026-06-27T20:54:25-04:00 | build(deps): bump actions/cache from 5 to 6 in the actions group
+8f7d94f | author 2026-06-27T07:02:13+02:00 | commit 2026-06-27T07:02:13+02:00 | Merge pull request #563 from xmonad/haskell-ci-update
+aed0536 | author 2026-06-27T04:33:27+00:00 | commit 2026-06-27T04:33:27+00:00 | ci: Regenerate haskell-ci
+d15e086 | author 2026-06-21T00:02:25+00:00 | commit 2026-06-22T14:24:59+01:00 | build(deps): bump actions/checkout from 6 to 7 in the actions group
+a618fb3 | author 2026-04-18T04:06:38+00:00 | commit 2026-04-18T10:48:58+02:00 | ci: Regenerate haskell-ci
+a7e7df0 | author 2026-04-18T04:06:38+00:00 | commit 2026-04-18T10:48:58+02:00 | ci: Bump GHC patch versions in tested-with
+59107a6 | author 2026-03-14T03:53:10+00:00 | commit 2026-04-16T22:55:58+02:00 | ci: Regenerate haskell-ci
+f87bfb2 | author 2026-03-11T08:22:01+01:00 | commit 2026-03-11T08:22:01+01:00 | Merge pull request #559 from basil-conto/blc/freedesktop
+ceb1144 | author 2026-03-10T13:54:19+01:00 | commit 2026-03-10T21:16:13+01:00 | INSTALL, TUTORIAL: Update freedesktop.org links
+15a6978 | author 2026-03-07T20:16:39+01:00 | commit 2026-03-07T20:16:39+01:00 | cabal: Bump version to 0.18.1.9
+1a875b3 | author 2026-03-07T17:42:20+01:00 | commit 2026-03-07T17:42:37+01:00 | cabal: Bump version to 0.18.1
+0898137 | author 2026-03-02T23:20:32+00:00 | commit 2026-03-02T23:20:32+00:00 | Revert "ci: Regenerate haskell-ci (no HEADHACKAGE for 9.14)"
+25995d0 | author 2026-03-02T22:31:51+00:00 | commit 2026-03-02T23:15:15+00:00 | ci: Bump Hackage upload GHC version from 9.8 to 9.12
+17ed60c | author 2026-03-02T22:31:05+00:00 | commit 2026-03-02T23:15:15+00:00 | ci: Regenerate haskell-ci (bump haskell-ci, bump actions)
+1b72ff3 | author 2026-03-02T22:13:41+00:00 | commit 2026-03-02T23:15:15+00:00 | ci: Group (some) dependabot PRs
+aeadd75 | author 2026-01-10T03:40:27+00:00 | commit 2026-03-02T23:15:15+00:00 | ci: Regenerate haskell-ci (no HEADHACKAGE for 9.14)
+bb33042 | author 2026-01-07T21:54:17+01:00 | commit 2026-01-07T21:54:17+01:00 | Merge pull request #553 from xmonad/haskell-ci-update
+79cd7f4 | author 2026-01-07T20:52:45+01:00 | commit 2026-01-07T20:53:24+01:00 | ci: Add -Wno-incomplete-record-selectors to pedantic
+2abb0fb | author 2026-01-06T14:08:03+01:00 | commit 2026-01-06T14:08:03+01:00 | Merge pull request #549 from xmonad/dependabot/github_actions/actions/checkout-6
+c0238bb | author 2026-01-06T14:07:56+01:00 | commit 2026-01-06T14:07:56+01:00 | Merge pull request #550 from xmonad/dependabot/github_actions/actions/upload-artifact-6
+e2e4c67 | author 2026-01-06T14:07:48+01:00 | commit 2026-01-06T14:07:48+01:00 | Merge pull request #551 from xmonad/dependabot/github_actions/actions/cache-5
+bc29c06 | author 2026-01-03T03:42:25+00:00 | commit 2026-01-03T03:42:25+00:00 | ci: Regenerate haskell-ci
+d541bb1 | author 2026-01-03T03:42:25+00:00 | commit 2026-01-03T03:42:25+00:00 | ci: Bump GHC patch versions in tested-with
+3f0aea7 | author 2025-12-15T00:03:21+00:00 | commit 2025-12-15T00:03:21+00:00 | build(deps): bump actions/cache from 4 to 5
+6f9a563 | author 2025-12-15T00:03:15+00:00 | commit 2025-12-15T00:03:15+00:00 | build(deps): bump actions/upload-artifact from 5 to 6
+74ca54c | author 2025-12-15T00:03:12+00:00 | commit 2025-12-15T00:03:12+00:00 | build(deps): bump actions/checkout from 5 to 6
+dd4145d | author 2025-12-13T09:02:13+01:00 | commit 2025-12-13T09:02:13+01:00 | Merge pull request #548 from xmonad/haskell-ci-update
+a908594 | author 2025-12-13T03:31:23+00:00 | commit 2025-12-13T03:31:23+00:00 | ci: Regenerate haskell-ci
+97edef3 | author 2025-11-24T00:04:28+00:00 | commit 2025-11-23T21:04:03-05:00 | build(deps): bump actions/checkout from 5 to 6
+159c55d | author 2025-11-01T16:42:49+00:00 | commit 2025-11-01T16:44:21+00:00 | ci: Update haskell-ci-hackage.patch (bump actions/upload-artifact)
+888fc33 | author 2025-10-27T00:03:02+00:00 | commit 2025-10-26T20:09:50-04:00 | build(deps): bump actions/upload-artifact from 4 to 5
+734755a | author 2025-10-22T07:27:25+02:00 | commit 2025-10-22T07:27:25+02:00 | Merge pull request #540 from ffaf1/patch-1
+05069ad | author 2025-10-21T13:22:59+02:00 | commit 2025-10-21T13:22:59+02:00 | Update cabal install instructions
+e3cd2b2 | author 2025-10-05T23:27:15+01:00 | commit 2025-10-05T23:27:15+01:00 | Merge pull request #539 from xmonad/haskell-ci-update
+62ba7a6 | author 2025-10-05T15:40:31+00:00 | commit 2025-10-05T15:40:31+00:00 | ci: Regenerate haskell-ci
+f69404c | author 2025-10-05T15:40:31+00:00 | commit 2025-10-05T15:40:31+00:00 | ci: Bump GHC patch versions in tested-with
+da7e05b | author 2025-10-05T16:26:57+01:00 | commit 2025-10-05T16:32:10+01:00 | ci: Update haskell-ci-hackage.patch
+11d919c | author 2025-09-08T06:48:37+00:00 | commit 2025-09-08T06:48:37+00:00 | Merge pull request #538 from xmonad/dependabot/github_actions/actions/checkout-5
+3b83288 | author 2025-09-08T00:03:44+00:00 | commit 2025-09-08T00:03:44+00:00 | build(deps): bump actions/checkout from 4 to 5
+fbfb3c2 | author 2025-09-06T06:29:14+00:00 | commit 2025-09-06T06:29:14+00:00 | Merge pull request #535 from xmonad/haskell-ci-update
+bdea845 | author 2025-08-30T15:39:59+02:00 | commit 2025-09-06T08:20:16+02:00 | cabal+ci: Enable warnings locally
+65efd71 | author 2025-09-06T03:16:32+00:00 | commit 2025-09-06T03:16:32+00:00 | ci: Regenerate haskell-ci
+6834ac9 | author 2025-08-30T13:30:24+00:00 | commit 2025-08-30T13:30:24+00:00 | Merge pull request #537 from xmonad/dependabot/github_actions/actions/checkout-5
+d90330d | author 2025-08-18T01:05:02+00:00 | commit 2025-08-18T01:05:02+00:00 | build(deps): bump actions/checkout from 4 to 5
+8113e0f | author 2025-06-14T13:40:16-04:00 | commit 2025-06-14T13:53:09-04:00 | Fix a few minor spelling errors
+fa8f345 | author 2025-05-12T18:44:00+02:00 | commit 2025-05-12T18:44:00+02:00 | Merge pull request #532 from xmonad/haskell-ci-update
+799b0dc | author 2025-05-12T17:21:36+01:00 | commit 2025-05-12T17:34:47+01:00 | ci/nix: Drop weird magic URLs
+8ff0fb7 | author 2025-05-03T08:19:05+02:00 | commit 2025-05-12T17:34:47+01:00 | ci/nix: Switch to ubuntu-latest
+7a93f11 | author 2025-05-10T03:31:13+00:00 | commit 2025-05-10T03:31:13+00:00 | ci: Regenerate haskell-ci
+c605d09 | author 2025-05-10T03:31:13+00:00 | commit 2025-05-10T03:31:13+00:00 | ci: Bump GHC patch versions in tested-with
+ebf265a | author 2025-04-12T03:21:44+00:00 | commit 2025-04-13T16:57:14+01:00 | ci: Regenerate haskell-ci
+da4ef9e | author 2025-04-12T03:21:44+00:00 | commit 2025-04-13T16:57:14+01:00 | ci: Bump GHC patch versions in tested-with
+0d90d18 | author 2025-04-05T03:26:33+00:00 | commit 2025-04-05T08:36:03+01:00 | ci: Regenerate haskell-ci
+756643c | author 2025-03-31T08:24:37+00:00 | commit 2025-03-31T08:24:37+00:00 | Merge pull request #528 from xmonad/haskell-ci-update
+ca1ba91 | author 2025-03-29T03:18:46+00:00 | commit 2025-03-29T03:18:46+00:00 | ci: Regenerate haskell-ci
+f2d1efb | author 2025-03-22T05:40:39+00:00 | commit 2025-03-22T05:40:39+00:00 | Merge pull request #527 from xmonad/haskell-ci-update
+4173227 | author 2025-03-22T03:22:24+00:00 | commit 2025-03-22T03:22:24+00:00 | ci: Regenerate haskell-ci
+3a37d4c | author 2025-03-22T03:22:23+00:00 | commit 2025-03-22T03:22:23+00:00 | ci: Bump GHC patch versions in tested-with
+bd99fd5 | author 2025-03-17T06:40:57+00:00 | commit 2025-03-17T06:40:57+00:00 | Merge pull request #526 from xmonad/dependabot/github_actions/cachix/install-nix-action-31
+e9e1ad3 | author 2025-03-17T00:32:32+00:00 | commit 2025-03-17T00:32:32+00:00 | build(deps): bump cachix/install-nix-action from 30 to 31
+07d95ad | author 2025-02-22T03:10:54+00:00 | commit 2025-02-22T11:12:16+00:00 | ci: Regenerate haskell-ci
+39ae489 | author 2025-01-26T22:51:37+00:00 | commit 2025-01-26T22:51:37+00:00 | ci: Add GHC 9.8 (Stackage LTS 23) to Stack test matrix
+eae89e2 | author 2025-01-18T03:16:03+00:00 | commit 2025-01-25T09:36:33+00:00 | ci: Regenerate haskell-ci
+ab6648c | author 2025-01-18T03:16:03+00:00 | commit 2025-01-25T09:36:33+00:00 | ci: Bump GHC patch versions in tested-with
+5d73d29 | author 2025-01-02T21:10:55+00:00 | commit 2025-01-02T21:10:55+00:00 | man: Update
+1c57ed4 | author 2025-01-02T22:08:36+01:00 | commit 2025-01-02T22:08:36+01:00 | Merge pull request #523 from sol/cabal
+30d3f71 | author 2024-12-21T17:12:06+07:00 | commit 2024-12-21T21:57:58+07:00 | Add recompilation support via `cabal`
+81cf71d | author 2024-11-16T03:22:34+00:00 | commit 2024-11-16T05:44:27+00:00 | ci: Regenerate haskell-ci
+eba9e97 | author 2024-10-07T00:36:14+00:00 | commit 2024-10-07T18:20:22+02:00 | build(deps): bump cachix/install-nix-action from 29 to 30
+aadb8df | author 2024-09-30T08:56:21+02:00 | commit 2024-09-30T08:56:21+02:00 | Merge pull request #516 from xmonad/dependabot/github_actions/cachix/install-nix-action-v29
+053c798 | author 2024-09-30T00:21:37+00:00 | commit 2024-09-30T00:21:37+00:00 | build(deps): bump cachix/install-nix-action from V28 to 29
+a4140b9 | author 2024-09-16T00:28:40+00:00 | commit 2024-09-16T02:49:24+01:00 | build(deps): bump cachix/install-nix-action from V27 to 28
+dad56b0 | author 2024-09-15T18:36:03+02:00 | commit 2024-09-15T19:09:07-04:00 | fix: deprecated url literals
+a58ccac | author 2024-07-28T22:51:05-04:00 | commit 2024-07-29T14:20:35-04:00 | restore the main loop
+b1d9884 | author 2024-07-13T03:08:34+00:00 | commit 2024-07-13T06:21:17+01:00 | ci: Regenerate haskell-ci
+2ba1258 | author 2024-07-07T15:06:47+01:00 | commit 2024-07-07T15:07:49+01:00 | Bump lower bound for base
+bcf3bf6 | author 2024-07-07T07:35:41+02:00 | commit 2024-07-07T07:35:41+02:00 | Merge pull request #508 from xmonad/haskell-ci-update
+8b54c11 | author 2024-07-06T03:15:57+00:00 | commit 2024-07-06T03:15:57+00:00 | ci: Regenerate haskell-ci
+7de2d3e | author 2024-07-06T03:15:57+00:00 | commit 2024-07-06T03:15:57+00:00 | ci: Bump GHC patch versions in tested-with
+cfbf1ad | author 2024-05-21T21:44:29+01:00 | commit 2024-05-21T22:40:50+01:00 | ci: Bump actions/upload-artifact to v4
+21028ad | author 2024-05-21T21:32:58+01:00 | commit 2024-05-21T21:32:58+01:00 | Merge pull request #505 from xmonad/haskell-ci-update
+4be1718 | author 2024-05-18T03:12:42+00:00 | commit 2024-05-21T21:19:05+01:00 | ci: Regenerate haskell-ci
+edadb42 | author 2024-05-18T03:12:42+00:00 | commit 2024-05-21T21:19:05+01:00 | ci: Bump GHC patch versions in tested-with
+38a303e | author 2024-05-20T21:11:55+01:00 | commit 2024-05-20T21:12:38+01:00 | ci: gh-workflow-keepalive no longer needs a GITHUB_TOKEN input
+4620a70 | author 2024-05-20T15:38:34+02:00 | commit 2024-05-20T15:38:34+02:00 | Merge pull request #506 from xmonad/dependabot/github_actions/cachix/install-nix-action-27
+7d58821 | author 2024-05-20T01:00:14+00:00 | commit 2024-05-20T01:00:14+00:00 | build(deps): bump cachix/install-nix-action from 26 to 27
+f09d7aa | author 2024-05-13T11:36:40+01:00 | commit 2024-05-13T11:36:40+01:00 | ci: Expand stack test matrix
+cde1a25 | author 2024-04-27T16:51:25+02:00 | commit 2024-04-27T16:51:25+02:00 | Add details to ManageHook.hs docs (#504)
+383e3d6 | author 2024-04-21T12:44:05+02:00 | commit 2024-04-21T12:44:05+02:00 | Merge pull request #502 from xmonad/haskell-ci-update
+81a80b8 | author 2024-04-21T07:50:50+00:00 | commit 2024-04-21T07:50:50+00:00 | ci: Regenerate haskell-ci
+ce22dbf | author 2024-04-21T07:50:50+00:00 | commit 2024-04-21T07:50:50+00:00 | ci: Bump GHC patch versions in tested-with
+88102c0 | author 2024-03-23T07:45:36+01:00 | commit 2024-03-23T07:45:36+01:00 | Merge pull request #501 from xmonad/haskell-ci-update
+804bef7 | author 2024-03-23T03:16:30+00:00 | commit 2024-03-23T03:16:30+00:00 | ci: Regenerate haskell-ci
+746880e | author 2024-03-11T20:10:05+01:00 | commit 2024-03-11T20:10:05+01:00 | Merge pull request #499 from xmonad/dependabot/github_actions/cachix/install-nix-action-26
+82a7762 | author 2024-03-11T01:10:19+00:00 | commit 2024-03-11T01:10:19+00:00 | build(deps): bump cachix/install-nix-action from 25 to 26
+459f6af | author 2024-03-10T18:59:45+01:00 | commit 2024-03-10T16:42:24-04:00 | TUTORIAL: Mention X.U.Ungrab being unnecessary with 0.18.0
+88b4ad3 | author 2024-03-02T07:53:23+01:00 | commit 2024-03-02T07:53:23+01:00 | Merge pull request #495 from xmonad/haskell-ci-update
+7cb1476 | author 2024-03-02T03:14:55+00:00 | commit 2024-03-02T03:14:55+00:00 | ci: Regenerate haskell-ci
+0ed6a23 | author 2024-03-02T03:14:54+00:00 | commit 2024-03-02T03:14:54+00:00 | ci: Bump GHC patch versions in tested-with
+e554854 | author 2024-02-28T09:08:06+01:00 | commit 2024-02-28T09:08:16+01:00 | .mailmap: Update
+4b9ef59 | author 2024-02-15T10:41:17+00:00 | commit 2024-02-15T11:02:14+00:00 | ci: Adopt the liskin/gh-workflow-keepalive action
+5cf87c7 | author 2024-02-08T12:37:04+01:00 | commit 2024-02-08T12:37:04+01:00 | flake: Use types.str instead of types.string
+c3acee7 | author 2024-02-03T18:41:41+01:00 | commit 2024-02-03T18:41:41+01:00 | Bump version to 0.18.0.9
+1396343 | author 2024-02-03T16:00:58+01:00 | commit 2024-02-03T16:01:11+01:00 | Bump version to 0.18.0
+c9334fb | author 2024-01-22T02:37:49+00:00 | commit 2024-01-22T11:54:43+00:00 | build(deps): bump actions/cache from 3 to 4
+c496c31 | author 2024-01-17T12:08:06+00:00 | commit 2024-01-17T12:08:06+00:00 | Merge pull request #489 from xmonad/haskell-ci-update
+31f63bb | author 2024-01-17T11:52:56+00:00 | commit 2024-01-17T11:52:56+00:00 | ci: Regenerate haskell-ci
+ddb4292 | author 2024-01-17T11:52:56+00:00 | commit 2024-01-17T11:52:56+00:00 | ci: Bump GHC patch versions in tested-with
+765e059 | author 2024-01-15T00:53:06+00:00 | commit 2024-01-14T20:06:43-05:00 | build(deps): bump cachix/install-nix-action from 24 to 25
+c4cf471 | author 2023-12-17T17:28:44+00:00 | commit 2023-12-18T10:29:08+00:00 | Bump version number (pre-release 0.17.9)
+fa124f5 | author 2023-12-09T07:39:02+01:00 | commit 2023-12-09T07:39:02+01:00 | Merge pull request #482 from xmonad/haskell-ci-update
+855ff2f | author 2023-12-09T07:34:58+01:00 | commit 2023-12-09T07:34:58+01:00 | Merge pull request #479 from iogrt/ungrab
+5a04fa1 | author 2023-12-09T03:13:35+00:00 | commit 2023-12-09T03:13:35+00:00 | ci: Regenerate haskell-ci
+706f548 | author 2023-12-04T07:09:53+01:00 | commit 2023-12-04T07:09:53+01:00 | Merge pull request #481 from xmonad/dependabot/github_actions/cachix/install-nix-action-24
+1d43cd2 | author 2023-12-04T01:10:17+00:00 | commit 2023-12-04T01:10:17+00:00 | build(deps): bump cachix/install-nix-action from 23 to 24
+8421b10 | author 2023-11-20T19:37:31+01:00 | commit 2023-11-20T19:37:31+01:00 | flake: Allow users to modify the dev shell
+0156e29 | author 2023-11-16T15:38:12+00:00 | commit 2023-11-20T19:30:47+01:00 | X.Operations: Add unGrab
+32afd5e | author 2023-11-18T08:06:22+01:00 | commit 2023-11-18T08:06:22+01:00 | Merge pull request #480 from xmonad/haskell-ci-update
+404e50d | author 2023-11-18T03:15:27+00:00 | commit 2023-11-18T03:15:27+00:00 | ci: Regenerate haskell-ci
+05d6037 | author 2023-11-18T03:15:26+00:00 | commit 2023-11-18T03:15:26+00:00 | ci: Bump GHC patch versions in tested-with
+2f58567 | author 2023-11-13T00:06:03+00:00 | commit 2023-11-13T00:06:03+00:00 | Merge pull request #478 from xmonad/haskell-ci-update
+f2aa84e | author 2023-11-12T23:34:53+00:00 | commit 2023-11-12T23:57:40+00:00 | ci: Only build haddock for hackage with the latest GHC
+2b7e278 | author 2023-11-11T03:17:55+00:00 | commit 2023-11-11T03:17:55+00:00 | ci: Regenerate haskell-ci
+bd69d20 | author 2023-10-24T17:40:39+01:00 | commit 2023-10-24T17:40:39+01:00 | Merge pull request #477 from xmonad/haskell-ci-update
+35fa7bf | author 2023-10-24T17:13:51+01:00 | commit 2023-10-24T17:27:34+01:00 | ci: Disable x-partial warnings in the testsuite
+a239a00 | author 2023-10-24T12:30:27+00:00 | commit 2023-10-24T12:30:27+00:00 | ci: Regenerate haskell-ci
+afb66dd | author 2023-10-24T12:30:27+00:00 | commit 2023-10-24T12:30:27+00:00 | ci: Bump GHC patch versions in tested-with
+1b7dea7 | author 2023-10-24T13:57:11+02:00 | commit 2023-10-24T13:57:11+02:00 | Merge pull request #476 from xmonad/haskell-ci-update
+8e82094 | author 2023-10-24T11:22:30+00:00 | commit 2023-10-24T11:22:30+00:00 | ci: Regenerate haskell-ci
+21cc6eb | author 2023-10-07T12:00:39+02:00 | commit 2023-10-07T12:00:39+02:00 | Merge pull request #330 from colonelpanic8/nixRecompilationSupport
+050ba64 | author 2023-10-07T11:43:27+02:00 | commit 2023-10-07T11:43:27+02:00 | Export ifM from X.Core
+67b5510 | author 2021-09-11T13:57:37-06:00 | commit 2023-10-07T11:41:58+02:00 | Add nix recompilation support
+327c2cf | author 2023-09-23T14:13:58+02:00 | commit 2023-09-23T14:19:05+02:00 | stack: Bump resolver to lts-21.12
+96b3628 | author 2023-09-17T22:51:15+01:00 | commit 2023-09-18T15:40:18+01:00 | ci: Replace deprecated haskell/actions/hlint-*
+dc4d304 | author 2023-09-18T00:04:03+01:00 | commit 2023-09-18T00:04:03+01:00 | Avoid use of partial function (head)
+c264e4c | author 2023-09-17T22:51:15+01:00 | commit 2023-09-17T23:16:39+01:00 | ci: Replace deprecated haskell/actions/setup
+bb895d8 | author 2023-09-17T21:31:01+01:00 | commit 2023-09-17T21:31:01+01:00 | Merge pull request #467 from rnwst/patch-1
+8975974 | author 2023-07-16T14:40:19+01:00 | commit 2023-09-17T21:24:00+01:00 | ci: Drop unnecessary cmd from "Install packdeps"
+9374932 | author 2023-09-17T13:54:24+01:00 | commit 2023-09-17T13:54:24+01:00 | Fix typo in TUTORIAL.md
+8ec512b | author 2023-09-11T01:13:36+00:00 | commit 2023-09-17T10:56:15+01:00 | build(deps): bump actions/checkout from 3 to 4 (except haskell-ci workflow)
+e563e01 | author 2023-09-11T05:51:07+02:00 | commit 2023-09-11T05:51:07+02:00 | Merge pull request #466 from xmonad/dependabot/github_actions/cachix/install-nix-action-23
+0e4c1e6 | author 2023-09-11T01:13:39+00:00 | commit 2023-09-11T01:13:39+00:00 | build(deps): bump cachix/install-nix-action from 22 to 23
+5c2ba06 | author 2023-08-12T14:22:00+02:00 | commit 2023-08-12T14:22:17+02:00 | stack: Bump resolver to 21.6
+efffa89 | author 2023-07-26T19:00:59+02:00 | commit 2023-07-26T19:00:59+02:00 | Merge pull request #463 from slotThe/tut/bits
+431bb4b | author 2023-07-22T11:43:18+02:00 | commit 2023-07-22T11:47:42+02:00 | TUTORIAL: Add a subsection about the startupHook
+3c80296 | author 2023-07-22T11:42:16+02:00 | commit 2023-07-22T11:44:08+02:00 | TUTORIAL: Mention the need for a wallpaper
+f289b3b | author 2023-07-18T09:35:29+02:00 | commit 2023-07-18T09:35:29+02:00 | Merge pull request #462 from slotThe/ci/bump
+0932779 | author 2023-07-16T17:20:13+02:00 | commit 2023-07-16T17:24:30+02:00 | ci/cabal: Bump GHC versions
+9138046 | author 2023-07-16T17:19:58+02:00 | commit 2023-07-16T17:19:58+02:00 | ci/stack: Add lts-21 resolver
+a24e9b4 | author 2023-07-16T14:47:58+01:00 | commit 2023-07-16T14:47:58+01:00 | ci: Use better github-actions user name/email
+1aac661 | author 2023-06-28T14:28:54-04:00 | commit 2023-06-28T14:28:54-04:00 | Correctly cite Conor McBride's paper
+51e507e | author 2023-06-26T08:38:44+02:00 | commit 2023-06-26T08:38:44+02:00 | Merge pull request #460 from xmonad/geekosaur-patch-1
+10abd05 | author 2023-06-25T17:24:43-04:00 | commit 2023-06-25T17:24:43-04:00 | Update INSTALL.md
+d4c607c | author 2023-06-19T07:43:55+02:00 | commit 2023-06-19T07:43:55+02:00 | Merge pull request #457 from xmonad/dependabot/github_actions/cachix/install-nix-action-22
+28bc7da | author 2023-06-19T01:19:54+00:00 | commit 2023-06-19T01:19:54+00:00 | build(deps): bump cachix/install-nix-action from 21 to 22
+b7a76a5 | author 2023-05-29T14:06:07+02:00 | commit 2023-05-29T14:06:07+02:00 | Merge pull request #456 from xmonad/dependabot/github_actions/cachix/install-nix-action-21
+58f3e8c | author 2023-05-29T01:33:09+00:00 | commit 2023-05-29T01:33:09+00:00 | build(deps): bump cachix/install-nix-action from 20 to 21
+00045cf | author 2023-05-20T07:43:02+01:00 | commit 2023-05-20T07:43:02+01:00 | Merge pull request #446 from liskin/floatloc-size-hints
+69134f9 | author 2023-03-27T01:12:36+02:00 | commit 2023-05-20T08:34:07+02:00 | X.Operations: Apply size hints in floatLocation
+025a785 | author 2023-05-14T12:27:25+02:00 | commit 2023-05-14T12:27:25+02:00 | Merge pull request #455 from geekosaur/454-project-file
+b03fa7a | author 2023-05-12T13:19:45-04:00 | commit 2023-05-12T13:19:45-04:00 | Clarify the use of `cabal.project`
+64fbf6a | author 2023-05-01T10:00:00-04:00 | commit 2023-05-01T10:00:00-04:00 | Move `willFloat` to 0.17.1
+eeac754 | author 2023-04-03T14:48:50+02:00 | commit 2023-04-03T14:48:50+02:00 | Merge pull request #445 from LSLeary/current-wins
+5ee76ca | author 2023-03-31T07:11:08+13:00 | commit 2023-04-04T00:26:44+12:00 | Let the current screen win in the fight for dupes
+aa9dd26 | author 2023-04-02T15:18:47+02:00 | commit 2023-04-02T15:18:47+02:00 | cabal: Bump version to 0.17.2.9
+19cba6b | author 2023-04-02T15:17:55+02:00 | commit 2023-04-02T15:17:55+02:00 | Merge branch 'release-v0.17.2' of https://github.com/xmonad/xmonad into after-0.17.2
+a09ca44 | author 2023-04-01T15:37:47+02:00 | commit 2023-04-02T13:27:59+02:00 | cabal: Update tested GHC versions
+5641038 | author 2023-04-02T13:26:11+02:00 | commit 2023-04-02T13:26:11+02:00 | CHANGES: Fix typo
+990555c | author 2023-04-01T15:36:38+02:00 | commit 2023-04-02T10:39:43+02:00 | Bump version to 0.17.2
+a207e30 | author 2023-04-01T15:31:56+02:00 | commit 2023-04-02T10:39:43+02:00 | CHANGES.md: Add changes for 0.17.2
+970893f | author 2023-04-01T15:37:47+02:00 | commit 2023-04-01T15:37:47+02:00 | cabal: Update tested GHC versions
+460096d | author 2023-03-31T07:48:46+02:00 | commit 2023-04-01T15:18:23+02:00 | ci: Bump 9.2 and 9.4 minor versions
+0817c6a | author 2023-03-31T07:46:37+02:00 | commit 2023-04-01T15:18:23+02:00 | ci: Test against GHC 9.6.1
+b59473b | author 2023-01-02T17:32:56+01:00 | commit 2023-04-01T15:18:08+02:00 | ci: Unpin runner in hlint workflow; bump hlint to 3.5
+c2aeaff | author 2022-12-03T13:03:41+00:00 | commit 2023-04-01T15:18:08+02:00 | ci: Cabal install packdeps outside of project dir
+7f95f5e | author 2022-12-01T12:00:29+00:00 | commit 2023-04-01T15:18:08+02:00 | ci: Pin runner in hlint, nix workflows to ubuntu-20.04
+57b7159 | author 2022-12-01T11:57:12+00:00 | commit 2023-04-01T15:18:08+02:00 | man: Update
+a986683 | author 2022-12-01T11:51:57+00:00 | commit 2023-04-01T15:18:08+02:00 | ci: Drop ppa:hvr/ghc
+0992338 | author 2022-11-27T17:18:18+00:00 | commit 2023-04-01T15:18:08+02:00 | build(deps): bump haskell/actions from 1 to 2
+9cb13bd | author 2022-11-20T14:13:54+01:00 | commit 2023-04-01T15:18:08+02:00 | ci: Configure dependabot to keep GH Actions up to date
+86bb4d2 | author 2022-11-27T17:17:15+00:00 | commit 2023-04-01T15:18:08+02:00 | ci: Bump actions/* to v3 in haskell-ci workflow
+30103ef | author 2022-11-27T17:37:40+00:00 | commit 2023-04-01T15:18:08+02:00 | ci: Update to GHC 9.4.3
+a16541b | author 2022-11-18T19:17:04+01:00 | commit 2023-04-01T15:17:45+02:00 | ci: Drop support for GHC 8.4
+202fecf | author 2022-11-18T19:12:06+01:00 | commit 2023-04-01T15:17:09+02:00 | ci: Update to GHC 9.2.5
+dd1e025 | author 2022-10-30T23:01:41+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Fix docs tarball
+4931bc4 | author 2022-10-30T21:48:36+00:00 | commit 2023-04-01T15:17:01+02:00 | X.Config: Appease -Werror=type-equality-requires-operators
+67267b7 | author 2022-10-30T21:36:23+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Add GHC 9.4 to tested-with matrix (haskell-ci workflow)
+4806b51 | author 2022-10-30T21:09:09+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Bump cachix/install-nix-action to v18
+98e5d15 | author 2022-10-30T21:09:09+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Bump actions/{checkout,cache} to v3
+dc48e9e | author 2022-10-30T20:53:39+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Drop GHC installation via apt
+572d02d | author 2022-10-30T20:37:48+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Replace deprecated GHA set-output command
+f53db04 | author 2022-10-30T20:28:54+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Drop hlint from haskell-ci workflow
+2324d21 | author 2022-10-30T20:28:22+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Bump haskell-ci
+f2c9c75 | author 2022-10-30T20:22:35+00:00 | commit 2023-04-01T15:17:01+02:00 | ci: Add hlint workflow
+1364ee4 | author 2023-03-31T07:49:06+02:00 | commit 2023-03-31T07:49:53+02:00 | stack: Bump resolver to lts-20.16
+a17fa0d | author 2023-03-31T07:48:46+02:00 | commit 2023-03-31T07:48:46+02:00 | ci: Bump 9.2 and 9.4 minor versions
+b394435 | author 2023-03-31T07:46:37+02:00 | commit 2023-03-31T07:46:37+02:00 | ci: Test against GHC 9.6.1
+faf5cf7 | author 2022-11-05T00:11:06+09:00 | commit 2023-03-28T19:33:14+02:00 | Fix compatibilities with unix 2.8.0.0
+9d0fd62 | author 2022-11-03T14:39:28+09:00 | commit 2023-03-28T19:33:07+02:00 | Fix compatibilities with mtl 2.3.1
+386d4e6 | author 2023-03-16T13:01:47+01:00 | commit 2023-03-16T13:01:47+01:00 | Merge pull request #441 from Equwece/suggest-to-use-ghcup
+ea295da | author 2023-03-13T03:32:19+03:00 | commit 2023-03-16T13:01:02+01:00 | INSTALL: Suggest to use ghcup more intensively
+4b3e5e0 | author 2023-03-06T08:02:38+01:00 | commit 2023-03-06T08:02:38+01:00 | Merge pull request #440 from xmonad/dependabot/github_actions/cachix/install-nix-action-20
+4b2107a | author 2023-03-06T01:38:12+00:00 | commit 2023-03-06T01:38:12+00:00 | build(deps): bump cachix/install-nix-action from 19 to 20
+3ae5f46 | author 2023-02-13T07:23:09+01:00 | commit 2023-02-13T07:23:09+01:00 | Merge pull request #439 from xmonad/dependabot/github_actions/cachix/install-nix-action-19
+f734f19 | author 2023-02-13T02:11:18+00:00 | commit 2023-02-13T02:11:18+00:00 | build(deps): bump cachix/install-nix-action from 18 to 19
+391c0fc | author 2023-02-11T14:00:49+00:00 | commit 2023-02-11T14:00:51+00:00 | TUTORIAL: Update xmobar URL
+5ecdf75 | author 2023-01-06T19:03:24+01:00 | commit 2023-01-06T19:03:24+01:00 | Merge pull request #437 from TheMC47/master
+301428e | author 2023-01-06T13:49:07+01:00 | commit 2023-01-06T13:49:07+01:00 | README: update badge URLs
+63f73e1 | author 2023-01-02T17:32:56+01:00 | commit 2023-01-02T20:46:56+01:00 | ci: Unpin runner in hlint workflow; bump hlint to 3.5
+57c3a13 | author 2022-12-03T13:03:41+00:00 | commit 2022-12-03T13:15:30+00:00 | ci: Cabal install packdeps outside of project dir
+e632996 | author 2022-12-01T12:00:29+00:00 | commit 2022-12-01T12:02:23+00:00 | ci: Pin runner in hlint, nix workflows to ubuntu-20.04
+c167030 | author 2022-12-01T11:57:12+00:00 | commit 2022-12-01T11:57:12+00:00 | man: Update
+1d1c012 | author 2022-12-01T11:51:57+00:00 | commit 2022-12-01T11:55:06+00:00 | ci: Drop ppa:hvr/ghc
+a19ffb0 | author 2022-11-27T17:18:18+00:00 | commit 2022-11-27T17:39:20+00:00 | build(deps): bump haskell/actions from 1 to 2
+5aa70bd | author 2022-11-20T14:13:54+01:00 | commit 2022-11-27T17:39:20+00:00 | ci: Configure dependabot to keep GH Actions up to date
+2502fd8 | author 2022-11-27T17:17:15+00:00 | commit 2022-11-27T17:38:41+00:00 | ci: Bump actions/* to v3 in haskell-ci workflow
+d0942e3 | author 2022-11-27T17:37:40+00:00 | commit 2022-11-27T17:37:40+00:00 | ci: Update to GHC 9.4.3
+40f8246 | author 2022-11-25T19:32:43+00:00 | commit 2022-11-25T19:32:43+00:00 | MAINTAINERS: Add xmonad-docs build step to the release process
+be8fd7f | author 2022-11-19T11:21:50+01:00 | commit 2022-11-19T11:21:50+01:00 | X.Core: Simplify DerivingVia instances
+6e35910 | author 2022-11-19T09:55:42+00:00 | commit 2022-11-19T09:55:42+00:00 | Merge pull request #430 from slotThe/drop-8.4
+2f2d105 | author 2022-11-19T07:08:37+01:00 | commit 2022-11-19T09:50:02+01:00 | stack: Bump resolver to lts-20.0
+cd86480 | author 2022-11-18T19:43:59+01:00 | commit 2022-11-19T09:50:00+01:00 | Use DerivingVia for obvious instances
+5c7c280 | author 2022-11-18T19:17:04+01:00 | commit 2022-11-19T09:29:37+01:00 | ci: Drop support for GHC 8.4
+7871950 | author 2022-11-18T19:12:06+01:00 | commit 2022-11-18T19:12:57+01:00 | ci: Update to GHC 9.2.5
+f4d25fc | author 2022-11-10T15:53:40+01:00 | commit 2022-11-10T15:53:40+01:00 | Merge pull request #426 from damhiya/improve-tall
+3143909 | author 2022-11-02T23:10:39+09:00 | commit 2022-11-10T15:52:39+01:00 | X.Layout: Don't draw zero-area windows in Tall
+cf4d6f3 | author 2022-11-05T08:13:37+01:00 | commit 2022-11-05T08:13:37+01:00 | Merge pull request #428 from a5ob7r/compatible_with_unix_2.8.0
+044d924 | author 2022-11-05T00:11:06+09:00 | commit 2022-11-05T12:54:50+09:00 | Fix compatibilities with unix 2.8.0.0
+ab99c17 | author 2022-11-03T08:10:31+01:00 | commit 2022-11-03T08:10:31+01:00 | Merge pull request #427 from a5ob7r/compatible_with_mtl_2.3
+d170e99 | author 2022-11-03T14:39:28+09:00 | commit 2022-11-03T14:39:28+09:00 | Fix compatibilities with mtl 2.3.1
+9645221 | author 2022-10-31T11:45:21+00:00 | commit 2022-10-31T11:45:21+00:00 | Merge pull request #425 from xmonad/hlint
+c19eb06 | author 2022-10-30T23:01:41+00:00 | commit 2022-10-30T23:05:31+00:00 | ci: Fix docs tarball
+6d7da8d | author 2022-10-30T21:48:36+00:00 | commit 2022-10-30T21:48:40+00:00 | X.Config: Appease -Werror=type-equality-requires-operators
+f96b3f0 | author 2022-10-30T21:36:23+00:00 | commit 2022-10-30T21:37:37+00:00 | ci: Add GHC 9.4 to tested-with matrix (haskell-ci workflow)
+34f257a | author 2022-10-30T21:09:09+00:00 | commit 2022-10-30T21:29:49+00:00 | ci: Bump cachix/install-nix-action to v18
+f94ad61 | author 2022-10-30T21:09:09+00:00 | commit 2022-10-30T21:18:05+00:00 | ci: Bump actions/{checkout,cache} to v3
+3977a7a | author 2022-10-30T20:53:39+00:00 | commit 2022-10-30T20:59:39+00:00 | ci: Drop GHC installation via apt
+3cd839f | author 2022-10-30T20:37:48+00:00 | commit 2022-10-30T20:39:15+00:00 | ci: Replace deprecated GHA set-output command
+a9abc4e | author 2022-10-30T20:28:54+00:00 | commit 2022-10-30T20:31:04+00:00 | ci: Drop hlint from haskell-ci workflow
+25a4ed6 | author 2022-10-30T20:28:22+00:00 | commit 2022-10-30T20:31:04+00:00 | ci: Bump haskell-ci
+262dc47 | author 2022-10-30T20:22:35+00:00 | commit 2022-10-30T20:30:57+00:00 | ci: Add hlint workflow
+a2259bb | author 2022-09-18T16:27:14+02:00 | commit 2022-09-18T16:27:14+02:00 | Merge pull request #421 from slotThe/expose-internals
+3d8238b | author 2022-09-10T09:41:04+02:00 | commit 2022-09-10T10:27:26+02:00 | Expose buildLaunch, sendRestart, and sendReplace
+fd9de89 | author 2022-09-08T19:10:14+02:00 | commit 2022-09-08T19:20:35+02:00 | TUTORIAL: Add separators for < 0.17.0 instructions
+fb1f332 | author 2022-09-08T19:12:07+02:00 | commit 2022-09-08T19:20:35+02:00 | TUTORIAL: Remove ewmhFullscreen from < 0.17.0 instructions
+d0f12af | author 2022-09-05T17:50:49+02:00 | commit 2022-09-05T17:50:49+02:00 | Merge pull request #420 from LSLeary/nixflake
+df6b40c | author 2022-08-25T19:37:06+12:00 | commit 2022-09-05T20:14:46+12:00 | flake.nix:   * Avoid mangling unused parts of pkgs.haskell in `fromHOL`.   * Create 'defComp', specifying the default compiler, customisable     through ./comp.nix.   * Include `modernise` module as a workaround for NIX_GHC -> XMONAD_GHC. .gitignore:   * Include nix 'result' symlink.
+b771abe | author 2022-09-03T16:21:52+01:00 | commit 2022-09-03T16:21:52+01:00 | Bump version to 0.17.1.9 and prepare CHANGES.md sections
+2db596f | author 2022-09-03T16:51:25+02:00 | commit 2022-09-03T16:51:25+02:00 | Merge pull request #419 from ErnestKz/master
+0f31b24 | author 2022-09-03T15:37:32+01:00 | commit 2022-09-03T15:37:32+01:00 | CHANGES.md: Fix date.
+5cdddab | author 2022-09-03T14:52:45+02:00 | commit 2022-09-03T14:52:45+02:00 | INSTALL: Suggest newer tagged releases
+488b52f | author 2022-09-03T14:47:26+02:00 | commit 2022-09-03T14:47:26+02:00 | Bump version to 0.17.1
+83a8bb8 | author 2022-08-13T06:26:22+02:00 | commit 2022-08-13T06:27:17+02:00 | TUTORIAL: Fix link to xmobar.hs example
+b06d885 | author 2022-08-08T11:00:27+02:00 | commit 2022-08-08T11:03:25+02:00 | X.ManageHook: Clarify {app,class}Name documentation
+a13a1dc | author 2022-08-04T08:48:43+02:00 | commit 2022-08-04T08:48:43+02:00 | Merge pull request #404 from geekosaur/forever-away
+8965e41 | author 2022-07-06T19:02:03-04:00 | commit 2022-08-04T08:44:50+02:00 | attempt to work around the join point bug (#389)
+28afc9b | author 2022-08-02T11:21:50+02:00 | commit 2022-08-02T11:21:50+02:00 | Merge pull request #405 from slotThe/modal-util-to-core
+23f36d7 | author 2022-08-02T08:03:30+02:00 | commit 2022-08-02T08:03:30+02:00 | Merge pull request #409 from alternateved/fix-nix-build
+117583e | author 2022-07-23T15:54:37+02:00 | commit 2022-08-02T08:02:40+02:00 | flake.nix: Fix build
+bf6e66b | author 2022-07-07T10:42:43+02:00 | commit 2022-08-01T11:59:37+02:00 | X.Operations: Export setNumlockMask, grabKeys
+366c09b | author 2022-07-12T12:56:19+01:00 | commit 2022-07-30T14:59:14+01:00 | TUTORIAL: Fix links to xmobar
+ed5c866 | author 2022-07-05T23:09:10+01:00 | commit 2022-07-05T23:09:10+01:00 | Revert "Revert "Merge pull request #350 from Thiago4532/opaque-window-border""
+1695aeb | author 2022-07-05T17:50:17-04:00 | commit 2022-07-05T17:50:17-04:00 | Revert "Revert "CHANGES: Add missing entry for #350""
+521e835 | author 2022-06-29T09:36:51+02:00 | commit 2022-06-29T09:40:55+02:00 | X.ManageHook: Define infix operators in an infix way
+45a8913 | author 2022-06-25T18:48:11+01:00 | commit 2022-06-25T18:49:02+01:00 | Merge branch 'hlint'
+79602bf | author 2022-06-25T18:22:50+01:00 | commit 2022-06-25T18:49:02+01:00 | tests: Apply hlint hints
+711b28f | author 2022-06-25T18:04:41+01:00 | commit 2022-06-25T18:49:02+01:00 | Apply hlint hints
+0edb651 | author 2022-06-25T18:02:32+01:00 | commit 2022-06-25T18:49:02+01:00 | Clean up LANGUAGE pragmas
+845d770 | author 2022-06-25T17:59:02+01:00 | commit 2022-06-25T18:49:02+01:00 | man: Apply hlint hints
+3f1a37f | author 2022-06-24T20:32:55+01:00 | commit 2022-06-25T18:49:02+01:00 | ci: Enable hlint in haskell-ci
+165e25f | author 2022-06-17T18:25:36+02:00 | commit 2022-06-25T18:49:02+01:00 | Lint some pieces of code
+9189d00 | author 2022-06-19T17:04:43+01:00 | commit 2022-06-19T17:04:43+01:00 | ci: Prevent scheduled workflows from being auto-disabled by GitHub
+29475fa | author 2022-06-19T16:54:29+01:00 | commit 2022-06-19T16:54:29+01:00 | Revert "CHANGES: Add missing entry for #350"
+e5a258f | author 2022-06-18T17:40:25+02:00 | commit 2022-06-18T17:40:25+02:00 | Revert "Merge pull request #350 from Thiago4532/opaque-window-border"
+0c8ed88 | author 2022-06-13T11:39:34+02:00 | commit 2022-06-13T11:39:34+02:00 | Merge pull request #342 from TheMC47/contributing-changes
+9442871 | author 2021-10-26T09:55:58+02:00 | commit 2022-06-13T11:05:25+02:00 | CONTRIBUTING: Document expectations about maintenance and getting involved
+adb363a | author 2022-06-13T11:03:25+02:00 | commit 2022-06-13T11:03:28+02:00 | CONTRIBUTING: Add missing periods
+3d65a37 | author 2021-10-26T09:55:58+02:00 | commit 2022-06-13T10:59:41+02:00 | CONTRIBUTING: Drop "Rebasing and Squashing Commits" in favor of online docs
+54d921c | author 2022-05-17T18:28:53+02:00 | commit 2022-05-17T18:31:01+02:00 | TUTORIAL: Only user letter keys for the bindings
+f61fdba | author 2022-05-15T14:47:11-04:00 | commit 2022-05-15T22:08:38+02:00 | MAINTAINERS: Add geekosaur's GPG key
+d88643c | author 2022-05-09T11:59:21+01:00 | commit 2022-05-09T11:59:21+01:00 | TUTORIAL: Fix broken link to liskin's xmobarrc
+eaaf0aa | author 2022-05-07T09:40:28+02:00 | commit 2022-05-07T09:40:56+02:00 | stack: Bump default resolver to 19.6
+23df88d | author 2022-05-04T20:46:41+02:00 | commit 2022-05-04T20:46:41+02:00 | Merge pull request #392 from LSLeary/flake-module
+90d0ca4 | author 2022-04-21T17:29:14+12:00 | commit 2022-05-04T19:18:11+12:00 | flake.nix: Point to xmonad-contrib/NIX.md. Assume maintainership.
+f3f0c71 | author 2022-04-20T05:05:27+12:00 | commit 2022-04-25T01:58:46+12:00 | flake.nix: Configure the flake via NixOS module.

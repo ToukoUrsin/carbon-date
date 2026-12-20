@@ -1,0 +1,27 @@
+ca83271 | author 2026-12-16T10:02:19-07:00 | commit 2026-12-16T10:02:19-07:00 | Add documentation
+536b554 | author 2026-05-29T22:45:32-07:00 | commit 2026-05-29T22:45:32-07:00 | CI: add workflow
+a9f4e43 | author 2026-05-29T21:13:35-07:00 | commit 2026-05-29T21:13:35-07:00 | CI: add workflow
+058aaf1 | author 2026-03-23T21:52:44-07:00 | commit 2026-03-23T21:52:44-07:00 | Add tests tests
+f463d6b | author 2026-03-23T21:04:28-07:00 | commit 2026-03-23T21:04:28-07:00 | Add tests for tests
+dfe97ba | author 2026-03-17T14:53:34-07:00 | commit 2026-03-17T14:53:34-07:00 | Add tests for tests
+f8906b7 | author 2025-09-19T22:12:12-07:00 | commit 2025-09-19T22:12:12-07:00 | Add tests tests
+f6fae12 | author 2025-09-19T21:30:59-07:00 | commit 2025-09-19T21:30:59-07:00 | Tests: cover tests
+4cd5be0 | author 2024-08-18T15:31:29-07:00 | commit 2024-08-18T15:31:29-07:00 | Tests: cover tests
+099b2b8 | author 2024-08-18T13:55:59-07:00 | commit 2024-08-18T13:55:59-07:00 | Add tests for tests
+bd68635 | author 2024-03-27T14:13:49-07:00 | commit 2024-03-27T14:13:49-07:00 | Tests: cover tests
+2e272c6 | author 2023-12-28T10:45:39-07:00 | commit 2023-12-28T10:45:39-07:00 | Add tests for tests
+4b2ef08 | author 2023-12-28T10:04:09-07:00 | commit 2023-12-28T10:04:09-07:00 | Implement eval
+02e9f9a | author 2023-09-27T17:10:43-07:00 | commit 2023-09-27T17:10:43-07:00 | Start scoring
+3a25b0d | author 2023-09-27T16:25:28-07:00 | commit 2023-09-27T16:25:52-07:00 | Add report (wip)
+5266300 | author 2023-09-11T15:17:30-07:00 | commit 2023-09-11T15:17:30-07:00 | report: initial implementation
+4dff918 | author 2023-07-14T10:24:50-07:00 | commit 2023-07-14T10:24:50-07:00 | normalize: initial implementation
+8382368 | author 2023-01-12T23:16:40-07:00 | commit 2023-01-12T23:16:40-07:00 | Add features module
+a3c393f | author 2023-01-12T22:18:41-07:00 | commit 2023-01-12T22:18:41-07:00 | Add object_negation_broad
+79e61dc | author 2023-01-12T20:53:00-07:00 | commit 2023-01-12T20:55:12-07:00 | Add core
+b7a0210 | author 2022-12-21T09:55:08-07:00 | commit 2022-12-21T09:55:08-07:00 | Implement exposition_broad
+1e535fe | author 2022-10-15T10:50:33-07:00 | commit 2022-10-15T10:50:33-07:00 | Add core module
+6d43fb1 | author 2022-08-15T11:33:58-07:00 | commit 2022-08-15T11:33:58-07:00 | Start claims
+a99e57b | author 2022-08-09T09:49:57-07:00 | commit 2022-08-09T09:49:57-07:00 | Continue slopscore
+ba8c6fe | author 2022-08-04T18:07:43-07:00 | commit 2022-08-04T18:07:43-07:00 | Start slopscore
+1d8ba03 | author 2022-08-04T17:00:40-07:00 | commit 2022-08-04T17:00:40-07:00 | Add package config and lock file
+4f37cdb | author 2022-06-29T09:17:51-07:00 | commit 2022-06-29T09:17:51-07:00 | Initial project setup

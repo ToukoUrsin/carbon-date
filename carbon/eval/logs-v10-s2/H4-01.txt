@@ -1,0 +1,218 @@
+65b0f19 | author 2026-12-02T18:37:00-08:00 | commit 2026-12-02T18:37:00-08:00 | Add a setting to hide subtitle video preview
+26f12a9 | author 2026-11-27T10:46:04-08:00 | commit 2026-11-27T10:46:04-08:00 | Align the FAQ layout with the subtitle editor
+9c9f502 | author 2026-11-27T10:32:20-08:00 | commit 2026-11-27T10:32:20-08:00 | Restore the original six FAQ questions and answers
+fb555e8 | author 2026-11-27T10:28:10-08:00 | commit 2026-11-27T10:28:10-08:00 | Remove introductory copy from the subtitle editor workspace
+074beff | author 2026-11-23T20:25:13-08:00 | commit 2026-11-23T20:25:13-08:00 | Pre-render localized editor and FAQ pages for search discovery
+0c6cde6 | author 2026-11-23T19:26:11-08:00 | commit 2026-11-23T19:26:11-08:00 | Use system font fallback for subtitle text
+c65483f | author 2026-11-23T19:19:28-08:00 | commit 2026-11-23T19:19:28-08:00 | Open Save As for subtitle exports
+34938e7 | author 2026-11-23T18:21:39-08:00 | commit 2026-11-23T18:21:39-08:00 | Play the adjacent subtitle with the left and right arrow keys
+57e9c43 | author 2026-11-23T18:00:04-08:00 | commit 2026-11-23T18:00:04-08:00 | Render rare Han characters in subtitle text and captions
+f6c44b6 | author 2026-11-23T16:17:41-08:00 | commit 2026-11-23T16:17:41-08:00 | Update app dependencies and adapt WaveSurfer and PWA builds
+4f20348 | author 2026-09-15T08:44:13-07:00 | commit 2026-09-15T08:44:13-07:00 | Delete 2026-06-02-narrow-screen-editor-gate.md
+790a1a0 | author 2026-09-15T08:43:06-07:00 | commit 2026-09-15T08:43:06-07:00 | Update packages
+2465012 | author 2026-06-04T21:59:06+02:00 | commit 2026-06-04T12:59:06-07:00 | narrowScreen added in Polish messages (#55)
+fed0219 | author 2026-06-03T22:02:40-07:00 | commit 2026-06-03T22:02:40-07:00 | New logo
+f20ee26 | author 2026-06-03T16:10:06-07:00 | commit 2026-06-03T16:10:06-07:00 | Fix narrow warning colors (#54)
+8206180 | author 2026-06-03T15:52:31-07:00 | commit 2026-06-03T15:52:31-07:00 | Codex/narrow screen editor gate (#53)
+bd3185f | author 2026-06-01T11:39:11-07:00 | commit 2026-06-01T11:39:11-07:00 | chore: enable biome format check (#52)
+c1eac25 | author 2026-06-01T10:46:21-07:00 | commit 2026-06-01T10:46:21-07:00 | Implement refactor cleanup plan (#51)
+d7b74de | author 2026-06-01T09:29:33-07:00 | commit 2026-06-01T09:29:33-07:00 | Fix subtitle preview boundary seeks
+34cf18f | author 2026-06-01T08:45:45-07:00 | commit 2026-06-01T08:45:45-07:00 | Fix WCAG 2.1 AA color-contrast issues from the color overhaul (#48)
+46ec523 | author 2026-05-31T11:34:04-07:00 | commit 2026-05-31T11:34:04-07:00 | Codex/color system overhaul (#47)
+511ad5c | author 2026-05-30T14:10:00-07:00 | commit 2026-05-30T14:10:00-07:00 | Add Polish
+bc94e93 | author 2026-05-30T20:33:30+02:00 | commit 2026-05-30T11:33:30-07:00 | Polish translation (#46)
+a42d7a7 | author 2026-05-24T15:07:23-07:00 | commit 2026-05-24T15:07:23-07:00 | Add local autosave session recovery (#45)
+6df5204 | author 2026-04-23T23:29:03-07:00 | commit 2026-04-23T23:29:03-07:00 | Remove Umami analytics and update privacy wording
+ab7ed9b | author 2026-04-18T22:29:16+08:00 | commit 2026-04-18T22:29:16+08:00 | Fix cloudflare deployment
+165dc31 | author 2026-04-18T22:23:01+08:00 | commit 2026-04-18T22:23:01+08:00 | Fix #32
+067eff3 | author 2026-03-21T18:50:56-07:00 | commit 2026-03-21T18:50:56-07:00 | Detect browser media support in media picker
+09458cf | author 2026-02-21T22:06:36-08:00 | commit 2026-02-21T22:06:36-08:00 | Play in background setting
+df47b19 | author 2026-02-19T12:09:36-08:00 | commit 2026-02-19T12:09:36-08:00 | Revert explicit AAC/AC-3 UI support wording (#30)
+615e735 | author 2026-02-17T17:59:30-08:00 | commit 2026-02-17T17:59:30-08:00 | Fix delete button red color
+8500b59 | author 2026-02-11T10:42:07-08:00 | commit 2026-02-11T10:42:07-08:00 | Unify title source
+452763b | author 2026-02-09T00:28:25-08:00 | commit 2026-02-09T00:28:25-08:00 | Fix SEO
+2ddf8e3 | author 2026-02-03T11:32:12-08:00 | commit 2026-02-03T11:32:12-08:00 | Localize word char count strings
+c2e93ba | author 2026-02-03T11:25:29-08:00 | commit 2026-02-03T11:25:29-08:00 | Show subtitle duration and word count
+8801a3c | author 2026-01-30T16:30:13-08:00 | commit 2026-01-30T16:30:13-08:00 | Refactor track tabs
+993c9dc | author 2026-01-30T16:08:00-08:00 | commit 2026-01-30T16:08:00-08:00 | Refactor subtitle list and item
+50de0d9 | author 2026-01-30T14:37:36-08:00 | commit 2026-01-30T14:37:36-08:00 | Add shift + space for play/pause while editing
+e8f438d | author 2026-01-29T22:23:31-08:00 | commit 2026-01-29T22:23:31-08:00 | Remove github actions
+c4f639f | author 2026-01-29T21:53:51-08:00 | commit 2026-01-29T21:53:51-08:00 | Update wrangler.jsonc
+3dcd58d | author 2026-01-29T21:53:13-08:00 | commit 2026-01-29T21:53:13-08:00 | Add observability
+622cb2f | author 2026-01-29T21:51:15-08:00 | commit 2026-01-29T21:51:15-08:00 | Add github workflow for deployment
+8d36286 | author 2026-01-29T21:23:07-08:00 | commit 2026-01-29T21:23:07-08:00 | Fix deployment
+21a8f96 | author 2026-01-29T21:12:53-08:00 | commit 2026-01-29T21:12:53-08:00 | Migrate to OpenNext
+ed412b2 | author 2026-01-29T19:50:55-08:00 | commit 2026-01-29T19:50:55-08:00 | Update package.json
+3281f18 | author 2026-01-29T19:50:41-08:00 | commit 2026-01-29T19:50:41-08:00 | Upgrade to next 16
+13a5aa8 | author 2026-01-29T17:33:47-08:00 | commit 2026-01-29T17:33:47-08:00 | Fix timestamp text color
+5f7c2f0 | author 2026-01-28T15:39:57-08:00 | commit 2026-01-28T15:39:57-08:00 | Fix text and border color
+0c5869d | author 2026-01-27T18:58:46-08:00 | commit 2026-01-27T18:58:46-08:00 | Fix #28
+f45e4bb | author 2026-01-27T09:16:14-08:00 | commit 2026-01-27T09:16:14-08:00 | Download button colors
+da648e1 | author 2026-01-27T09:07:54-08:00 | commit 2026-01-27T09:07:54-08:00 | Theme aware track color
+a169351 | author 2026-01-25T21:13:05-08:00 | commit 2026-01-25T21:13:05-08:00 | Reorg components
+5b95894 | author 2026-01-25T20:47:11-08:00 | commit 2026-01-25T20:47:11-08:00 | Migrate to radix colors
+bdc21fd | author 2026-01-24T18:53:35-08:00 | commit 2026-01-24T18:53:35-08:00 | Downgrade to next 15
+cf61018 | author 2026-01-24T18:38:08-08:00 | commit 2026-01-24T18:38:08-08:00 | Update lockfile
+09b2eb9 | author 2026-01-24T15:04:55-08:00 | commit 2026-01-24T15:04:55-08:00 | Toggle preventing partial overlaps
+a640e40 | author 2026-01-21T17:22:57-08:00 | commit 2026-01-21T17:22:57-08:00 | Update packages
+045e5f2 | author 2026-01-21T10:19:07-08:00 | commit 2026-01-21T10:19:07-08:00 | Focus on next subtitle after deletion
+159e46d | author 2026-01-21T10:09:13-08:00 | commit 2026-01-21T10:09:13-08:00 | Delete subtitle shortcut
+73ed29c | author 2025-12-23T21:54:36-08:00 | commit 2025-12-23T21:54:36-08:00 | Update next
+95c193d | author 2025-11-15T22:42:14-08:00 | commit 2025-11-15T22:42:14-08:00 | Re-enable lint rules that catch stale effects
+9a619e2 | author 2025-11-15T22:24:01-08:00 | commit 2025-11-15T22:24:01-08:00 | Refactor waveform visualizer hooks
+1849c8a | author 2025-11-15T17:35:17-08:00 | commit 2025-11-15T17:35:17-08:00 | Build VTT strings directly.
+1931ed2 | author 2025-11-15T17:08:12-08:00 | commit 2025-11-15T17:08:12-08:00 | Drop react-player
+83985fc | author 2025-11-15T16:51:36-08:00 | commit 2025-11-15T16:51:36-08:00 | Avoid recalculating subtitle timings
+c6aa90a | author 2025-11-15T16:39:01-08:00 | commit 2025-11-15T16:39:01-08:00 | Refactor subtitle context
+1a9fc96 | author 2025-11-09T10:07:07-08:00 | commit 2025-11-09T10:07:07-08:00 | Fix pagespeed problems
+471b388 | author 2025-11-08T23:16:21-08:00 | commit 2025-11-08T23:16:21-08:00 | Fix timestamp color
+7c17aaf | author 2025-11-08T22:59:34-08:00 | commit 2025-11-08T22:59:34-08:00 | Introduce dark mode (#26)
+d7b8bde | author 2025-11-02T09:51:46-08:00 | commit 2025-11-02T09:51:46-08:00 | Fix timestamp tooltip offset
+0e1e23e | author 2025-11-02T08:50:27-08:00 | commit 2025-11-02T08:50:27-08:00 | Remove redundant hooks
+7561ea7 | author 2025-11-02T00:18:35-07:00 | commit 2025-11-02T00:18:35-07:00 | Bulk update timestamps (#25)
+b104b88 | author 2025-10-23T08:43:37-07:00 | commit 2025-10-23T08:43:37-07:00 | Add cursor-pointer to all buttons
+969429b | author 2025-10-23T08:11:45-07:00 | commit 2025-10-23T08:11:45-07:00 | Exchange button order
+c880f19 | author 2025-10-22T17:26:02-07:00 | commit 2025-10-22T17:26:02-07:00 | Update react
+a289699 | author 2025-10-17T14:48:01-07:00 | commit 2025-10-17T14:48:01-07:00 | Fix build error
+3fbfc90 | author 2025-10-17T11:01:35-07:00 | commit 2025-10-17T11:01:35-07:00 | Sync media playing progress when hitting cmd/ctrl + arrow to jump
+f48fb95 | author 2025-10-16T17:24:48-07:00 | commit 2025-10-16T17:24:48-07:00 | Add GitHub source link
+3ad763e | author 2025-10-16T17:17:19-07:00 | commit 2025-10-16T17:17:19-07:00 | Support download as csv or txt
+882daab | author 2025-10-15T08:53:38-07:00 | commit 2025-10-15T08:53:38-07:00 | Support PWA (#23)
+b648517 | author 2025-10-14T13:38:11-07:00 | commit 2025-10-14T13:38:11-07:00 | Disable subtitle file drop if there exist subtitles
+f3347dc | author 2025-10-14T12:23:24-07:00 | commit 2025-10-14T12:23:24-07:00 | Fix linting errors
+c83b12f | author 2025-10-14T12:15:56-07:00 | commit 2025-10-14T12:15:56-07:00 | Cmd/Ctrl + arrow up/down will auto accept edit and move to the next/prev subtitle
+eca6cfb | author 2025-10-14T12:06:05-07:00 | commit 2025-10-14T12:06:05-07:00 | Hitting Enter should start editing subtitle
+6a6a857 | author 2025-10-14T11:57:17-07:00 | commit 2025-10-14T11:57:17-07:00 | Hit ctrl+enter to create new line
+f74313a | author 2025-10-14T11:27:59-07:00 | commit 2025-10-14T11:27:59-07:00 | Fix type annotation
+646489a | author 2025-10-14T11:21:51-07:00 | commit 2025-10-14T11:21:51-07:00 | Shift + Enter splitting should split on pending text
+8d4eb9b | author 2025-10-14T11:14:04-07:00 | commit 2025-10-14T11:14:04-07:00 | Restore arrow key auto scroll behavior
+545fb1f | author 2025-10-13T23:31:51-07:00 | commit 2025-10-13T23:31:51-07:00 | Refactor navbar
+2a7d729 | author 2025-10-13T23:24:09-07:00 | commit 2025-10-13T23:24:09-07:00 | Refactor home page
+0944950 | author 2025-10-13T23:14:25-07:00 | commit 2025-10-13T23:14:25-07:00 | Support drag and drop files in starting page
+f64d9c7 | author 2025-10-11T16:06:21-07:00 | commit 2025-10-11T16:06:21-07:00 | Increase find-replace table text size
+0bc9560 | author 2025-10-11T15:52:06-07:00 | commit 2025-10-11T15:52:06-07:00 | Change textarea background to blue-100
+f6b3127 | author 2025-10-11T15:49:07-07:00 | commit 2025-10-11T15:49:07-07:00 | Fix tab list padding
+9f80798 | author 2025-10-11T13:34:22-07:00 | commit 2025-10-11T13:34:22-07:00 | Disable auto-scrolling when editing subtitle text
+fd03498 | author 2025-10-11T10:58:59-07:00 | commit 2025-10-11T10:58:59-07:00 | Suppress auto centering when clicking subtitle item
+89c80c7 | author 2025-10-11T09:57:29-07:00 | commit 2025-10-11T09:57:29-07:00 | Fix #20
+9ddecb5 | author 2025-10-11T00:13:51-07:00 | commit 2025-10-11T00:13:51-07:00 | Make sure waveform gets updated when player seeking is finished by calling 'onProgress' from 'onSeeked' callback (in the  callback sometimes 'seeking' is still 'true' for some reason) (#19)
+edcb866 | author 2025-10-10T21:58:19-07:00 | commit 2025-10-10T21:58:19-07:00 | Format all scripts
+7df7d9a | author 2025-10-10T21:47:23-07:00 | commit 2025-10-10T21:47:23-07:00 | Add aria-label and fix linting
+fa7f7b3 | author 2025-10-10T21:32:33-07:00 | commit 2025-10-10T21:32:33-07:00 | Add automatic tests
+b2bd92c | author 2025-10-10T21:03:06-07:00 | commit 2025-10-10T21:03:06-07:00 | Fix cross-track undo history
+cf722d6 | author 2025-10-10T21:01:51-07:00 | commit 2025-10-10T21:01:51-07:00 | Fix German translations
+267c8d1 | author 2025-10-08T23:39:58-07:00 | commit 2025-10-08T23:39:58-07:00 | Improve styles for jump buttons
+f02f898 | author 2025-10-08T23:38:50-07:00 | commit 2025-10-08T23:38:50-07:00 | Add time jump feature to quickly nudge playback forward/back in time (#17)
+a82cd33 | author 2025-10-02T17:48:05-07:00 | commit 2025-10-02T17:48:05-07:00 | Fix track tab list styles
+698c255 | author 2025-10-02T17:37:43-07:00 | commit 2025-10-02T17:37:43-07:00 | Fix critical problems
+c7bd935 | author 2025-09-19T12:05:05-07:00 | commit 2025-09-19T12:05:05-07:00 | Support WebVTT format (#16)
+92b85d0 | author 2025-09-13T11:33:20-07:00 | commit 2025-09-13T11:33:20-07:00 | Feat: Support multiple subtitle tracks (#13)
+60ce216 | author 2025-09-08T10:57:47-07:00 | commit 2025-09-08T10:57:47-07:00 | Optimize region rendering on dragging
+0c19c6e | author 2025-08-29T22:16:35-07:00 | commit 2025-08-29T22:16:35-07:00 | Consolidate icon libraries
+c03dac1 | author 2025-08-25T10:07:19-07:00 | commit 2025-08-25T10:07:19-07:00 | Improve German translation
+27c03c1 | author 2025-08-24T10:02:04-07:00 | commit 2025-08-24T10:02:04-07:00 | Add German l10n
+bd1e621 | author 2025-08-24T09:42:45-07:00 | commit 2025-08-24T09:42:45-07:00 | Improve SEO
+d6ecef7 | author 2025-08-23T23:43:29-07:00 | commit 2025-08-23T23:43:29-07:00 | Add i18n, starting with Cantonese `yue` (#12)
+8010e67 | author 2025-08-20T15:49:52-07:00 | commit 2025-08-20T15:49:52-07:00 | Update packages
+6a47c32 | author 2025-08-18T17:01:40-07:00 | commit 2025-08-18T17:01:40-07:00 | Change umami script loading strategy to `afterInteractive`
+cc57c3e | author 2025-08-18T13:46:46-07:00 | commit 2025-08-18T13:46:46-07:00 | Create LICENSE
+2d37c47 | author 2025-08-06T18:20:24-07:00 | commit 2025-08-06T18:20:24-07:00 | Do not fix on the current playing subtitle to prevent scrolling
+bacb887 | author 2025-08-06T17:29:44-07:00 | commit 2025-08-06T17:29:44-07:00 | Stop replaying when clicking the textarea
+a382c5d | author 2025-08-04T19:25:37-07:00 | commit 2025-08-04T19:25:37-07:00 | Delete favicon.ico
+2752e3b | author 2025-08-04T19:20:24-07:00 | commit 2025-08-04T19:20:24-07:00 | Use edge runtime
+bd9ddd2 | author 2025-08-04T19:11:18-07:00 | commit 2025-08-04T19:11:18-07:00 | Fix comment
+1079193 | author 2025-07-23T22:25:35-07:00 | commit 2025-07-23T22:25:35-07:00 | Fix linting error
+f4b35c0 | author 2025-07-16T17:25:43-07:00 | commit 2025-07-16T17:25:43-07:00 | Add Umami JS tracking code
+91f5d98 | author 2025-07-15T11:00:38-07:00 | commit 2025-07-15T11:00:38-07:00 | Fix linting error
+67ef9bd | author 2025-07-14T22:19:38-07:00 | commit 2025-07-14T22:19:38-07:00 | Update packages
+b0fe1e8 | author 2025-07-12T15:44:32-07:00 | commit 2025-07-12T15:44:32-07:00 | Optimize progress indicator (#7)
+b0ec21b | author 2025-07-12T14:41:31-07:00 | commit 2025-07-12T14:41:31-07:00 | Improve SEO
+0468286 | author 2025-07-12T13:15:20-07:00 | commit 2025-07-12T13:15:20-07:00 | Update text
+a7d1082 | author 2025-07-10T15:06:16-07:00 | commit 2025-07-10T15:06:16-07:00 | fix memory leaks (#6)
+ede1a11 | author 2025-06-26T23:11:12-07:00 | commit 2025-06-26T23:11:12-07:00 | Update packages
+a381701 | author 2025-06-21T12:16:20-07:00 | commit 2025-06-21T12:16:20-07:00 | Update README.md
+b85e05b | author 2025-06-12T17:44:38-07:00 | commit 2025-06-12T17:44:38-07:00 | Update packages
+a23b5a7 | author 2025-05-29T21:43:31-07:00 | commit 2025-05-30T00:43:31-04:00 | test: cover time conversion utilities (#5)
+d21f857 | author 2025-04-18T11:46:10-07:00 | commit 2025-04-18T11:46:10-07:00 | Fix rendering subtitles in firefox when media file is loaded first (#4)
+9f00bc5 | author 2025-04-16T14:17:24-07:00 | commit 2025-04-16T14:17:24-07:00 | Update FAQ
+445d32d | author 2025-04-15T23:34:02-07:00 | commit 2025-04-15T23:34:02-07:00 | Re-init regions when replacing subtitles
+5be1fc8 | author 2025-04-13T22:12:07-07:00 | commit 2025-04-13T22:12:07-07:00 | Fix text
+822a3f2 | author 2025-04-10T18:24:50-06:00 | commit 2025-04-10T18:24:50-06:00 | Add merge subtitle shortcut
+7837700 | author 2025-04-10T17:46:49-06:00 | commit 2025-04-10T17:46:49-06:00 | Save when splitting subtitles
+490991e | author 2025-04-09T13:25:14-07:00 | commit 2025-04-09T13:25:14-07:00 | Add aria-label to buttons
+3931832 | author 2025-04-03T19:54:20-07:00 | commit 2025-04-03T19:54:20-07:00 | Update FAQ pages
+18436ee | author 2025-04-03T19:27:55-07:00 | commit 2025-04-03T19:27:55-07:00 | Remove metadata because it is a client component
+9d345b1 | author 2025-04-03T19:21:23-07:00 | commit 2025-04-03T19:21:23-07:00 | Fix build error
+4e32716 | author 2025-04-03T17:06:44-07:00 | commit 2025-04-03T17:06:44-07:00 | Add Google Ads tag
+40d793f | author 2025-04-03T15:49:37-07:00 | commit 2025-04-03T15:49:37-07:00 | Improve SEO
+4c26121 | author 2025-04-03T10:09:08-07:00 | commit 2025-04-03T10:09:08-07:00 | Remove redundant timeStringToSeconds
+f85720a | author 2025-04-03T10:02:38-07:00 | commit 2025-04-03T10:02:38-07:00 | Refactor props to context
+a8cac04 | author 2025-04-03T09:39:52-07:00 | commit 2025-04-03T09:39:52-07:00 | Optimize waveform visualizer by throttling the synchronization of playback time
+fc5a65d | author 2025-04-03T09:14:33-07:00 | commit 2025-04-03T09:14:33-07:00 | Refactor subtitle-item
+a682d5b | author 2025-04-03T00:17:57-07:00 | commit 2025-04-03T00:17:57-07:00 | Hit esc to cancel editing
+2b69830 | author 2025-04-03T00:13:44-07:00 | commit 2025-04-03T00:13:44-07:00 | Hit tab to edit current subtitle
+8488914 | author 2025-03-31T23:55:07-07:00 | commit 2025-03-31T23:55:07-07:00 | feat: Disable add subtitle button when no room between subtitles
+4633635 | author 2025-03-31T22:58:45-07:00 | commit 2025-03-31T22:58:45-07:00 | feat: Disable replace button when no subtitles selected
+34e6089 | author 2025-03-28T23:09:41-07:00 | commit 2025-03-28T23:09:41-07:00 | fix: Update waveform region times when subtitle timestamps change
+8ac2b2a | author 2025-03-28T22:54:31-07:00 | commit 2025-03-28T22:54:31-07:00 | Fix auto scrolling by clicking waveform regions
+e8f6f65 | author 2025-03-28T22:08:39-07:00 | commit 2025-03-28T22:08:39-07:00 | Add animations to subtitle changes
+e0884ee | author 2025-03-27T22:11:29-07:00 | commit 2025-03-27T22:13:31-07:00 | refactor: Remove useMemo reliance due to React Compiler
+3a79acb | author 2025-03-27T21:51:40-07:00 | commit 2025-03-27T21:51:40-07:00 | feat: Add subtitle ID and total matches to Find/Replace
+74589ba | author 2025-03-27T14:09:41-07:00 | commit 2025-03-27T14:09:41-07:00 | Improve subtitle item styles
+3c70b93 | author 2025-03-27T13:26:33-07:00 | commit 2025-03-27T13:26:33-07:00 | Update favicon
+e9d655a | author 2025-03-27T13:18:10-07:00 | commit 2025-03-27T13:18:10-07:00 | fix: Stabilize spacebar handler effect and ensure focus
+7d6395b | author 2025-03-27T12:24:55-07:00 | commit 2025-03-27T12:24:55-07:00 | refactor: Remove useCallback for React Compiler
+56c5c98 | author 2025-03-27T12:11:39-07:00 | commit 2025-03-27T12:11:39-07:00 | Update subtitle styles and packages
+ff7041d | author 2025-03-27T10:35:51-07:00 | commit 2025-03-27T10:35:51-07:00 | feat: Add undo/redo buttons
+22aacbe | author 2025-03-26T16:31:33-07:00 | commit 2025-03-26T16:31:33-07:00 | Style buttons and subtitle items
+9fbef82 | author 2025-03-26T15:21:41-07:00 | commit 2025-03-26T15:21:41-07:00 | feat: Add undo/redo for subtitle editing
+dec0699 | author 2025-03-26T11:25:41-07:00 | commit 2025-03-26T11:25:41-07:00 | Fix double rendering issus
+af90538 | author 2025-03-26T02:39:52-07:00 | commit 2025-03-26T02:39:52-07:00 | Fix the bug that subtitles not update in the player
+5aeaf6c | author 2025-03-25T22:52:07-07:00 | commit 2025-03-25T22:52:07-07:00 | fix: Force video player remount on subtitle update
+5d44148 | author 2025-03-25T14:59:26-07:00 | commit 2025-03-25T14:59:26-07:00 | Update packages
+5427325 | author 2025-03-25T11:05:23-07:00 | commit 2025-03-25T11:05:23-07:00 | fix: Add pointer cursor to tooltip trigger icons
+576c672 | author 2025-02-24T23:02:36-08:00 | commit 2025-02-24T23:02:36-08:00 | Reorganize imports
+9fb62c4 | author 2025-02-24T22:45:45-08:00 | commit 2025-02-24T22:48:39-08:00 | Fix loader display
+5d044de | author 2025-02-24T22:38:40-08:00 | commit 2025-02-24T22:38:40-08:00 | Update slider style
+ad59603 | author 2025-02-24T21:58:35-08:00 | commit 2025-02-24T21:58:35-08:00 | Prevent subtitle region overlaps during drag-and-drop
+2849141 | author 2025-02-18T14:50:03-08:00 | commit 2025-02-18T14:50:03-08:00 | fix: Prevent spacebar conflict in waveform visualizer.
+05c8eea | author 2025-01-13T06:31:13+00:00 | commit 2025-01-12T22:31:13-08:00 | Fix region overlapping bug (#1)
+7bf9110 | author 2025-01-08T11:14:39-08:00 | commit 2025-01-08T11:14:39-08:00 | Fix subtitle merge not reflected in regions
+dd06f9a | author 2025-01-07T23:30:19-08:00 | commit 2025-01-07T23:30:19-08:00 | Add splitSuibtitleByTime
+3877905 | author 2025-01-07T20:57:50-08:00 | commit 2025-01-07T22:20:52-08:00 | Fix an issue that regions are not rendered when users upload media first and srt later
+6d24e53 | author 2025-01-07T17:42:57-08:00 | commit 2025-01-07T18:28:07-08:00 | Remove redundant `useEffect` to optimize performance
+03dd23c | author 2025-01-05T23:50:30-08:00 | commit 2025-01-05T23:50:30-08:00 | Remove new line for merging subtitles
+6b8971f | author 2025-01-05T23:35:08-08:00 | commit 2025-01-05T23:45:41-08:00 | fix: Resolve region rendering and play/pause state issues in waveform visualizer
+17cca1f | author 2025-01-05T13:41:37-08:00 | commit 2025-01-05T14:09:20-08:00 | Hit tab to play subtitle media
+408a9f6 | author 2025-01-05T10:59:37-08:00 | commit 2025-01-05T12:16:25-08:00 | feat: Add custom controls for media player
+cefea13 | author 2025-01-05T10:21:12-08:00 | commit 2025-01-05T10:44:03-08:00 |  feat: Add regex matching option with checkbox and error handling
+0833234 | author 2025-01-04T22:37:37-08:00 | commit 2025-01-04T23:53:20-08:00 | feat: add find and replace feature to subtitle editor
+dd48fca | author 2025-01-04T22:34:52-08:00 | commit 2025-01-04T22:34:52-08:00 | Split subtitles with shift + enter
+0ebc83a | author 2025-01-04T21:23:16-08:00 | commit 2025-01-04T22:24:49-08:00 | feat: enable updating timestamp with Enter key in subtitle list
+084cdd0 | author 2025-01-04T20:48:45-08:00 | commit 2025-01-04T21:19:14-08:00 | Edit time stamp
+3fbcf93 | author 2025-01-04T11:00:44-08:00 | commit 2025-01-04T15:57:41-08:00 | FAQ page
+7dfd9da | author 2025-01-04T10:21:25-08:00 | commit 2025-01-04T10:24:00-08:00 | feat: move waveform placeholder text to page.tsx for SEO
+a0c5f07 | author 2025-01-03T22:36:25-08:00 | commit 2025-01-03T23:03:47-08:00 | refactor: Improve subtitle overwrite dialog and default subtitle duration
+19ca029 | author 2025-01-03T22:12:02-08:00 | commit 2025-01-03T22:19:26-08:00 | Add subtitle from scratch
+2fda430 | author 2025-01-03T19:02:22-08:00 | commit 2025-01-03T19:24:40-08:00 | Add info
+9bf1dc3 | author 2025-01-03T18:33:26-08:00 | commit 2025-01-03T18:51:36-08:00 | Add tooltip and restyle
+2fd7082 | author 2025-01-03T16:12:51-08:00 | commit 2025-01-03T17:27:00-08:00 | Display subtitles in video player
+213b8c4 | author 2025-01-03T15:17:12-08:00 | commit 2025-01-03T15:17:12-08:00 | Scroll to region when clicked the subtitle
+df5be17 | author 2025-01-03T10:53:47-08:00 | commit 2025-01-03T11:02:53-08:00 | feat: Add downloadSRT function and extract download logic from page component
+20d2261 | author 2025-01-03T10:06:10-08:00 | commit 2025-01-03T10:07:39-08:00 | feat: Add mediaFile prop to VideoPlayer component to resolve ReferenceError
+90e5e49 | author 2025-01-03T09:56:06-08:00 | commit 2025-01-03T10:04:07-08:00 | Styling the region boxes
+fda8bc2 | author 2025-01-03T09:06:45-08:00 | commit 2025-01-03T09:13:59-08:00 | feat: Add media file name button with file explorer dialog
+5ae6589 | author 2025-01-03T09:02:08-08:00 | commit 2025-01-03T09:02:08-08:00 | feat: Add loading indicator for waveform visualizer
+ec7d76b | author 2025-01-03T08:53:47-08:00 | commit 2025-01-03T08:59:32-08:00 | Restyle inputs
+ffab9b5 | author 2025-01-02T22:16:31-08:00 | commit 2025-01-03T08:54:01-08:00 | feat: Preserve original SRT filename during upload and download
+b6f540a | author 2025-01-02T20:35:18-08:00 | commit 2025-01-02T22:12:51-08:00 | Fix delete subtitle
+2c5574a | author 2025-01-02T17:16:10-08:00 | commit 2025-01-02T17:37:14-08:00 | Disable SSR to fix document not found error
+214674f | author 2025-01-02T11:47:12-08:00 | commit 2025-01-02T11:47:12-08:00 | Update waveform-visualizer.tsx
+c97f449 | author 2025-01-02T10:37:27-08:00 | commit 2025-01-02T11:03:12-08:00 | Avoid rerendering regions
+8a26386 | author 2025-01-01T10:35:40-08:00 | commit 2025-01-02T11:03:12-08:00 | feat: Add subtitle boxes positioned on waveform timeline
+7c310c1 | author 2025-01-01T10:27:09-08:00 | commit 2025-01-02T11:03:12-08:00 | feat: Implement auto-scrolling and highlighting for subtitles based on current playback time
+ced2add | author 2024-12-31T22:55:55-08:00 | commit 2025-01-02T11:03:12-08:00 | feat: Implement dynamic waveform zoom based on media duration
+64650e4 | author 2024-12-31T22:05:42-08:00 | commit 2025-01-01T09:09:54-08:00 | refactor: Improve subtitle insertion with reordering function
+51414d5 | author 2024-12-31T20:40:35-08:00 | commit 2025-01-01T09:07:07-08:00 | refactor: Replace autoFocus with ref callback for textarea focus
+47b04f3 | author 2024-12-31T20:36:20-08:00 | commit 2024-12-31T20:36:20-08:00 | Add libraries
+15f41d2 | author 2024-12-31T20:28:40-08:00 | commit 2024-12-31T20:28:40-08:00 | Initial commit from Create Next App

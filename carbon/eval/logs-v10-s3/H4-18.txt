@@ -1,0 +1,31 @@
+a4542e1 | author 2024-12-18T15:20:23+00:00 | commit 2024-12-18T15:20:23+00:00 | Merge pull request #12 from avibn/dev
+1291789 | author 2024-12-18T15:18:27+00:00 | commit 2024-12-18T15:18:27+00:00 | update readme
+0565df5 | author 2024-12-18T15:15:00+00:00 | commit 2024-12-18T15:15:00+00:00 | update readme
+5232a98 | author 2024-12-18T13:12:31+00:00 | commit 2024-12-18T13:12:31+00:00 | add file renaming
+7ee88b6 | author 2024-12-17T15:07:10+00:00 | commit 2024-12-17T15:07:10+00:00 | Merge pull request #11 from avibn/dev
+11f0732 | author 2024-12-17T14:47:11+00:00 | commit 2024-12-17T14:47:11+00:00 | split status into multiple messages
+f9ccfbd | author 2024-12-17T14:31:13+00:00 | commit 2024-12-17T14:31:13+00:00 | update file move to async
+47a5381 | author 2024-12-17T10:42:16+00:00 | commit 2024-12-17T10:42:16+00:00 | update package manager to uv
+adea171 | author 2024-12-12T21:51:03+00:00 | commit 2024-12-12T21:51:03+00:00 | fix download network error bugs
+f320532 | author 2024-07-16T10:08:44+01:00 | commit 2024-07-16T10:08:44+01:00 | Merge pull request #4 from avibn/dev
+2d9375f | author 2024-07-15T20:02:40+01:00 | commit 2024-07-15T20:02:40+01:00 | update screenshot
+89fc62d | author 2024-07-15T18:07:21+01:00 | commit 2024-07-15T18:07:21+01:00 | resolve #1
+0958668 | author 2024-07-15T17:46:57+01:00 | commit 2024-07-15T17:46:57+01:00 | add cogs for handlers
+ced4e00 | author 2024-07-15T14:57:50+01:00 | commit 2024-07-15T14:57:50+01:00 | add concurrent downloads
+f35cb75 | author 2024-07-06T18:55:41+01:00 | commit 2024-07-06T18:55:41+01:00 | Merge pull request #2 from avibn/dependabot/pip/certifi-2024.7.4
+d759474 | author 2024-07-06T17:53:22+00:00 | commit 2024-07-06T17:53:22+00:00 | Bump certifi from 2024.2.2 to 2024.7.4
+2656d87 | author 2024-06-07T11:02:36+01:00 | commit 2024-06-07T11:02:36+01:00 | change permission after move
+ad0257e | author 2024-06-03T23:14:13+01:00 | commit 2024-06-03T23:14:13+01:00 | add arm v7 to platforms
+167740d | author 2024-06-03T21:28:34+01:00 | commit 2024-06-03T21:28:34+01:00 | add restart policy
+4480413 | author 2024-06-03T21:24:19+01:00 | commit 2024-06-03T21:24:19+01:00 | update docker compose files
+6fb0c97 | author 2024-06-03T21:13:53+01:00 | commit 2024-06-03T21:13:53+01:00 | update tag name to latest
+84574e0 | author 2024-06-03T21:08:13+01:00 | commit 2024-06-03T21:08:13+01:00 | add docker workflow
+d515465 | author 2024-06-03T17:19:48+01:00 | commit 2024-06-03T17:19:48+01:00 | Create LICENSE
+63ac98c | author 2024-06-03T16:59:27+01:00 | commit 2024-06-03T16:59:27+01:00 | add image
+d400a06 | author 2024-06-03T16:01:26+01:00 | commit 2024-06-03T16:01:26+01:00 | add readme
+d7e86e1 | author 2024-06-03T15:32:48+01:00 | commit 2024-06-03T15:32:48+01:00 | add prod docker
+50ee8a5 | author 2024-06-03T12:55:03+01:00 | commit 2024-06-03T12:55:03+01:00 | add env setup
+275f839 | author 2024-06-03T12:43:57+01:00 | commit 2024-06-03T12:43:57+01:00 | add user and chat authorization
+4911c8c | author 2024-06-03T12:22:05+01:00 | commit 2024-06-03T12:22:05+01:00 | add download confirmation
+c5cb3be | author 2024-06-02T21:58:53+01:00 | commit 2024-06-02T21:58:53+01:00 | add file downloader
+29d8d5d | author 2024-05-30T18:47:01+01:00 | commit 2024-05-30T18:47:01+01:00 | Initial commit

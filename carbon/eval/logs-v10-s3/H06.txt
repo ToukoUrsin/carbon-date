@@ -1,0 +1,18 @@
+31275f9 | author 2025-08-31T14:58:13+03:00 | commit 2025-08-31T15:00:19+03:00 | chore: bump dependencies; tidy
+362307a | author 2025-08-10T17:57:18+03:00 | commit 2025-08-31T15:00:15+03:00 | nix: fix build
+ff627ff | author 2025-07-29T18:32:32+03:00 | commit 2025-07-29T18:37:03+03:00 | handle commandline via cobra
+711ac44 | author 2025-07-29T18:20:58+03:00 | commit 2025-07-29T18:37:02+03:00 | add cobra; bump inputs
+5f77427 | author 2025-07-29T18:19:39+03:00 | commit 2025-07-29T18:37:01+03:00 | drop old 'mpl' template in favor or 'mpl20'
+26a897f | author 2025-07-29T18:09:09+03:00 | commit 2025-07-29T18:37:00+03:00 | modularize codebase
+dc681f1 | author 2025-02-15T07:34:23+03:00 | commit 2025-02-15T07:34:23+03:00 | add `preview` command
+beebcdc | author 2025-02-15T07:24:29+03:00 | commit 2025-02-15T07:24:29+03:00 | nix: init tooling
+f03f63c | author 2025-02-15T07:13:01+03:00 | commit 2025-02-15T07:13:01+03:00 | update instructions for adding new templates
+f333590 | author 2025-02-15T07:07:39+03:00 | commit 2025-02-15T07:07:39+03:00 | better error and command handling
+4d808dc | author 2025-02-15T06:56:35+03:00 | commit 2025-02-15T06:56:35+03:00 | use just the current year in the {date} variable
+57d0da7 | author 2025-02-15T06:52:06+03:00 | commit 2025-02-15T06:52:06+03:00 | allow specifying a name for the generated files
+ab1ea33 | author 2025-02-15T06:42:42+03:00 | commit 2025-02-15T06:42:42+03:00 | add usage instructions
+f2bfe3d | author 2025-02-15T06:35:26+03:00 | commit 2025-02-15T06:35:26+03:00 | ignore generated licenses in the current directory
+6420fca | author 2025-02-15T06:34:44+03:00 | commit 2025-02-15T06:34:44+03:00 | read configuration from XDG compliant config dir
+a1f53a0 | author 2025-02-15T06:20:01+03:00 | commit 2025-02-15T06:20:01+03:00 | add help message
+baafc78 | author 2025-02-15T06:06:32+03:00 | commit 2025-02-15T06:06:32+03:00 | add some templates
+ed50736 | author 2025-02-15T06:04:03+03:00 | commit 2025-02-15T06:04:03+03:00 | initial commit

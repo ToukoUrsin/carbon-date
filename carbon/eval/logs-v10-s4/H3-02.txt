@@ -1,0 +1,44 @@
+ae2954f | author 2021-08-11T09:05:16-03:00 | commit 2021-08-11T09:05:16-03:00 | ultimo
+d0ef7e7 | author 2021-03-16T18:03:21-03:00 | commit 2021-03-16T18:03:21-03:00 | emails
+e0b089e | author 2020-11-02T17:43:19-03:00 | commit 2020-11-02T17:43:19-03:00 | retoque grid post
+eb9e22d | author 2020-11-02T17:30:22-03:00 | commit 2020-11-02T17:30:22-03:00 | mi feed muestra post de perfiles seguidos
+6d30319 | author 2020-11-02T17:14:52-03:00 | commit 2020-11-02T17:14:52-03:00 | retoque rapido pantalla perfil
+835fb9e | author 2020-10-02T09:06:19-03:00 | commit 2020-10-02T09:06:19-03:00 | fix url navbar
+f538f1a | author 2020-10-02T09:03:22-03:00 | commit 2020-10-02T09:03:22-03:00 | input imagen fix
+a417780 | author 2020-10-02T08:55:25-03:00 | commit 2020-10-02T08:55:25-03:00 | imagen fondo
+74327c1 | author 2020-09-30T19:01:49-03:00 | commit 2020-09-30T19:01:49-03:00 | estilo y algunos cambios
+5115a9c | author 2020-09-21T20:02:42-03:00 | commit 2020-09-21T20:02:42-03:00 | editar usuario
+07380f2 | author 2020-09-17T20:50:09-03:00 | commit 2020-09-17T20:50:09-03:00 | SearchForm
+9ed345a | author 2020-09-16T22:06:40-03:00 | commit 2020-09-16T22:06:40-03:00 | fix perfil.html y rediseño
+e899c0a | author 2020-09-16T21:45:39-03:00 | commit 2020-09-16T21:45:39-03:00 | post.html estilo
+8c4fcf9 | author 2020-09-16T21:31:55-03:00 | commit 2020-09-16T21:31:55-03:00 | calificaciones post implementado
+c38a53d | author 2020-09-15T18:42:31-03:00 | commit 2020-09-15T18:42:31-03:00 | comandos crear categorias
+d7fb9e8 | author 2020-09-10T13:05:13-03:00 | commit 2020-09-10T13:05:13-03:00 | sqlite
+f32b086 | author 2020-09-10T13:03:49-03:00 | commit 2020-09-10T13:03:49-03:00 | fixe
+a730a66 | author 2020-09-10T12:44:35-03:00 | commit 2020-09-10T12:44:35-03:00 | validators y Meta
+2ce76cd | author 2020-09-09T16:27:30-03:00 | commit 2020-09-09T16:27:30-03:00 | botones calificacion
+3ab7b90 | author 2020-09-09T16:13:52-03:00 | commit 2020-09-09T16:13:52-03:00 | nombre tabla intermedia Post usuario para calificaciones renombrada
+878f4bb | author 2020-09-09T16:10:57-03:00 | commit 2020-09-09T16:10:57-03:00 | filtar por categorias
+39892f1 | author 2020-09-08T19:31:46-03:00 | commit 2020-09-08T19:31:46-03:00 | filtros en el index
+dbba7e0 | author 2020-09-08T16:51:44-03:00 | commit 2020-09-08T16:51:44-03:00 | form de busqueda/filtro
+16a610b | author 2020-09-08T16:26:11-03:00 | commit 2020-09-08T16:26:11-03:00 | perfil sigue a perfil, y perfil califica post, modelos
+705ef1f | author 2020-09-07T12:02:18-03:00 | commit 2020-09-07T12:02:18-03:00 | borrar post
+f904bf6 | author 2020-09-04T19:36:10-03:00 | commit 2020-09-04T19:36:10-03:00 | Jorge Login requerido LIKE
+49bd5ac | author 2020-09-04T19:29:29-03:00 | commit 2020-09-04T19:29:29-03:00 | Viernes cuatro
+b067eee | author 2020-09-04T18:34:04-03:00 | commit 2020-09-04T18:34:04-03:00 | cambio chiquitos
+1aea92c | author 2020-09-04T18:18:33-03:00 | commit 2020-09-04T18:18:33-03:00 | fixes
+943338f | author 2020-09-04T17:56:09-03:00 | commit 2020-09-04T17:56:09-03:00 | categorias funciona en todos los template
+6566c18 | author 2020-09-03T20:01:09-03:00 | commit 2020-09-03T20:01:09-03:00 | arreglado
+f270e85 | author 2020-09-03T19:57:21-03:00 | commit 2020-09-03T19:57:21-03:00 | heredando de AbstractUser
+0e70401 | author 2020-09-03T13:10:19-03:00 | commit 2020-09-03T13:10:19-03:00 | comentarios ordenados por fecha de creacion
+1dcf790 | author 2020-09-03T13:05:16-03:00 | commit 2020-09-03T13:05:16-03:00 | un poco de estilo
+76d5d83 | author 2020-09-02T21:27:51-03:00 | commit 2020-09-02T21:27:51-03:00 | navbar en otro template
+8ccb9cb | author 2020-09-02T21:18:36-03:00 | commit 2020-09-02T21:18:36-03:00 | fix merge conflicts
+8abc453 | author 2020-09-02T21:09:47-03:00 | commit 2020-09-02T21:09:47-03:00 | Merge branch 'Georgeus' of https://github.com/informatorio2020com07/django-blog into fusion
+c3e5196 | author 2020-09-02T20:11:08-03:00 | commit 2020-09-02T20:11:08-03:00 | usuario_post y comentarios
+c319451 | author 2020-09-02T18:34:10-03:00 | commit 2020-09-02T18:34:10-03:00 | probando
+fdbb474 | author 2020-09-02T18:24:53-03:00 | commit 2020-09-02T18:24:53-03:00 | Nada personal
+65b3182 | author 2020-09-01T20:13:56-03:00 | commit 2020-09-01T20:13:56-03:00 | Iniciando
+da23263 | author 2020-09-01T19:15:35-03:00 | commit 2020-09-01T19:15:35-03:00 | usuarios
+4b8dde5 | author 2020-09-01T18:26:42-03:00 | commit 2020-09-01T18:26:42-03:00 | requerimiento
+1ac56c0 | author 2020-08-31T23:17:48-03:00 | commit 2020-08-31T23:17:48-03:00 | post django, conf, y post index, show y create

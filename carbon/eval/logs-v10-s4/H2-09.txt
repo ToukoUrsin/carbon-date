@@ -1,0 +1,139 @@
+6b41670 | author 2023-07-04T18:35:44+01:00 | commit 2023-07-04T13:35:44-04:00 | added github template for PRs (#172)
+b240473 | author 2023-07-04T13:31:06-04:00 | commit 2023-07-04T13:31:06-04:00 | 3.0.1
+05f4ce6 | author 2023-07-04T13:28:29-04:00 | commit 2023-07-04T13:28:29-04:00 | apply prettier formatting to all files
+3f81679 | author 2023-07-04T13:27:50-04:00 | commit 2023-07-04T13:27:50-04:00 | fix TypeScript config
+bbba04a | author 2023-07-04T13:27:38-04:00 | commit 2023-07-04T13:27:38-04:00 | move eslint config out of package.json and add prettier
+5a17bef | author 2023-07-04T10:35:03-04:00 | commit 2023-07-04T10:35:03-04:00 | update deps
+1194efb | author 2022-10-25T10:43:50+08:00 | commit 2022-10-24T22:43:50-04:00 | Update package.json (#167)
+f9a0b53 | author 2022-01-31T09:28:26-05:00 | commit 2022-01-31T09:28:26-05:00 | Clarify what `off('*')` does
+13905bd | author 2021-06-23T16:46:36-04:00 | commit 2021-06-23T16:46:36-04:00 | 3.0.0
+f3990ec | author 2021-06-23T16:40:45-04:00 | commit 2021-06-23T16:40:45-04:00 | Add Package Exports configuration (#139)
+ec0aab7 | author 2021-06-23T12:47:46-04:00 | commit 2021-06-23T12:47:55-04:00 | update actions for main branch
+c580f81 | author 2021-06-23T10:45:19-04:00 | commit 2021-06-23T10:45:19-04:00 | Merge branch 'andreiTn-patch-1'
+9539abe | author 2021-06-23T10:44:55-04:00 | commit 2021-06-23T10:44:55-04:00 | Merge master
+0cce8fa | author 2021-06-22T18:24:42-04:00 | commit 2021-06-22T18:24:42-04:00 | Add test for #124
+4cce9cb | author 2021-06-22T18:21:48-04:00 | commit 2021-06-22T18:21:48-04:00 | Add support for mitt.off("type"), which removes all handlers of a given type
+53eb689 | author 2021-06-22T17:56:54-04:00 | commit 2021-06-22T17:56:54-04:00 | Merge branch 'master' into patch_123
+f0f36b0 | author 2021-06-22T17:52:38-04:00 | commit 2021-06-22T17:52:38-04:00 | Add LICENSE file
+62a2351 | author 2021-06-22T17:37:46-04:00 | commit 2021-06-22T17:37:46-04:00 | Remove "src" from published files list (fixes #128)
+7872a47 | author 2021-06-22T17:34:36-04:00 | commit 2021-06-22T17:34:36-04:00 | Merge branch 'cheaper' of https://github.com/sealice/mitt into sealice-cheaper
+8f439b8 | author 2021-06-23T00:22:49+03:00 | commit 2021-06-22T17:22:49-04:00 | Stronger typing (#114)
+2d59261 | author 2021-01-11T20:41:12+08:00 | commit 2021-01-21T21:32:33+08:00 | compression code
+ec9122b | author 2021-01-11T20:20:51+08:00 | commit 2021-01-11T20:20:51+08:00 | Fix the format and update the off API
+5f2ccef | author 2021-01-04T10:02:11+08:00 | commit 2021-01-04T10:14:53+08:00 | Add new features of emitter.off. Fixes #123
+22c5dcb | author 2020-07-15T15:00:13+00:00 | commit 2020-07-15T15:00:13+00:00 | 2.1.0
+0f41ead | author 2020-07-15T14:40:59+00:00 | commit 2020-07-15T14:40:59+00:00 | Merge branch 'expose-all' of https://github.com/jaylinski/mitt
+5116df4 | author 2020-07-15T15:31:43+01:00 | commit 2020-07-15T10:31:43-04:00 | Add generic types and update tests (#107)
+76a353c | author 2020-07-13T17:03:14-04:00 | commit 2020-07-13T17:03:14-04:00 | Merge branch 'master' into expose-all
+244cac2 | author 2020-07-09T15:17:50-04:00 | commit 2020-07-09T15:17:50-04:00 | Move to compressed-size-action v2 (#111)
+1c26402 | author 2020-07-09T20:51:56+02:00 | commit 2020-07-09T14:51:56-04:00 | Add missing space (#103)
+7d25805 | author 2020-06-25T10:18:18-04:00 | commit 2020-06-25T10:18:18-04:00 | run on push + PR
+39964ce | author 2020-06-25T15:29:24+02:00 | commit 2020-06-25T09:29:24-04:00 | Remove trailing space (#108)
+2c85f09 | author 2020-06-03T21:41:20+02:00 | commit 2020-06-03T21:41:20+02:00 | Expose `all` property
+5959175 | author 2020-05-27T13:42:51-04:00 | commit 2020-05-27T13:42:51-04:00 | 2.0.1
+eb2be7c | author 2020-05-27T18:39:01+01:00 | commit 2020-05-27T13:39:01-04:00 | Export Mitt types for TS consumers (#101)
+59cc3d1 | author 2020-05-27T12:35:39-04:00 | commit 2020-05-27T12:35:39-04:00 | Use eslint-config-developit
+3bce9a1 | author 2020-05-27T12:32:57-04:00 | commit 2020-05-27T12:32:57-04:00 | cache map.get() for size wins (#100)
+8d987a7 | author 2020-05-26T19:07:15-04:00 | commit 2020-05-26T19:07:15-04:00 | update readme badges
+4be9189 | author 2020-05-26T18:54:17-04:00 | commit 2020-05-26T18:54:17-04:00 | Switch to GitHub Actions
+dd64eea | author 2020-05-26T18:53:49-04:00 | commit 2020-05-26T18:53:49-04:00 | Update all dependencies
+c36df69 | author 2020-05-26T18:45:12-04:00 | commit 2020-05-26T18:45:12-04:00 | Merge branch 'master' of github.com:developit/mitt
+4594463 | author 2020-05-26T18:43:49-04:00 | commit 2020-05-26T18:43:49-04:00 | 2.0.0
+0640a95 | author 2020-05-26T18:37:16-04:00 | commit 2020-05-26T18:37:16-04:00 | Update README.md
+0ead0ba | author 2020-05-26T17:51:54-04:00 | commit 2020-05-26T17:51:54-04:00 | simple build script
+e637ac9 | author 2020-05-26T17:49:57-04:00 | commit 2020-05-26T17:49:57-04:00 | remove old changelog
+c20d556 | author 2020-05-26T17:48:44-04:00 | commit 2020-05-26T17:48:44-04:00 | remove last remnants of flow
+7313d3a | author 2020-05-26T17:46:59-04:00 | commit 2020-05-26T17:46:59-04:00 | Add tests for duplicate listeners
+34ce9a4 | author 2020-05-26T17:46:48-04:00 | commit 2020-05-26T17:46:48-04:00 | remove older gzip size calculation
+be5237f | author 2020-05-26T22:45:53+01:00 | commit 2020-05-26T17:45:53-04:00 | Migrate to TypeScript and use Map (#99)
+cfd246c | author 2020-02-21T11:49:52-05:00 | commit 2020-02-21T11:49:52-05:00 | Add note about manually firing "*" handlers
+32145f3 | author 2020-02-21T11:49:20-05:00 | commit 2020-02-21T11:49:20-05:00 | Add note about manually firing "*" handlers
+b416717 | author 2020-02-21T11:48:10-05:00 | commit 2020-02-21T11:48:10-05:00 | Add TypeScript warning when attempting to fire "*" handlers. Fixes #93.
+fbe233d | author 2020-02-21T11:16:28-05:00 | commit 2020-02-21T11:16:28-05:00 | [ts] Make `type` optional in WildcardHandler. Fixes #96.
+2aba216 | author 2019-10-21T13:18:34-04:00 | commit 2019-10-21T13:18:34-04:00 | Update sizes
+650670f | author 2019-10-21T13:17:27-04:00 | commit 2019-10-21T13:17:27-04:00 | Update to latest node.
+dbd661a | author 2019-10-21T13:00:49-04:00 | commit 2019-10-21T13:00:49-04:00 | update deps
+a4e20b1 | author 2019-10-21T12:53:47-04:00 | commit 2019-10-21T12:53:47-04:00 | 1.2.0
+06c1fc2 | author 2019-10-21T12:44:50-04:00 | commit 2019-10-21T12:44:50-04:00 | chore(release): 1.2.1
+80bbdbe | author 2019-05-29T11:10:00-04:00 | commit 2019-05-29T11:10:00-04:00 | fix test runner
+bcbe163 | author 2018-09-19T14:44:25+02:00 | commit 2018-09-19T08:44:25-04:00 | Change type of the all property in the constructor (#73)
+d08d782 | author 2018-09-19T05:37:03-07:00 | commit 2018-09-19T08:37:03-04:00 | Fix Typescript wildcard handler (#76)
+0f4e8f0 | author 2018-09-19T08:36:23-04:00 | commit 2018-09-19T08:36:23-04:00 | Fixing TypeScript usage. Fixes #60 (#67)
+820ac6a | author 2018-05-15T19:37:08-04:00 | commit 2018-05-16T02:37:08+03:00 | Add badges for gzip size and install size (#75)
+4a8e0a5 | author 2017-12-06T22:35:49-05:00 | commit 2017-12-06T22:35:49-05:00 | Clean up repo root
+533fee0 | author 2017-12-06T22:18:11-05:00 | commit 2017-12-06T22:18:11-05:00 | chore(release): 1.1.3
+a0578b7 | author 2017-12-06T22:04:57-05:00 | commit 2017-12-06T22:04:57-05:00 | Docs update.
+f38922a | author 2017-12-06T22:04:52-05:00 | commit 2017-12-06T22:04:52-05:00 | Fixes #65 - handler removal during handler invocation (`.off()` during `.emit()`).
+b7276db | author 2017-12-07T03:20:16+01:00 | commit 2017-12-06T21:20:16-05:00 | remove CodeSponsor (#68)
+8b698fd | author 2017-10-14T13:13:14-04:00 | commit 2017-10-14T13:13:14-04:00 | codesponsor.io
+e911aac | author 2017-08-14T12:03:38-05:00 | commit 2017-08-14T20:03:38+03:00 | Fixing API documentation header (#62)
+4517958 | author 2017-07-06T06:47:42+07:00 | commit 2017-07-05T19:47:42-04:00 | more precise type annotation for WildCardEventHandler (#58)
+10711eb | author 2017-06-08T04:01:07+03:00 | commit 2017-06-07T21:01:07-04:00 | Fix `emit` and `EventHandler` type annotations (#47)
+b80768f | author 2017-04-30T18:37:18-03:00 | commit 2017-04-30T17:37:18-04:00 | use reify to run test (#52)
+9953570 | author 2017-04-17T13:37:06-04:00 | commit 2017-04-17T13:37:06-04:00 | fix failing test from before removal of case normalization
+325d818 | author 2017-04-17T13:27:15-04:00 | commit 2017-04-17T13:27:15-04:00 | chore(release): 1.1.2
+0cad092 | author 2017-04-17T13:27:01-04:00 | commit 2017-04-17T13:27:01-04:00 | fix(builds): point `jsnext:main` to the ESM build instead of src, which contains things like Flowtype annotations that are not stripped by most build tools
+fcc6cce | author 2017-04-14T21:25:59-04:00 | commit 2017-04-14T21:25:59-04:00 | chore(release): 1.1.1
+6c4e88c | author 2017-04-14T19:33:41-04:00 | commit 2017-04-14T19:33:41-04:00 | Update deps.
+aa9ae24 | author 2017-04-14T19:33:27-04:00 | commit 2017-04-14T19:33:27-04:00 | Avoid creating a new listener type array in `off()`, saves another 4 bytes (187b -> 183b)
+9eced2d | author 2017-04-14T19:32:35-04:00 | commit 2017-04-14T19:32:35-04:00 | Fix eslint complaints
+ae433c2 | author 2017-04-14T19:31:52-04:00 | commit 2017-04-14T19:31:52-04:00 | Make npm-run-all silent
+a51bcea | author 2017-04-13T19:07:38-07:00 | commit 2017-04-13T22:07:38-04:00 | Cleanup Build Chain (#48)
+cf764a1 | author 2017-04-14T04:24:52+03:00 | commit 2017-04-13T21:24:52-04:00 | Change description for emit (fix #49) (#50)
+c595dfb | author 2017-03-10T19:52:53+02:00 | commit 2017-03-10T12:52:53-05:00 | Fix `emit` argument annotation (#45)
+09a9df0 | author 2017-03-09T19:27:10+01:00 | commit 2017-03-09T20:27:10+02:00 | Removed outdated (untrue) API docs - chaining was removed in 53a44d8 (#44)
+d728e90 | author 2017-03-09T09:50:20-08:00 | commit 2017-03-09T19:50:20+02:00 | Add Standard Version for Semantic Releases (#43)
+65274bb | author 2017-02-27T21:41:46-05:00 | commit 2017-02-28T04:41:46+02:00 | chore(*): remove example.js from root (#37)
+377d6f4 | author 2017-02-27T20:18:26-06:00 | commit 2017-02-27T21:18:26-05:00 | Add Flow type annotations (#23)
+f147246 | author 2017-02-25T16:30:32-05:00 | commit 2017-02-25T16:30:32-05:00 | 1.1.0
+07f8819 | author 2017-02-25T16:29:55-05:00 | commit 2017-02-25T16:29:55-05:00 | Update docs.
+d63b350 | author 2017-02-25T22:24:28+01:00 | commit 2017-02-25T16:24:28-05:00 | Typescript definitions (#25)
+e428f3a | author 2017-02-25T16:02:22-05:00 | commit 2017-02-25T16:02:22-05:00 | Merge branch 'agudulin-master' into tunnckoCore-refactor
+af189c4 | author 2017-02-25T15:57:44-05:00 | commit 2017-02-25T15:57:44-05:00 | Merge branch 'master' into master
+f9c8ea3 | author 2017-02-25T15:57:08-05:00 | commit 2017-02-25T15:57:08-05:00 | Enforce semicolons
+53a44d8 | author 2017-02-25T15:56:46-05:00 | commit 2017-02-25T15:56:46-05:00 | Remove chaining return values so we don't make #1 impossible (yet?)
+5363bf0 | author 2017-02-25T15:55:51-05:00 | commit 2017-02-25T15:55:51-05:00 | Let's keep `all` as an argument for now to avoid a semver breaking change
+4540116 | author 2017-02-25T15:47:06-05:00 | commit 2017-02-25T15:47:06-05:00 | Use sinon-chai methods for assertions
+29c4aa1 | author 2017-02-25T15:38:38-05:00 | commit 2017-02-25T15:38:38-05:00 | Update .editorconfig
+4799316 | author 2017-01-29T11:16:36-05:00 | commit 2017-01-29T11:16:36-05:00 | Merge branch 'master' into refactor
+1fbe781 | author 2017-01-29T14:11:06-02:00 | commit 2017-01-29T11:11:06-05:00 | improve readme and add license file (#35)
+9ffbcdc | author 2017-01-24T21:13:51-02:00 | commit 2017-01-24T18:13:51-05:00 | Add dependency status badge (#33)
+afb0bff | author 2017-01-22T13:34:36-05:00 | commit 2017-01-22T13:34:36-05:00 | 1.0.1
+e69cfe0 | author 2017-01-22T13:34:15-05:00 | commit 2017-01-22T13:34:15-05:00 | remove npmignore, should be covered by files in package.json
+eff40d6 | author 2017-01-22T13:32:01-05:00 | commit 2017-01-22T13:32:01-05:00 | Merge pull request #24 from skellock/external-babelrc
+0ee14fb | author 2017-01-21T20:13:04-05:00 | commit 2017-01-21T20:13:04-05:00 | Merge branch 'master' into external-babelrc
+70e8ad1 | author 2017-01-21T23:58:11+02:00 | commit 2017-01-21T23:58:11+02:00 | Merge branch 'master' into refactor
+4cc2aa7 | author 2017-01-20T16:22:41-05:00 | commit 2017-01-20T16:22:41-05:00 | Merge pull request #29 from oksas/patch-1
+bb460b3 | author 2017-01-20T10:32:24-08:00 | commit 2017-01-20T10:32:24-08:00 | Fix typo in package.json `homepage` field
+d743bf8 | author 2017-01-19T11:42:01-05:00 | commit 2017-01-19T11:42:01-05:00 | Merge pull request #21 from floriangosse/patch-1
+961e8c4 | author 2017-01-19T10:51:30-05:00 | commit 2017-01-19T10:51:30-05:00 | Moves babel config out of package.json.
+f6c582d | author 2017-01-18T12:17:53-05:00 | commit 2017-01-18T12:17:53-05:00 | Suggested some changes
+d93148f | author 2017-01-18T10:51:35+01:00 | commit 2017-01-18T10:51:35+01:00 | chore(editorconfig): add editorconfig
+6a9154a | author 2017-01-18T02:46:34+02:00 | commit 2017-01-18T02:46:34+02:00 | update example.js
+02ea47f | author 2017-01-18T02:35:37+02:00 | commit 2017-01-18T02:35:37+02:00 | Merge branch 'refactor' of github.com:tunnckoCore/mitt into refactor
+f4c60f4 | author 2017-01-18T02:35:13+02:00 | commit 2017-01-18T02:35:13+02:00 | remove "drop support for emitting multiple args" thing as per https://github.com/developit/mitt/pull/19#issuecomment-273344689
+9276c3c | author 2017-01-17T20:36:10+02:00 | commit 2017-01-17T20:36:10+02:00 | Merge branch 'master' into refactor
+e814a57 | author 2017-01-17T20:32:41+02:00 | commit 2017-01-17T20:32:41+02:00 | switch to Preact's editorconfig
+19a32dc | author 2017-01-17T20:31:10+02:00 | commit 2017-01-17T20:31:10+02:00 | readme, re-run build process
+e361ab5 | author 2017-01-17T20:29:25+02:00 | commit 2017-01-17T20:29:25+02:00 | resolve readme conflict
+db21ce5 | author 2017-01-17T20:27:13+02:00 | commit 2017-01-17T20:27:13+02:00 | cleanup
+0c8202b | author 2017-01-17T20:26:33+02:00 | commit 2017-01-17T20:26:33+02:00 | fix: switch Set with array; update tests; drop toLowerCase()
+e7c222c | author 2017-01-17T19:13:41+02:00 | commit 2017-01-17T19:13:41+02:00 | add editorconfig, fix original identation
+5f5367b | author 2017-01-17T11:54:43-05:00 | commit 2017-01-17T11:54:43-05:00 | Update README.md
+84642dd | author 2017-01-17T11:44:33-05:00 | commit 2017-01-17T11:44:33-05:00 | Add demo, change support to IE9+
+8b4f2de | author 2017-01-17T18:36:02+02:00 | commit 2017-01-17T18:36:02+02:00 | add example.js
+a6190e9 | author 2017-01-17T18:21:35+02:00 | commit 2017-01-17T18:21:35+02:00 | refactor: fixes #2, #6, #12 and #13
+42fb45e | author 2017-01-17T07:00:28-05:00 | commit 2017-01-17T07:00:28-05:00 | Merge pull request #14 from lukechilds/patch-1
+927ddfa | author 2017-01-17T07:00:09-05:00 | commit 2017-01-17T07:00:09-05:00 | Merge pull request #18 from pmg103/patch-1
+7a06502 | author 2017-01-17T09:29:55+00:00 | commit 2017-01-17T09:29:55+00:00 | fix spelling
+adf3618 | author 2017-01-17T11:06:20+07:00 | commit 2017-01-17T11:06:20+07:00 | Fix typo in readme
+3fb2dc2 | author 2017-01-16T22:05:05+01:00 | commit 2017-01-16T22:05:05+01:00 | Fixes #9: use Object.create(null) over {}
+0d51fe3 | author 2017-01-16T14:46:25-05:00 | commit 2017-01-16T14:46:25-05:00 | Add a design note, hopefully addressing #10 👍
+44362fe | author 2017-01-16T10:42:44-05:00 | commit 2017-01-16T10:42:44-05:00 | Spruce up the readme 🌲
+bf03623 | author 2017-01-16T09:30:02-05:00 | commit 2017-01-16T09:30:02-05:00 | Merge pull request #4 from esebastian/sample-usage
+8058961 | author 2017-01-16T09:29:40-05:00 | commit 2017-01-16T09:29:40-05:00 | Merge pull request #7 from svincent/pretty-bytes
+20ffd64 | author 2017-01-16T02:59:08-08:00 | commit 2017-01-16T03:01:11-08:00 | Fixes incorrect pretty-bites dependency
+76c1d96 | author 2017-01-15T21:30:55+01:00 | commit 2017-01-15T21:30:55+01:00 | Include sample usage in readme
+656c8c3 | author 2017-01-14T21:58:07-05:00 | commit 2017-01-14T21:58:07-05:00 | 1.0.0
+e6eca47 | author 2017-01-14T21:57:07-05:00 | commit 2017-01-14T21:57:07-05:00 | Add travis-ci
+e77a42c | author 2017-01-14T21:48:51-05:00 | commit 2017-01-14T21:48:51-05:00 | Initial commit! 🚀

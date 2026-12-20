@@ -1,0 +1,71 @@
+d39b6a6 | author 2026-12-11T13:45:35+00:00 | commit 2026-12-11T13:45:35+00:00 | added five ink presets and bumped to 0.5.0
+00959dc | author 2026-12-11T13:24:26+00:00 | commit 2026-12-11T13:24:26+00:00 | limited the loop paper to light riso papers
+c7feb97 | author 2026-11-13T14:59:04+00:00 | commit 2026-11-13T14:59:46+00:00 | lined up the loop controls on one edge
+590ebcf | author 2026-11-11T11:24:57+00:00 | commit 2026-11-11T11:24:57+00:00 | moved the loop controls to a side column
+13d5954 | author 2026-09-30T16:32:39+00:00 | commit 2026-09-30T16:32:39+00:00 | rebuilt the animate bundle for 0.4.4
+3531fe8 | author 2026-09-30T15:25:04+00:00 | commit 2026-09-30T15:25:04+00:00 | bumped to 0.4.4 and added the loop controls to the readme
+caa9d40 | author 2026-09-30T14:45:39+00:00 | commit 2026-09-30T14:45:39+00:00 | added screen, cell size, contrast, misregistration and grain controls to fluoro loop
+91c165d | author 2026-09-25T17:24:39+00:00 | commit 2026-09-25T17:24:39+00:00 | rebuilt the animate bundle
+7f3b1b8 | author 2026-09-25T16:20:22+00:00 | commit 2026-09-25T16:20:22+00:00 | bumped to 0.4.3 and added what's new for the loop page
+58702a6 | author 2026-09-25T15:46:09+00:00 | commit 2026-09-25T15:46:09+00:00 | updated the readme for the drop zone and one download button
+a8882b9 | author 2026-09-01T15:22:51+00:00 | commit 2026-09-01T15:22:51+00:00 | linked the fluoro heading and added a back link on the loop page
+048bdfb | author 2026-09-01T14:50:06+00:00 | commit 2026-09-01T14:50:06+00:00 | renamed the homepage loop heading to make a loop
+9d1c067 | author 2026-09-01T13:14:48+00:00 | commit 2026-09-01T13:14:48+00:00 | added a drop zone with a media icon and one download button
+57e988d | author 2026-09-01T11:39:13+00:00 | commit 2026-09-01T11:39:13+00:00 | restyled the new tag as a yellow sticker
+9aa1687 | author 2026-08-07T13:43:10+00:00 | commit 2026-08-07T13:43:10+00:00 | bumped to 0.4.2
+d8e1861 | author 2026-08-07T12:28:14+00:00 | commit 2026-08-07T12:28:14+00:00 | made the new tag overlap the loop tab
+242d13a | author 2026-08-07T11:50:00+00:00 | commit 2026-08-07T11:50:00+00:00 | switched animate to a clean url and added a riso loop example
+a5df65d | author 2026-08-07T11:25:39+00:00 | commit 2026-08-07T11:25:39+00:00 | moved the new tag onto the loop tab
+e1989d2 | author 2026-05-18T11:29:34+00:00 | commit 2026-05-18T11:29:34+00:00 | bumped to 0.4.1 and added gifenc to the lockfile
+0eb14f7 | author 2026-03-30T11:23:48+00:00 | commit 2026-03-30T11:23:48+00:00 | bumped to 0.4.0 and updated the readme for fluoro loop
+0419817 | author 2026-03-30T10:53:35+00:00 | commit 2026-03-30T10:53:35+00:00 | added print and loop tabs to the homepage
+975c892 | author 2026-02-24T23:17:34+00:00 | commit 2026-02-24T23:17:34+00:00 | added a blinking new tag to fluoro loop
+597aa70 | author 2026-02-24T22:01:05+00:00 | commit 2026-02-24T22:01:05+00:00 | added the fluoro loop section to the homepage
+905b584 | author 2026-02-24T20:43:36+00:00 | commit 2026-02-24T20:43:36+00:00 | named the animate page fluoro loop and the still tool fluoro print
+9e96273 | author 2026-02-24T19:19:46+00:00 | commit 2026-02-24T19:19:46+00:00 | changed the animate heading to riso-fy wording
+1c5cbb3 | author 2026-02-24T17:52:00+00:00 | commit 2026-02-24T17:52:00+00:00 | limited the animate page to gifs and videos
+21b0fe8 | author 2026-02-11T17:26:37+00:00 | commit 2026-02-11T17:26:37+00:00 | let the animate page take videos and gifs, capped at four seconds
+370b593 | author 2025-05-20T14:27:15+00:00 | commit 2025-05-20T14:27:15+00:00 | restyled the animate page in the riso palette
+1f2a3fe | author 2025-05-12T12:52:30+00:00 | commit 2025-05-12T12:52:30+00:00 | added an animate page and a gif and video export for riso loops
+96b5ac1 | author 2025-05-12T11:58:14+00:00 | commit 2025-05-12T11:58:14+00:00 | pointed homepage at www.fluoro.ink and added a vercel redirect
+1ee0973 | author 2025-05-12T11:41:56+00:00 | commit 2025-05-12T11:41:56+00:00 | named the page fluoro, added a taped flower print that spins and follows the inks
+ef3cd09 | author 2025-01-27T10:19:28+00:00 | commit 2025-01-27T10:19:28+00:00 | made asset paths relative so the site works under a subpath
+cd9c31a | author 2025-01-17T11:41:52+00:00 | commit 2025-01-17T11:41:52+00:00 | 0.3.1
+37db349 | author 2025-01-17T11:07:38+00:00 | commit 2025-01-17T11:07:38+00:00 | moved favicon files
+80fac7f | author 2025-01-17T09:46:00+00:00 | commit 2025-01-17T09:46:00+00:00 | added npm and github links and an install section to the site
+91b11db | author 2025-01-08T19:54:22+00:00 | commit 2025-01-08T19:54:22+00:00 | + favicon
+ef28c3c | author 2024-12-24T17:40:08+00:00 | commit 2024-12-24T17:40:08+00:00 | bumped version to 0.3.0
+35d7d2e | author 2024-12-24T16:06:51+00:00 | commit 2024-12-24T16:06:51+00:00 | made lite mode the default page print
+5b56b74 | author 2024-12-24T14:46:19+00:00 | commit 2024-12-24T14:46:19+00:00 | bumped version to 0.2.4
+993a600 | author 2024-12-19T14:22:13+00:00 | commit 2024-12-19T14:22:13+00:00 | shortened the readme and moved the full write-up to docs/process.md
+2270718 | author 2024-12-19T13:05:17+00:00 | commit 2024-12-19T13:05:17+00:00 | bumped version to 0.2.3
+30b2114 | author 2024-12-19T11:53:31+00:00 | commit 2024-12-19T11:53:31+00:00 | bumped version to 0.2.2
+56362df | author 2024-12-12T21:44:15+00:00 | commit 2024-12-12T21:44:15+00:00 | made lite mode faster in safari with three gpu blend layers
+ea48c84 | author 2024-12-12T21:24:04+00:00 | commit 2024-12-12T21:24:04+00:00 | bumped version to 0.2.1
+48ff7bc | author 2024-11-28T11:26:59+00:00 | commit 2024-11-28T11:26:59+00:00 | bumped version to 0.2.0
+7fac11a | author 2024-11-28T10:41:17+00:00 | commit 2024-11-28T10:41:17+00:00 | added a lite mode that prints with blend layers instead of a filter
+dc691a9 | author 2024-11-28T10:18:13+00:00 | commit 2024-11-28T10:18:13+00:00 | removed patch files
+1abf989 | author 2024-09-02T15:07:44+00:00 | commit 2024-09-02T15:07:44+00:00 | added a dev script to preview the site locally
+eccb24d | author 2024-09-02T14:49:31+00:00 | commit 2024-09-02T14:49:31+00:00 | bumped version to 0.1.1
+7248fd0 | author 2024-08-16T15:38:25+00:00 | commit 2024-08-16T15:38:25+00:00 | bumped version to 0.1.1
+b3bc78d | author 2024-07-31T14:19:53+00:00 | commit 2024-07-31T14:19:53+00:00 | updated the readme with install and setup instructions
+60ed46f | author 2024-07-15T11:56:11+00:00 | commit 2024-07-15T11:56:11+00:00 | made the page print work in zen and other firefox-based browsers
+55121e0 | author 2024-07-15T11:15:10+00:00 | commit 2024-07-15T11:15:10+00:00 | made the page print work in safari
+0f99b8b | author 2024-04-08T17:33:04+00:00 | commit 2024-04-08T17:33:04+00:00 | fixed transparent page areas printing as solid ink
+0d8177f | author 2024-03-01T11:44:42+00:00 | commit 2024-03-01T11:44:42+00:00 | packaged fluoro as an npm library with a script-tag build
+f8d5643 | author 2024-03-01T10:53:51+00:00 | commit 2024-03-01T10:53:51+00:00 | removed leftover merge markers from the readme
+05fddce | author 2024-02-16T10:34:34+00:00 | commit 2024-02-16T10:34:34+00:00 | added mit license to the project
+9c5dd49 | author 2024-02-14T09:11:17+00:00 | commit 2024-02-14T09:11:17+00:00 | added a demo gif to the readme
+765e5b9 | author 2024-02-10T13:46:03+00:00 | commit 2024-02-10T13:46:03+00:00 | removed build log from README
+ca87ff7 | author 2024-02-05T16:26:36+00:00 | commit 2024-02-05T16:26:36+00:00 | re-uploaded missing imgs
+ed58159 | author 2024-01-29T16:50:25+00:00 | commit 2024-01-29T16:50:25+00:00 | refreshed the readme screenshots
+defab87 | author 2023-12-25T16:32:18+00:00 | commit 2023-12-25T16:32:18+00:00 | aligned the press buttons and moved the print sliders under the image
+a8dc99e | author 2023-12-04T17:06:11+00:00 | commit 2023-12-04T17:10:23+00:00 | made reprint shift the whole print and ink on ink swap the inks
+fd9d79f | author 2023-11-30T15:49:38+00:00 | commit 2023-11-30T15:49:38+00:00 | documented how it works and the process behind it
+92125de | author 2023-11-30T14:34:07+00:00 | commit 2023-11-30T14:34:07+00:00 | added screenshots and example outputs
+6fa04d5 | author 2023-11-21T10:17:32+00:00 | commit 2023-11-21T10:17:32+00:00 | renamed project to fluoro
+6b55ba7 | author 2023-11-21T09:59:47+00:00 | commit 2023-11-21T09:59:47+00:00 | updated headline to riso-fy (almost) anything
+0a21edd | author 2023-10-16T10:43:08+00:00 | commit 2023-10-16T10:43:08+00:00 | added readme
+5af65b6 | author 2022-11-26T13:09:45+00:00 | commit 2022-11-26T13:09:45+00:00 | added svg filter for riso-fying live dom
+adfc0d4 | author 2022-11-07T14:30:50+00:00 | commit 2022-11-07T14:30:50+00:00 | added canvas ink separation pipeline
+061626c | author 2022-10-24T16:50:10+00:00 | commit 2022-10-24T16:50:10+00:00 | added page structure and riso layout styles

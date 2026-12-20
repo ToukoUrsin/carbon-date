@@ -1,0 +1,124 @@
+9aa7731 | author 2020-09-28T09:47:31+02:00 | commit 2020-09-28T09:47:31+02:00 | Prepare repository for migration
+2c02fb8 | author 2020-09-28T09:39:12+02:00 | commit 2020-09-28T09:39:12+02:00 | prepare migration to new repository
+cd9e424 | author 2019-08-20T10:46:03+02:00 | commit 2019-08-20T10:46:03+02:00 | TODO DONE
+f810148 | author 2019-08-20T10:45:14+02:00 | commit 2019-08-20T10:45:14+02:00 | ASSETS AND DISABLED CHANGED TO HIDDEN
+23665de | author 2019-07-09T11:08:14+02:00 | commit 2019-07-09T11:08:14+02:00 | [TODO] - TODO file added
+9e85407 | author 2019-07-08T17:25:24+02:00 | commit 2019-07-08T17:25:24+02:00 | [DARKULA NO MORE IN NODE MODULE]
+87393bb | author 2019-07-08T16:41:59+02:00 | commit 2019-07-08T16:41:59+02:00 | [BUG CORRECTION]
+45b12e3 | author 2019-07-08T16:09:22+02:00 | commit 2019-07-08T16:09:22+02:00 | [README]
+3868902 | author 2019-07-08T16:08:33+02:00 | commit 2019-07-08T16:08:33+02:00 | [LAST]
+2d1e9be | author 2019-07-08T15:42:20+02:00 | commit 2019-07-08T15:42:20+02:00 | [WIP]
+03ebc43 | author 2019-07-08T14:50:17+02:00 | commit 2019-07-08T14:50:17+02:00 | [README]
+20f1ef9 | author 2019-07-02T14:04:50+02:00 | commit 2019-07-02T14:04:50+02:00 | [KATA CLOSE DONE]
+2f433a2 | author 2019-06-27T17:56:54+02:00 | commit 2019-06-27T17:56:54+02:00 | [THESIS]
+3f0374d | author 2019-06-27T14:10:26+02:00 | commit 2019-06-27T14:10:26+02:00 | [LAST]
+da05665 | author 2019-06-27T13:46:06+02:00 | commit 2019-06-27T13:46:06+02:00 | [BEFORE DOC]
+d5e7be0 | author 2019-06-27T10:32:17+02:00 | commit 2019-06-27T10:32:17+02:00 | [DONTMIND]
+0af2964 | author 2019-06-27T10:19:38+02:00 | commit 2019-06-27T10:19:38+02:00 | [SAVE]
+0bf79fd | author 2019-06-26T18:39:07+02:00 | commit 2019-06-26T18:39:07+02:00 | [REST CLEANING + THESIS]
+4ed7a77 | author 2019-06-26T16:59:20+02:00 | commit 2019-06-26T16:59:20+02:00 | [REST CLEANING]
+1dceef5 | author 2019-06-26T13:45:36+02:00 | commit 2019-06-26T13:45:36+02:00 | [THSESIS]
+a51a04b | author 2019-06-26T09:10:18+02:00 | commit 2019-06-26T09:10:18+02:00 | [WIP]
+d6f72d2 | author 2019-06-25T09:25:45+02:00 | commit 2019-06-25T09:25:45+02:00 | [BUG FIXED]
+e3dd70e | author 2019-06-25T08:48:03+02:00 | commit 2019-06-25T08:48:03+02:00 | [WIP]
+8dc5b3b | author 2019-06-20T16:23:31+02:00 | commit 2019-06-20T16:23:31+02:00 | [LAST]
+fab9f57 | author 2019-06-20T16:20:10+02:00 | commit 2019-06-20T16:20:10+02:00 | [WIP] - CompletableFuture
+07c3a3b | author 2019-06-18T16:10:21+02:00 | commit 2019-06-18T16:10:21+02:00 | [STRICT MODE]
+7d95841 | author 2019-06-18T13:45:10+02:00 | commit 2019-06-18T13:45:10+02:00 | [BEFORE STRICT]
+80a8d74 | author 2019-06-18T09:25:30+02:00 | commit 2019-06-18T09:25:30+02:00 | [UPLOAD DOC DONE]
+a61abba | author 2019-06-06T15:06:57+02:00 | commit 2019-06-06T15:06:57+02:00 | [WIP] - Kata doc upload
+330473b | author 2019-06-03T15:17:23+02:00 | commit 2019-06-03T15:17:23+02:00 | [KATA-DISPLAYER]
+085b105 | author 2019-05-29T18:22:27+02:00 | commit 2019-05-29T18:22:27+02:00 | [PROGRAM DUPLICATE + USER ON DEMAND OK]
+96ad047 | author 2019-05-29T10:06:01+02:00 | commit 2019-05-29T10:06:01+02:00 | [NOT RELEVENT]
+c0ccb72 | author 2019-05-29T10:03:15+02:00 | commit 2019-05-29T10:03:15+02:00 | Merge branch 'dev'
+a0f215f | author 2019-05-29T10:02:35+02:00 | commit 2019-05-29T10:02:35+02:00 | [USELESS]
+5ee520a | author 2019-05-29T10:00:47+02:00 | commit 2019-05-29T10:00:47+02:00 | [WIP] - Package ch.hepia.database
+1f07dc9 | author 2019-05-29T09:50:08+02:00 | commit 2019-05-29T09:50:08+02:00 | [READMEMD]
+4ef8f59 | author 2019-05-29T09:43:01+02:00 | commit 2019-05-29T09:43:01+02:00 | [READMEMD]
+727abfe | author 2019-05-29T09:32:11+02:00 | commit 2019-05-29T09:32:11+02:00 | [WIP] - Gateway structure improvement
+fedd320 | author 2019-05-28T17:15:53+02:00 | commit 2019-05-28T17:15:53+02:00 | [MAJOR CHANGES] - Readme
+16475fb | author 2019-05-24T15:41:10+02:00 | commit 2019-05-24T15:41:10+02:00 | [KATAS] - Disabling and editing OK
+0352a16 | author 2019-05-24T11:00:06+02:00 | commit 2019-05-24T11:00:06+02:00 | [WIP]
+d3cbabb | author 2019-05-23T17:16:26+02:00 | commit 2019-05-23T17:16:26+02:00 | [MARKDOWN + MONGO]
+e611ac8 | author 2019-05-23T13:54:54+02:00 | commit 2019-05-23T13:54:54+02:00 | [WIP] - Decrement ok + program update ok
+55d5687 | author 2019-05-22T18:17:19+02:00 | commit 2019-05-22T18:17:19+02:00 | [WIP] - DataBase Splitting
+fabd0f0 | author 2019-05-22T18:07:56+02:00 | commit 2019-05-22T18:07:56+02:00 | [KATA] - Delete
+5fac3d6 | author 2019-05-22T16:41:10+02:00 | commit 2019-05-22T16:41:10+02:00 | [MONGO] - Done
+df3c8ac | author 2019-05-21T18:26:36+02:00 | commit 2019-05-21T18:26:36+02:00 | [MAJOR CHANGES]
+2719abf | author 2019-05-20T18:22:54+02:00 | commit 2019-05-20T18:22:54+02:00 | [WIP] - Mongo - Clean code - BottomSheet
+1670e13 | author 2019-05-17T11:32:08+02:00 | commit 2019-05-17T11:32:08+02:00 | Merge branch 'dev'
+619e299 | author 2019-05-17T11:31:51+02:00 | commit 2019-05-17T11:31:51+02:00 | [README]
+5d173c4 | author 2019-05-16T16:56:16+02:00 | commit 2019-05-16T16:56:16+02:00 | [READMEMD]
+b6043a0 | author 2019-05-16T16:52:33+02:00 | commit 2019-05-16T16:52:33+02:00 | Merge branch 'dev'
+1d568cd | author 2019-05-16T16:50:17+02:00 | commit 2019-05-16T16:50:17+02:00 | [READMEMD]
+573c151 | author 2019-05-16T16:48:48+02:00 | commit 2019-05-16T16:48:48+02:00 | [READMEMD]
+9f5d2e7 | author 2019-05-16T16:40:37+02:00 | commit 2019-05-16T16:40:37+02:00 | .
+9e7d84b | author 2019-05-16T16:39:44+02:00 | commit 2019-05-16T16:39:44+02:00 | [READMEMD]
+cb2b819 | author 2019-05-16T16:38:25+02:00 | commit 2019-05-16T16:38:25+02:00 | [README]
+79f9bb5 | author 2019-05-16T15:58:57+02:00 | commit 2019-05-16T15:58:57+02:00 | [WIP]
+da5a507 | author 2019-05-16T12:27:05+02:00 | commit 2019-05-16T12:27:05+02:00 | [USER] - Creation
+6729cc2 | author 2019-05-15T16:44:44+02:00 | commit 2019-05-15T16:44:44+02:00 | Merge branch 'dev'
+46247cb | author 2019-05-15T16:44:01+02:00 | commit 2019-05-15T16:44:01+02:00 | [README]
+4576a0d | author 2019-05-15T16:23:47+02:00 | commit 2019-05-15T16:23:47+02:00 | [READMEMD] + Mongodb sample data files
+a030ca8 | author 2019-05-15T16:19:51+02:00 | commit 2019-05-15T16:19:51+02:00 | [READMEMD]
+7bf86fa | author 2019-05-15T16:18:36+02:00 | commit 2019-05-15T16:18:36+02:00 | [READMEMD]
+0f089cc | author 2019-05-15T16:09:20+02:00 | commit 2019-05-15T16:09:20+02:00 | [README] -
+eaa8292 | author 2019-05-14T14:55:59+02:00 | commit 2019-05-14T14:55:59+02:00 | [DESIGN]
+6f28423 | author 2019-05-14T14:12:07+02:00 | commit 2019-05-14T14:12:07+02:00 | [USER] - Can now delete his own program
+d64eb41 | author 2019-05-14T11:53:52+02:00 | commit 2019-05-14T11:53:52+02:00 | [USER] - Can now visualize his progress on all kata
+ddf31bf | author 2019-05-14T09:46:55+02:00 | commit 2019-05-14T09:46:55+02:00 | [USERS] - Can now surrender
+1f5f804 | author 2019-05-13T16:04:41+02:00 | commit 2019-05-13T16:04:41+02:00 | [SERVICES] - Removed useless services
+2684bc8 | author 2019-05-13T15:11:14+02:00 | commit 2019-05-13T15:11:14+02:00 | [USERS] - Can now save progress of an on-going kata
+ab41e06 | author 2019-05-11T21:18:33+02:00 | commit 2019-05-11T21:18:33+02:00 | [USER] - My program OK
+fe56dac | author 2019-05-11T18:06:36+02:00 | commit 2019-05-11T18:06:36+02:00 | [USER] - User can see subscribed programs
+bd642c6 | author 2019-05-11T17:18:59+02:00 | commit 2019-05-11T17:18:59+02:00 | [USER] - Users can now subscribe a specs program
+2af2d3d | author 2019-05-10T22:34:16+02:00 | commit 2019-05-10T22:34:16+02:00 | [WIP]
+811adf5 | author 2019-05-10T17:57:48+02:00 | commit 2019-05-10T17:57:48+02:00 | [SEARCH] - TAG - SENSEI - LANGUAGE + ISSUE #2 RESOLVED
+223a877 | author 2019-05-10T15:38:33+02:00 | commit 2019-05-10T15:38:33+02:00 | [LAST]
+112430f | author 2019-05-10T15:37:33+02:00 | commit 2019-05-10T15:37:33+02:00 | [README]
+9447186 | author 2019-05-09T19:10:39+02:00 | commit 2019-05-09T19:10:39+02:00 | [WIP] - JWT ANG + GATEWAY
+0da79e2 | author 2019-05-09T13:22:14+02:00 | commit 2019-05-09T13:22:14+02:00 | VERSION 1.1
+af5ed82 | author 2019-05-09T11:14:21+02:00 | commit 2019-05-09T11:14:21+02:00 | [MVN] - Compilation support add
+01662d9 | author 2019-05-08T17:27:24+02:00 | commit 2019-05-08T17:27:24+02:00 | [V.1] Done
+a8be44b | author 2019-05-08T11:14:04+02:00 | commit 2019-05-08T11:14:04+02:00 | [JAVA + ANGULAR]
+c98f9b5 | author 2019-05-07T18:55:18+02:00 | commit 2019-05-07T18:55:18+02:00 | [LAST]
+96d6566 | author 2019-05-07T18:55:08+02:00 | commit 2019-05-07T18:55:08+02:00 | [ANGULAR]
+18aa2bb | author 2019-05-07T16:37:28+02:00 | commit 2019-05-07T16:37:28+02:00 | [ANGULAR + JAVALIN]
+8d7e629 | author 2019-05-07T10:13:06+02:00 | commit 2019-05-07T10:13:06+02:00 | [ANGULAR] - Add program
+d3d5dec | author 2019-05-06T19:16:48+02:00 | commit 2019-05-06T19:16:48+02:00 | [DOJO] - Create program, kata - ADD abstract data base. send json over t
+fca3ff4 | author 2019-05-04T15:09:18+02:00 | commit 2019-05-04T15:09:18+02:00 | [DESIGN] - Improvement
+99b7ec1 | author 2019-05-03T23:30:59+02:00 | commit 2019-05-03T23:30:59+02:00 | [WIP] - Program view
+52267ec | author 2019-05-03T17:07:07+02:00 | commit 2019-05-03T17:07:07+02:00 | [WIP] - Sample
+97ee117 | author 2019-05-03T16:09:29+02:00 | commit 2019-05-03T16:09:29+02:00 | [LAST + TAG]
+b23dcf5 | author 2019-05-03T16:07:35+02:00 | commit 2019-05-03T16:07:35+02:00 | [COMPILATEUR 1.0] - Support java added
+e36bc7e | author 2019-05-03T13:36:31+02:00 | commit 2019-05-03T13:36:31+02:00 | [LAST]
+73ee005 | author 2019-05-03T11:27:07+02:00 | commit 2019-05-03T11:27:07+02:00 | [LAST]
+1a2b73b | author 2019-05-03T11:03:54+02:00 | commit 2019-05-03T11:03:54+02:00 | [LAST]
+a20c243 | author 2019-05-02T23:23:25+02:00 | commit 2019-05-02T23:23:25+02:00 | [WIP] - Dockerisation de java
+4f24289 | author 2019-05-02T16:05:08+02:00 | commit 2019-05-02T16:05:08+02:00 | [TESTS] - Highlighter
+81b1015 | author 2019-05-02T08:41:10+02:00 | commit 2019-05-02T08:41:10+02:00 | [README]
+911a1ef | author 2019-05-02T08:39:52+02:00 | commit 2019-05-02T08:39:52+02:00 | [README]
+1bf14d8 | author 2019-05-01T18:55:30+02:00 | commit 2019-05-01T18:55:30+02:00 | [TESTS] - Docker support added
+d51ffbc | author 2019-05-01T15:46:20+02:00 | commit 2019-05-01T15:46:20+02:00 | [TESTS] - ASSERT PY
+4d1185f | author 2019-04-30T16:58:41+02:00 | commit 2019-04-30T16:58:41+02:00 | [OK]
+ca55f69 | author 2019-04-30T16:42:12+02:00 | commit 2019-04-30T16:42:12+02:00 | [PROBS]
+1fd6288 | author 2019-04-30T16:26:09+02:00 | commit 2019-04-30T16:26:09+02:00 | [LAST]
+a2a5a15 | author 2019-04-30T16:24:58+02:00 | commit 2019-04-30T16:24:58+02:00 | Merge remote-tracking branch 'origin/master'
+3e36de7 | author 2019-04-30T16:24:26+02:00 | commit 2019-04-30T16:24:40+02:00 | [TESTS] - TRY WT RESOURCES
+ae2865f | author 2019-04-30T15:35:08+02:00 | commit 2019-04-30T16:24:40+02:00 | [README]
+f7b0f76 | author 2019-04-30T15:32:10+02:00 | commit 2019-04-30T16:24:40+02:00 | [README]
+a1989ee | author 2019-04-29T16:22:07+02:00 | commit 2019-04-30T16:24:40+02:00 | [RESOURCES]
+8d282cf | author 2019-04-30T16:24:26+02:00 | commit 2019-04-30T16:24:26+02:00 | [TESTS] - TRY WT RESOURCES
+d239608 | author 2019-04-30T15:35:08+02:00 | commit 2019-04-30T15:35:08+02:00 | [README]
+ba18db8 | author 2019-04-30T15:32:10+02:00 | commit 2019-04-30T15:32:10+02:00 | [README]
+3143ee8 | author 2019-04-29T16:22:07+02:00 | commit 2019-04-29T16:22:07+02:00 | [RESSOURCES]
+14eed2d | author 2019-04-25T22:18:51+02:00 | commit 2019-04-25T22:18:51+02:00 | [TESTS] - COMPILATOR DONE
+f3b8578 | author 2019-04-22T23:42:07+02:00 | commit 2019-04-22T23:42:07+02:00 | [TESTS] + RESSOURCES
+a5cc6c9 | author 2019-04-22T16:40:15+02:00 | commit 2019-04-22T16:40:15+02:00 | [LAST]
+acad2bd | author 2019-04-22T15:30:39+02:00 | commit 2019-04-22T15:30:39+02:00 | [TESTS] - ANGULAR + JAVALIN
+633d987 | author 2019-04-22T09:03:19+02:00 | commit 2019-04-22T09:03:19+02:00 | Merge remote-tracking branch 'origin/master'
+32c5c06 | author 2019-04-22T09:02:42+02:00 | commit 2019-04-22T09:02:42+02:00 | [TESTS] - SCALATRA
+ae77d95 | author 2019-04-17T14:49:54+02:00 | commit 2019-04-22T09:02:17+02:00 | [TESTS] - SCALATRA
+e07ffb3 | author 2019-04-17T14:49:54+02:00 | commit 2019-04-17T14:49:54+02:00 | [TEST] - SCALATRA
+1e979ec | author 2019-04-17T13:38:01+02:00 | commit 2019-04-17T13:38:01+02:00 | [TESTS] - JAVALIN
+db896c7 | author 2019-04-16T13:36:07+02:00 | commit 2019-04-16T13:36:07+02:00 | Initial commit

@@ -1,0 +1,132 @@
+7834011 | author 2025-06-27T20:56:05-04:00 | commit 2025-06-27T22:01:37-04:00 | migrate to github actions
+10e87fe | author 2019-07-23T18:09:37+03:00 | commit 2022-09-13T15:07:15-07:00 | Some code improvements
+c974cae | author 2019-12-13T17:13:19+01:00 | commit 2020-06-24T06:57:55-07:00 | Fixed typo in usage.go
+404b5db | author 2020-01-30T19:28:50+05:30 | commit 2020-06-24T06:55:20-07:00 | Update README.MD to add example for decode environment variables into map[string][]structName type
+0b417c4 | author 2019-05-24T18:54:01+00:00 | commit 2019-05-24T18:54:28+00:00 | Process values bound for []byte fields like strings.
+d3cf2cd | author 2019-05-24T18:27:49+00:00 | commit 2019-05-24T11:27:49-07:00 | readme: Document required but empty behavior for #71 (#110)
+54c0e69 | author 2019-05-25T04:25:49+10:00 | commit 2019-05-24T11:25:49-07:00 | Fix error message when required field with alternate name is missing (#111)
+cf83b78 | author 2019-05-24T21:23:52+03:00 | commit 2019-05-24T11:23:52-07:00 | Fixed comments for Usage() function (#118)
+32bf118 | author 2019-05-24T18:22:38+00:00 | commit 2019-05-24T18:22:38+00:00 | update fixture
+a52ba04 | author 2019-05-24T21:20:52+03:00 | commit 2019-05-24T11:20:52-07:00 | Parse empty string as an empty slice of numbers (#119)
+2c13623 | author 2019-05-24T20:18:03+02:00 | commit 2019-05-24T11:18:03-07:00 | Adding an example of having more than one tag (#121)
+ac92ffb | author 2019-05-24T18:16:27+00:00 | commit 2019-05-24T18:16:27+00:00 | gofmt -w, thanks for the reminder @whilei
+df743c7 | author 2019-05-24T18:42:22+01:00 | commit 2019-05-24T10:42:22-07:00 | Add go.mod file. (#139)
+a10ce91 | author 2019-05-24T17:33:00+00:00 | commit 2019-05-24T17:33:00+00:00 | Update testdata for the acronym fix #140
+15bd5f0 | author 2019-05-24T19:23:30+02:00 | commit 2019-05-24T10:23:30-07:00 | Fix 125: Fix splitting words with uppercase (#140)
+7502d6b | author 2019-05-25T02:09:39+09:00 | commit 2019-05-24T10:09:39-07:00 | Add time.Duration to list of supported types (#142)
+77a3418 | author 2019-05-24T16:34:29+00:00 | commit 2019-05-24T16:34:29+00:00 | add go 1.12 to TravisCI configuration
+537b6b6 | author 2019-05-24T21:56:01+06:00 | commit 2019-05-24T08:56:01-07:00 | Add go 1.10.x & 1.11.x version (#135)
+dd1402a | author 2018-05-17T22:45:57+03:00 | commit 2018-05-17T12:45:57-07:00 | Fix performance for gatheInfo func, move regexp to global var for once regexp compilation. (#115)
+b2c5c87 | author 2018-03-08T19:05:16+00:00 | commit 2018-03-08T11:05:16-08:00 | force use of `os.LookupEnv` when go1.5 (due to cacheing in go1.10) (#108)
+1f94cfa | author 2018-03-05T09:05:01+09:00 | commit 2018-03-04T16:05:00-08:00 | Add CheckDisallowed (#106)
+6191d37 | author 2018-03-05T00:50:42+01:00 | commit 2018-03-04T15:50:42-08:00 | readme: remove redundant word (#103)
+dfd2ad3 | author 2018-03-05T02:50:03+03:00 | commit 2018-03-04T15:50:03-08:00 | Add support for encoding.BinaryUnmarshaler (#101)
+462fda1 | author 2017-09-18T18:15:10+02:00 | commit 2017-09-18T09:15:10-07:00 | travis: update go versions (#96)
+bc13501 | author 2017-09-05T17:11:17-07:00 | commit 2017-09-05T17:11:17-07:00 | support an empty map configuration value
+70f0258 | author 2017-05-23T13:07:22-06:00 | commit 2017-05-23T12:07:22-07:00 | Add go 1.8 (#89)
+b6fde16 | author 2017-04-24T18:37:37+02:00 | commit 2017-04-24T09:37:37-07:00 | Fix typo (#87)
+202b52d | author 2017-04-20T14:23:16-07:00 | commit 2017-04-20T14:23:16-07:00 | Fix Printf call in README (#85)
+8bf4bbf | author 2017-02-06T14:33:54-08:00 | commit 2017-02-06T14:34:00-08:00 | parse all boolean field tags with strconv.ParseBool
+7bb70e0 | author 2017-02-06T19:27:52+03:00 | commit 2017-02-06T08:27:52-08:00 | Use SVG for Travis CI badge (#78)
+a2b4569 | author 2017-01-30T19:13:28+03:00 | commit 2017-01-30T08:13:28-08:00 | Bump Go versions (#74)
+f611eb3 | author 2017-01-24T08:28:13-08:00 | commit 2017-01-24T08:28:13-08:00 | Map support (#73)
+4069f29 | author 2017-01-13T11:16:37-08:00 | commit 2017-01-13T11:16:37-08:00 | switch to the idiomatic "testdata" directory
+04ef90f | author 2017-01-13T11:05:42-08:00 | commit 2017-01-13T11:05:42-08:00 | Remove embedded structs from gatherInfo results
+021774b | author 2017-01-13T09:48:44-08:00 | commit 2017-01-13T09:48:44-08:00 | keep implementation details private
+db1934a | author 2017-01-04T19:39:43-08:00 | commit 2017-01-13T09:42:28-08:00 | remove expected test results to sepearate files
+eff71fe | author 2017-01-04T17:26:20-08:00 | commit 2017-01-13T09:42:28-08:00 | updated for recommendations removed table DSL and using templates more directly
+73c7d97 | author 2016-09-02T14:08:21-07:00 | commit 2017-01-13T09:42:25-08:00 | convert to a two phase approach and add usage capability
+5c00811 | author 2016-12-05T22:33:43+00:00 | commit 2016-12-05T14:33:43-08:00 | Fix documentation. (#67)
+ac879f0 | author 2016-12-03T00:42:16+00:00 | commit 2016-12-02T16:42:16-08:00 | Add support for auto underscoring CamelCased fields (#66)
+9aca109 | author 2016-10-19T12:24:55-04:00 | commit 2016-10-19T09:24:55-07:00 | Adding build tags to use `os.LookupEnv` in >=go1.5 (#65)
+13674b2 | author 2016-09-21T14:42:30-03:00 | commit 2016-09-21T10:42:30-07:00 | Store the low level error that raised ParseError (#64)
+1e29157 | author 2016-08-19T13:58:30-03:00 | commit 2016-08-19T09:58:29-07:00 | Text unmarshaler support (#59)
+49e8884 | author 2016-08-14T08:42:35-07:00 | commit 2016-08-14T08:42:39-07:00 | README note about Setter
+58ddc05 | author 2016-08-14T08:34:43-07:00 | commit 2016-08-14T08:34:43-07:00 | Merge struct-decoder fix with the setter interface
+7712a1f | author 2016-06-10T18:29:30-06:00 | commit 2016-08-14T08:23:52-07:00 | Fix vet error
+6312a18 | author 2016-06-10T18:25:42-06:00 | commit 2016-08-14T08:23:52-07:00 | Handle Set method (like flag.Value).
+9e959c1 | author 2016-08-13T16:58:25-03:00 | commit 2016-08-13T12:58:25-07:00 | Honor Decode when present in struct (#56)
+7dc1c49 | author 2016-08-13T03:23:03-03:00 | commit 2016-08-12T23:23:03-07:00 | Fix bug while parsing inner structs (#55)
+3ef4de0 | author 2016-08-11T17:23:29-07:00 | commit 2016-08-11T17:26:40-07:00 | Resolve pointers in nested structs
+31176c5 | author 2016-07-25T14:55:25+03:00 | commit 2016-08-11T17:24:58-07:00 | Adds processing of nested structures
+89c6f52 | author 2016-08-11T12:58:59-07:00 | commit 2016-08-11T12:58:59-07:00 | Special-cases prefix "" to not prepend _ (#38)
+91921eb | author 2016-04-29T09:42:05-07:00 | commit 2016-04-29T09:42:05-07:00 | Merge pull request #44 from fsouza/support-pointers
+98b94e2 | author 2016-04-27T18:17:14-03:00 | commit 2016-04-27T18:31:12-03:00 | envconfig: support pointers
+cea0863 | author 2016-03-16T12:37:06-07:00 | commit 2016-03-16T12:37:06-07:00 | Merge pull request #35 from teepark/custom-decoders
+dd8b03c | author 2016-03-11T22:47:28-08:00 | commit 2016-03-11T22:47:28-08:00 | Merge pull request #41 from ibrt/master
+1a559b5 | author 2016-03-11T19:04:35-08:00 | commit 2016-03-11T19:04:35-08:00 | Add support for ignored:"true" tag, which causes envconfig to ignore the tagged field.
+254fbb3 | author 2016-03-11T10:02:03-08:00 | commit 2016-03-11T10:02:03-08:00 | Merge pull request #39 from gulyasm/fix-readme
+b8ef0ba | author 2016-03-11T08:29:19+01:00 | commit 2016-03-11T08:29:19+01:00 | Fixed missing error word in README.md
+754e92e | author 2016-03-08T13:39:48-08:00 | commit 2016-03-08T13:39:48-08:00 | add docs on custom decoding
+01d3b5c | author 2016-03-08T13:19:59-08:00 | commit 2016-03-08T13:19:59-08:00 | Adds support for user-provided custom decoding.
+224e93f | author 2016-03-08T13:09:07-08:00 | commit 2016-03-08T13:09:07-08:00 | Merge pull request #34 from teepark/cleanup-pass
+35eadd3 | author 2016-03-04T09:36:49-08:00 | commit 2016-03-04T09:36:49-08:00 | fixes panic on non-pointer spec
+c153e3f | author 2016-03-04T09:23:37-08:00 | commit 2016-03-04T09:23:37-08:00 | cleanup pass, simplifying field handling funcs
+e6e597e | author 2016-03-03T23:37:20-08:00 | commit 2016-03-03T23:37:20-08:00 | Merge pull request #22 from andrei-m/embedded-struct-support
+ac12b1f | author 2016-03-03T22:38:36-08:00 | commit 2016-03-03T22:38:36-08:00 | add slice example
+82c0fe2 | author 2016-03-03T22:04:32-08:00 | commit 2016-03-03T22:04:32-08:00 | Merge pull request #30 from mark-adams/slices
+32558de | author 2016-03-03T22:03:12-08:00 | commit 2016-03-03T22:03:12-08:00 | Merge pull request #33 from mark-adams/travis-bump-go-version
+eb56dab | author 2016-03-03T20:44:56-06:00 | commit 2016-03-03T20:44:56-06:00 | Bumped Golang version in Travis CI
+e01c093 | author 2016-03-03T20:42:00-06:00 | commit 2016-03-03T20:42:00-06:00 | Change error formatting in TestProcess to better display slices
+c2919a4 | author 2016-03-03T20:34:57-06:00 | commit 2016-03-03T20:34:57-06:00 | Made a couple of minor formatting changes
+50359c8 | author 2015-12-13T17:28:19-06:00 | commit 2016-03-03T20:31:32-06:00 | Add support for setting slice values from environment variables
+da6545c | author 2016-03-03T16:17:19-08:00 | commit 2016-03-03T16:19:12-08:00 | test (and fix) that explicitly-set "" satisfies 'required'
+a038def | author 2015-10-26T17:00:07-07:00 | commit 2016-03-03T16:19:12-08:00 | Differentiate between empty and unset values.
+15c2248 | author 2016-03-03T16:14:16-08:00 | commit 2016-03-03T16:14:16-08:00 | Merge pull request #32 from teepark/maintainers
+3e12a5d | author 2016-03-03T16:01:19-08:00 | commit 2016-03-03T16:01:19-08:00 | Merge pull request #24 from teepark/duration
+11c72d7 | author 2016-03-03T14:13:16-08:00 | commit 2016-03-03T14:13:20-08:00 | adds a MAINTAINERS file
+c215434 | author 2015-07-21T14:39:40-07:00 | commit 2016-03-03T13:59:35-08:00 | special-case to support parsing time.Duration
+8796f91 | author 2016-03-03T13:41:32-08:00 | commit 2016-03-03T13:41:32-08:00 | Merge pull request #25 from tantalic/master
+239832a | author 2016-03-03T08:55:42-08:00 | commit 2016-03-03T08:55:58-08:00 | straighten out struct examples in the README
+d240b20 | author 2015-10-17T10:10:15-04:00 | commit 2015-10-17T10:10:15-04:00 | Simplify grabbing a pointer to process an embedded struct
+00839c2 | author 2015-09-18T20:21:55-04:00 | commit 2015-09-18T20:21:55-04:00 | Merge remote-tracking branch 'kelseyhightower/master' into embedded-struct-support
+12c18e8 | author 2015-09-03T14:00:47-07:00 | commit 2015-09-03T14:00:47-07:00 | Merge pull request #23 from osamingo/add-must-process
+e537db2 | author 2015-09-03T14:00:20-07:00 | commit 2015-09-03T14:00:20-07:00 | Merge pull request #27 from slank/master
+aac6d83 | author 2015-09-01T16:22:54-05:00 | commit 2015-09-01T16:22:54-05:00 | More informative error for missing values
+1331417 | author 2015-07-29T07:54:10-07:00 | commit 2015-07-29T07:54:10-07:00 | Add support for unsigned integer types
+552c12d | author 2015-07-14T12:26:55+09:00 | commit 2015-07-14T12:26:55+09:00 | Add MustProcess func
+0556da7 | author 2015-07-10T09:51:26-06:00 | commit 2015-07-10T09:51:26-06:00 | README update describing supported struct field types
+524a909 | author 2015-07-10T09:45:58-06:00 | commit 2015-07-10T09:45:58-06:00 | Add support for embedded structs
+4e0792c | author 2015-06-22T10:05:36-07:00 | commit 2015-06-22T10:05:36-07:00 | Merge pull request #19 from dan9186/master
+e033bc6 | author 2015-05-23T00:12:04-07:00 | commit 2015-05-23T00:12:04-07:00 | adding multiple tags tests
+cb88354 | author 2015-05-22T12:56:00-07:00 | commit 2015-05-22T12:56:00-07:00 | adding default var tests
+670cf86 | author 2015-05-22T00:41:05-07:00 | commit 2015-05-22T00:41:05-07:00 | adding test for required env
+dbf593f | author 2015-05-22T00:27:46-07:00 | commit 2015-05-22T00:27:46-07:00 | making readme more consistent
+4688a05 | author 2015-05-22T00:10:42-07:00 | commit 2015-05-22T00:10:42-07:00 | adding details to readme to explain new functionality
+92eb70c | author 2015-05-21T23:56:58-07:00 | commit 2015-05-21T23:56:58-07:00 | no need to check twice
+2e92de8 | author 2015-05-21T23:44:54-07:00 | commit 2015-05-21T23:44:54-07:00 | adding default and required tag
+43da5b7 | author 2015-04-25T07:23:24-07:00 | commit 2015-04-25T07:23:24-07:00 | Merge pull request #18 from mrjbq7/readme-typo
+c0f900e | author 2015-04-23T08:15:24-07:00 | commit 2015-04-23T08:15:24-07:00 | Update README.md
+1872daf | author 2015-04-04T19:23:19-07:00 | commit 2015-04-04T19:23:19-07:00 | Merge pull request #15 from FranGM/master
+6c7d7ef | author 2015-04-04T19:23:03-07:00 | commit 2015-04-04T19:23:03-07:00 | Merge pull request #16 from ardan-bkennedy/patch-1
+5852866 | author 2015-03-27T18:23:23-04:00 | commit 2015-03-27T18:23:23-04:00 | Update envconfig.go
+6fe5cf7 | author 2015-01-06T19:45:45+00:00 | commit 2015-01-06T19:45:45+00:00 | Merge branch 'master' of github.com:FranGM/envconfig
+4965ca1 | author 2015-01-01T15:27:00+00:00 | commit 2015-01-06T19:45:19+00:00 | Don't ignore the prefix if a tag hasn't been set
+1b3cf74 | author 2015-01-01T15:27:00+00:00 | commit 2015-01-01T15:27:00+00:00 | Don't ignore the prefix if a tag hasn't been set
+e904934 | author 2014-12-10T06:51:49-08:00 | commit 2014-12-10T06:51:49-08:00 | Merge pull request #10 from bketelsen/master
+fab02b3 | author 2014-10-04T10:18:08-04:00 | commit 2014-10-04T10:18:08-04:00 | added support for envconfig with no prefix if alt tag is set
+7e6571f | author 2014-09-23T09:14:11-07:00 | commit 2014-09-23T09:14:11-07:00 | Merge pull request #7 from modcloth/struct-tags
+5bc5058 | author 2014-09-23T09:13:17-07:00 | commit 2014-09-23T09:13:17-07:00 | Merge pull request #8 from smcquay/master
+ba6ec03 | author 2014-09-08T14:15:45-07:00 | commit 2014-09-08T14:15:45-07:00 | updated source to match license file
+664dd96 | author 2014-08-13T15:27:04-07:00 | commit 2014-08-13T15:29:54-07:00 | Adding support for struct tags
+0280e33 | author 2014-03-15T11:19:28-07:00 | commit 2014-03-15T11:19:28-07:00 | Merge pull request #1 from aybabtme/clearer_error
+1293a40 | author 2014-03-14T14:38:09-04:00 | commit 2014-03-14T14:38:09-04:00 | Remove package name. Fix test *shame*.
+e795473 | author 2014-03-14T14:09:27-04:00 | commit 2014-03-14T14:09:27-04:00 | Error: Add env var name. Use real type name. Use struct name.
+6ca6163 | author 2013-11-08T07:53:22-08:00 | commit 2013-11-08T07:53:22-08:00 | Add link to godoc
+1054e12 | author 2013-11-08T07:47:44-08:00 | commit 2013-11-08T07:47:44-08:00 | InvalidSpecificationError is now ErrInvalidSpecification
+44fc7c9 | author 2013-11-08T07:40:20-08:00 | commit 2013-11-08T07:40:20-08:00 | Add comments the ParseError type
+9682061 | author 2013-11-08T07:31:47-08:00 | commit 2013-11-08T07:31:47-08:00 | Improve godoc output
+a0f5320 | author 2013-11-08T07:29:27-08:00 | commit 2013-11-08T07:29:27-08:00 | Add package docs
+a033b19 | author 2013-11-08T00:43:11-08:00 | commit 2013-11-08T00:43:11-08:00 | Add more tests around bool specs
+a1ca02b | author 2013-11-08T00:03:51-08:00 | commit 2013-11-08T00:03:51-08:00 | Update usage example
+fa16bee | author 2013-11-07T23:58:00-08:00 | commit 2013-11-07T23:58:00-08:00 | Add copyright notices
+dae0d8a | author 2013-11-07T23:56:32-08:00 | commit 2013-11-07T23:56:32-08:00 | Add LICENSE file
+8c15243 | author 2013-11-07T23:51:49-08:00 | commit 2013-11-07T23:51:49-08:00 | Add usage example to README
+f8eae96 | author 2013-11-07T23:29:48-08:00 | commit 2013-11-07T23:29:48-08:00 | Add new ParseError type
+655cfd5 | author 2013-11-07T22:33:06-08:00 | commit 2013-11-07T22:33:06-08:00 | Add build status to README
+d3e8fe6 | author 2013-11-07T22:29:33-08:00 | commit 2013-11-07T22:29:33-08:00 | Add support for bool in specs
+6dc4a08 | author 2013-11-07T22:14:51-08:00 | commit 2013-11-07T22:14:51-08:00 | Add support for travis CI
+77ec108 | author 2013-11-07T22:13:19-08:00 | commit 2013-11-07T22:13:19-08:00 | Add support for bool in specs
+db109d4 | author 2013-11-07T22:03:47-08:00 | commit 2013-11-07T22:03:47-08:00 | Rename project
+4d6c001 | author 2013-11-07T22:00:24-08:00 | commit 2013-11-07T22:00:24-08:00 | Add support for basic config specs
+31b5056 | author 2013-11-06T09:03:11-08:00 | commit 2013-11-06T09:03:11-08:00 | First commit

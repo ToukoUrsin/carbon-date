@@ -1,0 +1,77 @@
+80e0e19 | author 2024-03-05T21:42:24+00:00 | commit 2024-03-05T21:42:24+00:00 | Paypal
+f22439c | author 2024-03-05T19:38:22+00:00 | commit 2024-03-05T19:38:22+00:00 | FairySelect styles
+3631711 | author 2024-03-05T02:03:01+00:00 | commit 2024-03-05T02:03:01+00:00 | tostify
+b382fad | author 2024-03-05T01:26:43+00:00 | commit 2024-03-05T01:26:43+00:00 | debuging session
+9d9597b | author 2024-03-04T17:31:42+00:00 | commit 2024-03-04T17:31:42+00:00 | DroNavbar pdown menu Styles
+cb805e3 | author 2024-03-04T04:00:42+00:00 | commit 2024-03-04T04:00:42+00:00 | map img
+89c2497 | author 2024-03-04T03:17:19+00:00 | commit 2024-03-04T03:17:19+00:00 | Register Addresses
+eb14993 | author 2024-03-04T03:13:57+00:00 | commit 2024-03-04T03:13:57+00:00 | Home styles
+f49c064 | author 2024-03-04T00:58:04+00:00 | commit 2024-03-04T00:58:04+00:00 | Payment styles
+fd92420 | author 2024-03-02T04:20:22+00:00 | commit 2024-03-02T04:20:22+00:00 | tremy
+d035b3f | author 2024-03-02T04:17:54+00:00 | commit 2024-03-02T04:17:54+00:00 | Final MVP commit
+7712bff | author 2024-03-02T00:36:05+00:00 | commit 2024-03-02T00:36:05+00:00 | Clent request
+a394ecd | author 2024-03-01T03:17:51+00:00 | commit 2024-03-01T03:17:51+00:00 | Paypal integration
+09554ee | author 2024-03-01T02:25:52+00:00 | commit 2024-03-01T02:25:52+00:00 | Login/Register
+223d455 | author 2024-02-29T23:33:28+00:00 | commit 2024-02-29T23:33:28+00:00 | Login functionality
+a1c5136 | author 2024-02-29T17:03:11+00:00 | commit 2024-02-29T17:03:11+00:00 | tidy css
+7acf1cf | author 2024-02-29T03:47:33+00:00 | commit 2024-02-29T03:47:33+00:00 | Merge branch 'dev' of https://github.com/4GeeksAcademy/latam24-JCasado-Final-Project-FullStack into dev
+1172390 | author 2024-02-28T23:41:26-04:00 | commit 2024-02-28T23:41:26-04:00 | add paypal integration
+3575c5d | author 2024-02-29T02:55:41+00:00 | commit 2024-02-29T02:55:41+00:00 | fix pictures
+468837c | author 2024-02-28T22:29:46-04:00 | commit 2024-02-28T22:29:46-04:00 | fix merge
+012c2d8 | author 2024-02-29T02:26:04+00:00 | commit 2024-02-29T02:26:04+00:00 | FairyMenuView
+79dc7be | author 2024-02-28T14:10:55-04:00 | commit 2024-02-28T14:10:55-04:00 | client available styles
+04878a2 | author 2024-02-28T02:52:04+00:00 | commit 2024-02-28T02:52:04+00:00 | Routes and Layouts
+ea5043c | author 2024-02-28T00:17:59+00:00 | commit 2024-02-28T00:17:59+00:00 | PayPal
+28cc185 | author 2024-02-27T17:02:56+00:00 | commit 2024-02-27T17:02:56+00:00 | Payment, register
+fdbb74d | author 2024-02-27T03:22:49+00:00 | commit 2024-02-27T03:22:49+00:00 | Connecting PaymentView
+e32fdcb | author 2024-02-27T01:25:42+00:00 | commit 2024-02-27T01:25:42+00:00 | ClientView Styles
+889775d | author 2024-02-26T16:40:16+00:00 | commit 2024-02-26T16:40:16+00:00 | ClinetView styles
+c6e5cd3 | author 2024-02-26T01:03:56+00:00 | commit 2024-02-26T01:03:56+00:00 | Front Styles
+1d186bc | author 2024-02-25T16:48:43+00:00 | commit 2024-02-25T16:48:43+00:00 | ClientView Styles
+a5162eb | author 2024-02-24T17:11:11+00:00 | commit 2024-02-24T17:11:11+00:00 | ClinetHome styles
+f1230b8 | author 2024-02-23T22:59:52-04:00 | commit 2024-02-23T22:59:52-04:00 | Merge branch 'dev' of https://github.com/4GeeksAcademy/latam24-JCasado-HPrieto-FullStack-FinalProject into dev
+0ae8bfc | author 2024-02-23T22:57:16-04:00 | commit 2024-02-23T22:57:16-04:00 | navbar fix login
+368bcf4 | author 2024-02-24T02:53:43+00:00 | commit 2024-02-24T02:53:43+00:00 | Fairy view and more
+0314d45 | author 2024-02-23T18:05:38+00:00 | commit 2024-02-23T18:05:38+00:00 | ClientHome styles
+3484497 | author 2024-02-23T02:43:20+00:00 | commit 2024-02-23T02:43:20+00:00 | Connecting selectFairyView
+41b08b1 | author 2024-02-22T21:00:16+00:00 | commit 2024-02-22T21:00:16+00:00 | Client home debug
+1ee3ea9 | author 2024-02-22T03:58:18+00:00 | commit 2024-02-22T03:58:18+00:00 | Srvices n Products connected
+e287ceb | author 2024-02-21T21:47:01-04:00 | commit 2024-02-21T21:47:01-04:00 | merge conflicts
+e4036cc | author 2024-02-21T21:33:02-04:00 | commit 2024-02-21T21:33:02-04:00 | clienthome and payment front
+9cbc289 | author 2024-02-22T01:30:39+00:00 | commit 2024-02-22T01:30:39+00:00 | Debuging CORS
+c9f6daf | author 2024-02-21T02:43:49+00:00 | commit 2024-02-21T02:43:49+00:00 | Fixed layout
+fdad785 | author 2024-02-20T22:40:39-04:00 | commit 2024-02-20T22:40:39-04:00 | fix merge issues
+be43cdf | author 2024-02-21T02:37:59+00:00 | commit 2024-02-21T02:37:59+00:00 | Fetch users with products
+e41f85e | author 2024-02-20T22:35:05-04:00 | commit 2024-02-20T22:35:05-04:00 | new client views created
+7c0d885 | author 2024-02-20T23:01:08+00:00 | commit 2024-02-20T23:01:08+00:00 | get user products
+96e6693 | author 2024-02-20T17:01:58+00:00 | commit 2024-02-20T17:01:58+00:00 | Endoints cleaned
+db19f02 | author 2024-02-20T14:18:14+00:00 | commit 2024-02-20T14:18:14+00:00 | Revissing endpoints
+9645b31 | author 2024-02-20T03:08:34+00:00 | commit 2024-02-20T03:08:34+00:00 | Fairy products endpoints
+2b88c75 | author 2024-02-19T23:37:34+00:00 | commit 2024-02-19T23:37:34+00:00 | Login fixed
+8891fa9 | author 2024-02-19T21:55:50+00:00 | commit 2024-02-19T21:55:50+00:00 | Fixing the register
+95366e2 | author 2024-02-19T18:27:30+00:00 | commit 2024-02-19T18:27:30+00:00 | fixing bugs
+733d784 | author 2024-02-17T02:07:23+00:00 | commit 2024-02-17T02:07:23+00:00 | Fixing bug
+7538112 | author 2024-02-17T02:03:58+00:00 | commit 2024-02-17T02:03:58+00:00 | Resolving conflicts
+9ea3c19 | author 2024-02-17T01:52:36+00:00 | commit 2024-02-17T01:52:36+00:00 | Fixing things
+047e40a | author 2024-02-16T21:40:33-04:00 | commit 2024-02-16T21:40:33-04:00 | resolved conflicts
+a896dff | author 2024-02-16T21:36:11-04:00 | commit 2024-02-16T21:36:11-04:00 | front styles changes
+a95774b | author 2024-02-16T21:08:39-04:00 | commit 2024-02-16T21:08:39-04:00 | conflicto resuelto
+842efab | author 2024-02-16T20:48:12-04:00 | commit 2024-02-16T20:48:12-04:00 | front para la parte del cliente
+9817fda | author 2024-02-14T23:10:30-04:00 | commit 2024-02-14T23:10:30-04:00 | fix navbar export
+ccb9bb2 | author 2024-02-14T23:06:21-04:00 | commit 2024-02-14T23:06:21-04:00 | fix merge issues
+2207015 | author 2024-02-14T22:49:15-04:00 | commit 2024-02-14T22:49:15-04:00 | add navbar, footer, fairy details
+f5e639b | author 2024-02-15T01:35:10+00:00 | commit 2024-02-15T01:35:10+00:00 | products menu view logic
+db19cef | author 2024-02-13T03:19:18+00:00 | commit 2024-02-13T03:19:18+00:00 | Front
+c91fd3b | author 2024-02-13T02:17:39+00:00 | commit 2024-02-13T02:17:39+00:00 | models, layout, etc
+595ab3d | author 2024-02-10T17:00:37+00:00 | commit 2024-02-10T17:00:37+00:00 | Admin
+85e5187 | author 2024-02-10T16:15:10+00:00 | commit 2024-02-10T16:15:10+00:00 | Admin
+abb8ca9 | author 2024-02-10T15:48:43+00:00 | commit 2024-02-10T15:48:43+00:00 | models again
+37751b6 | author 2024-02-09T14:22:29+00:00 | commit 2024-02-09T14:22:29+00:00 | flux
+815c6bf | author 2024-02-09T02:08:39+00:00 | commit 2024-02-09T02:08:39+00:00 | Routes
+206a4f2 | author 2024-02-08T14:05:43+00:00 | commit 2024-02-08T14:05:43+00:00 | Return to basics
+51ab4ca | author 2024-02-08T01:57:53+00:00 | commit 2024-02-08T01:57:53+00:00 | models
+2443ba5 | author 2024-02-07T21:27:06+00:00 | commit 2024-02-07T21:27:06+00:00 | models
+da65cda | author 2024-02-03T16:18:28+00:00 | commit 2024-02-03T16:18:28+00:00 | JWT and bcrypt installed
+20cf5f9 | author 2024-02-03T15:50:51+00:00 | commit 2024-02-03T15:50:51+00:00 | Authentication, logo
+1952689 | author 2024-02-03T15:29:24+00:00 | commit 2024-02-03T15:29:24+00:00 | First commit
+87b2aeb | author 2024-02-01T10:34:48-05:00 | commit 2024-02-01T10:34:48-05:00 | Initial commit

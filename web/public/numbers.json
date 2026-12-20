@@ -61,13 +61,13 @@
  "set2": {
   "cases": 124,
   "carbon_date": {
-   "caught": 37,
+   "caught": 38,
    "faked": 59,
    "false_flags": 1,
    "honest": 65,
-   "tpr": 0.627,
+   "tpr": 0.644,
    "fpr": 0.015,
-   "bal_acc": 0.806
+   "bal_acc": 0.814
   },
   "carbon_date_proof_only": {
    "caught": 10,
@@ -275,7 +275,7 @@
     "false_flags": "4 of 43"
    }
   ],
-  "note": "Held-out set of 58 real public repositories chosen and labelled by a separate AI agent from the challenge brief alone (testset3/ in the repository), first run with the method frozen in the commit before, then re-run after each later change to the method, with the same result every time. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 37 of 59, with 1 of 61 and 1 of 65 honest histories flagged."
+  "note": "Held-out set of 58 real public repositories chosen and labelled by a separate AI agent from the challenge brief alone (testset3/ in the repository), first run with the method frozen in the commit before, then re-run after each later change to the method, with the same result every time. Honest ones include junior portfolios, histories imported from SVN, Bitbucket and GitLab, cherry-picked forks, monorepo imports and restored archives (MS-DOS, Apollo-11). Faked ones were made with public contribution-graph tools. On the two larger development sets with constructed fakes (also labelled by separate agents, but used while building), the same method caught 40 of 61 and 38 of 59, with 1 of 61 and 1 of 65 honest histories flagged."
  },
  "persona_case": {
   "commits": 976,

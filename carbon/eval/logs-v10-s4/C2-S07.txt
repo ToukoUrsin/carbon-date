@@ -1,0 +1,300 @@
+192027f | author 2025-06-14T13:37:05-07:00 | commit 2025-06-14T13:37:05-07:00 | Merge branch 'stable'
+3763cd0 | author 2025-06-14T12:30:32-07:00 | commit 2025-06-14T12:30:32-07:00 | Merge pull request #186 from pallets-eco/remove-slsa
+970e141 | author 2025-06-14T12:14:02-07:00 | commit 2025-06-14T12:14:02-07:00 | remove slsa provenance
+0047dfb | author 2025-05-06T08:14:35-07:00 | commit 2025-05-06T08:16:02-07:00 | Merge branch 'stable'
+70f7274 | author 2025-05-06T08:13:41-07:00 | commit 2025-05-06T08:13:41-07:00 | update dev dependencies
+75834ea | author 2025-04-27T07:08:14-07:00 | commit 2025-04-27T07:08:14-07:00 | Merge branch 'stable'
+feb3d6b | author 2025-04-27T03:41:50-07:00 | commit 2025-04-27T03:41:50-07:00 | Merge pull request #184 from Secrus/apply-uv
+8c52967 | author 2025-04-26T16:40:02+02:00 | commit 2025-04-27T03:33:29-07:00 | use uv
+27c12c5 | author 2025-04-27T02:41:56-07:00 | commit 2025-04-27T02:41:56-07:00 | Merge pull request #183 from Secrus/update-gha
+15769a5 | author 2024-09-10T22:05:02+01:00 | commit 2025-04-27T02:39:17-07:00 | Update GH Actions
+a4f491e | author 2025-04-27T02:37:05-07:00 | commit 2025-04-27T02:37:05-07:00 | Merge pull request #182 from Secrus/fix-rtd-build
+852087d | author 2024-09-10T21:34:14+01:00 | commit 2025-04-27T02:35:17-07:00 | Fix readthedocs Sphinx build
+05f4e2d | author 2023-08-30T03:52:23-08:00 | commit 2023-08-30T03:52:23-08:00 | Merge remote-tracking branch 'origin/stable'
+a414d55 | author 2023-08-30T03:50:53-08:00 | commit 2023-08-30T03:50:53-08:00 | Update index.rst
+8fa35b4 | author 2023-08-30T03:17:47-08:00 | commit 2023-08-30T03:17:47-08:00 | start version 1.10.0
+7fc94e2 | author 2023-08-30T03:03:56-08:00 | commit 2023-08-30T03:03:56-08:00 | Merge pull request #176 from pallets-eco/release-1.9.0
+ac0b94b | author 2023-08-30T01:45:41-08:00 | commit 2023-08-30T02:54:05-08:00 | release version 1.9.0
+4a9fd20 | author 2023-08-30T02:53:05-08:00 | commit 2023-08-30T02:53:05-08:00 | try disabling attestions on test pypi
+14775d4 | author 2023-08-30T01:29:47-08:00 | commit 2023-08-30T01:29:47-08:00 | Merge pull request #174 from projectgus/bugfix/weakref_disconnect_shutdown
+67a362b | author 2023-08-18T00:39:38+11:00 | commit 2023-08-30T01:21:08-08:00 | Fix "Exception ignored" in weakref callback during interpreter shutdown.
+277e9ef | author 2023-08-30T00:51:02-08:00 | commit 2023-08-30T00:51:02-08:00 | Merge pull request #175 from pallets-eco/drop-python3.8
+fc68092 | author 2023-08-30T00:42:38-08:00 | commit 2023-08-30T00:42:38-08:00 | drop support for python 3.8
+eb189d1 | author 2023-08-30T00:08:41-08:00 | commit 2023-08-30T00:08:41-08:00 | update dev dependencies
+c6eb730 | author 2023-07-16T16:00:23-07:00 | commit 2023-07-16T16:00:23-07:00 | update dev dependencies
+609a8b5 | author 2023-05-08T17:04:17+02:00 | commit 2023-05-08T08:04:17-07:00 | remove previously deprecated code (#172)
+a056559 | author 2023-02-06T23:58:44-07:00 | commit 2023-02-06T23:58:44-07:00 | set up pre-commit lite workflow
+0d48915 | author 2023-02-06T23:10:08-07:00 | commit 2023-02-06T23:10:08-07:00 | set up pre-commit lite workflow
+103decb | author 2023-02-06T22:23:17-07:00 | commit 2023-02-06T22:23:17-07:00 | set up pre-commit lite workflow
+96e09de | author 2023-01-13T18:42:35-07:00 | commit 2023-01-13T18:42:35-07:00 | update dev dependencies
+2ca842f | author 2023-01-13T18:38:02-07:00 | commit 2023-01-13T18:38:02-07:00 | add gha-update, remove scheduled updates
+c6d0a7e | author 2022-11-20T22:17:32-07:00 | commit 2022-11-20T22:17:32-07:00 | Merge pull request #171 from pallets-eco/pre-commit-ci-update-config
+debb7c5 | author 2022-11-18T23:11:59+00:00 | commit 2022-11-18T23:11:59+00:00 | [pre-commit.ci] pre-commit autoupdate
+61225e1 | author 2022-11-11T19:15:38-07:00 | commit 2022-11-11T19:15:38-07:00 | Merge pull request #169 from pallets-eco/dependabot/pip/requirements/python-requirements-8bbc73ee50
+b1cbbd4 | author 2022-11-11T19:11:44-07:00 | commit 2022-11-11T19:11:44-07:00 | Merge pull request #170 from pallets-eco/dependabot/github_actions/github-actions-5070efb06b
+78c17a0 | author 2022-11-06T00:47:14+00:00 | commit 2022-11-06T00:47:14+00:00 | Bump the github-actions group with 3 updates
+7377053 | author 2022-11-05T23:33:02+00:00 | commit 2022-11-05T23:33:02+00:00 | Bump the python-requirements group in /requirements with 6 updates
+fe810a1 | author 2022-08-18T10:21:38-07:00 | commit 2022-08-18T10:21:38-07:00 | Merge pull request #168 from pallets-eco/dependabot/pip/requirements/certifi-2024.7.4
+95aadde | author 2022-08-18T12:36:08+00:00 | commit 2022-08-18T12:36:08+00:00 | Bump certifi from 2024.2.2 to 2024.7.4 in /requirements
+b537132 | author 2022-08-06T02:43:41+02:00 | commit 2022-08-06T02:43:41+02:00 | Bump the github-actions group with 2 updates (#165)
+c7249b0 | author 2022-08-06T02:41:23+02:00 | commit 2022-08-06T02:41:23+02:00 | Bump the python-requirements group in /requirements with 4 updates (#166)
+c9b33c6 | author 2022-08-06T02:39:59+02:00 | commit 2022-08-06T02:39:59+02:00 | [pre-commit.ci] pre-commit autoupdate (#167)
+dbfa249 | author 2022-06-25T00:42:50-07:00 | commit 2022-06-25T00:42:50-07:00 | Merge pull request #164 from pallets-eco/dependabot/pip/requirements/urllib3-2.2.2
+acde3fe | author 2022-06-25T04:52:38+00:00 | commit 2022-06-25T04:52:38+00:00 | Bump urllib3 from 2.2.1 to 2.2.2 in /requirements
+c91cf07 | author 2022-05-13T14:59:53-07:00 | commit 2022-05-13T14:59:53-07:00 | Merge pull request #163 from pallets-eco/pre-commit-ci-update-config
+972787d | author 2022-05-13T21:14:53+00:00 | commit 2022-05-13T21:14:53+00:00 | [pre-commit.ci] pre-commit autoupdate
+facd8eb | author 2022-05-06T16:22:05-07:00 | commit 2022-05-06T16:22:05-07:00 | Merge pull request #162 from pallets-eco/dependabot/pip/requirements/python-requirements-234fa8fee4
+e2e6d05 | author 2022-05-06T23:14:08+00:00 | commit 2022-05-06T23:14:08+00:00 | Bump the python-requirements group in /requirements with 4 updates
+d4fb098 | author 2022-05-06T15:40:02-07:00 | commit 2022-05-06T15:40:02-07:00 | Merge pull request #161 from pallets-eco/dependabot/github_actions/github-actions-edf2abb101
+b8cbc6b | author 2022-05-06T22:07:29+00:00 | commit 2022-05-06T22:07:29+00:00 | Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group
+ddfcae4 | author 2022-04-03T21:23:05-04:00 | commit 2022-04-03T21:23:05-04:00 | Merge pull request #160 from pallets-eco/dependabot/pip/requirements/requests-2.32.0
+87f9879 | author 2022-04-03T00:27:50+00:00 | commit 2022-04-03T00:27:50+00:00 | --- updated-dependencies: - dependency-name: requests   dependency-type: indirect ...
+6f498dc | author 2022-02-18T14:20:20-07:00 | commit 2022-02-18T14:20:20-07:00 | Merge pull request #159 from pallets-eco/pre-commit-ci-update-config
+80993c7 | author 2022-02-18T20:44:53+00:00 | commit 2022-02-18T20:44:53+00:00 | [pre-commit.ci] pre-commit autoupdate
+4b3dd91 | author 2022-02-18T03:21:23-07:00 | commit 2022-02-18T03:21:23-07:00 | Merge pull request #158 from pallets-eco/dependabot/pip/requirements/jinja2-3.1.4
+77670ef | author 2022-02-18T10:03:32+00:00 | commit 2022-02-18T10:03:32+00:00 | Bump jinja2 from 3.1.3 to 3.1.4 in /requirements
+5a5b8b7 | author 2022-02-18T02:59:23-07:00 | commit 2022-02-18T02:59:23-07:00 | Merge pull request #157 from pallets-eco/release-1.8.2
+7517892 | author 2022-02-18T02:46:14-07:00 | commit 2022-02-18T02:46:14-07:00 | release version 1.8.2
+e33dce1 | author 2022-02-18T02:43:50-07:00 | commit 2022-02-18T02:43:50-07:00 | Merge pull request #156 from pallets-eco/wrapper-type
+53263c4 | author 2022-02-18T02:28:32-07:00 | commit 2022-02-18T02:36:17-07:00 | simplify type for wrapper arguments
+00f0e73 | author 2022-02-02T16:54:41-07:00 | commit 2022-02-02T16:54:41-07:00 | Merge pull request #155 from pallets-eco/dependabot/pip/requirements/python-requirements-8ef4bfbf63
+d25a3dd | author 2022-02-02T23:51:17+00:00 | commit 2022-02-02T23:51:17+00:00 | Bump the python-requirements group in /requirements with 3 updates
+eaeb0b1 | author 2022-01-25T12:44:20-07:00 | commit 2022-01-25T12:44:20-07:00 | Merge pull request #154 from pallets-eco/release-1.8.1
+df3d91f | author 2022-01-25T11:59:11-07:00 | commit 2022-01-25T11:59:11-07:00 | release version 1.8.1
+2c04534 | author 2022-01-25T11:55:47-07:00 | commit 2022-01-25T11:55:47-07:00 | Merge pull request #153 from pallets-eco/deprecated-import
+99b76e9 | author 2022-01-25T11:47:50-07:00 | commit 2022-01-25T11:47:50-07:00 | fix deprecated receiver_connected import
+1d5dce5 | author 2022-01-25T11:36:56-07:00 | commit 2022-01-25T11:36:56-07:00 | Merge pull request #152 from pallets-eco/pyright-export
+6a21ec6 | author 2022-01-25T11:17:38-07:00 | commit 2022-01-25T11:17:38-07:00 | pass `pyright --verifytypes`
+3c52a93 | author 2022-01-25T11:08:50-07:00 | commit 2022-01-25T11:08:50-07:00 | Merge pull request #151 from pallets-eco/cleanup-docs
+dece27f | author 2022-01-25T10:59:50-07:00 | commit 2022-01-25T10:59:50-07:00 | clean up docstrings
+7eb05cc | author 2022-01-25T03:39:26-07:00 | commit 2022-01-25T03:39:26-07:00 | Merge pull request #150 from pallets-eco/collections-abc
+802dddb | author 2022-01-25T03:27:02-07:00 | commit 2022-01-25T03:33:26-07:00 | use collections.abc instead of typing
+9189012 | author 2022-01-25T02:46:02-07:00 | commit 2022-01-25T02:46:02-07:00 | Merge pull request #149 from pallets-eco/deprecated-import
+13c21b4 | author 2022-01-25T02:40:02-07:00 | commit 2022-01-25T02:40:02-07:00 | fix deprecated WeakNamespace import
+8d46635 | author 2022-01-25T02:35:14-07:00 | commit 2022-01-25T02:35:14-07:00 | Merge pull request #148 from pallets-eco/ident
+3ee9019 | author 2022-01-25T02:18:53-07:00 | commit 2022-01-25T02:18:53-07:00 | restore identity handling for str and int senders
+ff81cf2 | author 2022-01-25T01:46:50-07:00 | commit 2022-01-25T01:46:50-07:00 | start version 1.8.1
+4982729 | author 2022-01-25T01:45:47-07:00 | commit 2022-01-25T01:45:47-07:00 | start version 1.8.1
+966636f | author 2022-01-22T06:01:11-07:00 | commit 2022-01-22T06:01:11-07:00 | Merge pull request #147 from pallets-eco/release-1.8.0
+add7b71 | author 2022-01-22T05:09:11-07:00 | commit 2022-01-22T05:09:11-07:00 | release version 1.8.0
+16886cb | author 2022-01-20T11:45:26-07:00 | commit 2022-01-20T11:45:26-07:00 | deprecate WeakNamespace
+a5275d9 | author 2022-01-20T10:48:50-07:00 | commit 2022-01-20T10:48:50-07:00 | Merge pull request #146 from pallets-eco/deprecations
+1ad1de3 | author 2022-01-20T10:36:02-07:00 | commit 2022-01-20T10:36:02-07:00 | deprecate WeakNamespace
+6fa24dd | author 2022-01-20T10:29:14-07:00 | commit 2022-01-20T10:29:14-07:00 | Merge pull request #145 from pallets-eco/default-namespace
+180dd08 | author 2022-01-20T09:52:56-07:00 | commit 2022-01-20T09:52:56-07:00 | expose the default signal namespace
+c6c8f41 | author 2022-01-20T08:02:35-07:00 | commit 2022-01-20T08:02:35-07:00 | Merge pull request #144 from pallets-eco/simplify-refs
+a27b881 | author 2022-01-20T00:23:44-07:00 | commit 2022-01-20T07:42:59-07:00 | simplify weakref handling
+7c51f8c | author 2022-01-19T08:57:14-07:00 | commit 2022-01-19T08:57:14-07:00 | Merge pull request #142 from pallets-eco/deprecations
+3a9d1fc | author 2022-01-19T08:40:23-07:00 | commit 2022-01-19T08:46:50-07:00 | update deprecations
+13f91ef | author 2022-01-19T07:53:02-07:00 | commit 2022-01-19T07:53:02-07:00 | Merge pull request #141 from pallets-eco/deprecate-version
+a3ecbdd | author 2022-01-19T07:46:50-07:00 | commit 2022-01-19T07:46:50-07:00 | deprecate __version__
+59cb6c2 | author 2022-01-19T07:29:23-07:00 | commit 2022-01-19T07:29:23-07:00 | Merge pull request #140 from pallets-eco/dependabot/pip/requirements/python-requirements-e8f5781b7b
+94431ff | author 2022-01-19T07:26:41-07:00 | commit 2022-01-19T07:26:41-07:00 | update pallets-eco message
+c907009 | author 2022-01-19T14:20:50+00:00 | commit 2022-01-19T14:20:50+00:00 | Bump pytest in /requirements in the python-requirements group
+448e53a | author 2022-01-19T07:20:20-07:00 | commit 2022-01-19T07:20:20-07:00 | start version 1.8.0
+7e8f9d2 | author 2022-01-19T07:16:38-07:00 | commit 2022-01-19T07:16:38-07:00 | Merge pull request #139 from pallets-eco/refresh
+7da4817 | author 2022-01-19T04:26:05-07:00 | commit 2022-01-19T07:12:05-07:00 | fix mypy strict findings
+ff8b1b5 | author 2022-01-19T04:25:32-07:00 | commit 2022-01-19T07:12:05-07:00 | update project files
+80b6377 | author 2020-08-07T00:47:53+00:00 | commit 2020-08-07T01:04:17+00:00 | Relase version 1.7.0
+0d97ea6 | author 2020-08-07T00:36:41+00:00 | commit 2020-08-07T00:45:14+00:00 | Update the supported Python versions
+0ff5a93 | author 2020-08-07T00:20:32+00:00 | commit 2020-08-07T00:45:14+00:00 | Update the requirements
+3319960 | author 2020-08-06T09:26:59+00:00 | commit 2020-08-06T23:52:23+00:00 | Bump actions/checkout from 3.6.0 to 4.1.1
+d219b56 | author 2020-05-05T09:41:08+00:00 | commit 2020-08-06T23:50:41+00:00 | Bump actions/upload-artifact from 3.1.2 to 3.1.3
+6fb8d09 | author 2020-04-11T12:02:23+01:00 | commit 2020-08-06T23:46:41+00:00 | Allow the Signal set_class to be customised
+0c5acf0 | author 2020-08-02T23:10:17+01:00 | commit 2020-08-06T23:45:38+00:00 | Add changelog entry
+9427518 | author 2020-08-02T23:09:56+01:00 | commit 2020-08-06T23:45:38+00:00 | Fix weakref callback errors during finalization
+8dce05e | author 2020-05-23T01:58:29+01:00 | commit 2020-05-23T02:32:05+01:00 | Fix deployment issue and re-release 1.6.3
+84d65e2 | author 2020-04-11T09:57:47+01:00 | commit 2020-04-11T09:57:47+01:00 | Relase version 1.6.3
+700ea5e | author 2020-03-29T17:36:38+02:00 | commit 2020-04-10T21:50:47+01:00 | Add changelog entry
+46cc9b2 | author 2020-03-29T16:04:08+02:00 | commit 2020-04-10T21:50:47+01:00 | Signal.connected_to should always disconnect the receiver
+59b2cdf | author 2020-02-19T23:50:11-07:00 | commit 2020-02-19T23:50:11-07:00 | Merge pull request #113 from pallets-eco/dependabot/github_actions/slsa-framework/slsa-github-generator-1.9.0
+c18e8dd | author 2020-02-19T23:49:47-07:00 | commit 2020-02-19T23:49:47-07:00 | Merge pull request #112 from pallets-eco/dependabot/github_actions/actions/checkout-3.6.0
+d8df427 | author 2020-02-19T23:49:14-07:00 | commit 2020-02-19T23:49:14-07:00 | Merge pull request #111 from pallets-eco/dependabot/github_actions/pypa/gh-action-pypi-publish-1.8.10
+d307047 | author 2020-02-05T08:19:41+00:00 | commit 2020-02-05T08:19:41+00:00 | Bump slsa-framework/slsa-github-generator from 1.7.0 to 1.9.0
+3cc23e5 | author 2020-02-05T08:19:29+00:00 | commit 2020-02-05T08:19:29+00:00 | Bump actions/checkout from 3.5.3 to 3.6.0
+370997a | author 2020-02-05T08:19:14+00:00 | commit 2020-02-05T08:19:14+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.8 to 1.8.10
+42bc611 | author 2019-12-17T02:17:53+02:00 | commit 2019-12-17T02:17:53+02:00 | Bump certifi from 2023.5.7 to 2023.7.22 in /requirements (#107)
+38fa503 | author 2019-10-20T16:17:23+02:00 | commit 2019-11-13T12:51:17+01:00 | Add changelog entry
+b55f52e | author 2019-10-20T15:49:02+02:00 | commit 2019-11-13T12:51:17+01:00 | SyncWrapperType/AsyncWrapperType were swapped
+c398792 | author 2019-10-20T15:24:56+02:00 | commit 2019-11-13T12:51:17+01:00 | receivers_for does not return weak references
+fd4dce5 | author 2019-11-04T01:14:38-07:00 | commit 2019-11-04T01:14:38-07:00 | Merge pull request #110 from pallets-eco/dependabot/github_actions/pypa/gh-action-pypi-publish-1.8.8
+e8a7e52 | author 2019-11-04T01:14:11-07:00 | commit 2019-11-04T01:14:11-07:00 | Merge pull request #109 from pallets-eco/dependabot/github_actions/actions/setup-python-4.7.0
+aeadf8e | author 2019-11-04T08:11:20+00:00 | commit 2019-11-04T08:11:20+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.7 to 1.8.8
+adf5351 | author 2019-11-04T08:11:08+00:00 | commit 2019-11-04T08:11:08+00:00 | Bump actions/setup-python from 4.6.1 to 4.7.0
+a506d39 | author 2019-07-27T22:29:23-07:00 | commit 2019-07-27T22:29:23-07:00 | Merge pull request #103 from pallets-eco/dependabot/github_actions/dessant/lock-threads-4.0.1
+32110ad | author 2019-07-27T22:28:26-07:00 | commit 2019-07-27T22:28:26-07:00 | Merge pull request #104 from pallets-eco/dependabot/github_actions/actions/checkout-3.5.3
+59990ef | author 2019-07-27T22:28:05-07:00 | commit 2019-07-27T22:28:05-07:00 | Merge pull request #102 from pallets-eco/dependabot/github_actions/slsa-framework/slsa-github-generator-1.7.0
+a0fd9b5 | author 2019-07-27T22:22:56-07:00 | commit 2019-07-27T22:22:56-07:00 | Merge pull request #101 from pallets-eco/dependabot/github_actions/pypa/gh-action-pypi-publish-1.8.7
+3ab1006 | author 2019-07-28T05:19:11+00:00 | commit 2019-07-28T05:19:11+00:00 | Bump actions/checkout from 3.5.2 to 3.5.3
+d3e7fe2 | author 2019-07-28T05:18:59+00:00 | commit 2019-07-28T05:18:59+00:00 | Bump dessant/lock-threads from 4.0.0 to 4.0.1
+1e9f39a | author 2019-07-28T05:18:50+00:00 | commit 2019-07-28T05:18:50+00:00 | Bump slsa-framework/slsa-github-generator from 1.6.0 to 1.7.0
+978b2fd | author 2019-07-28T05:18:41+00:00 | commit 2019-07-28T05:18:41+00:00 | Bump pypa/gh-action-pypi-publish from 1.8.6 to 1.8.7
+52c61fa | author 2019-07-27T22:17:47-07:00 | commit 2019-07-27T22:17:47-07:00 | Merge pull request #100 from pallets-eco/workflows
+8c56d06 | author 2019-07-27T21:52:38-07:00 | commit 2019-07-27T21:52:38-07:00 | add lock, publish, update workflows
+3b03f4a | author 2019-07-25T09:12:53-07:00 | commit 2019-07-25T09:12:53-07:00 | Merge pull request #99 from pallets-eco/flit
+8d295ce | author 2019-07-25T09:02:59-07:00 | commit 2019-07-25T09:02:59-07:00 | switch to flit build backend
+92925b4 | author 2019-07-21T23:40:53-07:00 | commit 2019-07-21T23:45:38-07:00 | update dependencies
+58c4cd3 | author 2019-03-26T07:03:53-05:00 | commit 2019-03-26T14:03:53+02:00 | Fix Python 3.12 tests (#97)
+3f9ee0b | author 2018-12-06T16:47:32-07:00 | commit 2018-12-06T16:47:32-07:00 | Merge pull request #95 from pallets-eco/release-1.6.2
+032602f | author 2018-12-06T16:27:20-07:00 | commit 2018-12-06T16:27:20-07:00 | release version 1.6.2
+5b153d0 | author 2018-12-06T16:21:41-07:00 | commit 2018-12-06T16:21:41-07:00 | Merge pull request #94 from pallets-eco/lazy-annotations
+2c9f8a6 | author 2018-12-06T16:02:38-07:00 | commit 2018-12-06T16:02:38-07:00 | lazy annotations
+e27c85c | author 2018-11-27T05:27:35+01:00 | commit 2018-11-27T05:43:44+01:00 | Release version 1.6.1
+0b3f016 | author 2018-11-27T05:26:35+01:00 | commit 2018-11-27T05:43:44+01:00 | Add recent changes to changelog
+e91910f | author 2018-11-27T05:08:02+01:00 | commit 2018-11-27T05:43:44+01:00 | Require typing-extensions > 4.2
+52aaa8d | author 2018-11-06T08:48:11+01:00 | commit 2018-11-27T05:03:26+01:00 | Include package data in the distribution
+e113289 | author 2018-07-23T17:23:05+00:00 | commit 2018-11-06T01:39:59+01:00 | Release version 1.6
+c82243e | author 2018-07-23T17:21:02+00:00 | commit 2018-11-06T01:39:59+01:00 | Add recent changes to changelog
+043ec2e | author 2018-07-23T16:39:20+00:00 | commit 2018-11-06T01:39:59+01:00 | Add an initial set of type hints
+7cd3404 | author 2016-10-07T16:34:26+01:00 | commit 2018-04-16T19:45:41+00:00 | Add a send_async method to the Signal
+4c7de0f | author 2018-04-10T01:15:14+00:00 | commit 2018-04-16T19:24:47+00:00 | Allow int senders
+da6b85b | author 2018-04-14T03:47:26+00:00 | commit 2018-04-14T04:47:26+01:00 | Added `muted` context manager for temproary switching signal off (#84)
+6a230f3 | author 2017-04-19T05:46:29+02:00 | commit 2018-04-09T17:22:23+00:00 | Refresh docs
+f197d19 | author 2018-04-07T01:06:35+01:00 | commit 2018-04-09T17:20:50+00:00 | Fix hashing issues after the removal of cmp()
+adba5af | author 2018-03-30T10:47:50+01:00 | commit 2018-04-09T17:20:50+00:00 | Remove src. prefix from imports
+c9b7164 | author 2018-03-30T09:49:59+01:00 | commit 2018-04-09T17:20:50+00:00 | Update readthedocs setup
+1a07e0b | author 2018-03-30T09:33:53+01:00 | commit 2018-04-09T17:20:50+00:00 | Update CI setup
+b2878f6 | author 2018-03-30T09:25:50+01:00 | commit 2018-04-09T17:20:50+00:00 | Fix issues reported by flake8
+e112d65 | author 2018-03-30T08:22:26+01:00 | commit 2018-04-09T17:20:50+00:00 | Fix .egg-info rule in .gitignore
+a9b1aa5 | author 2018-03-30T08:21:02+01:00 | commit 2018-04-09T17:20:50+00:00 | Apply styling changes to tests
+008a709 | author 2018-03-30T08:12:23+01:00 | commit 2018-04-09T17:20:50+00:00 | Move to src/ layout
+b6be45d | author 2018-03-30T08:07:47+01:00 | commit 2018-04-09T17:20:50+00:00 | Update tox config
+09ff5f0 | author 2018-03-30T08:06:59+01:00 | commit 2018-04-09T17:20:50+00:00 | Move requirements files
+31837eb | author 2018-03-30T07:53:47+01:00 | commit 2018-04-09T17:20:50+00:00 | Update .gitignore
+1dcb71f | author 2018-03-30T07:51:38+01:00 | commit 2018-04-09T17:20:50+00:00 | Refresh README
+e0ce8b6 | author 2018-03-30T07:47:11+01:00 | commit 2018-04-09T17:20:50+00:00 | Add pre-commit config
+27df5b6 | author 2018-03-30T07:44:47+01:00 | commit 2018-04-09T17:20:50+00:00 | Move to pyproject.toml
+97d9a37 | author 2016-09-20T05:55:08-07:00 | commit 2016-09-20T05:55:08-07:00 | Merge pull request #74 from pallets-eco/tox-docs
+4350e8d | author 2016-09-20T05:47:35-07:00 | commit 2016-09-20T05:47:35-07:00 | add docs build to tox
+e37020f | author 2016-09-20T04:38:11-07:00 | commit 2016-09-20T04:38:11-07:00 | Merge pull request #73 from pallets-eco/release-1.5
+7106890 | author 2016-09-20T04:19:29-07:00 | commit 2016-09-20T04:32:08-07:00 | release version 1.5
+33ae140 | author 2016-09-20T04:30:47-07:00 | commit 2016-09-20T04:32:08-07:00 | add maintainer metadata
+e8b5171 | author 2016-09-20T03:46:44-07:00 | commit 2016-09-20T03:46:44-07:00 | add readme content type
+94673b2 | author 2016-09-20T03:45:47-07:00 | commit 2016-09-20T03:45:47-07:00 | update gitignore
+62c6f6d | author 2016-09-20T02:00:14-07:00 | commit 2016-09-20T02:00:14-07:00 | Merge pull request #72 from pallets-eco/refresh
+b61f701 | author 2016-09-20T01:43:26-07:00 | commit 2016-09-20T01:43:26-07:00 | add github workflow for tests
+cf993b3 | author 2016-09-20T01:08:56-07:00 | commit 2016-09-20T01:08:56-07:00 | update links
+65dd149 | author 2016-09-20T00:22:23-07:00 | commit 2016-09-20T00:36:11-07:00 | update sdist manifest
+67eb935 | author 2016-09-20T00:18:47-07:00 | commit 2016-09-20T00:36:11-07:00 | convert readme to rst
+05b47d2 | author 2016-09-20T00:03:41-07:00 | commit 2016-09-20T00:36:11-07:00 | update license
+afc6756 | author 2016-09-19T23:30:26-07:00 | commit 2016-09-20T00:36:11-07:00 | remove makefile
+c04f53d | author 2016-09-19T23:07:44-07:00 | commit 2016-09-20T00:36:11-07:00 | read the docs config, pin docs dependencies
+af7fad1 | author 2016-09-19T22:29:11-07:00 | commit 2016-09-20T00:36:11-07:00 | update sphinx config
+1935183 | author 2016-09-19T21:16:59-07:00 | commit 2016-09-20T00:36:11-07:00 | remove submodules
+2271a43 | author 2016-09-19T21:16:08-07:00 | commit 2016-09-20T00:36:11-07:00 | remove themes git submodule
+a05a9c1 | author 2016-09-19T20:42:29-07:00 | commit 2016-09-20T00:36:11-07:00 | fix readme code format
+137e966 | author 2016-09-19T20:34:23-07:00 | commit 2016-09-20T00:36:11-07:00 | reformat changelog, remove from readme
+838f00d | author 2016-09-19T20:41:26-07:00 | commit 2016-09-20T00:36:11-07:00 | remove travis ci
+94f7078 | author 2016-09-19T23:10:08-07:00 | commit 2016-09-20T00:36:11-07:00 | pin test dependencies
+d82e474 | author 2016-09-19T20:02:23-07:00 | commit 2016-09-20T00:36:11-07:00 | remove tests for Python < 3.7 and jython
+28497e8 | author 2016-09-19T18:46:32-07:00 | commit 2016-09-20T00:36:11-07:00 | use pytest from tox
+1cf4755 | author 2016-09-19T18:44:47-07:00 | commit 2016-09-19T18:44:47-07:00 | remove invalid escapes from docs
+c29ea9b | author 2016-09-19T16:37:17-07:00 | commit 2016-09-19T16:37:17-07:00 | Merge pull request #71 from pallets-eco/revert-async
+7fe5cb1 | author 2016-09-19T14:49:56-07:00 | commit 2016-09-19T14:49:56-07:00 | Revert "Merge pull request #18 from jek/feature/send-async"
+a2e0728 | author 2016-09-19T13:44:29-07:00 | commit 2016-09-19T13:44:29-07:00 | Merge pull request #60 from pgajdos/master
+0d8d213 | author 2016-09-19T13:44:02-07:00 | commit 2016-09-19T13:44:02-07:00 | Merge pull request #70 from andriyor/patch-1
+bbd7cf5 | author 2015-08-03T15:37:14+02:00 | commit 2015-08-03T15:37:14+02:00 | add GitHub URL for PyPi
+fe6778a | author 2012-05-02T00:35:44+01:00 | commit 2012-05-02T00:35:44+01:00 | Merge pull request #18 from jek/feature/send-async
+3e92c3b | author 2011-08-27T02:37:26-08:00 | commit 2011-08-27T02:37:26-08:00 | Merge pull request #63 from tirkarthi/fix-warnings
+204cf4e | author 2011-07-28T07:43:56+00:00 | commit 2011-07-28T07:43:56+00:00 | Fix deprecation warnings due to invalid escape sequences.
+8aad316 | author 2011-05-11T06:38:56+02:00 | commit 2011-05-11T06:38:56+02:00 | Document support for send_async
+7e9eac2 | author 2011-05-11T05:43:47+02:00 | commit 2011-05-11T05:43:47+02:00 | Fix incorrect import statement
+858db60 | author 2011-05-11T05:38:14+02:00 | commit 2011-05-11T05:38:14+02:00 | Merge branch 'master' into feature/send-async
+7af4178 | author 2010-08-26T00:52:47+02:00 | commit 2010-08-26T00:52:47+02:00 | use pytest instead of deprecated nose
+1b7a018 | author 2008-08-09T17:24:44-07:00 | commit 2008-08-09T17:24:44-07:00 | Merge pull request #53 from hugovk/add-3.8
+bcc4439 | author 2008-08-10T01:50:26+02:00 | commit 2008-08-10T01:50:26+02:00 | Add support for Python 3.8
+71b3331 | author 2008-08-09T14:59:35-07:00 | commit 2008-08-09T14:59:35-07:00 | Merge pull request #41 from hugovk/rm-eol
+9719e0c | author 2007-01-04T12:08:35+03:00 | commit 2007-01-04T12:08:35+03:00 | Merge branch 'master' into rm-eol
+425ba2b | author 2007-01-01T22:26:44-07:00 | commit 2007-01-01T22:26:44-07:00 | Merge pull request #49 from ThomasWaldmann/py37
+67a1472 | author 2007-01-01T22:23:23-07:00 | commit 2007-01-01T22:23:23-07:00 | Merge pull request #51 from Flameeyes/master
+02f73d8 | author 2006-12-27T12:11:29+03:00 | commit 2006-12-27T12:11:29+03:00 | Drop support for EOL Python 3.4
+a35646f | author 2006-04-07T00:46:17+00:00 | commit 2006-04-07T00:46:17+00:00 | Fix typo to maintain consistency.
+60ac0ff | author 2005-08-13T20:56:53+02:00 | commit 2005-08-13T20:56:53+02:00 | Update minimum Jython and PyPy versions
+f95a469 | author 2005-08-13T17:18:47+01:00 | commit 2005-08-13T17:18:47+01:00 | travis: use matrix, py37 testing on xenial
+b183551 | author 2005-08-13T16:48:02+01:00 | commit 2005-08-13T16:48:02+01:00 | updated CHANGES about py37
+fb80bdd | author 2005-08-13T16:45:02+01:00 | commit 2005-08-13T16:45:02+01:00 | add py37 to tox and setup.py pypi metadata
+70a9b7f | author 2005-08-13T16:16:29+01:00 | commit 2005-08-13T16:16:29+01:00 | add py36 to tox
+78a252e | author 2004-10-16T15:49:11+03:00 | commit 2004-10-16T15:49:11+03:00 | Add python_requires to help pip
+40ea5e0 | author 2004-10-16T15:47:26+03:00 | commit 2004-10-16T15:47:26+03:00 | Upgrade Python syntax with pyupgrade
+458ead8 | author 2003-10-03T02:43:38+02:00 | commit 2003-10-03T02:43:38+02:00 | Unnecessary tuple call - rewrite as a literal
+6e60cf1 | author 2003-10-03T02:40:35+02:00 | commit 2003-10-03T02:40:35+02:00 | Unnecessary dict call - rewrite as a literal
+5378402 | author 2003-09-29T14:57:32+02:00 | commit 2003-09-29T14:57:32+02:00 | Drop support for EOL Python
+446574d | author 2002-01-28T01:25:14-07:00 | commit 2002-01-31T01:47:47-07:00 | Fix: Lower baseline cost of no-op signal send() & optional -O speedup
+49ee5a5 | author 2002-01-28T08:05:29-07:00 | commit 2002-01-28T08:05:29-07:00 | Fix: Give up on Travis pyp3 coverage for now.
+cde55cc | author 2002-01-28T05:50:26-07:00 | commit 2002-01-28T05:50:26-07:00 | Fix: Add pypy/pypy3 to Travis build
+857a9b4 | author 2002-01-28T05:39:38-07:00 | commit 2002-01-28T05:39:38-07:00 | Feature: Note Python 3.6 support
+ec38616 | author 2002-01-28T05:34:32-07:00 | commit 2002-01-28T05:34:32-07:00 | Fix: Remove 3.2 from Travis build
+c311671 | author 1998-07-12T14:39:59-07:00 | commit 1998-07-12T14:39:59-07:00 | Merge pull request #29 from jfinkels/python3.5
+8a5a94d | author 1998-07-12T16:03:23-04:00 | commit 1998-07-12T16:03:23-04:00 | Adds Python 3.5 to test suite.
+2be71c8 | author 1996-05-06T00:50:53-07:00 | commit 1996-05-06T00:50:53-07:00 | Merge pull request #22 from graingert/patch-1
+f6147a0 | author 1996-05-06T06:58:14+01:00 | commit 1996-05-06T06:58:14+01:00 | Support universal wheels
+e7e7c8f | author 1995-10-08T06:41:47+02:00 | commit 1995-10-11T01:26:02+02:00 | Adds Signal.send_async for asyncio
+0cefd17 | author 1995-10-07T22:52:38+02:00 | commit 1995-10-07T22:52:38+02:00 | master ready for next release
+4b69053 | author 1995-10-07T21:56:53+02:00 | commit 1995-10-07T21:56:53+02:00 | Mention 3.4 compat in CHANGES
+9d9a35f | author 1995-10-07T21:47:56+02:00 | commit 1995-10-07T21:47:56+02:00 | Release 1.4
+d0a62a9 | author 1995-10-07T15:43:32+02:00 | commit 1995-10-07T15:43:32+02:00 | Added Signal._cleanup_bookeeping() to prune stale bookkeeping on demand.
+36b5a11 | author 1995-10-07T15:32:17+02:00 | commit 1995-10-07T15:32:17+02:00 | Additional bookkeeping cleanup for non-ANY connections at disconnect time.
+9516c92 | author 1995-10-07T14:09:38+02:00 | commit 1995-10-07T14:09:38+02:00 | Merge pull request #14 from homeworkprod/patch-1
+d4963a2 | author 1995-10-06T03:24:29+02:00 | commit 1995-10-06T03:24:29+02:00 | Tox should run tests on Python 3.4 as well.
+b84e40b | author 1995-10-05T10:41:53+02:00 | commit 1995-10-05T10:41:53+02:00 | Update manifest with the README markdown change.
+fbc5ab9 | author 1995-09-29T08:09:14+02:00 | commit 1995-09-29T08:09:14+02:00 | Merge pull request #11 from wbolster/patch-1
+08deabd | author 1995-09-29T03:32:02+02:00 | commit 1995-09-29T03:32:02+02:00 | Tests pass on Python 3.4.
+8dce2fd | author 1995-02-19T10:32:26+02:00 | commit 1995-02-19T10:32:26+02:00 | Mention docs page in README
+bf1c6ec | author 1994-11-18T09:47:02-07:00 | commit 1994-11-18T09:47:02-07:00 | ...and fix setup.py snarfing README.
+d45f9f5 | author 1994-11-18T09:09:17-07:00 | commit 1994-11-18T09:09:17-07:00 | README is now markdown
+d997270 | author 1994-11-18T09:06:29-07:00 | commit 1994-11-18T09:06:29-07:00 | Added travis integration.
+f41bb5b | author 1989-08-13T02:04:59+02:00 | commit 1989-08-13T02:04:59+02:00 | New home at pythonhosted
+49d4a3c | author 1989-08-13T02:02:14+02:00 | commit 1989-08-13T02:02:14+02:00 | Support for docs at pypi
+0a2e279 | author 1989-08-13T02:01:29+02:00 | commit 1989-08-13T02:01:29+02:00 | More doc tweaks
+2a9ab9d | author 1989-08-13T00:48:11+02:00 | commit 1989-08-13T00:48:11+02:00 | Doc updates
+d9f7485 | author 1989-08-13T00:47:26+02:00 | commit 1989-08-13T00:47:26+02:00 | Switch to single page doc style & some corresponding edits.
+0603ec3 | author 1989-08-12T22:11:05+02:00 | commit 1989-08-12T22:11:05+02:00 | Switch to the Flask sphinx theme
+10286fe | author 1989-08-12T20:10:20+02:00 | commit 1989-08-12T20:10:20+02:00 | Send Travis notices to freenode
+638fb44 | author 1989-08-12T19:57:41+02:00 | commit 1989-08-12T19:57:41+02:00 | Adjust Travis build
+7263d2c | author 1989-08-12T19:44:41+02:00 | commit 1989-08-12T19:44:41+02:00 | Trivial commit for Travis
+65acd41 | author 1989-08-12T19:28:02+02:00 | commit 1989-08-12T19:28:02+02:00 | Added Travis
+5880849 | author 1989-08-10T09:39:38+02:00 | commit 1989-08-10T09:39:38+02:00 | Bump to dev version
+fed25f3 | author 1989-08-10T09:27:11+02:00 | commit 1989-08-10T09:27:11+02:00 | Remove hg-isms from the build recipe
+ec3a441 | author 1989-08-10T08:12:05+02:00 | commit 1989-08-10T08:12:05+02:00 | Ignore jython artifacts
+47f3f1a | author 1989-08-10T08:09:32+02:00 | commit 1989-08-10T08:09:32+02:00 | Add tox target for 3.3
+ce224de | author 1989-08-10T08:08:08+02:00 | commit 1989-08-10T08:08:08+02:00 | Migration to git
+3047628 | author 1989-08-09T15:10:32+02:00 | commit 1989-08-09T15:10:32+02:00 | And fix typos...
+09cbe45 | author 1989-08-09T14:42:29+02:00 | commit 1989-08-09T14:42:29+02:00 | Forgot to update setup.py for Python3.3.
+dedfff6 | author 1989-08-09T14:36:02+02:00 | commit 1989-08-09T14:36:02+02:00 | Forgot to update summary yet again.
+f3501a8 | author 1989-08-09T14:12:26+02:00 | commit 1989-08-09T14:12:26+02:00 | Added tag rel-1.3 for changeset 96a8de265c59
+254de5b | author 1989-08-09T14:12:17+02:00 | commit 1989-08-09T14:12:17+02:00 | Release prep
+ff07603 | author 1989-08-09T13:58:02+02:00 | commit 1989-08-09T13:58:02+02:00 | Version bump
+1c68926 | author 1989-08-09T12:07:02+02:00 | commit 1989-08-09T12:07:02+02:00 | Added CHANGES for text hashing tweak.
+74f453f | author 1989-08-09T11:51:29+02:00 | commit 1989-08-09T11:51:29+02:00 | blinker.signal() and blinker.Namespace no longer use weak references.
+4d0d469 | author 1989-08-09T08:13:17+02:00 | commit 1989-08-09T08:13:17+02:00 | Support Python >= 2.7 transition from im_func to __func__ (fixes #6)
+9e43892 | author 1989-08-09T07:48:08+02:00 | commit 1989-08-09T07:48:08+02:00 | Correct Python 3 regression in hash identity (fixes #8)
+e741438 | author 1987-08-03T09:43:44-07:00 | commit 1987-08-03T09:43:44-07:00 | Merged in tomasd/blinker-1 (pull request #1) - better support for str() and unicode() instances as senders (keying id() is wishywashy for these, in cpython at least)
+4dd1626 | author 1987-08-02T20:17:02+01:00 | commit 1987-08-02T20:17:02+01:00 | string identity is string itself
+00b9815 | author 1984-07-20T13:04:23-07:00 | commit 1984-07-20T13:04:23-07:00 | Forgot to update mini-changlog in README.
+64d8348 | author 1984-07-20T12:21:26-07:00 | commit 1984-07-20T12:21:26-07:00 | Dev version.
+b5a39bf | author 1984-07-20T12:19:08-07:00 | commit 1984-07-20T12:19:08-07:00 | Added tag rel-1.2 for changeset a5283c78e868
+e73151d | author 1984-07-20T12:18:41-07:00 | commit 1984-07-20T12:18:41-07:00 | Version is 1.2
+c85ded2 | author 1984-07-20T12:03:50-07:00 | commit 1984-07-20T12:03:50-07:00 | Updated changelog.
+1696add | author 1984-07-20T12:00:26-07:00 | commit 1984-07-20T12:00:26-07:00 | Upgrade temporarily_connected_to to a deprecation warning.
+308b34d | author 1983-02-01T05:53:23-07:00 | commit 1983-02-01T05:53:23-07:00 | Update test suite to pass under pypy1.5 (gc collection for refs)
+bfafd0e | author 1982-09-11T08:28:47-04:00 | commit 1982-09-11T08:28:47-04:00 | Added tox support.
+121819f | author 1982-09-10T18:24:47-04:00 | commit 1982-09-10T18:24:47-04:00 | Added Signal.receiver_connected and .receiver_disconnected per-Signal signals.
+47ea0d6 | author 1982-09-10T18:11:44-04:00 | commit 1982-09-10T18:11:44-04:00 | Compatible with Python 3.2
+f3740e3 | author 1980-10-01T14:59:14+01:00 | commit 1980-10-01T14:59:14+01:00 | Belated changelog.
+ce7bc18 | author 1980-10-01T14:23:59+01:00 | commit 1980-10-01T14:23:59+01:00 | Next version is 1.2.
+fe5a09f | author 1980-10-01T14:22:38+01:00 | commit 1980-10-01T14:22:38+01:00 | Added tag rel-1.1 for changeset 02e1a414e17f
+99f1d49 | author 1980-10-01T14:22:20+01:00 | commit 1980-10-01T14:22:20+01:00 | 1.1
+7119696 | author 1980-10-01T14:07:29+01:00 | commit 1980-10-01T14:07:29+01:00 | Added Signal.connect_via() decorator.
+03d0b65 | author 1980-10-01T14:05:44+01:00 | commit 1980-10-01T14:05:44+01:00 | Doc cleanup.
+9c60157 | author 1980-10-01T14:03:59+01:00 | commit 1980-10-01T14:03:59+01:00 | More Make release helpers.
+4826264 | author 1980-09-29T13:47:05+01:00 | commit 1980-09-29T13:47:05+01:00 | Renamed 'temporarily_connected_to' to simply 'connected_to'.
+c03e173 | author 1980-09-29T12:50:20+01:00 | commit 1980-09-29T12:50:20+01:00 | Added release builder.
+1469d53 | author 1979-10-26T04:14:05-07:00 | commit 1979-10-26T04:14:05-07:00 | Added note about Jython compiler workaround in weakref test.
+1c1c04d | author 1979-10-23T19:34:38-07:00 | commit 1979-10-23T19:34:38-07:00 | Added Jython to docs and README
+bbdd313 | author 1979-10-23T19:27:26-07:00 | commit 1979-10-23T19:27:26-07:00 | Woot, 1.0 works on Jython too.
+db0ff4f | author 1979-10-23T03:37:41-07:00 | commit 1979-10-23T03:37:41-07:00 | Added "...Python :: 3" for inclusion in the pypi Python 3 packages list.
+7ea1674 | author 1979-10-23T02:55:47-07:00 | commit 1979-10-23T02:55:47-07:00 | New version is dev.
+ae64bec | author 1979-10-23T02:53:35-07:00 | commit 1979-10-23T02:53:35-07:00 | Added tag rel-1.0 for changeset af5a5d3cbb15
+f15998b | author 1979-10-23T02:42:56-07:00 | commit 1979-10-23T02:42:56-07:00 | Prep for Blinker version 1.0
+ad3540e | author 1979-10-23T02:16:14-07:00 | commit 1979-10-23T02:16:14-07:00 | Tests pass on 3.0 and 3.1
+3a42978 | author 1979-10-23T02:04:35-07:00 | commit 1979-10-23T02:04:35-07:00 | Fixed weak instancemethod refs for Python 3

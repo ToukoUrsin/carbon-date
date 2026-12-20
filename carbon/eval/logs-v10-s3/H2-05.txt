@@ -1,0 +1,83 @@
+12e6c6e | author 2017-02-23T08:55:21-05:00 | commit 2017-02-23T08:55:21-05:00 | Merge pull request #15 from ziotom78/patch-1
+5dc21d8 | author 2017-02-23T11:12:12+01:00 | commit 2017-02-23T11:12:12+01:00 | Fix installation instructions
+7ae37d1 | author 2016-07-20T12:14:29-04:00 | commit 2016-07-20T12:14:29-04:00 | Add slicer
+a9a9f52 | author 2016-02-21T22:23:44-05:00 | commit 2016-02-21T22:23:44-05:00 | InvertY(), NewSubPath()
+488d55c | author 2016-02-19T13:55:06-05:00 | commit 2016-02-19T13:55:06-05:00 | SavePNG
+29b9b2f | author 2016-02-19T13:17:09-05:00 | commit 2016-02-19T13:17:09-05:00 | WritePNG
+53b3a80 | author 2016-02-19T11:08:16-05:00 | commit 2016-02-19T11:08:16-05:00 | gg updates
+982f372 | author 2016-02-19T09:43:19-05:00 | commit 2016-02-19T09:43:19-05:00 | gg
+b9429cd | author 2016-02-18T21:15:28-05:00 | commit 2016-02-18T21:15:28-05:00 | Update README.md
+c779b5c | author 2016-02-18T16:03:22-05:00 | commit 2016-02-18T16:03:22-05:00 | use dd library for rendering
+9382eb8 | author 2016-02-17T15:55:48-05:00 | commit 2016-02-17T15:55:48-05:00 | Merge branch 'bpowers-_pure-go'
+60810b4 | author 2016-02-17T15:55:03-05:00 | commit 2016-02-17T15:55:03-05:00 | Update README, cleanup code a little
+46986c7 | author 2016-02-16T17:40:26-05:00 | commit 2016-02-16T22:17:52-05:00 | ln/path: use Draw2D instead of Cairo for a pure-Go build
+2bb1423 | author 2016-02-13T14:41:52-05:00 | commit 2016-02-13T14:41:52-05:00 | String()
+013634f | author 2016-02-12T21:05:14-05:00 | commit 2016-02-12T21:05:14-05:00 | trees
+ea3dca2 | author 2016-02-12T16:35:08-05:00 | commit 2016-02-12T16:35:08-05:00 | updates
+79b6ec0 | author 2016-02-12T16:02:59-05:00 | commit 2016-02-12T16:02:59-05:00 | cones
+f54b416 | author 2016-02-12T15:54:43-05:00 | commit 2016-02-12T15:54:43-05:00 | cones
+60afe0e | author 2016-02-12T15:34:31-05:00 | commit 2016-02-12T15:34:31-05:00 | cone
+f08affd | author 2016-02-12T10:33:38-05:00 | commit 2016-02-12T10:33:38-05:00 | transformed cylinder helper
+d9a2296 | author 2016-02-11T17:14:35-05:00 | commit 2016-02-11T17:14:35-05:00 | updates
+95541d2 | author 2016-02-10T22:19:32-05:00 | commit 2016-02-10T22:19:32-05:00 | graph
+e6d314a | author 2016-02-10T21:28:34-05:00 | commit 2016-02-10T21:28:34-05:00 | OutlineCylinder
+ea3d8a5 | author 2016-02-10T19:29:43-05:00 | commit 2016-02-10T19:29:43-05:00 | Scene.RenderWithMatrix
+f81b101 | author 2016-02-10T15:31:42-05:00 | commit 2016-02-10T15:31:42-05:00 | fix
+972caad | author 2016-02-10T13:12:51-05:00 | commit 2016-02-10T13:12:51-05:00 | Mesh.Voxelize
+00b9699 | author 2016-02-09T20:24:46-05:00 | commit 2016-02-09T20:24:46-05:00 | slices
+7e8cc05 | author 2016-02-07T22:54:41-05:00 | commit 2016-02-07T22:54:41-05:00 | beads
+1fce272 | author 2016-02-07T21:32:19-05:00 | commit 2016-02-07T21:32:33-05:00 | fix OutlineSphere
+e012ce6 | author 2016-02-02T11:04:37-05:00 | commit 2016-02-02T11:04:37-05:00 | Update README.md
+c201736 | author 2016-02-02T11:01:31-05:00 | commit 2016-02-02T11:01:31-05:00 | Update README.md
+c122ff2 | author 2016-02-02T10:02:31-05:00 | commit 2016-02-02T10:02:31-05:00 | Update README.md
+ffa361c | author 2016-01-29T20:19:25-05:00 | commit 2016-01-29T20:19:25-05:00 | Update README.md
+66781bb | author 2016-01-29T20:15:53-05:00 | commit 2016-01-29T20:15:53-05:00 | fix #1
+73feb4b | author 2016-01-29T09:52:54-05:00 | commit 2016-01-29T09:52:54-05:00 | add LICENSE
+ec135fd | author 2016-01-28T21:21:17-05:00 | commit 2016-01-28T21:21:23-05:00 | example
+222b1e0 | author 2016-01-28T21:07:38-05:00 | commit 2016-01-28T21:21:23-05:00 | csg example updated
+66f2c56 | author 2016-01-28T21:07:27-05:00 | commit 2016-01-28T21:21:23-05:00 | Cylinder.Contains
+00e8c3c | author 2016-01-28T21:20:54-05:00 | commit 2016-01-28T21:20:54-05:00 | Update README.md
+2b098cc | author 2016-01-28T20:53:36-05:00 | commit 2016-01-28T20:53:36-05:00 | fix examples
+71e2273 | author 2016-01-28T20:43:58-05:00 | commit 2016-01-28T20:43:58-05:00 | readme
+b8db89d | author 2016-01-28T20:40:36-05:00 | commit 2016-01-28T20:40:36-05:00 | Update README.md
+8cdb718 | author 2016-01-28T20:34:58-05:00 | commit 2016-01-28T20:34:58-05:00 | updated readme
+7613a69 | author 2016-01-28T17:13:35-05:00 | commit 2016-01-28T17:13:35-05:00 | readme
+d0f6464 | author 2016-01-28T16:41:12-05:00 | commit 2016-01-28T16:41:12-05:00 | bug fix
+a67340c | author 2016-01-28T16:36:56-05:00 | commit 2016-01-28T16:36:56-05:00 | update examples
+e19ad3c | author 2016-01-28T16:06:12-05:00 | commit 2016-01-28T16:06:12-05:00 | update examples
+468b7f1 | author 2016-01-28T16:06:01-05:00 | commit 2016-01-28T16:06:01-05:00 | Add Simplify step
+77fac10 | author 2016-01-28T16:05:33-05:00 | commit 2016-01-28T16:05:33-05:00 | Ignore .svg
+e2f191f | author 2016-01-28T14:54:23-05:00 | commit 2016-01-28T14:54:23-05:00 | WriteToSVG
+87b3e03 | author 2016-01-28T14:29:40-05:00 | commit 2016-01-28T14:29:40-05:00 | Update README.md
+336c298 | author 2016-01-28T14:24:37-05:00 | commit 2016-01-28T14:24:37-05:00 | add readme
+af6b70a | author 2016-01-28T14:23:54-05:00 | commit 2016-01-28T14:23:54-05:00 | updates
+4b06804 | author 2016-01-28T13:51:45-05:00 | commit 2016-01-28T13:51:45-05:00 | Refactored Render() API
+7d2fa20 | author 2016-01-22T16:07:23-05:00 | commit 2016-01-22T16:07:23-05:00 | function Direction
+c82c1a2 | author 2016-01-21T21:22:43-05:00 | commit 2016-01-21T21:22:43-05:00 | function paths
+308a3d3 | author 2016-01-21T21:22:31-05:00 | commit 2016-01-21T21:22:31-05:00 | bug fix
+bd65d64 | author 2016-01-21T13:32:05-05:00 | commit 2016-01-21T13:32:05-05:00 | function
+e3a0cf3 | author 2016-01-20T22:13:45-05:00 | commit 2016-01-20T22:13:45-05:00 | functions
+15789df | author 2016-01-20T21:27:44-05:00 | commit 2016-01-20T21:27:44-05:00 | cylinder
+ed53285 | author 2016-01-19T23:03:53-05:00 | commit 2016-01-19T23:03:53-05:00 | remove print
+66b2d97 | author 2016-01-19T17:56:11-05:00 | commit 2016-01-19T17:56:11-05:00 | skyscrapers
+8b08859 | author 2016-01-19T16:47:00-05:00 | commit 2016-01-19T16:47:00-05:00 | updates
+b17efd1 | author 2016-01-18T21:37:50-05:00 | commit 2016-01-18T21:37:50-05:00 | earth
+587bbc6 | author 2016-01-18T21:18:40-05:00 | commit 2016-01-18T21:18:40-05:00 | earth
+5856199 | author 2016-01-12T22:24:16-05:00 | commit 2016-01-12T22:24:16-05:00 | remove unused code
+6d13757 | author 2016-01-12T20:55:23-05:00 | commit 2016-01-12T20:55:23-05:00 | example
+13599e7 | author 2016-01-12T20:20:04-05:00 | commit 2016-01-12T20:20:04-05:00 | example
+4e83b27 | author 2016-01-12T19:37:12-05:00 | commit 2016-01-12T19:37:12-05:00 | Mesh.Contains
+f74d0c2 | author 2016-01-12T18:50:18-05:00 | commit 2016-01-12T18:50:18-05:00 | example
+91c3f44 | author 2016-01-12T18:49:45-05:00 | commit 2016-01-12T18:49:45-05:00 | updates
+a751cb4 | author 2016-01-12T14:46:52-05:00 | commit 2016-01-12T14:46:52-05:00 | updates
+9ef39f4 | author 2016-01-12T14:20:50-05:00 | commit 2016-01-12T14:20:50-05:00 | Contains takes a fudge factor
+0f733fe | author 2016-01-12T13:21:10-05:00 | commit 2016-01-12T13:21:10-05:00 | Difference
+21c1cf4 | author 2016-01-12T11:43:24-05:00 | commit 2016-01-12T11:43:24-05:00 | Path(s).Filter, EmptyShape, Intersection
+e6084cd | author 2016-01-11T22:51:55-05:00 | commit 2016-01-11T22:51:55-05:00 | path(s).Print(), remove unused code
+e4d048e | author 2016-01-11T21:25:33-05:00 | commit 2016-01-11T21:25:33-05:00 | sphere textures
+8723516 | author 2016-01-11T17:01:36-05:00 | commit 2016-01-11T17:01:36-05:00 | RandomUnitVector, more sphere patterns
+185efff | author 2016-01-10T22:23:04-05:00 | commit 2016-01-10T22:23:04-05:00 | clip off-screen points
+0bb7f06 | author 2016-01-10T21:42:32-05:00 | commit 2016-01-10T21:42:32-05:00 | fixes
+4db352a | author 2016-01-10T20:12:08-05:00 | commit 2016-01-10T20:12:08-05:00 | suzanne
+6517823 | author 2016-01-09T23:36:09-05:00 | commit 2016-01-09T23:36:09-05:00 | example
+4b0bee9 | author 2016-01-09T23:28:47-05:00 | commit 2016-01-09T23:28:47-05:00 | initial commit

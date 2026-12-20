@@ -1,0 +1,300 @@
+b934a4e2 | author 2026-12-16T09:00:00+00:00 | commit 2026-12-16T09:00:00+00:00 | 1.11.0-beta1
+31512ae1 | author 2026-12-15T21:54:49+00:00 | commit 2026-12-15T21:54:49+00:00 | Merge pull request #2085 from ConiKost/which
+884d669f | author 2026-12-13T20:48:26+01:00 | commit 2026-12-15T22:00:39+01:00 | znc-buildmod: use 'command -v' instead of witch'
+70d02b56 | author 2026-12-14T19:21:35+00:00 | commit 2026-12-14T19:21:35+00:00 | Merge pull request #2086 from kitkatt7/escape-trailing-backslash
+ec336581 | author 2026-12-14T21:18:43+05:30 | commit 2026-12-15T00:08:18+05:30 | Don't turn a trailing lone escape into a NUL in CString::Escape_n
+18f3f5df | author 2026-12-13T23:35:11+00:00 | commit 2026-12-14T08:45:39+00:00 | Switch server-dependent CAP callbacks to RAII too
+67801281 | author 2026-12-14T08:44:32+00:00 | commit 2026-12-14T08:44:32+00:00 | Merge pull request #2084 from kitkatt7/modules-unload-during-hook-dispatch
+c3ad196c | author 2026-12-14T14:04:22+05:30 | commit 2026-12-14T14:04:22+05:30 | modules: mark the hook dispatch test modules as global ones
+72935b2e | author 2026-12-13T23:03:12+00:00 | commit 2026-12-13T23:03:12+00:00 | Merge pull request #2080 from kitkatt7/socket-dns-error-removed-sock
+246b48a9 | author 2026-12-13T00:08:52+05:30 | commit 2026-12-13T23:21:06+05:30 | modules: don't skip hooks when a hook unloads its own module
+a0609681 | author 2026-12-12T13:14:20+05:30 | commit 2026-12-12T13:14:30+05:30 | socket: create a CZNC instance for the dns socket test
+2bd89785 | author 2026-12-11T18:54:03+00:00 | commit 2026-12-11T18:54:03+00:00 | Merge pull request #2081 from kitkatt7/fail2ban-explicit-ban
+ec5a5fd3 | author 2026-12-10T08:51:30+05:30 | commit 2026-12-11T15:18:36+05:30 | fail2ban: make an explicit Ban actually block the host
+b052f287 | author 2026-12-07T16:28:19+05:30 | commit 2026-12-09T12:53:21+05:30 | socket: don't touch a removed socket when its dns lookup fails
+e9dc87ed | author 2026-12-06T15:33:19+00:00 | commit 2026-12-06T15:33:19+00:00 | Merge pull request #2079 from kitkatt7/sasl-authzid-refusal-stops-login
+3066b51b | author 2026-12-06T20:28:36+05:30 | commit 2026-12-06T20:51:47+05:30 | return after RefuseSASLLogin and a rejected DCC path
+d17caa80 | author 2026-12-05T00:22:58+00:00 | commit 2026-12-05T00:22:58+00:00 | Merge pull request #2076 from kitkatt7/crypt-decrypted-crlf
+a41c3354 | author 2026-12-04T22:00:21+05:30 | commit 2026-12-04T22:00:21+05:30 | test: let crypt itself encrypt the CR/LF payload
+87b42c77 | author 2026-11-15T16:37:45+05:30 | commit 2026-12-02T13:31:43+05:30 | crypt: drop CR/LF from a decrypted message before forwarding it
+88258ac7 | author 2026-11-30T21:24:22+00:00 | commit 2026-11-30T21:24:22+00:00 | ZNC 1.11.0-alpha1
+188aaf2b | author 2026-11-28T00:22:55+00:00 | commit 2026-11-28T00:22:55+00:00 | Merge pull request #2074 from Goldloli/fix/modpython-capability-owner
+af85187f | author 2026-11-27T17:31:56+08:00 | commit 2026-11-27T17:31:56+08:00 | fix(modpython): reject capabilities registered on a foreign module
+51c9151e | author 2026-11-25T08:56:34+00:00 | commit 2026-11-25T08:56:34+00:00 | Merge pull request #2073 from kitkatt7/client-invalidate-pending-login
+d8e7d14a | author 2026-11-25T12:50:09+05:30 | commit 2026-11-25T12:50:09+05:30 | test: unregister the pending-login module from a destructor
+20bd61d6 | author 2026-11-24T11:16:28+05:30 | commit 2026-11-24T11:16:28+05:30 | test: explain why the pending-login module is safe to register
+5abeae48 | author 2026-11-21T23:56:42+05:30 | commit 2026-11-23T11:00:15+05:30 | client: invalidate a pending login attempt before starting another
+edeab9c1 | author 2026-11-21T13:26:38+00:00 | commit 2026-11-21T13:26:38+00:00 | Merge branch 'httphead'
+659dae47 | author 2026-11-21T13:24:45+00:00 | commit 2026-11-21T13:24:45+00:00 | Fixes for previous commit
+cbbdb8f6 | author 2026-11-21T13:10:01+00:00 | commit 2026-11-21T13:10:01+00:00 | Merge pull request #2071 from kitkatt7/route-replies-jumpnetwork
+31586e61 | author 2026-11-21T13:01:11+00:00 | commit 2026-11-21T13:01:11+00:00 | Merge pull request #2070 from kitkatt7/autoop-own-challenge
+ec8a2366 | author 2026-11-21T12:57:01+00:00 | commit 2026-11-21T12:57:01+00:00 | Merge pull request #2072 from kitkatt7/adminlog-escape-line-breaks
+3aa6024c | author 2026-11-21T12:54:19+00:00 | commit 2026-11-21T12:54:19+00:00 | Merge pull request #2069 from kitkatt7/savebuff-no-raw-lines
+a4c1a77b | author 2026-11-20T02:34:22+05:30 | commit 2026-11-20T11:19:25+05:30 | adminlog: escape line breaks before writing a log line
+b30d15a0 | author 2026-11-18T17:24:13+05:30 | commit 2026-11-18T17:26:46+05:30 | route_replies: forget a client when it jumps to another network
+040e3970 | author 2026-11-18T00:34:32+05:30 | commit 2026-11-18T11:00:38+05:30 | autoop: don't answer a challenge we sent out ourselves
+b4f44c93 | author 2026-11-15T17:01:00+05:30 | commit 2026-11-15T21:40:53+05:30 | savebuff: don't send saved message text to clients as raw IRC lines
+c7b7824c | author 2026-11-14T19:13:25+00:00 | commit 2026-11-14T19:13:25+00:00 | Merge pull request #2066 from Thanatos9404/web-csp-nonce
+a5719a47 | author 2026-11-09T18:01:37+00:00 | commit 2026-11-09T18:09:29+00:00 | web: send the Content-Security-Policy with every response
+90438521 | author 2026-11-08T15:28:37+00:00 | commit 2026-11-08T15:28:37+00:00 | Merge pull request #2068 from kitkatt7/certauth-shared-key-authzid
+00a646b6 | author 2026-11-06T18:13:21+05:30 | commit 2026-11-06T23:14:14+05:30 | certauth: don't guess the user for a key shared by several users
+eb6bbd65 | author 2026-11-02T01:40:42+05:30 | commit 2026-11-02T01:40:42+05:30 | web: send a nonce-based Content-Security-Policy for templated pages
+fa59fb84 | author 2026-11-01T18:03:23+00:00 | commit 2026-11-01T18:03:23+00:00 | Merge pull request #2065 from znc/dependabot/github_actions/github/codeql-action-4.39.1
+c0f91267 | author 2026-11-01T12:33:36+00:00 | commit 2026-11-01T12:33:36+00:00 | build(deps): bump github/codeql-action from 4.38.2 to 4.39.1
+ef0d1730 | author 2026-10-31T23:52:29+00:00 | commit 2026-11-01T09:53:44+10:00 | httpsock: handle HEAD requests in the web UI
+df54794d | author 2026-10-31T18:49:54+00:00 | commit 2026-10-31T18:49:54+00:00 | Merge branch 'sessionid'
+c1fbe2e3 | author 2026-10-31T18:49:11+00:00 | commit 2026-10-31T18:49:11+00:00 | fix build
+2df0cbd2 | author 2026-10-31T08:08:08+00:00 | commit 2026-10-31T08:08:08+00:00 | Merge pull request #2062 from kitkatt7/httpsock-xff-all-lines
+bb79a3d0 | author 2026-10-31T10:53:32+05:30 | commit 2026-10-31T10:53:32+05:30 | httpsock: move the X-Forwarded-For list instead of copying it
+6a43c5c5 | author 2026-10-30T10:16:14+05:30 | commit 2026-10-30T10:16:14+05:30 | httpsock: keep X-Forwarded-For entries in a vector and cap their count
+5723c2ba | author 2026-10-29T09:52:33+05:30 | commit 2026-10-29T09:52:33+05:30 | httpsock: cap the collected X-Forwarded-For list
+ab7db564 | author 2026-10-28T08:47:15+00:00 | commit 2026-10-28T08:47:15+00:00 | Merge pull request #2063 from kitkatt7/web-delete-needs-post
+288b21a1 | author 2026-10-27T12:23:21+05:30 | commit 2026-10-27T12:23:21+05:30 | cert: put the delete button inside its form
+8dc96ae0 | author 2026-10-26T13:24:00+05:30 | commit 2026-10-26T19:15:53+05:30 | web: only delete channels, notes, keys and certs on POST
+1adb0980 | author 2026-10-25T17:31:45+05:30 | commit 2026-10-25T22:43:05+05:30 | httpsock: read every X-Forwarded-For line before picking the client IP
+99622745 | author 2026-10-24T10:09:16+01:00 | commit 2026-10-24T10:09:16+01:00 | Merge pull request #2058 from kitkatt7/bouncedcc-refuse-loopback-peer
+7694e4a7 | author 2026-10-24T10:07:42+01:00 | commit 2026-10-24T10:07:42+01:00 | Merge pull request #2061 from kitkatt7/allowed-hosts-auth-modules
+a9ec2fb9 | author 2026-10-24T11:57:02+05:30 | commit 2026-10-24T11:57:02+05:30 | bouncedcc: connect to the bounce port via localhost in the test
+2045a50b | author 2026-10-24T11:37:07+05:30 | commit 2026-10-24T11:37:07+05:30 | test: make it clear the user's own password isn't used in ImapAuthAllowedHosts
+09b0c950 | author 2026-10-24T11:33:33+05:30 | commit 2026-10-24T11:33:33+05:30 | test: use Not(IsEmpty()) for the session id asserts
+064fa953 | author 2026-10-23T17:07:01+05:30 | commit 2026-10-23T20:48:13+05:30 | enforce allowed hosts when an auth module accepts the login
+9e59ccda | author 2026-10-23T01:12:41+05:30 | commit 2026-10-23T13:01:11+05:30 | webmodules: issue a fresh session id on login
+d5375e58 | author 2026-10-23T13:00:06+05:30 | commit 2026-10-23T13:00:06+05:30 | bouncedcc: only let the user's own clients connect to an IRC-originated bounce
+bfba882c | author 2026-10-21T00:41:05+01:00 | commit 2026-10-21T00:41:05+01:00 | Merge pull request #2057 from kitkatt7/imapauth-quote-login
+8aef9873 | author 2026-10-20T15:18:02+05:30 | commit 2026-10-20T17:36:19+05:30 | bouncedcc: refuse DCC requests from IRC aimed at loopback or link-local
+2b7e1b82 | author 2026-10-20T14:05:20+05:30 | commit 2026-10-20T14:18:47+05:30 | imapauth: quote LOGIN arguments and refuse passwords with line breaks
+3d96465f | author 2026-10-19T18:55:42+01:00 | commit 2026-10-19T18:55:42+01:00 | Merge pull request #2054 from kitkatt7/zncstring-randomstring-csprng
+71dd0e0f | author 2026-10-18T12:22:56+05:30 | commit 2026-10-18T12:22:56+05:30 | zncstring: use openssl RAND_bytes for RandomString when available
+881de2f4 | author 2026-10-18T00:53:43+01:00 | commit 2026-10-18T00:53:43+01:00 | Merge pull request #2053 from kitkatt7/formattime-usec-pad-underflow
+971506c1 | author 2026-10-18T00:49:33+01:00 | commit 2026-10-18T00:49:33+01:00 | Merge pull request #2052 from kitkatt7/unsigned-char-ctype
+1a648ec2 | author 2026-10-18T00:25:55+01:00 | commit 2026-10-18T00:25:55+01:00 | Merge pull request #2050 from RealKindOne/ice-theme
+9c0e8662 | author 2026-10-14T21:18:51-04:00 | commit 2026-10-14T21:18:51-04:00 | Use '3em' instead of '40px' for 'ice' theme
+5916955b | author 2026-10-14T14:44:31+05:30 | commit 2026-10-14T15:10:53+05:30 | zncstring: generate RandomString with a CSPRNG instead of rand()
+16908dc4 | author 2026-10-13T23:57:56+05:30 | commit 2026-10-14T11:32:00+05:30 | utils: fix size_t underflow in FormatTime %f padding
+942e458b | author 2026-10-11T23:54:28+05:30 | commit 2026-10-11T23:54:28+05:30 | cast to unsigned char for ctype calls on signed-char input
+255bccea | author 2026-10-05T01:09:21-04:00 | commit 2026-10-05T01:09:21-04:00 | Fix broken unix socket table in webadmin with 'ice' theme.
+f651a6f3 | author 2026-10-02T07:27:17+01:00 | commit 2026-10-02T07:27:17+01:00 | Merge pull request #2048 from RealKindOne/remove-PutAllUser
+fcc0ef8a | author 2026-10-02T01:27:44-04:00 | commit 2026-10-02T01:27:44-04:00 | Remove deprecated PutAllUser().
+3f67acfc | author 2026-10-02T01:43:31+01:00 | commit 2026-10-02T01:43:31+01:00 | Merge pull request #2047 from RealKindOne/fix-listsockets
+f5c86501 | author 2026-10-01T20:00:11-04:00 | commit 2026-10-01T20:00:11-04:00 | listsockets: Add TODO comment and update test.
+bc25a369 | author 2026-10-01T15:26:10-04:00 | commit 2026-10-01T15:26:10-04:00 | listsockets: Fix 1970s date bug.
+1158f3bf | author 2026-10-01T19:47:29+01:00 | commit 2026-10-01T19:47:29+01:00 | Merge pull request #2046 from znc/dependabot/github_actions/github/codeql-action-4.38.2
+10f78dc2 | author 2026-10-01T12:36:12+00:00 | commit 2026-10-01T12:36:12+00:00 | build(deps): bump github/codeql-action from 4.37.3 to 4.38.2
+4a19b6ff | author 2026-09-22T01:12:03+01:00 | commit 2026-09-22T01:12:03+01:00 | Merge pull request #2042 from RealKindOne/bugfixes
+d6c2c32d | author 2026-09-13T14:20:36-04:00 | commit 2026-09-13T14:20:36-04:00 | Stop ZNC from prepending '#' if missing in join command.
+18f304e6 | author 2026-09-13T14:19:50-04:00 | commit 2026-09-13T14:19:50-04:00 | corecaps: Add missing wiki info.
+9c9ad77a | author 2026-09-13T13:46:48+01:00 | commit 2026-09-13T13:46:48+01:00 | update freebsd readme badge url
+30d14d08 | author 2026-09-09T10:24:11-04:00 | commit 2026-09-13T11:27:54+01:00 | Improve test coverage for clearbufferonmsg, crypt, ctcpflood, and watch.
+cdf29c0d | author 2026-09-08T10:49:47-04:00 | commit 2026-09-13T11:27:31+01:00 | awaystore: Fix NoSSL and GCC ASin build
+ff65bc01 | author 2026-09-08T09:43:54-04:00 | commit 2026-09-13T11:27:31+01:00 | awaystore: Modernize and add test. Fixed various bugs.
+375e7442 | author 2026-08-27T03:30:34-04:00 | commit 2026-09-13T11:27:31+01:00 | autoattach: use const CString& in TryAttach and simplify On...Message events.
+0b860b23 | author 2026-08-24T23:54:50-04:00 | commit 2026-09-13T11:27:31+01:00 | Fix chansaver test.
+97e3932f | author 2026-08-24T00:15:06-04:00 | commit 2026-09-13T11:27:31+01:00 | Fix autoreply, chansaver, and stickychan test.
+e7d188c3 | author 2026-08-23T15:57:43-04:00 | commit 2026-09-13T11:27:31+01:00 | watch: Modernize and update test.
+bbfec24e | author 2026-08-23T15:33:22-04:00 | commit 2026-09-13T11:27:31+01:00 | stichychan: Modernize and add test.
+ecaf056d | author 2026-08-23T15:32:28-04:00 | commit 2026-09-13T11:27:31+01:00 | nickserv: Modernize and add test.
+9dbf062d | author 2026-08-23T15:31:52-04:00 | commit 2026-09-13T11:27:31+01:00 | kickrejoin: Modernize and add test.
+ec49f11b | author 2026-08-23T15:30:45-04:00 | commit 2026-09-13T11:27:31+01:00 | keepnick: Modernize and update test.
+cec97410 | author 2026-08-23T15:28:49-04:00 | commit 2026-09-13T11:27:31+01:00 | flooddetach: Modernize and add test.
+ca24ae72 | author 2026-08-23T15:27:41-04:00 | commit 2026-09-13T11:27:31+01:00 | ctcpflood: Modernize and add test.
+2a2b6068 | author 2026-08-23T15:22:51-04:00 | commit 2026-09-13T11:27:31+01:00 | clearbufferonmsg: Modernize and add test.
+28b9d8cb | author 2026-08-23T15:21:27-04:00 | commit 2026-09-13T11:27:31+01:00 | chansaver: Modernize and add test.
+97b1e8ab | author 2026-08-23T15:20:30-04:00 | commit 2026-09-13T11:27:31+01:00 | bouncedcc: Modernize and add test.
+08320949 | author 2026-08-23T15:18:13-04:00 | commit 2026-09-13T11:27:31+01:00 | autoreply: Modernize and add test.
+a75612dd | author 2026-08-23T15:09:01-04:00 | commit 2026-09-13T11:27:31+01:00 | autoattach: Modernize and update test.
+76cdad9e | author 2026-09-13T10:54:57+01:00 | commit 2026-09-13T10:54:57+01:00 | Merge branch '1.10.x'
+2fb97464 | author 2026-09-13T09:10:25+01:00 | commit 2026-09-13T09:10:25+01:00 | Return version number to 1.10.x
+6bd91573 | author 2026-09-13T09:05:34+01:00 | commit 2026-09-13T09:05:34+01:00 | Increase the version number to 1.10.3
+af5cdd01 | author 2026-08-23T15:26:03-04:00 | commit 2026-09-12T19:08:21+01:00 | crypt: Modernize and add test. Fix OnNumericMessage 332 issue.
+4b88c64c | author 2026-09-05T23:09:25+01:00 | commit 2026-09-12T19:08:21+01:00 | Fix crash while unloading modules
+b7cc2151 | author 2026-09-06T09:49:10+01:00 | commit 2026-09-06T09:49:10+01:00 | Merge branch '1.10.x'
+d9b392af | author 2026-09-06T01:08:06+01:00 | commit 2026-09-06T09:45:58+01:00 | Update jQuery to 3.5.1
+fe8d43f8 | author 2026-08-21T20:32:25+01:00 | commit 2026-08-21T20:32:25+01:00 | Merge pull request #2037 from RealKindOne/fixtest
+a2b0decb | author 2026-08-21T03:37:07-04:00 | commit 2026-08-21T03:37:07-04:00 | Fix MotdBufferDoesNotAccumulate376 test.
+163ce94f | author 2026-08-20T08:20:24+01:00 | commit 2026-08-20T08:20:24+01:00 | Merge pull request #2036 from RealKindOne/gitignore
+8982db7d | author 2026-08-19T21:52:17-04:00 | commit 2026-08-19T21:52:17-04:00 | gitignore: Add more files
+a63fe12c | author 2026-08-18T00:26:44+00:00 | commit 2026-08-18T00:26:44+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+836379a5 | author 2026-08-17T08:29:54+01:00 | commit 2026-08-17T08:29:54+01:00 | Merge pull request #2031 from RealKindOne/fix-motd-buffer
+9623585d | author 2026-08-08T00:26:34+00:00 | commit 2026-08-08T00:26:34+00:00 | Update translations from Crowdin for fr_FR
+a0778c29 | author 2026-08-08T00:26:33+00:00 | commit 2026-08-08T00:26:33+00:00 | Update translations from Crowdin for fr_FR
+06536531 | author 2026-08-01T14:00:54+01:00 | commit 2026-08-01T14:00:54+01:00 | Merge pull request #2033 from znc/dependabot/github_actions/github/codeql-action-4.37.3
+07ecd573 | author 2026-08-01T12:33:44+00:00 | commit 2026-08-01T12:33:44+00:00 | Bump github/codeql-action from 4 to 4.37.3
+038af89b | author 2026-07-23T02:39:56+01:00 | commit 2026-07-28T08:48:56+01:00 | CI: reenable asan, simplify config with anchors
+4fbccd0c | author 2026-07-23T04:38:56-04:00 | commit 2026-07-23T04:38:56-04:00 | Fix MOTD buffering to prevent duplicate 376 messages after rate limiting
+3e95cf44 | author 2026-07-23T02:35:29+01:00 | commit 2026-07-23T02:35:29+01:00 | Restore test
+133f0ad5 | author 2026-07-22T09:44:39+01:00 | commit 2026-07-23T02:10:28+01:00 | typo
+b98d7a93 | author 2026-07-23T00:27:10+00:00 | commit 2026-07-23T00:27:10+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+7d4879ab | author 2026-07-22T09:24:52+01:00 | commit 2026-07-22T09:24:52+01:00 | Cleanup previous PR, add integration test for multiple joins
+583c5286 | author 2026-07-22T08:47:46+01:00 | commit 2026-07-22T08:47:46+01:00 | Merge pull request #2030 from RealKindOne/fix-client-cycle
+d2fc5d55 | author 2026-07-22T01:58:01-04:00 | commit 2026-07-22T01:58:01-04:00 | Apply fixes for IsParting() pull request.
+a0d58c8f | author 2026-07-21T03:24:38-04:00 | commit 2026-07-21T03:24:38-04:00 | Add IsParting() flag to track PART commands waiting IRCd response.
+3ceae3ad | author 2026-07-20T04:33:04-04:00 | commit 2026-07-20T04:33:04-04:00 | Fix part/join not working when a client sends '/cycle' or '/hop' command.
+13268fee | author 2026-07-20T04:25:50-04:00 | commit 2026-07-20T04:25:50-04:00 | Revert "Revert "Fix JOIN command not joining detached channels on other clients.""
+05ca60e2 | author 2026-07-20T00:26:18+00:00 | commit 2026-07-20T00:26:18+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+fe0f9be7 | author 2026-07-19T20:37:53+01:00 | commit 2026-07-19T20:37:53+01:00 | Merge pull request #2028 from znc/dependabot/github_actions/actions/checkout-7
+31e47f11 | author 2026-07-19T20:37:35+01:00 | commit 2026-07-19T20:37:35+01:00 | Merge pull request #2027 from znc/dependabot/github_actions/codecov/codecov-action-7
+6d470db2 | author 2026-07-19T20:35:31+01:00 | commit 2026-07-19T20:35:31+01:00 | Revert "Fix JOIN command not joining detached channels on other clients."
+512d3523 | author 2026-07-03T00:26:28+00:00 | commit 2026-07-03T00:26:28+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+46cca361 | author 2026-07-02T19:39:05+01:00 | commit 2026-07-02T19:39:05+01:00 | Merge pull request #2029 from RealKindOne/attachbugfix
+ba32b092 | author 2026-07-01T03:12:40-04:00 | commit 2026-07-01T13:59:18-04:00 | Fix JOIN command not joining detached channels on other clients.
+09d86520 | author 2026-07-01T12:32:36+00:00 | commit 2026-07-01T12:32:36+00:00 | Bump actions/checkout from 6 to 7
+cd352826 | author 2026-07-01T12:32:33+00:00 | commit 2026-07-01T12:32:33+00:00 | Bump codecov/codecov-action from 6 to 7
+e8fd8ae1 | author 2026-07-01T00:26:19+00:00 | commit 2026-07-01T00:26:19+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+c5014a1d | author 2026-06-30T23:41:58+01:00 | commit 2026-06-30T23:41:58+01:00 | Merge pull request #2025 from DarthGandalf/ssl111
+5bd5ecc5 | author 2026-06-29T19:19:40+01:00 | commit 2026-06-29T19:19:40+01:00 | Remove old ssl compatibility code
+f416b5ba | author 2026-06-29T19:07:43+01:00 | commit 2026-06-29T19:07:43+01:00 | update required openssl version after #2024
+94bcf919 | author 2026-06-29T20:03:27+02:00 | commit 2026-06-29T19:03:27+01:00 | Fix build error with OpenSSL 4 (#2024)
+2cc7197c | author 2026-06-10T00:26:19+00:00 | commit 2026-06-10T00:26:19+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+e7919287 | author 2026-06-09T23:24:33+01:00 | commit 2026-06-09T23:24:33+01:00 | Merge pull request #2021 from dxbjavid/copy-preserve-mode
+16062c87 | author 2026-06-09T22:47:40+01:00 | commit 2026-06-09T22:47:40+01:00 | Merge pull request #2020 from rootvector2/identfile-bound-spoof-read
+02031f51 | author 2026-06-09T17:14:32+05:30 | commit 2026-06-09T17:14:32+05:30 | fileutils: mark CFile::Read as [[nodiscard]]
+28b9971e | author 2026-06-09T17:14:27+05:30 | commit 2026-06-09T17:14:27+05:30 | identfile: read original spoof with ReadFile
+d4f5d5f9 | author 2026-06-09T09:21:01+02:00 | commit 2026-06-09T08:21:01+01:00 | Enable SSL by default in znc --makeconf when connecting to servers (#2022)
+01678166 | author 2026-06-09T09:53:57+05:30 | commit 2026-06-09T09:53:57+05:30 | fileutils: force owner write while copying read-only sources
+042d827e | author 2026-06-08T23:03:02+01:00 | commit 2026-06-08T23:03:02+01:00 | Merge pull request #2023 from DarthGandalf/nossl
+53ffcc90 | author 2026-06-08T22:43:13+01:00 | commit 2026-06-08T22:43:13+01:00 | add include
+2a9359d1 | author 2026-06-08T22:07:34+01:00 | commit 2026-06-08T22:07:34+01:00 | Merge branch 'nossl' of github.com:DarthGandalf/znc into nossl
+ad12a601 | author 2026-06-08T22:07:11+01:00 | commit 2026-06-08T22:07:11+01:00 | Skip tests which require SSL
+14846166 | author 2026-06-08T22:00:37+01:00 | commit 2026-06-08T22:00:37+01:00 | Update test/integration/framework/znctest.cpp
+197a2357 | author 2026-06-08T21:54:17+01:00 | commit 2026-06-08T21:54:34+01:00 | test: Don't wait for SSL question if built without SSL
+15c94bef | author 2026-06-08T21:42:02+01:00 | commit 2026-06-08T21:42:02+01:00 | Add CI job for ZNC without SSL support
+1701edca | author 2026-05-25T13:08:43+05:30 | commit 2026-05-25T13:08:43+05:30 | fileutils: open Copy() destination at the source's mode
+56ed5c3f | author 2026-05-07T20:15:53+01:00 | commit 2026-05-07T20:15:53+01:00 | docker: update alpine
+f018a75c | author 2026-05-07T20:07:54+01:00 | commit 2026-05-07T20:07:54+01:00 | Merge branch '1.10.x'
+eba009c4 | author 2026-05-07T20:07:43+01:00 | commit 2026-05-07T20:07:43+01:00 | Return version number to 1.10.x
+59af2206 | author 2026-05-07T20:00:42+01:00 | commit 2026-05-07T20:00:42+01:00 | Increase the version number to 1.10.2
+a80cf49f | author 2026-05-05T00:26:58+01:00 | commit 2026-05-05T00:26:58+01:00 | Merge pull request #2018 from MarkLee131/fix/http-hardening-headers
+663699b6 | author 2026-05-04T22:05:49+01:00 | commit 2026-05-04T22:05:49+01:00 | Merge pull request #2015 from MarkLee131/fix/cstring-empty-input-guards
+80699c41 | author 2026-05-04T20:51:56+08:00 | commit 2026-05-04T20:51:56+08:00 | test: use EXPECT_THAT matchers for Split assertions
+83e7eefc | author 2026-05-04T20:35:23+08:00 | commit 2026-05-04T20:35:23+08:00 | HTTPSock: tighten hardening header defaults
+c3f1b0c0 | author 2026-05-04T19:31:29+08:00 | commit 2026-05-04T19:31:29+08:00 | test: replace gmock matchers in Split test with gtest equivalents
+35841621 | author 2026-05-02T00:29:31+01:00 | commit 2026-05-02T00:29:31+01:00 | CI: remove firefox
+f35e5656 | author 2026-05-01T22:23:24+01:00 | commit 2026-05-01T22:23:24+01:00 | Merge pull request #2013 from MarkLee131/fix/base64-decode-ub
+e0c573c0 | author 2026-05-01T00:28:00+00:00 | commit 2026-05-01T00:28:00+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+6186f611 | author 2026-04-30T08:23:07+01:00 | commit 2026-04-30T08:23:07+01:00 | Merge pull request #2017 from MarkLee131/fix/checkpass-constant-time
+f71e021e | author 2026-04-29T20:29:47+08:00 | commit 2026-04-29T20:29:47+08:00 | HTTPSock: emit standard hardening response headers
+099895b1 | author 2026-04-29T19:33:30+08:00 | commit 2026-04-29T19:33:30+08:00 | test: fix \xff hex escape parsing in Base64 test for stricter compilers
+c9d0677e | author 2026-04-29T17:06:49+08:00 | commit 2026-04-29T17:06:49+08:00 | Utils: prefer CRYPTO_memcmp in ConstantTimeEquals when OpenSSL is available
+8d92fe79 | author 2026-04-28T22:11:13+08:00 | commit 2026-04-28T22:11:13+08:00 | Update test/StringTest.cpp
+bee6d944 | author 2026-04-28T22:11:02+08:00 | commit 2026-04-28T22:11:02+08:00 | Update test/StringTest.cpp
+866303ee | author 2026-04-27T01:43:24+01:00 | commit 2026-04-27T01:43:24+01:00 | Merge pull request #2014 from MarkLee131/fix/parseservertime-clamp-range
+7456cbaf | author 2026-04-27T01:38:00+01:00 | commit 2026-04-27T01:38:00+01:00 | Merge pull request #2016 from MarkLee131/fix/addheader-crlf-guard
+8f5425f9 | author 2026-04-25T11:46:08+01:00 | commit 2026-04-25T11:46:08+01:00 | Merge pull request #1999 from znc/dependabot/github_actions/codecov/codecov-action-6
+2a1844ee | author 2026-04-25T11:45:34+01:00 | commit 2026-04-25T11:45:34+01:00 | Merge pull request #2000 from znc/dependabot/github_actions/docker/login-action-4
+939d2b6c | author 2026-04-25T11:45:05+01:00 | commit 2026-04-25T11:45:05+01:00 | Merge pull request #1998 from znc/dependabot/github_actions/docker/metadata-action-6
+75409797 | author 2026-04-25T11:44:40+01:00 | commit 2026-04-25T11:44:40+01:00 | Merge pull request #1997 from znc/dependabot/github_actions/docker/build-push-action-7
+0f1c646e | author 2026-04-25T11:44:23+01:00 | commit 2026-04-25T11:44:23+01:00 | Merge pull request #1991 from znc/dependabot/github_actions/actions/upload-artifact-7
+20e8f73b | author 2026-04-25T17:38:31+08:00 | commit 2026-04-25T17:38:31+08:00 | HTTPSock: extract IsValidHeaderField helper and add tests (#2010)
+f0c3341e | author 2026-04-25T17:37:33+08:00 | commit 2026-04-25T17:37:33+08:00 | User,Utils: move ConstantTimeEquals to CUtils and add tests (#2011)
+7c47afa8 | author 2026-04-25T17:34:58+08:00 | commit 2026-04-25T17:34:58+08:00 | test: cover ParseServerTime out-of-range year rejection (#2008)
+d60f489c | author 2026-04-25T17:34:11+08:00 | commit 2026-04-25T17:34:11+08:00 | test: cover Base64Decode round-trip and out-of-alphabet bytes (#2013)
+c94df211 | author 2026-04-25T17:26:04+08:00 | commit 2026-04-25T17:26:04+08:00 | test: cover empty-needle Replace and empty-delim Split (#2009)
+794ae6cd | author 2026-04-25T10:39:13+08:00 | commit 2026-04-25T10:39:13+08:00 | User: use constant-time compare for MD5/SHA256/plain password paths
+04cf89be | author 2026-04-25T10:38:31+08:00 | commit 2026-04-25T10:38:31+08:00 | HTTPSock: reject CR/LF in AddHeader name/value
+514b47ca | author 2026-04-25T10:38:02+08:00 | commit 2026-04-25T10:38:02+08:00 | ZNCString: guard Replace/Split against empty-width arguments
+b9442991 | author 2026-04-25T10:36:53+08:00 | commit 2026-04-25T10:36:53+08:00 | Utils: reject out-of-range years in ParseServerTime
+026b88e2 | author 2026-04-25T10:34:06+08:00 | commit 2026-04-25T10:34:06+08:00 | ZNCString: avoid left shift of negative value in Base64Decode
+94aa5417 | author 2026-04-23T21:19:26+01:00 | commit 2026-04-23T21:19:26+01:00 | ZNC 1.10.2-rc1
+9ff31be4 | author 2026-04-01T15:21:14+00:00 | commit 2026-04-01T15:21:14+00:00 | Bump docker/login-action from 3 to 4
+0fe69f31 | author 2026-04-01T15:21:09+00:00 | commit 2026-04-01T15:21:09+00:00 | Bump codecov/codecov-action from 5 to 6
+48252895 | author 2026-04-01T15:21:05+00:00 | commit 2026-04-01T15:21:05+00:00 | Bump docker/metadata-action from 5 to 6
+05aa47bd | author 2026-04-01T15:20:59+00:00 | commit 2026-04-01T15:20:59+00:00 | Bump docker/build-push-action from 6 to 7
+8566db72 | author 2026-03-17T18:05:39+00:00 | commit 2026-03-17T18:05:39+00:00 | Merge pull request #1995 from jabberwock/fix/getparamscolon-bounds-check
+20908fc2 | author 2026-03-17T09:37:02-07:00 | commit 2026-03-17T09:39:50-07:00 | test: add GetParamsColon unit tests including out-of-bounds uIdx cases
+94aeaa02 | author 2026-03-17T08:52:33-07:00 | commit 2026-03-17T09:39:50-07:00 | Message: add bounds check in GetParamsColon when uIdx >= params.size()
+55d34645 | author 2026-03-10T18:45:27+00:00 | commit 2026-03-10T18:45:27+00:00 | Merge pull request #1992 from TehPeGaSuS/patch-2
+4c0483ad | author 2026-03-10T10:26:35+01:00 | commit 2026-03-10T10:26:35+01:00 | Use user configured network
+9cb82dad | author 2026-03-10T10:02:55+01:00 | commit 2026-03-10T10:02:55+01:00 | Fix formatting in ZNC connection message
+e76c4df3 | author 2026-03-01T12:32:22+00:00 | commit 2026-03-01T12:32:22+00:00 | Bump actions/upload-artifact from 6 to 7
+84be3d0f | author 2026-02-27T00:00:45+00:00 | commit 2026-02-27T00:00:45+00:00 | Merge pull request #1990 from danny8376/webadmin-pass-w-space
+c2a76070 | author 2026-02-26T21:57:50+08:00 | commit 2026-02-26T21:57:50+08:00 | Fix webadmin serverlist parsing for password containing space
+ad7bd6d7 | author 2026-01-26T22:07:59+00:00 | commit 2026-01-26T22:15:23+00:00 | Don't try to join channel which ZNC is already on.
+a187ae18 | author 2026-01-01T17:01:41+00:00 | commit 2026-01-01T17:01:41+00:00 | Merge pull request #1987 from znc/dependabot/github_actions/actions/upload-artifact-6
+e9a1f0d9 | author 2026-01-01T14:55:26+00:00 | commit 2026-01-01T14:55:26+00:00 | Merge pull request #1989 from Un1matr1x/issues/1988
+ad6a397c | author 2026-01-01T13:44:32+01:00 | commit 2026-01-01T13:44:32+01:00 | Welcome to 2026 [skip ci]
+bd99d511 | author 2026-01-01T12:01:34+00:00 | commit 2026-01-01T12:01:34+00:00 | Bump actions/upload-artifact from 5 to 6
+418628a0 | author 2025-12-12T01:09:26+00:00 | commit 2025-12-12T01:09:26+00:00 | Merge pull request #1985 from znc/dependabot/github_actions/actions/checkout-6
+fbfd391e | author 2025-12-11T00:27:03+00:00 | commit 2025-12-11T00:27:03+00:00 | Update translations from Crowdin for bg_BG
+1ae1b0a5 | author 2025-12-10T00:59:37+00:00 | commit 2025-12-10T00:59:37+00:00 | Bump actions/checkout from 5 to 6
+d8b8c167 | author 2025-12-10T00:55:07+00:00 | commit 2025-12-10T00:55:07+00:00 | Merge branch '1.10.x'
+49af1c8d | author 2025-12-02T11:10:27+01:00 | commit 2025-12-10T00:34:39+00:00 | Fix build with SWIG 4.4
+18416d7d | author 2025-12-06T00:26:11+00:00 | commit 2025-12-06T00:26:11+00:00 | Update translations from Crowdin for
+7c2571ff | author 2025-12-06T00:26:10+00:00 | commit 2025-12-06T00:26:10+00:00 | Update translations from Crowdin for
+0d651d6f | author 2025-11-20T00:26:22+00:00 | commit 2025-11-20T00:26:22+00:00 | Update translations from Crowdin for de_DE
+bfa58f68 | author 2025-11-20T00:26:21+00:00 | commit 2025-11-20T00:26:21+00:00 | Update translations from Crowdin for de_DE
+4aa81e07 | author 2025-11-15T00:29:28+00:00 | commit 2025-11-15T00:29:28+00:00 | Update translations from Crowdin for
+7747f9bb | author 2025-11-15T00:29:23+00:00 | commit 2025-11-15T00:29:23+00:00 | Update translations from Crowdin for
+ea22b297 | author 2025-11-10T00:26:12+00:00 | commit 2025-11-10T00:26:12+00:00 | Update translations from Crowdin for de_DE nl_NL
+4115baa9 | author 2025-11-10T00:26:11+00:00 | commit 2025-11-10T00:26:11+00:00 | Update translations from Crowdin for de_DE nl_NL
+74a5da18 | author 2025-11-09T00:26:22+00:00 | commit 2025-11-09T00:26:22+00:00 | Update translations from Crowdin for de_DE
+3427c582 | author 2025-11-09T00:26:17+00:00 | commit 2025-11-09T00:26:17+00:00 | Update translations from Crowdin for de_DE
+7847b4c0 | author 2025-11-08T00:26:26+00:00 | commit 2025-11-08T00:26:26+00:00 | Update translations from Crowdin for
+530b2ac7 | author 2025-11-08T00:26:25+00:00 | commit 2025-11-08T00:26:25+00:00 | Update translations from Crowdin for
+cb1d4aae | author 2025-11-07T00:26:39+00:00 | commit 2025-11-07T00:26:39+00:00 | Update translations from Crowdin for de_DE
+81a76a05 | author 2025-11-06T00:57:00+00:00 | commit 2025-11-06T00:57:00+00:00 | Merge pull request #1982 from bastelratte/syntax_de
+97fc8be3 | author 2025-11-05T21:14:08+01:00 | commit 2025-11-05T21:14:08+01:00 | Update autoreply.de_DE.po
+2df0206d | author 2025-11-01T12:38:56+00:00 | commit 2025-11-01T12:38:56+00:00 | Merge pull request #1980 from znc/dependabot/github_actions/actions/upload-artifact-5
+cf889c17 | author 2025-11-01T12:38:19+00:00 | commit 2025-11-01T12:38:19+00:00 | Merge pull request #1981 from znc/dependabot/github_actions/github/codeql-action-4
+15866882 | author 2025-11-01T12:01:28+00:00 | commit 2025-11-01T12:01:28+00:00 | Bump github/codeql-action from 3 to 4
+19b3cc0e | author 2025-11-01T12:01:23+00:00 | commit 2025-11-01T12:01:23+00:00 | Bump actions/upload-artifact from 4 to 5
+447f503f | author 2025-10-26T00:26:21+00:00 | commit 2025-10-26T00:26:21+00:00 | Update translations from Crowdin for pl_PL
+6b9aaf67 | author 2025-10-26T00:26:19+00:00 | commit 2025-10-26T00:26:19+00:00 | Update translations from Crowdin for pl_PL
+6158a2b6 | author 2025-10-08T00:26:41+00:00 | commit 2025-10-08T00:26:41+00:00 | Update translations from Crowdin for bg_BG
+f783c48c | author 2025-10-08T00:26:36+00:00 | commit 2025-10-08T00:26:36+00:00 | Update translations from Crowdin for bg_BG
+88bb3c4f | author 2025-10-06T21:06:59+01:00 | commit 2025-10-06T21:06:59+01:00 | Merge pull request #1976 from dannycolin/default-theme-dark-mode
+e071c8fb | author 2025-10-05T23:18:27-04:00 | commit 2025-10-05T23:18:27-04:00 | Add dark mode for selectize
+51ba58bd | author 2025-10-05T23:13:42-04:00 | commit 2025-10-05T23:13:42-04:00 | Clarify selectize-znc-dark.css belongs to ZNC not Selectize's upstream
+6ce9543e | author 2025-10-04T23:35:57-04:00 | commit 2025-10-04T23:35:57-04:00 | Add missing CSS rule for input submit buttons in a .sectionbody
+86959194 | author 2025-10-04T23:35:22-04:00 | commit 2025-10-04T23:35:22-04:00 | Add dark mode support for jQuery UI components
+a6d94db8 | author 2025-10-04T23:16:52-04:00 | commit 2025-10-04T23:16:52-04:00 | Add missing button styling for both light and dark theme
+5671519f | author 2025-10-04T22:52:23-04:00 | commit 2025-10-04T22:53:36-04:00 | use a media query instead of light-dark function
+d1b1c540 | author 2025-10-02T17:34:50-04:00 | commit 2025-10-02T17:34:50-04:00 | Add a dark mode to the default webskin
+e0e88140 | author 2025-09-01T21:47:38+01:00 | commit 2025-09-01T21:47:38+01:00 | Merge pull request #1974 from znc/dependabot/github_actions/actions/checkout-5
+1ef241d8 | author 2025-09-01T20:36:27+00:00 | commit 2025-09-01T20:36:27+00:00 | Bump actions/checkout from 4 to 5
+1c417fda | author 2025-08-01T08:14:57+01:00 | commit 2025-08-01T08:14:57+01:00 | Merge pull request #1970 from tmzullinger/1.10.x
+f28f8972 | author 2025-07-28T22:04:29-04:00 | commit 2025-07-31T20:54:20-04:00 | modperl: avoid newAV_alloc_x which requires perl >= 5.35.1
+69c3471a | author 2025-08-01T00:26:05+00:00 | commit 2025-08-01T00:26:05+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+8c983564 | author 2025-07-31T23:47:26+01:00 | commit 2025-07-31T23:47:26+01:00 | Add test for modperl SCString functions.
+8890a7bb | author 2025-07-24T22:16:59+01:00 | commit 2025-07-24T22:16:59+01:00 | Merge branch '1.10.x'
+2daae435 | author 2025-07-24T22:15:16+01:00 | commit 2025-07-24T22:15:16+01:00 | Fix build when part of Boost was found
+bc75563d | author 2025-07-01T22:19:18+01:00 | commit 2025-07-24T22:14:09+01:00 | Switch version back to git 1.10.x
+f8913825 | author 2025-07-01T22:13:30+01:00 | commit 2025-07-24T22:14:09+01:00 | ZNC 1.10.1
+ac86a07e | author 2025-07-16T00:26:25+00:00 | commit 2025-07-16T00:26:25+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+d9d42775 | author 2025-07-15T08:02:30+01:00 | commit 2025-07-15T08:02:30+01:00 | Merge pull request #1965 from RealKindOne/stripcontrols
+d9ee1da8 | author 2025-07-15T00:01:31-04:00 | commit 2025-07-15T00:01:31-04:00 | Fix spacing in StripControls test.
+f89ae9d1 | author 2025-07-08T01:35:52-04:00 | commit 2025-07-08T01:35:52-04:00 | stripcontrols: Use new On...Message events.
+80e1bf55 | author 2025-07-08T00:26:12+00:00 | commit 2025-07-08T00:26:12+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+e3d5c6c8 | author 2025-07-08T00:26:11+00:00 | commit 2025-07-08T00:26:11+00:00 | Update translations from Crowdin for tr_TR
+89781fc0 | author 2025-07-07T22:02:13+01:00 | commit 2025-07-07T22:02:13+01:00 | Merge pull request #1963 from RealKindOne/samplemodule
+c467da7d | author 2025-07-07T15:38:28-04:00 | commit 2025-07-07T15:38:28-04:00 | sample: Use newer On...Message events.
+9597bee9 | author 2025-07-07T08:33:31+01:00 | commit 2025-07-07T08:33:31+01:00 | Merge pull request #1961 from RealKindOne/fix-chghost/away-notify
+b61e21e0 | author 2025-07-06T23:02:10-04:00 | commit 2025-07-06T23:02:10-04:00 | Fix AwayNotify test.
+0cbd9e54 | author 2025-07-01T22:25:08+01:00 | commit 2025-07-01T22:25:08+01:00 | Merge branch '1.10.x'
+eff4196c | author 2025-07-01T22:19:18+01:00 | commit 2025-07-01T22:19:18+01:00 | Switch version back to git 1.10.x
+29694fd2 | author 2025-07-01T22:13:30+01:00 | commit 2025-07-01T22:16:21+01:00 | ZNC 1.10.1
+106a9fcb | author 2025-06-26T10:15:13-04:00 | commit 2025-06-26T10:15:13-04:00 | Make account, away-notify, and chghost only send to client if attached into a channel.
+ee54fb12 | author 2025-06-25T00:26:40+00:00 | commit 2025-06-25T00:26:40+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+641958d8 | author 2025-06-25T00:26:39+00:00 | commit 2025-06-25T00:26:39+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+7b3e9c65 | author 2025-06-24T19:22:01+01:00 | commit 2025-06-24T19:22:01+01:00 | ZNC 1.10.1-rc1
+d48e2157 | author 2025-06-24T18:16:41+01:00 | commit 2025-06-24T18:16:41+01:00 | Merge branch '1.10.x'
+af975b20 | author 2025-06-24T18:11:24+01:00 | commit 2025-06-24T18:11:24+01:00 | Merge pull request #1962 from DarthGandalf/bugs110
+c46bd410 | author 2025-06-24T09:04:29+01:00 | commit 2025-06-24T09:04:29+01:00 | Unix listener: chmod and change group
+6a2c1585 | author 2025-06-24T00:25:37+00:00 | commit 2025-06-24T00:25:37+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+3b4e5d69 | author 2025-06-24T00:26:47+01:00 | commit 2025-06-24T00:26:47+01:00 | Merge pull request #1959 from RealKindOne/patch-1
+4b12c0dc | author 2025-06-23T22:52:34+01:00 | commit 2025-06-23T22:52:34+01:00 | Fix nullptr dereference
+7b7f6912 | author 2025-06-23T22:41:08+01:00 | commit 2025-06-23T22:41:08+01:00 | Don't store "this" in static variable
+a25641f0 | author 2025-06-19T20:41:51-04:00 | commit 2025-06-19T20:41:51-04:00 | raw: show ZNC->IRC traffic
+296b9ecd | author 2025-06-20T00:31:30+00:00 | commit 2025-06-20T00:31:30+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+795d843e | author 2025-06-19T22:45:58+01:00 | commit 2025-06-19T22:45:58+01:00 | Merge pull request #1957 from RealKindOne/logmodule
+cd8587dd | author 2025-06-19T17:30:58-04:00 | commit 2025-06-19T17:30:58-04:00 | log: Use suggested changes.
+79491ad2 | author 2025-06-19T04:33:17-04:00 | commit 2025-06-19T04:33:17-04:00 | log: Create helper.
+5ac26bb0 | author 2025-06-17T00:26:08+00:00 | commit 2025-06-17T00:26:08+00:00 | Update translations from Crowdin for tr_TR
+7eaa3048 | author 2025-06-17T00:26:07+00:00 | commit 2025-06-17T00:26:07+00:00 | Update translations from Crowdin for tr_TR
+754ebdf8 | author 2025-06-16T03:31:45-04:00 | commit 2025-06-16T03:31:45-04:00 | log: Fix OnQuitMessage.
+154208d9 | author 2025-06-16T00:26:11+00:00 | commit 2025-06-16T00:26:11+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+d575543f | author 2025-06-16T00:26:10+00:00 | commit 2025-06-16T00:26:10+00:00 | Update translations from Crowdin for bg_BG da_DK de_DE el_GR es_ES fr_FR id_ID it_IT nl_NL pl_PL pt_BR pt_PT ro_RO ru_RU tr_TR
+6903c458 | author 2025-06-15T03:22:27-04:00 | commit 2025-06-15T03:22:27-04:00 | log: Use new On...Message for events.
+eff347ff | author 2025-06-15T08:08:44+01:00 | commit 2025-06-15T08:08:44+01:00 | Merge branch '1.10.x'
+a7bfc737 | author 2025-06-14T23:07:03-04:00 | commit 2025-06-15T08:08:23+01:00 | Save DisableClientCap/DisableServerCap settings.
+954070ba | author 2025-06-15T08:06:01+01:00 | commit 2025-06-15T08:06:01+01:00 | Merge pull request #1956 from RealKindOne/disablecapfix
+0c13b239 | author 2025-06-14T23:07:03-04:00 | commit 2025-06-14T23:07:03-04:00 | Save DisableClientCap/DisableServerCap settings.

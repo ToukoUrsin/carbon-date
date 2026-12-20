@@ -1,0 +1,300 @@
+d7ce682 | author 2025-08-30T22:45:19+03:00 | commit 2025-08-30T22:45:19+03:00 | Upd config
+d5b4c01 | author 2025-08-30T22:02:13+03:00 | commit 2025-08-30T22:02:13+03:00 | Merge branch 'main' of https://github.com/bandirom/django-template
+d15d74c | author 2025-08-30T10:14:14+03:00 | commit 2025-08-30T10:14:14+03:00 | Fix release action (#45)
+8f19c7a | author 2025-08-24T23:58:51+03:00 | commit 2025-08-24T23:58:51+03:00 | Fix release GitHub Action (#44)
+142ac1c | author 2025-08-24T22:02:13+03:00 | commit 2025-08-24T22:02:13+03:00 | Release v2.0 (#43)
+0dbbf01 | author 2025-01-02T00:09:13+02:00 | commit 2025-01-02T00:09:13+02:00 | Update Docker and libs
+f940832 | author 2025-01-01T22:18:44+02:00 | commit 2025-01-01T22:18:44+02:00 | Fix docker image
+fa36ea9 | author 2024-11-19T18:38:18+02:00 | commit 2024-11-19T18:38:18+02:00 | Fix missed setuptools in prod dockerfile (#42)
+7b876e5 | author 2024-09-07T23:15:31+03:00 | commit 2024-09-07T23:15:31+03:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+3372d37 | author 2024-09-04T00:27:34+03:00 | commit 2024-09-04T00:27:34+03:00 | GitHub actions optimization (#41)
+153aab1 | author 2024-08-30T22:23:07+03:00 | commit 2024-08-30T22:23:07+03:00 | update readme
+02c4dcc | author 2024-08-30T22:20:31+03:00 | commit 2024-08-30T22:20:31+03:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+53363bd | author 2024-06-16T17:29:28+03:00 | commit 2024-06-16T17:29:28+03:00 | Fix Mailplit doc
+7d33bb3 | author 2024-03-31T20:12:55+03:00 | commit 2024-03-31T20:12:55+03:00 | Merge from template
+ffab912 | author 2024-03-31T19:48:57+03:00 | commit 2024-03-31T19:48:57+03:00 | Test SMTP module refactoring. Replaced Mailhog with Mailpit
+007f1cc | author 2024-03-28T22:33:15+02:00 | commit 2024-03-28T22:33:15+02:00 | Add comment css
+c1aae6a | author 2024-03-21T22:11:41+02:00 | commit 2024-03-21T22:11:41+02:00 | merge from template
+51a6a1b | author 2024-03-21T21:16:52+02:00 | commit 2024-03-21T21:16:52+02:00 | Fix tests and linters
+87f7ac0 | author 2024-03-21T18:51:34+02:00 | commit 2024-03-21T18:51:34+02:00 | merge from template
+a7ba671 | author 2024-03-21T18:47:04+02:00 | commit 2024-03-21T18:47:04+02:00 | Remove pytz dependency
+a0c1e76 | author 2024-03-19T08:44:30+02:00 | commit 2024-03-19T08:44:30+02:00 | fix settings
+544cd3a | author 2024-03-17T14:44:42+02:00 | commit 2024-03-17T14:44:42+02:00 | merge from template
+f7e4dc2 | author 2024-03-17T14:42:03+02:00 | commit 2024-03-17T14:42:03+02:00 | Api integration structure. Remove leftovers
+8060b6e | author 2024-03-17T14:25:06+02:00 | commit 2024-03-17T14:25:06+02:00 | merge from template
+67e461d | author 2024-03-03T16:32:14+02:00 | commit 2024-03-03T16:32:14+02:00 | Remove unuseful timezone integration
+3ff07c1 | author 2024-03-03T15:50:14+02:00 | commit 2024-03-03T16:21:08+02:00 | updates
+b3ec161 | author 2024-01-04T19:02:21+02:00 | commit 2024-01-04T19:02:21+02:00 | bugfix docker
+b59283c | author 2023-11-20T23:10:31+02:00 | commit 2023-11-20T23:10:31+02:00 | cleaning
+5a0feda | author 2023-11-06T12:38:52+02:00 | commit 2023-11-06T12:38:52+02:00 | merge from master
+7808907 | author 2023-11-06T11:58:58+02:00 | commit 2023-11-06T11:58:58+02:00 | github release action. Modify tests (#27)
+2c35064 | author 2023-11-01T14:29:14+02:00 | commit 2023-11-01T14:29:14+02:00 | cleaning
+7432a78 | author 2023-10-18T15:59:27+03:00 | commit 2023-10-18T15:59:27+03:00 | merge from template
+8225520 | author 2023-10-18T15:50:45+03:00 | commit 2023-10-18T15:50:45+03:00 | Updates/python (#40)
+0297b0b | author 2023-07-02T17:18:54+03:00 | commit 2023-07-02T17:18:54+03:00 | libs update
+0b2e3e8 | author 2023-06-28T17:02:21+03:00 | commit 2023-06-28T17:02:21+03:00 | articles row as include
+9cc5688 | author 2023-06-28T16:47:07+03:00 | commit 2023-06-28T16:47:07+03:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+8786831 | author 2023-06-25T12:53:53+03:00 | commit 2023-06-25T12:53:53+03:00 | fix: correct volumes and env_file path in pg_backup.yml (#39)
+c0dcb87 | author 2023-06-03T22:04:01+03:00 | commit 2023-06-03T22:04:01+03:00 | fix tests
+5130bef | author 2023-05-22T19:45:01+03:00 | commit 2023-05-22T19:59:12+03:00 | lib update
+1ec102e | author 2023-05-22T19:43:15+03:00 | commit 2023-05-22T19:43:15+03:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+533896a | author 2023-05-22T19:43:09+03:00 | commit 2023-05-22T19:43:09+03:00 | update
+7871c32 | author 2023-04-09T20:37:07+03:00 | commit 2023-04-09T20:37:07+03:00 | Django 42 update (#38)
+96e08df | author 2023-02-13T11:54:53+02:00 | commit 2023-02-13T11:54:53+02:00 | merge from template
+186d625 | author 2023-02-13T11:34:30+02:00 | commit 2023-02-13T11:34:30+02:00 | merge from template
+04856a2 | author 2023-02-12T11:54:45+02:00 | commit 2023-02-12T11:54:45+02:00 | Merge pull request #37 from bandirom/updates
+41d7bba | author 2023-01-29T17:43:56+02:00 | commit 2023-02-12T10:09:53+02:00 | release 1.5. Some incompatible stuffs
+7f2fc37 | author 2023-01-21T11:33:43+02:00 | commit 2023-01-21T11:33:43+02:00 | add pytest
+ffebc2b | author 2023-01-21T11:16:39+02:00 | commit 2023-01-21T11:16:39+02:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+f2d8fee | author 2022-12-31T17:31:03+02:00 | commit 2022-12-31T17:31:03+02:00 | remove logging none from redis service
+b42c930 | author 2022-12-26T15:17:06+02:00 | commit 2022-12-26T15:17:06+02:00 | merge from template
+2cff8d3 | author 2022-12-25T12:24:12+02:00 | commit 2022-12-25T12:24:12+02:00 | Merge pull request #36 from bandirom/small_updates
+85b6e94 | author 2022-12-24T23:03:13+02:00 | commit 2022-12-24T23:03:13+02:00 | secret key
+1840f78 | author 2022-12-24T13:18:12+02:00 | commit 2022-12-24T13:18:12+02:00 | project title
+9216cb4 | author 2022-12-24T10:35:08+02:00 | commit 2022-12-24T10:35:08+02:00 | small changes
+80efdbb | author 2022-12-21T17:51:34+02:00 | commit 2022-12-21T17:51:34+02:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+b197066 | author 2022-12-08T12:45:33+02:00 | commit 2022-12-08T12:45:33+02:00 | Project structure upgrades, fixed image build for prod (#34)
+fe19baf | author 2022-11-27T22:44:11+02:00 | commit 2022-11-27T22:44:11+02:00 | Removed deprecated attribute from docker-compose files (#32)
+a07045b | author 2022-11-22T17:22:21+02:00 | commit 2022-11-22T17:22:21+02:00 | update
+4e6fd9a | author 2022-11-20T19:37:19+02:00 | commit 2022-11-20T19:37:19+02:00 | update python & django settings (#31)
+b560840 | author 2022-10-30T10:37:16+02:00 | commit 2022-10-30T10:37:16+02:00 | fixing jwt settings
+5d57364 | author 2022-10-30T10:25:57+02:00 | commit 2022-10-30T10:25:57+02:00 | fixing jwt settings
+22ab715 | author 2022-10-23T12:49:14+03:00 | commit 2022-10-26T20:41:56+03:00 | small refactoring
+6b07a6d | author 2022-10-18T14:12:43+03:00 | commit 2022-10-18T14:12:43+03:00 | merge from template
+e700cc2 | author 2022-10-18T14:11:49+03:00 | commit 2022-10-18T14:11:49+03:00 | merge from template
+dbeee64 | author 2022-10-15T22:48:35+03:00 | commit 2022-10-15T22:48:35+03:00 | Prod settings (#30)
+94aecf2 | author 2022-09-30T12:04:05+03:00 | commit 2022-09-30T12:04:05+03:00 | small fixes (#29)
+3ada34c | author 2022-09-02T18:28:10+03:00 | commit 2022-09-03T19:43:34+03:00 | update
+c1ce355 | author 2022-08-23T10:05:57+03:00 | commit 2022-08-23T10:05:57+03:00 | fix confirmation key. Formatting
+85e9651 | author 2022-08-23T09:39:20+03:00 | commit 2022-08-23T09:39:20+03:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+4a6c442 | author 2022-08-07T19:13:32+03:00 | commit 2022-08-07T19:13:32+03:00 | update startapp template command
+c052524 | author 2022-08-06T18:08:37+03:00 | commit 2022-08-06T18:08:37+03:00 | update
+0982157 | author 2022-08-06T17:29:43+03:00 | commit 2022-08-06T17:29:43+03:00 | media volume
+bf7b3d1 | author 2022-08-01T09:59:20+03:00 | commit 2022-08-01T09:59:20+03:00 | small fixes
+1703ff7 | author 2022-07-31T21:22:05+03:00 | commit 2022-07-31T21:22:05+03:00 | update architecture
+c6db8dc | author 2022-07-29T09:34:39+03:00 | commit 2022-07-29T09:34:39+03:00 | delete react
+736d685 | author 2022-07-27T17:16:48+03:00 | commit 2022-07-27T17:16:48+03:00 | Merge branch 'master' of https://github.com/bandirom/django-template
+43d94cf | author 2022-07-24T17:42:01+03:00 | commit 2022-07-24T17:42:01+03:00 | Mypy integration #28
+85f3977 | author 2022-07-24T15:48:37+03:00 | commit 2022-07-24T15:48:37+03:00 | mypy typing integration
+a1841a2 | author 2022-07-22T22:39:12+03:00 | commit 2022-07-22T22:39:12+03:00 | add mypy callable for decorator
+7a5b76f | author 2022-07-17T20:11:51+03:00 | commit 2022-07-17T20:11:51+03:00 | big project refactoring
+37cff01 | author 2022-07-17T20:09:57+03:00 | commit 2022-07-17T20:09:57+03:00 | big project refactoring
+bca9973 | author 2022-07-17T19:42:24+03:00 | commit 2022-07-17T19:42:24+03:00 | update from template
+f4898b5 | author 2022-07-12T20:57:12+03:00 | commit 2022-07-12T20:57:12+03:00 | redis cache change url
+3fba837 | author 2022-07-10T14:36:57+03:00 | commit 2022-07-10T14:36:57+03:00 | lib updates
+db38c2a | author 2022-07-10T14:30:29+03:00 | commit 2022-07-10T14:30:29+03:00 | cleaning
+22ad585 | author 2022-07-10T13:34:36+03:00 | commit 2022-07-10T13:34:36+03:00 | readme update
+0763d81 | author 2022-07-10T13:03:39+03:00 | commit 2022-07-10T13:04:29+03:00 | change swagger_schema definition
+769e115 | author 2022-07-08T14:48:35+03:00 | commit 2022-07-08T14:48:35+03:00 | Merge pull request #26 from bandirom/update_email_task
+7d1e65b | author 2022-07-08T14:24:49+03:00 | commit 2022-07-08T14:24:49+03:00 | improvements of docker compose settings
+bc1d4e5 | author 2022-07-08T14:24:03+03:00 | commit 2022-07-08T14:24:03+03:00 | update celery task for sending an emails
+16b9b2d | author 2022-06-27T23:38:38+03:00 | commit 2022-06-27T23:38:38+03:00 | Mypy update (#25)
+6eb8282 | author 2022-06-25T14:33:25+03:00 | commit 2022-06-25T14:33:25+03:00 | Merge pull request #24 from bandirom/lib_update
+6ac6087 | author 2022-06-25T14:17:33+03:00 | commit 2022-06-25T14:17:33+03:00 | update python version
+e421ff7 | author 2022-06-25T14:16:21+03:00 | commit 2022-06-25T14:16:21+03:00 | update python libs
+3c26b76 | author 2022-06-04T15:28:18+03:00 | commit 2022-06-04T15:28:18+03:00 | update actions (#23)
+10bed3b | author 2022-05-31T19:01:25+03:00 | commit 2022-05-31T19:01:25+03:00 | docker improve (#22)
+ecf8430 | author 2022-05-29T09:22:45+03:00 | commit 2022-05-29T09:22:45+03:00 | cleaning
+7623593 | author 2022-05-28T21:31:56+03:00 | commit 2022-05-28T21:31:56+03:00 | Cleaning (#21)
+12702b8 | author 2022-05-19T20:28:52+03:00 | commit 2022-05-19T20:28:52+03:00 | Fix/gitlab artifact (#20)
+1cad013 | author 2022-05-11T20:34:59+03:00 | commit 2022-05-11T20:34:59+03:00 | added celery beat scheduler (#19)
+5b263d9 | author 2022-04-29T21:01:45+03:00 | commit 2022-04-29T21:01:45+03:00 | Update/lib deps (#18)
+a42b7fe | author 2022-04-03T00:06:47+03:00 | commit 2022-04-03T00:06:47+03:00 | fix import error black (#17)
+d9b638f | author 2022-04-02T23:44:04+03:00 | commit 2022-04-02T23:44:04+03:00 | self-service django container with nginx - k8s integration (#16)
+0ca4463 | author 2022-03-26T15:54:23+02:00 | commit 2022-03-26T16:54:23+03:00 | added entrypoint to dockerfiles (#15)
+aec269f | author 2022-02-20T11:11:29+02:00 | commit 2022-03-15T09:53:00+02:00 | typy hinting
+ef6878a | author 2022-02-07T11:51:19+03:00 | commit 2022-02-07T11:51:19+03:00 | Merge pull request #13 from bandirom/update/prod_settings
+e3ec64c | author 2022-02-06T13:22:38+02:00 | commit 2022-02-06T13:51:04+02:00 | small updates
+a1821b0 | author 2022-02-05T22:10:36+02:00 | commit 2022-02-05T22:10:36+02:00 | update settings
+10f6641 | author 2022-02-05T22:02:50+02:00 | commit 2022-02-05T22:02:50+02:00 | merge from template
+fada61b | author 2022-02-05T18:30:22+02:00 | commit 2022-02-05T18:30:22+02:00 | Update/requirements (#12)
+fb64d01 | author 2022-01-25T21:24:41+02:00 | commit 2022-01-25T21:24:41+02:00 | update create_superuser manager method (#11)
+8c60f6a | author 2022-01-25T20:14:17+02:00 | commit 2022-01-25T20:14:17+02:00 | update supported user lang func (#9)
+0534bc4 | author 2022-01-23T14:07:16+03:00 | commit 2022-01-23T13:07:16+02:00 | added isort linter style (#8)
+41ffc03 | author 2022-01-15T00:30:50+02:00 | commit 2022-01-15T00:30:50+02:00 | Coverage/stats (#7)
+a8232ee | author 2022-01-07T21:18:15+02:00 | commit 2022-01-07T21:18:15+02:00 | merge from template
+8649aca | author 2022-01-07T09:10:08+02:00 | commit 2022-01-07T09:10:08+02:00 | update coverage exclude
+4d0955e | author 2022-01-07T00:06:34+02:00 | commit 2022-01-07T00:06:34+02:00 | Cicd/gitlab (#6)
+68db48e | author 2022-01-05T19:32:42+02:00 | commit 2022-01-05T19:32:42+02:00 | Merge pull request #5 from bandirom/coverage_test
+79000d2 | author 2022-01-05T14:43:52+02:00 | commit 2022-01-05T19:24:30+02:00 | check coverage threshold
+4dc225e | author 2022-01-05T09:10:17+02:00 | commit 2022-01-05T09:10:17+02:00 | debug False by default
+1e3ddc3 | author 2022-01-05T00:31:28+02:00 | commit 2022-01-05T00:31:28+02:00 | fix rosetta
+df2a92d | author 2022-01-04T23:31:30+02:00 | commit 2022-01-04T23:31:30+02:00 | Merge pull request #4 from bandirom/readthedoc
+545c4e1 | author 2021-12-16T17:41:18+02:00 | commit 2022-01-04T23:28:12+02:00 | readthedoc
+f70f834 | author 2022-01-04T09:12:22+02:00 | commit 2022-01-04T09:12:22+02:00 | added "log not found" to favicon location
+01bdcdf | author 2021-12-28T16:50:03+02:00 | commit 2021-12-28T16:50:03+02:00 | changed env list to dict
+5176e3d | author 2021-12-28T16:40:58+02:00 | commit 2021-12-28T16:40:58+02:00 | disable redis spam logs
+ac56920 | author 2021-12-28T11:01:18+02:00 | commit 2021-12-28T12:23:13+02:00 | fix test after merge
+f1d20f5 | author 2021-12-28T10:54:48+02:00 | commit 2021-12-28T10:54:48+02:00 | Merge pull request #2 from bandirom/mypy
+4878d40 | author 2021-12-27T11:57:29+02:00 | commit 2021-12-28T10:53:02+02:00 | integrate mypy config to pyproject config file. Deleted flake8 from dockerfiles
+30fe596 | author 2021-12-16T17:41:18+02:00 | commit 2021-12-25T23:52:01+02:00 | added new badge
+f6edca0 | author 2021-12-18T11:44:46+02:00 | commit 2021-12-18T11:44:46+02:00 | update spaces
+32c8e8a | author 2021-12-12T00:31:53+02:00 | commit 2021-12-12T00:31:53+02:00 | incompatible fix
+ed5d294 | author 2021-12-11T22:09:15+02:00 | commit 2021-12-11T22:09:15+02:00 | typing
+52f9736 | author 2021-12-11T22:09:09+02:00 | commit 2021-12-11T22:09:09+02:00 | compose changes
+b3e5126 | author 2021-12-11T21:11:58+02:00 | commit 2021-12-11T21:11:58+02:00 | update lib dependencies
+da19a75 | author 2021-12-11T21:07:32+02:00 | commit 2021-12-11T21:07:32+02:00 | env var for ssl redirect
+d3359a3 | author 2021-12-11T20:57:12+02:00 | commit 2021-12-11T20:57:12+02:00 | fix unsupported upgrade request
+06c30a4 | author 2021-12-06T00:03:58+02:00 | commit 2021-12-06T00:03:58+02:00 | update cicd
+106f45c | author 2021-12-06T00:01:15+02:00 | commit 2021-12-06T00:01:15+02:00 | added libs for support uvloop. downgrade python
+ec1d2a7 | author 2021-12-05T23:46:19+02:00 | commit 2021-12-05T23:46:19+02:00 | added libs for support uvloop
+6982c5d | author 2021-12-05T22:51:18+02:00 | commit 2021-12-05T22:51:18+02:00 | fix bug with upgrade header for websockets
+a6aecf5 | author 2021-12-05T22:02:00+02:00 | commit 2021-12-05T22:02:00+02:00 | added gzip settings
+4ce5684 | author 2021-12-05T21:58:03+02:00 | commit 2021-12-05T21:58:03+02:00 | fix warning MIME type "text/html"
+954e2cd | author 2021-12-04T12:01:50+02:00 | commit 2021-12-04T12:01:50+02:00 | style refactoring
+1fd2a47 | author 2021-11-21T13:54:28+02:00 | commit 2021-11-21T13:54:28+02:00 | deleted template
+1590922 | author 2021-11-21T13:53:24+02:00 | commit 2021-11-21T13:53:24+02:00 | added badge
+a2f0126 | author 2021-11-21T13:20:51+02:00 | commit 2021-11-21T13:20:51+02:00 | deleted nginx proxy support
+bc0ac27 | author 2021-11-21T10:10:13+02:00 | commit 2021-11-21T10:10:13+02:00 | Merge pull request #1 from bandirom/actions
+edd298f | author 2021-11-21T10:07:27+02:00 | commit 2021-11-21T10:07:27+02:00 | upd tests
+72ad012 | author 2021-11-20T08:41:51+02:00 | commit 2021-11-21T10:02:21+02:00 | update github action
+c17a449 | author 2021-11-19T22:41:04+02:00 | commit 2021-11-19T22:41:04+02:00 | added node_modules
+8a9d884 | author 2021-11-19T21:12:16+02:00 | commit 2021-11-19T21:12:16+02:00 | update versions
+fc38bfc | author 2021-11-09T21:56:29+02:00 | commit 2021-11-09T21:56:29+02:00 | added doc pass badge
+f1c24d3 | author 2021-11-09T21:18:50+02:00 | commit 2021-11-09T21:18:50+02:00 | added pytest config
+4eb8ce9 | author 2021-11-05T13:57:30+02:00 | commit 2021-11-05T13:57:30+02:00 | improve sentry settings
+b387f69 | author 2021-10-17T21:30:18+03:00 | commit 2021-10-17T21:30:18+03:00 | update libs
+06321e5 | author 2021-10-04T10:05:19+03:00 | commit 2021-10-04T10:05:19+03:00 | Lazy queues for rabbitMQ
+aea0bcc | author 2021-10-01T10:17:52+03:00 | commit 2021-10-01T10:17:52+03:00 | expand gzip
+2af548f | author 2021-09-30T20:27:58+03:00 | commit 2021-09-30T20:27:58+03:00 | deleted autoindexes
+e175d6b | author 2021-09-22T00:26:47+03:00 | commit 2021-09-22T00:26:47+03:00 | upd
+0d43f04 | author 2021-09-18T14:47:08+03:00 | commit 2021-09-18T14:47:08+03:00 | celery
+da6d058 | author 2021-09-18T14:07:23+03:00 | commit 2021-09-18T14:07:23+03:00 | celery
+ae7fd16 | author 2021-09-18T14:06:52+03:00 | commit 2021-09-18T14:06:52+03:00 | celery
+581d601 | author 2021-09-17T11:54:33+03:00 | commit 2021-09-17T11:54:33+03:00 | update postgres host. deleted socket env
+ee4d024 | author 2021-08-01T22:41:52+03:00 | commit 2021-09-12T20:13:17+03:00 | added validation
+7bdae56 | author 2021-08-01T22:04:22+03:00 | commit 2021-08-01T22:04:22+03:00 | added buffer security
+d600b9e | author 2021-08-01T22:04:06+03:00 | commit 2021-08-01T22:04:06+03:00 | off autoindex
+c3b45b6 | author 2021-08-01T21:34:23+03:00 | commit 2021-08-01T21:34:23+03:00 | update nginx
+d01e1c6 | author 2021-08-01T21:26:57+03:00 | commit 2021-08-01T21:26:57+03:00 | update celery queue
+de18d8d | author 2021-08-01T21:25:15+03:00 | commit 2021-08-01T21:25:15+03:00 | update nginx config
+b636919 | author 2021-08-01T20:53:29+03:00 | commit 2021-08-01T20:53:29+03:00 | fix bug. When prefix has been undefined wrong url
+18a6c78 | author 2021-08-01T20:26:57+03:00 | commit 2021-08-01T20:26:57+03:00 | logs folder
+3f8ccb2 | author 2021-07-30T16:19:13+03:00 | commit 2021-07-30T16:19:13+03:00 | to lower case docker-gateway host. Added to celery
+6754d5f | author 2021-07-24T14:57:46+03:00 | commit 2021-07-24T14:57:46+03:00 | added crt and key
+3ad668c | author 2021-07-24T14:57:21+03:00 | commit 2021-07-24T14:57:21+03:00 | chmod for all sh`s
+4d6984b | author 2021-07-24T14:56:55+03:00 | commit 2021-07-24T14:56:55+03:00 | fix bug with urls
+623aa51 | author 2021-07-19T09:20:03+03:00 | commit 2021-07-19T09:20:03+03:00 | update readme
+661118a | author 2021-07-18T15:58:07+03:00 | commit 2021-07-18T15:58:07+03:00 | fix docker gateway extra host for access to host
+e583fa5 | author 2021-07-18T00:09:33+03:00 | commit 2021-07-18T00:09:33+03:00 | without keep db
+56afe06 | author 2021-07-17T23:48:05+03:00 | commit 2021-07-17T23:48:05+03:00 | coverage badge
+2d2107d | author 2021-07-17T23:47:29+03:00 | commit 2021-07-17T23:47:29+03:00 | coverage badge
+e60373a | author 2021-07-17T23:37:08+03:00 | commit 2021-07-17T23:37:08+03:00 | changed cov version to avoid bug
+6bbc873 | author 2021-07-17T23:32:45+03:00 | commit 2021-07-17T23:32:45+03:00 | changed cov version to avoid bug
+ed7c37c | author 2021-07-17T23:27:47+03:00 | commit 2021-07-17T23:27:47+03:00 | changed cov version to avoid bug
+46bc8e6 | author 2021-07-17T23:20:12+03:00 | commit 2021-07-17T23:20:12+03:00 | changed cov version to avoid bug
+b9c3471 | author 2021-07-17T23:13:57+03:00 | commit 2021-07-17T23:13:57+03:00 | changed cov version to avoid bug
+a84c754 | author 2021-07-17T23:07:20+03:00 | commit 2021-07-17T23:07:20+03:00 | try to fix coverage bug
+0521f50 | author 2021-07-17T22:38:36+03:00 | commit 2021-07-17T22:38:36+03:00 | change to cov
+8d914d5 | author 2021-07-17T22:26:32+03:00 | commit 2021-07-17T22:26:32+03:00 | change to python
+6bba1ea | author 2021-07-17T22:21:23+03:00 | commit 2021-07-17T22:21:23+03:00 | change to python
+25f3855 | author 2021-07-17T22:07:31+03:00 | commit 2021-07-17T22:07:31+03:00 | upd coverage
+9dfcf71 | author 2021-07-17T22:00:25+03:00 | commit 2021-07-17T22:00:25+03:00 | upd coverage
+892b300 | author 2021-07-17T22:00:11+03:00 | commit 2021-07-17T22:00:11+03:00 | delegated volumes
+5a19198 | author 2021-07-17T21:59:51+03:00 | commit 2021-07-17T21:59:51+03:00 | added debug.sh to build
+87251df | author 2021-07-17T09:59:07+03:00 | commit 2021-07-17T09:59:07+03:00 | coverage
+7ea5c1d | author 2021-07-17T09:53:35+03:00 | commit 2021-07-17T09:53:35+03:00 | coverage
+897d59b | author 2021-07-17T09:50:49+03:00 | commit 2021-07-17T09:50:49+03:00 | licence badge
+c642a4a | author 2021-07-17T09:44:32+03:00 | commit 2021-07-17T09:44:32+03:00 | chmod added
+47e14c8 | author 2021-07-17T09:43:17+03:00 | commit 2021-07-17T09:43:17+03:00 | delete httpx lib
+d10df06 | author 2021-07-17T09:37:58+03:00 | commit 2021-07-17T09:37:58+03:00 | for coverage report generator
+6a69823 | author 2021-07-17T00:55:09+03:00 | commit 2021-07-17T00:55:09+03:00 | added coverage job
+caa28cb | author 2021-07-17T00:51:27+03:00 | commit 2021-07-17T00:51:27+03:00 | added coverage job
+f3a0d27 | author 2021-07-17T00:49:46+03:00 | commit 2021-07-17T00:49:46+03:00 | added coverage job
+45ccc35 | author 2021-07-17T00:19:02+03:00 | commit 2021-07-17T00:19:02+03:00 | added licence
+d732c9b | author 2021-07-17T00:18:34+03:00 | commit 2021-07-17T00:18:34+03:00 | volume need for restart celery without rebuild if source code changed
+dbfe611 | author 2021-07-15T12:40:34+03:00 | commit 2021-07-15T12:40:34+03:00 | added MICROSERVICE_PREFIX param for routing different statics via nginx
+e77ce46 | author 2021-07-14T18:14:10+03:00 | commit 2021-07-14T18:14:10+03:00 | mistake deleted
+ade148f | author 2021-07-14T17:54:04+03:00 | commit 2021-07-14T17:54:04+03:00 | fix test
+c4a24aa | author 2021-07-12T14:24:01+03:00 | commit 2021-07-12T14:24:01+03:00 | for ci/cd
+515e4bf | author 2021-07-12T14:22:40+03:00 | commit 2021-07-12T14:22:40+03:00 | gitlab runner like instance
+30a7ac7 | author 2021-07-12T14:21:51+03:00 | commit 2021-07-12T14:21:51+03:00 | gitlab runner like instance
+ee200b6 | author 2021-07-12T14:21:36+03:00 | commit 2021-07-12T14:21:36+03:00 | gitlab runner like instance
+59e1391 | author 2021-07-10T23:13:26+03:00 | commit 2021-07-10T23:13:26+03:00 | delete volume
+b05e74f | author 2021-07-10T23:00:50+03:00 | commit 2021-07-10T23:00:50+03:00 | delete temporary unused
+b171aa4 | author 2021-07-10T22:58:56+03:00 | commit 2021-07-10T22:58:56+03:00 | added test config for run in ci/cd docker-compose -f prod.yml -f prod.test.yml run web
+1d32f8d | author 2021-07-10T22:27:33+03:00 | commit 2021-07-10T22:27:33+03:00 | fix bug when redefined drf default DEFAULT_AUTHENTICATION_CLASSES
+0414525 | author 2021-07-09T19:53:31+03:00 | commit 2021-07-09T19:53:31+03:00 | merge from template
+ab33b2d | author 2021-07-09T16:04:38+03:00 | commit 2021-07-09T16:04:38+03:00 | fix runner import
+a87edf3 | author 2021-07-09T16:02:31+03:00 | commit 2021-07-09T16:02:31+03:00 | fix runner
+6d884ba | author 2021-07-08T18:48:53+03:00 | commit 2021-07-08T18:48:53+03:00 | added gunicorn env
+9899235 | author 2021-07-08T18:39:20+03:00 | commit 2021-07-08T18:39:20+03:00 | network naming
+58a5ebf | author 2021-07-08T18:34:29+03:00 | commit 2021-07-08T18:34:29+03:00 | added container stage env settings
+e21ecdb | author 2021-07-08T18:31:54+03:00 | commit 2021-07-08T18:31:54+03:00 | added container timezone
+6ba8502 | author 2021-07-08T16:58:06+03:00 | commit 2021-07-08T16:58:06+03:00 | added container timezone
+e9ee110 | author 2021-07-08T16:42:22+03:00 | commit 2021-07-08T16:42:22+03:00 | added TimeoutError to celery
+776b06b | author 2021-07-08T16:15:46+03:00 | commit 2021-07-08T16:15:46+03:00 | added env configuration to gunicorn
+509206a | author 2021-07-08T13:20:11+03:00 | commit 2021-07-08T13:20:11+03:00 | added postgres socket
+cc513c1 | author 2021-07-08T09:43:21+03:00 | commit 2021-07-08T09:43:21+03:00 | added gitlab conf
+7e7f27e | author 2021-07-08T09:42:45+03:00 | commit 2021-07-08T09:42:45+03:00 | added gitlab ci/cd runner in docker
+428dbe9 | author 2021-07-07T13:13:53+03:00 | commit 2021-07-07T13:13:53+03:00 | celery beat entrypoint fix
+830d598 | author 2021-07-07T10:12:47+03:00 | commit 2021-07-07T10:12:47+03:00 | fix bug
+71c2938 | author 2021-07-07T09:46:46+03:00 | commit 2021-07-07T09:46:46+03:00 | fix bash to sh -> alpine
+b0d6009 | author 2021-07-06T09:25:19+03:00 | commit 2021-07-06T09:25:19+03:00 | changed restart policy for local env
+eb002cf | author 2021-07-05T12:00:18+03:00 | commit 2021-07-05T12:00:18+03:00 | upd gitignore
+8904649 | author 2021-07-05T00:03:31+03:00 | commit 2021-07-05T00:03:31+03:00 | merge from template
+5cc8346 | author 2021-07-04T23:58:26+03:00 | commit 2021-07-04T23:58:26+03:00 | added tests
+afe3709 | author 2021-07-04T23:58:09+03:00 | commit 2021-07-04T23:58:09+03:00 | added tests
+3b51e73 | author 2021-07-04T22:55:44+03:00 | commit 2021-07-04T22:55:44+03:00 | added tests
+f960fee | author 2021-07-04T22:55:08+03:00 | commit 2021-07-04T22:55:08+03:00 | improve tag
+bd9e73c | author 2021-07-03T09:27:35+03:00 | commit 2021-07-03T09:27:35+03:00 | gunicorn upgrade
+0eb0740 | author 2021-06-29T20:18:32+03:00 | commit 2021-06-29T20:18:32+03:00 | merge from template
+8acc5b2 | author 2021-06-29T10:38:57+03:00 | commit 2021-06-29T10:38:57+03:00 | flake8
+1a05a24 | author 2021-06-29T09:31:44+03:00 | commit 2021-06-29T09:31:44+03:00 | added new test
+be5473c | author 2021-06-29T01:09:13+03:00 | commit 2021-06-29T01:09:13+03:00 | added new tests
+d984528 | author 2021-06-29T01:08:12+03:00 | commit 2021-06-29T01:08:12+03:00 | upd timezone middleware
+bf2032f | author 2021-06-29T01:05:42+03:00 | commit 2021-06-29T01:05:42+03:00 | added new tests
+b911009 | author 2021-06-29T01:00:35+03:00 | commit 2021-06-29T01:00:35+03:00 | added new tests
+ae87763 | author 2021-06-29T00:16:05+03:00 | commit 2021-06-29T00:16:05+03:00 | added new tests
+dbb6198 | author 2021-06-29T00:15:23+03:00 | commit 2021-06-29T00:15:23+03:00 | delete user view
+b7d36f7 | author 2021-06-29T00:14:55+03:00 | commit 2021-06-29T00:14:55+03:00 | delete user view and serializer
+d69650b | author 2021-06-28T22:45:18+03:00 | commit 2021-06-28T22:45:18+03:00 | delete makemigrations
+ce4ca96 | author 2021-06-27T16:53:01+03:00 | commit 2021-06-27T16:53:01+03:00 | added celery_beat entrypoint with pid file cleaning
+6be0c69 | author 2021-06-27T16:52:00+03:00 | commit 2021-06-27T16:52:00+03:00 | refactoring
+a1e603d | author 2021-06-27T16:07:52+03:00 | commit 2021-06-27T16:07:52+03:00 | added db settings
+d4e3538 | author 2021-06-27T15:52:33+03:00 | commit 2021-06-27T15:52:33+03:00 | added comments
+a9bca82 | author 2021-06-27T09:54:56+03:00 | commit 2021-06-27T09:54:56+03:00 | changed uvvicorn class
+c8a4eaf | author 2021-06-27T02:16:14+03:00 | commit 2021-06-27T02:16:14+03:00 | GUNICORN SETTINGS
+e02ace4 | author 2021-06-27T02:15:29+03:00 | commit 2021-06-27T02:15:29+03:00 | added django logs volume
+8c63dec | author 2021-06-26T14:05:35+03:00 | commit 2021-06-26T14:05:35+03:00 | added DEFAULT_AUTO_FIELD for django-3.2
+a164ab5 | author 2021-06-26T11:25:40+03:00 | commit 2021-06-26T11:25:40+03:00 | merge from template
+c58b95e | author 2021-06-25T11:38:36+03:00 | commit 2021-06-25T11:38:36+03:00 | update ignores
+8503973 | author 2021-06-25T11:28:49+03:00 | commit 2021-06-25T11:28:49+03:00 | lib update
+cb91481 | author 2021-06-25T09:51:49+03:00 | commit 2021-06-25T09:51:49+03:00 | added find_dict_in_list utils func
+8906f2c | author 2021-06-22T10:55:13+03:00 | commit 2021-06-22T10:55:13+03:00 | added ListCharFilter for django_filters
+a89d1f6 | author 2021-06-19T16:19:02+03:00 | commit 2021-06-19T16:19:02+03:00 | merge from template
+ad8ec4b | author 2021-06-19T16:15:48+03:00 | commit 2021-06-19T16:15:48+03:00 | update *ignore files
+b18d91a | author 2021-06-19T09:26:28+03:00 | commit 2021-06-19T09:26:28+03:00 | changed dev -> prod  db env
+6b63413 | author 2021-06-19T09:09:22+03:00 | commit 2021-06-19T09:09:22+03:00 | moved gitlab runner dockerfile
+5d079d8 | author 2021-06-11T09:14:08+03:00 | commit 2021-06-11T09:14:08+03:00 | merge from template
+a974573 | author 2021-06-11T00:05:11+03:00 | commit 2021-06-11T00:05:11+03:00 | update coverage settings
+e33e9f3 | author 2021-06-10T23:57:07+03:00 | commit 2021-06-10T23:57:07+03:00 | multiple files for tests
+f8b5017 | author 2021-06-10T20:35:08+03:00 | commit 2021-06-10T20:35:08+03:00 | coverage html report ignore
+ac947b6 | author 2021-06-08T19:10:39+03:00 | commit 2021-06-08T19:10:39+03:00 | merge from template
+3539a3a | author 2021-06-08T18:06:38+03:00 | commit 2021-06-08T18:06:38+03:00 | merge from template
+fd7ba4f | author 2021-06-07T23:55:13+03:00 | commit 2021-06-07T23:55:13+03:00 | added TemplateAPIView for build CMS using DRF
+1a053d6 | author 2021-06-07T23:35:01+03:00 | commit 2021-06-07T23:35:01+03:00 | add http2
+b134111 | author 2021-06-07T23:26:58+03:00 | commit 2021-06-07T23:26:58+03:00 | flake8 :)
+d0d3e7e | author 2021-06-07T23:23:38+03:00 | commit 2021-06-07T23:23:38+03:00 | added healthcheck checker for all containers. If unhealthy - restart
+5bb56c7 | author 2021-06-07T23:10:09+03:00 | commit 2021-06-07T23:10:09+03:00 | added postgres config and socket for local version (testing)
+b198348 | author 2021-06-05T11:14:23+03:00 | commit 2021-06-05T11:14:23+03:00 | update master blog template
+fcbbdac | author 2021-06-05T11:05:24+03:00 | commit 2021-06-05T11:05:24+03:00 | merge from template
+dfbc8ce | author 2021-06-05T00:28:44+03:00 | commit 2021-06-05T00:28:44+03:00 | added network
+08e9eb5 | author 2021-06-05T00:28:30+03:00 | commit 2021-06-05T00:28:30+03:00 | update readme
+a858235 | author 2021-06-04T11:03:56+03:00 | commit 2021-06-04T11:03:56+03:00 | fix bug in search
+5e0a439 | author 2021-05-31T11:30:45+03:00 | commit 2021-05-31T11:30:45+03:00 | added improved page number pagination
+d8a0525 | author 2021-05-29T22:23:45+03:00 | commit 2021-05-29T22:23:45+03:00 | fix healthcheck bug
+4ee71b5 | author 2021-05-29T22:14:22+03:00 | commit 2021-05-29T22:14:22+03:00 | github actions
+3aead4a | author 2021-05-29T22:09:45+03:00 | commit 2021-05-29T22:09:45+03:00 | github actions
+091eaaa | author 2021-05-29T21:55:05+03:00 | commit 2021-05-29T21:55:05+03:00 | github actions
+4fb56bc | author 2021-05-29T21:53:01+03:00 | commit 2021-05-29T21:53:01+03:00 | github actions
+c23a98d | author 2021-05-29T21:44:43+03:00 | commit 2021-05-29T21:44:43+03:00 | github actions
+600fbef | author 2021-05-29T21:39:03+03:00 | commit 2021-05-29T21:39:03+03:00 | github actions
+10e1a82 | author 2021-05-29T21:36:01+03:00 | commit 2021-05-29T21:36:01+03:00 | github actions
+38b1f67 | author 2021-05-29T21:15:12+03:00 | commit 2021-05-29T21:15:12+03:00 | github actions
+f863a99 | author 2021-05-29T21:05:41+03:00 | commit 2021-05-29T21:05:41+03:00 | github actions
+e481dd2 | author 2021-05-29T21:04:30+03:00 | commit 2021-05-29T21:04:30+03:00 | github actions
+415ee64 | author 2021-05-29T21:02:09+03:00 | commit 2021-05-29T21:02:09+03:00 | github actions
+7e441b2 | author 2021-05-29T20:52:57+03:00 | commit 2021-05-29T20:52:57+03:00 | check docker
+0d492f8 | author 2021-05-29T19:55:45+03:00 | commit 2021-05-29T19:55:45+03:00 |  github action
+da5d732 | author 2021-05-29T19:47:20+03:00 | commit 2021-05-29T19:47:20+03:00 | upgrade dockerfile according to 'hadolint'

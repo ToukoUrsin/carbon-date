@@ -1,0 +1,33 @@
+548f9f4 | author 2026-12-15T20:11:47+03:00 | commit 2026-12-15T20:11:47+03:00 | Write docs for docs
+4a9c208 | author 2026-12-15T19:43:23+03:00 | commit 2026-12-15T19:43:23+03:00 | Write docs for docs
+4a16048 | author 2026-12-15T18:53:20+03:00 | commit 2026-12-15T18:53:20+03:00 | Set up GitHub Actions
+767f3b3 | author 2026-12-15T17:29:36+03:00 | commit 2026-12-15T17:29:36+03:00 | Set up GitHub Actions
+137844d | author 2026-05-01T21:56:49+03:00 | commit 2026-05-01T21:56:49+03:00 | Update README
+12378f7 | author 2025-11-20T09:09:33+03:00 | commit 2025-11-20T09:13:28+03:00 | Add tests for schema_integration_test
+f99b80c | author 2025-09-17T13:59:02+03:00 | commit 2025-09-17T13:59:02+03:00 | Tests: cover tests
+6a0c0e6 | author 2025-09-17T13:02:00+03:00 | commit 2025-09-17T13:02:00+03:00 | Add tests for util
+07ca59c | author 2025-09-01T23:16:56+03:00 | commit 2025-09-01T23:16:56+03:00 | More tests
+8dd64a3 | author 2025-09-01T22:19:47+03:00 | commit 2025-09-01T22:19:47+03:00 | Tests: cover atomic_test
+5f9c882 | author 2025-09-01T21:37:53+03:00 | commit 2025-09-01T21:37:53+03:00 | Add tests for connector
+d242988 | author 2025-09-01T21:09:53+03:00 | commit 2025-09-01T21:09:53+03:00 | More tests
+0fa41b9 | author 2025-09-01T20:22:00+03:00 | commit 2025-09-01T20:22:00+03:00 | Add verify-release to scripts
+7a7dbfe | author 2025-08-11T21:46:01+03:00 | commit 2025-08-11T21:46:01+03:00 | Start dev-configure
+037b584 | author 2025-08-11T20:46:57+03:00 | commit 2025-08-11T20:46:57+03:00 | assets: initial implementation
+5ab2f0b | author 2025-07-28T11:36:41+03:00 | commit 2025-07-28T11:36:41+03:00 | util: add util
+eccaa05 | author 2023-04-07T10:32:17+03:00 | commit 2023-04-07T10:32:17+03:00 | WIP util
+af2ac71 | author 2022-10-18T20:00:54+03:00 | commit 2022-10-18T20:02:13+03:00 | Implement configutil
+6f5c3b8 | author 2022-06-14T15:59:04+03:00 | commit 2022-06-14T15:59:04+03:00 | Add cmdutil
+de6652c | author 2022-06-14T14:40:41+03:00 | commit 2022-06-14T14:40:41+03:00 | Implement fileutil
+4dd530a | author 2022-06-14T14:10:51+03:00 | commit 2022-06-14T14:10:51+03:00 | Implement templates
+cf1d38b | author 2022-05-26T12:45:25+03:00 | commit 2022-05-26T12:45:25+03:00 | Add connector module
+071d9d3 | author 2022-05-26T11:51:57+03:00 | commit 2022-05-26T11:51:57+03:00 | WIP task
+4f910d3 | author 2022-04-22T12:08:29+03:00 | commit 2022-04-22T12:08:29+03:00 | Implement get
+4002fb3 | author 2022-04-22T11:59:37+03:00 | commit 2022-04-22T11:59:37+03:00 | schema: add schema
+8499d95 | author 2021-11-10T10:39:20+03:00 | commit 2021-11-10T10:39:20+03:00 | Add check
+30861e3 | author 2021-11-10T10:00:55+03:00 | commit 2021-11-10T10:00:55+03:00 | Add connector to connector
+734c93f | author 2021-10-04T09:58:14+03:00 | commit 2021-10-04T09:58:14+03:00 | Continue connector
+65a2bc0 | author 2021-10-04T09:32:50+03:00 | commit 2021-10-04T09:32:50+03:00 | WIP connector
+cb05af7 | author 2021-07-13T21:40:42+03:00 | commit 2021-07-13T21:40:42+03:00 | Add connector
+34416a8 | author 2020-06-29T14:56:01+03:00 | commit 2020-06-29T14:56:01+03:00 | Add connector
+7ea47a6 | author 2020-06-29T14:20:44+03:00 | commit 2020-06-29T14:20:44+03:00 | Start config
+ba2eb9b | author 2020-06-08T09:02:13+03:00 | commit 2020-06-08T09:02:13+03:00 | Initial project setup

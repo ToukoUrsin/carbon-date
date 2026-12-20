@@ -1,0 +1,148 @@
+689c7f2 | author 2025-01-26T13:42:26-08:00 | commit 2025-01-26T13:42:26-08:00 | Update README.md
+8fac8be | author 2024-07-23T07:50:27-07:00 | commit 2024-07-23T07:50:27-07:00 | Update README.md
+227d378 | author 2024-07-22T20:59:46-07:00 | commit 2024-07-22T20:59:46-07:00 | Merge pull request #1125 from hyungupark/patch-1
+66bc730 | author 2024-07-22T18:20:54-07:00 | commit 2024-07-22T18:20:54-07:00 | Update download.sh
+12b676b | author 2024-07-22T18:15:37-07:00 | commit 2024-07-22T18:15:37-07:00 | Update download.sh
+c0098be | author 2024-05-15T12:49:24+09:00 | commit 2024-05-15T12:49:24+09:00 | Update download.sh
+be327c4 | author 2024-05-14T15:31:19-07:00 | commit 2024-05-14T15:31:19-07:00 | Merge pull request #1124 from dandv/patch-1
+893ff97 | author 2024-05-15T00:53:25+03:00 | commit 2024-05-15T00:53:25+03:00 | README: LLama 2 is no longer the latest version
+b8348da | author 2024-04-09T09:17:49-07:00 | commit 2024-04-09T09:17:49-07:00 | Merge pull request #1079 from MattGurney/fix-model-card
+04b200c | author 2024-04-09T09:16:48-07:00 | commit 2024-04-09T09:16:48-07:00 | Merge pull request #1091 from osanseviero/patch-1
+fd73089 | author 2024-04-08T16:12:21+02:00 | commit 2024-04-08T16:12:21+02:00 | Update README.md
+1f9a8d7 | author 2024-03-23T19:03:21+11:00 | commit 2024-03-23T19:03:21+11:00 | Update MODEL_CARD.md
+54c22c0 | author 2024-03-21T11:50:25-04:00 | commit 2024-03-21T11:50:25-04:00 | Merge pull request #1077 from mst272/main
+1e83758 | author 2024-03-21T10:09:34+08:00 | commit 2024-03-21T10:09:34+08:00 | update the code to use the module's __call__
+52afd48 | author 2024-03-20T10:55:51-07:00 | commit 2024-03-20T10:55:51-07:00 | Merge pull request #1076 from meta-llama/jspisak-patch-7
+826ad11 | author 2024-03-20T10:50:59-07:00 | commit 2024-03-20T10:50:59-07:00 | Update README.md
+2f58b8d | author 2024-03-13T10:23:21-07:00 | commit 2024-03-13T10:23:21-07:00 | Merge pull request #1063 from jeffxtang/LLaMA_lowercase
+0b46616 | author 2024-03-13T10:18:18-07:00 | commit 2024-03-13T10:18:18-07:00 | change LLaMA to Llama in README
+9a001c7 | author 2024-03-05T19:28:07-08:00 | commit 2024-03-05T19:28:07-08:00 | Merge pull request #1058 from shorthills-ai/main
+11ebe80 | author 2024-03-06T08:06:47+05:30 | commit 2024-03-06T08:06:47+05:30 | Update README.md
+a0a4da8 | author 2024-03-01T06:22:31-08:00 | commit 2024-03-01T06:22:31-08:00 | Merge pull request #1053 from shorthills-ai/main
+acdb925 | author 2024-03-01T12:53:48+05:30 | commit 2024-03-01T12:53:48+05:30 | Update README.md
+6796a91 | author 2024-02-28T11:05:52-08:00 | commit 2024-02-28T11:05:52-08:00 | Merge pull request #1046 from facebookresearch/update-contributing_guide
+c28bdb5 | author 2024-02-28T10:55:21-08:00 | commit 2024-02-28T10:55:21-08:00 | Updating contributor guide
+3f61918 | author 2024-02-22T20:17:53-08:00 | commit 2024-02-22T20:17:53-08:00 | Merge pull request #1033 from ryanhankins/patch-1
+53b227b | author 2024-02-21T16:39:41-06:00 | commit 2024-02-21T16:39:41-06:00 | Update README.md
+ef351e9 | author 2023-11-13T21:22:55-05:00 | commit 2023-11-13T21:22:55-05:00 | Merge pull request #900 from flu0r1ne/main
+cd0719d | author 2023-11-13T14:05:24-06:00 | commit 2023-11-13T14:05:24-06:00 | Correct KV comment seqlen -> seqlen + cache_len
+6b3154b | author 2023-11-13T13:41:06-06:00 | commit 2023-11-13T13:41:06-06:00 | Update transformer mask comment
+4835a30 | author 2023-11-10T07:39:29-08:00 | commit 2023-11-10T07:39:29-08:00 | Merge pull request #916 from facebookresearch/jspisak-patch-6
+94b055f | author 2023-11-10T07:38:39-08:00 | commit 2023-11-10T07:38:39-08:00 | Update README.md
+dccf644 | author 2023-11-08T08:47:11-05:00 | commit 2023-11-08T08:47:11-05:00 | fix faq link
+9cd8d50 | author 2023-11-08T08:13:08-05:00 | commit 2023-11-08T08:13:08-05:00 | Update issue templates
+e9077bd | author 2023-11-02T19:33:26-05:00 | commit 2023-11-02T19:33:26-05:00 | Fix key-value caching for seqlen != 1
+54d4463 | author 2023-11-02T10:53:24-07:00 | commit 2023-11-02T10:53:24-07:00 | Merge pull request #897 from JacobHelwig/main
+7909dee | author 2023-11-02T12:47:01-05:00 | commit 2023-11-02T12:47:01-05:00 | Correct "bug," typo to "bug", in README.md
+b5cd38a | author 2023-11-01T20:48:24-07:00 | commit 2023-11-01T20:48:24-07:00 | Merge pull request #891 from facebookresearch/jspisak-patch-5
+664ddc8 | author 2023-11-01T20:47:17-07:00 | commit 2023-11-01T20:47:17-07:00 | Delete FAQ.md
+3f750f4 | author 2023-11-01T20:45:20-07:00 | commit 2023-11-01T20:45:20-07:00 | Merge pull request #890 from facebookresearch/jspisak-patch-4
+786af96 | author 2023-11-01T20:44:47-07:00 | commit 2023-11-01T20:44:47-07:00 | Update README.md
+06faf3a | author 2023-10-18T13:38:04-04:00 | commit 2023-10-18T13:38:04-04:00 | Add FAQs
+1c95a19 | author 2023-10-16T11:54:53-07:00 | commit 2023-10-16T11:54:53-07:00 | Merge pull request #860 from facebookresearch/add-issue-template
+0cc2987 | author 2023-10-16T14:51:11-04:00 | commit 2023-10-16T14:51:11-04:00 | Update issue templates
+6b8cff0 | author 2023-10-14T20:03:02-07:00 | commit 2023-10-14T20:03:02-07:00 | Merge pull request #859 from yonashub/patch-1
+f9ddb1d | author 2023-10-14T21:30:47-05:00 | commit 2023-10-14T21:30:47-05:00 | change "Content Length" to "Context Length  MODEL_CARD.md
+556949f | author 2023-10-11T12:18:13-07:00 | commit 2023-10-11T12:18:13-07:00 | Merge pull request #851 from sekyondaMeta/FAQ-updates
+0da077c | author 2023-10-11T12:17:35-07:00 | commit 2023-10-11T12:17:35-07:00 | Update FAQ.md
+5d9bb58 | author 2023-10-11T15:08:34-04:00 | commit 2023-10-11T15:08:34-04:00 | Update FAQ.md
+98851c3 | author 2023-10-11T15:05:15-04:00 | commit 2023-10-11T15:05:15-04:00 | Update FAQ.md
+7e1b864 | author 2023-09-29T09:32:40-07:00 | commit 2023-09-29T09:32:40-07:00 | Merge pull request #822 from kierenAW/main
+5e13e29 | author 2023-09-26T15:37:43-07:00 | commit 2023-09-26T15:37:43-07:00 | Merge pull request #829 from facebookresearch/jspisak-patch-3
+f29c9a8 | author 2023-09-26T15:18:10-07:00 | commit 2023-09-26T15:18:10-07:00 | Update README.md
+4660bd3 | author 2023-09-23T11:24:39+10:00 | commit 2023-09-23T11:24:39+10:00 | Add "--continue" flag to wget for model binary in order to resume downloads.
+b00a461 | author 2023-09-20T17:47:42-07:00 | commit 2023-09-20T17:47:42-07:00 | Merge pull request #813 from facebookresearch/jspisak-patch-1
+843e41f | author 2023-09-20T17:47:22-07:00 | commit 2023-09-20T17:47:22-07:00 | Merge pull request #814 from facebookresearch/jspisak-patch-2
+5c10818 | author 2023-09-20T15:24:01-07:00 | commit 2023-09-20T15:24:01-07:00 | Update FAQ.md
+a5e37ce | author 2023-09-20T15:18:30-07:00 | commit 2023-09-20T15:18:30-07:00 | Update MODEL_CARD.md
+9f0e393 | author 2023-09-17T07:30:24-07:00 | commit 2023-09-17T07:30:24-07:00 | Update README.md
+d58f9ae | author 2023-09-16T08:04:21-07:00 | commit 2023-09-16T08:04:21-07:00 | Update FAQ.md
+4869110 | author 2023-09-16T08:04:03-07:00 | commit 2023-09-16T08:04:03-07:00 | Update FAQ.md
+7173899 | author 2023-09-15T16:18:27-07:00 | commit 2023-09-15T16:18:27-07:00 | Merge pull request #779 from javier-m/add-seed
+d7e2e37 | author 2023-09-14T13:36:34-07:00 | commit 2023-09-14T13:36:34-07:00 | Update FAQ.md
+46646b8 | author 2023-09-11T11:15:23-04:00 | commit 2023-09-11T11:15:23-04:00 | Merge pull request #775 from sekyondaMeta/readmeUpdate
+c9c493f | author 2023-09-11T14:49:18+00:00 | commit 2023-09-11T14:49:18+00:00 | add seed
+1bc5221 | author 2023-09-10T16:49:24-07:00 | commit 2023-09-10T16:49:24-07:00 | Merge pull request #755 from jheidbrink/main
+ac19393 | author 2023-09-09T18:15:32-04:00 | commit 2023-09-09T18:15:32-04:00 | Update README.md
+f2e6eac | author 2023-09-09T18:13:03-04:00 | commit 2023-09-09T18:13:03-04:00 | Update README.md
+001b672 | author 2023-09-09T18:11:32-04:00 | commit 2023-09-09T18:11:32-04:00 | Update README.md
+d06e1e1 | author 2023-09-09T18:10:20-04:00 | commit 2023-09-09T18:10:20-04:00 | Update README.md
+6c2f236 | author 2023-09-09T18:08:26-04:00 | commit 2023-09-09T18:08:26-04:00 | Update README.md
+2db73a5 | author 2023-09-09T07:39:13-07:00 | commit 2023-09-09T07:39:13-07:00 | Merge pull request #769 from sekyondaMeta/FAQ-updates
+7350119 | author 2023-09-09T07:38:43-07:00 | commit 2023-09-09T07:38:43-07:00 | Update FAQ.md
+bb2f693 | author 2023-09-08T14:32:35-07:00 | commit 2023-09-08T14:32:35-07:00 | Update FAQ.md
+fb624f4 | author 2023-09-08T14:20:50-04:00 | commit 2023-09-08T14:20:50-04:00 | Update FAQ.md
+797f929 | author 2023-09-08T14:20:04-04:00 | commit 2023-09-08T14:20:04-04:00 | Update FAQ.md
+646e6d6 | author 2023-09-08T14:09:36-04:00 | commit 2023-09-08T14:09:36-04:00 | Update FAQ.md
+bfbbf1d | author 2023-09-08T14:06:54-04:00 | commit 2023-09-08T14:06:54-04:00 | Update FAQ.md
+c769dfd | author 2023-09-07T18:57:56+01:00 | commit 2023-09-07T18:57:56+01:00 | Merge pull request #647 from huy-ha/main
+5827703 | author 2023-09-06T20:13:37-07:00 | commit 2023-09-06T20:13:37-07:00 | Update README.md
+dd6dbbf | author 2023-09-06T20:10:24-07:00 | commit 2023-09-06T20:10:24-07:00 | Create FAQ.md
+7706271 | author 2023-09-05T10:21:32+01:00 | commit 2023-09-05T10:21:32+01:00 | Merge pull request #451 from vinnymeller/download-sh-more-flexible
+4e24858 | author 2023-09-03T11:11:38-07:00 | commit 2023-09-03T11:11:38-07:00 | Merge pull request #754 from JaredLevi18/fix
+8580eb9 | author 2023-09-03T10:17:32-06:00 | commit 2023-09-03T10:17:32-06:00 | Update model.py
+8432e48 | author 2023-09-03T10:14:42-06:00 | commit 2023-09-03T10:14:42-06:00 | Update model.py
+eb07062 | author 2023-09-03T11:43:30+02:00 | commit 2023-09-03T11:43:30+02:00 | Fix download.sh shebang for NixOS
+346627f | author 2023-09-02T21:04:00-06:00 | commit 2023-09-02T21:04:00-06:00 | Merge branch 'facebookresearch:main' into fix
+1446089 | author 2023-09-02T16:23:17-06:00 | commit 2023-09-02T16:23:17-06:00 | making a small change to avoid a confusion
+7565eb6 | author 2023-09-01T12:41:43-04:00 | commit 2023-09-01T11:41:43-05:00 | make download.sh executable (#695)
+a255a05 | author 2023-09-01T16:22:35+08:00 | commit 2023-09-01T16:22:35+08:00 | Merge pull request #727 from godpeny/feat/dl_script
+6aba873 | author 2023-09-01T11:38:08+08:00 | commit 2023-09-01T11:38:08+08:00 | Merge pull request #490 from Daniel15/patch-1
+4649acd | author 2023-08-28T14:21:21+09:00 | commit 2023-09-01T10:30:11+09:00 | use 'md5' instead of 'md5sum' if Applie Silicon
+8992dea | author 2023-08-31T16:34:11-04:00 | commit 2023-08-31T16:34:11-04:00 | Merge pull request #390 from tomorrmato/add_example_type_hint
+4c370db | author 2023-08-31T15:37:44-04:00 | commit 2023-08-31T15:37:44-04:00 | Merge pull request #492 from eltociear/patch-1
+ec6a3fd | author 2023-08-31T15:34:22-04:00 | commit 2023-08-31T15:34:22-04:00 | Merge pull request #650 from MarcoSteinke/main
+0137f15 | author 2023-08-31T15:29:12-04:00 | commit 2023-08-31T15:29:12-04:00 | Merge pull request #729 from rajveer43/rajveer-patch-1
+b5ecd3a | author 2023-08-31T15:27:54-04:00 | commit 2023-08-31T15:27:54-04:00 | Merge pull request #358 from kit1980/patch-1
+1df1f88 | author 2023-08-31T14:38:19-04:00 | commit 2023-08-31T14:38:19-04:00 | Merge pull request #738 from facebookresearch/download-sh-continue
+49f0749 | author 2023-08-31T11:14:35-07:00 | commit 2023-08-31T11:14:35-07:00 | Merge pull request #510 from SulimanSagindykov/patch-3
+6a9bec0 | author 2023-08-31T12:50:58-04:00 | commit 2023-08-31T12:50:58-04:00 | Merge pull request #742 from NinoRisteski/patch-1
+ce27a98 | author 2023-08-31T13:26:10+02:00 | commit 2023-08-31T13:26:10+02:00 | Update README.md
+a102a59 | author 2023-08-29T09:42:05-07:00 | commit 2023-08-29T09:42:05-07:00 | Update download.sh to resume download of partially downloaded files
+8cd608c | author 2023-08-28T12:18:39+05:30 | commit 2023-08-28T12:18:39+05:30 | added remanjg docs
+7bcee80 | author 2023-08-28T11:32:51+05:30 | commit 2023-08-28T11:32:51+05:30 | update comments in model.py
+cb8f042 | author 2023-08-28T11:12:10+05:30 | commit 2023-08-28T11:12:10+05:30 | add docstrings
+1a24068 | author 2023-08-25T19:17:53-07:00 | commit 2023-08-25T19:17:53-07:00 | Merge pull request #511 from SulimanSagindykov/patch-2
+e36eaa3 | author 2023-08-25T19:14:54-07:00 | commit 2023-08-25T19:14:54-07:00 | Merge pull request #512 from SulimanSagindykov/patch-1
+a668741 | author 2023-08-25T18:59:21-07:00 | commit 2023-08-25T18:59:21-07:00 | Merge pull request #703 from yanxiyue/main
+c25b02d | author 2023-08-22T20:51:42+08:00 | commit 2023-08-22T20:51:42+08:00 | fix max_batch_size for chat example
+ea9f33d | author 2023-08-11T10:38:06-04:00 | commit 2023-08-11T10:38:06-04:00 | Merge pull request #664 from jspisak/main-2
+008385a | author 2023-08-11T06:21:32-07:00 | commit 2023-08-11T06:21:32-07:00 | Update UPDATES.md
+14441f1 | author 2023-08-09T14:38:58+00:00 | commit 2023-08-09T14:38:58+00:00 | still return log probs when no completion required
+9eb31e5 | author 2023-08-09T11:57:41+02:00 | commit 2023-08-09T11:57:41+02:00 | fix line separators in download.sh for wsl2
+14dcd8e | author 2023-08-08T23:18:05-04:00 | commit 2023-08-08T23:18:05-04:00 | compute token logprobs after completed token is sampled
+82ce861 | author 2023-08-07T21:43:22+00:00 | commit 2023-08-07T21:43:22+00:00 | updates
+a511b0d | author 2023-08-04T17:39:38-04:00 | commit 2023-08-04T17:39:38-04:00 | Merge pull request #626 from facebookresearch/system
+d09f581 | author 2023-08-04T21:39:13+00:00 | commit 2023-08-04T21:39:13+00:00 | add PR number
+a971c41 | author 2023-08-04T21:35:47+00:00 | commit 2023-08-04T21:35:47+00:00 | system prompt update
+99e19d4 | author 2023-07-22T14:47:52+09:00 | commit 2023-07-22T14:47:52+09:00 | Update README.md
+3cd7ef6 | author 2023-07-21T14:05:46-07:00 | commit 2023-07-21T14:05:46-07:00 | Remove linkshim workaround from README
+f5af1e5 | author 2023-07-21T16:57:24+05:00 | commit 2023-07-21T16:57:24+05:00 | Update README.md
+d3b26d0 | author 2023-07-21T16:53:32+05:00 | commit 2023-07-21T16:53:32+05:00 | Update MODEL_CARD.md
+7c0a08e | author 2023-07-21T16:51:55+05:00 | commit 2023-07-21T16:51:55+05:00 | Update LICENSE
+3805003 | author 2023-07-20T05:04:31-05:00 | commit 2023-07-20T05:04:31-05:00 | Update download.sh to not use hardcoded bash path
+6c7fe27 | author 2023-07-19T13:11:07+00:00 | commit 2023-07-19T13:11:07+00:00 | remove double-spacing
+03a0287 | author 2023-07-19T08:22:30-04:00 | commit 2023-07-19T08:22:30-04:00 | Merge pull request #377 from chrismarra/patch-1
+cc8a000 | author 2023-07-19T08:04:13-04:00 | commit 2023-07-19T08:04:13-04:00 | Merge pull request #403 from tianweidut/bug/fix-probs-reference
+37362e0 | author 2023-07-19T18:12:02+08:00 | commit 2023-07-19T18:12:02+08:00 | fix local variable 'probs' referenced before assignment issue
+89092cd | author 2023-07-18T23:14:58-07:00 | commit 2023-07-18T23:14:58-07:00 | added type hint in example code
+d2bc5e1 | author 2023-07-18T18:54:19-04:00 | commit 2023-07-18T18:54:19-04:00 | Update README.md
+4d92db8 | author 2023-07-18T16:48:21-04:00 | commit 2023-07-18T16:48:21-04:00 | Merge pull request #365 from Daryl149/clarify-llama2-download-instructions
+f2f7cec | author 2023-07-18T16:48:12-04:00 | commit 2023-07-18T16:48:12-04:00 | Merge pull request #367 from janvdp/main
+1a2ce45 | author 2023-07-18T22:23:06+02:00 | commit 2023-07-18T22:23:06+02:00 | Force bash on download.sh
+bf99afb | author 2023-07-18T22:06:10+02:00 | commit 2023-07-18T22:06:10+02:00 | Update README.md
+c7c0a30 | author 2023-07-18T11:54:55-07:00 | commit 2023-07-18T11:54:55-07:00 | Remove unused Any import
+cfc3fc8 | author 2023-07-18T16:13:17+00:00 | commit 2023-07-18T16:13:17+00:00 | fix generation URL
+a3afc5b | author 2023-07-18T16:00:55+00:00 | commit 2023-07-18T16:00:55+00:00 | llama_v1 move
+6d4c0c2 | author 2023-07-18T15:57:25+00:00 | commit 2023-07-18T15:57:25+00:00 | llama 2
+57b0eb6 | author 2023-03-07T10:35:56+01:00 | commit 2023-03-07T10:35:56+01:00 | Merge pull request #142 from Loryhoof/patch-1
+bc981d5 | author 2023-03-07T04:23:54+08:00 | commit 2023-03-07T04:23:54+08:00 | Added collon
+e22bdb2 | author 2023-03-05T20:32:20+01:00 | commit 2023-03-05T20:32:20+01:00 | Merge pull request #127 from MarkSchmidty/patch-1
+a81fb4e | author 2023-03-05T11:28:50-05:00 | commit 2023-03-05T11:28:50-05:00 | changed max_seq_len 1024 to 2048
+2845af9 | author 2023-03-04T17:15:03+01:00 | commit 2023-03-04T17:16:53+01:00 | added reference
+e6145a0 | author 2023-03-03T02:36:22-08:00 | commit 2023-03-03T02:37:02-08:00 | Add FAQ.md // add command line options
+76066b1 | author 2023-03-02T10:52:40+01:00 | commit 2023-03-02T10:52:40+01:00 | Update README.md
+f4cd18f | author 2023-03-02T09:33:32+01:00 | commit 2023-03-02T09:33:32+01:00 | Merge pull request #46 from guangyusong/main
+1a9025e | author 2023-03-02T09:33:11+01:00 | commit 2023-03-02T09:33:11+01:00 | Update README.md
+53011c3 | author 2023-03-02T01:04:58-05:00 | commit 2023-03-02T01:04:58-05:00 | Fix typos in MODEL_CARD.md
+1076b9c | author 2023-02-24T05:20:46-08:00 | commit 2023-02-24T05:20:46-08:00 | Initial commit

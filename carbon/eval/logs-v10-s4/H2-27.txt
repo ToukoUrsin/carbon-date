@@ -1,0 +1,300 @@
+d27dccd | author 2026-11-25T08:54:07+09:00 | commit 2026-11-25T08:54:07+09:00 | chore: move to made-in-common
+71e261f | author 2026-10-09T15:32:06+09:00 | commit 2026-10-09T15:32:06+09:00 | feat(nr,nun): read the closest `package.json` in the pickers and `--completion` (#371)
+2d8c88e | author 2026-09-16T12:24:07+09:00 | commit 2026-09-16T12:24:07+09:00 | chore: release v30.6.0
+a3f760e | author 2026-09-16T06:23:57+03:00 | commit 2026-09-16T12:23:57+09:00 | feat(catalog): add `existing` mode to only reuse existing catalog entries (#361)
+d9de0a9 | author 2026-09-16T07:19:14+05:30 | commit 2026-09-16T10:49:14+09:00 | feat: add support for nub (#356)
+40124c2 | author 2026-09-16T10:47:38+09:00 | commit 2026-09-16T10:47:38+09:00 | fix: read a JSONC package.json (#365)
+daad868 | author 2026-09-16T04:38:02+03:00 | commit 2026-09-16T10:38:02+09:00 | fix(config): warn about unreadable and unrecognised `.nirc` options (#364)
+094bbb4 | author 2026-09-16T04:36:38+03:00 | commit 2026-09-16T10:36:38+09:00 | fix(catalog): split `name@version` before using it as a catalog key (#359)
+33c16cd | author 2026-08-06T11:29:45+09:00 | commit 2026-08-06T11:29:45+09:00 | chore: release v30.5.0
+8b02547 | author 2026-08-06T11:29:30+09:00 | commit 2026-08-06T11:29:30+09:00 | feat(catalog): support bun catalogs (#352)
+6d1e067 | author 2026-08-06T11:09:31+09:00 | commit 2026-08-06T11:09:31+09:00 | chore: release v30.4.0
+a46e79e | author 2026-08-06T11:09:18+09:00 | commit 2026-08-06T11:09:18+09:00 | chore: update deps
+9bc590c | author 2026-08-06T11:02:56+09:00 | commit 2026-08-06T11:02:56+09:00 | feat(catalog): reuse previous catalog choice when installing multiple packages (#351)
+f280be6 | author 2026-08-06T10:59:11+09:00 | commit 2026-08-06T10:59:11+09:00 | feat(nlx): add --local flag to prefer local binaries (#350)
+d14c0a3 | author 2026-08-06T10:41:22+09:00 | commit 2026-08-06T10:41:22+09:00 | feat: add support for aube (#348)
+15f18fc | author 2026-07-27T19:52:39+08:00 | commit 2026-07-27T20:52:39+09:00 | chore: fix `trustPolicyIgnoreAfter` unit (#349)
+8b92b06 | author 2026-07-22T09:50:32+09:00 | commit 2026-07-22T09:50:32+09:00 | chore: release v30.3.0
+6a0c06e | author 2026-07-22T09:50:18+09:00 | commit 2026-07-22T09:50:18+09:00 | chore: update deps
+f63d4f7 | author 2026-07-22T10:49:23+10:00 | commit 2026-07-22T09:49:23+09:00 | fix: preserve forwarded -p args in nr (#334)
+5db320b | author 2026-07-22T06:19:03+05:30 | commit 2026-07-22T09:49:03+09:00 | fix: make --agent detection non-interactive (#344)
+0e9a94e | author 2026-07-22T09:48:31+09:00 | commit 2026-07-22T09:48:31+09:00 | chore(deps): update package-manager-detector to 1.7.0 (#345)
+a8da02a | author 2026-07-22T06:32:41+05:45 | commit 2026-07-22T09:47:41+09:00 | fix: prefer system package manager binaries (#346)
+47eb827 | author 2026-06-25T13:05:54+09:00 | commit 2026-06-25T13:05:54+09:00 | chore: update ci
+41a39c1 | author 2026-06-25T13:02:08+09:00 | commit 2026-06-25T13:02:08+09:00 | chore: release v30.2.0
+140230a | author 2026-06-25T13:01:58+09:00 | commit 2026-06-25T13:01:58+09:00 | chore: update deps
+95e36cc | author 2026-06-25T05:00:45+01:00 | commit 2026-06-25T13:00:45+09:00 | feat: support yarn catalogs (#342)
+38c9b90 | author 2026-04-22T11:36:53+09:00 | commit 2026-04-22T11:36:53+09:00 | chore: release v30.1.0
+bb835f0 | author 2026-04-21T09:34:54+01:00 | commit 2026-04-21T17:34:54+09:00 | feat(nr): add noLastCommand config option (#333)
+6ec10b4 | author 2026-04-21T15:00:09+08:00 | commit 2026-04-21T16:00:09+09:00 | fix: workspace flag parsing in nr command (#325)
+b11f14d | author 2026-04-21T12:02:59+05:30 | commit 2026-04-21T15:32:59+09:00 | feat: add --agent flag to print detected package manager name (#329)
+a3714a4 | author 2026-04-07T08:39:04+02:00 | commit 2026-04-07T15:39:04+09:00 | feat: add `?` dry-run flag to `--help` output (#330) (#331)
+6d96905 | author 2026-03-23T15:36:38+09:00 | commit 2026-03-23T15:36:38+09:00 | chore: release v30.0.0
+04b0acf | author 2026-03-23T15:36:02+09:00 | commit 2026-03-23T15:36:02+09:00 | chore: update deps
+23560aa | author 2026-03-23T15:34:05+09:00 | commit 2026-03-23T15:34:05+09:00 | feat: sort package.json dependencies alphabetically (#327)
+f96fe50 | author 2026-03-15T03:57:15+08:00 | commit 2026-03-15T03:57:15+08:00 | chore: cleanup
+41b5187 | author 2026-03-15T03:48:14+08:00 | commit 2026-03-15T03:48:14+08:00 | feat: replace `ansis` with `node:util` styleText (#324)
+0d1e7a3 | author 2026-03-15T03:47:13+08:00 | commit 2026-03-15T03:47:31+08:00 | feat!: require node >=20.19.0
+1d982dc | author 2026-03-15T03:45:43+08:00 | commit 2026-03-15T03:45:43+08:00 | chore: upgrade deps
+345bb03 | author 2026-03-13T18:29:34+09:00 | commit 2026-03-13T18:29:34+09:00 | chore: release v29.0.0
+cab888a | author 2026-03-13T18:29:27+09:00 | commit 2026-03-13T18:29:27+09:00 | feat: switch to tsdown for build
+645509e | author 2026-03-13T17:03:21+09:00 | commit 2026-03-13T17:03:21+09:00 | chore: update deps
+2c35b08 | author 2026-03-13T16:02:56+09:00 | commit 2026-03-13T16:02:56+09:00 | feat: add pnpm catalog support (#323)
+fbd3bcf | author 2026-03-06T19:07:30+09:00 | commit 2026-03-06T19:07:30+09:00 | chore: release v28.3.0
+d3c40ad | author 2026-03-06T19:07:24+09:00 | commit 2026-03-06T19:07:24+09:00 | chore: update deps
+6f2da72 | author 2026-03-06T01:53:51+01:00 | commit 2026-03-06T09:53:51+09:00 | feat: support --programmatic flag from CLI args (#321)
+d677be5 | author 2026-03-05T09:37:59+09:00 | commit 2026-03-05T09:37:59+09:00 | chore: update gitignore
+717f713 | author 2026-01-14T14:36:45+09:00 | commit 2026-01-14T14:36:45+09:00 | chore: release v28.2.0
+23ee707 | author 2026-01-14T14:36:37+09:00 | commit 2026-01-14T14:36:37+09:00 | chore: update deps
+429cf62 | author 2026-01-14T14:35:39+09:00 | commit 2026-01-14T14:35:39+09:00 | fix(nr): prevent agent prompt when using completion flags (#320)
+20f58ed | author 2026-01-13T15:57:18+09:00 | commit 2026-01-13T15:57:18+09:00 | feat: add onBeforeCommand to run tasks before agent detection (#318)
+2ee2820 | author 2026-01-06T13:44:08+09:00 | commit 2026-01-06T13:44:08+09:00 | chore: release v28.1.0
+81b1976 | author 2026-01-06T12:43:46+08:00 | commit 2026-01-06T13:43:46+09:00 | fix(nr): correct node --run command structure (#317)
+5df9545 | author 2026-01-06T13:43:13+09:00 | commit 2026-01-06T13:43:13+09:00 | docs: mention about `NI_AUTO_INSTALL`, close #319
+24cb5a2 | author 2026-01-06T13:40:58+09:00 | commit 2026-01-06T13:40:58+09:00 | chore: update deps
+795be49 | author 2025-12-02T14:10:05+09:00 | commit 2025-12-02T14:10:05+09:00 | chore: release v28.0.0
+7718af4 | author 2025-12-02T14:09:51+09:00 | commit 2025-12-02T14:09:51+09:00 | feat(nr): add Fish shell completion support (#314)
+fd32d64 | author 2025-12-02T14:09:22+09:00 | commit 2025-12-02T14:09:22+09:00 | chore: update deps
+6378127 | author 2025-12-02T13:05:39+08:00 | commit 2025-12-02T14:05:39+09:00 | feat(nun): make `nun` multi-select by default  (#312)
+e3a7f42 | author 2025-11-30T12:32:12+09:00 | commit 2025-11-30T11:32:12+08:00 | docs: add linux for homebrew [ci skip] (#310)
+7ad799e | author 2025-11-15T13:04:26+09:00 | commit 2025-11-15T12:04:26+08:00 | fix(nr): handle ESC key cancellation in interactive mode (#307)
+7364194 | author 2025-10-28T09:17:44+06:00 | commit 2025-10-28T12:17:44+09:00 | ci: bump actions (#306)
+3f598fc | author 2025-10-26T15:16:24+09:00 | commit 2025-10-26T15:16:24+09:00 | chore: release v27.0.1
+e559bb1 | author 2025-10-26T15:16:15+09:00 | commit 2025-10-26T15:16:15+09:00 | chore: update deps
+9ffd871 | author 2025-10-25T23:15:23-07:00 | commit 2025-10-26T15:15:23+09:00 | fix: handle ctrl+c in interactive install + tests (#305)
+9163d3f | author 2025-10-21T21:52:08+03:00 | commit 2025-10-22T03:52:08+09:00 | docs: add nd in help message (#303)
+0d8a3a6 | author 2025-10-20T06:59:20+09:00 | commit 2025-10-20T06:59:20+09:00 | chore: release v27.0.0
+3d34035 | author 2025-10-20T06:58:57+09:00 | commit 2025-10-20T06:58:57+09:00 | docs: metion about dedupe
+3fd8a0d | author 2025-10-20T05:57:27+08:00 | commit 2025-10-20T06:57:27+09:00 | feat: new command `nd` (#302)
+3e89471 | author 2025-10-19T23:57:09+02:00 | commit 2025-10-20T06:57:09+09:00 | feat(nr): add support for Node.js --run flag (#300)
+b1a632c | author 2025-10-17T06:00:58+09:00 | commit 2025-10-17T06:00:58+09:00 | chore: release v26.2.0
+0cf0031 | author 2025-10-17T06:00:39+09:00 | commit 2025-10-17T06:00:39+09:00 | chore: update deps
+49e8c79 | author 2025-10-15T14:30:17+02:00 | commit 2025-10-15T14:30:17+02:00 | feat(bun): support new interactive upgrade command (#301)
+2f7dcb2 | author 2025-10-10T10:39:41+02:00 | commit 2025-10-10T10:39:41+02:00 | feat: add sfw integration (#297)
+d32fbc0 | author 2025-10-09T08:47:25+02:00 | commit 2025-10-09T08:47:25+02:00 | docs: clarify automatic package manager installation in README (#298)
+5814646 | author 2025-09-30T16:39:47+09:00 | commit 2025-09-30T16:39:47+09:00 | chore: release v26.1.0
+d5fc4b7 | author 2025-09-30T16:39:33+09:00 | commit 2025-09-30T16:39:33+09:00 | chore: update deps
+181e1b7 | author 2025-09-30T15:38:48+08:00 | commit 2025-09-30T16:38:48+09:00 | fix(runner): wait for child process before exit on `SIGINT` (#294)
+64c81cb | author 2025-09-22T15:42:15+02:00 | commit 2025-09-22T21:42:15+08:00 | docs: add brew install to readme [skip ci] (#293)
+416b3c4 | author 2025-09-18T11:46:01-04:00 | commit 2025-09-18T11:46:01-04:00 | chore: release v26.0.1
+c7626c3 | author 2025-09-18T11:45:41-04:00 | commit 2025-09-18T11:45:41-04:00 | build: do not publish from ci
+39b9643 | author 2025-09-18T11:44:58-04:00 | commit 2025-09-18T11:44:58-04:00 | chore: release v26.0.0
+d2b3f4c | author 2025-09-18T22:40:08+07:00 | commit 2025-09-18T11:40:08-04:00 | feat: add comprehensive Deno test support (#283)
+3d09748 | author 2025-09-18T23:38:56+08:00 | commit 2025-09-18T11:38:56-04:00 | feat(nr): support -p flag to filter monorepo package in completion (#290)
+212c28b | author 2025-09-18T11:35:54-04:00 | commit 2025-09-18T11:35:54-04:00 | feat!: requires Node 20+, use OIDC
+ea0dc9e | author 2025-09-18T11:21:00-04:00 | commit 2025-09-18T11:21:00-04:00 | chore: downgrade terminal-link
+0d4a38a | author 2025-09-18T11:09:28-04:00 | commit 2025-09-18T11:09:28-04:00 | chore: update deps
+82611c4 | author 2025-08-01T07:58:42+08:00 | commit 2025-08-01T08:58:42+09:00 | feat: support zsh completion (#285)
+fdb5961 | author 2025-07-03T16:52:04+01:00 | commit 2025-07-03T23:52:04+08:00 | docs: mention Deno in README [ci skip] (#282)
+ef21075 | author 2025-06-19T00:02:59+08:00 | commit 2025-06-19T00:02:59+08:00 | fix: de-duplicate last run command (#281)
+4d6f6d6 | author 2025-05-28T00:26:51+02:00 | commit 2025-05-28T06:26:51+08:00 | chore: remove extra space at `nup` update command help (#279)
+1c0e9c3 | author 2025-05-27T15:45:42+09:00 | commit 2025-05-27T15:45:42+09:00 | chore: release v25.0.0
+4cdcae5 | author 2025-05-27T15:45:34+09:00 | commit 2025-05-27T15:45:34+09:00 | chore: update deps
+6104332 | author 2025-05-27T02:45:07-04:00 | commit 2025-05-27T14:45:07+08:00 | fix!: rename `nu` command to `nup` (#278)
+db736af | author 2025-05-16T17:20:28+09:00 | commit 2025-05-16T17:20:28+09:00 | chore: release v24.4.0
+05139bf | author 2025-05-16T10:20:03+02:00 | commit 2025-05-16T16:20:03+08:00 | feat: allow auto-install via env (#277)
+413619f | author 2025-05-16T17:17:51+09:00 | commit 2025-05-16T17:17:51+09:00 | chore: update deps
+6f283cb | author 2025-05-16T16:14:02+08:00 | commit 2025-05-16T16:14:02+08:00 | feat: detect pnpm-workspace.yaml (#276)
+c9f0086 | author 2025-03-21T12:14:12+06:00 | commit 2025-03-21T14:14:12+08:00 | ci: bump actions checkout to v4 (#272)
+5174aa1 | author 2025-03-20T11:19:35+09:00 | commit 2025-03-20T11:19:35+09:00 | chore: release v24.3.0
+769ba76 | author 2025-03-20T11:19:09+09:00 | commit 2025-03-20T11:19:09+09:00 | chore: use pnpm catalogs
+9042c3c | author 2025-03-19T17:52:22+08:00 | commit 2025-03-19T17:52:22+08:00 | chore: upgrade deps
+401f402 | author 2025-03-19T17:49:15+08:00 | commit 2025-03-19T17:49:15+08:00 | fix!: improve debug logging format for command execution (#269)
+cb59993 | author 2025-03-18T16:54:20+08:00 | commit 2025-03-18T16:54:20+08:00 | fix: add warning for empty scripts (#265)
+7e2dfb2 | author 2025-03-14T13:24:02+08:00 | commit 2025-03-14T13:24:02+08:00 | chore: release v24.2.0
+005c0ad | author 2025-03-14T13:23:56+08:00 | commit 2025-03-14T13:23:56+08:00 | chore: update deps
+e81feb4 | author 2025-03-14T13:23:08+08:00 | commit 2025-03-14T13:23:08+08:00 | feat: expose command entries
+418c4f1 | author 2025-03-10T16:33:13+08:00 | commit 2025-03-10T16:33:13+08:00 | chore: release v24.1.0
+1be1211 | author 2025-03-10T16:33:05+08:00 | commit 2025-03-10T16:33:05+08:00 | build: inline less dependencies
+f328fe7 | author 2025-03-10T16:24:33+08:00 | commit 2025-03-10T16:24:33+08:00 | chore: release v24.0.0
+b832b70 | author 2025-03-10T16:23:55+08:00 | commit 2025-03-10T16:23:55+08:00 | feat!: drop CJS, now it's ESM-only
+fbd6a19 | author 2025-03-10T16:22:39+08:00 | commit 2025-03-10T16:22:39+08:00 | chore: remove fs-extra
+ae15b07 | author 2025-03-10T16:21:37+08:00 | commit 2025-03-10T16:21:37+08:00 | chore: update deps
+a948b8b | author 2025-02-12T04:33:01+01:00 | commit 2025-02-12T11:33:01+08:00 | feat: replace picocolors with ansis (#259)
+3797d46 | author 2025-02-03T13:20:01+01:00 | commit 2025-02-03T20:20:01+08:00 | docs: update `How` section (#258)
+4d15f4e | author 2025-01-31T05:01:19+01:00 | commit 2025-01-31T12:01:19+08:00 | docs: add info about `bun.lock` (#257)
+f702f90 | author 2025-01-30T17:26:52+08:00 | commit 2025-01-30T17:26:52+08:00 | chore: release v23.3.1
+e19af36 | author 2025-01-30T10:26:31+01:00 | commit 2025-01-30T17:26:31+08:00 | feat: support frozen production install (#255)
+f8e3f20 | author 2025-01-25T22:13:50+08:00 | commit 2025-01-25T22:13:50+08:00 | chore: release v23.3.0
+7deab8b | author 2025-01-25T22:13:43+08:00 | commit 2025-01-25T22:13:43+08:00 | chore: update deps
+54d8dfb | author 2025-01-25T23:12:50+09:00 | commit 2025-01-25T22:12:50+08:00 | feat: add bash completion (#241)
+76d3540 | author 2025-01-25T15:12:14+01:00 | commit 2025-01-25T22:12:14+08:00 | feat: add support for production install (#251)
+59f70ff | author 2025-01-09T15:01:15+08:00 | commit 2025-01-09T15:01:15+08:00 | chore: update tests
+b232977 | author 2025-01-09T14:45:14+08:00 | commit 2025-01-09T14:45:14+08:00 | chore: release v23.2.0
+f9b59ab | author 2025-01-09T14:44:46+08:00 | commit 2025-01-09T14:44:46+08:00 | chore: update deps
+df87e84 | author 2024-12-22T02:33:58+08:00 | commit 2024-12-22T02:33:58+08:00 | chore: lint
+d3481d5 | author 2024-12-22T02:31:30+08:00 | commit 2024-12-22T02:31:30+08:00 | chore: release v0.23.2
+c103874 | author 2024-12-22T02:31:20+08:00 | commit 2024-12-22T02:31:20+08:00 | chore: update deps
+3ec8a4b | author 2024-12-22T02:30:16+08:00 | commit 2024-12-22T02:30:16+08:00 | chore: bump ` package-manager-detector` to `v0.2.8` (#245)
+fc6a58b | author 2024-11-19T08:24:13+08:00 | commit 2024-11-19T08:24:13+08:00 | chore: release v0.23.1
+1004e62 | author 2024-11-19T08:24:01+08:00 | commit 2024-11-19T08:24:01+08:00 | chore: update deps
+2c544a6 | author 2024-11-14T13:20:25+08:00 | commit 2024-11-14T13:20:25+08:00 | feat(nr): add sorting configuration option to Fzf (#239)
+acb0f7a | author 2024-11-14T13:19:57+08:00 | commit 2024-11-14T13:19:57+08:00 | fix: nr command lastRunCommand not work (#238)
+37f8b1b | author 2024-09-09T21:49:15+08:00 | commit 2024-09-09T15:49:15+02:00 | chore(runner): delete useless if-statement used to print version info (#233)
+07163df | author 2024-08-27T03:06:46+02:00 | commit 2024-08-27T03:06:46+02:00 | chore: update lock
+389a478 | author 2024-08-27T03:06:26+02:00 | commit 2024-08-27T03:06:26+02:00 | chore: release v0.23.0
+3d32313 | author 2024-08-27T03:05:25+02:00 | commit 2024-08-27T03:05:25+02:00 | feat!: `parseNi` etc. now return `ResolvedCommand` object instead of string, migrate to `tinyexec` (#231)
+4066f51 | author 2024-08-26T19:25:24+02:00 | commit 2024-08-26T19:25:24+02:00 | chore: setup lint-staged and typecheck
+4aeeaaa | author 2024-08-26T19:10:44+02:00 | commit 2024-08-26T19:10:44+02:00 | chore: update deps
+a821180 | author 2024-08-26T19:10:11+02:00 | commit 2024-08-26T19:10:11+02:00 | chore: update deps
+06edcd5 | author 2024-08-15T19:11:09+02:00 | commit 2024-08-15T19:11:09+02:00 | chore: update `pkg.pr.new` gh action (#230)
+0762cff | author 2024-08-14T21:03:06+02:00 | commit 2024-08-14T21:03:06+02:00 | chore: add `pkg.pr.new` (#229)
+bc82974 | author 2024-08-14T20:15:54+02:00 | commit 2024-08-14T20:15:54+02:00 | chore: use `tinyglobby` (#228)
+8133faa | author 2024-08-14T19:32:30+02:00 | commit 2024-08-14T19:32:30+02:00 | chore: use `package-manager-detector` (#227)
+a1a2cf2 | author 2024-08-14T17:24:54+02:00 | commit 2024-08-14T17:24:54+02:00 | chore: replace `kleur` with `picocolors` (#226)
+3daf420 | author 2024-08-14T17:23:59+02:00 | commit 2024-08-14T17:23:59+02:00 | chore: bump `pnpm` to `v9.7.1` (#225)
+d7a598e | author 2024-08-14T17:06:11+02:00 | commit 2024-08-14T17:06:11+02:00 | chore: release v0.22.4
+69f959f | author 2024-08-14T17:05:00+02:00 | commit 2024-08-14T17:05:00+02:00 | fix: revert to v0.22.1
+cf8d35a | author 2024-08-14T16:44:15+02:00 | commit 2024-08-14T16:44:15+02:00 | chore: release v0.22.3
+939e80e | author 2024-08-14T16:44:02+02:00 | commit 2024-08-14T16:44:02+02:00 | chore: fix build
+af1b1be | author 2024-08-14T16:41:45+02:00 | commit 2024-08-14T16:41:45+02:00 | fix: move back to `@jsdevtools/ez-spawn`, fix #224
+bbe28d0 | author 2024-08-14T14:56:03+02:00 | commit 2024-08-14T14:56:03+02:00 | chore: release v0.22.2
+98459c3 | author 2024-08-14T14:55:46+02:00 | commit 2024-08-14T14:55:46+02:00 | chore: update deps
+cfc84ce | author 2024-08-14T14:55:08+02:00 | commit 2024-08-14T14:55:08+02:00 | chore: reduce bundle size (#220)
+cec54ff | author 2024-08-09T05:39:59+02:00 | commit 2024-08-09T05:39:59+02:00 | chore: release v0.22.1
+ec8b624 | author 2024-08-09T05:39:47+02:00 | commit 2024-08-09T05:39:47+02:00 | chore: update snap
+1cafe4c | author 2024-08-09T05:39:41+02:00 | commit 2024-08-09T05:39:41+02:00 | chore: update deps
+1328295 | author 2024-08-09T05:38:39+02:00 | commit 2024-08-09T05:38:39+02:00 | fix: `bun x` instead of `bunx` (#219)
+abaf012 | author 2024-07-25T09:12:17-07:00 | commit 2024-07-25T18:12:17+02:00 | chore: remove unused dev dependency (#217)
+c408ee6 | author 2024-07-24T10:04:11+01:00 | commit 2024-07-24T11:04:11+02:00 | feat: support environment variables for ni config (#216)
+d1584cf | author 2024-07-13T13:45:08+02:00 | commit 2024-07-13T13:45:08+02:00 | docs: missing CLI help text (#215)
+771c5f7 | author 2024-07-13T09:34:14+02:00 | commit 2024-07-13T09:34:14+02:00 | chore: fix ci permissions
+90495b0 | author 2024-07-13T09:31:42+02:00 | commit 2024-07-13T09:31:42+02:00 | chore: release v0.22.0
+495ff8c | author 2024-07-13T09:31:38+02:00 | commit 2024-07-13T09:31:38+02:00 | chore: downgrade `find-up`
+7787a59 | author 2024-07-13T10:29:02+03:00 | commit 2024-07-13T09:29:02+02:00 | feat: interactive package management (#202)
+f8edb48 | author 2024-07-13T09:27:15+02:00 | commit 2024-07-13T09:27:15+02:00 | chore: fix tests
+bc03c58 | author 2024-07-13T09:21:48+02:00 | commit 2024-07-13T09:21:54+02:00 | chore: update ci
+e0816f8 | author 2024-07-13T15:58:38+09:00 | commit 2024-07-13T08:58:38+02:00 | fix(bun): incorrect bun frozen-lockfile command (#214)
+bf9af61 | author 2024-07-13T08:57:51+02:00 | commit 2024-07-13T08:57:51+02:00 | chore: update deps
+c929426 | author 2024-07-13T14:56:00+08:00 | commit 2024-07-13T08:56:00+02:00 | chore: Use `tsx` directly instead of via `esno` (#213)
+fe16bf7 | author 2024-06-26T18:49:42+08:00 | commit 2024-06-26T12:49:42+02:00 | refactor: replace `execa` with `ezspawn` (#211)
+a3fa6d1 | author 2024-05-12T04:37:53+02:00 | commit 2024-05-12T04:37:53+02:00 | chore: delete FUNDING.yml
+95d4638 | author 2024-03-03T17:08:35-05:00 | commit 2024-03-03T23:08:35+01:00 | docs: add asdf plugin instructions (#205)
+34bc2cd | author 2024-02-18T15:10:17+08:00 | commit 2024-02-18T08:10:17+01:00 | docs: allow copy for install command (#204)
+9fb5b2d | author 2024-01-31T23:29:16+08:00 | commit 2024-01-31T16:29:16+01:00 | fix: packager detect tests are not running (#199)
+1ad74b0 | author 2023-12-22T10:51:10+08:00 | commit 2023-12-22T03:51:10+01:00 | docs: set custom config file path in PowerShell (#196)
+1fbd357 | author 2023-11-27T15:44:16+01:00 | commit 2023-11-27T15:44:16+01:00 | chore: release v0.21.12
+3599d7a | author 2023-11-27T15:44:08+01:00 | commit 2023-11-27T15:44:08+01:00 | chore: update deps
+2fbcea6 | author 2023-11-27T17:43:33+03:00 | commit 2023-11-27T15:43:33+01:00 | fix: properly detect and install `yarn@>1` and `pnpm@<7` (#190)
+1bb91b3 | author 2023-11-27T11:53:24+01:00 | commit 2023-11-27T11:53:24+01:00 | chore: release v0.21.11
+760598e | author 2023-11-27T18:53:08+08:00 | commit 2023-11-27T11:53:08+01:00 | fix: correctly override local agent (#188)
+4890f32 | author 2023-11-20T12:34:29+01:00 | commit 2023-11-20T12:34:29+01:00 | chore: release v0.21.10
+0d37c5c | author 2023-11-20T12:34:25+01:00 | commit 2023-11-20T12:34:25+01:00 | chore: update deps
+8812328 | author 2023-11-20T19:32:13+08:00 | commit 2023-11-20T12:32:13+01:00 | fix: .nirc may not exist (#186)
+7f4ff3f | author 2023-11-09T21:42:36+01:00 | commit 2023-11-09T21:42:36+01:00 | chore: release v0.21.9
+a7012df | author 2023-11-09T21:42:26+01:00 | commit 2023-11-09T21:42:26+01:00 | chore: update deps
+b616eb3 | author 2023-11-10T04:39:04+08:00 | commit 2023-11-09T21:39:04+01:00 | feat: support detect the range version of packageManager (#179)
+c200dc2 | author 2023-09-12T10:35:15+07:00 | commit 2023-09-12T11:35:15+08:00 | docs: add global flags documentation (#173)
+9e3c9a7 | author 2023-09-11T19:14:02+03:00 | commit 2023-09-12T00:14:33+08:00 | fix: `-v` flag not working for `yarn@berry` (#175)
+a3fc4d4 | author 2023-09-01T16:55:26-07:00 | commit 2023-09-02T01:55:26+02:00 | docs: update `bun update` command (#172)
+0e7a95a | author 2023-09-01T16:25:41+02:00 | commit 2023-09-01T16:25:41+02:00 | chore: release v0.21.8
+7a16514 | author 2023-09-01T16:25:37+02:00 | commit 2023-09-01T16:25:37+02:00 | feat(programmatic): allow passing custom `args`
+b6714ef | author 2023-09-01T11:37:43+02:00 | commit 2023-09-01T11:37:43+02:00 | chore: release v0.21.7
+3566e43 | author 2023-09-01T11:43:41+03:00 | commit 2023-09-01T10:43:41+02:00 | feat: add flag to show agent versions (#169)
+b351d57 | author 2023-09-01T16:25:55+08:00 | commit 2023-09-01T10:25:55+02:00 | fix: regex typo (#171)
+1649fe5 | author 2023-08-28T16:33:26+08:00 | commit 2023-08-28T10:33:26+02:00 | docs: update powershell instructions (#165)
+4fef03b | author 2023-08-23T12:00:23+02:00 | commit 2023-08-23T12:00:23+02:00 | chore: release v0.21.6
+4e97fdf | author 2023-08-23T12:00:17+02:00 | commit 2023-08-23T12:00:17+02:00 | chore: update deps
+63b6a88 | author 2023-08-23T15:24:18+05:30 | commit 2023-08-23T11:54:18+02:00 | feat: add `nu` support for bun (#167)
+0301e06 | author 2023-07-18T09:40:39+02:00 | commit 2023-07-18T09:40:39+02:00 | chore: release v0.21.5
+3ae42dd | author 2023-07-18T15:40:21+08:00 | commit 2023-07-18T09:40:21+02:00 | fix: if there are spaces in args, then wrap them with quotes (#160)
+17d8eeb | author 2023-07-18T09:34:27+02:00 | commit 2023-07-18T09:34:27+02:00 | feat: expose `getCliCommand` function (#164)
+7476403 | author 2023-07-18T09:33:20+02:00 | commit 2023-07-18T09:33:20+02:00 | chore: lint
+5a03822 | author 2023-07-18T09:31:47+02:00 | commit 2023-07-18T09:31:47+02:00 | chore: update deps
+7f5161b | author 2023-07-09T21:46:18+08:00 | commit 2023-07-09T15:46:18+02:00 | chore: update link (#163)
+d7951e7 | author 2023-06-07T21:04:40+02:00 | commit 2023-06-07T21:04:40+02:00 | chore: release v0.21.4
+a85cf15 | author 2023-06-07T21:04:19+02:00 | commit 2023-06-07T21:04:19+02:00 | chore: update deps
+3f86bf4 | author 2023-06-07T09:02:26-10:00 | commit 2023-06-07T21:02:26+02:00 | feat: silent programmatic usage (#151)
+5a32cd4 | author 2023-04-07T15:43:15+02:00 | commit 2023-04-07T15:43:15+02:00 | chore: release v0.21.3
+19fc5e1 | author 2023-04-07T15:29:48+02:00 | commit 2023-04-07T15:29:48+02:00 | chore: use forked version of prompts (#152)
+e59f002 | author 2023-03-29T13:37:07+02:00 | commit 2023-03-29T13:37:07+02:00 | chore: release v0.21.2
+0e196d0 | author 2023-03-29T19:36:38+08:00 | commit 2023-03-29T13:36:38+02:00 | fix: install specific version of agent (#149)
+acb53a7 | author 2023-03-29T11:30:44+02:00 | commit 2023-03-29T11:30:44+02:00 | chore: fix ci
+ced1ce4 | author 2023-03-29T11:29:07+02:00 | commit 2023-03-29T11:29:07+02:00 | chore: release v0.21.1
+868ca8a | author 2023-03-29T11:28:55+02:00 | commit 2023-03-29T11:28:55+02:00 | chore: lint
+fdb1a1f | author 2023-03-29T17:28:23+08:00 | commit 2023-03-29T11:28:23+02:00 | fix: errors caused by multiple processes writing files (#147)
+47c223d | author 2023-03-29T11:24:15+02:00 | commit 2023-03-29T11:24:15+02:00 | chore: release v0.21.0
+fbd872f | author 2023-03-29T11:24:09+02:00 | commit 2023-03-29T11:24:09+02:00 | chore: update deps
+ee46d5c | author 2023-03-29T11:22:56+02:00 | commit 2023-03-29T11:22:56+02:00 | fix!: rename `nix` to `nlx`
+4cd9e65 | author 2023-03-26T17:29:47+08:00 | commit 2023-03-26T11:29:47+02:00 | perf: optimize code performance (#148)
+d28d42d | author 2023-03-01T16:37:38+01:00 | commit 2023-03-01T16:37:38+01:00 | fix: windows cmd detection (#136)
+1a7e9e4 | author 2023-02-13T20:14:27+01:00 | commit 2023-02-13T20:14:27+01:00 | feat: add error message for unsupported commands/package managers (#129)
+5dd210b | author 2023-02-10T16:43:25+01:00 | commit 2023-02-10T16:43:25+01:00 | chore: release v0.20.0
+09f0c3e | author 2023-02-10T16:43:17+01:00 | commit 2023-02-10T16:43:17+01:00 | chore: update
+d17eb4c | author 2023-02-10T15:42:21+00:00 | commit 2023-02-10T16:42:21+01:00 | feat: rename nx to nix (#134)
+5265818 | author 2023-01-24T11:06:27-05:00 | commit 2023-01-24T17:06:27+01:00 | docs: add bunx to README (#133)
+f55903a | author 2023-01-20T13:16:36+01:00 | commit 2023-01-20T13:16:36+01:00 | chore: release v0.19.0
+78c070c | author 2023-01-20T13:16:31+01:00 | commit 2023-01-20T13:16:31+01:00 | chore: update deps
+0a13e1c | author 2023-01-20T20:14:02+08:00 | commit 2023-01-20T13:14:02+01:00 | feat: export agents (#124)
+be87d1c | author 2023-01-20T13:13:51+01:00 | commit 2023-01-20T13:13:51+01:00 | feat: add bunx as execute in bun (#128)
+6d544f9 | author 2023-01-20T20:13:42+08:00 | commit 2023-01-20T13:13:42+01:00 | feat: optional detect argument (#125)
+87452f6 | author 2022-12-19T20:58:22+08:00 | commit 2022-12-19T13:58:22+01:00 | chore: update readme for pnpm@7 (#123)
+769dfa3 | author 2022-11-17T15:01:14+08:00 | commit 2022-11-17T15:01:14+08:00 | chore: release v0.18.8
+433153a | author 2022-11-17T14:48:32+08:00 | commit 2022-11-17T15:01:08+08:00 | chore: release v0.18.7
+edde8a3 | author 2022-11-17T14:48:04+08:00 | commit 2022-11-17T14:48:04+08:00 | fix(yarn): use npx for execute(yarn 1) (#116)
+6779f59 | author 2022-11-16T18:24:39+08:00 | commit 2022-11-16T18:24:39+08:00 | chore: release v0.18.6
+00b7706 | author 2022-11-16T18:24:32+08:00 | commit 2022-11-16T18:24:32+08:00 | chore: update deps
+5124e06 | author 2022-11-16T07:19:48-03:00 | commit 2022-11-16T18:19:48+08:00 | fix: types when using package programmatically (#115)
+36e8721 | author 2022-11-09T00:25:14+08:00 | commit 2022-11-09T00:25:14+08:00 | chore: release v0.18.5
+c9aa7a9 | author 2022-11-09T00:25:11+08:00 | commit 2022-11-09T00:25:11+08:00 | fix(nr): suggestion order
+70a9ec4 | author 2022-11-09T00:20:10+08:00 | commit 2022-11-09T00:20:10+08:00 | chore: release v0.18.4
+70bfafc | author 2022-11-09T00:19:50+08:00 | commit 2022-11-09T00:19:50+08:00 | chore: update deps
+c8ecaca | author 2022-11-09T00:17:25+08:00 | commit 2022-11-09T00:17:25+08:00 | feat(nr): support fuzzy matching (#113)
+51d95d5 | author 2022-10-26T13:40:37+08:00 | commit 2022-10-26T13:40:37+08:00 | chore: release v0.18.3
+a2f9577 | author 2022-10-26T13:40:17+08:00 | commit 2022-10-26T13:40:17+08:00 | fix: display help before detect agent (#111)
+f502149 | author 2022-10-16T15:09:22+08:00 | commit 2022-10-16T15:09:22+08:00 | docs: never recommend to uninstall eslint ;) (#108)
+7e942f1 | author 2022-10-06T06:26:55+09:00 | commit 2022-10-06T05:26:55+08:00 | test: add missing yarn berry test (#105)
+6302280 | author 2022-09-30T01:41:10+08:00 | commit 2022-09-30T01:41:10+08:00 | chore: release v0.18.2
+f70c5aa | author 2022-09-30T01:41:08+08:00 | commit 2022-09-30T01:41:08+08:00 | chore: fix import
+d1ef17d | author 2022-09-30T01:37:50+08:00 | commit 2022-09-30T01:37:50+08:00 | chore: release v0.18.1
+e2347be | author 2022-09-30T01:37:42+08:00 | commit 2022-09-30T01:37:42+08:00 | chore: update deps
+ff55ec6 | author 2022-09-30T00:51:28+08:00 | commit 2022-09-30T00:51:28+08:00 | feat: `--help` argument (#103)
+2c3ca54 | author 2022-08-31T18:24:47+02:00 | commit 2022-09-01T00:24:47+08:00 | docs: Updated PowerShell information in README (#100)
+f814583 | author 2022-08-31T03:03:21+08:00 | commit 2022-08-31T03:03:21+08:00 | chore: fix import
+4ad10a2 | author 2022-08-31T03:02:28+08:00 | commit 2022-08-31T03:02:28+08:00 | chore: release v0.18.0
+d6dbd45 | author 2022-08-31T03:00:35+08:00 | commit 2022-08-31T03:00:35+08:00 | docs: make it less confusing, close #95
+820fdda | author 2022-08-31T02:55:38+08:00 | commit 2022-08-31T02:55:52+08:00 | fix(nr): limit command description length, close #93
+0444ae8 | author 2022-08-31T02:47:07+08:00 | commit 2022-08-31T02:55:52+08:00 | fix: use `tmpdir()` to store data, close #86, close #98
+b285939 | author 2022-08-31T02:43:09+08:00 | commit 2022-08-31T02:43:09+08:00 | docs: update install page links (#99)
+fe03357 | author 2022-07-24T19:31:41+08:00 | commit 2022-07-24T19:31:41+08:00 | docs: add equivalent commands for Yarn berry (#94)
+6cb2334 | author 2022-07-15T03:57:49+08:00 | commit 2022-07-15T03:57:49+08:00 | chore: release v0.17.2
+299d8e7 | author 2022-07-14T22:57:13+03:00 | commit 2022-07-15T03:57:13+08:00 | fix(bun): lowercase -D paremeter if the agent is bun (#90)
+6a229cd | author 2022-07-14T23:38:22+08:00 | commit 2022-07-14T23:38:22+08:00 | chore: release v0.17.1
+a4e1c49 | author 2022-07-14T23:38:17+08:00 | commit 2022-07-14T23:38:17+08:00 | fix: `bun.lockb` takes higher priority
+85f8ff1 | author 2022-07-14T22:55:20+08:00 | commit 2022-07-14T22:55:20+08:00 | chore: release v0.17.0
+a114c51 | author 2022-07-14T22:55:14+08:00 | commit 2022-07-14T22:55:14+08:00 | chore: update deps
+8b49c53 | author 2022-07-14T22:44:17+08:00 | commit 2022-07-14T22:44:17+08:00 | docs: update example
+f6bec07 | author 2022-07-14T17:42:45+03:00 | commit 2022-07-14T22:42:45+08:00 | feat: support `bun` (#89)
+c59380c | author 2022-06-29T19:13:24+08:00 | commit 2022-06-29T19:13:24+08:00 | chore: update deps
+0a3c702 | author 2022-06-25T10:46:50+08:00 | commit 2022-06-25T10:46:50+08:00 | release v0.16.3
+5f8abed | author 2022-06-11T09:36:21+03:00 | commit 2022-06-11T14:36:21+08:00 | feat: detect `npm-shrinkwrap.json` as npm project (#79)
+7fe6128 | author 2022-06-06T23:33:45+02:00 | commit 2022-06-07T05:33:45+08:00 | docs: update PowerShell comment (#78)
+2880a52 | author 2022-05-08T11:33:03+08:00 | commit 2022-05-08T11:33:03+08:00 | docs: note about pwoershell
+3228132 | author 2022-05-01T11:47:46+08:00 | commit 2022-05-01T11:47:46+08:00 | release v0.16.2
+2e32025 | author 2022-05-01T11:47:38+08:00 | commit 2022-05-01T11:47:38+08:00 | fix: esm dirname
+b564dda | author 2022-05-01T11:44:11+08:00 | commit 2022-05-01T11:44:11+08:00 | chore: fix ci
+c726127 | author 2022-05-01T11:42:41+08:00 | commit 2022-05-01T11:42:41+08:00 | release v0.16.1
+047a497 | author 2022-05-01T11:42:02+08:00 | commit 2022-05-01T11:42:02+08:00 | chore: fix ci
+bb2469e | author 2022-05-01T11:41:19+08:00 | commit 2022-05-01T11:41:19+08:00 | chore: fix linter
+ba3c9ac | author 2022-05-01T11:39:53+08:00 | commit 2022-05-01T11:39:53+08:00 | release v0.16.0
+0cbc70c | author 2022-05-01T11:39:41+08:00 | commit 2022-05-01T11:39:41+08:00 | feat: support pnpm v7
+135a5f1 | author 2022-05-01T11:31:29+08:00 | commit 2022-05-01T11:31:29+08:00 | chore: switch to unbuild
+b8225bd | author 2022-05-01T11:17:16+08:00 | commit 2022-05-01T11:17:16+08:00 | chore: update ci
+121a9cd | author 2022-05-01T11:12:34+08:00 | commit 2022-05-01T11:12:34+08:00 | chore: upgrade node version
+d3dc061 | author 2022-05-01T11:08:09+08:00 | commit 2022-05-01T11:08:09+08:00 | release v0.15.0
+1ae5896 | author 2022-05-01T11:07:50+08:00 | commit 2022-05-01T11:07:50+08:00 | chore: update deps
+3355a81 | author 2022-05-01T11:06:10+08:00 | commit 2022-05-01T11:06:10+08:00 | fix: prefer mjs for cli
+af19dc0 | author 2022-05-01T10:58:44+08:00 | commit 2022-05-01T10:58:44+08:00 | feat: new `na` command
+3a63f07 | author 2022-05-01T10:52:57+08:00 | commit 2022-05-01T10:52:57+08:00 | fix: forward args for `ni`, close #73
+a150c9a | author 2022-03-27T16:33:21+08:00 | commit 2022-03-27T16:33:21+08:00 | release v0.14.0
+ebd99a1 | author 2022-03-27T16:33:13+08:00 | commit 2022-03-27T16:33:13+08:00 | chore: apply lint
+16c8cba | author 2022-03-27T16:30:47+08:00 | commit 2022-03-27T16:30:47+08:00 | chore: update deps
+3c0d769 | author 2022-03-27T16:29:27+08:00 | commit 2022-03-27T16:29:27+08:00 | feat: new `nun` command for uninstall (#69)
+612d02a | author 2022-03-11T02:16:46+08:00 | commit 2022-03-11T02:16:46+08:00 | chore: update some commands for pnpm (#65)
+eeca4bb | author 2022-02-22T12:56:13+08:00 | commit 2022-02-22T12:56:13+08:00 | release v0.13.2
+8cb92e3 | author 2022-02-22T12:56:10+08:00 | commit 2022-02-22T12:56:10+08:00 | fix: do not list yarn@berry in prompts
+09a91ef | author 2022-02-21T15:28:45+08:00 | commit 2022-02-21T15:28:45+08:00 | chore: update link
+16222e5 | author 2022-02-21T15:27:14+08:00 | commit 2022-02-21T15:27:14+08:00 | release v0.13.1
+c515bfb | author 2022-02-21T15:27:00+08:00 | commit 2022-02-21T15:27:00+08:00 | fix: mistake argument for findUp function (#64)
+73f13ef | author 2022-02-16T20:49:59+08:00 | commit 2022-02-16T20:49:59+08:00 | docs: note about packageManager field
+a97bd69 | author 2022-02-16T20:49:54+08:00 | commit 2022-02-16T20:49:54+08:00 | docs: note about packageManager field

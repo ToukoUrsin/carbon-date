@@ -1,0 +1,300 @@
+97d7080 | author 2026-12-15T11:14:10-08:00 | commit 2026-12-15T11:14:10-08:00 | Clean up some conflicting type declarations and unused variables.
+7ab3ec4 | author 2026-12-15T10:53:16-08:00 | commit 2026-12-15T10:53:16-08:00 | _O or -O followed by -o does not ask whether to overwrite file.
+0431d85 | author 2026-12-15T09:53:19-08:00 | commit 2026-12-15T09:53:19-08:00 | findgtags should not quit on non-ABORT signals.
+33fa261 | author 2026-12-15T09:50:32-08:00 | commit 2026-12-15T09:50:32-08:00 | Don't print raw control chars in ! and | commands.
+6012b77 | author 2026-12-14T23:06:37-08:00 | commit 2026-12-14T23:06:37-08:00 | Make pipe command use $SHELL and $LESS_SHELL_COPTION.
+b39b9f1 | author 2026-12-14T22:45:41-08:00 | commit 2026-12-14T22:45:41-08:00 | With --no-paste, ignore pasted input even if preceded by ^V.
+e2620a9 | author 2026-12-14T22:29:22-08:00 | commit 2026-12-14T22:29:22-08:00 | Fix failure to create history file if XDG_STATE_HOME does not exist.
+bdd3827 | author 2026-12-14T20:40:17-08:00 | commit 2026-12-14T20:40:17-08:00 | Make F mode update display if file is truncated.
+86d5f6f | author 2026-12-14T20:14:19-08:00 | commit 2026-12-14T20:14:19-08:00 | Fix '' diplaying file at wrong position.
+1eac33d | author 2026-12-14T17:01:17-08:00 | commit 2026-12-14T17:01:17-08:00 | Fix duplicate header lines after G in short file.
+896a160 | author 2026-12-14T16:29:40-08:00 | commit 2026-12-14T16:29:40-08:00 | Fix search highlight if match appears after multibyte char.
+b7bf2f2 | author 2026-12-14T14:02:52-08:00 | commit 2026-12-14T14:02:52-08:00 | Fix possible output corruption due to interrupted write.
+758617f | author 2026-12-14T13:49:08-08:00 | commit 2026-12-14T13:49:08-08:00 | Fix OSC 8 hyperlink which crosses right margin using -SR.
+08708e8 | author 2026-12-14T12:24:52-08:00 | commit 2026-12-14T12:24:52-08:00 | Fix bad wrapping with --wordwrap.
+7cbd81f | author 2026-12-14T12:03:48-08:00 | commit 2026-12-14T12:03:48-08:00 | Fix bad handling of "extra" string in lesskey files.
+bbad6af | author 2026-12-14T11:48:41-08:00 | commit 2026-12-14T11:48:41-08:00 | Fix issues reopening a /proc-type file.
+7627dff | author 2026-12-14T11:28:12-08:00 | commit 2026-12-14T11:28:12-08:00 | Don't cache line numbers for unterminated lines.
+9b39585 | author 2026-12-14T10:17:02-08:00 | commit 2026-12-14T10:17:02-08:00 | Fix case where LESSOPEN starts with "||-" and produces no output.
+b27e5fe | author 2026-12-14T10:03:07-08:00 | commit 2026-12-14T10:03:07-08:00 | Fix possible buffer overflow in shell_unquote.
+e8c0f46 | author 2026-12-14T09:37:32-08:00 | commit 2026-12-14T09:37:32-08:00 | Prepend "./" to relative filename only if it begins with "-" or "+".
+ae6efc5 | author 2026-12-13T21:50:01-08:00 | commit 2026-12-13T21:50:01-08:00 | Fix hang if numeric option is listed in LESS_UNSUPPORT.
+d76558a | author 2026-12-13T21:39:39-08:00 | commit 2026-12-13T21:39:39-08:00 | Force sc_height to be at least 2.
+3f32bce | author 2026-12-13T21:34:30-08:00 | commit 2026-12-13T21:34:30-08:00 | Fix buffer overflow in TAB filename completion.
+a9aa3a0 | author 2026-12-13T18:17:11-08:00 | commit 2026-12-13T18:17:11-08:00 | Fix use-after-free if cannot re-open current file.
+8127e1b | author 2026-12-13T17:58:21-08:00 | commit 2026-12-13T17:58:21-08:00 | Fix use-after-free if :e cmd mentions same file more than once.
+2ed5e56 | author 2026-12-13T17:46:36-08:00 | commit 2026-12-13T17:46:36-08:00 | Fix hang on "less -+5" introduced by 1709838f64bf5389c5b18bd68edb850722dd6314.
+751c203 | author 2026-12-13T12:19:53-08:00 | commit 2026-12-13T12:19:53-08:00 | Fix loss of some settings when exiting help.
+5695b7e | author 2026-12-13T12:03:51-08:00 | commit 2026-12-13T12:03:51-08:00 | Doc.
+ec0a53f | author 2026-12-13T11:55:47-08:00 | commit 2026-12-13T11:55:47-08:00 | Fix a couple of issues with history file.
+bc93452 | author 2026-12-13T11:47:39-08:00 | commit 2026-12-13T11:47:39-08:00 | If SIGINT or SIGHUP arrives while we're quitting, don't reenter quit().
+3caaa1e | author 2026-12-13T11:41:24-08:00 | commit 2026-12-13T11:41:24-08:00 | Print error message on attempt to use -+ or --+ on string-valued option.
+6923386 | author 2026-12-13T11:30:11-08:00 | commit 2026-12-13T11:30:11-08:00 | Fix inconsistent handling of numeric options.
+1709838 | author 2026-12-13T11:28:38-08:00 | commit 2026-12-13T11:28:38-08:00 | Allow -+ and --+ option syntax to work on numeric options.
+423b58e | author 2026-12-13T10:52:50-08:00 | commit 2026-12-13T10:52:50-08:00 | Fix inconsistent state after entering invalid search pattern.
+524167b | author 2026-12-13T10:37:46-08:00 | commit 2026-12-13T10:37:46-08:00 | Fix bug parsing unknown option name in LESS_UNSUPPORT.
+1df5cac | author 2026-12-12T22:37:22-08:00 | commit 2026-12-12T22:37:22-08:00 | Fix some small and rare memory leaks.
+3b37897 | author 2026-12-12T22:03:07-08:00 | commit 2026-12-12T22:03:07-08:00 | Fix issue moving up/down in cmd list if cmd is longer than 2048 bytes.
+cbcd84d | author 2026-12-12T21:53:31-08:00 | commit 2026-12-12T21:53:31-08:00 | Fix some edge cases in parsing a tags file.
+d940a58 | author 2026-12-12T21:52:06-08:00 | commit 2026-12-12T21:52:06-08:00 | Fix bug where fractional part of number is retained across commands.
+2feeb82 | author 2026-12-12T19:27:28-08:00 | commit 2026-12-12T19:27:28-08:00 | Fix bug pasting multibyte chars with --no-paste.
+6ab2e40 | author 2026-12-12T19:01:01-08:00 | commit 2026-12-12T19:01:01-08:00 | Fix G command with -s and unterminated final line.
+6e15c48 | author 2026-12-12T18:42:29-08:00 | commit 2026-12-12T18:42:29-08:00 | Fix possible array overflow when resizing screen.
+b1a4145 | author 2026-12-12T18:23:01-08:00 | commit 2026-12-12T18:23:01-08:00 | Make %g in prompt prepend "./" to relative path names.
+d4ae7b0 | author 2026-12-12T18:13:31-08:00 | commit 2026-12-12T18:13:31-08:00 | Don't let ^C during pipe command kill less.
+9c3256f | author 2026-12-12T17:50:00-08:00 | commit 2026-12-12T17:50:00-08:00 | Disallow -T option when in SECURE mode.
+b7305c9 | author 2026-12-12T14:49:17-08:00 | commit 2026-12-12T14:49:17-08:00 | Fix some integer overflows when using ridiculous right shift values.
+379eff4 | author 2026-12-12T14:40:17-08:00 | commit 2026-12-12T14:40:17-08:00 | %x escape in prompt should use printable form of filename chars.
+34786f9 | author 2026-12-12T14:18:57-08:00 | commit 2026-12-12T14:18:57-08:00 | Doc.
+4da55d0 | author 2026-12-12T13:53:31-08:00 | commit 2026-12-12T13:53:31-08:00 | Fix PCRE1 search with more than 5 parentheses.
+5de1cf2 | author 2026-12-12T13:41:05-08:00 | commit 2026-12-12T13:41:05-08:00 | Fix bad ctrl-S subpattern matching.
+4a79ec2 | author 2026-12-12T13:25:35-08:00 | commit 2026-12-12T13:25:35-08:00 | Fix bug in filtering with --no-search-header-columns.
+4002a21 | author 2026-12-12T11:17:13-08:00 | commit 2026-12-12T11:17:13-08:00 | Fix error handling in parsing LESSANSIOSCALLOW.
+7de809e | author 2026-12-12T11:00:46-08:00 | commit 2026-12-12T11:00:46-08:00 | Fix bad display of invalid OSC 8 sequence.
+686f2fd | author 2026-12-12T10:49:32-08:00 | commit 2026-12-12T10:49:32-08:00 | Fix bad OSC 8 escape sequence when multibyte URL is partially shifted.
+cf05b60 | author 2026-12-12T10:29:49-08:00 | commit 2026-12-12T10:29:49-08:00 | Fix horizontal shift of colored text containing overstrikes.
+fbdd1ea | author 2026-12-12T10:08:05-08:00 | commit 2026-12-12T10:08:05-08:00 | Fix bug in removing malformed escape sequences.
+546b996 | author 2026-12-12T09:47:29-08:00 | commit 2026-12-12T09:47:29-08:00 | Fix hang in longest_line_width.
+74ae33d | author 2026-12-11T22:22:23-08:00 | commit 2026-12-11T22:22:23-08:00 | Doc.
+d5e7d8f | author 2026-12-11T22:17:38-08:00 | commit 2026-12-11T22:17:38-08:00 | Don't allocate memory in SIGUSR1 handler.
+472258e | author 2026-12-11T22:02:00-08:00 | commit 2026-12-11T22:02:00-08:00 | Fix potential race when clearing filters from SIGINT.
+a9aaaa3 | author 2026-12-11T21:46:57-08:00 | commit 2026-12-11T21:46:57-08:00 | Fix use-after-free error when saving file marks.
+e067002 | author 2026-12-11T12:55:36-08:00 | commit 2026-12-11T12:55:36-08:00 | Doc.
+c798082 | author 2026-12-11T12:33:28-08:00 | commit 2026-12-11T12:33:28-08:00 | Fix incorrect detection of when color change is not needed.
+57adb28 | author 2026-12-11T12:08:03-08:00 | commit 2026-12-11T12:08:03-08:00 | Fix case where LESSOPEN script is run more than once on same file.
+62324a2 | author 2026-12-11T12:01:44-08:00 | commit 2026-12-11T12:01:44-08:00 | Fix cases where new file is opened without closing old file.
+15933aa | author 2026-12-11T11:45:58-08:00 | commit 2026-12-11T11:45:58-08:00 | Fix case where terminal deinit can be sent without previously sending init.
+7567854 | author 2026-12-11T10:21:32-08:00 | commit 2026-12-11T10:21:32-08:00 | Fix signed char issue if intr_char >= 0x80.
+d23a233 | author 2026-12-11T10:12:37-08:00 | commit 2026-12-11T10:12:37-08:00 | Fix missing search mark in status column when scrolling backwards.
+409ec53 | author 2026-12-11T09:59:30-08:00 | commit 2026-12-11T09:59:30-08:00 | Fix bad handling of malformed UTF-8 at end of file without newline.
+36cc1b0 | author 2026-12-11T09:44:02-08:00 | commit 2026-12-11T09:44:02-08:00 | Fix "cannot seek" message using % command on empty file.
+5bcf9a7 | author 2026-12-10T16:46:54-08:00 | commit 2026-12-10T16:46:54-08:00 | Doc.
+43d4696 | author 2026-12-10T16:36:42-08:00 | commit 2026-12-10T16:36:42-08:00 | More fixes for column-to-position mapping.
+98558dc | author 2026-12-10T16:06:40-08:00 | commit 2026-12-10T16:06:40-08:00 | Fix a few minor issues.
+e6f00d5 | author 2026-12-10T15:52:07-08:00 | commit 2026-12-10T15:52:07-08:00 | Fix some problems searching with header columns enabled.
+eb78c5e | author 2026-12-10T11:56:20-08:00 | commit 2026-12-10T11:56:20-08:00 | Fix search display if match is at end of long line.
+4a0b01f | author 2026-12-10T11:24:44-08:00 | commit 2026-12-10T11:24:44-08:00 | Fix bad search results with --no-search-header-lines and -n.
+72d6411 | author 2026-12-10T10:35:42-08:00 | commit 2026-12-10T10:35:42-08:00 | Fix invalid shift state using ESC-RIGHTARROW.
+0c87ff9 | author 2026-12-10T10:17:36-08:00 | commit 2026-12-10T10:17:36-08:00 | Fix loss of .lesskey data if LESSKEY_CONTENT uses ${...}.
+5360512 | author 2026-12-10T10:15:46-08:00 | commit 2026-12-10T10:15:46-08:00 | Fix divide by zero error using %D in prompt.
+5f8c043 | author 2026-12-07T20:07:57-08:00 | commit 2026-12-07T20:07:57-08:00 | Doc.
+94c61cc | author 2026-12-07T19:58:19-08:00 | commit 2026-12-07T19:58:19-08:00 | Minor messaging change in "make check".
+e853884 | author 2026-12-07T19:55:15-08:00 | commit 2026-12-07T19:55:15-08:00 | Minor style change.
+7bb67b3 | author 2026-12-07T16:09:21-08:00 | commit 2026-12-07T16:09:21-08:00 | Doc.
+a659190 | author 2026-12-07T15:56:56-08:00 | commit 2026-12-07T15:56:56-08:00 | Fix some bugs mapping between file position and screen column.
+a7b68c3 | author 2026-12-06T16:10:34-08:00 | commit 2026-12-06T16:10:34-08:00 | Remove edst variable from cvt_text.
+3b7050a | author 2026-12-04T10:11:49-08:00 | commit 2026-12-04T10:11:49-08:00 | Doc.
+a94a96b | author 2026-12-03T15:44:14-08:00 | commit 2026-12-03T15:44:14-08:00 | Remove unnecessary duplicate code.
+eaf9974 | author 2026-12-03T15:24:46-08:00 | commit 2026-12-03T15:24:46-08:00 | Doc.
+4a925bb | author 2026-12-03T11:23:02-08:00 | commit 2026-12-03T11:23:02-08:00 | Fix potential divide by zero in muldiv/umuldiv.
+ccc3feb | author 2026-12-03T11:18:09-08:00 | commit 2026-12-03T11:18:09-08:00 | Fix potential table overflow in currline.
+2bafa54 | author 2026-12-03T11:13:42-08:00 | commit 2026-12-03T11:13:42-08:00 | Fix overflow when printing very large negative number.
+e526117 | author 2026-12-03T11:03:37-08:00 | commit 2026-12-03T11:03:37-08:00 | Fix integer overflow in longest_line_width.
+d573508 | author 2026-12-03T10:23:05-08:00 | commit 2026-12-03T10:23:05-08:00 | Fix 2 issues that can cause an out of bound read of the position table.
+8aab7c4 | author 2026-12-02T19:26:32-08:00 | commit 2026-12-02T19:26:32-08:00 | lesstest: set LESSTEST env var while creating or running a test.
+e9cc96e | author 2026-12-02T19:24:04-08:00 | commit 2026-12-02T19:24:04-08:00 | Doc.
+ab137e9 | author 2026-12-02T19:23:41-08:00 | commit 2026-12-02T19:23:41-08:00 | Open v715.
+9949a60 | author 2026-11-23T11:31:32-08:00 | commit 2026-11-23T11:31:32-08:00 | v714
+44789af | author 2026-11-22T13:38:23-08:00 | commit 2026-11-22T13:38:23-08:00 | Doc.
+7c301f4 | author 2026-11-22T12:34:19-08:00 | commit 2026-11-22T12:34:19-08:00 | Merge branch 'master' of https://github.com/gwsw/less
+d80ff5a | author 2026-11-21T22:19:39+00:00 | commit 2026-11-22T12:32:14-08:00 | edit: bound back_textlist null-skip to textlist start
+22c3075 | author 2026-11-22T11:39:21-08:00 | commit 2026-11-22T11:39:21-08:00 | Doc.
+fa97c4e | author 2026-11-22T16:43:27+00:00 | commit 2026-11-22T11:37:33-08:00 | modelines: preserve input when output is redirected
+276bc09 | author 2026-11-22T11:34:00-08:00 | commit 2026-11-22T11:34:00-08:00 | Fix bug seeking in a pipe.
+68312ff | author 2026-11-22T10:32:19-08:00 | commit 2026-11-22T10:32:19-08:00 | Doc.
+628cd30 | author 2026-11-22T10:14:37-08:00 | commit 2026-11-22T10:14:37-08:00 | Remove some old remnants of the obsolete lesskey program.
+7a9bcb3 | author 2026-11-21T18:45:56+00:00 | commit 2026-11-21T21:25:17-08:00 | input: handle job-control signals while waiting for preprocessors
+7a98450 | author 2026-11-21T21:13:53-08:00 | commit 2026-11-21T21:13:53-08:00 | Stop syncing logfile on write error.
+253bd0b | author 2026-11-21T21:53:55+00:00 | commit 2026-11-21T20:46:23-08:00 | log: keep reading after write failure
+6d07842 | author 2026-11-21T18:24:59+00:00 | commit 2026-11-21T20:46:23-08:00 | log: report write failures instead of silently truncating captures
+dd8ac75 | author 2026-11-21T22:13:49+00:00 | commit 2026-11-21T20:45:26-08:00 | filename: include quoted meta-escape in lglob buffer size
+50f2af5 | author 2026-11-21T13:41:35-08:00 | commit 2026-11-21T13:41:35-08:00 | Doc (help file).
+2932711 | author 2026-11-21T16:38:08+00:00 | commit 2026-11-21T10:03:35-08:00 | follow: use the opened file's identity to detect rotation
+27c3fa9 | author 2026-11-21T16:26:02+00:00 | commit 2026-11-21T10:02:00-08:00 | display: avoid hangs when prefixes consume the terminal width
+dcb41a0 | author 2026-11-21T10:00:37-08:00 | commit 2026-11-21T10:00:37-08:00 | Minor style change (don't mix lbool and int).
+4b26870 | author 2026-11-21T16:16:18+00:00 | commit 2026-11-21T09:59:48-08:00 | history: preserve existing history when saving fails
+94413be | author 2026-11-21T16:09:05+00:00 | commit 2026-11-21T09:55:49-08:00 | output: keep file errors out of redirected stdout
+0c87750 | author 2026-11-21T09:45:54-08:00 | commit 2026-11-21T09:45:54-08:00 | Fix bad #include handling that removed call to nl_langinfo.
+17ac143 | author 2026-11-20T09:57:24-08:00 | commit 2026-11-20T09:57:24-08:00 | Open v714.
+880518a | author 2026-11-19T13:06:43-08:00 | commit 2026-11-19T13:06:43-08:00 | v713
+4383398 | author 2026-11-19T12:47:03-08:00 | commit 2026-11-19T12:47:03-08:00 | Doc.
+f5facbd | author 2026-11-19T10:48:34-08:00 | commit 2026-11-19T10:48:34-08:00 | Rearrange open_tty() to be a bit more readable.
+8b85cd1 | author 2026-11-18T21:15:36-08:00 | commit 2026-11-18T21:15:36-08:00 | Merge branch 'master' of https://github.com/gwsw/less
+38bd102 | author 2026-11-18T21:13:42-08:00 | commit 2026-11-18T21:13:42-08:00 | Doc.
+cb670ea | author 2026-11-18T21:07:29-08:00 | commit 2026-11-18T21:07:29-08:00 | Don't use backslash escaping for shell cmds in multibyte charsets.
+7590475 | author 2026-11-18T16:15:02-08:00 | commit 2026-11-18T16:15:02-08:00 | Fix handling of malformed UTF-8 sequence.
+c034094 | author 2026-11-17T22:16:54+00:00 | commit 2026-11-18T15:36:01-08:00 | output: fail when writing to redirected stdout fails
+3ac82b0 | author 2026-11-18T13:29:39-08:00 | commit 2026-11-18T13:29:39-08:00 | Merge branch 'master' of https://github.com/gwsw/less
+2a14c20 | author 2026-11-18T13:27:37-08:00 | commit 2026-11-18T13:27:37-08:00 | If we get a read error while catting a file, exit with error status.
+95d1bbd | author 2026-11-17T22:10:09+00:00 | commit 2026-11-17T16:21:22-08:00 | tty: fix follow-mode interruption on macOS with redirected stderr
+e72de47 | author 2026-11-17T12:07:47-08:00 | commit 2026-11-17T12:07:47-08:00 | Allow initial '+' in LESSSECURE_ALLOW.
+ca8a05d | author 2026-11-15T13:14:07-08:00 | commit 2026-11-15T13:14:07-08:00 | Merge branch 'master' of https://github.com/gwsw/less
+7cd6bb6 | author 2026-11-15T13:13:39-08:00 | commit 2026-11-15T13:13:39-08:00 | Doc.
+0ebe69a | author 2026-11-14T21:01:08-08:00 | commit 2026-11-14T21:01:08-08:00 | Doc.
+8f7a418 | author 2026-11-14T11:48:48-08:00 | commit 2026-11-14T11:48:48-08:00 | Move obsolete lessmsg symbols to end of file and comment as such.
+ec0b810 | author 2026-11-14T11:43:30-08:00 | commit 2026-11-14T11:43:30-08:00 | Doc.
+5822327 | author 2026-11-14T11:26:56-08:00 | commit 2026-11-14T11:26:56-08:00 | Flush queued tty input on exit.
+011deb4 | author 2026-11-13T17:24:19-08:00 | commit 2026-11-13T17:24:19-08:00 | Improve error messages.
+8c682e9 | author 2026-11-11T10:49:18-08:00 | commit 2026-11-11T10:49:18-08:00 | Move a couple of strings to lessmsg.
+313048a | author 2026-11-07T19:37:50-08:00 | commit 2026-11-07T19:37:50-08:00 | Merge branch 'master' of https://github.com/gwsw/less
+42c0cea | author 2026-11-07T17:29:04-08:00 | commit 2026-11-07T17:29:04-08:00 | Update Unicode tables.
+3064df7 | author 2026-11-02T16:20:56-08:00 | commit 2026-11-02T16:20:56-08:00 | Doc.
+6fe2b56 | author 2026-11-02T13:42:27-08:00 | commit 2026-11-02T13:42:27-08:00 | Doc.
+250c9b8 | author 2026-10-31T09:23:03-07:00 | commit 2026-10-31T09:23:03-07:00 | Doc.
+0201e19 | author 2026-10-28T10:38:28-07:00 | commit 2026-10-28T10:38:28-07:00 | Add --no-underline-header option.
+d1b1bdd | author 2026-10-19T13:47:48-07:00 | commit 2026-10-19T13:47:48-07:00 | Open v713.
+7f46e9f | author 2026-10-19T08:44:07-07:00 | commit 2026-10-19T08:44:07-07:00 | v712
+9523c1a | author 2026-10-19T08:42:49-07:00 | commit 2026-10-19T08:42:49-07:00 | Doc.
+09ae1c6 | author 2026-10-18T16:38:09-07:00 | commit 2026-10-18T16:38:09-07:00 | Make --cmd complete an unfinished command like + does.
+95874d6 | author 2026-10-18T14:41:47-07:00 | commit 2026-10-18T14:41:47-07:00 | Doc.
+97fdbb8 | author 2026-10-18T11:46:59-07:00 | commit 2026-10-18T11:46:59-07:00 | Doc.
+b30fc43 | author 2026-10-16T13:18:33-07:00 | commit 2026-10-16T13:18:33-07:00 | Display @ in status column only if last match is in current file.
+715eeb9 | author 2026-10-16T10:38:58-07:00 | commit 2026-10-16T10:38:58-07:00 | Fix use of '@ from a different file.
+4d3fee4 | author 2026-10-15T14:28:03-07:00 | commit 2026-10-15T14:28:03-07:00 | lesstest: add test for Unicode chars in a --cmd option.
+d0d0d25 | author 2026-10-15T14:10:53-07:00 | commit 2026-10-15T14:10:53-07:00 | Doc.
+99a4938 | author 2026-10-14T16:27:53-07:00 | commit 2026-10-14T16:27:53-07:00 | Fix problem with signed chars.
+6abc5d0 | author 2026-10-14T14:30:11-07:00 | commit 2026-10-14T14:30:11-07:00 | lesstest: remake 2 tests which were invalidated by e9ada64af6b664044c3e21c7322c4633cf4f4eda.
+e9ada64 | author 2026-10-14T14:24:04-07:00 | commit 2026-10-14T14:24:04-07:00 | Add '@' mark character.
+cc946eb | author 2026-10-14T10:44:56-07:00 | commit 2026-10-14T10:44:56-07:00 | Fix some confusion about sline vs. sindex in get_scrpos.
+045df7b | author 2026-10-14T09:10:48-07:00 | commit 2026-10-14T09:10:48-07:00 | Change '*' mark char to '_'.
+ff5e367 | author 2026-10-13T20:49:47-07:00 | commit 2026-10-13T20:49:47-07:00 | Add '*' and ',' mark characters.
+e4f75b5 | author 2026-10-13T14:31:11-07:00 | commit 2026-10-13T14:31:11-07:00 | Make | command print done message before reinitializing the terminal.
+fa7ca47 | author 2026-10-12T12:18:03-07:00 | commit 2026-10-12T12:18:03-07:00 | lesstest: fix test broken by 5ee3ca4d52db313df7a68c4e0420157d2887e31e.
+5ee3ca4 | author 2026-10-12T11:45:56-07:00 | commit 2026-10-12T11:45:56-07:00 | Enable -R by default.
+94281c7 | author 2026-10-11T16:46:50-07:00 | commit 2026-10-11T16:46:50-07:00 | For consistency, use OPT_OFF rather than 0 for default option values.
+9db9a7a | author 2026-10-11T09:59:08-07:00 | commit 2026-10-11T09:59:08-07:00 | Doc.
+8b38af1 | author 2026-10-11T09:58:34-07:00 | commit 2026-10-11T09:58:34-07:00 | Open v712.
+52c3b13 | author 2026-10-10T11:12:31-07:00 | commit 2026-10-10T11:12:31-07:00 | v711
+abed98a | author 2026-09-06T21:36:42+09:00 | commit 2026-10-10T08:50:49-07:00 | Update README for OS/2 kLIBC build
+63114c0 | author 2026-09-06T15:59:15+09:00 | commit 2026-10-10T08:50:49-07:00 | Disable a code path for ttyname() on OS/2 kLIBC
+c2f8b6c | author 2026-09-06T15:55:54+09:00 | commit 2026-10-10T08:50:49-07:00 | Fix warnings on OS/2 kLIBC
+7a9a521 | author 2026-09-06T15:52:01+09:00 | commit 2026-10-10T08:50:49-07:00 | Implement scroll down with native APIs on OS/2 kLIBC
+d95712e | author 2026-09-06T15:50:12+09:00 | commit 2026-10-10T08:50:49-07:00 | Implement raw read on OS/2 kLIBC
+2895005 | author 2026-09-06T15:43:20+09:00 | commit 2026-10-10T08:50:49-07:00 | Fix compilation on OS/2 kLIBC
+019db65 | author 2026-09-06T15:40:48+09:00 | commit 2026-10-10T08:50:49-07:00 | Add OS/2 kLIBC support
+38d321c | author 2026-10-09T21:39:12-07:00 | commit 2026-10-09T21:39:12-07:00 | Make query() work better in cooked mode.
+c54b8e7 | author 2026-10-09T15:25:45-07:00 | commit 2026-10-09T15:25:45-07:00 | Merge branch 'master' of https://github.com/gwsw/less
+e639749 | author 2026-09-29T00:07:53-05:00 | commit 2026-10-09T15:25:06-07:00 | fix: Re-enable negative --buffers option (no limit)
+fef206e | author 2026-10-09T13:56:16-07:00 | commit 2026-10-09T13:56:16-07:00 | Doc.
+0bdfc3d | author 2026-10-09T13:15:53-07:00 | commit 2026-10-09T13:15:53-07:00 | Add --time-file-size option.
+af87205 | author 2026-10-09T10:28:19-07:00 | commit 2026-10-09T10:28:19-07:00 | Clean up and improve delayed message handling.
+bf7eff1 | author 2026-10-09T09:45:28-07:00 | commit 2026-10-09T09:45:28-07:00 | Workaround MacOS bug in tty polling.
+bd610d7 | author 2026-10-06T21:42:06-07:00 | commit 2026-10-06T21:42:06-07:00 | Doc.
+ddfc834 | author 2026-10-06T21:31:41-07:00 | commit 2026-10-06T21:31:41-07:00 | Don't set mark in status column unless --status-column is enabled.
+280a950 | author 2026-10-06T16:01:42-07:00 | commit 2026-10-06T16:01:42-07:00 | lesstest: add test for colored text in wrapped lines.
+17ed8d0 | author 2026-10-06T16:01:07-07:00 | commit 2026-10-06T16:01:07-07:00 | Change lesstest to lesstest/lesstest in .gitignore.
+3861b7c | author 2026-10-06T15:48:22-07:00 | commit 2026-10-06T15:48:22-07:00 | Fix a couple of issues related to long (wrapped) lines.
+8d81b98 | author 2026-10-06T15:47:24-07:00 | commit 2026-10-06T15:47:24-07:00 | lesstest: update default less executable name.
+3940bfa | author 2026-10-04T16:06:35-07:00 | commit 2026-10-04T16:06:35-07:00 | Don't disable line numbers when interrupting a --file-size scan.
+57c3b77 | author 2026-10-04T09:23:22-07:00 | commit 2026-10-04T09:23:22-07:00 | Doc.
+e59af04 | author 2026-10-03T12:36:54-07:00 | commit 2026-10-03T12:36:54-07:00 | Use timer to distinguish kent sequence from manually entered chars.
+f2cb6a6 | author 2026-10-03T12:04:03-07:00 | commit 2026-10-03T12:04:03-07:00 | Make the word erase char function correctly.
+998e803 | author 2026-10-02T08:55:41-07:00 | commit 2026-10-02T08:55:41-07:00 | Doc.
+d46bb8e | author 2026-09-29T09:27:04-07:00 | commit 2026-09-29T09:27:04-07:00 | Fix use-after-free in expand_evars.
+273e269 | author 2026-09-27T02:33:21-07:00 | commit 2026-09-27T02:33:21-07:00 | Remove support for binary lesskey file format.
+3fe8ee8 | author 2026-09-27T02:03:25-07:00 | commit 2026-09-27T02:03:25-07:00 | Remove error message for unrecognized LESS_UNSUPPORT feature.
+4bbeb89 | author 2026-09-27T01:50:52-07:00 | commit 2026-09-27T01:50:52-07:00 | Add INSERT mode in command line.
+565d4e3 | author 2026-09-27T01:38:46-07:00 | commit 2026-09-27T01:38:46-07:00 | Add support for shift-INSERT and ctrl-INSERT keys.
+5593dd1 | author 2026-09-27T01:29:06-07:00 | commit 2026-09-27T01:29:06-07:00 | Fix running less when stderr is redirected.
+e99276c | author 2026-09-27T01:23:13-07:00 | commit 2026-09-27T01:23:13-07:00 | Disallow -t option when LESSSECURE is set.
+3b5041f | author 2026-09-27T01:18:38-07:00 | commit 2026-09-27T01:18:38-07:00 | Doc.
+c1a2f7c | author 2026-09-27T01:01:10-07:00 | commit 2026-09-27T01:01:10-07:00 | Return immediately from forw()/back() if signal pending.
+ca3cb65 | author 2026-09-26T18:51:33-07:00 | commit 2026-09-26T18:51:33-07:00 | Fix name of lesskey file on OS/2.
+cd8d01e | author 2026-09-26T18:38:00-07:00 | commit 2026-09-26T18:38:00-07:00 | Doc.
+7317334 | author 2026-09-26T10:45:14-07:00 | commit 2026-09-26T10:45:14-07:00 | Doc.
+f0671ce | author 2026-09-01T15:59:24+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Add documentation on build requirements & steps
+701c6e1 | author 2026-09-01T15:54:47+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Default to statically linking the EMX runtime
+35c5b37 | author 2026-08-31T20:50:49+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Initialise variables to fix remaining gcc warnings
+cc5d1fb | author 2026-08-31T08:17:01+10:00 | commit 2026-09-26T10:43:12-07:00 | Fix final trailing space handling in DECL_GLOB_LIST branch
+89705d3 | author 2026-08-31T07:59:18+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Fix const mismatch for EMX function prototypes in main()
+84b7f29 | author 2026-08-31T07:56:31+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Fix implicit declaration of __open() in open_tty_device()
+99076f9 | author 2026-08-31T07:52:50+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Add definition file to fix linker warning
+918a5c9 | author 2026-08-30T19:00:04+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Remove unused buffer sizes for small memory machines
+203b0c9 | author 2026-08-30T18:57:32+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Further minor clean-up of defines.o2
+e930229 | author 2026-08-30T18:50:08+10:00 | commit 2026-09-26T10:43:12-07:00 | Only include <langinfo.h> when CODESET is defined
+ca3e402 | author 2026-08-30T18:42:13+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Define missing TGETENT_OK pre-processor value
+b326a96 | author 2026-08-30T16:49:18+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Fix duplicate SK_F1 case in special_key_str()
+3f6dd3a | author 2026-08-30T18:25:04+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: General tidy-up of and minor fix to Makefile.o2e
+378d167 | author 2026-08-30T15:05:55+10:00 | commit 2026-09-26T10:43:12-07:00 | OS/2: Normalise additional spacing in defines.o2
+344db94 | author 2026-09-26T10:29:37-07:00 | commit 2026-09-26T10:29:37-07:00 | Merge branch 'master' into dos-msvc-build
+66bded9 | author 2026-08-30T17:07:57+10:00 | commit 2026-09-26T10:17:41-07:00 | Remove unused HAVE_WCTYPE_H pre-processor define
+d841ed7 | author 2026-08-30T17:04:58+10:00 | commit 2026-09-26T10:17:41-07:00 | Remove unused HAVE_ANSI_PROTOS pre-processor define
+4720bfd | author 2026-08-30T17:02:26+10:00 | commit 2026-09-26T10:17:41-07:00 | Remove unused HAVE_VOID pre-processor define
+df3876e | author 2026-08-31T07:45:20+10:00 | commit 2026-09-26T10:15:33-07:00 | Add .mailmap to consolidate multiple author identities
+497ed59 | author 2026-08-27T20:46:36+10:00 | commit 2026-09-26T10:15:33-07:00 | Ensure shell scripts use LF line endings
+1c105a1 | author 2026-08-27T20:41:03+10:00 | commit 2026-09-26T10:15:33-07:00 | Significant tidy-up of .gitignore
+fd00e65 | author 2026-09-20T11:43:16-07:00 | commit 2026-09-20T11:43:16-07:00 | Open v711.
+050dff7 | author 2026-09-08T18:42:15-07:00 | commit 2026-09-08T18:42:15-07:00 | v710
+fa71fd2 | author 2026-09-03T09:55:15+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Remove CC, INCDIR, and LIBDIR variables in MSVC Makefile
+7355652 | author 2026-09-01T14:55:15+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Add documentation on build requirements & steps for MSVC
+7a0066b | author 2026-08-31T11:39:06+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Use runtime strstr() implementation under MSVC
+70437fa | author 2026-08-30T16:51:25+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Scope DOS-exclusive static key strings in special_key_str()
+2eb7b00 | author 2026-08-30T15:13:59+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Remove unused buffer sizes for small memory machines
+c3bc4f5 | author 2026-08-30T15:13:31+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Further minor clean-up of defines.ds
+f094ed1 | author 2026-08-29T18:20:47+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Pack the less executable under MSVC
+26547ca | author 2026-08-29T18:16:21+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Enable far call translation under MSVC
+eee8f8f | author 2026-08-29T16:04:31+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Skip linking the graphics-mode support layer under MSVC
+305aec5 | author 2026-08-29T13:22:21+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Generate binary using 80386 instructions under MSVC
+44771b0 | author 2026-08-29T15:55:43+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Increase the stack size to 32KB under MSVC
+88cb3ad | author 2026-08-29T15:55:23+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Add a POSIX sleep() replacement for MSVC
+69b0b43 | author 2026-08-29T13:47:01+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Introduce a stub pclose() function for MSVC
+d0b37e6 | author 2026-08-29T13:26:48+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Use clear_eol() wrapper function in term_deinit()
+6ae8253 | author 2026-08-29T13:10:38+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Allocate static data >= 16 bytes in a far segment under MSVC
+479f23b | author 2026-08-29T16:15:50+10:00 | commit 2026-09-08T11:54:02+10:00 | DOS: Fix compiler warnings under MSVC
+0988ab5 | author 2026-08-29T12:55:55+10:00 | commit 2026-09-08T11:54:01+10:00 | DOS: Disable ANSI conformance mode under MSVC
+4d411f4 | author 2026-08-29T14:17:38+10:00 | commit 2026-09-08T11:54:01+10:00 | DOS: Define ssize_t as an int (16-bits) under MSVC
+f126b89 | author 2026-08-29T13:05:58+10:00 | commit 2026-09-08T11:54:01+10:00 | DOS: General tidy-up of and minor fixes to Makefile.dsu
+6610395 | author 2026-08-27T20:54:33+10:00 | commit 2026-09-08T11:54:01+10:00 | DOS: Normalise additional spacing in defines.ds
+27bec12 | author 2026-08-27T20:43:38+10:00 | commit 2026-09-08T11:54:01+10:00 | DOS: Remove rogue 0xFF characters in defines.ds
+9d4deaa | author 2026-08-30T17:07:57+10:00 | commit 2026-09-08T11:53:24+10:00 | Remove unused HAVE_WCTYPE_H pre-processor define
+60b4d4a | author 2026-08-30T17:04:58+10:00 | commit 2026-09-08T11:53:24+10:00 | Remove unused HAVE_ANSI_PROTOS pre-processor define
+adf4ce2 | author 2026-08-30T17:02:26+10:00 | commit 2026-09-08T11:53:24+10:00 | Remove unused HAVE_VOID pre-processor define
+a472963 | author 2026-08-31T07:45:20+10:00 | commit 2026-09-08T11:53:11+10:00 | Add .mailmap to consolidate multiple author identities
+51e2117 | author 2026-08-27T20:46:36+10:00 | commit 2026-09-08T11:53:11+10:00 | Ensure shell scripts use LF line endings
+3bd92f1 | author 2026-08-27T20:41:03+10:00 | commit 2026-09-08T11:53:11+10:00 | Significant tidy-up of .gitignore
+a996e1b | author 2026-09-05T13:47:19-07:00 | commit 2026-09-05T13:47:19-07:00 | Doc.
+f432d2d | author 2026-09-04T11:05:35-07:00 | commit 2026-09-04T11:05:35-07:00 | Fix display of mark letter in status column with long lines.
+caf7d03 | author 2026-08-29T13:25:28-07:00 | commit 2026-08-29T13:25:28-07:00 | Fix string overrun using env var in lesskey file.
+5b0d521 | author 2026-08-28T13:36:47-07:00 | commit 2026-08-28T13:36:47-07:00 | Fix memory leak using environment vars in lesskey file.
+b03b1b4 | author 2026-08-28T09:21:06-07:00 | commit 2026-08-28T09:21:06-07:00 | Fix string overrun.
+511f7a7 | author 2026-08-20T09:12:05-07:00 | commit 2026-08-20T09:12:05-07:00 | Open v710.
+b8bbf42 | author 2026-08-15T12:32:33-07:00 | commit 2026-08-15T12:32:33-07:00 | v709
+2bdc093 | author 2026-08-13T11:31:26-07:00 | commit 2026-08-13T11:31:26-07:00 | Change some more ints to lbools and 0/1 constants to FALSE/TRUE.
+4b5044d | author 2026-08-12T22:15:28-07:00 | commit 2026-08-12T22:15:28-07:00 | Change some boolean ints to lbools.
+5a26cef | author 2026-08-11T13:05:13-07:00 | commit 2026-08-11T13:05:13-07:00 | Make sure curr_dev and curr_ino are set when opening file.
+294b1e1 | author 2026-08-10T18:05:54-07:00 | commit 2026-08-10T18:05:54-07:00 | Doc.
+89d3929 | author 2026-08-10T10:55:40-07:00 | commit 2026-08-10T10:55:40-07:00 | Don't call fstat or lseek on an invalid file descriptor.
+6d94469 | author 2026-08-09T13:53:43-07:00 | commit 2026-08-09T13:53:43-07:00 | Simplify lmsg_error by using multiple PARGs in error() call.
+10bf403 | author 2026-08-09T09:19:25-07:00 | commit 2026-08-09T09:19:25-07:00 | Add || command to help file.
+325975b | author 2026-08-09T09:05:02-07:00 | commit 2026-08-09T09:05:02-07:00 | Fix "less --help".
+6aff90a | author 2026-08-09T08:59:39-07:00 | commit 2026-08-09T08:59:39-07:00 | Don't stat() fake empty file.
+9aba985 | author 2026-08-08T11:25:23-07:00 | commit 2026-08-08T11:25:23-07:00 | Simplify handling of screen_trashed in code related to less_printf.
+baa9515 | author 2026-08-07T10:23:18-07:00 | commit 2026-08-07T10:23:18-07:00 | Close LESSOPEN pipe as soon as we read EOF.
+1415651 | author 2026-08-05T08:34:29-07:00 | commit 2026-08-05T08:34:29-07:00 | Fix bugs related to ^S search modifier.
+64a2a88 | author 2026-08-04T15:26:43-07:00 | commit 2026-08-04T15:26:43-07:00 | Doc.
+53a67d2 | author 2026-08-03T22:08:41-07:00 | commit 2026-08-03T22:08:41-07:00 | Change some functions from public to static.
+de2e060 | author 2026-07-30T18:35:27-07:00 | commit 2026-07-30T18:35:27-07:00 | Ignore shift/ctl-pageup/pagedown in line editing.
+31de62c | author 2026-07-30T15:19:40-07:00 | commit 2026-07-30T15:19:40-07:00 | Doc typo.
+2a2eca2 | author 2026-07-30T14:10:50-07:00 | commit 2026-07-30T14:10:50-07:00 | Add support for shift-PAGEUP/DOWN and ctrl-PAGEUP/DOWN keys.
+5fb6a7e | author 2026-07-30T14:08:36-07:00 | commit 2026-07-30T14:08:36-07:00 | Fix raw mode on Windows.
+db57c4c | author 2026-07-29T19:53:06-07:00 | commit 2026-07-29T19:53:06-07:00 | Remove support for ancient pre-241 lesskey binary file format.
+73b023c | author 2026-07-29T19:42:05-07:00 | commit 2026-07-29T19:42:05-07:00 | Add new command ESC-] like ESC-) but stops shifting at longest line.
+a1dc116 | author 2026-07-29T19:06:27-07:00 | commit 2026-07-29T19:06:27-07:00 | Doc.
+28bb004 | author 2026-07-28T12:05:46-07:00 | commit 2026-07-28T12:05:46-07:00 | Doc.
+b54d585 | author 2026-07-27T21:38:54-07:00 | commit 2026-07-27T21:38:54-07:00 | Fix bug handling shell commands starting with "!".
+1600a33 | author 2026-07-27T21:39:19-05:00 | commit 2026-07-27T21:37:04-07:00 | Don't store a string literal in shellcmd to avoid an invalid free
+8520c1f | author 2026-07-27T19:24:43-07:00 | commit 2026-07-27T19:24:43-07:00 | Fix some issues when LESS_UNSUPPORT specifies an invalid option.
+91a853b | author 2026-07-27T16:24:07-07:00 | commit 2026-07-27T16:24:07-07:00 | Minor style improvement.
+ef9ec66 | author 2026-07-26T21:20:17-05:00 | commit 2026-07-27T08:58:56-07:00 | Clear old_ifile in del_ifile to avoid a dangling reference
+7ebc0ce | author 2026-07-24T09:30:40-07:00 | commit 2026-07-24T09:30:40-07:00 | When building with terminfo, allow setupterm to return an error.
+8835137 | author 2026-07-23T13:15:59-07:00 | commit 2026-07-23T13:15:59-07:00 | Some minor type improvements.
+9119b59 | author 2026-07-21T15:09:04-07:00 | commit 2026-07-21T15:09:04-07:00 | Merge branch 'master' of https://github.com/gwsw/less
+4db2d59 | author 2026-07-21T12:18:09-07:00 | commit 2026-07-21T12:18:09-07:00 | Fix erroneous message from --rscroll cmd when rscroll char is non-ASCII.
+62c4363 | author 2026-07-20T09:46:15-07:00 | commit 2026-07-20T09:46:15-07:00 | Merge branch 'master' of https://github.com/gwsw/less
+0b3b491 | author 2026-07-20T09:45:46-07:00 | commit 2026-07-20T09:45:46-07:00 | Minor fix to function pointer type.
+28ce550 | author 2026-07-17T18:08:17-07:00 | commit 2026-07-17T18:08:17-07:00 | Fix man page typo.
+66511fd | author 2026-07-17T09:22:05-07:00 | commit 2026-07-17T09:22:05-07:00 | Use type lessmsg_id rather than int for lessmsg IDs.
+330c47c | author 2026-07-16T21:16:07-07:00 | commit 2026-07-16T21:16:07-07:00 | Minor cleanup.
+a5fa0c2 | author 2026-07-16T11:45:44-07:00 | commit 2026-07-16T11:45:44-07:00 | Open v709.
+f38d7ab | author 2026-07-16T11:42:46-07:00 | commit 2026-07-16T11:42:46-07:00 | V708
+df8aed0 | author 2026-07-16T11:42:03-07:00 | commit 2026-07-16T11:42:03-07:00 | Merge branch 'win_makefile_lists'

@@ -1,0 +1,60 @@
+2eefdd8 | author 2026-12-11T09:03:43-03:00 | commit 2026-12-11T09:03:43-03:00 | fix: descarta leituras fantasma de temperatura
+ec6cdb7 | author 2026-11-16T19:03:08-03:00 | commit 2026-11-16T19:03:08-03:00 | feat: reorganiza menu e permite esconder qualquer módulo
+15c7e39 | author 2026-10-03T16:10:30-03:00 | commit 2026-10-03T16:11:33-03:00 | refactor: simplifica travamento de estados dos serviços
+b484fe4 | author 2026-10-03T14:45:21-03:00 | commit 2026-10-03T14:45:21-03:00 | feat: add Services module for Playit.gg and Palworld Server
+a07c06f | author 2026-09-23T10:12:11-03:00 | commit 2026-09-23T10:12:11-03:00 | feat(vms): formulário de criação de VM com virt-install e novo visual do monitor
+86a376d | author 2026-06-22T15:49:25-03:00 | commit 2026-06-22T15:49:25-03:00 | chore: versão 0.2.4
+e8e1bac | author 2026-06-22T14:59:30-03:00 | commit 2026-06-22T14:59:30-03:00 | feat: instalador completo e versão para Windows
+8414388 | author 2026-04-27T15:11:30-03:00 | commit 2026-04-27T15:11:30-03:00 | perf: Monitor lê só processos, sem as threads
+f96a52c | author 2026-04-27T14:43:25-03:00 | commit 2026-04-27T14:43:25-03:00 | fix: consulta as VMs sem pedir senha
+afc67c7 | author 2026-03-02T19:53:49-03:00 | commit 2026-03-02T19:57:14-03:00 | refactor: remove código sem uso do Histórico e troca chrono por jiff
+2723258 | author 2026-03-02T18:19:52-03:00 | commit 2026-03-02T18:19:52-03:00 | fix: 9 volta e 5 é número no mapa sugerido do SM809
+024da44 | author 2026-03-02T17:37:28-03:00 | commit 2026-03-02T17:37:28-03:00 | chore: versão 0.2.3
+685e838 | author 2026-03-02T16:39:57-03:00 | commit 2026-03-02T16:39:57-03:00 | feat: Mouse só aparece no menu com um mouse compatível ligado
+72c002a | author 2026-03-02T16:23:07-03:00 | commit 2026-03-02T16:23:07-03:00 | fix: revisão geral, com foco em Monitor, RGB, Teclado e Histórico
+98e1d14 | author 2025-12-02T13:21:36-03:00 | commit 2025-12-02T13:21:36-03:00 | feat: identifica e grava os botões do SM809 pelo app
+94eea26 | author 2025-12-02T12:23:22-03:00 | commit 2025-12-02T12:23:22-03:00 | chore: versão 0.2.2
+f39ae2b | author 2025-12-02T10:55:18-03:00 | commit 2025-12-02T10:59:41-03:00 | fix: trava a gravação dos botões do mouse até o mapa estar completo
+525d63f | author 2025-12-02T10:41:10-03:00 | commit 2025-12-02T10:41:10-03:00 | feat: função dos botões do mouse por USB
+9641dfe | author 2025-12-02T10:08:06-03:00 | commit 2025-12-02T10:08:06-03:00 | feat: módulo Mouse por USB direto e menu lateral com dez módulos
+08d899d | author 2025-11-20T10:55:03-03:00 | commit 2025-11-20T10:55:03-03:00 | feat: portas em escuta no Windows via netstat
+955d294 | author 2025-11-20T10:07:34-03:00 | commit 2025-11-20T10:07:34-03:00 | feat: teclados Redragon e Logitech direto por USB; borda única nos painéis
+a3e603d | author 2025-11-20T09:57:26-03:00 | commit 2025-11-20T09:57:26-03:00 | feat: systemd com timers, snapshots de VMs e instância única
+2c8ffb5 | author 2025-11-20T09:21:36-03:00 | commit 2025-11-20T09:21:36-03:00 | feat: monitor com rede, SMART e encerramento forçado; diff por arquivo e busca de código
+0609719 | author 2025-08-21T19:07:02-03:00 | commit 2025-08-21T19:07:02-03:00 | feat: melhora visual, tema semântico e módulo de teclado
+be233df | author 2025-06-05T11:22:11-03:00 | commit 2025-06-05T11:22:11-03:00 | chore: versão 0.2.1
+5b66634 | author 2025-06-05T10:31:01-03:00 | commit 2025-06-05T10:31:01-03:00 | refactor: cabeçalho mostra só o nome da tela, sem legenda
+67cc8c7 | author 2025-06-05T10:20:19-03:00 | commit 2025-06-05T10:20:19-03:00 | fix: colunas de Processos e Portas com larguras proporcionais
+5a26490 | author 2025-06-05T09:10:25-03:00 | commit 2025-06-05T09:10:25-03:00 | fix: card com duas GPUs mais compacto e sem estourar a largura
+c37c0f1 | author 2025-05-23T16:42:31-03:00 | commit 2025-05-23T16:42:31-03:00 | fix: atalho do próprio app mantém a GPU escolhida ao reabrir
+558348d | author 2025-05-23T16:14:26-03:00 | commit 2025-05-23T16:15:44-03:00 | feat: GPU por aplicativo, bandeja, AUR e card com duas GPUs
+dfb9e07 | author 2025-05-23T15:47:36-03:00 | commit 2025-05-23T15:47:36-03:00 | ci: atualiza actions para versões em Node 24
+0040ba7 | author 2025-01-31T14:44:14-03:00 | commit 2025-01-31T14:44:14-03:00 | ci: permite chamar o CI pelo release e roda na main
+cd208a4 | author 2025-01-24T11:46:19-03:00 | commit 2025-01-24T11:46:19-03:00 | perf: GitHub mostra os primeiros repositórios antes e pré-carrega organizações
+8e50910 | author 2024-11-18T10:47:35-03:00 | commit 2024-11-18T10:47:35-03:00 | feat: cor de destaque e aparência nas Configurações
+6a20a1d | author 2024-09-27T13:23:14-03:00 | commit 2024-09-27T13:23:14-03:00 | feat: módulo de máquinas virtuais, cache do GitHub e janela sem moldura
+dc1e87b | author 2024-07-09T21:40:03-03:00 | commit 2024-07-09T21:40:03-03:00 | feat: CI do GitHub, configurações, limpeza e tarefas do projeto
+0236f9d | author 2024-06-29T18:00:50-03:00 | commit 2024-06-29T18:00:50-03:00 | feat: ações git, telemetria de CPU/GPU e ajustes visuais
+f5990de | author 2024-06-29T17:45:16-03:00 | commit 2024-06-29T17:49:06-03:00 | feat: módulo GitHub com avisos, favoritos, novo visual e logo
+b3cce58 | author 2024-06-29T16:19:10-03:00 | commit 2024-06-29T16:19:10-03:00 | feat: menu lateral retrátil, atalhos e monitor em grade
+fd7f01d | author 2024-05-27T19:45:50-03:00 | commit 2024-05-27T19:45:50-03:00 | feat: DevStation com monitor, Docker, sistema, repositórios, ferramentas e histórico
+a5bc8ec | author 2024-05-27T19:06:48-03:00 | commit 2024-05-27T19:06:48-03:00 | reset
+c796f02 | author 2024-05-03T14:58:17-03:00 | commit 2024-05-03T14:58:17-03:00 | chore: Remove color replacement scripts, feature documentation, and the theme zip package.
+e2c59e9 | author 2024-05-03T14:32:42-03:00 | commit 2024-05-03T14:32:42-03:00 | style(css): adjust padding and widths for better content layout
+935c7f0 | author 2024-03-25T15:36:34-03:00 | commit 2024-03-25T15:36:34-03:00 | feat(hero): improve hero section styling and add documentation
+c60eb12 | author 2022-10-03T11:49:19-03:00 | commit 2022-10-03T11:49:19-03:00 | customização de variaveis de cores no painel
+02aaaa9 | author 2022-10-03T10:40:10-03:00 | commit 2022-10-03T10:40:10-03:00 | melhoramento de listagem de categorias
+06c94e3 | author 2022-09-19T10:29:44-03:00 | commit 2022-09-19T10:29:44-03:00 | update noticias
+5b3020c | author 2022-09-12T13:05:51-03:00 | commit 2022-09-12T13:06:22-03:00 | update img home
+7d3b20f | author 2022-08-30T09:02:32-03:00 | commit 2022-08-30T09:02:32-03:00 | update
+a15f21e | author 2022-08-06T15:05:34-03:00 | commit 2022-08-06T15:05:34-03:00 | Delete tema.jpg
+1553185 | author 2022-06-14T10:57:45-03:00 | commit 2022-06-14T10:57:45-03:00 | update footer e contato
+9c2a6dc | author 2022-06-14T09:25:30-03:00 | commit 2022-06-14T09:25:30-03:00 | Áreas de Atuação
+23f4ab9 | author 2021-08-24T16:31:40-03:00 | commit 2021-08-24T16:31:40-03:00 | Update style.css
+728e024 | author 2021-07-30T15:13:18-03:00 | commit 2021-07-30T15:13:18-03:00 | update home
+e911dad | author 2021-07-30T14:06:22-03:00 | commit 2021-07-30T14:06:22-03:00 | estrutura de paginas
+46cc2e9 | author 2021-06-28T19:44:05-03:00 | commit 2021-06-28T19:44:05-03:00 | Create smooth-scroll.js
+362b3f8 | author 2021-06-28T19:33:36-03:00 | commit 2021-06-28T19:33:36-03:00 | Update style.css
+0c875ac | author 2021-06-01T15:41:02-03:00 | commit 2021-06-01T15:41:02-03:00 | Create custom.css
+9d52269 | author 2021-06-01T14:56:16-03:00 | commit 2021-06-01T14:56:16-03:00 | Update functions.php
+162954d | author 2021-03-17T10:16:02-03:00 | commit 2021-03-17T10:16:02-03:00 | Initial commit

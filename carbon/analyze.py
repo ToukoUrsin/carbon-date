@@ -707,6 +707,15 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
         'partial': bool(deadline and time.time() > deadline) or sampled,
     }
     _tl.deadline = None
+    # an import from Subversion or CVS records old dates at once by design; its messages say so (git-svn-id, "(SVN r123 by x)")
+    imp = sum(1 for c in commits if re.search(r'git-svn-id:|\(SVN r\d+|\bsvn path=|\[svn r\d+\]|cvs2svn', c['subject'], re.I))
+    svn_import = bool(commits) and imp >= 0.5 * len(commits)
+    if svn_import and not tool:
+        sitting = shift = None; summary['one_sitting'] = None; summary['block_shift'] = None
+    summary['import_markers'] = imp if svn_import else 0
+    # dates in the future: no clock has reached them yet
+    fut = [c for c in commits if max(c['at'], c['ct']) > time.time() + 2 * 86400]
+    summary['future'] = {'commits': len(fut), 'latest': iso(max(max(c['at'], c['ct']) for c in fut))} if fut else None
     # dates before 1980: no version control in use today existed; such dates are typed in (e.g. 1 Jan 1970)
     early = [c for c in commits if c['at'] < 315532800]
     summary['pre_1980'] = {'commits': len(early), 'earliest': iso(min(c['at'] for c in early))} if early else None
@@ -715,7 +724,7 @@ def analyze(repo, max_commits=4000, progress=None, ref=None, budget=None, max_bl
     # Fewer than RED_MIN is a question for the candidate (amber), never proof.
     if summary['impossible'] >= RED_MIN:
         level = 'red'
-    elif summary['impossible'] or sitting or shift or tool or machine or early:
+    elif summary['impossible'] or sitting or shift or tool or machine or early or fut:
         level = 'amber'
     elif dat:
         level = 'green'

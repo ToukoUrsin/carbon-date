@@ -1,0 +1,300 @@
+dee2f7d | author 2017-04-09T18:19:06-05:00 | commit 2017-04-09T18:19:06-05:00 | Remove test I inadvertently left in.
+4494c23 | author 2017-04-09T18:12:54-05:00 | commit 2017-04-09T18:13:03-05:00 | Ensure `Element.visible` works on nodes from other documents (e.g., IFRAMES). (Closes #319)
+8b3cb4a | author 2017-04-09T17:39:51-05:00 | commit 2017-04-09T17:39:51-05:00 | Merge branch 'master' of github.com:sstephenson/prototype
+9e78eff | author 2017-04-09T17:39:14-05:00 | commit 2017-04-09T17:39:14-05:00 | Ensure `String#extractScripts` and `String#evalScripts` ignore `SCRIPT` tags with a `type` attribute set to a non-JavaScript MIME-type. (Closes #304)
+a4ceb5b | author 2017-04-09T17:17:25-05:00 | commit 2017-04-09T17:17:25-05:00 | Merge pull request #326 from sdumitriu/XWIKI-8193
+63a0174 | author 2017-04-09T17:15:23-05:00 | commit 2017-04-09T17:15:23-05:00 | Default to re-throwing errors that occur inside of Ajax callbacks, rather than silently ignoring them. To restore the old behavior, pass in an empty function to `onException`. (Closes #302)
+5140d0c | author 2017-04-08T18:35:15-05:00 | commit 2017-04-08T18:35:15-05:00 | Allow `Ajax.Request` to use any HTTP verb without the antiquated `_method=` URL fallback. (Closes #280)
+f63d7f7 | author 2017-04-08T18:03:06-05:00 | commit 2017-04-08T18:03:06-05:00 | Don’t set a default Content-Type on an `Ajax.Request` if the user specifies a falsy `contentType` option. (Closes #313)
+484287d | author 2017-04-08T16:48:06-05:00 | commit 2017-04-08T16:48:06-05:00 | Ensure Ajax.activeRequestCount decrements even if an exception is thrown in an `onComplete` callback. (close #324)
+6192914 | author 2017-04-08T16:03:22-05:00 | commit 2017-04-08T16:03:22-05:00 | Merge pull request #325 from sdumitriu/license-vs-compressor
+92e36a3 | author 2014-05-06T16:33:12-04:00 | commit 2016-12-06T15:45:40-05:00 | Mark the copyright header so that it isn't removed by JS compressors
+e94afda | author 2014-05-06T16:17:34-04:00 | commit 2016-12-06T15:44:02-05:00 | XWIKI-8193: Minor changes to prototype.js to make it more rewrite-friendly
+560bb59 | author 2016-01-02T15:55:04-06:00 | commit 2016-01-02T15:55:04-06:00 | Fix issue where Element#clonePosition could give wrong results when the page is scrolled. [close #305]
+3caa54b | author 2016-01-02T14:39:24-06:00 | commit 2016-01-02T14:39:24-06:00 | Merge pull request #307 from jdalton/no_repo_for_old_ie
+54f3695 | author 2015-12-01T12:11:17-08:00 | commit 2015-12-01T23:22:01-08:00 | Remove old browser support.
+5fddd3e | author 2015-09-24T21:15:40-05:00 | commit 2015-09-24T21:15:40-05:00 | Fix issue where tests would fail on iPhone because it identified as both MobileSafari and WebKit.
+2a2fc85 | author 2015-09-22T21:34:28-05:00 | commit 2015-09-22T21:34:28-05:00 | Bump version to 1.7.3.
+36b7ec5 | author 2015-09-22T20:35:18-05:00 | commit 2015-09-22T20:35:18-05:00 | Merge pull request #101 from kir/master
+4485572 | author 2015-09-22T20:32:18-05:00 | commit 2015-09-22T20:32:18-05:00 | Merge pull request #252 from epochcoder/patch-1
+0132b59 | author 2015-09-22T20:31:55-05:00 | commit 2015-09-22T20:31:55-05:00 | Merge pull request #300 from deadlyicon/patch-1
+d01657d | author 2015-08-16T11:02:04-07:00 | commit 2015-08-16T11:02:04-07:00 | remove unwanted debug code
+4eeef9d | author 2015-05-19T12:11:17+02:00 | commit 2015-05-19T12:11:17+02:00 | Fix a test
+b390725 | author 2015-05-19T07:37:07+02:00 | commit 2015-05-19T07:37:07+02:00 | Merge remote-tracking branch 'upstream/master'
+8d968bf | author 2015-05-13T15:34:01-05:00 | commit 2015-05-13T15:34:01-05:00 | Merge pull request #297 from mirabilos/patch-1
+d076fd4 | author 2015-05-13T17:40:34+02:00 | commit 2015-05-13T17:40:34+02:00 | Merge remote-tracking branch 'upstream/master'
+d186ce5 | author 2015-05-13T09:53:21+02:00 | commit 2015-05-13T09:53:21+02:00 | Bugfix for Opera compatibility
+fd671ab | author 2015-05-12T21:29:27-05:00 | commit 2015-05-12T21:29:27-05:00 | Fix issue where Element#getOffsetParent would sometimes return the root HTML element in old IE. [close #239]
+6493bdc | author 2015-05-12T21:14:07-05:00 | commit 2015-05-12T21:14:07-05:00 | Add small clarifying comment in String#evalJSON. [close #295]
+de0bead | author 2015-05-04T21:54:40-05:00 | commit 2015-05-04T21:54:40-05:00 | Merge pull request #108 from jwestbrook/issue-3701-fix
+9787436 | author 2015-05-04T21:52:18-05:00 | commit 2015-05-04T21:52:18-05:00 | Don’t clobber a built-in Array#entries method with the version from Enumerable. [close #109]
+e281702 | author 2015-05-04T21:33:33-05:00 | commit 2015-05-04T21:33:33-05:00 | Fix failing layout test in Opera 12. [close #228]
+4cbba52 | author 2015-05-04T21:29:54-05:00 | commit 2015-05-04T21:29:54-05:00 | Fix String#stripTags not stripping empty tags without a space before the closing slash. [close #229]
+9ca0afa | author 2015-05-04T21:25:15-05:00 | commit 2015-05-04T21:25:15-05:00 | Ensure `descendantOf` doesn’t try to compare an element with a non-element. [close #152]
+bc8a84c | author 2015-05-04T21:15:21-05:00 | commit 2015-05-04T21:15:21-05:00 | Fix improper handling of `writeAttribute` with `checked` attributes. [close #262]
+2514900 | author 2015-05-04T20:35:08-05:00 | commit 2015-05-04T21:09:10-05:00 | Fix issues with Element#clonePosition not handling certain cases correctly. [close #255]
+dd3abbb | author 2015-03-14T13:23:22+01:00 | commit 2015-03-14T13:23:22+01:00 | Memory leak fix - stopObserving for non-existing event can leak memory in Event.cache
+34350b5 | author 2015-03-14T12:39:15+01:00 | commit 2015-03-14T12:39:15+01:00 | Fix submodules revisions
+0a51864 | author 2015-03-13T19:46:51+01:00 | commit 2015-03-13T19:46:51+01:00 | Merge with upstream
+d135749 | author 2015-02-12T19:07:03-06:00 | commit 2015-02-12T19:07:03-06:00 | Merge pull request #283 from sstephenson/mocha
+8156de1 | author 2015-02-12T18:56:29-06:00 | commit 2015-02-12T18:56:29-06:00 | Remove unittest_js submodule.
+0f99752 | author 2015-02-11T21:54:07-06:00 | commit 2015-02-11T21:54:07-06:00 | Merge pull request #286 from lpww/patch-1
+bbdec10 | author 2015-02-08T22:33:11-08:00 | commit 2015-02-08T22:33:11-08:00 | Fix formatting consistancy
+ae9bc24 | author 2015-01-08T08:36:46-06:00 | commit 2015-01-08T08:36:46-06:00 | Suppress logging on WEBrick.
+621955c | author 2015-01-07T19:25:55-06:00 | commit 2015-01-07T19:25:55-06:00 | Turn off logging on the unit test Sinatra server.
+b8cf9c7 | author 2015-01-07T19:25:39-06:00 | commit 2015-01-07T19:25:39-06:00 | Mistakenly deleted this.
+417b8a0 | author 2015-01-07T15:46:45-06:00 | commit 2015-01-07T15:46:45-06:00 | Bring in changes from master.
+d82cdf9 | author 2014-12-18T21:59:17-06:00 | commit 2014-12-18T21:59:17-06:00 | Fix comment.
+78bae75 | author 2014-12-18T21:58:07-06:00 | commit 2014-12-18T21:58:07-06:00 | Update URL for git installation instructions.
+f1dc019 | author 2014-12-18T21:53:45-06:00 | commit 2014-12-18T21:53:45-06:00 | Fix issue with requiring submodules when their gems are already installed. [close #279]
+7438929 | author 2014-11-06T20:42:04-06:00 | commit 2014-11-06T20:42:04-06:00 | Add a YAML config file for specifying browser paths on Windows.
+dc980bf | author 2014-11-05T22:42:39-06:00 | commit 2014-11-05T22:42:39-06:00 | Add description for `test:phantom` task.
+83089d0 | author 2014-11-05T22:37:59-06:00 | commit 2014-11-05T22:37:59-06:00 | Fix spurious test failures in PhantomJS.
+27e05e3 | author 2014-11-05T21:49:46-06:00 | commit 2014-11-05T21:49:46-06:00 | Make `PrototypeHelper.require_phantomjs` work properly on Windows.
+6a021d7 | author 2014-11-05T21:49:20-06:00 | commit 2014-11-05T21:49:20-06:00 | Some comments and cleanup.
+f202754 | author 2014-11-05T21:29:22-06:00 | commit 2014-11-05T21:29:22-06:00 | Make the new testing tasks the defaults.
+2011a9b | author 2014-11-05T21:18:50-06:00 | commit 2014-11-05T21:18:50-06:00 | Remove the old unit tests.
+97dd295 | author 2014-11-05T21:18:34-06:00 | commit 2014-11-05T21:18:34-06:00 | Shuffle the unit tests around (step 2).
+e99f5d1 | author 2014-11-05T21:17:26-06:00 | commit 2014-11-05T21:17:26-06:00 | Temporarily move the new unit tests while I shuffle things around.
+b389064 | author 2014-10-29T15:31:59-05:00 | commit 2014-11-05T21:16:00-06:00 | Ensure that Sizzle loads properly in RequireJS or CommonJS environments. [close #203]
+7397067 | author 2014-05-17T18:06:00-05:00 | commit 2014-11-05T21:15:43-06:00 | Change the Sizzle module to pull sizzle.js from /dist rather than /src. [close #194]
+79ce4c4 | author 2014-10-29T18:52:01-05:00 | commit 2014-10-29T18:52:01-05:00 | Handle trailing slash.
+9db43f5 | author 2014-10-29T18:51:30-05:00 | commit 2014-10-29T18:51:30-05:00 | Remove :empty selector tests.
+f729107 | author 2014-10-29T18:49:23-05:00 | commit 2014-10-29T18:49:23-05:00 | Add support for Saucelabs. Add a method of logging for when console.log isn’t available.
+039e6f5 | author 2014-10-29T15:31:59-05:00 | commit 2014-10-29T15:31:59-05:00 | Ensure that Sizzle loads properly in RequireJS or CommonJS environments. [close #203]
+3b86b5a | author 2014-07-07T09:37:15+02:00 | commit 2014-07-07T09:37:15+02:00 | fixed a simple spelling mistake
+e3c2031 | author 2014-05-19T16:45:15-05:00 | commit 2014-05-19T16:45:15-05:00 | First attempt at integrating headless PhantomJS tests.
+eb9fdc9 | author 2014-05-19T10:15:56-05:00 | commit 2014-05-19T10:15:56-05:00 | Fix test timeout.
+9dfeb50 | author 2014-05-19T10:15:47-05:00 | commit 2014-05-19T10:15:47-05:00 | Fix potential crashes when running the entire test suite in IE6-7.
+0bb13f3 | author 2014-05-19T10:15:08-05:00 | commit 2014-05-19T10:15:08-05:00 | Improve the appearance of the test suite in IE6-7.
+f3ecfb8 | author 2014-05-19T10:14:37-05:00 | commit 2014-05-19T10:14:37-05:00 | Bring in the `logo.gif` fixture and update its references in the HTML fixtures.
+94908f0 | author 2014-05-18T23:37:01-05:00 | commit 2014-05-18T23:37:01-05:00 | Remove unnecessary sniffs.
+9de0bd1 | author 2014-05-18T23:36:15-05:00 | commit 2014-05-18T23:36:15-05:00 | Simplify the `wait` function.
+62a393a | author 2014-05-18T23:04:41-05:00 | commit 2014-05-18T23:04:41-05:00 | Rewrite the `wait` function so that it gives useful failure messages in IE 6-7.
+560f349 | author 2014-05-18T20:46:33-05:00 | commit 2014-05-18T20:46:33-05:00 | Unify our feature detection for console.log/group.
+6a99225 | author 2014-05-18T20:46:06-05:00 | commit 2014-05-18T20:46:06-05:00 | Add a numeric query string to all the assets we serve out of /static just to be safe.
+99fce51 | author 2014-05-18T20:45:34-05:00 | commit 2014-05-18T20:45:34-05:00 | Fix some async tests.
+fa2fcdb | author 2014-05-18T20:40:23-05:00 | commit 2014-05-18T20:41:27-05:00 | Move the fixtures out of the static folder.
+6de3ea4 | author 2014-05-17T18:06:00-05:00 | commit 2014-05-17T18:06:11-05:00 | Change the Sizzle module to pull sizzle.js from /dist rather than /src. [close #194]
+3b67bef | author 2014-05-17T18:04:07-05:00 | commit 2014-05-17T18:04:07-05:00 | Tweak the test output CSS so it looks slightly less awful in IE6.
+477b61a | author 2014-05-17T18:03:55-05:00 | commit 2014-05-17T18:03:55-05:00 | Fix some IE6 test failures.
+0de22ea | author 2014-05-17T18:03:03-05:00 | commit 2014-05-17T18:03:03-05:00 | Make test server accessible outside of localhost and set `X-UA-Compatible` automatically.
+f499614 | author 2014-05-14T21:30:47-05:00 | commit 2014-05-14T21:30:47-05:00 | Merge branch 'master' of github.com:sstephenson/prototype into mocha
+2bf2aed | author 2014-05-14T20:00:48-05:00 | commit 2014-05-14T20:01:27-05:00 | For `rake dist`, grab the submodule for whatever selector engine was specified, even if it’s the default.
+562846d | author 2014-05-14T20:00:48-05:00 | commit 2014-05-14T20:00:48-05:00 | For `rake dist`, grab the submodule for whatever selector engine was specified, even if it’s the default.
+4f4803a | author 2014-05-14T19:54:36-05:00 | commit 2014-05-14T19:54:36-05:00 | Get the test runner working on Windows.
+73e4e3f | author 2014-05-14T18:22:35-05:00 | commit 2014-05-14T18:22:35-05:00 | Don’t try to call `console.group` unless the browser supports it.
+0312723 | author 2014-05-14T18:12:49-05:00 | commit 2014-05-14T18:12:49-05:00 | Remove old file.
+760c9bd | author 2014-05-14T17:23:53-05:00 | commit 2014-05-14T17:23:53-05:00 | Forgot to add the Rakefile.
+126d63d | author 2014-05-14T17:11:16-05:00 | commit 2014-05-14T17:23:27-05:00 | Remove the event registry from an element when its last observer is removed.
+d4b69e5 | author 2014-05-10T13:40:47-05:00 | commit 2014-05-14T17:22:21-05:00 | Fix issue where the deprecated Element#childOf was not initially present on elements.
+1de5ab3 | author 2014-05-14T17:20:00-05:00 | commit 2014-05-14T17:20:52-05:00 | A first pass on a complete rewrite of the unit tests.
+8d6a7cb | author 2014-05-14T17:11:16-05:00 | commit 2014-05-14T17:13:25-05:00 | Remove the event registry from an element when its last observer is removed.
+55893a2 | author 2014-05-10T13:40:47-05:00 | commit 2014-05-10T13:40:47-05:00 | Fix issue where the deprecated Element#childOf was not initially present on elements.
+eb5dc03 | author 2014-04-30T15:36:40-05:00 | commit 2014-04-30T15:36:40-05:00 | Rakefile fixes.
+a6aca89 | author 2014-04-30T15:27:00-05:00 | commit 2014-04-30T15:27:00-05:00 | Update to latest PDoc.
+41f2d65 | author 2014-04-30T15:26:53-05:00 | commit 2014-04-30T15:26:53-05:00 | Fix PDoc error.
+7240a87 | author 2014-04-27T17:39:50-05:00 | commit 2014-04-27T17:39:50-05:00 | Add documentation to explain how `HTMLSelectElement#remove` clashes with `Element#remove`. [close #122]
+ded0dde | author 2014-04-27T17:15:43-05:00 | commit 2014-04-27T17:15:43-05:00 | Fix regression in behavior of `someElements.each(Element.toggle)`. [close #136]
+3d37b8e | author 2014-04-27T16:50:06-05:00 | commit 2014-04-27T16:50:06-05:00 | Merge branch 'master' of github.com:sstephenson/prototype
+0aea75b | author 2014-04-27T16:49:55-05:00 | commit 2014-04-27T16:49:55-05:00 | Merge pull request #107 from superdav42/master
+9ca2e6a | author 2014-04-27T16:47:22-05:00 | commit 2014-04-27T16:47:22-05:00 | Fix issue where `getOpacity` would return a string, not a number, in newer versions of IE.
+94e2863 | author 2014-04-27T16:05:00-05:00 | commit 2014-04-27T16:05:00-05:00 | Fix error in `Element.positionedOffset` that made incorrect adjustments for margins. [close #141]
+72ff0df | author 2014-04-27T15:56:26-05:00 | commit 2014-04-27T15:56:26-05:00 | Fix regression with handling of `$break` inside `Array#inject`. [close #162]
+2c23562 | author 2014-04-21T22:53:39-05:00 | commit 2014-04-21T22:53:39-05:00 | Update documentation for `Element.visible`.
+548580c | author 2014-04-21T22:52:01-05:00 | commit 2014-04-21T22:52:01-05:00 | Fix issue with `Element.visible` reading only inline style. [closes #131]
+d9411e5 | author 2014-04-18T21:01:15-05:00 | commit 2014-04-18T21:01:15-05:00 | Bump version number.
+b2b2e27 | author 2014-04-18T19:59:43-05:00 | commit 2014-04-18T19:59:43-05:00 | Remove old version of Sizzle in source tree.
+3523295 | author 2014-04-06T20:16:57-05:00 | commit 2014-04-06T20:16:57-05:00 | Bypass a capability check in newer IEs to avoid a "this page uses Java" dialog.
+e87f4b7 | author 2014-04-06T20:16:08-05:00 | commit 2014-04-06T20:16:08-05:00 | Fix a capability check that raised an exception in IE8.
+0df1298 | author 2014-03-27T19:57:46-05:00 | commit 2014-03-27T19:57:46-05:00 | Add a `test:server` rake task.
+84a4d4f | author 2014-03-27T19:52:58-05:00 | commit 2014-03-27T19:52:58-05:00 | Fix issue in old versions of IE with checkbox reading.
+9d49b1b | author 2014-03-27T18:37:02-05:00 | commit 2014-03-27T18:37:02-05:00 | Change failing tests.
+2154799 | author 2014-03-27T18:32:31-05:00 | commit 2014-03-27T18:32:31-05:00 | Remove a failing test.
+cb02575 | author 2014-03-27T18:31:44-05:00 | commit 2014-03-27T18:31:44-05:00 | Update include point for latest version of Sizzle.
+a9ecf65 | author 2014-03-27T18:17:08-05:00 | commit 2014-03-27T18:17:08-05:00 | Update Sizzle to latest stable version.
+810f0f6 | author 2014-02-05T09:47:57-06:00 | commit 2014-02-05T09:47:57-06:00 | Fix failing string test in Chrome.
+8c9ead4 | author 2014-01-20T08:21:35-08:00 | commit 2014-01-20T08:21:35-08:00 | Merge pull request #110 from jwestbrook/cumulativeScrollOffset-fix
+f4cb26c | author 2014-01-18T17:04:02-08:00 | commit 2014-01-18T17:04:02-08:00 | Style and reduce redundant code
+6e8094e | author 2014-01-17T22:45:03-08:00 | commit 2014-01-17T22:45:03-08:00 | Fixes scollTop property that is deprecated on body
+0d718c5 | author 2013-10-30T21:01:28-07:00 | commit 2013-10-30T21:01:28-07:00 | Added fix based on https://prototype.lighthouseapp.com/projects/8886/tickets/3701
+b840174 | author 2013-10-16T00:05:18-06:00 | commit 2013-10-16T00:05:18-06:00 | Add space to separate existing filters from alpha filter
+e9c18bc | author 2013-04-19T12:54:34+02:00 | commit 2013-04-19T12:54:34+02:00 | Memory leak fix in Prototype.
+e3d5200 | author 2013-04-04T18:59:11-05:00 | commit 2013-04-04T18:59:11-05:00 | Merge branch 'master' of github.com:sstephenson/prototype
+faa0ba9 | author 2013-04-04T18:58:53-05:00 | commit 2013-04-04T18:58:53-05:00 | Fix an issue with a capability check causing an error in IE 10.
+1d16dec | author 2013-03-25T22:38:00-07:00 | commit 2013-03-25T22:38:00-07:00 | Merge pull request #98 from kir/master
+b07fd94 | author 2013-03-26T00:32:05-05:00 | commit 2013-03-26T00:32:05-05:00 | Add polyfill information to documentation for `String#startsWith` and `String#endsWith`.
+9e058b4 | author 2013-03-26T00:24:01-05:00 | commit 2013-03-26T00:24:01-05:00 | Merge branch 'master' of github.com:sstephenson/prototype
+adb6479 | author 2013-03-25T22:23:30-07:00 | commit 2013-03-25T22:23:30-07:00 | Merge pull request #96 from victor-homyakov/patch-33
+beb5dbc | author 2013-03-26T00:15:48-05:00 | commit 2013-03-26T00:15:48-05:00 | Add documentation example for `Element#clone.`
+f2a1136 | author 2013-02-03T15:56:49+01:00 | commit 2013-02-03T15:56:49+01:00 | Bugfix in toQueryParams (didn't decode '+' correctly)
+bc3ac95 | author 2013-01-27T01:54:39+03:00 | commit 2013-01-27T01:54:39+03:00 | Updated unit tests
+e06ad15 | author 2013-01-27T01:48:08+03:00 | commit 2013-01-27T01:48:08+03:00 | Optional position argument
+fa1f899 | author 2013-01-24T22:12:20+03:00 | commit 2013-01-24T22:12:20+03:00 | Firefox 18+ supports String#startsWith, String#endsWith
+4ce0b0f | author 2012-12-28T13:59:09-08:00 | commit 2012-12-28T13:59:09-08:00 | Merge pull request #90 from jwestbrook/IE8Opacityfix
+30b11b7 | author 2012-12-28T13:53:16-08:00 | commit 2012-12-28T13:53:16-08:00 | IE8 fix for the opacity check
+4b9fe6f | author 2012-12-28T13:26:44-08:00 | commit 2012-12-28T13:26:44-08:00 | Merge pull request #88 from victor-homyakov/patch-32
+2811f40 | author 2012-12-27T13:36:16+03:00 | commit 2012-12-27T13:36:16+03:00 | Possibility to remove X-* headers for CORS request
+fe2b76f | author 2012-12-26T08:57:24-08:00 | commit 2012-12-26T08:57:24-08:00 | Merge pull request #87 from victor-homyakov/patch-31
+a8f0434 | author 2012-12-25T21:40:58+03:00 | commit 2012-12-25T21:40:58+03:00 | viewportOffset: extend forElement (it's used twice)
+c13b1fc | author 2012-11-02T11:02:17-07:00 | commit 2012-11-02T11:02:17-07:00 | Merge pull request #74 from victor-homyakov/patch-24
+3384ee0 | author 2012-11-02T11:01:33-07:00 | commit 2012-11-02T11:01:33-07:00 | Merge pull request #77 from victor-homyakov/patch-26
+291edcd | author 2012-11-02T10:46:08-07:00 | commit 2012-11-02T10:46:08-07:00 | Merge pull request #78 from victor-homyakov/patch-27
+b0b9c93 | author 2012-11-02T10:16:14-07:00 | commit 2012-11-02T10:16:14-07:00 | Merge pull request #80 from sdumitriu/issue-1431
+4a22a52 | author 2012-10-25T20:53:26-04:00 | commit 2012-10-25T20:53:26-04:00 | Issue #1431: writeAttribute('checked') fails to write the 'checked' attribute, writes an 'undefined' attribute instead
+3edad4f | author 2012-10-23T12:52:08+03:00 | commit 2012-10-23T12:52:08+03:00 | Merged nested if() into single expression
+6336c45 | author 2012-10-22T19:13:22+03:00 | commit 2012-10-22T19:13:22+03:00 | `toQueryPair()`: `value` is already defined
+7f9dc59 | author 2012-10-03T11:17:31+03:00 | commit 2012-10-03T11:17:31+03:00 | Fixed PDoc for toQueryString()
+d017062 | author 2012-09-27T14:53:43-07:00 | commit 2012-09-27T14:53:43-07:00 | Merge pull request #66 from rydenius/1384-form-serialize-fix
+fccc5c3 | author 2012-09-27T14:45:24-07:00 | commit 2012-09-27T14:45:24-07:00 | Merge pull request #69 from victor-homyakov/patch-22
+5d29640 | author 2012-09-27T14:43:09-07:00 | commit 2012-09-27T14:43:09-07:00 | Merge pull request #70 from rydenius/1339-hasLayout_IE-fix
+aa39832 | author 2012-09-27T14:13:14+02:00 | commit 2012-09-27T14:13:14+02:00 | Fix for #1339, regression that setOpacity IE regression in 1.7.1 when setting opacity on an element before it was added to DOM. Also fixed some related tests.
+37e6c11 | author 2012-09-25T17:22:17+03:00 | commit 2012-09-25T17:22:17+03:00 | DIV cannot be cleared until page unload
+554d512 | author 2012-09-24T19:47:48+03:00 | commit 2012-09-24T19:47:48+03:00 | Prevent IE leaks
+a03039d | author 2012-09-21T15:41:34+02:00 | commit 2012-09-21T15:41:34+02:00 | Replacing '%20' with '+' in for the keys too in the form to string serializer.
+e6c89d2 | author 2012-09-20T10:19:05+02:00 | commit 2012-09-20T10:19:05+02:00 | Fixed bug #1384 for the hash accumulator + test case.
+24414bf | author 2012-09-20T08:19:04+02:00 | commit 2012-09-20T09:34:42+02:00 | Add test and changes for serializing forms with multiple select to a string to work again.
+addd725 | author 2012-08-31T21:39:31-05:00 | commit 2012-08-31T21:39:31-05:00 | Ensure we set `document.loaded` to `true` (and fire `dom:loaded`) when Prototype is loaded asynchronously after DOMContentLoaded.
+95ccdc5 | author 2012-08-31T17:58:47-07:00 | commit 2012-08-31T17:58:47-07:00 | Merge pull request #35 from dvv/patch-2
+745bea6 | author 2012-08-31T17:57:57-07:00 | commit 2012-08-31T17:57:57-07:00 | Merge pull request #61 from victor-homyakov/patch-17
+4577941 | author 2012-08-31T19:54:54-05:00 | commit 2012-08-31T19:55:25-05:00 | Document the `$break` faux-keyword for `Enumerable` methods.
+1cd72a9 | author 2012-08-31T19:33:14-05:00 | commit 2012-08-31T19:55:25-05:00 | Fix typo.
+27c7db3 | author 2012-08-31T17:09:36-07:00 | commit 2012-08-31T17:09:36-07:00 | Merge pull request #11 from fragility/master
+ef4a928 | author 2012-08-31T18:46:14-05:00 | commit 2012-08-31T18:46:14-05:00 | Optimize performance of `Event.stopObserving` by returning early when called on an element with no registered observers. [Victor Homyakov]
+29434fc | author 2012-08-28T10:00:19-07:00 | commit 2012-08-28T10:00:19-07:00 | Merge pull request #54 from victor-homyakov/patch-14
+2dfb3ae | author 2012-08-28T12:58:53+03:00 | commit 2012-08-28T12:58:53+03:00 | Short-circuit for Element#down() without arguments
+36a9f70 | author 2012-08-27T15:10:48-07:00 | commit 2012-08-27T15:10:48-07:00 | Merge pull request #27 from rlineweaver/master
+c8a6942 | author 2012-08-27T17:07:22-05:00 | commit 2012-08-27T17:07:22-05:00 | Merge branch 'master' of github.com:sstephenson/prototype
+6deb049 | author 2012-08-27T17:06:10-05:00 | commit 2012-08-27T17:06:10-05:00 | Work around Opera issue in `createResponder`; simplify access to elements in `Event.cache`.
+08112b7 | author 2012-08-27T17:03:10-05:00 | commit 2012-08-27T17:03:10-05:00 | Fix PDoc errors.
+e9ce0d2 | author 2012-08-27T14:58:02-07:00 | commit 2012-08-27T14:58:02-07:00 | Merge pull request #53 from victor-homyakov/patch-13
+e93010f | author 2012-08-27T14:50:46-07:00 | commit 2012-08-27T14:50:46-07:00 | Merge pull request #44 from leafo/patch-1
+5317239 | author 2012-08-27T14:41:45-07:00 | commit 2012-08-27T14:41:45-07:00 | Merge pull request #55 from victor-homyakov/patch-15
+7cab0e2 | author 2012-08-27T14:40:19-07:00 | commit 2012-08-27T14:40:19-07:00 | Merge pull request #56 from victor-homyakov/patch-16
+abbdb5d | author 2012-08-27T13:53:34-07:00 | commit 2012-08-27T13:53:34-07:00 | Merge pull request #60 from jochenberger/fix-hash-each
+dfa1c21 | author 2012-08-27T13:52:06-07:00 | commit 2012-08-27T13:52:06-07:00 | Merge pull request #59 from jochenberger/fix-objectrange-each
+8a0cd1e | author 2012-08-27T10:49:23+02:00 | commit 2012-08-27T10:49:23+02:00 | fix index value not being passed to Hash.each's iterator function
+00470da | author 2012-08-27T10:44:47+02:00 | commit 2012-08-27T10:44:47+02:00 | add a test to ensure that the Hash.each interator function in passed the index parameter
+2729bcb | author 2012-08-27T10:23:26+02:00 | commit 2012-08-27T10:27:04+02:00 | fix index value not being passed to ObjectRange.each's iterator function
+364ab46 | author 2012-08-27T09:26:20+02:00 | commit 2012-08-27T10:27:04+02:00 | add a test to ensure that the ObjectRange.each interator function in passed the index parameter
+6d62c44 | author 2012-08-09T16:20:01+03:00 | commit 2012-08-09T16:20:01+03:00 | Fixed typo in PDoc
+b6897b4 | author 2012-07-13T15:30:35+03:00 | commit 2012-07-13T15:30:35+03:00 | Wrong PDoc for Array#some and Array#every
+bc48c7b | author 2012-06-27T18:36:35+03:00 | commit 2012-06-27T18:36:35+03:00 | Removed `Element.extend` from `_element` accordingly to comment "use it internally as `_element` without having to extend the node". Restored `selector.match` in `findElement` because it may rely on `this`. Fixed typo in "IE-proprietarty".
+a3cac7c | author 2012-06-27T17:31:05+03:00 | commit 2012-06-27T17:31:05+03:00 | Unused var declaration and initialization is removed
+ecacc02 | author 2012-06-05T14:40:38-05:00 | commit 2012-06-05T14:40:38-05:00 | Bump version number.
+0d62e34 | author 2012-06-05T05:00:30-05:00 | commit 2012-06-05T05:00:30-05:00 | Document `Object.keys` as a polyfill.
+4f00c9e | author 2012-06-05T04:13:18-05:00 | commit 2012-06-05T04:13:18-05:00 | Add notes in the documentation about the methods that act as ES5 polyfills.
+5d404d4 | author 2012-06-05T03:25:55-05:00 | commit 2012-06-05T03:25:55-05:00 | Skip window-resizing tests if programmatic window resizing isn't enabled by the browser.
+2d41b51 | author 2012-06-05T03:25:15-05:00 | commit 2012-06-05T03:25:15-05:00 | Fix comment.
+f64393e | author 2012-06-05T01:21:35-05:00 | commit 2012-06-05T01:21:35-05:00 | Fix a URIError encountered in Chrome when interpreting an `X-JSON` header with extended characters.
+4cace0b | author 2012-06-04T23:55:11-05:00 | commit 2012-06-04T23:55:11-05:00 | Be more precise with some tests Chrome dislikes.
+d22ccd9 | author 2012-06-04T23:39:39-05:00 | commit 2012-06-04T23:39:39-05:00 | Fix an issue where calling `Function#bind` with an empty string as the context produced the same behavior as calling it with a context of `null` or `undefined`.
+78f4139 | author 2012-06-04T22:41:24-05:00 | commit 2012-06-04T23:34:33-05:00 | Prevent infinite loop in IE 9-10 when calling `getStyle('opacity')` on an element. (jbedard, Andrew Dupont)
+317ed7a | author 2012-06-04T21:39:32-05:00 | commit 2012-06-04T21:39:32-05:00 | Change the behavior of `Form.serialize` to match the earlier changes to `Hash#toQueryString`.
+020eab2 | author 2012-05-23T17:41:40-05:00 | commit 2012-05-23T17:41:40-05:00 | Merge branch 'master' of github.com:sstephenson/prototype
+00f4a2b | author 2012-05-23T17:41:23-05:00 | commit 2012-05-23T17:41:23-05:00 | Remove tests of `Function.prototype.bind` that don't match spec behavior.
+9559d88 | author 2012-05-23T17:40:44-05:00 | commit 2012-05-23T17:40:44-05:00 | Don't overwrite `Function.prototype.bind` if it's already defined, whether by the native version of `bind` or by a pre-existing polyfill.
+2e82af2 | author 2012-05-23T17:39:27-05:00 | commit 2012-05-23T17:39:27-05:00 | Avoid using `Function#bind` when copying a method's `toString` and `valueOf` methods to its wrapped version in class creation.
+6e96542 | author 2012-05-23T17:36:09-05:00 | commit 2012-05-23T17:36:09-05:00 | Fix an issue that caused the function returned by `bind` to error when its original function had no `prototype` property defined.
+7d4184e | author 2012-03-31T19:36:57-07:00 | commit 2012-03-31T19:36:57-07:00 | Merge pull request #52 from victor-homyakov/patch-12
+5cc2414 | author 2012-03-31T19:34:52-07:00 | commit 2012-03-31T19:34:52-07:00 | Merge pull request #51 from victor-homyakov/patch-11
+c8ef764 | author 2012-03-31T21:33:13-05:00 | commit 2012-03-31T21:33:13-05:00 | Perform a feature test for CSS opacity and prefer it over the IE-proprietary `filter` property if it's present. IE 10 will drop support for `filter` except in compatibility rendering modes. (Andrew Dupont)
+a07aa90 | author 2012-03-31T21:31:23-05:00 | commit 2012-03-31T21:31:23-05:00 | Fix some variable declarations in dom.js. (Victor Homyakov)
+fdfc9d8 | author 2012-03-31T21:30:52-05:00 | commit 2012-03-31T21:30:52-05:00 | Fix PDoc in dom.js. (Victor Homyakov, Andrew Dupont)
+fca9334 | author 2012-03-31T21:19:33-05:00 | commit 2012-03-31T21:19:33-05:00 | Fix variable assignment in `Element#viewportOffset`. (Victor Homyakov)
+05b84fd | author 2012-03-31T21:18:58-05:00 | commit 2012-03-31T21:18:58-05:00 | Fix documentation typo.
+0617e85 | author 2012-03-31T19:17:04-07:00 | commit 2012-03-31T19:17:04-07:00 | Merge pull request #45 from victor-homyakov/patch-6
+407aa1f | author 2012-03-31T21:14:29-05:00 | commit 2012-03-31T21:14:29-05:00 | Avoid a double UID lookup when we stop observing all an element's events. (Victor Homyakov, Andrew Dupont)
+d643bb2 | author 2012-03-31T19:04:52-07:00 | commit 2012-03-31T19:04:52-07:00 | Merge pull request #47 from victor-homyakov/patch-9
+29c4368 | author 2012-03-30T12:50:21-07:00 | commit 2012-03-30T12:50:21-07:00 | Merge pull request #43 from victor-homyakov/patch-5
+b130f8f | author 2012-03-30T14:45:30+03:00 | commit 2012-03-30T14:45:30+03:00 | Give some hint why exception is thrown
+040c028 | author 2012-03-30T14:37:02+03:00 | commit 2012-03-30T14:37:02+03:00 | Performance optimization in clonePosition: do not find offsets when only width/height are cloned, do not get layout when only left/top are cloned.
+7b09d80 | author 2012-03-22T19:36:23-05:00 | commit 2012-03-22T19:36:23-05:00 | Optimize traversal in Element#up, #down, #next, and #previous by extending only the element that will be returned. Do the same for Event#findElement. (shagstrom)
+978efc8 | author 2012-03-22T19:02:42-05:00 | commit 2012-03-22T19:02:42-05:00 | Update the Array#indexOf and Array#lastIndexOf polyfills to be ES5-compliant. (sofish, Andrew Dupont)
+227d300 | author 2012-03-06T12:06:27+03:00 | commit 2012-03-06T12:06:27+03:00 | PDoc for `evalJSON` was missing
+d82b1ab | author 2012-03-06T11:46:42+03:00 | commit 2012-03-06T11:46:42+03:00 | Added messages to assertions in testSelectorWithEnabledDisabledChecked()
+c5e7547 | author 2012-03-05T19:08:54-06:00 | commit 2012-03-05T19:08:54-06:00 | Fix variable declaration.
+636f30c | author 2012-03-04T01:31:01-06:00 | commit 2012-03-04T01:31:01-06:00 | Remove unused variable declaration. [#1290 state:resolved] (Victor)
+b22cdb5 | author 2012-03-04T01:28:13-06:00 | commit 2012-03-04T01:28:13-06:00 | Fix innerHTML of the LINK_ELEMENT_INNERHTML_BUGGY test so that it doesn't blow up when the document is served as `application/xhtml+xml`. [#1294 state:resolved] (Witold Baryluk)
+191f458 | author 2012-03-04T01:25:02-06:00 | commit 2012-03-04T01:25:02-06:00 | Fix incorrect results from `Array#intersect`. [#841 state:resolved] (Alexey Bass, Yaffle, Victor)
+eac97a0 | author 2012-03-04T01:13:17-06:00 | commit 2012-03-04T01:13:17-06:00 | Change numeric entity to named entity for compatibility with documents served as `application/xhtml+xml`. [#1279 state:resolved] (rafalwrzeszcz)
+2484895 | author 2012-03-04T01:06:09-06:00 | commit 2012-03-04T01:06:09-06:00 | Remove unused variable declaration. [#1317 state:resolved] (Victor)
+ce46021 | author 2012-03-04T01:03:55-06:00 | commit 2012-03-04T01:03:55-06:00 | Remove redundant variable declaration. [#1316 state:resolved] (Victor)
+6c7ffe2 | author 2012-03-04T01:00:31-06:00 | commit 2012-03-04T01:00:31-06:00 | Make `Prototype.ScriptFragment` properly handle whitespace in a closing SCRIPT tag. [#1297 state:resolved] (piopier, Victor)
+a8613ef | author 2012-02-23T14:40:31-08:00 | commit 2012-02-23T14:40:31-08:00 | Fixed incorrect documentation.
+308917b | author 2012-02-20T13:26:41+03:00 | commit 2012-02-20T13:26:41+03:00 | PDoc fixed
+43adb8b | author 2012-02-18T02:50:11-06:00 | commit 2012-02-18T02:50:11-06:00 | Fix incorrect testing of `Array#each` on sparse arrays.
+c9ee1c4 | author 2012-02-18T01:57:52-06:00 | commit 2012-02-18T01:57:52-06:00 | Make `Function#bind` as ES5-compliant as possible.
+460be46 | author 2012-02-17T19:03:31-06:00 | commit 2012-02-17T19:03:31-06:00 | Further tweaks to array methods for ES5 compatibility.
+bd3965d | author 2012-02-17T18:41:01-06:00 | commit 2012-02-17T18:41:01-06:00 | Move function declarations outside of conditionals in the name of spec compliance.
+c312cbc | author 2012-02-17T18:36:07-06:00 | commit 2012-02-17T18:36:07-06:00 | Build with the submodule version Sizzle if it exists; otherwise build from the default Sizzle in `src/sizzle.js`. (We still won't initiate a fetch of the Sizzle submodule, so if the user wants this behavior he/she should grab the submodule manually.) [#1249 state:resolved]
+fe31e6b | author 2012-02-17T18:16:53-06:00 | commit 2012-02-17T18:16:53-06:00 | Be precise with my language.
+0bf9cd1 | author 2012-02-17T18:02:28-06:00 | commit 2012-02-17T18:02:28-06:00 | Fix the way we handle positioning in `Element#clonePosition` when the source element is absolutely-positioned and has the BODY as its offset parent. [#1286 state:resolved] (Luis Fernando Planella Gonzalez, Victor, Dan Popescu)
+b953bf2 | author 2012-02-17T17:46:23-06:00 | commit 2012-02-17T17:46:23-06:00 | Add missing brace.
+2f5b633 | author 2012-02-17T17:31:00-06:00 | commit 2012-02-17T17:36:41-06:00 | Add comments explaining some of the changes to array.js.
+c4a9149 | author 2012-02-17T17:35:37-06:00 | commit 2012-02-17T17:35:37-06:00 | Merge branch 'ecma5' of https://github.com/arthurschreiber/prototype
+c22e224 | author 2011-12-26T17:23:25-06:00 | commit 2011-12-26T17:23:25-06:00 | Merge branch 'master' of github.com:sstephenson/prototype
+20e0bd5 | author 2011-12-23T18:57:00-06:00 | commit 2011-12-23T18:57:00-06:00 | Fix the encoding of form values that contain spaces and newlines (in accordance with the HTML spec and browser behavior). [#1134 state:resolved]
+9d920de | author 2011-12-06T12:09:28+00:00 | commit 2011-12-06T12:09:28+00:00 | documentation typo fixed. hopefully the last
+bb9d331 | author 2011-12-06T02:03:25-08:00 | commit 2011-12-06T02:03:25-08:00 | Merge pull request #34 from dvv/patch-1
+f01a7f1 | author 2011-12-06T08:43:35+00:00 | commit 2011-12-06T08:43:35+00:00 | documentation typo fixed
+a65df8e | author 2011-12-05T16:54:31-06:00 | commit 2011-12-05T16:54:31-06:00 | Merge branch 'master' of github.com:sstephenson/prototype
+5968d82 | author 2011-12-05T16:28:25-06:00 | commit 2011-12-05T16:28:25-06:00 | Set initial value of Element.UID to 1 so it doesn't collide with the UID for `window`. (Victor) [#1292 state:resolved]
+73850cf | author 2011-12-04T10:09:08-08:00 | commit 2011-12-04T10:09:08-08:00 | Merge pull request #28 from dvv/patch-2
+d2c5ffb | author 2011-12-04T10:06:17-08:00 | commit 2011-12-04T10:06:17-08:00 | Merge pull request #30 from dvv/patch-4
+ee06913 | author 2011-12-04T10:05:36-08:00 | commit 2011-12-04T10:05:36-08:00 | Merge pull request #31 from dvv/patch-5
+6c9bde4 | author 2011-12-04T10:04:48-08:00 | commit 2011-12-04T10:04:48-08:00 | Merge pull request #32 from dvv/patch-6
+d9aeeed | author 2011-12-02T18:34:37-06:00 | commit 2011-12-02T18:34:37-06:00 | Use `Object.prototype.hasOwnProperty` within `Object.keys`; also manually check for properties like `toString` to work around IE's DontEnum bug. (Andy Earnshaw, kangax, Andrew Dupont)
+cc5752e | author 2011-12-01T17:43:03-06:00 | commit 2011-12-01T17:43:03-06:00 | Update event.js tests to use the new event registry conventions. Fixes failing tests.
+61ff606 | author 2011-12-01T17:42:11-06:00 | commit 2011-12-01T17:42:11-06:00 | Add note explaining IE6's test failure for `position: fixed` in layout.js.
+701fc70 | author 2011-12-01T17:41:27-06:00 | commit 2011-12-01T17:41:27-06:00 | Fix issues causing failing tests in dom.js, mostly related to the `preservingBrowserDimensions` helper function.
+d457b7e | author 2011-12-01T17:40:46-06:00 | commit 2011-12-01T17:40:46-06:00 | Add documentation for dom.js.
+ce3d1ab | author 2011-12-01T17:39:27-06:00 | commit 2011-12-01T17:39:27-06:00 | Fix bug with `purgeElement` in dom.js.
+0d23b66 | author 2011-12-01T17:36:57-06:00 | commit 2011-12-01T17:36:57-06:00 | Fix documentation for dom.js.
+531e4ea | author 2011-12-01T17:36:38-06:00 | commit 2011-12-01T17:36:38-06:00 | Remove unnecessary `void 0`.
+768a150 | author 2011-12-01T17:36:00-06:00 | commit 2011-12-01T17:36:00-06:00 | A few fixes for layout.js:
+84ff6f3 | author 2011-11-29T22:12:56+04:00 | commit 2011-11-29T22:12:56+04:00 | Update src/prototype/lang.js
+3ad26a5 | author 2011-11-29T22:12:09+04:00 | commit 2011-11-29T22:12:09+04:00 | typos fixed
+377d034 | author 2011-11-29T22:10:50+04:00 | commit 2011-11-29T22:10:50+04:00 | typo fixed
+38c8fe9 | author 2011-11-29T22:07:50+04:00 | commit 2011-11-29T22:07:50+04:00 | typos fixed
+075625c | author 2011-10-31T09:58:48-04:00 | commit 2011-10-31T09:58:48-04:00 | avoiding infinite loop in String#gsub when there is a zero length match
+54cadda | author 2011-10-19T19:02:13-05:00 | commit 2011-10-19T19:02:13-05:00 | Fix documentation typo. [#1051 state:resolved]
+a5dec72 | author 2011-10-19T18:59:02-05:00 | commit 2011-10-19T18:59:02-05:00 | Ensure `makeClipping` and `undoClipping` properly restore an "auto" value. [#1063 state:resolved] (Victor, Andrew Dupont)
+45fe222 | author 2011-10-19T18:50:25-05:00 | commit 2011-10-19T18:50:25-05:00 | Optimize `Form.getElements`. [#1147 state:resolved] (Victor, Andrew Dupont)
+f1a5e42 | author 2011-10-19T18:37:52-05:00 | commit 2011-10-19T18:37:52-05:00 | Fix bug in isSimulatedMouseEnterLeaveEvent. [#1269 state:resolved] (Victor, Andrew Dupont)
+2a69140 | author 2011-07-03T21:23:29-05:00 | commit 2011-07-03T21:23:29-05:00 | Update built-in version of Sizzle to latest revision.
+f9d7c67 | author 2011-07-03T21:23:06-05:00 | commit 2011-07-03T21:23:06-05:00 | Update to latest revision of Sizzle.
+433895e | author 2011-07-03T21:22:30-05:00 | commit 2011-07-03T21:22:30-05:00 | Update the URL for the Sizzle submodule.
+24d9499 | author 2011-07-03T21:14:15-05:00 | commit 2011-07-03T21:14:15-05:00 | Fix erroneous early return.
+8780763 | author 2011-07-03T20:41:42-05:00 | commit 2011-07-03T20:41:42-05:00 | Merge branch 'dom-rewrite'
+38cafcc | author 2011-04-18T22:12:39-05:00 | commit 2011-04-18T22:12:39-05:00 | Documentation fixes.
+660c08a | author 2010-12-10T10:42:06-07:00 | commit 2010-12-10T10:42:06-07:00 | Element.absolutize should save existing position style so that relativize restores it.
+afdb2c0 | author 2010-12-06T07:42:12-06:00 | commit 2010-12-06T07:42:12-06:00 | Add some messages to test assertions in dom_test.js.
+c21b319 | author 2010-12-06T07:41:06-06:00 | commit 2010-12-06T07:41:06-06:00 | Massive rewrite of event observation. Create responders from a separate closure free of DOM objects, thereby preventing memory leaks and removing the need to unregister event listeners before unloading the page.
+e5c8fce | author 2010-12-06T07:36:59-06:00 | commit 2010-12-06T07:36:59-06:00 | Various fixes.
+5cd09c7 | author 2010-12-06T07:35:56-06:00 | commit 2010-12-06T07:35:56-06:00 | Add private convenience method for purging an element array or NodeList all at once.
+b0e5be5 | author 2010-12-03T02:53:08-06:00 | commit 2010-12-03T02:53:39-06:00 | Second pass on rewrite. All tests pass in Safari. Lots of failures still in IE.
+5e5cfff | author 2010-12-01T14:16:11-06:00 | commit 2010-12-01T14:16:11-06:00 | Sprockets 2 compatibility
+09aff1e | author 2010-11-30T04:55:15-06:00 | commit 2010-11-30T04:55:15-06:00 | First pass on MASSIVE rewrite of dom.js. Some methods are missing, due to be moved to layout.js; therefore some tests fail.
+1fb9728 | author 2010-11-16T01:32:16-06:00 | commit 2010-11-16T01:32:16-06:00 | Bump version number.
+877e1a8 | author 2010-11-15T16:55:30-06:00 | commit 2010-11-15T16:55:30-06:00 | Fix layout test.
+0a0673a | author 2010-11-15T16:38:39-06:00 | commit 2010-11-15T16:38:39-06:00 | Update PDoc Rake task to include proper URLs for source code references.
+33477d6 | author 2010-11-15T16:37:26-06:00 | commit 2010-11-15T16:37:26-06:00 | Update PDoc.
+14e7943 | author 2010-11-15T16:16:35-06:00 | commit 2010-11-15T16:16:35-06:00 | Add documentation for `Element.Layout` and `Event.on`.
+23a1444 | author 2010-11-15T16:15:14-06:00 | commit 2010-11-15T16:16:03-06:00 | Fix failing layout test case in Opera.
+87b2fda | author 2010-11-15T02:54:11-06:00 | commit 2010-11-15T02:54:11-06:00 | Make a DOM test simulate a click instead of triggering a custom event.
+78082ec | author 2010-11-15T02:15:37-06:00 | commit 2010-11-15T02:15:37-06:00 | Ensure `Event.extend` returns the event.
+89b2d77 | author 2010-11-15T01:58:38-06:00 | commit 2010-11-15T01:58:38-06:00 | Fix a Hash test regression in IE.
+849bcee | author 2010-11-04T23:42:36-05:00 | commit 2010-11-04T23:42:36-05:00 | Optimize `Event.stopObserving`.
+7c26a1e | author 2010-11-02T01:38:13-05:00 | commit 2010-11-02T01:38:13-05:00 | Ensure `Element#update` works with string content that includes a LINK tag in Internet Explorer. [#264 state:resolved] (Tobias H. Michaelsen, Andrew Dupont)
+e65e921 | author 2010-11-02T01:26:07-05:00 | commit 2010-11-02T01:26:07-05:00 | Treat a 304 HTTP status as a successful response. [#331 state:resolved] (Kenneth Kin Lum, Andrew Dupont)
+5dc12bd | author 2010-11-02T01:23:39-05:00 | commit 2010-11-02T01:23:39-05:00 | Handle sparse arrays properly in `Array#_each` to match behavior with browsers' built-in `Array#forEach` (and ES5). [#790 state:resolved] (Andriy Tyurnikov, Yaffle, Andrew Dupont)
+1a5f049 | author 2010-10-19T18:50:56-05:00 | commit 2010-11-01T03:01:45-05:00 | Make `Event.extend` work with legacy IE events in IE 9.
+704aa40 | author 2010-10-18T20:55:06-05:00 | commit 2010-10-18T20:55:06-05:00 | Stop appending `&_=` to the parameters for non-GET Ajax requests in Safari. We no longer support any version of Safari for which this is necessary. [#327 state:resolved] (John-David Dalton, Andrew Dupont)
+ccb929d | author 2010-10-18T17:54:46-05:00 | commit 2010-10-18T17:54:46-05:00 | Doc fix.
+18b737f | author 2010-10-17T17:59:51-05:00 | commit 2010-10-17T17:59:51-05:00 | Ensure `Form.focusFirstElement` doesn't raise an exception on forms with no fields. [#341 state:resolved] (achernin, Andrew Dupont)
+6abe2a6 | author 2010-10-17T16:27:03-05:00 | commit 2010-10-17T16:27:03-05:00 | Add a couple of test cases to guard against issues with `new Element`.
+f71bb85 | author 2010-10-17T16:09:12-05:00 | commit 2010-10-17T16:09:12-05:00 | Define a `relatedTarget` property on extended mouseenter/mouseleave events in IE's legacy event system. [#708 state:resolved] (Walter Smith, Tobie Langel, Andrew Dupont)
+aeb4532 | author 2010-10-17T16:03:15-05:00 | commit 2010-10-17T16:03:15-05:00 | Fix odd behavior with `new Element('select')` in IE6-7. [#480 state:resolved] (Bruce Harris, kangax, Andrew Dupont)
+1fcf2e0 | author 2010-10-17T15:43:04-05:00 | commit 2010-10-17T15:46:45-05:00 | Extend BUTTON elements with everything defined in Form.Element.Methods. Ensure BUTTON elements are traversed in Form.getElements and serialized in Form.serialize. [#394 state:resolved] [#688 state:resolved] (Luis Gomez, Samuel Lebeau, kangax, Andrew Dupont)
+a7e51ae | author 2010-10-17T15:19:56-05:00 | commit 2010-10-17T15:19:56-05:00 | Ensure Object.isFunction returns `false` for RegExp objects. [#661 state:resolved] (James, kangax, Andrew Dupont)

@@ -1,0 +1,300 @@
+2e3f7913 | author 2026-11-18T19:34:29+05:30 | commit 2026-11-18T15:04:29+01:00 | Remove dead rubydoc links to Rack classes (#2202)
+37de93b9 | author 2026-11-17T17:32:44+01:00 | commit 2026-11-17T17:39:31+01:00 | change links from http to https
+3d3c094d | author 2026-11-17T17:30:25+01:00 | commit 2026-11-17T17:39:31+01:00 | change links from sinatrarb.com to sinatra.run, see #2197
+ebcaff20 | author 2026-11-17T14:32:54+00:00 | commit 2026-11-17T14:38:03+00:00 | 4.2.2 release
+a13a3215 | author 2026-11-16T22:00:32+00:00 | commit 2026-11-17T13:21:14+00:00 | Set policy headers on rejected responses
+1416df25 | author 2026-11-16T22:00:31+00:00 | commit 2026-11-17T13:21:14+00:00 | Normalize the path before other protections run
+041cf958 | author 2026-11-16T22:01:32+00:00 | commit 2026-11-17T13:21:14+00:00 | Match the normalized path in QuietLogger
+bc8830e7 | author 2026-11-16T22:01:32+00:00 | commit 2026-11-17T13:21:14+00:00 | Document that static files follow symlinks
+78131623 | author 2026-11-16T22:01:02+00:00 | commit 2026-11-17T13:21:14+00:00 | Keep CookieTossing's bad cookies per request
+34b3bfdb | author 2026-11-16T22:00:40+00:00 | commit 2026-11-17T13:21:14+00:00 | Honor Sec-Fetch-Site when the Referer is missing
+f0e8cb34 | author 2026-11-16T22:00:30+00:00 | commit 2026-11-17T13:21:14+00:00 | Require a dot boundary for leading-dot hosts
+c297ef13 | author 2026-11-17T10:53:32+00:00 | commit 2026-11-17T12:29:45+01:00 | Test that invalid capture names don't compile
+055fa776 | author 2026-11-16T23:13:44+00:00 | commit 2026-11-17T00:33:24+01:00 | Pin commonmarker to 2.0.1 on Ruby 3.1
+86b56be3 | author 2026-11-16T22:34:21+00:00 | commit 2026-11-17T00:33:24+01:00 | Skip sass-embedded on Ruby 3.1
+0630a977 | author 2026-11-16T22:15:27+00:00 | commit 2026-11-17T00:33:24+01:00 | Skip eventmachine and yajl-ruby on Ruby 4.1+
+13e57462 | author 2026-11-16T21:30:33+00:00 | commit 2026-11-17T00:33:24+01:00 | CI: Test with Ruby 4.1.0-preview1
+cb22afd7 | author 2026-07-20T05:59:21-04:00 | commit 2026-07-20T11:59:21+02:00 | Fix markdown tests for commonmarker 2.9.0's heading anchor markup (#2182)
+0c88089b | author 2026-07-09T23:57:12+03:00 | commit 2026-07-14T09:16:08+02:00 | Fix typos in rack-protection comments
+946812bd | author 2026-07-08T05:51:53-04:00 | commit 2026-07-08T11:51:53+02:00 | Some slight doc improvements in rack-protection (#2072)
+276d392c | author 2026-07-08T05:49:58-04:00 | commit 2026-07-08T11:49:58+02:00 | Slightly improve `Rack::Protection::CookieTossing` docs (#2094)
+44a6b2b7 | author 2026-07-08T05:49:08-04:00 | commit 2026-07-08T11:49:08+02:00 | Document options and behavior for `Rack::Protection::EscapedParams` (#2095)
+9bd9328f | author 2026-07-08T05:48:28-04:00 | commit 2026-07-08T11:48:28+02:00 | slightly improve docs for `Rack::Protection::FrameOptions` (#2096)
+057ce52a | author 2026-07-08T05:47:06-04:00 | commit 2026-07-08T11:47:06+02:00 | slight improvements in `Rack::Protection::HostAuthorization` docs (#2097)
+c9ab2939 | author 2026-07-08T05:46:07-04:00 | commit 2026-07-08T11:46:07+02:00 | Improve docs for `Rack::Protection::HttpOrigin` (#2098)
+3f09c974 | author 2026-07-08T05:45:48-04:00 | commit 2026-07-08T11:45:48+02:00 | slight improvement to `Rack::Protection::ReferrerPolicy` docs (#2099)
+241519fe | author 2026-07-08T05:42:57-04:00 | commit 2026-07-08T11:42:57+02:00 | slight improvement to `Rack::Protection::StrictTransport` docs (#2101)
+0ae7eb29 | author 2026-07-08T16:36:34+07:00 | commit 2026-07-08T11:36:34+02:00 | docs: replace dead Sinatra book link in contributing guide (#2155)
+b29fe0b7 | author 2026-07-08T16:31:29+07:00 | commit 2026-07-08T11:31:29+02:00 | docs: add more Rack::Protection usage examples (#2158)
+5236d345 | author 2026-04-28T21:59:44+00:00 | commit 2026-04-29T00:26:59+02:00 | CI: drop Bundler 2 pin for Ruby 4.0 / ruby-head
+a0ed7f4c | author 2026-04-28T21:59:39+00:00 | commit 2026-04-29T00:26:59+02:00 | Fix integration test corrupting Gemfile.lock under Bundler 4
+f891dd2b | author 2026-03-02T10:56:21+00:00 | commit 2026-03-02T11:56:21+01:00 | Fix bundler vendoring/caching (#2144)
+9e5c4ec8 | author 2026-01-10T12:51:30+01:00 | commit 2026-01-10T12:51:30+01:00 | Avoid "method redefined" warnings in Delegator (#2139)
+e9722778 | author 2026-01-07T09:52:42+01:00 | commit 2026-01-07T09:52:42+01:00 | Remove dead code in `redirect` method (#2141)
+25fb0013 | author 2026-01-06T23:48:52+01:00 | commit 2026-01-06T23:48:52+01:00 | Exclude testing with commonmarker on ruby-head (#2140)
+074d876e | author 2025-12-28T00:05:36+01:00 | commit 2025-12-28T00:05:36+01:00 | CI: Test rack-protection with Ruby 4.0 (#2137)
+3a382e26 | author 2025-12-27T23:32:07+01:00 | commit 2025-12-27T23:32:07+01:00 | CI: Test with Ruby 4.0.0 (#2136)
+0135c854 | author 2025-12-25T20:23:46+01:00 | commit 2025-12-25T20:49:19+01:00 | Update tests for Haml v7
+6f487886 | author 2025-12-25T20:23:23+01:00 | commit 2025-12-25T20:49:19+01:00 | Improve `test_app_start_without_rackup`
+8b1c3264 | author 2025-12-03T15:52:08+01:00 | commit 2025-12-25T20:49:19+01:00 | Fix RDoc 6.16+ compatibility by relaxing the check
+4062e366 | author 2025-10-11T17:11:01+02:00 | commit 2025-10-11T19:04:55+02:00 | CI: bump actions/checkout
+03f159d4 | author 2025-10-11T17:10:25+02:00 | commit 2025-10-11T19:04:55+02:00 | CI: add Rack 3.1.x jobs
+dd855e9b | author 2025-10-11T17:09:41+02:00 | commit 2025-10-11T19:04:55+02:00 | CI: use Ruby 3.4 instead of Ruby 3.2
+599a007a | author 2025-10-10T17:18:31+02:00 | commit 2025-10-10T17:18:31+02:00 | 4.2.1 release (#2125)
+2c7f8db8 | author 2025-10-10T16:52:45+02:00 | commit 2025-10-10T16:52:45+02:00 | Revert "`PATH_INFO` can never be empty." (#2124)
+f2ad45f7 | author 2025-10-08T17:36:20+02:00 | commit 2025-10-08T17:36:20+02:00 | 4.2.0 release (#2122)
+3fe8c38d | author 2025-10-08T22:50:03+08:00 | commit 2025-10-08T16:50:03+02:00 | Fix regex in `etag_matches?` to prevent ReDoS (#2121)
+fa99a214 | author 2025-08-02T22:07:29+12:00 | commit 2025-08-02T12:07:29+02:00 | `PATH_INFO` can never be empty. (#2114)
+ea0d3fae | author 2025-07-30T13:57:14+12:00 | commit 2025-07-30T13:57:14+12:00 | Skip broken tests. (#2115)
+5e159850 | author 2025-05-24T07:20:24+09:00 | commit 2025-05-24T07:21:02+09:00 | Sync changelog for v4.0.1
+91cfb548 | author 2025-04-25T17:40:40+03:00 | commit 2025-04-25T16:40:40+02:00 | Add :static_headers setting for custom headers in static file responses (#2089)
+c918134b | author 2025-04-22T15:52:34+02:00 | commit 2025-04-22T15:52:34+02:00 | Set `rubygems_mfa_required` for the `sinatra` gem (#2087)
+ac3ff236 | author 2025-04-21T08:18:54+01:00 | commit 2025-04-21T09:18:54+02:00 | README: Remove duplicate mention of installing puma (#2091)
+cfcc70de | author 2025-03-16T21:53:55+01:00 | commit 2025-03-16T21:53:55+01:00 | CI: don't use `Rack::Lint` on invalid hostname (#2086)
+c235249a | author 2025-02-09T12:45:47+01:00 | commit 2025-02-09T12:45:47+01:00 | CI: Test with Ruby 3.4 (#2083)
+025e8c5e | author 2025-02-09T03:10:20-08:00 | commit 2025-02-09T12:10:20+01:00 | Fix malformed Content-Type headers (#2081)
+c4b7c04e | author 2025-01-29T12:51:53-03:00 | commit 2025-01-29T16:51:53+01:00 | Avoid crash for integer values in `content_type` parameters (#2078)
+7b50a1bb | author 2024-11-20T16:47:22+01:00 | commit 2024-11-20T16:47:22+01:00 | 4.1.1 release (#2068)
+3f6c5778 | author 2024-11-19T15:35:55+01:00 | commit 2024-11-19T15:35:55+01:00 | Restore WEBrick support (#2067)
+38cd6877 | author 2024-11-18T22:41:05+01:00 | commit 2024-11-18T22:41:05+01:00 | Multiple `<dd>` tags breaks the website HTML (#2066)
+80c3ad6f | author 2024-11-18T12:50:26+01:00 | commit 2024-11-18T12:50:26+01:00 | Update CHANGELOG with correct CVE (#2064)
+73f3291d | author 2024-11-18T12:27:41+01:00 | commit 2024-11-18T12:27:41+01:00 | 4.1.0 release (#2063)
+cd3e00de | author 2024-11-18T12:13:31+01:00 | commit 2024-11-18T12:13:31+01:00 | Add `HostAuthorization` rack-protection middleware (#2053)
+8c4cd0ba | author 2024-11-08T08:50:38+01:00 | commit 2024-11-08T08:50:38+01:00 | Return an instance of `Sinatra::IndifferentHash` when calling `#except` (#2044)
+3c888f7c | author 2024-11-07T18:14:49+01:00 | commit 2024-11-07T18:14:49+01:00 | Address `URI` depreciation (#2060)
+0d33ef89 | author 2024-11-07T17:49:02+01:00 | commit 2024-11-07T17:55:02+01:00 | CI: don't test falcon on Ruby 2.7
+4a558503 | author 2024-11-07T17:34:43+01:00 | commit 2024-11-07T17:55:02+01:00 | Remove WEBrick
+955682e1 | author 2024-11-07T16:44:56+01:00 | commit 2024-11-07T16:52:05+01:00 | CI: unset `RUBYOPT` for JRuby jobs
+2d0b347c | author 2024-11-07T16:49:02+08:00 | commit 2024-11-07T09:49:02+01:00 | Support Zeitwerk 2.7.0+ (#2050)
+6569ff8a | author 2024-11-07T09:20:11+01:00 | commit 2024-11-07T09:38:20+01:00 | Revert "CI: document the `console` gem issue"
+77df658c | author 2024-11-07T09:15:17+01:00 | commit 2024-11-07T09:38:20+01:00 | CI: document the `console` gem issue
+31d85fe3 | author 2024-11-07T09:11:37+01:00 | commit 2024-11-07T09:38:20+01:00 | CI: run tests on the old rackup for now
+724bbb8c | author 2024-11-07T09:10:08+01:00 | commit 2024-11-07T09:38:20+01:00 | CI: use latest (available) rubygems for 3.1
+ef00c6a0 | author 2024-10-21T00:51:08+02:00 | commit 2024-10-21T00:51:08+02:00 | Fix `Sinatra::HamlHelpers` docs (#2046)
+f2fe3e3a | author 2024-10-21T00:41:28+02:00 | commit 2024-10-21T00:41:28+02:00 | CI: Avoid Zeitwerk 2.7.0+ for testes, for now (#2048)
+973c9363 | author 2024-07-11T17:11:08+02:00 | commit 2024-07-11T17:11:08+02:00 | Fix compatibility with `--enable-frozen-string-literal` (#2033)
+319af3a2 | author 2024-07-11T14:44:11+02:00 | commit 2024-07-11T14:44:11+02:00 | Declare missing dependencies for Ruby 3.5 (#2032)
+4def0aa6 | author 2024-07-12T00:32:32+12:00 | commit 2024-07-11T14:32:32+02:00 | Fix warning about Hash construction. (#2028)
+aa7d44ae | author 2024-07-11T11:20:57+02:00 | commit 2024-07-11T14:06:11+02:00 | CI: use Rack 3.1 (stable) for most jobs
+a39c0c92 | author 2024-07-10T19:48:34+02:00 | commit 2024-07-11T14:06:11+02:00 | Don't delete `content-length` header when `Rack::Files` is used
+cbd733cf | author 2024-07-11T10:55:51+02:00 | commit 2024-07-11T14:06:11+02:00 | Don't depend on `Rack::Logger`
+8d0095fc | author 2024-07-10T20:07:37+02:00 | commit 2024-07-11T14:06:11+02:00 | Adjust `CookieTossing` spec for Rack 3.1+
+a095f96b | author 2024-07-10T23:43:48+02:00 | commit 2024-07-11T14:06:11+02:00 | CI: allow JRuby to fail, can be flaky
+afe9238b | author 2024-07-11T10:50:14+02:00 | commit 2024-07-11T14:06:11+02:00 | CI: run against both Rack 3.0 and Rack 3.1
+5640495b | author 2024-03-27T23:25:35+08:00 | commit 2024-03-27T16:25:35+01:00 | Fix typos in changelog, readme and code comments (#2006)
+97bb0493 | author 2024-03-27T08:59:24+01:00 | commit 2024-03-27T08:59:24+01:00 | README: the minimal example needs `rackup` (#2009)
+f7089115 | author 2024-03-27T08:40:24+01:00 | commit 2024-03-27T08:40:24+01:00 | CI: allow `truffleruby` to fail (#2008)
+b626e2d8 | author 2024-01-19T12:45:22+01:00 | commit 2024-01-19T12:45:22+01:00 | 4.0.0 release (#1996)
+e56f657b | author 2024-01-16T10:50:27+01:00 | commit 2024-01-16T10:50:27+01:00 | Require Ruby 2.7.8 as minimum Ruby version (#1993)
+99938296 | author 2024-01-15T17:16:27+01:00 | commit 2024-01-15T20:19:29+01:00 | CI: remove rack monkey patches
+09f1c2b0 | author 2024-01-15T17:07:15+01:00 | commit 2024-01-15T20:19:29+01:00 | CI: `rdiscount` 2.2.7.3 resolved the TruffleRuby issue
+c43e097d | author 2024-01-15T16:42:42+01:00 | commit 2024-01-15T20:19:29+01:00 | CI: use the released version of `childprocess`
+739eaa03 | author 2024-01-15T16:36:44+01:00 | commit 2024-01-15T20:19:29+01:00 | CI: no need to set `RUBY_ENGINE`
+d8720578 | author 2024-01-15T16:36:02+01:00 | commit 2024-01-15T20:19:29+01:00 | CI: no need to set `Encoding.default_external`
+9c147640 | author 2024-01-15T16:22:22+01:00 | commit 2024-01-15T16:22:22+01:00 | Remove `Rack::Protection::EncryptedCookie` (#1989)
+667056c1 | author 2024-01-10T15:23:29+01:00 | commit 2024-01-10T15:42:29+01:00 | CI: allow ruby-head to fail
+393bb7c1 | author 2024-01-10T15:02:03+01:00 | commit 2024-01-10T15:42:29+01:00 | Avoid using deprecated `Rack::Response#header`
+db79236b | author 2024-01-10T14:58:43+01:00 | commit 2024-01-10T15:42:29+01:00 | Address missing session secret warning
+fa5a1399 | author 2024-01-05T16:35:17+01:00 | commit 2024-01-05T16:35:17+01:00 | CI: test `rack-session` head, test only latest JRuby (#1986)
+157e307c | author 2024-01-05T14:18:44+01:00 | commit 2024-01-05T14:18:44+01:00 | Make `session_hijacking` an optional protection (#1984)
+ceb14eda | author 2024-01-05T13:15:19+01:00 | commit 2024-01-05T13:15:19+01:00 | Remove the `IndifferentHash` initializer (#1982)
+8a17d4bb | author 2024-01-05T10:57:22+01:00 | commit 2024-01-05T10:57:22+01:00 | Add support for Rack 3, drop support for Rack 2 (#1857)
+509a5a26 | author 2024-01-05T10:30:58+01:00 | commit 2024-01-05T10:30:58+01:00 | CI: skip testing `sass-embedded` on JVM rubies on aarch64 (#1981)
+8362a29c | author 2024-01-05T10:00:31+01:00 | commit 2024-01-05T10:00:31+01:00 | CI: use improved version of `childprocess` gem (#1980)
+741a3fa1 | author 2024-01-04T12:45:29+01:00 | commit 2024-01-04T12:45:29+01:00 | Fix PR link in 3.2 CHANGELOG (#1979)
+c1160cb0 | author 2023-12-29T23:06:40+01:00 | commit 2023-12-29T23:06:40+01:00 | Avoid running release workflow in forks (#1978)
+4e8fdb51 | author 2023-12-29T18:53:37+01:00 | commit 2023-12-29T18:53:37+01:00 | 3.2.0 release (#1977)
+3b756578 | author 2023-12-29T18:32:15+01:00 | commit 2023-12-29T18:32:15+01:00 | Revert "Shorter `Sinatra::Runner` timeout" (#1976)
+1551ef7f | author 2023-12-29T02:54:13+01:00 | commit 2023-12-29T09:55:48+01:00 | Ruby 3.3 + Bundler 2.5 compatibility
+ca6b71c2 | author 2023-12-29T01:47:35+01:00 | commit 2023-12-29T09:55:48+01:00 | Helpful message when `Sinatra::Runner` times out
+0e43702c | author 2023-12-29T01:47:04+01:00 | commit 2023-12-29T09:55:48+01:00 | Shorter `Sinatra::Runner` timeout
+cadbeddf | author 2023-12-28T18:34:59+01:00 | commit 2023-12-28T18:34:59+01:00 | CI: move rack-protection to its own job (#1974)
+5d844eec | author 2023-12-28T16:37:21+01:00 | commit 2023-12-28T16:37:21+01:00 | Add workflow for Trusted Publishing to RubyGems (#1970)
+11119a8b | author 2023-12-22T16:01:59+01:00 | commit 2023-12-22T16:01:59+01:00 | CI: use latest rack-test release, not trunk (#1969)
+2b896597 | author 2023-12-22T12:49:36+01:00 | commit 2023-12-22T15:29:39+01:00 | CI: avoid rdiscount >= 2.2.7.2 on truffleruby
+dcdebe98 | author 2023-12-22T12:26:11+01:00 | commit 2023-12-22T15:29:39+01:00 | CI: remove sinatra from rack-protection bundle
+d66fa62d | author 2023-12-10T05:48:38-05:00 | commit 2023-12-10T11:48:38+01:00 | Remove references `sysrandom` gem (#1964)
+a5f39bbf | author 2023-12-08T22:43:16+01:00 | commit 2023-12-08T22:43:16+01:00 | Fix CI issues due to markaby 0.9.1 (#1965)
+58f65b0e | author 2023-12-04T14:58:42+01:00 | commit 2023-12-04T14:58:42+01:00 | Add `Sinatra::HamlHelpers` to sinatra-contrib (#1960)
+0d6f9a3e | author 2023-11-24T20:24:27+01:00 | commit 2023-11-24T20:24:27+01:00 | Update multithreading section to remove Rainbows reference (#1961)
+3aa11959 | author 2023-11-22T22:38:09+01:00 | commit 2023-11-22T22:38:09+01:00 | Use latest `async-io` (#1958)
+7750ba90 | author 2023-11-22T22:26:28+01:00 | commit 2023-11-22T22:26:28+01:00 | CI: ensure up-to-date apt package index files (#1959)
+734df89a | author 2023-11-11T22:34:43+01:00 | commit 2023-11-11T22:34:43+01:00 | CI: use `async-io` 1.36.1 in Ruby 2.6 builds (#1957)
+1da8b56b | author 2023-11-11T21:29:42+01:00 | commit 2023-11-11T21:29:42+01:00 | Drop Rainbows (#1956)
+d011cc49 | author 2023-10-19T04:13:03+09:00 | commit 2023-10-18T21:13:03+02:00 | Use `Exception#detailed_message` to show backtrace (#1952)
+6ddd6b63 | author 2023-10-10T09:15:23-04:00 | commit 2023-10-10T09:15:23-04:00 | Fix incorrect documentation for Sinatra::IndifferentHash (#1951)
+f238dab0 | author 2023-09-24T19:08:31+02:00 | commit 2023-09-24T19:08:31+02:00 | Update AUTHORS to reflect the current state (#1950)
+44f47c64 | author 2023-09-22T12:08:18+02:00 | commit 2023-09-24T19:07:51+02:00 | Remove `jar-dependencies` from Gemfile
+db938199 | author 2023-09-22T12:07:00+02:00 | commit 2023-09-24T19:07:51+02:00 | Remove `json` from Gemfile
+62e94d7f | author 2023-09-22T12:04:51+02:00 | commit 2023-09-24T19:07:51+02:00 | Remove `activesupport` from Gemfile
+7583fdcc | author 2023-09-22T12:02:05+02:00 | commit 2023-09-24T19:07:51+02:00 | Document `yard` dependency
+f044fe96 | author 2023-09-16T20:19:46+02:00 | commit 2023-09-24T19:07:51+02:00 | Remove open-ended dependencies in gemspecs
+3363cc7b | author 2023-09-16T19:54:47+02:00 | commit 2023-09-24T19:07:51+02:00 | Remove Gemfile groups, it is all test/dev deps
+9417bd48 | author 2023-09-16T19:19:42+02:00 | commit 2023-09-24T19:07:51+02:00 | Remove unnecessary sinatra-contrib dev deps
+5b38ee1d | author 2023-09-16T18:19:43+02:00 | commit 2023-09-24T19:07:51+02:00 | Manage development dependencies with `Gemfile`s
+e130771d | author 2023-09-16T16:52:12+01:00 | commit 2023-09-16T17:52:12+02:00 | Add `base64` to rack-protection runtime dependencies (#1946)
+23a532a9 | author 2023-09-10T23:47:54-07:00 | commit 2023-09-11T08:47:54+02:00 | Update link for slim template (#1944)
+9c08af41 | author 2023-09-01T08:32:23+02:00 | commit 2023-09-01T08:32:23+02:00 | Use relative URL for the 404 image (#1943)
+ecee2068 | author 2023-08-23T10:03:16+09:00 | commit 2023-08-23T10:03:16+09:00 | Use zzak/action-discord@v6 (#1942)
+4f5ca85d | author 2023-08-23T07:31:43+09:00 | commit 2023-08-23T07:31:43+09:00 | Update SECURITY.md (#1941)
+0889424a | author 2023-08-22T12:29:45-03:00 | commit 2023-08-22T17:29:45+02:00 | feature: add `except` to `IndifferentHash` (#1940)
+35bc85b1 | author 2023-08-07T14:25:34+02:00 | commit 2023-08-07T14:25:34+02:00 | Fix PR link in changelog (#1936)
+a182dcaa | author 2023-08-07T11:12:33+02:00 | commit 2023-08-07T11:12:33+02:00 | 3.1.0 release (#1935)
+ae6bd6f4 | author 2023-08-07T09:28:29+02:00 | commit 2023-08-07T09:28:29+02:00 | CI: Always allow `notify` job to fail (#1934)
+1fc37fe5 | author 2023-08-04T17:45:08+02:00 | commit 2023-08-04T18:01:52+02:00 | Mitigate `gem build` warning from RubyGems
+9c95cf92 | author 2023-08-04T17:42:40+02:00 | commit 2023-08-04T18:01:52+02:00 | Have git ignore `*.gem` files
+7018ab74 | author 2023-08-04T17:47:39+02:00 | commit 2023-08-04T17:47:39+02:00 | `rack-protection`: specify `rack` version requirement (#1932)
+2d6af28e | author 2023-08-04T17:33:12+02:00 | commit 2023-08-04T17:33:12+02:00 | Warn on dropping sessions (#1900)
+fa607793 | author 2023-08-03T18:23:15+02:00 | commit 2023-08-03T18:23:15+02:00 | Use `Minitest` instead of `MiniTest` (#1931)
+3fe6297a | author 2023-07-12T01:51:42+04:00 | commit 2023-07-11T23:51:42+02:00 | Add start and stop callbacks (#1913)
+6d8f180c | author 2023-06-22T07:21:56+02:00 | commit 2023-06-22T07:21:56+02:00 | Make CI pass on Ruby 2.6 (#1928)
+5f4dde19 | author 2023-05-15T14:33:19-07:00 | commit 2023-05-15T23:33:19+02:00 | Add sass support via sass-embedded (#1911)
+09476ba9 | author 2023-05-15T15:17:57+02:00 | commit 2023-05-15T15:17:57+02:00 | Make Puma the default server (#1924)
+8e80d670 | author 2023-05-15T13:59:29+09:00 | commit 2023-05-15T06:59:29+02:00 | Remove use of Tilt::Cache (#1922)
+6045b01a | author 2023-05-14T15:22:43-06:00 | commit 2023-05-14T23:22:43+02:00 | Describe `raise_errors` better in README (#1917)
+d409069c | author 2023-05-01T16:50:45+01:00 | commit 2023-05-01T16:50:45+01:00 | Tiny Rack::Protection README formatting fix (#1923)
+516ee3bc | author 2023-04-11T17:21:58+02:00 | commit 2023-04-11T17:21:58+02:00 | 3.0.6 release (#1893)
+fb765348 | author 2023-03-12T07:51:22+09:00 | commit 2023-03-12T07:51:22+09:00 | Bump action-discord to v4 (#1909)
+8ec83e3d | author 2023-03-11T12:06:29+09:00 | commit 2023-03-11T12:06:29+09:00 | Use action-discord v3: the _fixed_ ruby version (#1908)
+066149bb | author 2023-03-11T06:59:21+09:00 | commit 2023-03-11T06:59:21+09:00 | Revert "Test build failure on main" (#1905)
+c1394c5e | author 2023-03-11T06:47:17+09:00 | commit 2023-03-11T06:47:17+09:00 | Fix main branch condition (#1907)
+42bda7df | author 2023-03-11T06:07:29+09:00 | commit 2023-03-11T06:07:29+09:00 | Fix workflow condition on main branch (#1906)
+29f39461 | author 2023-03-11T05:49:16+09:00 | commit 2023-03-11T05:49:16+09:00 | Test build failure on main (#1904)
+313e6a29 | author 2023-03-10T16:00:45+09:00 | commit 2023-03-10T16:00:45+09:00 | Add action-discord notifications to main (#1903)
+c0ee2c3d | author 2023-03-05T23:43:29+01:00 | commit 2023-03-06T07:43:29+09:00 | Rename `master` branch to `main` (#1894)
+89dd6f28 | author 2023-03-05T16:33:21+01:00 | commit 2023-03-05T16:33:21+01:00 | CI: remove redundant Puma job (#1898)
+0c926e62 | author 2023-03-05T16:23:11+01:00 | commit 2023-03-05T16:23:11+01:00 | CI: Use latest liquid release for sinatra-contrib (#1896)
+65d0ec55 | author 2023-03-05T16:06:56+01:00 | commit 2023-03-05T16:06:56+01:00 | Update broken links in docs (#1897)
+eef3ba4c | author 2023-03-05T16:06:38+01:00 | commit 2023-03-05T16:06:38+01:00 | CI: Use slim HEAD branch (#1895)
+4fc73c30 | author 2023-02-26T22:28:18+01:00 | commit 2023-02-26T22:28:18+01:00 | Update CHANGELOG: Dec 22, 2022 to Feb 26, 2023 (#1891)
+055087c2 | author 2023-02-26T13:21:27-08:00 | commit 2023-02-26T22:21:27+01:00 | Rescue `RuntimeError` when trying to use `SecureRandom` (#1888)
+892cbeb3 | author 2023-02-26T21:45:08+01:00 | commit 2023-02-26T21:45:08+01:00 | Avoid crash in `uri` helper on Integer input (#1890)
+50b8398d | author 2023-02-22T15:12:12-06:00 | commit 2023-02-22T22:12:12+01:00 | CI: Fix up integration stream test for Puma (#1887)
+0a424f01 | author 2023-02-22T08:42:41+01:00 | commit 2023-02-22T08:42:41+01:00 | CI: handle dependencies the same way, add Tilt to the matrix (#1881)
+e1c90362 | author 2023-02-16T00:04:06+01:00 | commit 2023-02-16T00:04:06+01:00 | `Rack::File` -> `Rack::Files` (#1877)
+e19cad1c | author 2023-02-12T21:00:44+01:00 | commit 2023-02-12T21:00:44+01:00 | Start servers for async tests before running tests (#1876)
+f10e571f | author 2023-02-12T19:09:35+01:00 | commit 2023-02-12T19:09:35+01:00 | Minor cleaning setting up tests (#1875)
+baa6bf78 | author 2023-02-10T12:35:35-05:00 | commit 2023-02-10T18:35:35+01:00 | Add support to keep open streaming connections with Puma (#1858)
+386a4794 | author 2023-02-10T18:08:34+01:00 | commit 2023-02-10T18:19:27+01:00 | CI: add ruby-head to matrix (allowed to fail)
+1cd973f2 | author 2023-02-10T18:07:23+01:00 | commit 2023-02-10T18:19:27+01:00 | CI: allow JRuby 9.3 to fail
+53a43879 | author 2023-02-10T17:59:17+01:00 | commit 2023-02-10T18:19:27+01:00 | CI: allow JRuby 9.4 to fail
+fdc17576 | author 2023-02-10T17:44:53+01:00 | commit 2023-02-10T18:19:27+01:00 | Add JRuby 9.4 to CI matrix
+3a8fe898 | author 2023-02-10T17:22:11+01:00 | commit 2023-02-10T18:19:27+01:00 | CI: allow truffleruby-head to fail
+b9064b9f | author 2023-01-28T18:44:54+09:00 | commit 2023-01-28T18:44:54+09:00 | Add a tab?
+9e1a5fb2 | author 2023-01-28T18:43:30+09:00 | commit 2023-01-28T18:43:30+09:00 | Merge pull request #1865 from sinatra/zzak-patch-1
+30982da0 | author 2023-01-28T18:42:47+09:00 | commit 2023-01-28T18:42:47+09:00 | Require an approval from a maintainer before merge
+5baa1c8d | author 2023-01-22T19:28:40-05:00 | commit 2023-01-22T19:28:40-05:00 | Fix broken spec
+b9f64fcb | author 2023-01-22T08:16:09+09:00 | commit 2023-01-22T08:16:09+09:00 | Merge pull request #1861 from sinatra/zzak-patch-1
+4a1f8f3b | author 2023-01-22T08:15:40+09:00 | commit 2023-01-22T08:15:40+09:00 | Merge pull request #1860 from sinatra/add-code-of-conduct-1
+740b71f8 | author 2023-01-21T09:06:18+09:00 | commit 2023-01-21T09:06:18+09:00 | Link to discord
+99c1e009 | author 2023-01-21T08:49:56+09:00 | commit 2023-01-21T08:49:56+09:00 | Create CODE_OF_CONDUCT.md
+9b6ba810 | author 2022-12-28T15:49:07-05:00 | commit 2022-12-28T15:49:07-05:00 | Merge pull request #1855 from dentarg/revert-rack3
+f9fa73da | author 2022-12-28T11:03:49+01:00 | commit 2022-12-28T21:21:08+01:00 | Revert "Allow running with Rack 3. (#1811)"
+3977c075 | author 2022-12-28T09:25:37-05:00 | commit 2022-12-28T09:25:37-05:00 | Merge pull request #1854 from dentarg/ci/ruby-3.2-and-puma-5
+e2a7e414 | author 2022-12-28T11:25:48+01:00 | commit 2022-12-28T11:25:48+01:00 | CI: add jobs for Rack 2, Puma 5 and Ruby 3.2
+689dde80 | author 2022-12-26T10:23:58-05:00 | commit 2022-12-26T10:23:58-05:00 | Merge pull request #1852 from andrykonchin/ak/fix-skipping-falcon-in-specs
+b17b050f | author 2022-12-26T13:23:00+02:00 | commit 2022-12-26T13:23:00+02:00 | Skip falcon only for TruffleRuby
+69ad250e | author 2022-12-24T10:31:43-05:00 | commit 2022-12-24T10:31:43-05:00 | Merge pull request #1851 from terceiro/test-haml-6
+c5b88724 | author 2022-12-23T22:57:59-03:00 | commit 2022-12-24T11:03:06-03:00 | Tests against Haml 6
+2ccd0dc2 | author 2022-12-23T11:58:28-08:00 | commit 2022-12-23T14:58:28-05:00 | Allow running with Rack 3. (#1811)
+a81af47e | author 2022-12-22T15:30:23-05:00 | commit 2022-12-22T15:30:23-05:00 | Merge pull request #1849 from olleolleolle/patch-4
+d964c0de | author 2022-12-22T11:16:59+01:00 | commit 2022-12-22T11:16:59+01:00 | rack-protection gemspec: Use https URL to homepage
+186106d1 | author 2022-12-16T18:13:16-05:00 | commit 2022-12-16T18:13:16-05:00 | 3.0.5 release
+0b2c3a7c | author 2022-12-15T00:33:59-05:00 | commit 2022-12-15T00:33:59-05:00 | Allow CALLERS_TO_IGNORE to be overridden
+d3357cb0 | author 2022-12-13T23:06:12-05:00 | commit 2022-12-13T23:06:12-05:00 | Merge pull request #1843 from sashashura/patch-1
+e6339365 | author 2022-12-14T12:04:45+08:00 | commit 2022-12-13T23:04:45-05:00 | Add Zeitwerk to CALLERS_TO_IGNORE (#1831)
+8996f09f | author 2022-12-13T22:38:50-05:00 | commit 2022-12-13T22:38:50-05:00 | Merge pull request #1845 from dentarg/install-libyaml-dev
+5e1e9c0a | author 2022-12-12T22:20:38+01:00 | commit 2022-12-12T22:27:39+01:00 | Install `libyaml-dev` in CI
+20cd090f | author 2022-12-08T20:36:55+02:00 | commit 2022-12-08T20:36:55+02:00 | build: harden test.yml permissions
+41625029 | author 2022-11-30T17:49:02-05:00 | commit 2022-11-30T17:49:02-05:00 | Merge pull request #1842 from mharris-figma/master
+39ed78f0 | author 2022-11-30T17:33:37-05:00 | commit 2022-11-30T17:33:37-05:00 | fix Tilt.register argument order in readme
+d645a2f4 | author 2022-11-25T15:32:53-05:00 | commit 2022-11-25T15:32:53-05:00 | Update changelog
+eca7b54a | author 2022-11-25T11:37:43-05:00 | commit 2022-11-25T11:37:43-05:00 | 3.0.4 release
+bbc1d470 | author 2022-11-25T11:28:52-05:00 | commit 2022-11-25T11:28:52-05:00 | Merge pull request #1841 from sinatra/filename-escaping
+ea8fc949 | author 2022-11-23T22:24:02+09:00 | commit 2022-11-23T22:24:02+09:00 | escape filename in the Content-Disposition header
+c90f203f | author 2022-11-15T16:02:55-05:00 | commit 2022-11-15T16:02:55-05:00 | Merge pull request #1839 from andrykonchin/ak/skip-falcon-in-specs
+42e3eed9 | author 2022-11-14T15:51:26+02:00 | commit 2022-11-15T19:43:21+02:00 | Don't run integration specs on falcon against TruffleRuby
+cafaab99 | author 2022-11-11T14:41:07-05:00 | commit 2022-11-11T14:41:07-05:00 | 3.0.3 release
+44ff1491 | author 2022-11-08T14:13:29-05:00 | commit 2022-11-08T14:13:29-05:00 | Merge pull request #1835 from dentarg/puma-edge-job
+e328d08e | author 2022-11-08T19:49:42+01:00 | commit 2022-11-08T19:49:42+01:00 | CI: fix typo in job name variable
+88844e49 | author 2022-11-08T19:24:07+01:00 | commit 2022-11-08T19:24:07+01:00 | CI: shorter job name
+9b5fcd05 | author 2022-11-08T19:22:58+01:00 | commit 2022-11-08T19:22:58+01:00 | CI: include Puma in job name
+82b1d763 | author 2022-11-08T19:19:43+01:00 | commit 2022-11-08T19:19:43+01:00 | CI: Test with Puma 6 but allow it to fail
+edaca03b | author 2022-10-28T13:45:30-04:00 | commit 2022-10-28T13:45:30-04:00 | Merge pull request #1829 from felixonmars/patch-1
+885756b5 | author 2022-10-28T13:36:09-04:00 | commit 2022-10-28T13:36:20-04:00 | Pin Puma to v5 until streaming specs are updated
+87dc6afe | author 2022-10-22T00:23:40+03:00 | commit 2022-10-22T00:23:40+03:00 | Update CI URL in README
+8ff496bd | author 2022-10-09T15:24:31-04:00 | commit 2022-10-09T15:24:31-04:00 | Merge pull request #1823 from ooooooo-q/fix/redos
+b88c2321 | author 2022-10-08T22:50:41-04:00 | commit 2022-10-08T22:50:41-04:00 | Merge pull request #1825 from dentarg/readme/haml-6-fix
+0744f266 | author 2022-10-08T23:13:13+02:00 | commit 2022-10-08T23:13:13+02:00 | Inline Templates: need to use `!=` with Haml 6
+441c06a7 | author 2022-10-08T11:23:45+09:00 | commit 2022-10-08T11:23:45+09:00 | fix ReDoS
+ceb49f04 | author 2022-10-01T13:23:11-04:00 | commit 2022-10-01T13:23:11-04:00 | 3.0.2 release
+b8529e27 | author 2022-09-27T10:31:16-04:00 | commit 2022-09-27T10:31:16-04:00 | Merge pull request #1820 from sinatra/haml-6
+684a1c0f | author 2022-09-26T11:28:00-04:00 | commit 2022-09-27T10:22:16-04:00 | Support Haml 6
+2b659be9 | author 2022-09-26T12:04:44-04:00 | commit 2022-09-26T12:04:44-04:00 | 3.0.1 release
+55f423f8 | author 2022-09-26T11:29:23-04:00 | commit 2022-09-26T11:29:23-04:00 | Merge pull request #1819 from olleolleolle/patch-4
+3989e2a8 | author 2022-09-26T17:21:47+02:00 | commit 2022-09-26T17:21:47+02:00 | CHANGELOG: mark the 3.0.0 release date
+6ad41b1a | author 2022-09-26T11:17:00-04:00 | commit 2022-09-26T11:17:00-04:00 | Merge pull request #1818 from jkowens/fix-boot-message
+21db005c | author 2022-09-26T09:57:26-04:00 | commit 2022-09-26T10:28:34-04:00 | Rename warn method to warn_for_deprecation
+e521b604 | author 2022-09-26T09:18:03-04:00 | commit 2022-09-26T09:18:03-04:00 | Merge pull request #1815 from olleolleolle/patch-5
+26192556 | author 2022-09-26T09:17:51-04:00 | commit 2022-09-26T09:17:51-04:00 | Merge pull request #1814 from olleolleolle/patch-4
+860bac48 | author 2022-09-26T09:04:24-04:00 | commit 2022-09-26T09:04:24-04:00 | Pin haml dev dependency to version 5
+b2287409 | author 2022-09-26T11:45:13+02:00 | commit 2022-09-26T11:45:13+02:00 | fix: refer to rack/protection directly
+dacd07d3 | author 2022-09-26T10:50:51+02:00 | commit 2022-09-26T10:50:51+02:00 | Gemfile in rack-protection: rack/rack uses 'main'
+7961146e | author 2022-09-26T10:50:07+02:00 | commit 2022-09-26T10:50:07+02:00 | Gemfile: use 'main' as rack/rack default branch
+bef504bf | author 2022-09-26T10:35:32+02:00 | commit 2022-09-26T10:35:32+02:00 | CI: Rename rack default branch to 'main'
+82b3cf6e | author 2022-09-26T10:20:36+02:00 | commit 2022-09-26T10:20:36+02:00 | fix: add back a rack-protection.rb file
+815b69fe | author 2022-08-09T00:18:56-04:00 | commit 2022-08-09T00:18:56-04:00 | Merge pull request #1810 from sinatra/fix-ci-bundler
+30f63259 | author 2022-08-08T09:41:59-04:00 | commit 2022-08-08T23:54:06-04:00 | Pin jar-dependencies to 0.4.1
+c151864f | author 2022-08-08T17:07:17-04:00 | commit 2022-08-08T17:07:17-04:00 | Merge pull request #1809 from epergo/ep/fix-hamlit-version
+8d6a4775 | author 2022-08-08T22:41:41+02:00 | commit 2022-08-08T22:41:41+02:00 | Allow hamlit versions greater than 3
+68f0e5ff | author 2022-08-08T17:40:06+02:00 | commit 2022-08-08T21:31:04+02:00 | Upgrade hamlit version to 3
+1db269de | author 2022-08-04T10:44:01-04:00 | commit 2022-08-04T10:44:01-04:00 | Merge pull request #1807 from sinatra/single-readme
+29c27928 | author 2022-08-04T10:43:35-04:00 | commit 2022-08-04T10:43:35-04:00 | Merge pull request #1805 from sinatra/deprecate-sinatra-reloader
+c1478d29 | author 2022-08-03T11:51:37-04:00 | commit 2022-08-03T11:51:37-04:00 | Remove readme files for languages other than English
+bf240384 | author 2022-08-03T09:59:52-04:00 | commit 2022-08-03T09:59:52-04:00 | Merge pull request #1806 from presidentbeef/patch-1
+eba36982 | author 2022-08-02T22:12:27-07:00 | commit 2022-08-02T22:12:27-07:00 | Update documentation for Rack::Protection::EscapedParams
+6814f2aa | author 2022-08-02T15:45:05-04:00 | commit 2022-08-02T15:45:05-04:00 | Deprecate Sinatra Reloader
+bc8d0c8f | author 2022-08-02T14:01:14-04:00 | commit 2022-08-02T14:01:14-04:00 | Merge pull request #1804 from sinatra/fix-dependabot-warnings
+a1722ca8 | author 2022-08-02T13:48:40-04:00 | commit 2022-08-02T13:48:40-04:00 | Resolve security warnings for dependencies
+3d3dbb23 | author 2022-08-02T10:57:58-04:00 | commit 2022-08-02T10:57:58-04:00 | Remove reference to compass
+8ae87a87 | author 2022-07-31T14:56:44+02:00 | commit 2022-07-31T08:56:44-04:00 | Setup Rubocop (#1537)
+9a85bbfc | author 2022-07-28T00:30:09-04:00 | commit 2022-07-28T00:30:09-04:00 | Merge pull request #1644 from hemershon/master
+9d91e2bc | author 2022-07-27T13:32:45-04:00 | commit 2022-07-27T13:32:45-04:00 | Merge pull request #1802 from sinatra/remove-deprecated-code
+4225d00b | author 2022-07-27T10:41:05-04:00 | commit 2022-07-27T10:41:05-04:00 | Fix warnings in test suite output
+0bea528c | author 2022-07-26T16:07:56-04:00 | commit 2022-07-26T16:07:56-04:00 | Merge pull request #1803 from eregon/patch-1
+1194bd87 | author 2022-07-26T21:08:02+02:00 | commit 2022-07-26T21:59:15+02:00 | Remove workaround
+e48eac32 | author 2022-07-26T10:31:53-04:00 | commit 2022-07-26T10:37:45-04:00 | Remove deprecated methods and options
+ed349075 | author 2022-07-26T09:17:41-05:00 | commit 2022-07-26T10:17:41-04:00 | Improve `after_reload` issues (#1692)
+9ab6a9f8 | author 2022-07-25T12:18:29-04:00 | commit 2022-07-25T12:18:29-04:00 | Merge pull request #1801 from epergo/ep/update-rack-test
+7b599af9 | author 2022-07-25T16:12:27+02:00 | commit 2022-07-25T16:12:27+02:00 | Use latest version of rack-test
+3b07ddab | author 2022-07-24T18:27:52-04:00 | commit 2022-07-24T18:27:52-04:00 | Update CHANGELOG.md
+55151593 | author 2022-07-24T18:07:37-04:00 | commit 2022-07-24T18:07:37-04:00 | Update mustermann to ~> 3.0
+911663b3 | author 2022-07-23T17:20:37-04:00 | commit 2022-07-23T17:20:37-04:00 | Update CHANGELOG.md
+72e5b33f | author 2022-07-20T10:58:09-04:00 | commit 2022-07-20T10:58:09-04:00 | Merge pull request #1800 from eregon/fixes-for-truffleruby
+10dffd36 | author 2022-07-20T12:20:36+02:00 | commit 2022-07-20T12:25:48+02:00 | Remove allow-failure for truffleruby* since it now passes all tests
+6ebc0bf5 | author 2022-07-20T12:24:33+02:00 | commit 2022-07-20T12:25:21+02:00 | Workaround for https://github.com/rubygems/rubygems/issues/5691
+f1ee0a3a | author 2022-07-20T12:18:47+02:00 | commit 2022-07-20T12:18:47+02:00 | Fix check for whether falcon is included
+df1633ef | author 2022-07-20T12:18:07+02:00 | commit 2022-07-20T12:18:07+02:00 | rainbows only works on CRuby and non-windows as it uses #fork
+98e50067 | author 2022-07-19T19:55:08-04:00 | commit 2022-07-19T19:55:08-04:00 | Merge pull request #1751 from dentarg/add-jvm-rubies-to-ci
+1df3e9b9 | author 2022-07-20T00:34:28+02:00 | commit 2022-07-20T00:34:28+02:00 | Be explict about rack version
+a09c591d | author 2022-07-20T00:30:10+02:00 | commit 2022-07-20T00:30:10+02:00 | setup-ruby may fail as it runs `bundle install`
+d682b006 | author 2022-04-19T22:03:04+02:00 | commit 2022-07-20T00:25:42+02:00 | Timeout CI after 15 minutes
+59485f1d | author 2022-02-26T11:08:33+01:00 | commit 2022-07-20T00:25:26+02:00 | Add JRuby (head) and TruffleRuby to CI matrix
+3b7ce428 | author 2022-02-16T23:16:34+01:00 | commit 2022-07-20T00:23:40+02:00 | Timeout CI after 5 minutes
+f0632d32 | author 2022-07-19T18:21:56-04:00 | commit 2022-07-19T18:21:56-04:00 | Merge pull request #1795 from dentarg/ci/rack-edge
+be6b8d86 | author 2022-07-19T23:57:41+02:00 | commit 2022-07-20T00:03:39+02:00 | Run CI job against `rack` main branch
+cb736171 | author 2022-07-18T23:37:35-04:00 | commit 2022-07-18T23:37:35-04:00 | Merge pull request #1794 from ioquatix/falcon-integration
+807740b4 | author 2022-07-18T12:41:53-04:00 | commit 2022-07-18T12:41:53-04:00 | Update mustermann to ~> 2.0
+2cdc2cdd | author 2022-07-18T00:22:58-04:00 | commit 2022-07-18T00:22:58-04:00 | Merge pull request #1769 from bolpin/1667-fix-readme-example-code-errors
+04d258ea | author 2022-07-17T22:49:11-04:00 | commit 2022-07-17T22:49:11-04:00 | Set minimum rack version to 2.2.4
+1a3c7369 | author 2022-07-17T19:58:47-04:00 | commit 2022-07-17T19:58:47-04:00 | Allow max-age value to be specified separately from expires
+c149c2ad | author 2022-07-17T18:34:54-04:00 | commit 2022-07-17T18:34:54-04:00 | Remove broken semver badge
+dbc11112 | author 2022-07-17T14:19:14-04:00 | commit 2022-07-17T14:19:14-04:00 | Add specs for rendering string templates
+fb6f2dad | author 2022-07-17T09:24:13-04:00 | commit 2022-07-17T09:24:13-04:00 | Merge pull request #1793 from epergo/ep/remove-radius
+0c2eab0a | author 2022-07-17T11:38:30+02:00 | commit 2022-07-17T15:06:44+02:00 | Update Changelog
+8f1ec07a | author 2022-07-17T11:35:42+02:00 | commit 2022-07-17T15:06:21+02:00 | Update Readmes with Radius removal
+e542dda2 | author 2022-07-17T11:32:46+02:00 | commit 2022-07-17T15:06:15+02:00 | Remove Radius support
+00c97a7f | author 2022-07-17T08:57:04-04:00 | commit 2022-07-17T08:57:04-04:00 | Merge pull request #1792 from epergo/ep/remove-creole
+280e40b0 | author 2021-01-08T18:47:42+01:00 | commit 2022-07-17T23:32:43+12:00 | add falcon into server list
+b2660ac1 | author 2022-07-17T11:27:56+02:00 | commit 2022-07-17T11:27:56+02:00 | Update Changelog
+901448d4 | author 2022-07-17T11:25:10+02:00 | commit 2022-07-17T11:25:10+02:00 | Update Readmes with creole removal

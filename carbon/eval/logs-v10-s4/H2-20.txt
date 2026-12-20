@@ -1,0 +1,154 @@
+33fa3a2 | author 2025-08-21T23:29:53-04:00 | commit 2025-08-21T23:29:53-04:00 | Fin
+e80fb4c | author 2025-08-18T14:07:14-04:00 | commit 2025-08-18T14:07:14-04:00 | Merge pull request #152 from JakeWharton/upgrade
+d204c4f | author 2025-08-14T00:12:20+00:00 | commit 2025-08-14T00:12:20+00:00 | Bump ThreeTenBP dependency and embedded TZDB.
+546b614 | author 2025-03-12T16:56:18-04:00 | commit 2025-03-12T16:56:18-04:00 | Prepare next development version
+ae9a981 | author 2025-03-12T16:54:14-04:00 | commit 2025-03-12T16:54:14-04:00 | Prepare version 1.4.9
+926d154 | author 2025-03-12T16:52:20-04:00 | commit 2025-03-12T16:52:20-04:00 | Merge pull request #150 from JakeWharton/upgrade
+f4efacc | author 2025-03-11T03:10:51+00:00 | commit 2025-03-11T03:10:51+00:00 | Bump ThreeTenBP dependency and embedded TZDB.
+8955872 | author 2024-11-26T10:16:15-05:00 | commit 2024-11-26T10:16:15-05:00 | Prepare next development version
+c23d09e | author 2024-11-26T10:15:31-05:00 | commit 2024-11-26T10:15:31-05:00 | Prepare version 1.4.8
+102ec46 | author 2024-11-26T10:13:17-05:00 | commit 2024-11-26T10:13:17-05:00 | Merge pull request #148 from JakeWharton/upgrade
+251a6b2 | author 2024-09-17T09:02:34+00:00 | commit 2024-09-17T09:02:34+00:00 | Bump ThreeTenBP dependency and embedded TZDB.
+fd733e9 | author 2024-03-27T09:23:54-04:00 | commit 2024-03-27T09:23:54-04:00 | Prepare next development version
+a2d4f57 | author 2024-03-27T09:14:56-04:00 | commit 2024-03-27T09:14:56-04:00 | Prepare version 1.4.7
+588c662 | author 2024-03-27T00:06:38-04:00 | commit 2024-03-27T00:06:38-04:00 | Merge pull request #147 from JakeWharton/upgrade
+14a4013 | author 2024-03-25T21:02:04+00:00 | commit 2024-03-25T21:02:04+00:00 | Bump ThreeTenBP dependency and embedded TZDB.
+16fed31 | author 2023-03-31T00:04:48-04:00 | commit 2023-03-31T00:04:48-04:00 | Prepare next development version
+85b5e20 | author 2023-03-31T00:03:42-04:00 | commit 2023-03-31T00:03:42-04:00 | Prepare version 1.4.6
+2c82cc2 | author 2023-03-31T00:01:20-04:00 | commit 2023-03-31T00:01:20-04:00 | Merge pull request #144 from JakeWharton/upgrade
+1b48e56 | author 2023-03-31T03:57:14+00:00 | commit 2023-03-31T03:57:14+00:00 | Bump ThreeTenBP dependency and embedded TZDB.
+0115c38 | author 2023-03-30T23:56:37-04:00 | commit 2023-03-30T23:56:37-04:00 | Use a PAT for creating PR
+76df503 | author 2023-03-30T22:10:38-04:00 | commit 2023-03-30T22:10:38-04:00 | Merge pull request #141 from JakeWharton/jw.ci-build.2023-03-30
+06f7863 | author 2023-03-30T22:00:54-04:00 | commit 2023-03-30T22:05:08-04:00 | CI build
+7611936 | author 2023-03-30T21:22:02-04:00 | commit 2023-03-30T21:22:02-04:00 | Remove erroneous explicit (and missing) token
+9e0fbaf | author 2023-03-30T21:16:15-04:00 | commit 2023-03-30T21:16:15-04:00 | End with a git status
+c4446b3 | author 2023-03-30T21:15:14-04:00 | commit 2023-03-30T21:15:14-04:00 | Script updates
+4d2489d | author 2023-03-30T21:13:28-04:00 | commit 2023-03-30T21:13:28-04:00 | Add action to automatically update ThreeTenBP
+5ff667f | author 2023-03-30T21:07:58-04:00 | commit 2023-03-30T21:07:58-04:00 | Add script to update 310/TZDB
+281b137 | author 2023-03-30T00:25:24-04:00 | commit 2023-03-30T00:25:24-04:00 | Fix date
+1c58188 | author 2023-03-30T00:07:13-04:00 | commit 2023-03-30T00:07:13-04:00 | Prepare next development version
+4fd86c3 | author 2023-03-30T00:06:46-04:00 | commit 2023-03-30T00:06:46-04:00 | Prepare version 1.4.5
+52780d0 | author 2023-03-30T00:05:24-04:00 | commit 2023-03-30T00:05:24-04:00 | Update to ThreeTenBP 1.6.7
+8450aa5 | author 2022-12-06T10:35:55-05:00 | commit 2022-12-06T10:35:55-05:00 | Prepare next development version
+4afabde | author 2022-12-06T10:32:14-05:00 | commit 2022-12-06T10:32:14-05:00 | Prepare version 1.4.4
+072bb3a | author 2022-12-06T10:30:46-05:00 | commit 2022-12-06T10:30:46-05:00 | Upgrade to ThreeTenBP 1.6.5
+2e7c912 | author 2022-11-03T15:26:24-04:00 | commit 2022-11-03T15:26:24-04:00 | Prepare next development version
+9b5a7f3 | author 2022-11-03T15:24:05-04:00 | commit 2022-11-03T15:24:40-04:00 | Prepare version 1.4.3
+7e067aa | author 2022-11-03T15:23:52-04:00 | commit 2022-11-03T15:23:52-04:00 | Upgrade to ThreeTenBP 1.6.4
+69ebe84 | author 2022-10-13T13:25:23-04:00 | commit 2022-10-13T13:25:23-04:00 | Prepare next development version
+7be8f59 | author 2022-10-13T13:24:13-04:00 | commit 2022-10-13T13:24:13-04:00 | Prepare version 1.4.2
+186e3b0 | author 2022-10-13T13:22:49-04:00 | commit 2022-10-13T13:22:49-04:00 | Upgrade to ThreeTenBP 1.6.3
+67960fc | author 2022-09-26T13:15:27-04:00 | commit 2022-09-26T13:15:27-04:00 | Prepare next development version
+576c7ec | author 2022-09-26T12:55:22-04:00 | commit 2022-09-26T12:55:22-04:00 | Prepare version 1.4.1
+9d880fe | author 2022-09-26T12:55:15-04:00 | commit 2022-09-26T12:55:15-04:00 | Upgrade to ThreeTenBP 1.6.2
+66f2421 | author 2022-03-21T14:11:46-04:00 | commit 2022-03-21T14:11:46-04:00 | Prepare next development version
+f6045cf | author 2022-03-21T14:08:45-04:00 | commit 2022-03-21T14:08:45-04:00 | Prepare version 1.4.0
+be2c6de | author 2022-03-21T14:07:14-04:00 | commit 2022-03-21T14:07:14-04:00 | Remove Travis CI
+b4c3130 | author 2022-03-21T13:16:07-04:00 | commit 2022-03-21T13:16:07-04:00 | ThreeTenBP 1.6.0 and TZDB 2022agtz
+3bee905 | author 2021-04-20T10:53:40-04:00 | commit 2021-04-20T10:53:40-04:00 | Prepare next development version
+257d4d7 | author 2021-04-20T10:40:46-04:00 | commit 2021-04-20T10:40:46-04:00 | Prepare version 1.3.1
+993e41d | author 2021-04-20T10:31:24-04:00 | commit 2021-04-20T10:31:24-04:00 | Merge pull request #131 from JakeWharton/jw/one-five-one/2021-04-20
+4364b75 | author 2021-04-20T10:23:53-04:00 | commit 2021-04-20T10:23:53-04:00 | Update to threetenbp 1.5.1 and TZDB 2021a
+25d21ed | author 2020-10-26T11:48:07-04:00 | commit 2020-10-26T11:48:07-04:00 | Snapshots deploy from trunk
+9eecb03 | author 2020-10-26T11:45:15-04:00 | commit 2020-10-26T11:45:15-04:00 | Prepare next development version
+ddeeee6 | author 2020-10-26T11:39:23-04:00 | commit 2020-10-26T11:39:23-04:00 | Prepare version 1.3.0
+ace4ea8 | author 2020-10-26T11:33:54-04:00 | commit 2020-10-26T11:33:54-04:00 | Merge pull request #128 from BaloghTamas/bata/ttbp-1.4.5_2020b
+f4463e8 | author 2020-10-08T08:22:04+02:00 | commit 2020-10-26T11:04:53-04:00 | Update to ThreeTenBP 1.5.0
+e6455db | author 2020-05-28T14:20:38-04:00 | commit 2020-05-28T14:20:38-04:00 | Merge pull request #126 from davidjwiner/android-desugaring-link
+90dd0f7 | author 2020-05-28T11:18:29-07:00 | commit 2020-05-28T11:18:29-07:00 | Link to stable Android desugaring docs in README
+60f63e1 | author 2020-04-24T09:54:43-04:00 | commit 2020-04-24T09:54:43-04:00 | Prepare next development version
+56d2ab1 | author 2020-04-24T09:52:49-04:00 | commit 2020-04-24T09:52:49-04:00 | Prepare version 1.2.4
+33842e5 | author 2020-04-24T09:49:17-04:00 | commit 2020-04-24T09:49:17-04:00 | Update to threeten 1.4.4
+ce28c99 | author 2020-04-24T09:49:09-04:00 | commit 2020-04-24T09:49:09-04:00 | AGP 3.6.3
+35aaf76 | author 2020-03-27T14:09:08-04:00 | commit 2020-03-27T14:09:08-04:00 | Fix link
+029a569 | author 2020-03-27T14:08:16-04:00 | commit 2020-03-27T14:08:16-04:00 | Prepare next development version
+1896de1 | author 2020-03-27T11:26:30-04:00 | commit 2020-03-27T11:26:30-04:00 | Prepare version 1.2.3
+eb267f6 | author 2020-03-27T11:24:30-04:00 | commit 2020-03-27T11:24:30-04:00 | Merge pull request #125 from JakeWharton/jakew/one-four-two/2020-03-27
+39f9019 | author 2020-03-27T11:13:30-04:00 | commit 2020-03-27T11:13:30-04:00 | Update to ThreeTenBP 1.4.2
+a2137c0 | author 2020-01-13T22:15:36-05:00 | commit 2020-01-13T22:15:36-05:00 | Prepare next development version
+f43a7d1 | author 2020-01-13T22:05:57-05:00 | commit 2020-01-13T22:05:57-05:00 | Prepare version 1.2.2
+99a06f7 | author 2020-01-13T21:11:02-05:00 | commit 2020-01-13T21:11:02-05:00 | Merge pull request #121 from JakeWharton/jakew/2019c/2020-01-13
+60ca519 | author 2020-01-13T20:58:11-05:00 | commit 2020-01-13T20:58:11-05:00 | Import threentenbp 1.4.1 and tzdb 2019c
+9688228 | author 2019-11-19T17:19:55-05:00 | commit 2019-11-19T17:19:55-05:00 | Point to ThreeTenBP for usage
+a8a3abc | author 2019-08-07T17:01:41-04:00 | commit 2019-08-07T17:01:41-04:00 | Merge pull request #110 from vanniktech/classifier
+eeb4962 | author 2019-08-07T22:43:33+02:00 | commit 2019-08-07T22:43:33+02:00 | Extract threetenbp library into variable.
+f44ec4b | author 2019-06-03T09:22:49-04:00 | commit 2019-06-03T09:22:49-04:00 | Fix change log link
+7307e9a | author 2019-06-03T09:21:24-04:00 | commit 2019-06-03T09:21:24-04:00 | Prepare next development version
+db57fec | author 2019-06-03T09:19:21-04:00 | commit 2019-06-03T09:19:21-04:00 | Prepare version 1.2.1
+47bdd86 | author 2019-06-02T23:32:37-04:00 | commit 2019-06-02T23:32:37-04:00 | Merge pull request #108 from JakeWharton/drewhamilton-issue/44
+1397c56 | author 2019-03-14T19:15:34+01:00 | commit 2019-06-02T23:20:35-04:00 | Add consumer Proguard rules allowing successful serialization
+c4ac0fe | author 2019-06-02T22:37:00-04:00 | commit 2019-06-02T22:37:00-04:00 | Merge pull request #107 from JakeWharton/jakew/updates/2019-06-02
+a8dcc4f | author 2019-06-02T22:19:10-04:00 | commit 2019-06-02T22:19:10-04:00 | Merge pull request #106 from JakeWharton/jakew/updates/2019-06-02
+b555158 | author 2019-06-02T22:04:52-04:00 | commit 2019-06-02T22:05:24-04:00 | Update to threetenbp 1.4.0 and import its 2019a TZDB
+5d43dc8 | author 2019-06-02T22:03:40-04:00 | commit 2019-06-02T22:03:40-04:00 | Gradle 5.4.1 and AGP 3.4.1
+9e5f893 | author 2019-03-06T11:51:50-05:00 | commit 2019-03-06T11:51:50-05:00 | Prepare next development version
+b632796 | author 2019-03-06T11:49:40-05:00 | commit 2019-03-06T11:49:40-05:00 | Prepare version 1.2.0
+b5a136c | author 2019-03-06T11:49:26-05:00 | commit 2019-03-06T11:49:26-05:00 | Merge pull request #101 from JakeWharton/mt-mitchell-custom-tzdb
+78a5fa3 | author 2019-03-04T08:59:22+11:00 | commit 2019-03-06T11:37:23-05:00 | Allow for custom TZDB
+2766e85 | author 2019-03-06T11:23:33-05:00 | commit 2019-03-06T11:23:33-05:00 | Merge pull request #100 from JakeWharton/jakew/androidx/2019-03-06
+4eca892 | author 2019-03-06T11:05:58-05:00 | commit 2019-03-06T11:05:58-05:00 | Update test stuff to AndroidX
+f6a9cdb | author 2019-03-06T10:34:13-05:00 | commit 2019-03-06T10:34:13-05:00 | Merge pull request #99 from JakeWharton/jakew/updates/2019-03-06
+a811822 | author 2019-03-06T10:12:51-05:00 | commit 2019-03-06T10:20:02-05:00 | Update AGP, Gradle, build repositories
+06609f5 | author 2019-03-06T10:12:09-05:00 | commit 2019-03-06T10:12:09-05:00 | Merge pull request #98 from JakeWharton/jakew/license/2019-03-06
+21b95ee | author 2019-03-06T09:45:34-05:00 | commit 2019-03-06T09:45:34-05:00 | Add new license SHA to license file
+010ba1d | author 2019-02-15T17:28:24-05:00 | commit 2019-02-15T17:28:24-05:00 | Prepare next development version
+2fc27e4 | author 2019-02-15T17:16:21-05:00 | commit 2019-02-15T17:16:21-05:00 | Prepare version 1.1.2
+9ff0b5b | author 2019-02-15T17:14:45-05:00 | commit 2019-02-15T17:14:45-05:00 | Update to ThreeTenBP 1.3.8
+4f2e32a | author 2019-01-23T11:57:52-05:00 | commit 2019-01-23T11:57:52-05:00 | Merge pull request #94 from teobaranga/patch-1
+88bf06d | author 2019-01-22T21:03:56-05:00 | commit 2019-01-22T21:03:56-05:00 | Prefer implementation over compile in README
+4e4abd0 | author 2018-10-12T21:25:36-04:00 | commit 2018-10-12T21:25:36-04:00 | Prepare next development version
+d7c4e19 | author 2018-10-12T21:23:19-04:00 | commit 2018-10-12T21:23:19-04:00 | Prepare version 1.1.1
+5e2e16f | author 2018-10-12T21:22:09-04:00 | commit 2018-10-12T21:22:09-04:00 | Import TZDB from 1.3.7
+255da56 | author 2018-10-12T21:20:06-04:00 | commit 2018-10-12T21:20:06-04:00 | Merge pull request #85 from nielsz/patch-1
+d46f114 | author 2018-09-06T14:54:52+02:00 | commit 2018-09-06T14:54:52+02:00 | Update to threetenbp 1.3.7
+89a3ce5 | author 2018-04-20T13:04:00-04:00 | commit 2018-04-20T13:04:00-04:00 | Prepare next development version.
+97f5495 | author 2018-04-20T13:02:42-04:00 | commit 2018-04-20T13:02:42-04:00 | Prepare version 1.1.0.
+07e739b | author 2018-04-20T12:58:17-04:00 | commit 2018-04-20T12:58:17-04:00 | Merge pull request #79 from JakeWharton/jakew/updates/2018-04-20
+7b385cc | author 2018-04-20T12:36:58-04:00 | commit 2018-04-20T12:44:28-04:00 | AGP 3.1.1, Gradle 4.7, Truth 0.40.
+d61365e | author 2018-04-20T12:35:31-04:00 | commit 2018-04-20T12:35:31-04:00 | Merge pull request #78 from JakeWharton/mmallozzi-threetenbp_initializer
+fd0863e | author 2017-05-16T17:07:49-07:00 | commit 2018-04-20T12:00:19-04:00 | Use ZoneRulesInitializer for on-demand initialization
+a2950b8 | author 2018-03-29T19:42:04-04:00 | commit 2018-03-29T19:42:04-04:00 | Merge pull request #76 from tobiasschuerg/ttbp_1.3.6
+e39e9e2 | author 2018-03-30T01:15:35+02:00 | commit 2018-03-30T01:15:35+02:00 | Updated threetenbb to v1.3.6 and also updated timezone db.
+6e8f843 | author 2018-03-09T10:46:45-05:00 | commit 2018-03-09T10:46:45-05:00 | Merge pull request #74 from vanniktech/buildconfig
+f6a9db0 | author 2018-03-07T17:50:05+01:00 | commit 2018-03-09T16:17:32+01:00 | Disable BuildConfig generation.
+faacd66 | author 2018-03-09T15:30:28+01:00 | commit 2018-03-09T09:30:28-05:00 | Update everything to AGP 3.0.1 and alike. (#75)
+5bf6fe3 | author 2017-02-02T13:42:33-05:00 | commit 2017-02-02T13:42:33-05:00 | Prepare next development version.
+0d860ee | author 2017-02-02T13:23:28-05:00 | commit 2017-02-02T13:23:28-05:00 | Prepare release 1.0.5.
+2d06611 | author 2017-01-18T10:53:25+01:00 | commit 2017-02-02T12:44:40-05:00 | Version bumps
+534e110 | author 2016-08-27T11:18:28-04:00 | commit 2016-08-27T11:18:28-04:00 | Prepare next development version.
+837f0ba | author 2016-08-27T11:17:34-04:00 | commit 2016-08-27T11:17:34-04:00 | Prepare version 1.0.4.
+7b44403 | author 2016-08-23T10:45:43-04:00 | commit 2016-08-23T10:45:43-04:00 | Merge pull request #35 from egor-n/app-to-context
+7e4625a | author 2016-08-23T10:14:43+03:00 | commit 2016-08-23T10:14:43+03:00 | Add a version of the init method that accepts Context as a parameter
+5d3df6d | author 2016-08-09T00:15:54-04:00 | commit 2016-08-09T00:15:54-04:00 | Merge pull request #32 from JakeWharton/jw/update-threeten
+11a169f | author 2016-08-09T00:04:26-04:00 | commit 2016-08-09T00:04:26-04:00 | Update ThreeTenBP dep to 1.3.2.
+0c8fa06 | author 2016-08-09T00:02:06-04:00 | commit 2016-08-09T00:02:06-04:00 | Show lint errors on the console.
+eb7efb2 | author 2016-08-08T23:58:58-04:00 | commit 2016-08-08T23:58:58-04:00 | Merge pull request #31 from JakeWharton/jw/resource-management
+5fd5a36 | author 2016-08-08T23:41:17-04:00 | commit 2016-08-08T23:41:17-04:00 | Merge pull request #30 from JakeWharton/jw/twenty-four
+fa8887c | author 2016-08-08T23:28:02-04:00 | commit 2016-08-08T23:40:05-04:00 | Safely close asset input stream.
+de1c2b2 | author 2016-08-08T23:26:18-04:00 | commit 2016-08-08T23:29:01-04:00 | Compile with API 24 bits.
+980e302 | author 2016-04-30T00:41:53-04:00 | commit 2016-04-30T00:41:53-04:00 | Latest Android plugin, Gradle.
+e432b2a | author 2015-11-11T21:49:11-05:00 | commit 2015-11-11T21:49:11-05:00 | Prepare next development version.
+450e9aa | author 2015-11-11T21:47:26-05:00 | commit 2015-11-11T21:47:26-05:00 | Prepare for release 1.0.3.
+f0fc0c5 | author 2015-11-10T22:39:18-05:00 | commit 2015-11-10T22:39:18-05:00 | Merge pull request #17 from pengrad/master
+2ca5a41 | author 2015-11-10T12:50:57-05:00 | commit 2015-11-10T12:50:57-05:00 | Merge pull request #18 from jitpack-io/master
+c811212 | author 2015-11-10T12:58:55+00:00 | commit 2015-11-10T12:58:55+00:00 | Update gradle-mvn-push.gradle
+f88d608 | author 2015-11-10T13:57:12+03:00 | commit 2015-11-10T13:57:12+03:00 | Update time zone data to 2015g.
+01e6054 | author 2015-11-10T13:43:44+03:00 | commit 2015-11-10T13:43:44+03:00 | Update time zone data to 2015f.
+e0e040b | author 2015-11-10T13:42:33+03:00 | commit 2015-11-10T13:42:33+03:00 | Use 1.3.1 version of ThreeTenBP
+279ad2c | author 2015-08-02T18:05:29-04:00 | commit 2015-08-02T18:05:29-04:00 | Prepare next development version.
+19bf0ff | author 2015-08-02T18:03:46-04:00 | commit 2015-08-02T18:03:46-04:00 | Prepare version 1.0.2.
+148fcac | author 2015-08-02T18:03:22-04:00 | commit 2015-08-02T18:03:22-04:00 | Merge pull request #13 from JakeWharton/jw/bugs
+0a971d9 | author 2015-08-02T17:44:39-04:00 | commit 2015-08-02T17:44:39-04:00 | Correct multiple-initialization bug.
+aeb1bc8 | author 2015-08-02T17:23:37-04:00 | commit 2015-08-02T17:23:37-04:00 | Merge pull request #12 from JakeWharton/jw/PROGUARD_IS_PAIN
+fb70666 | author 2015-07-16T00:04:01-04:00 | commit 2015-08-02T17:13:08-04:00 | Include a ProGuard file with the library.
+e90a487 | author 2015-07-15T15:14:24-04:00 | commit 2015-07-15T15:14:24-04:00 | Prepare next development version.
+fa2d3a3 | author 2015-07-15T15:12:55-04:00 | commit 2015-07-15T15:12:55-04:00 | Prepare version 1.0.1.
+f043a77 | author 2015-07-15T15:12:47-04:00 | commit 2015-07-15T15:12:47-04:00 | Update time zone data to 2015e.
+bcff9e9 | author 2015-07-15T13:30:05-04:00 | commit 2015-07-15T13:30:05-04:00 | Prepare next development version.
+121a3e2 | author 2015-07-15T13:27:26-04:00 | commit 2015-07-15T13:27:26-04:00 | Prepare version 1.0.0.
+8e3d0c4 | author 2015-07-15T12:29:02-04:00 | commit 2015-07-15T12:29:02-04:00 | Merge pull request #3 from JakeWharton/jw/release-version
+7b6c46e | author 2015-07-15T12:20:49-04:00 | commit 2015-07-15T12:20:49-04:00 | Use release version.
+7d90fb1 | author 2015-07-03T13:55:09-04:00 | commit 2015-07-03T14:09:12-04:00 | Manually install ThreeTenBP 1.3.0-SNAPSHOT for now.
+cf40990 | author 2015-07-03T13:44:31-04:00 | commit 2015-07-03T13:44:31-04:00 | Casing
+28c36b3 | author 2015-07-03T13:42:37-04:00 | commit 2015-07-03T13:42:37-04:00 | Pre-start emulator and credentials for snapshot deployment.
+220e608 | author 2015-07-03T13:34:57-04:00 | commit 2015-07-03T13:36:35-04:00 | Initial commit.

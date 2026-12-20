@@ -1,0 +1,300 @@
+61b92c7c | author 2026-12-15T22:45:50+00:00 | commit 2026-12-15T22:45:50+00:00 | Tests for 6008.
+49a37d45 | author 2026-12-15T16:34:22+00:00 | commit 2026-12-15T16:34:22+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+d26a02b0 | author 2026-12-15T14:44:09+00:00 | commit 2026-12-15T16:34:20+00:00 | Change -A (always on top) so that panes with the flag are on top of floating panes without the flag as well as tiled and zoomed panes. Part of GitHub issue 5668 from Michael Grant.
+bc73d9d4 | author 2026-12-15T14:44:23+00:00 | commit 2026-12-15T14:44:23+00:00 | Always on top test changes.
+3b8b66d4 | author 2026-12-15T13:57:49+00:00 | commit 2026-12-15T13:57:49+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+b78c43b2 | author 2026-12-15T13:03:27+00:00 | commit 2026-12-15T13:57:48+00:00 | Allow join-pane to make space if needed, and add a couple of helper functions.
+6bf6701f | author 2026-12-15T12:56:00+00:00 | commit 2026-12-15T13:57:48+00:00 | Keep floating pane geometry across break-pane.
+6404b541 | author 2026-12-15T12:54:35+00:00 | commit 2026-12-15T13:57:48+00:00 | If a window only has floating panes, do not limit its size.
+ee0873c7 | author 2026-12-15T13:03:37+00:00 | commit 2026-12-15T13:03:37+00:00 | Change test.
+44a3282d | author 2026-12-15T12:40:15+00:00 | commit 2026-12-15T12:40:15+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+865dd201 | author 2026-12-15T11:13:33+00:00 | commit 2026-12-15T12:40:13+00:00 | Do not raise floating panes with focus-follows-mouse, part of GitHub issue 5668 from Michael Grant.
+e4ed8292 | author 2026-12-15T11:54:57+00:00 | commit 2026-12-15T11:54:57+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+0782c606 | author 2026-12-15T11:04:02+00:00 | commit 2026-12-15T11:54:55+00:00 | Save pane geomtry when it is floated so that it can be preserved if nothing has changed when tiled again. Part of GitHub issue 5668 from Michael Grant.
+edf4d650 | author 2026-12-15T11:13:51+00:00 | commit 2026-12-15T11:13:51+00:00 | Tests for 5668 changes.
+a08eb2e1 | author 2026-12-15T09:19:55+00:00 | commit 2026-12-15T09:19:55+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+dd332180 | author 2026-12-15T08:07:44+00:00 | commit 2026-12-15T09:19:53+00:00 | Clean up how a split cell is chosen, part of GitHub issue 5668 from Michael Grant.
+0ad2b3eb | author 2026-12-15T08:03:24+00:00 | commit 2026-12-15T09:19:53+00:00 | Do not change focus order if marking a floating pane.
+7b02ecb4 | author 2026-12-15T08:02:35+00:00 | commit 2026-12-15T09:19:53+00:00 | Skip redraw etc if move-pane makes no changes.
+740417c7 | author 2026-12-15T08:03:32+00:00 | commit 2026-12-15T08:03:32+00:00 | Test updates.
+037105ea | author 2026-12-15T07:30:03+00:00 | commit 2026-12-15T07:30:15+00:00 | Fuzzer and test fixes.
+14eb365d | author 2026-12-15T07:29:28+00:00 | commit 2026-12-15T07:29:39+00:00 | Fix test.
+988fc472 | author 2026-12-15T07:27:07+00:00 | commit 2026-12-15T07:27:07+00:00 | Turn off fnmatch for fuzzing also.
+9c427b7d | author 2026-12-14T21:51:24+00:00 | commit 2026-12-14T21:51:24+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+8b25a0ad | author 2026-12-14T17:11:48+00:00 | commit 2026-12-14T21:51:22+00:00 | Pull calculation of pane geometry into a common function.
+c36d0def | author 2026-12-14T17:10:56+00:00 | commit 2026-12-14T21:51:22+00:00 | Check layout applies before committing to anything (unzooming, saving the old layout).
+da6fe96a | author 2026-12-14T16:30:36+00:00 | commit 2026-12-14T21:51:22+00:00 | dd a small cache of UTF-8 widths to avoid repeated lookups.
+b0b0698d | author 2026-12-14T16:17:02+00:00 | commit 2026-12-14T16:17:02+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+e82915dd | author 2026-12-14T14:42:22+00:00 | commit 2026-12-14T16:17:01+00:00 | When erasing, there is no point in resetting if only the foreground colour changed.
+0a9710f6 | author 2026-12-14T13:47:50+00:00 | commit 2026-12-14T16:17:01+00:00 | Exit unattached non-control clients on SIGINT and write errors, GitHub issue 6010 from Conor Taylor.
+440fb8da | author 2026-12-14T14:42:39+00:00 | commit 2026-12-14T14:42:39+00:00 | Check EL foreground.
+b01146f9 | author 2026-12-14T13:48:32+00:00 | commit 2026-12-14T13:48:32+00:00 | Test for 6010.
+aff68f9e | author 2026-12-14T12:35:41+00:00 | commit 2026-12-14T12:35:41+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+5501b34e | author 2026-12-14T10:50:00+00:00 | commit 2026-12-14T12:35:39+00:00 | Fix RGB and 256 colour fallback in c/f and c/b formats, from someone in GitHub issue 6018.
+ff4a591f | author 2026-12-14T11:23:41+00:00 | commit 2026-12-14T11:23:41+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+0e82fab1 | author 2026-12-14T10:22:04+00:00 | commit 2026-12-14T11:23:39+00:00 | Do not kill running jobs with refresh-client -S unless something has changed, GitHub issue 5997 from Conor Taylor.
+b5fa845f | author 2026-12-14T09:37:31+00:00 | commit 2026-12-14T11:23:39+00:00 | Keep the OSC 7501 kind of a blocked program status, GitHub issue 6000 from qiaoxueshi at gmail dot com.
+8e7a40d1 | author 2026-12-14T09:14:24+00:00 | commit 2026-12-14T11:23:39+00:00 | Do not include floating panes in rotate-window, from Michael Grant.
+16444ae6 | author 2026-12-14T09:10:54+00:00 | commit 2026-12-14T11:23:39+00:00 | Do not special case free for custom layouts unnecessarily.
+72944358 | author 2026-12-14T09:09:21+00:00 | commit 2026-12-14T11:23:39+00:00 | Fix swap-pane -d so it does not change active pane.
+8d7bd384 | author 2026-12-14T10:22:16+00:00 | commit 2026-12-14T10:22:40+00:00 | Test for refresh -S.
+6b893d92 | author 2026-12-14T10:06:02+00:00 | commit 2026-12-14T10:06:02+00:00 | Fixes for recent merge.
+32d91cf6 | author 2026-12-14T10:01:28+00:00 | commit 2026-12-14T10:01:28+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+ca10bbc9 | author 2026-12-14T09:00:04+00:00 | commit 2026-12-14T10:00:14+00:00 | Include replies to requests tmux can answer immediately in the qeueue, so they are ordered correctly with respect to requests it has to forward. GitHub issue 6011 from Dmitry Torokhov.
+b0db12d9 | author 2026-12-14T09:42:06+00:00 | commit 2026-12-14T09:42:21+00:00 | OSC 7501 test update.
+739921da | author 2026-12-14T09:22:27+00:00 | commit 2026-12-14T09:22:27+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+44854257 | author 2026-12-14T08:16:49+00:00 | commit 2026-12-14T09:22:26+00:00 | Mark keys during bracket paste with a flag so that control characters can be escaped before writing to a pane. Also fix the timeout. GitHub issue 6006.
+8f014184 | author 2026-12-14T09:14:38+00:00 | commit 2026-12-14T09:15:02+00:00 | Tests for rotate-window and swap-pane changes.
+c94df572 | author 2026-12-14T08:56:12+00:00 | commit 2026-12-14T08:56:12+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+fc3e3534 | author 2026-12-14T07:58:36+00:00 | commit 2026-12-14T08:56:10+00:00 | Add -l flag to clear-history, from someone in GitHub issue 6009.
+257ca251 | author 2026-12-14T07:46:39+00:00 | commit 2026-12-14T08:56:10+00:00 | Simplify OSC 52 pane sequence parsing, GitHub issue 6012 from Dmitry Torokhov.
+d727c84e | author 2026-12-14T07:36:18+00:00 | commit 2026-12-14T08:56:10+00:00 | Skip padding cells when moving left in copy mode, GitHub issue 6013 from funk443 at icloud dot com.
+01f5564e | author 2026-12-11T20:43:53+00:00 | commit 2026-12-14T08:37:47+00:00 | Update test.
+15c39ac0 | author 2026-12-14T07:59:14+00:00 | commit 2026-12-14T07:59:14+00:00 | Test for 6009 and another one.
+264e7494 | author 2026-12-12T04:13:39+00:00 | commit 2026-12-12T04:13:39+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+bfe215b5 | author 2026-12-11T20:42:52+00:00 | commit 2026-12-12T04:13:37+00:00 | Add NOSLASH when sanitizing names, stops Windows being unhappy. Keep it off for OSC 133 which may be useful to be reversible. Based on a change from Aditya Merchant.
+c46a22f4 | author 2026-12-11T20:33:51+00:00 | commit 2026-12-12T04:13:37+00:00 | Do not use REP - mosh does not support it, lies about it with its choice of default TERM, and there is no sensible way to detect it. REP doesn't save all that much anyway.
+9ffbc38e | author 2026-12-11T17:22:31+00:00 | commit 2026-12-11T17:22:31+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+f9a033ca | author 2026-12-11T15:56:01+00:00 | commit 2026-12-11T17:22:29+00:00 | Use request terminator field for OSC 52 clipboard replies, GitHub issue 6007 from Dmitry Torokhov.
+1ff01ecb | author 2026-12-11T16:28:19+00:00 | commit 2026-12-11T16:28:19+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+b0d73f64 | author 2026-12-11T15:37:11+00:00 | commit 2026-12-11T16:28:17+00:00 | Correctly handle embedded styles within Indic clusters, GitHub issue 5994 from Prasanna Joshi.
+43d3c21a | author 2026-12-11T15:21:45+00:00 | commit 2026-12-11T16:28:17+00:00 | Add unicode-cluster-width option to control how Unicode Indic clusters are processed, GitHub issue 5994 from Prasanna Joshi.
+5ce71945 | author 2026-12-11T15:50:47+00:00 | commit 2026-12-11T15:50:47+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+f21e3bcc | author 2026-12-11T15:03:16+00:00 | commit 2026-12-11T15:50:46+00:00 | Break common UTF-8 reading loop into a helper function.
+62e65ac3 | author 2026-12-11T14:58:05+00:00 | commit 2026-12-11T15:50:45+00:00 | Add some Unicode Indic tables and helper functions, will be needed soon, mostly from Prasanna Joshi.
+481226a0 | author 2026-12-11T15:37:45+00:00 | commit 2026-12-11T15:38:03+00:00 | 5994 tests.
+9c6c4aa2 | author 2026-12-11T10:51:21+00:00 | commit 2026-12-11T10:51:21+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+dd4ba0ad | author 2026-12-11T08:56:41+00:00 | commit 2026-12-11T10:51:20+00:00 | Add pane_visible format and pane-visible/pane-invisible hooks, GitHub issue 5950 from Conor Taylor.
+4c17e97c | author 2026-12-11T07:42:02+00:00 | commit 2026-12-11T10:51:20+00:00 | Avoid resetting mouse modes in the outer terminal when drawing forced-wide cells, GitHub issue 6001 from Johannes Hauer.
+de80efa5 | author 2026-12-11T08:57:29+00:00 | commit 2026-12-11T08:57:50+00:00 | Test for pane visible from Conor Taylor.
+4bc99968 | author 2026-12-11T07:38:10+00:00 | commit 2026-12-11T07:38:10+00:00 | Fix tests.
+b2e969c4 | author 2026-12-10T14:07:57+00:00 | commit 2026-12-10T14:07:57+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+7d1edbd0 | author 2026-12-10T12:19:46+00:00 | commit 2026-12-10T14:07:55+00:00 | Fix mouse dragging on floating pane borders and corners so the pane moves or resizes correctly when only part of the window is visible, from Michael Grant.
+c59237db | author 2026-12-10T12:13:43+00:00 | commit 2026-12-10T14:07:55+00:00 | Add a helper function to work out how many UTF-8 characters belong to one cell.
+2a515287 | author 2026-12-10T11:59:09+00:00 | commit 2026-12-10T14:07:55+00:00 | Find end outside loop rather than every iteration.
+fe4c1626 | author 2026-12-10T11:51:43+00:00 | commit 2026-12-10T14:07:55+00:00 | Clamp line sizes to maximum that struct grid_line can hold.
+ce8d520c | author 2026-12-10T12:24:33+00:00 | commit 2026-12-10T12:24:33+00:00 | New tests.
+a2add1bf | author 2026-12-10T11:26:06+00:00 | commit 2026-12-10T11:26:06+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+6abcd203 | author 2026-12-10T07:58:20+00:00 | commit 2026-12-10T11:26:04+00:00 | Add PATH_IS_ABSOLUTE so it can be replaced on Windows, from Aditya Merchant.
+6001f9b5 | author 2026-12-10T05:33:56+00:00 | commit 2026-12-10T05:33:56+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+2cfdd572 | author 2026-12-09T18:27:45+00:00 | commit 2026-12-10T05:33:54+00:00 | Pass client to message and status prompt format trees, GitHub issue 5996 from Conor Taylor.
+206cc64a | author 2026-12-09T18:20:04+00:00 | commit 2026-12-10T05:33:54+00:00 | Collect names before printing since they can change.
+3ff213bc | author 2026-12-09T18:18:24+00:00 | commit 2026-12-10T05:33:54+00:00 | Fix reentrancy double free in wait-for -E -v, GitHub issue 5995 from Conor Taylor.
+266b9517 | author 2026-12-09T17:58:41+00:00 | commit 2026-12-09T17:58:41+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+d652ae7e | author 2026-12-09T16:10:26+00:00 | commit 2026-12-09T17:58:39+00:00 | Use a temporary copy of input when displaying prompt to allow the ^ to go in the right place with wide characters.
+a027a9d1 | author 2026-12-09T17:43:37+00:00 | commit 2026-12-09T17:43:37+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+43e725d3 | author 2026-12-09T15:31:13+00:00 | commit 2026-12-09T17:42:23+00:00 | Make the UTF-8 range code generic since it will be used for other stuff too.
+600dec8c | author 2026-12-09T14:33:33+00:00 | commit 2026-12-09T14:33:33+00:00 | Update CHANGES for 3.9.
+e6c1a537 | author 2026-12-09T13:54:03+00:00 | commit 2026-12-09T13:54:03+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+882528c6 | author 2026-12-09T12:05:03+00:00 | commit 2026-12-09T13:54:01+00:00 | If a key binding opened a modal pane and the user switched to another window, tmux still blocked input until the pane closed. Add WAIT_DEFER so only the remaining commands in the binding that opened the pane have to wait. GitHub issue 5719.
+b6d28e9b | author 2026-12-09T12:54:50+00:00 | commit 2026-12-09T12:54:50+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+73c8a3b0 | author 2026-12-09T11:53:05+00:00 | commit 2026-12-09T12:54:25+00:00 | Add prompt-completion-format to set format and style of completion items, from Michael Grant.
+c1a9023d | author 2026-12-09T11:35:15+00:00 | commit 2026-12-09T12:54:25+00:00 | Add an ambiguous-width option to set how East Asian ambiguous width characters are handled, GitHub issue 5942 from eustancewu at gmail dot com.
+72c75065 | author 2026-12-09T12:05:10+00:00 | commit 2026-12-09T12:05:25+00:00 | Tests for 5719.
+7a378f93 | author 2026-12-09T11:52:13+00:00 | commit 2026-12-09T11:52:13+00:00 | Prompt completion test.
+ebeb7454 | author 2026-12-09T11:35:58+00:00 | commit 2026-12-09T11:43:10+00:00 | Tests for ambiguous width.
+7ffffeca | author 2026-12-09T11:03:38+00:00 | commit 2026-12-09T11:03:38+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+f90b211d | author 2026-12-09T08:55:02+00:00 | commit 2026-12-09T11:03:36+00:00 | Fix %lu to %zu, from Aditya Merchant.
+a054fefe | author 2026-12-09T08:32:16+00:00 | commit 2026-12-09T11:03:36+00:00 | Preserve cell styles when clipping wide characters and tabs, GitHub issue 5991 from Simone Sestili.
+736f06cb | author 2026-12-09T08:24:54+00:00 | commit 2026-12-09T11:03:36+00:00 | Skip redundant redraws for unchanged user options and timer resets for unchanged monitor-silence, GitHub issue 5955 from Conor Taylor.
+4aada664 | author 2026-12-09T08:19:27+00:00 | commit 2026-12-09T11:03:36+00:00 | Fix UTF-8 handling in prompt completion, GitHub issue 5992 from Michael Grant.
+df8e922a | author 2026-12-09T08:38:31+00:00 | commit 2026-12-09T08:38:31+00:00 | Tests from recent issues.
+1c990497 | author 2026-12-08T16:45:34+00:00 | commit 2026-12-08T16:45:34+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+9fc18199 | author 2026-12-08T15:32:02+00:00 | commit 2026-12-08T16:45:32+00:00 | Instead of using a group number to tie command sequences together, use a pointer to a sequence struct with a reference count.
+33830ce2 | author 2026-12-08T15:24:59+00:00 | commit 2026-12-08T15:24:59+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+dd335112 | author 2026-12-08T12:46:09+00:00 | commit 2026-12-08T15:24:57+00:00 | Make command ordering explicit - queue the end callbacks after the commands not at the end of the queue - for modes and client command sequences.
+0beda44f | author 2026-12-08T13:02:03+00:00 | commit 2026-12-08T13:02:03+00:00 | Do not use LTO with debug.
+9a73c584 | author 2026-12-08T07:49:25+00:00 | commit 2026-12-08T07:49:25+00:00 | Fix test.
+68469b67 | author 2026-12-07T17:20:45+00:00 | commit 2026-12-07T17:20:45+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+a1bc5015 | author 2026-12-07T14:08:07+00:00 | commit 2026-12-07T17:20:44+00:00 | Add -W to join-pane and move-pane to move a pane as a floating pane, GitHub issue 5960 from Conor Taylor.
+57e82e49 | author 2026-12-07T14:08:22+00:00 | commit 2026-12-07T14:08:22+00:00 | Test for GitHub issue 5960 from Conor Taylor.
+8c48f0c6 | author 2026-12-07T13:45:17+00:00 | commit 2026-12-07T13:45:17+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+d971308e | author 2026-12-07T12:18:09+00:00 | commit 2026-12-07T13:45:14+00:00 | Set an upper limit of 1000 on send-keys -N.
+82513a49 | author 2026-12-07T12:53:24+00:00 | commit 2026-12-07T12:53:24+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+eecc6550 | author 2026-12-07T12:05:41+00:00 | commit 2026-12-07T12:53:22+00:00 | Allocate UTF-8 target string up front instead of repeatedly resizing.
+5b860ab6 | author 2026-12-07T11:17:14+00:00 | commit 2026-12-07T12:53:22+00:00 | Free hook monitors when a session is destroyed, GitHub issue 5972 from Kuang-che Wu.
+4d3f9551 | author 2026-12-07T11:13:38+00:00 | commit 2026-12-07T12:53:22+00:00 | Add named and cancellable timers to run-shell, GitHub issue 5956 from Conor Taylor.
+14649cdf | author 2026-12-07T11:04:05+00:00 | commit 2026-12-07T12:53:22+00:00 | Add key-table-changed hook, GitHub issue 5979 from Jacob Hanks.
+98bc3cdc | author 2026-12-07T10:48:39+00:00 | commit 2026-12-07T12:53:22+00:00 | Do not use the target winlink after kill-window -a kills a window, GitHub issue 5981 from Patrick Elsen.
+ffa6fada | author 2026-12-07T10:46:37+00:00 | commit 2026-12-07T12:53:22+00:00 | Keep copy mode scrolling during horizontal edge drags, GitHub issue 5982 from ricardsonwilliams at gmail dot com.
+16831c9a | author 2026-12-07T10:42:31+00:00 | commit 2026-12-07T12:53:22+00:00 | Accept empty OSC 52 replies, GitHub issue 5983 from Dmitry Torokhov.
+dc985388 | author 2026-12-07T11:13:54+00:00 | commit 2026-12-07T11:13:54+00:00 | Test for GitHub issue 5956 from Conor Taylor.
+d84e787e | author 2026-12-07T11:04:26+00:00 | commit 2026-12-07T11:04:26+00:00 | 5679 test.
+21540a40 | author 2026-12-07T10:49:01+00:00 | commit 2026-12-07T10:49:01+00:00 | Tests for 5981 5982 5983.
+ad13dba9 | author 2026-12-06T17:15:48+00:00 | commit 2026-12-06T17:15:48+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+02dbf965 | author 2026-12-06T11:06:20+00:00 | commit 2026-12-06T17:15:47+00:00 | Do not prepare run-shell -C commands when there is no command, GitHub issue 5977 from Patrick Elsen.
+262e98b3 | author 2026-12-06T11:01:27+00:00 | commit 2026-12-06T17:15:47+00:00 | Do not draw the base screen over a mode when flushing pending output, GitHub issue 5973 from Roman Dahm.
+3f5478af | author 2026-12-06T10:56:52+00:00 | commit 2026-12-06T17:15:47+00:00 | Save the underscore colour after sending Setulc1, from someone in GitHub issue 5978.
+acfbd7f4 | author 2026-12-06T10:46:15+00:00 | commit 2026-12-06T17:15:47+00:00 | Do not check for % if string is empty.
+caebae25 | author 2026-12-06T11:09:39+00:00 | commit 2026-12-06T11:09:39+00:00 | Test for run-shell w/ no command from Patrick Elsen.
+54418cea | author 2026-12-06T11:01:31+00:00 | commit 2026-12-06T11:01:31+00:00 | Test from 5973.
+bbb1348a | author 2026-12-06T10:57:19+00:00 | commit 2026-12-06T10:57:19+00:00 | Test from 5978.
+c0baa55c | author 2026-12-06T10:43:38+00:00 | commit 2026-12-06T10:44:06+00:00 | Delete or update tests which require a compiler or look at tmux logs.
+9bb0f0f3 | author 2026-12-06T10:37:16+00:00 | commit 2026-12-06T10:37:16+00:00 | Add test for prompt history.
+11227a82 | author 2026-12-04T17:44:46+00:00 | commit 2026-12-04T17:44:46+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+54619593 | author 2026-12-04T13:51:23+00:00 | commit 2026-12-04T17:44:44+00:00 | Add support for changing the pointer shape. Controlled by new option mouse-pointer (off by default), pointer-shape and copy-mode-pointer-shape. GitHub issue 5918 from Morten M Neergaard.
+a26174f3 | author 2026-12-04T13:27:00+00:00 | commit 2026-12-04T17:44:44+00:00 | Clamp the prompt history index if the history has shrunk, GitHub issue 5970 from Kuang-che Wu.
+49710b8e | author 2026-12-04T13:17:03+00:00 | commit 2026-12-04T17:44:44+00:00 | Continue the waiting item when a confirm-before prompt is freed, GitHub issue 5969 from Patrick Elsen.
+02bd372c | author 2026-12-04T10:38:54+00:00 | commit 2026-12-04T17:44:44+00:00 | Reject MSG_COMMAND with arguments but no data, GitHub issue 5968 from Patrick Elsen.
+321bb1ed | author 2026-12-04T10:38:07+00:00 | commit 2026-12-04T17:44:44+00:00 | Always set ambiguous in options_match, GitHub issue 5967 from Patrick Elsen.
+0f949aae | author 2026-12-04T10:37:27+00:00 | commit 2026-12-04T17:44:44+00:00 | Lower source-file's depth while the configuration loads too, GitHub issue 5965 from Patrick Elsen.
+c69dee68 | author 2026-12-04T10:34:45+00:00 | commit 2026-12-04T17:44:44+00:00 | Skip empty user-keys entries when building the key tree, GitHub issue 5963 from Patrick Elsen.
+5dd1ef6f | author 2026-12-04T14:15:15+00:00 | commit 2026-12-04T14:15:15+00:00 | Update test.
+cccad057 | author 2026-12-04T13:17:39+00:00 | commit 2026-12-04T13:17:39+00:00 | Test for 5969 from Patrick Elsen.
+0a7a54b1 | author 2026-12-04T10:45:39+00:00 | commit 2026-12-04T10:45:39+00:00 | Tests from Patrick Elsen.
+b7cc4dac | author 2026-12-04T09:57:14+00:00 | commit 2026-12-04T09:57:14+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+99e3c06d | author 2026-12-04T08:08:12+00:00 | commit 2026-12-04T09:57:12+00:00 | Correct check so readonly client cannot close a dead pane, GitHub issue 5958 reported by Pavel Aksenov.
+199cbdf8 | author 2026-12-03T19:05:23+00:00 | commit 2026-12-03T19:05:23+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+f2e4ea19 | author 2026-12-03T06:25:16+00:00 | commit 2026-12-03T19:05:21+00:00 | Only reset monitor-silence timers on affected windows, GitHub issue 5954 from Conor Taylor.
+528c95d2 | author 2026-12-03T06:25:46+00:00 | commit 2026-12-03T06:25:46+00:00 | monitor-silence tests from Conor Taylor.
+8a44aa94 | author 2026-12-02T16:23:57+00:00 | commit 2026-12-02T16:23:57+00:00 | Grid compact test.
+6605dde9 | author 2026-12-02T16:23:15+00:00 | commit 2026-12-02T16:23:15+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+7ee73b87 | author 2026-12-02T15:11:57+00:00 | commit 2026-12-02T16:22:35+00:00 | Add a missing compact flag line.
+9759a568 | author 2026-12-02T15:08:43+00:00 | commit 2026-12-02T16:22:35+00:00 | Add R key to rename in tree mode, and -n flag to rename-window, rename-session, select-pane to skip expanding formats in new names or titles. From Michael Grant.
+6dbb8c61 | author 2026-12-02T16:10:09+00:00 | commit 2026-12-02T16:10:09+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+59dbcc5a | author 2026-12-02T14:34:09+00:00 | commit 2026-12-02T16:10:08+00:00 | Reset the opposite flag for each resize-pane direction, GitHub issue 5953 from Yi Ling.
+6696fcd5 | author 2026-12-02T15:09:03+00:00 | commit 2026-12-02T15:09:03+00:00 | Title tests from Michael Grant.
+27a36177 | author 2026-12-02T14:45:10+00:00 | commit 2026-12-02T14:45:10+00:00 | Fix merge errors in images.
+98cc9c58 | author 2026-12-02T14:39:21+00:00 | commit 2026-12-02T14:39:21+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+20d543b6 | author 2026-12-02T13:07:21+00:00 | commit 2026-12-02T14:36:18+00:00 | Resize copy mode when bringing it back to the front, GitHub issue 5951 from Leo Henon.
+0bf0b583 | author 2026-12-02T13:04:29+00:00 | commit 2026-12-02T14:36:18+00:00 | Keep the copy mode mark on the same character after reflow, GitHub issue 5952 from Leo Henon.
+ee32dee8 | author 2026-12-02T12:09:48+00:00 | commit 2026-12-02T14:36:18+00:00 | Pan copy mode if line numbers are on, GitHub issue 5919.
+ff701b50 | author 2026-12-02T11:46:31+00:00 | commit 2026-12-02T14:36:18+00:00 | Do not compact grid line extended cells if they are all used.
+0209218a | author 2026-12-02T13:33:41+00:00 | commit 2026-12-02T13:33:41+00:00 | Run a build for every PR.
+c0f9d724 | author 2026-12-02T13:19:39+00:00 | commit 2026-12-02T13:19:39+00:00 | Update cifuzz.yml
+a6e2f89b | author 2026-12-02T16:15:48+03:00 | commit 2026-12-02T13:15:48+00:00 | Add CIFuzz GitHub Actions workflow (#5948)
+36a2cf9c | author 2026-12-02T13:07:39+00:00 | commit 2026-12-02T13:07:39+00:00 | Tests for copy mode bug fixes, from Leo Henon.
+a9f38148 | author 2026-12-02T12:43:33+00:00 | commit 2026-12-02T12:43:45+00:00 | Test for line numbers.
+c10bc99d | author 2026-12-02T12:20:24+00:00 | commit 2026-12-02T12:20:24+00:00 | Remmove function that no longer exists.
+d37fdfd5 | author 2026-12-02T12:03:50+00:00 | commit 2026-12-02T12:03:50+00:00 | Tidy.
+7c7a292f | author 2026-12-01T11:07:32+00:00 | commit 2026-12-01T11:07:32+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+51f16472 | author 2026-12-01T09:45:30+00:00 | commit 2026-12-01T11:07:30+00:00 | Move border testing into server_client_check_mouse_in_pane.
+0992bdb5 | author 2026-12-01T09:36:51+00:00 | commit 2026-12-01T11:07:30+00:00 | Add a helper for mouse position to window position.
+d9c6b615 | author 2026-12-01T08:52:04+00:00 | commit 2026-12-01T08:52:04+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+32625b9c | author 2026-12-01T06:34:26+00:00 | commit 2026-12-01T08:52:02+00:00 | Do not clear messages on mouse move events, based on a change from Morten M Neergaard.
+1ab88ece | author 2026-12-01T06:29:29+00:00 | commit 2026-12-01T08:52:02+00:00 | Do not fire Any key bindings for mouse movement events.
+87ea5450 | author 2026-12-01T05:55:55+00:00 | commit 2026-12-01T08:52:02+00:00 | Skip floating panes in layout_search_by_border, from Morten M Neergaard.
+a466d8fe | author 2026-12-01T05:47:45+00:00 | commit 2026-12-01T08:52:02+00:00 | Put focus-follow-mouse in the right place, GitHub issue 5944.
+ce276a1d | author 2026-11-30T14:13:25+00:00 | commit 2026-11-30T14:13:25+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+d05c03c8 | author 2026-11-30T08:28:46+00:00 | commit 2026-11-30T13:07:22+00:00 | Keep a small free list of cleared lines and reuse them rather than often freeing and allocating again almost immediately.
+c1e78511 | author 2026-11-30T09:10:37+00:00 | commit 2026-11-30T09:10:37+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+0062e0a3 | author 2026-11-30T07:59:45+00:00 | commit 2026-11-30T09:10:35+00:00 | Prevent infinite loop when search match covers entire grid.
+155d6b3e | author 2026-11-30T07:58:37+00:00 | commit 2026-11-30T09:10:35+00:00 | Fix default prompt if no command.
+90ac7184 | author 2026-11-30T07:55:17+00:00 | commit 2026-11-30T09:10:35+00:00 | Stop send-keys rejecting pane input when the default target client is readonly by checking the client that ran the command. Based on fix from Karl Lehenbauer in GitHub issue 5940.
+e14bcc8a | author 2026-11-30T08:23:04+00:00 | commit 2026-11-30T08:23:04+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+fc054f61 | author 2026-11-30T07:35:19+00:00 | commit 2026-11-30T08:23:02+00:00 | Add a NOERASE cell flag and use it to draw the character under the prompt cursor so that terminals which for some reason draw the cursor in the cell foreground colour look right, GitHub issue 5829.
+ab08bcfa | author 2026-11-30T07:32:11+00:00 | commit 2026-11-30T08:23:02+00:00 | Do not reset selection flag when starting a drag, GitHub issue 5935.
+0fc8c4be | author 2026-11-30T07:56:22+00:00 | commit 2026-11-30T07:56:22+00:00 | RO client test.
+f1f98c45 | author 2026-11-30T07:32:45+00:00 | commit 2026-11-30T07:32:58+00:00 | Selection drag test.
+4c41204a | author 2026-11-30T07:30:01+00:00 | commit 2026-11-30T07:30:01+00:00 | Test for refresh now.
+c9f47ed1 | author 2026-11-29T22:20:52+00:00 | commit 2026-11-29T22:20:52+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+924d3814 | author 2026-11-29T12:19:24+00:00 | commit 2026-11-29T21:18:42+00:00 | Keep the old cells until the redraw compares them in copy mode to fix immediate refresh. GitHub issue 5938.
+a228d95d | author 2026-11-29T12:31:22+00:00 | commit 2026-11-29T12:31:22+00:00 | Fix indentation.
+50bd8bcd | author 2026-11-29T12:02:13+00:00 | commit 2026-11-29T12:02:39+00:00 | Some tests for terminal behaviour.
+0c8650fd | author 2026-11-29T11:58:06+00:00 | commit 2026-11-29T11:58:14+00:00 | Fix test.
+551aae23 | author 2026-11-29T11:57:11+00:00 | commit 2026-11-29T11:57:11+00:00 | Pipe pane test.
+fd105867 | author 2026-11-28T23:37:06+00:00 | commit 2026-11-28T23:37:06+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+f8f728cb | author 2026-11-28T17:37:24+00:00 | commit 2026-11-28T23:37:05+00:00 | Instead of scrolling by moving the lists one by one, add a separate array of pointers to the lists and memmove it.
+43e65307 | author 2026-11-28T18:51:22+00:00 | commit 2026-11-28T18:51:22+00:00 | Image bit went missing.
+b3cdc60d | author 2026-11-28T18:46:43+00:00 | commit 2026-11-28T18:46:43+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+93836b1d | author 2026-11-28T17:20:17+00:00 | commit 2026-11-28T18:45:16+00:00 | Do not use mouse position before working it out.
+42052277 | author 2026-11-28T17:19:13+00:00 | commit 2026-11-28T18:45:16+00:00 | Check for open() failure in pipe-pane.
+a9fc9ffc | author 2026-11-28T17:11:37+00:00 | commit 2026-11-28T18:45:16+00:00 | Preserve connect/unlink errno when connecting to client.
+11c29929 | author 2026-11-28T16:25:09+00:00 | commit 2026-11-28T18:00:38+00:00 | Avoid repeated work when moving and filling lines.
+ba5d0bd4 | author 2026-11-28T16:24:22+00:00 | commit 2026-11-28T18:00:38+00:00 | Do not bother collecting REDRAW items if the line is already being full redrawn.
+c9f5d7a2 | author 2026-11-28T16:22:37+00:00 | commit 2026-11-28T16:22:37+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+d74cdefb | author 2026-11-28T09:34:50+00:00 | commit 2026-11-28T16:22:35+00:00 | Do not leak cause in show-options/set-option with -q (found by ossfuzz).
+a7f15b88 | author 2026-11-28T09:21:28+00:00 | commit 2026-11-28T16:22:35+00:00 | Fix a missing comma and remove some other bits left behind.
+3daf2632 | author 2026-11-28T09:30:33+00:00 | commit 2026-11-28T09:30:33+00:00 | Negotiate compressed Kitty image uploads (#5929)
+61669507 | author 2026-11-28T09:19:37+00:00 | commit 2026-11-28T09:19:37+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+01745c43 | author 2026-11-28T09:17:38+00:00 | commit 2026-11-28T09:17:38+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+e8e56f9b | author 2026-11-27T23:12:25+00:00 | commit 2026-11-28T09:17:05+00:00 | Do not fill extended cells one by one when clearing but in batches.
+451da64c | author 2026-11-27T22:38:14+00:00 | commit 2026-11-28T01:48:25+00:00 | Revert previous, we are going to do this a different way.
+2b85c004 | author 2026-11-27T21:38:10+00:00 | commit 2026-11-28T01:48:25+00:00 | Make Kitty zlib support a feature as well as a flag.
+3876d239 | author 2026-11-27T23:14:47+00:00 | commit 2026-11-27T23:14:47+00:00 | Make these tests more realistic and not just the same output all the time.
+a05070b6 | author 2026-11-27T22:30:47+00:00 | commit 2026-11-27T22:30:47+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+30e9ac2a | author 2026-11-27T21:18:36+00:00 | commit 2026-11-27T22:29:47+00:00 | Remove a change not needed in previous.
+d10a477d | author 2026-11-27T21:15:15+00:00 | commit 2026-11-27T22:29:47+00:00 | Add Kitty zlib marker flag.
+1afb50ae | author 2026-11-27T18:47:08+00:00 | commit 2026-11-27T18:47:08+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+e2d9d94d | author 2026-11-27T07:30:08+00:00 | commit 2026-11-27T18:47:07+00:00 | Add a flag to defer the guards around command output to avoid run-shell output being sent outside, GitHub issue 5925.
+6067d26d | author 2026-11-27T14:56:05+00:00 | commit 2026-11-27T14:56:05+00:00 | Merge pull request #5931 from tmux/5894-kitty-reuse-crops
+ceefb333 | author 2026-11-27T14:54:16+00:00 | commit 2026-11-27T14:54:16+00:00 | Style and unneccessary changes.
+7ba8ff21 | author 2026-11-27T14:48:26+00:00 | commit 2026-11-27T14:48:26+00:00 | Merge branch 'master' into 5894-kitty-reuse-crops
+61aded53 | author 2026-11-27T14:36:03+00:00 | commit 2026-11-27T14:36:03+00:00 | Merge pull request #5932 from tmux/kitty-upload-dimensions
+0aa91fea | author 2026-11-27T14:35:45+00:00 | commit 2026-11-27T14:35:45+00:00 | Merge branch 'master' into kitty-upload-dimensions
+09cd6bf0 | author 2026-11-27T14:29:48+00:00 | commit 2026-11-27T14:29:48+00:00 | Merge pull request #5930 from tmux/kitty-retain-uploads
+5201bd06 | author 2026-11-27T14:29:12+00:00 | commit 2026-11-27T14:29:12+00:00 | Fix a typo.
+a73dc87f | author 2026-11-27T14:26:14+00:00 | commit 2026-11-27T14:26:14+00:00 | Merge branch 'master' into kitty-retain-uploads
+baba6fd5 | author 2026-11-27T14:22:24+00:00 | commit 2026-11-27T14:22:24+00:00 | Merge pull request #5928 from tmux/kitty-reuse-positions
+cbe68a89 | author 2026-11-27T11:23:28+00:00 | commit 2026-11-27T11:24:42+00:00 | Merge final position review cleanup.
+bf29722c | author 2026-11-27T11:23:26+00:00 | commit 2026-11-27T11:23:26+00:00 | Use memcpy for upload geometry and clarify cache comments.
+a6a575a9 | author 2026-11-27T11:23:23+00:00 | commit 2026-11-27T11:23:23+00:00 | Avoid copying unused rectangle fields.
+f730fae7 | author 2026-11-27T11:23:21+00:00 | commit 2026-11-27T11:23:21+00:00 | Clarify retained upload metadata.
+3d32e504 | author 2026-11-27T11:23:19+00:00 | commit 2026-11-27T11:23:19+00:00 | Clarify position reuse regression terminology.
+932cda87 | author 2026-11-27T11:17:41+00:00 | commit 2026-11-27T11:17:41+00:00 | Merge current position reuse parent for review.
+016adc64 | author 2026-11-27T11:17:27+00:00 | commit 2026-11-27T11:17:27+00:00 | Merge current master for review.
+bacb7899 | author 2026-11-27T11:17:21+00:00 | commit 2026-11-27T11:17:21+00:00 | Merge current master for review.
+9488b642 | author 2026-11-27T11:16:47+00:00 | commit 2026-11-27T11:16:47+00:00 | Merge position reuse review cleanup into crop reuse.
+118e4a3e | author 2026-11-27T11:16:07+00:00 | commit 2026-11-27T11:16:07+00:00 | Address position reuse review comments.
+a872eff2 | author 2026-11-27T09:59:53+00:00 | commit 2026-11-27T09:59:53+00:00 | Align Kitty rectangle declarations.
+023a7b93 | author 2026-11-27T09:55:13+00:00 | commit 2026-11-27T09:55:13+00:00 | Split Kitty output into upload rectangles without edge padding.
+257231ac | author 2026-11-27T09:02:27+00:00 | commit 2026-11-27T09:02:27+00:00 | Update upload dimension checks to current master.
+53a6b8d2 | author 2026-11-27T09:01:36+00:00 | commit 2026-11-27T09:01:36+00:00 | Bound Kitty uploads without splitting prepared images.
+a6ce3d01 | author 2026-11-27T07:34:02+00:00 | commit 2026-11-27T07:34:12+00:00 | Fix test.
+9f1558d2 | author 2026-11-27T07:33:45+00:00 | commit 2026-11-27T07:33:45+00:00 | Tests for run-shell and copy mode cursor.
+c5eadc69 | author 2026-11-27T00:23:44+00:00 | commit 2026-11-27T00:23:44+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+1701ff8b | author 2026-11-26T20:49:47+00:00 | commit 2026-11-27T00:23:42+00:00 | Skip unchanged UTF-8 characters as well.
+09db9f23 | author 2026-11-26T21:03:50+00:00 | commit 2026-11-26T21:03:50+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+d7a398cb | author 2026-11-26T19:54:42+00:00 | commit 2026-11-26T21:03:48+00:00 | Clear param list when free, and add SGR bits to man page.
+3a3ac593 | author 2026-11-26T20:52:55+00:00 | commit 2026-11-26T20:52:55+00:00 | IL DL test.
+1bd6c01f | author 2026-11-26T20:33:03+00:00 | commit 2026-11-26T20:33:03+00:00 | Fix image draw and tests.
+5b158f12 | author 2026-11-26T20:13:40+00:00 | commit 2026-11-26T20:15:49+00:00 | Use perf for output.
+3dfa1492 | author 2026-11-26T19:57:45+00:00 | commit 2026-11-26T19:57:45+00:00 | Do not check for sameness if images are on the line.
+91545c50 | author 2026-11-26T19:48:05+00:00 | commit 2026-11-26T19:48:05+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+2d80d6fb | author 2026-11-26T19:25:23+00:00 | commit 2026-11-26T19:25:23+00:00 | Decode repeated characters in image regressions.
+25ccb3e5 | author 2026-11-26T19:20:44+00:00 | commit 2026-11-26T19:20:44+00:00 | Keep prepared Kitty uploads within terminal dimension limits.
+2b1184f1 | author 2026-11-26T19:11:25+00:00 | commit 2026-11-26T19:11:25+00:00 | Keep oversized scaled sources in prepared Kitty crops.
+95bdf8d4 | author 2026-11-26T18:00:46+00:00 | commit 2026-11-26T19:11:15+00:00 | Parse all-number CSIs directly instead of going through the state machine.
+4fbda909 | author 2026-11-26T17:03:52+00:00 | commit 2026-11-26T19:11:15+00:00 | Send SGR 0 if SGR 39 would immediately be followed by SGR 22.
+8021d701 | author 2026-11-26T18:03:58+00:00 | commit 2026-11-26T18:03:58+00:00 | Fix a tets.
+36c0017a | author 2026-11-26T17:50:53+00:00 | commit 2026-11-26T17:50:53+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+868e5952 | author 2026-11-26T15:59:01+00:00 | commit 2026-11-26T17:50:51+00:00 | Add a fast path for DL/IL inside a synchronized update.
+ed0ba60c | author 2026-11-26T15:18:00+00:00 | commit 2026-11-26T17:50:51+00:00 | Do not encode a space when collecting blanks just to compare it.
+ee33c5a2 | author 2026-11-26T17:44:51+00:00 | commit 2026-11-26T17:44:51+00:00 | Trim retained Kitty uploads on redraws without image changes.
+08c73ef1 | author 2026-11-26T16:17:35+00:00 | commit 2026-11-26T16:17:35+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+70ef7e99 | author 2026-11-26T14:57:57+00:00 | commit 2026-11-26T16:17:33+00:00 | Store clear cells without passing a space through the encoder.
+d96c1459 | author 2026-11-26T15:49:31+00:00 | commit 2026-11-26T15:49:31+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+2b7364ff | author 2026-11-26T14:17:29+00:00 | commit 2026-11-26T15:49:29+00:00 | Use REP for spaces if supported.
+34b8186f | author 2026-11-26T15:01:28+00:00 | commit 2026-11-26T15:01:28+00:00 | Test for cursor after rep.
+8d929907 | author 2026-11-26T14:58:52+00:00 | commit 2026-11-26T14:58:52+00:00 | Update tests.
+c07326f1 | author 2026-11-26T14:55:00+00:00 | commit 2026-11-26T14:55:00+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+a5c96eaf | author 2026-11-26T13:38:39+00:00 | commit 2026-11-26T14:54:02+00:00 | Add a feature and capability to mark support for the ECMA SGR reset sequences and use them if supported.
+a5da5908 | author 2026-11-26T14:52:09+00:00 | commit 2026-11-26T14:53:14+00:00 | Use LTO if available.
+8fa1dbce | author 2026-11-26T14:21:01+00:00 | commit 2026-11-26T14:39:57+00:00 | Test needs images now.
+3b878470 | author 2026-11-26T11:42:36+00:00 | commit 2026-11-26T14:10:18+00:00 | Reuse scaled Kitty sources across changing crops.
+e539da38 | author 2026-11-26T11:41:33+00:00 | commit 2026-11-26T14:10:16+00:00 | Retain Kitty uploads while their source images remain available.
+c84edf19 | author 2026-11-26T11:22:04+00:00 | commit 2026-11-26T14:10:12+00:00 | Reuse Kitty uploads when identical views change position.
+4bfd05d9 | author 2026-11-26T14:03:04+00:00 | commit 2026-11-26T14:03:04+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+880b2f41 | author 2026-11-26T12:35:47+00:00 | commit 2026-11-26T14:01:50+00:00 | Compare collected cells against grid when updating it and trim or discard them if the cell has not changed.
+dadfacb3 | author 2026-11-26T13:48:29+00:00 | commit 2026-11-26T13:48:29+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+f20c8821 | author 2026-11-26T10:19:48+00:00 | commit 2026-11-26T13:48:27+00:00 | Do not build hook formats if hook is empty, based on GitHub issue 5851 from Andrea Cappuccio.
+00729943 | author 2026-11-26T08:00:21+00:00 | commit 2026-11-26T13:48:27+00:00 | Add copy-mode-cursor-style and copy-mode-cursor-colour, GitHub issue 5922.
+9db7c825 | author 2026-11-26T10:40:21+00:00 | commit 2026-11-26T10:40:21+00:00 | Add neovim test and remove the fake sync tests since sync is covered by both neovim and btop.
+8f9760aa | author 2026-11-26T07:51:57+00:00 | commit 2026-11-26T07:53:36+00:00 | Only request pixel sizes with escape sequences if images are enabled, GitHub issue 5886.
+fd663d98 | author 2026-11-25T12:59:34+00:00 | commit 2026-11-25T12:59:34+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+5d3e0587 | author 2026-11-25T11:21:08+00:00 | commit 2026-11-25T12:59:32+00:00 | Hold a reference to the session across display-panes.
+ee4c8db4 | author 2026-11-25T09:03:59+00:00 | commit 2026-11-25T12:59:32+00:00 | Refresh copy mode history after a resize, GitHub issue 5923 from Leo Henon.
+64eaf481 | author 2026-11-25T11:21:15+00:00 | commit 2026-11-25T11:21:15+00:00 | Test for losing session.
+dace7f5b | author 2026-11-25T09:05:17+00:00 | commit 2026-11-25T09:05:17+00:00 | Test for 5923.
+91dfb107 | author 2026-11-25T08:58:00+00:00 | commit 2026-11-25T08:58:00+00:00 | Fall back to the session leader for pane_current_path on Darwin, GitHub issue 5924 from Sohail Shaikh.
+e021c78e | author 2026-11-25T08:46:50+00:00 | commit 2026-11-25T08:46:50+00:00 | Fix tests.
+eb5b9806 | author 2026-11-25T04:31:35+00:00 | commit 2026-11-25T04:31:35+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+6833c58e | author 2026-11-24T22:05:40+00:00 | commit 2026-11-25T04:31:34+00:00 | Add tiled-layout-min-columns option which sets the minimum number of columns in the tiled layout. GitHub issue 5879 from Johhny Halfmoon.
+1814353a | author 2026-11-24T22:28:34+00:00 | commit 2026-11-24T22:28:34+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+8fdd31cc | author 2026-11-24T20:28:33+00:00 | commit 2026-11-24T22:28:32+00:00 | Send DA last and use it as a marker for "previous requests will not arrive" to avoid extending escape time unnecessarily.
+f7af14ef | author 2026-11-24T17:28:25+00:00 | commit 2026-11-24T22:28:32+00:00 | Add support for CHT (CSI I), GitHub issue 5920.
+390e1bf1 | author 2026-11-24T22:11:11+00:00 | commit 2026-11-24T22:11:11+00:00 | Another choose tree test, GitHub issue 5871.
+c7bd10fd | author 2026-11-24T22:06:08+00:00 | commit 2026-11-24T22:06:08+00:00 | More tiled test.
+ff942ec4 | author 2026-11-24T17:42:55+00:00 | commit 2026-11-24T17:43:13+00:00 | Add CHT test.
+ceea3aee | author 2026-11-24T17:28:01+00:00 | commit 2026-11-24T17:28:01+00:00 | Merge remote-tracking branch 'refs/remotes/tmux-openbsd/master'
+e4b604fd | author 2026-11-24T09:37:06+00:00 | commit 2026-11-24T17:27:58+00:00 | Handle OSC 133 without exit status.

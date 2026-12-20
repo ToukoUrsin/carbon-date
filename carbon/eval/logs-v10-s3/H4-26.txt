@@ -1,0 +1,120 @@
+c205d1e | author 2026-12-12T19:48:31+01:00 | commit 2026-12-12T19:48:31+01:00 | feat: show the requests the mocks answered in the dashboard (#85)
+7ff2410 | author 2026-12-08T21:12:10+01:00 | commit 2026-12-08T21:12:10+01:00 | fix: wait for the client to answer the close frame (#80)
+d5a4938 | author 2026-12-08T17:51:48+01:00 | commit 2026-12-08T17:56:11+01:00 | feat: mock WebSocket endpoints that push scripted messages
+ae3d11c | author 2026-12-07T22:43:11+01:00 | commit 2026-12-07T22:43:11+01:00 | feat: flatten an input object passed to a GraphQL argument through a variable (#77)
+5a5f90b | author 2026-12-07T22:42:31+01:00 | commit 2026-12-07T22:42:31+01:00 | feat: limit the size of a mock request body (#71)
+e3ffb9e | author 2026-12-07T22:19:28+01:00 | commit 2026-12-07T22:21:06+01:00 | fix: cap the work a GraphQL request can ask for through fragments
+2037d53 | author 2026-12-07T21:23:52+01:00 | commit 2026-12-07T22:06:51+01:00 | feat: fill GraphQL mock responses from the request arguments and variables
+d53ce09 | author 2026-12-07T20:55:31+01:00 | commit 2026-12-07T22:06:51+01:00 | feat: answer GraphQL requests with fragments, aliases and unnamed operations
+f1a03d2 | author 2026-12-07T22:01:07+01:00 | commit 2026-12-07T22:05:52+01:00 | ci: move the workflow actions to versions that run on Node 24
+dbc966f | author 2026-12-07T19:54:17+01:00 | commit 2026-12-07T19:54:50+01:00 | feat: give the dashboard a light terminal look with four themes
+2813ff0 | author 2026-12-07T19:07:53+01:00 | commit 2026-12-07T19:10:11+01:00 | ci: build on Node 24 and a pinned Rust image
+0a97d2f | author 2026-12-07T19:05:30+01:00 | commit 2026-12-07T19:10:11+01:00 | chore: update the dashboard to vite 8 and the latest svelte
+8952405 | author 2026-12-07T19:04:42+01:00 | commit 2026-12-07T19:10:11+01:00 | chore: move to warp 0.4
+1f68676 | author 2026-12-07T19:03:46+01:00 | commit 2026-12-07T19:10:11+01:00 | chore: update the Rust crates that need no code change
+f8dde1e | author 2026-11-29T22:08:26+01:00 | commit 2026-11-29T22:09:33+01:00 | chore: release 0.2.0
+5f31add | author 2026-11-29T21:50:41+01:00 | commit 2026-11-29T21:56:11+01:00 | perf: answer mock requests with fewer copies and a typed registration
+08f7ac8 | author 2026-11-29T21:00:09+01:00 | commit 2026-11-29T21:11:59+01:00 | feat: choose where the server keeps its data with --data-dir
+847cccc | author 2026-11-24T23:42:35+01:00 | commit 2026-11-24T23:50:19+01:00 | fix: remove the mock of a gRPC endpoint when the endpoint goes
+ff9a0e2 | author 2026-11-24T20:13:03+01:00 | commit 2026-11-24T22:38:49+01:00 | feat: keep registered endpoints across restarts
+18c6782 | author 2026-11-22T22:53:54+01:00 | commit 2026-11-22T22:55:35+01:00 | chore: describe the crate the way the repository does
+ff2ba80 | author 2026-11-22T22:47:51+01:00 | commit 2026-11-22T22:50:03+01:00 | fix: build every release binary for the architecture in its name
+8df4bc9 | author 2026-11-22T22:09:15+01:00 | commit 2026-11-22T22:17:04+01:00 | feat: give the dashboard a summary and a form that explains itself
+6c73296 | author 2026-11-22T22:03:19+01:00 | commit 2026-11-22T22:17:04+01:00 | fix: make the Import button readable on the dark top bar
+6a88244 | author 2026-11-22T21:44:51+01:00 | commit 2026-11-22T21:57:25+01:00 | feat: load endpoints from a mocks file or a Postman collection
+e358f28 | author 2026-11-22T21:38:02+01:00 | commit 2026-11-22T21:40:15+01:00 | feat: answer each method of a path with its own endpoint
+13c060d | author 2026-11-19T22:32:13+01:00 | commit 2026-11-22T18:53:42+01:00 | docs: add a product page for GitHub Pages
+dc97dd3 | author 2026-11-19T14:36:40+01:00 | commit 2026-11-19T14:51:35+01:00 | chore: point docker-compose at the 0.1.9 image
+907e02d | author 2026-11-19T12:27:36+01:00 | commit 2026-11-19T12:46:00+01:00 | ci: build and push the Docker image on a version tag
+710e586 | author 2026-11-19T12:21:07+01:00 | commit 2026-11-19T12:26:03+01:00 | ci: create the GitHub release when a version tag is pushed
+88f1299 | author 2026-11-19T12:07:55+01:00 | commit 2026-11-19T12:12:19+01:00 | chore: release 0.1.9
+faee61c | author 2026-11-19T11:54:19+01:00 | commit 2026-11-19T12:07:15+01:00 | ci: publish the crate to crates.io on a version tag
+addb072 | author 2026-11-19T10:38:36+01:00 | commit 2026-11-19T11:51:02+01:00 | fix: keep LF line endings in shell scripts
+5465341 | author 2026-11-19T11:37:20+01:00 | commit 2026-11-19T11:50:49+01:00 | feat: choose the port with --port or PORT
+954f8de | author 2026-11-19T11:48:57+01:00 | commit 2026-11-19T11:50:34+01:00 | feat: give mockiapi a mockingbird icon
+067be68 | author 2026-11-19T11:40:42+01:00 | commit 2026-11-19T11:48:30+01:00 | docs: describe the text response and the content route
+b32c28a | author 2026-11-19T11:36:07+01:00 | commit 2026-11-19T11:48:30+01:00 | feat: edit the response of an endpoint as text
+4c068e2 | author 2026-11-19T11:34:55+01:00 | commit 2026-11-19T11:48:30+01:00 | feat: answer the stored response of an endpoint
+f4aacd2 | author 2026-11-19T11:18:34+01:00 | commit 2026-11-19T11:48:29+01:00 | feat: rebuild the dashboard as a three-pane workbench
+c1cf560 | author 2026-11-19T11:14:47+01:00 | commit 2026-11-19T11:48:29+01:00 | feat: keep the response when a path is registered again without a file
+3739bca | author 2026-11-19T10:45:42+01:00 | commit 2026-11-19T11:23:49+01:00 | ci: type-check the dashboard
+7add765 | author 2026-11-19T10:45:42+01:00 | commit 2026-11-19T11:23:49+01:00 | refactor: move the dashboard to TypeScript
+2a7b547 | author 2026-11-19T10:13:31+01:00 | commit 2026-11-19T10:34:56+01:00 | docs: mention the gzip copies of the dashboard files
+12eed18 | author 2026-11-19T10:13:31+01:00 | commit 2026-11-19T10:34:56+01:00 | feat: serve the dashboard gzip-compressed
+34ca6e0 | author 2026-11-19T08:34:45+01:00 | commit 2026-11-19T10:06:32+01:00 | docs: describe the release binary as self-contained
+f6e85f0 | author 2026-11-19T08:34:45+01:00 | commit 2026-11-19T10:06:32+01:00 | ci: build the dashboard before the server
+64d5718 | author 2026-11-19T08:34:45+01:00 | commit 2026-11-19T10:06:32+01:00 | feat: embed the dashboard in the binary
+047f7a4 | author 2026-11-18T23:35:55+01:00 | commit 2026-11-18T23:41:24+01:00 | docs: rewrite the README as a step-by-step tutorial
+55a1ccb | author 2026-11-18T23:18:37+01:00 | commit 2026-11-18T23:41:24+01:00 | ci: run the tests on every build
+8d23a2e | author 2026-11-18T23:18:36+01:00 | commit 2026-11-18T23:41:24+01:00 | perf: serve mocks from memory behind a shared read lock
+411b31e | author 2026-11-18T23:15:42+01:00 | commit 2026-11-18T23:41:24+01:00 | perf: give each route its own rate limiter
+01c3e34 | author 2026-11-18T23:15:05+01:00 | commit 2026-11-18T23:41:24+01:00 | perf: replace dynamic variables in one pass without a regex
+1e8528f | author 2026-11-18T23:14:29+01:00 | commit 2026-11-18T23:41:24+01:00 | refactor: read the registration form into a validated endpoint
+2eaa006 | author 2026-11-18T23:14:04+01:00 | commit 2026-11-18T23:41:24+01:00 | refactor: parse a GraphQL query once and select nested fields
+5d6a93d | author 2026-11-18T23:12:41+01:00 | commit 2026-11-18T23:41:24+01:00 | refactor: serve gRPC mocks without copying or async locks
+c55b8a8 | author 2026-11-18T23:09:56+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: stop the form from submitting unusable values
+2ff7b5d | author 2026-11-18T23:09:56+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: add the dynamic variables option to the registration form
+b00747d | author 2026-11-18T23:09:33+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: remove the previous upload when a path is registered again
+f46b02e | author 2026-11-18T23:09:07+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: match path placeholders and query parameters in any order
+4092465 | author 2026-11-18T23:08:37+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: create the uploads directory on startup
+3373d59 | author 2026-11-18T23:07:01+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: apply the delay of a gRPC mock only once
+ae2a53d | author 2026-11-18T23:06:47+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: answer 400 to a GraphQL query that does not parse
+958233e | author 2026-11-18T23:06:31+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: count the rate limit per request method
+fd2a56b | author 2026-11-18T23:06:15+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: delete the uploaded file and gRPC mocks with the endpoint
+dbb2582 | author 2026-11-18T23:05:38+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: reject a malformed registration form instead of panicking
+0c85908 | author 2026-11-18T23:04:37+01:00 | commit 2026-11-18T23:41:24+01:00 | fix: answer REST endpoints instead of rejecting them as gRPC
+03fb48c | author 2025-04-18T00:42:43+02:00 | commit 2025-04-18T00:42:43+02:00 | Update README.md
+74727b3 | author 2025-04-18T00:41:32+02:00 | commit 2025-04-18T00:41:36+02:00 | feat: building frontend
+fd7ddd6 | author 2025-04-18T00:34:10+02:00 | commit 2025-04-18T00:34:10+02:00 | Update README.md
+e11dc18 | author 2025-04-18T00:19:45+02:00 | commit 2025-04-18T00:19:45+02:00 | feat: bumping version and fixing actions
+b245592 | author 2025-04-17T23:56:30+02:00 | commit 2025-04-18T00:03:04+02:00 | feat: Fixing table and removing unused vars
+eaa6123 | author 2025-04-17T23:54:41+02:00 | commit 2025-04-18T00:03:04+02:00 | feat: fixing gRPC
+2b99020 | author 2025-04-17T22:10:45+02:00 | commit 2025-04-18T00:03:04+02:00 | feat: updating README.md
+6dbdee8 | author 2025-04-17T21:25:01+02:00 | commit 2025-04-18T00:03:04+02:00 | feat: Adding grpc support for frontend
+069b585 | author 2025-04-17T21:24:38+02:00 | commit 2025-04-18T00:03:04+02:00 | feat: Adding grpc support and code refactor
+06da5b1 | author 2025-04-17T14:25:24+02:00 | commit 2025-04-18T00:03:04+02:00 | feat: Adding grpc support
+465386b | author 2025-04-17T14:08:53+02:00 | commit 2025-04-18T00:03:04+02:00 | refactor: refactoring code
+b312fd6 | author 2025-04-16T00:08:29+02:00 | commit 2025-04-16T00:08:29+02:00 | Update FUNDING.yml
+fb08fa4 | author 2025-04-16T00:06:54+02:00 | commit 2025-04-16T00:06:54+02:00 | Create FUNDING.yml
+cab9f5d | author 2025-04-15T12:59:59+02:00 | commit 2025-04-15T12:59:59+02:00 | feat: fixning docker-compose.yml typo
+033feb9 | author 2025-04-15T12:15:00+02:00 | commit 2025-04-15T12:15:00+02:00 | feat: adding docker-compose
+f061239 | author 2025-04-15T12:07:15+02:00 | commit 2025-04-15T12:07:15+02:00 | fix: fixing address mapping in for warp
+a309e30 | author 2025-04-14T17:03:27+02:00 | commit 2025-04-14T17:03:40+02:00 | feat: github actions
+791a0f5 | author 2025-04-14T12:20:02+02:00 | commit 2025-04-14T12:20:02+02:00 | Update README.md
+7c90857 | author 2025-04-13T10:19:24+02:00 | commit 2025-04-13T10:19:24+02:00 | Update README.md
+c66b54f | author 2025-04-13T09:46:56+02:00 | commit 2025-04-13T09:46:56+02:00 | feat: updating README.md
+e4026a0 | author 2025-04-13T09:42:31+02:00 | commit 2025-04-13T09:42:31+02:00 | feat: updating README.md
+a686b52 | author 2025-04-12T22:59:31+02:00 | commit 2025-04-12T22:59:31+02:00 | feat: updating version
+333b027 | author 2025-04-12T22:54:05+02:00 | commit 2025-04-12T22:54:05+02:00 | Update README.md
+0df52e7 | author 2025-04-12T22:53:19+02:00 | commit 2025-04-12T22:53:19+02:00 | feat: updating README.md file and adding graphql.json an example
+fb8e578 | author 2025-04-12T22:42:15+02:00 | commit 2025-04-12T22:42:15+02:00 | feat: refactoring code
+6462448 | author 2025-04-12T22:40:30+02:00 | commit 2025-04-12T22:40:30+02:00 | feat: refactoring code
+42afd9f | author 2025-04-12T18:18:14+02:00 | commit 2025-04-12T18:18:14+02:00 | feat: adding the possibility to mock graphql queries and mutations
+f6d07b0 | author 2025-04-12T00:14:42+02:00 | commit 2025-04-12T00:14:42+02:00 | feat: refactoring dynamic_response.rs
+acdc3e0 | author 2025-04-06T23:26:59+02:00 | commit 2025-04-06T23:26:59+02:00 | feat: Improving code
+526c4bb | author 2025-04-03T17:26:03+02:00 | commit 2025-04-03T17:26:03+02:00 | feat: adding parse of body for dynamic vars
+3d3ec5e | author 2025-03-31T23:42:13+02:00 | commit 2025-03-31T23:42:56+02:00 | feat: updating README.md
+5d0b4c9 | author 2025-03-31T23:09:01+02:00 | commit 2025-03-31T23:42:56+02:00 | feat: adding dynamic vars and new dependencies
+23b43f1 | author 2025-03-30T18:48:25+02:00 | commit 2025-03-31T23:42:56+02:00 | feat: adding dynamic vars
+f120552 | author 2025-03-25T09:15:45+01:00 | commit 2025-03-25T09:20:27+01:00 | feat: Removing dependencies and bumping version
+3b60fca | author 2025-03-25T09:15:13+01:00 | commit 2025-03-25T09:20:27+01:00 | fix: ordering of the routes
+e2db1fd | author 2025-03-25T00:30:02+01:00 | commit 2025-03-25T09:20:27+01:00 | feat: cleaning code and make it more readable
+55822ff | author 2025-03-24T21:11:20+01:00 | commit 2025-03-24T21:11:20+01:00 | Update README.md
+6ea8762 | author 2025-03-24T21:03:33+01:00 | commit 2025-03-24T21:04:14+01:00 | feat: adding startup script
+24829f8 | author 2025-03-24T20:18:53+01:00 | commit 2025-03-24T21:02:04+01:00 | feat: cleaning code
+8d94ae0 | author 2025-03-24T20:18:42+01:00 | commit 2025-03-24T21:02:04+01:00 | feat: enabling loggin
+81b68b2 | author 2025-03-23T23:14:01+01:00 | commit 2025-03-23T23:14:01+01:00 | Update Cargo.toml
+44c6b29 | author 2025-03-23T23:11:44+01:00 | commit 2025-03-23T23:11:44+01:00 | Updating crates description
+a2b6b48 | author 2025-03-23T23:09:15+01:00 | commit 2025-03-23T23:09:15+01:00 | updating tags for crates
+3fd9ae1 | author 2025-03-23T23:06:00+01:00 | commit 2025-03-23T23:06:00+01:00 | Bumping version
+1e462d1 | author 2025-03-23T23:02:29+01:00 | commit 2025-03-23T23:02:29+01:00 | Delete README.MD
+1d9853f | author 2025-03-23T23:01:40+01:00 | commit 2025-03-23T23:01:40+01:00 | fix for crates
+03bfa2f | author 2025-03-23T21:30:27+01:00 | commit 2025-03-23T21:30:27+01:00 | Fixing repository address
+9425d21 | author 2025-03-23T21:28:14+01:00 | commit 2025-03-23T21:28:14+01:00 | bumping version
+6c7b9ce | author 2025-03-23T21:27:47+01:00 | commit 2025-03-23T21:27:47+01:00 | bumping version
+a0ecc15 | author 2025-03-23T18:59:23+01:00 | commit 2025-03-23T18:59:23+01:00 | feat: removing unnecessary variables
+9a0fe52 | author 2025-03-23T18:45:15+01:00 | commit 2025-03-23T18:45:37+01:00 | feat: adding delete and fixing minor problems
+f0d4875 | author 2025-03-23T09:30:47+01:00 | commit 2025-03-23T09:30:47+01:00 | Update README.MD
+4c96eb1 | author 2025-03-22T22:12:03+01:00 | commit 2025-03-22T22:12:03+01:00 | Create LICENSE-APACHE
+eabbeeb | author 2025-03-22T22:11:39+01:00 | commit 2025-03-22T22:11:39+01:00 | Create LICENSE
+cad79c8 | author 2025-03-22T22:08:07+01:00 | commit 2025-03-22T22:08:07+01:00 | Initial commit

@@ -1,0 +1,35 @@
+7b8cde9 | author 2019-06-08T08:58:04-06:00 | commit 2019-06-08T08:58:04-06:00 | move SDL event loop into render.c, allowing main.c identical between platforms
+c57890d | author 2019-06-07T18:35:33-06:00 | commit 2019-06-07T18:35:33-06:00 | change nano-X resize handle to +
+4c548a4 | author 2019-06-07T17:35:55-06:00 | commit 2019-06-07T17:35:55-06:00 | bring back resize icon handle, move closer to window corner
+4030bb9 | author 2019-06-07T16:26:01-06:00 | commit 2019-06-07T16:26:01-06:00 | add nano-X screenshot
+af9f75f | author 2019-06-07T15:54:37-06:00 | commit 2019-06-07T15:54:37-06:00 | initial port of microui to Nano-X, apps all run in one window.
+808b46f | author 2019-05-30T00:15:05+01:00 | commit 2019-05-30T00:24:40+01:00 | Added better handling for unicode in demo's renderer
+d488b48 | author 2019-05-02T20:25:54+01:00 | commit 2019-05-02T20:25:54+01:00 | Made absolute layout rect set `last_rect` in mu_layout_next()
+0d66cc9 | author 2019-04-19T19:25:18+01:00 | commit 2019-04-19T19:25:18+01:00 | Updated README screenshot for visual changes
+71dc0b6 | author 2019-04-18T19:07:10+01:00 | commit 2019-04-18T19:11:06+01:00 | Replaced mu_input_mousewheel() with mu_input_scroll()
+f451aa3 | author 2019-04-18T19:02:14+01:00 | commit 2019-04-18T19:02:14+01:00 | Updated copyright year: 2018 -> 2019
+3350c9a | author 2019-04-18T19:01:37+01:00 | commit 2019-04-18T19:01:37+01:00 | Removed window resize icon and extra footer spacing
+08c3a17 | author 2019-03-30T17:18:55+00:00 | commit 2019-03-30T17:18:55+00:00 | Added `Browser Demo` link to README
+235a604 | author 2019-02-23T11:15:41+00:00 | commit 2019-02-23T11:15:41+00:00 | Version 1.01
+29e1394 | author 2019-02-23T11:13:32+00:00 | commit 2019-02-23T11:13:32+00:00 | Updated screenshot on README to reflect demo changes
+8fffdb8 | author 2019-02-23T11:02:23+00:00 | commit 2019-02-23T11:02:23+00:00 | Minor adjustment in background color preview on demo project
+f4f74d2 | author 2018-11-16T19:13:18+00:00 | commit 2018-11-16T19:13:18+00:00 | Made clip_rect() function more concise
+5eb6a9d | author 2018-11-16T19:09:37+00:00 | commit 2018-11-16T19:09:37+00:00 | Removed old function prototype from microui.h
+dee0255 | author 2018-10-20T17:38:49+01:00 | commit 2018-10-20T17:38:59+01:00 | Updated README screenshot
+de3249b | author 2018-10-20T17:32:54+01:00 | commit 2018-10-20T17:32:54+01:00 | Comments and formatting
+a989b81 | author 2018-10-20T17:18:02+01:00 | commit 2018-10-20T17:24:40+01:00 | Renamed internal MU_HASH_SEED -> HASH_INITIAL
+689e277 | author 2018-10-20T10:05:45+01:00 | commit 2018-10-20T10:05:45+01:00 | Made default border color opaque
+bd974b9 | author 2018-10-20T09:34:29+01:00 | commit 2018-10-20T09:34:44+01:00 | Made MU_COLOR_SCROLLBASE slightly lighter
+6506367 | author 2018-10-20T09:27:24+01:00 | commit 2018-10-20T09:27:24+01:00 | Removed `last_body` field from mu_Container
+aafdacb | author 2018-10-20T09:17:43+01:00 | commit 2018-10-20T09:17:43+01:00 | Updated demo for body/scrollbar changes
+ade63e9 | author 2018-10-20T09:14:51+01:00 | commit 2018-10-20T09:14:51+01:00 | Added support for center-aligned window title text
+0d80d01 | author 2018-10-20T09:09:09+01:00 | commit 2018-10-20T09:09:09+01:00 | Changed default scrollbar colors
+f0f44fd | author 2018-10-20T09:04:15+01:00 | commit 2018-10-20T09:04:15+01:00 | Changed how body and scrollbars act; made draw_frame use outer border
+2465647 | author 2018-10-07T09:39:48+01:00 | commit 2018-10-07T09:39:48+01:00 | Added `Custom Controls` section to doc/usage.md
+29ca0fc | author 2018-10-06T08:49:48+01:00 | commit 2018-10-06T08:49:48+01:00 | Added `Style Customisation` section to doc/usage.md
+8fbc040 | author 2018-10-04T20:20:17+01:00 | commit 2018-10-04T20:20:17+01:00 | Added `Layout System` section to doc/usage.md
+d0e9318 | author 2018-09-23T16:10:34+01:00 | commit 2018-09-23T16:10:34+01:00 | Fixed typo in README.md
+2fa723a | author 2018-09-22T15:27:27+01:00 | commit 2018-09-22T15:27:44+01:00 | Removed window info `hovered` part of demo
+6976c0c | author 2018-09-22T10:30:56+01:00 | commit 2018-09-22T10:32:04+01:00 | Removed unneeded stdarg.h include
+7201145 | author 2018-09-22T08:47:36+01:00 | commit 2018-09-22T08:47:36+01:00 | Fixed `demo` link in doc/usage.md
+56f81e3 | author 2018-09-22T08:08:14+01:00 | commit 2018-09-22T08:13:39+01:00 | Initial commit

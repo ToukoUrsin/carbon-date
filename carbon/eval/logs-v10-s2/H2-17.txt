@@ -1,0 +1,271 @@
+11ca04f | author 2026-12-11T15:38:46+00:00 | commit 2026-12-11T15:38:46+00:00 | Merge pull request #130 from anlonely/fix/copied-condition-lut
+47f5d4c | author 2026-12-11T15:38:40+00:00 | commit 2026-12-11T15:38:40+00:00 | Merge pull request #128 from derob98/truncate-stop-early
+7980d8b | author 2026-12-11T15:38:34+00:00 | commit 2026-12-11T15:38:34+00:00 | Merge pull request #127 from mansur-akhmadi/fix/wrap-blank-lines
+6e3c8ce | author 2026-12-09T01:31:00+00:00 | commit 2026-12-09T01:31:00+00:00 | Merge pull request #123 from kenshaw/emoji-presentation-sequence
+e736ac7 | author 2026-10-28T06:01:04+07:00 | commit 2026-12-09T07:31:27+07:00 | Count an emoji presentation sequence as 2 cells
+61ee554 | author 2026-12-08T04:20:31+08:00 | commit 2026-12-08T04:20:31+08:00 | Keep copied Conditions independent when rebuilding the width table
+6dff2e8 | author 2026-11-30T00:38:20+01:00 | commit 2026-11-30T00:38:20+01:00 | Truncate: stop measuring once the string is known not to fit
+ac1432b | author 2026-11-25T03:57:13+07:00 | commit 2026-11-25T03:57:13+07:00 | Do not let Wrap emit lines that show nothing
+65de2a0 | author 2026-11-17T09:05:14+00:00 | commit 2026-11-17T09:05:14+00:00 | Merge pull request #124 from kenshaw/unicode-18
+56b7a4b | author 2026-11-17T17:40:29+09:00 | commit 2026-11-17T17:40:29+09:00 | Merge master and regenerate tables
+5efae18 | author 2026-11-17T07:50:17+00:00 | commit 2026-11-17T07:50:17+00:00 | Merge pull request #122 from wleeaf/fix-spacing-marks-named-combining
+5abc294 | author 2026-11-17T07:50:11+00:00 | commit 2026-11-17T07:50:11+00:00 | Merge pull request #120 from yuefdev/fix/negative-fill-width
+3738c19 | author 2026-11-16T05:44:19+00:00 | commit 2026-11-16T05:44:19+00:00 | Merge pull request #125 from mattn/truncate-prefix-tests
+ccb5913 | author 2026-11-16T13:15:23+09:00 | commit 2026-11-16T13:15:23+09:00 | Add more TruncatePrefix tests for fitting input
+7686b2a | author 2026-11-16T01:41:44+00:00 | commit 2026-11-16T01:41:44+00:00 | Merge pull request #112 from agammann/fix-fitting-truncate-prefix
+d554dd9 | author 2026-10-28T06:01:45+07:00 | commit 2026-10-28T06:01:45+07:00 | Update the tables to Unicode 18.0.0
+26f7391 | author 2026-10-25T12:37:46+00:00 | commit 2026-10-25T12:37:46+00:00 | Keep spacing marks named COMBINING one cell wide
+a00bfcd | author 2026-10-18T23:05:19+03:00 | commit 2026-10-18T23:05:19+03:00 | fix: avoid overflow when filling to negative widths
+99da427 | author 2026-10-08T01:00:19+00:00 | commit 2026-10-08T01:00:19+00:00 | Merge pull request #119 from mattn/fix-bench-totals
+f3fb35f | author 2026-10-08T09:57:24+09:00 | commit 2026-10-08T09:57:24+09:00 | Update the full-range width totals in the benchmarks
+466251b | author 2026-10-08T00:40:42+00:00 | commit 2026-10-08T00:40:42+00:00 | Merge pull request #118 from mattn/more-format-controls
+180bd26 | author 2026-10-08T09:40:27+09:00 | commit 2026-10-08T09:40:27+09:00 | Treat the remaining invisible format controls as zero width
+cffa69d | author 2026-10-08T00:40:01+00:00 | commit 2026-10-08T00:40:01+00:00 | Merge pull request #117 from abo3losh1/fix/nonprint-format-chars
+4b4e798 | author 2026-10-07T00:07:10+02:00 | commit 2026-10-07T00:07:10+02:00 | Treat bidi isolates and other invisible format characters as zero width
+8445f99 | author 2026-09-24T01:22:24+00:00 | commit 2026-09-24T01:22:24+00:00 | Merge pull request #116 from mattn/latin-letters-narrow
+f46a7b3 | author 2026-09-24T10:04:49+09:00 | commit 2026-09-24T10:08:40+09:00 | Update the East Asian width totals in the benchmarks
+a3ce759 | author 2026-09-24T09:53:40+09:00 | commit 2026-09-24T10:08:40+09:00 | Measure ambiguous Latin letters as one cell in East Asian locales
+d74f63e | author 2026-09-24T01:08:07+00:00 | commit 2026-09-24T01:08:07+00:00 | Merge pull request #115 from mattn/hegel-fixes
+ea10d6a | author 2026-09-24T09:48:47+09:00 | commit 2026-09-24T09:48:54+09:00 | Cap only the part of a cluster that is drawn as one glyph
+471864b | author 2026-09-24T09:48:47+09:00 | commit 2026-09-24T09:48:54+09:00 | Measure an incomplete UTF-8 sequence at the end of the text
+2759807 | author 2026-09-24T09:33:16+09:00 | commit 2026-09-24T09:35:04+09:00 | Keep CRLF together in the ASCII path of Wrap
+be807f3 | author 2026-09-24T09:33:01+09:00 | commit 2026-09-24T09:33:01+09:00 | Measure a single invalid byte as U+FFFD in StringWidth
+791e45e | author 2026-09-24T00:28:33+00:00 | commit 2026-09-24T00:28:33+00:00 | Merge pull request #114 from mattn/east-asian-locale-spelling
+31b056e | author 2026-09-24T09:25:32+09:00 | commit 2026-09-24T09:25:32+09:00 | Recognise CJK locales regardless of charset spelling
+d4c95d5 | author 2026-09-20T15:25:40-07:00 | commit 2026-09-20T15:25:40-07:00 | Keep fitting input unchanged in TruncatePrefix
+14205cc | author 2026-09-10T03:48:08+00:00 | commit 2026-09-10T03:48:08+00:00 | Merge pull request #110 from mattn/truncate-rune-fast-path
+67f0b8d | author 2026-09-10T12:31:22+09:00 | commit 2026-09-10T12:45:29+09:00 | Take the rune fast path in the Truncate functions too
+a42811d | author 2026-09-10T03:43:56+00:00 | commit 2026-09-10T03:43:56+00:00 | Merge pull request #111 from mattn/wrap-invalid-utf8
+1156ade | author 2026-09-10T12:41:33+09:00 | commit 2026-09-10T12:41:33+09:00 | Keep strings that are not valid UTF-8 on the segmenter
+06120a9 | author 2026-09-10T03:28:26+00:00 | commit 2026-09-10T03:28:26+00:00 | Merge pull request #109 from mattn/skip-segmentation-without-joiners
+21388ad | author 2026-09-10T12:03:09+09:00 | commit 2026-09-10T12:03:09+09:00 | Skip grapheme segmentation for text that cannot form clusters
+6c7068f | author 2026-09-10T12:03:09+09:00 | commit 2026-09-10T12:03:09+09:00 | Generate a table of runes that can join a grapheme cluster
+2793dc5 | author 2026-09-10T01:51:59+00:00 | commit 2026-09-10T01:51:59+00:00 | Merge pull request #108 from youdie006/fix-wrap-grapheme-cluster
+fd7c07f | author 2026-09-10T10:49:33+09:00 | commit 2026-09-10T10:49:33+09:00 | Add Wrap benchmarks for the ASCII, CJK and emoji paths
+f5f115c | author 2026-09-10T10:37:22+09:00 | commit 2026-09-10T10:37:22+09:00 | Inline the ASCII width rule in the Wrap fast path
+cd66d07 | author 2026-09-10T08:51:49+09:00 | commit 2026-09-10T08:51:49+09:00 | Wrap: measure grapheme clusters, not runes
+218f489 | author 2026-09-02T01:31:19+00:00 | commit 2026-09-02T01:31:19+00:00 | Merge pull request #107 from lenamonj/fix-createlut-rebuild
+9194f28 | author 2026-09-02T10:26:08+09:00 | commit 2026-09-02T10:28:45+09:00 | Skip the LUT rebuild when the flags it was built from are unchanged
+f6162bc | author 2026-09-01T20:34:30-04:00 | commit 2026-09-02T10:28:45+09:00 | CreateLUT: rebuild the table after a DefaultCondition flag change
+81cd213 | author 2026-09-02T01:27:43+00:00 | commit 2026-09-02T01:27:43+00:00 | Merge pull request #106 from lenamonj/fix-wrap-zero-width
+a179420 | author 2026-09-02T10:24:26+09:00 | commit 2026-09-02T10:24:26+09:00 | Use max to keep the Wrap capacity hint from dividing by zero
+da93697 | author 2026-09-01T20:34:27-04:00 | commit 2026-09-01T20:36:46-04:00 | Wrap: do not panic when the width is zero
+554428c | author 2026-08-18T00:01:17+00:00 | commit 2026-08-18T00:01:17+00:00 | Merge pull request #105 from mattn/lazy-width-lut
+27d1448 | author 2026-08-18T08:48:24+09:00 | commit 2026-08-18T08:48:24+09:00 | Avoid regexp and map construction at package load
+69a63c6 | author 2026-08-18T08:47:52+09:00 | commit 2026-08-18T08:47:52+09:00 | Build the strict width LUT lazily to fix startup regression
+f2d8bfe | author 2026-07-24T01:06:52+00:00 | commit 2026-07-24T01:06:52+00:00 | Merge pull request #103 from mattn/restore-zerowidthjoiner
+2cd35a6 | author 2026-07-24T10:03:53+09:00 | commit 2026-07-24T10:03:53+09:00 | Restore ZeroWidthJoiner as a deprecated no-op
+b2badb7 | author 2026-07-24T09:56:54+09:00 | commit 2026-07-24T09:56:54+09:00 | Avoid ambiguous-width prefix in TruncatePrefix test
+a1307e2 | author 2026-07-24T09:54:22+09:00 | commit 2026-07-24T09:54:22+09:00 | Add TruncatePrefix tests for multi-rune grapheme clusters
+9beccfd | author 2026-07-24T09:54:00+09:00 | commit 2026-07-24T09:54:00+09:00 | Merge pull request #79 from umlx5h/add_truncate_prefix
+0b200cc | author 2026-07-24T00:52:56+00:00 | commit 2026-07-24T00:52:56+00:00 | Merge pull request #97 from mattn/perf/precomputed-width-lut
+fc57c61 | author 2026-07-24T00:52:53+00:00 | commit 2026-07-24T00:52:53+00:00 | Merge pull request #93 from apocelipes/feat-optimize-fill
+2e05c0b | author 2026-07-24T00:49:11+00:00 | commit 2026-07-24T00:49:11+00:00 | Merge pull request #102 from mattn/fix/spacing-marks-and-cluster-width
+3e28133 | author 2026-07-24T09:46:58+09:00 | commit 2026-07-24T09:46:58+09:00 | Fix width of spacing marks and multi-rune grapheme clusters
+b571037 | author 2026-07-24T00:43:51+00:00 | commit 2026-07-24T00:43:51+00:00 | Merge pull request #98 from bugwhisperer418/master
+cd0d2a4 | author 2026-07-12T15:01:13-04:00 | commit 2026-07-12T15:22:26-04:00 | fix Indic script combining marks returning width of 1
+c442cf7 | author 2026-07-07T15:05:59+09:00 | commit 2026-07-07T15:05:59+09:00 | Speed up rune width lookup
+0383c20 | author 2026-05-29T14:00:49+00:00 | commit 2026-05-29T14:00:49+00:00 | Merge pull request #96 from mattn/optimize-eastasian-width-table
+37796e5 | author 2026-05-29T22:50:55+09:00 | commit 2026-05-29T22:50:55+09:00 | Optimize EastAsian RuneWidth with precomputed width table
+84888e0 | author 2026-04-03T15:38:31+08:00 | commit 2026-05-06T16:00:49+08:00 | Bump to Go 1.23 and Optimize FillLeft/FillRight
+e8dc57a | author 2026-04-18T22:32:32+09:00 | commit 2026-04-18T22:32:32+09:00 | Revise security policy and supported versions
+17a7a03 | author 2026-04-08T21:37:51+09:00 | commit 2026-04-08T21:37:51+09:00 | Merge pull request #95 from mattn/optimize-runewidth-performance
+0a43bb8 | author 2026-04-08T21:34:30+09:00 | commit 2026-04-08T21:34:30+09:00 | Optimize RuneWidth and StringWidth performance
+41dc6c5 | author 2026-04-03T09:59:49+09:00 | commit 2026-04-03T09:59:49+09:00 | Merge pull request #92 from mattn/stringwidth-single-rune-fast-path
+254e529 | author 2026-04-03T01:59:19+09:00 | commit 2026-04-03T01:59:19+09:00 | optimize single-rune StringWidth
+b7b94fb | author 2026-03-07T15:00:24+09:00 | commit 2026-03-07T15:00:24+09:00 | Merge pull request #91 from mattn/add-is-combining-width
+2c33cbf | author 2026-03-07T14:57:33+09:00 | commit 2026-03-07T14:57:33+09:00 | Update CI: bump actions and Go versions
+c6c0a14 | author 2026-03-07T14:55:44+09:00 | commit 2026-03-07T14:55:44+09:00 | Add IsCombiningWidth function
+6399b33 | author 2026-03-07T14:53:43+09:00 | commit 2026-03-07T14:53:43+09:00 | Merge pull request #90 from bugwhisperer418/76-zero-width-variation-selections
+dadc062 | author 2026-03-07T13:25:44+08:00 | commit 2026-03-07T13:25:44+08:00 | fix benchmark test checksums
+75db52f | author 2026-03-07T12:43:44+08:00 | commit 2026-03-07T12:43:44+08:00 | update test checksums
+fb9c1d1 | author 2026-03-07T10:58:50+08:00 | commit 2026-03-07T10:59:38+08:00 | Treat Mn variation selections with EA width "A" as combining with 0 width
+e24866b | author 2026-02-17T17:28:43+09:00 | commit 2026-02-17T17:28:43+09:00 | Merge pull request #88 from knowledgejunkie/unicode-17.0.0
+54b775a | author 2026-02-17T05:19:58+00:00 | commit 2026-02-17T05:46:11+00:00 | Support Unicode 17.0.0
+7770d04 | author 2025-09-29T22:35:08+09:00 | commit 2025-09-29T22:35:08+09:00 | Merge pull request #78 from josharian/josh/optimize-intable
+f53b71c | author 2025-09-29T22:33:40+09:00 | commit 2025-09-29T22:33:40+09:00 | Merge pull request #86 from mattn/fix-github-actions
+a09d510 | author 2025-09-29T22:31:04+09:00 | commit 2025-09-29T22:31:04+09:00 | Merge branch 'master' into fix-github-actions
+778f900 | author 2025-09-29T22:30:30+09:00 | commit 2025-09-29T22:30:30+09:00 | Merge pull request #83 from clipperhouse/benchmark-allocs
+bfbd30c | author 2025-09-29T22:30:00+09:00 | commit 2025-09-29T22:30:00+09:00 | fix test.yaml
+61f04f3 | author 2025-09-29T22:19:08+09:00 | commit 2025-09-29T22:19:08+09:00 | Merge pull request #82 from clipperhouse/graphemes-string-width
+db39519 | author 2025-09-25T12:31:20-04:00 | commit 2025-09-25T12:31:20-04:00 | Rename
+b3b19f2 | author 2025-09-25T12:28:59-04:00 | commit 2025-09-25T12:28:59-04:00 | Rename
+94c0db1 | author 2025-09-26T00:58:59+09:00 | commit 2025-09-26T00:58:59+09:00 | Merge pull request #85 from mattn/fix-windows-terminal
+76bca58 | author 2025-09-21T02:20:01+09:00 | commit 2025-09-21T02:20:01+09:00 | fix comment
+74c2b32 | author 2025-09-21T02:16:03+09:00 | commit 2025-09-21T02:16:03+09:00 | add trick for Windows Terminal
+c42e215 | author 2025-09-10T21:25:34-04:00 | commit 2025-09-14T11:50:10-04:00 | Update version & benchmarks
+09c88ec | author 2025-09-10T09:00:35-04:00 | commit 2025-09-10T21:14:11-04:00 | Lose transitive dependency
+6ad7095 | author 2025-09-08T15:58:34-04:00 | commit 2025-09-10T21:14:11-04:00 | Replace uniseg with uax29
+3f26c13 | author 2025-09-10T10:22:03-04:00 | commit 2025-09-10T10:22:03-04:00 | Remove allocs from the benchmark itself
+d62f699 | author 2024-07-22T22:03:17+09:00 | commit 2024-07-22T22:03:17+09:00 | Merge pull request #81 from mattn/fix-build
+239943a | author 2024-07-22T21:44:19+09:00 | commit 2024-07-22T21:57:03+09:00 | fix benchmark code
+6ceadc6 | author 2024-07-22T22:00:50+10:00 | commit 2024-07-22T21:40:34+09:00 | Support Unicode 15.1.0
+0ba7fad | author 2024-04-19T15:11:03-07:00 | commit 2024-04-19T15:11:03-07:00 | add early exit to inTable
+ef9b16e | author 2024-01-06T20:17:59+09:00 | commit 2024-01-06T20:17:59+09:00 | Add TruncatePrefix
+44b7c5b | author 2023-07-24T01:42:41+09:00 | commit 2023-07-24T01:42:41+09:00 | Merge pull request #73 from shogo82148/add-go1.20
+fdb2517 | author 2023-07-24T01:07:57+09:00 | commit 2023-07-24T01:07:57+09:00 | Merge pull request #72 from shogo82148/bump-github-actions
+da7ce5b | author 2023-07-23T17:23:34+09:00 | commit 2023-07-23T17:23:34+09:00 | add Go 1.20, 1.19, 1.18 and 1.17 to the build matrix.
+4874798 | author 2023-07-23T17:21:17+09:00 | commit 2023-07-23T17:21:17+09:00 | bump GitHub Actions
+2c6a438 | author 2022-09-20T21:35:16+09:00 | commit 2022-09-20T21:35:16+09:00 | Merge pull request #65 from tty2/feature/trim-prefix
+10a3ce9 | author 2022-09-17T13:25:24+03:00 | commit 2022-09-17T13:25:24+03:00 | add spaces == width+chWidth-w
+6dff02e | author 2022-09-17T13:12:14+03:00 | commit 2022-09-17T13:12:14+03:00 | change function name to TruncateLeft
+b18c354 | author 2022-09-16T22:49:38+03:00 | commit 2022-09-16T22:49:38+03:00 | if pos < w: add empty chars
+669734a | author 2022-09-16T16:44:19+03:00 | commit 2022-09-16T16:44:19+03:00 | change tests to table-driven approach
+8f4e6bc | author 2022-09-15T20:13:25+03:00 | commit 2022-09-15T20:13:25+03:00 | change t.Run names
+01f382a | author 2022-09-15T20:04:04+03:00 | commit 2022-09-15T20:04:04+03:00 | change tail to prefix
+f052c83 | author 2022-09-15T18:08:36+03:00 | commit 2022-09-15T18:08:36+03:00 | trim prefix
+f9d5553 | author 2022-03-23T11:36:45+09:00 | commit 2022-03-23T11:36:45+09:00 | Merge pull request #62 from itchyny/fix-underscore-names
+011b00b | author 2022-03-23T11:27:32+09:00 | commit 2022-03-23T11:27:32+09:00 | Fix underscore names in tests
+4190c90 | author 2022-03-21T22:11:22+09:00 | commit 2022-03-21T22:11:22+09:00 | Merge pull request #61 from itchyny/fix-zwj-tests
+95547ad | author 2022-03-21T22:11:06+09:00 | commit 2022-03-21T22:11:06+09:00 | Merge pull request #60 from itchyny/fix-wrap-range-string
+910287e | author 2022-03-21T19:19:11+09:00 | commit 2022-03-21T19:19:11+09:00 | Use unicode escape sequence in zero width joiner tests
+21148a0 | author 2022-03-21T19:13:15+09:00 | commit 2022-03-21T19:13:15+09:00 | Avoid rune slice allocation to range over string
+a014e96 | author 2022-02-18T22:36:54+09:00 | commit 2022-02-18T22:36:54+09:00 | Merge pull request #55 from tklauser/go-build
+5bd3120 | author 2021-09-22T17:16:51+02:00 | commit 2021-09-22T17:16:51+02:00 | Add //go:build lines
+dc8fe66 | author 2021-08-30T14:37:02+09:00 | commit 2021-08-30T14:37:02+09:00 | Merge pull request #54 from klauspost/add-full-lut
+acbd689 | author 2021-08-25T16:46:03+02:00 | commit 2021-08-25T16:46:03+02:00 | Test CreateLUT
+3eff2ad | author 2021-08-25T16:10:42+02:00 | commit 2021-08-25T16:10:42+02:00 | Add full lookup table for single rune width.
+1ccc74d | author 2021-07-22T22:47:00+09:00 | commit 2021-07-22T22:47:00+09:00 | Merge pull request #52 from johejo/migrate_to_github_actions
+1933833 | author 2021-05-29T09:31:52+09:00 | commit 2021-05-29T09:31:52+09:00 | Remove unused script
+a725954 | author 2021-05-29T09:28:36+09:00 | commit 2021-05-29T09:28:36+09:00 | Fix broken benchmark tests
+5e8b0f6 | author 2021-05-29T09:28:05+09:00 | commit 2021-05-29T09:28:05+09:00 | Migrate to GitHub Actions
+df1ff59 | author 2021-05-24T23:38:59+09:00 | commit 2021-05-24T23:38:59+09:00 | Merge pull request #51 from tklauser/bump-uniseg
+9340d09 | author 2021-05-17T19:43:22+02:00 | commit 2021-05-17T19:44:35+02:00 | Bump github.com/rivo/uniseg to v0.2.0
+43a826d | author 2021-04-01T03:33:05+09:00 | commit 2021-04-01T03:33:05+09:00 | Fix narrow width: Added StrictEmojiNarrow
+c9bd7d1 | author 2021-04-01T00:05:32+09:00 | commit 2021-04-01T00:05:32+09:00 | In EastAsianWidth, neutral always should be double-width.
+69fcf62 | author 2021-03-31T23:47:36+09:00 | commit 2021-03-31T23:47:36+09:00 | Merge pull request #44 from wedaly/narrow-characters
+59616a2 | author 2021-01-12T00:04:47+09:00 | commit 2021-01-12T00:04:47+09:00 | Merge pull request #29 from rivo/graphemestringwidth
+e7278bc | author 2020-08-13T18:44:45-07:00 | commit 2020-08-13T20:01:27-07:00 | Include ASCII characters in "na" table
+1e492b2 | author 2020-08-13T18:50:45-07:00 | commit 2020-08-13T18:50:45-07:00 | Assign narrow characters width 1
+4709655 | author 2020-08-13T08:28:19-07:00 | commit 2020-08-13T18:30:52-07:00 | Rename table for Na class to narrow
+f1f639b | author 2020-07-12T17:30:51+02:00 | commit 2020-07-12T17:30:51+02:00 | Reverted previous change to table. Also changed rainbow flag test. Today, the rainbow flag only has a width of 1.
+49ce4bd | author 2020-05-15T16:25:26+02:00 | commit 2020-05-15T16:25:26+02:00 | Restored previously reverted changes (which were probably made by mistake).
+d45afa6 | author 2020-05-15T21:29:55+09:00 | commit 2020-05-15T21:29:55+09:00 | Should use c.RuneWidth
+040263a | author 2020-05-15T20:51:51+09:00 | commit 2020-05-15T20:51:51+09:00 | Merge branch 'master' into graphemestringwidth
+98b1fa4 | author 2020-05-07T19:47:24+02:00 | commit 2020-05-07T19:47:24+02:00 | Adapted Truncate() function. Fixed table to make failing test case work.
+14e809f | author 2020-03-20T15:32:21+09:00 | commit 2020-03-20T15:32:21+09:00 | Merge pull request #41 from mattn/unicode13
+c6323ab | author 2020-03-20T14:24:23+09:00 | commit 2020-03-20T14:24:23+09:00 | Support Unicode13
+b37dd43 | author 2020-02-29T15:11:31+01:00 | commit 2020-02-29T15:11:31+01:00 | Merge conflict resolved.
+5885066 | author 2020-01-26T00:52:03+09:00 | commit 2020-01-26T00:52:03+09:00 | Merge pull request #38 from markus-oberhumer/honor-LC_ALL
+eea4277 | author 2020-01-10T07:24:21+01:00 | commit 2020-01-10T07:24:21+01:00 | Honor the LC_ALL environment variable.
+a4df4dd | author 2020-01-10T10:06:06+09:00 | commit 2020-01-10T10:06:06+09:00 | Add go generate
+a68a905 | author 2020-01-10T09:54:07+09:00 | commit 2020-01-10T09:54:07+09:00 | Update README.md
+60faa16 | author 2020-01-10T09:48:12+09:00 | commit 2020-01-10T09:48:12+09:00 | Add go.test.sh
+8c24528 | author 2020-01-10T09:47:25+09:00 | commit 2020-01-10T09:47:25+09:00 | Enable codecov
+b347d7c | author 2020-01-10T09:24:27+09:00 | commit 2020-01-10T09:24:27+09:00 | Add go generate
+f9aa72c | author 2020-01-10T09:22:59+09:00 | commit 2020-01-10T09:22:59+09:00 | Merge pull request #37 from markus-oberhumer/minor-cleanups
+4bd49ad | author 2020-01-09T01:54:39+01:00 | commit 2020-01-09T01:54:39+01:00 | Automatically "go fmt" the generated code.
+80c2f30 | author 2020-01-09T01:21:51+01:00 | commit 2020-01-09T01:25:42+01:00 | Remove a stray comment.
+4d41119 | author 2018-12-06T21:29:01+01:00 | commit 2020-01-09T01:16:29+01:00 | Minor cleanups in test code.
+18c3d09 | author 2019-12-03T22:04:45+09:00 | commit 2019-12-03T22:04:45+09:00 | Merge pull request #35 from mattn/fix-width
+4df170a | author 2019-12-03T16:50:16+09:00 | commit 2019-12-03T16:50:16+09:00 | Add tests
+cd0af1f | author 2019-12-03T16:46:50+09:00 | commit 2019-12-03T16:46:50+09:00 | Fix width
+49ebed6 | author 2019-12-03T16:44:35+09:00 | commit 2019-12-03T16:44:35+09:00 | Fix width
+f93a0d5 | author 2019-11-04T00:26:38+09:00 | commit 2019-11-04T00:26:38+09:00 | Merge pull request #33 from zetamatta/master
+4a2994e | author 2019-11-03T19:32:26+09:00 | commit 2019-11-03T19:32:26+09:00 | Update checksum to test generating code to support "F"(FullWidth) for #32
+aecc65a | author 2019-11-03T19:22:02+09:00 | commit 2019-11-03T19:22:02+09:00 | On reading EastAsianWidth.txt, use the record which has the "F"(FULLWIDTH) field as same as "W" for for #32
+9d4e070 | author 2019-10-24T11:37:54+09:00 | commit 2019-10-24T11:37:54+09:00 | Merge pull request #31 from mattn/unicode-12
+3417af5 | author 2019-10-23T00:04:57+09:00 | commit 2019-10-23T00:04:57+09:00 | Create FUNDING.yml
+92899c2 | author 2019-10-22T23:58:04+09:00 | commit 2019-10-22T23:58:04+09:00 | Cosmetic changes
+bd32800 | author 2019-10-22T23:52:34+09:00 | commit 2019-10-22T23:52:34+09:00 | Cosmetic changes
+f00a6a5 | author 2019-10-22T23:36:28+09:00 | commit 2019-10-22T23:36:28+09:00 | go fmt ./...
+9b782e5 | author 2019-10-22T23:34:58+09:00 | commit 2019-10-22T23:34:58+09:00 | Add generated file
+b9bf45d | author 2019-10-22T23:34:32+09:00 | commit 2019-10-22T23:34:32+09:00 | Support Unicode 12.1
+d3f4cc2 | author 2019-08-29T17:33:10+02:00 | commit 2019-08-29T17:33:28+02:00 | Fixed StringWidth() implementation by using proper Unicode grapheme cluster segmentation. Fixes #28
+703b5e6 | author 2018-12-18T09:06:49+09:00 | commit 2018-12-18T09:06:49+09:00 | Merge pull request #26 from SamWhited/support_modules
+b07c873 | author 2018-12-17T11:49:20-06:00 | commit 2018-12-17T11:49:20-06:00 | Support Go Modules
+3ee7d81 | author 2018-12-10T15:59:43+09:00 | commit 2018-12-10T15:59:43+09:00 | Merge pull request #25 from mattn/zerojoin2
+a80785a | author 2018-12-10T15:54:18+09:00 | commit 2018-12-10T15:54:18+09:00 | Fix ZeroWidthJoiner
+c88d7e5 | author 2018-11-18T01:33:26+09:00 | commit 2018-11-18T01:33:26+09:00 | Merge pull request #21 from mattn/zero-width-joiner
+24da064 | author 2018-11-18T01:27:16+09:00 | commit 2018-11-18T01:27:16+09:00 | fix test
+9ec12b9 | author 2018-11-18T00:58:25+09:00 | commit 2018-11-18T00:58:25+09:00 | Merge branch 'master' into zero-width-joiner
+d7c96bb | author 2018-11-18T00:57:37+09:00 | commit 2018-11-18T00:57:37+09:00 | Merge pull request #19 from mattn/fix-appengine
+0878630 | author 2018-11-18T00:53:06+09:00 | commit 2018-11-18T00:53:06+09:00 | add build costraints
+0ae3cc7 | author 2018-11-18T00:40:48+09:00 | commit 2018-11-18T00:40:48+09:00 | Merge branch 'master' into zero-width-joiner
+b20a3da | author 2018-10-25T14:26:59+09:00 | commit 2018-10-25T14:26:59+09:00 | Merge pull request #24 from markus-oberhumer/compact-table-neutral
+f2c209f | author 2018-10-24T20:00:08+02:00 | commit 2018-10-24T20:08:08+02:00 | Compact table "neutral".
+7995f65 | author 2018-10-24T23:56:28+09:00 | commit 2018-10-24T23:56:28+09:00 | Merge pull request #22 from markus-oberhumer/optimize-speed
+9b9ab2e | author 2018-10-23T03:15:17+02:00 | commit 2018-10-24T16:27:51+02:00 | Optimize function inTable().
+b429ca9 | author 2018-10-23T03:12:49+02:00 | commit 2018-10-24T16:27:47+02:00 | Add some benchmarks.
+556ada1 | author 2018-10-23T02:15:49+02:00 | commit 2018-10-24T16:21:52+02:00 | Test that tables are compact.
+d77b960 | author 2018-10-23T02:12:40+02:00 | commit 2018-10-24T16:20:16+02:00 | Compact table "nonprint".
+a08ddc7 | author 2018-10-23T02:01:01+02:00 | commit 2018-10-24T16:20:05+02:00 | Introduce TestTableChecksums().
+e2d73ac | author 2018-10-23T20:42:22+09:00 | commit 2018-10-23T20:42:22+09:00 | Merge pull request #23 from markus-oberhumer/fix-DefaultCondition
+faea144 | author 2018-10-23T11:50:40+02:00 | commit 2018-10-23T12:57:12+02:00 | Update DefaultCondition in init() function.
+57219fe | author 2018-09-28T00:58:48+09:00 | commit 2018-09-28T00:58:48+09:00 | implement Zero Width Joiner
+debc687 | author 2018-08-24T14:15:47+09:00 | commit 2018-08-24T14:15:47+09:00 | return false on appengine
+ce7b0b5 | author 2018-04-08T14:53:51+09:00 | commit 2018-04-08T14:53:51+09:00 | Merge pull request #16 from mattn/env-disable
+d5e398a | author 2018-04-06T13:10:54+09:00 | commit 2018-04-06T13:10:54+09:00 | add test
+ef4e261 | author 2018-04-06T12:38:10+09:00 | commit 2018-04-06T12:38:10+09:00 | RUNEWIDTH_EASTASIAN=0 to disable
+a9d6d1e | author 2018-03-05T08:54:28+09:00 | commit 2018-03-05T08:54:28+09:00 | use RUNEWIDTH_EASTASIAN
+5e938a1 | author 2018-03-05T00:26:36+09:00 | commit 2018-03-05T00:26:36+09:00 | Merge pull request #15 from mattn/env-IsEastAsian
+5add78f | author 2018-03-05T00:21:10+09:00 | commit 2018-03-05T00:21:10+09:00 | fix test
+e1956e7 | author 2018-03-05T00:16:10+09:00 | commit 2018-03-05T00:16:10+09:00 | add test
+9146f67 | author 2018-03-05T00:15:14+09:00 | commit 2018-03-05T00:15:14+09:00 | add test
+32cda50 | author 2018-03-05T00:09:50+09:00 | commit 2018-03-05T00:09:50+09:00 | add build constraints
+f2099fb | author 2018-03-04T22:43:06+09:00 | commit 2018-03-05T00:02:45+09:00 | add test
+151cf40 | author 2018-03-04T22:19:20+09:00 | commit 2018-03-04T22:19:20+09:00 | add environment variable for change behavior of IsEastAsian
+97311d9 | author 2017-05-10T16:48:58+09:00 | commit 2017-05-10T16:48:58+09:00 | Merge pull request #13 from joshuarubin/master
+b524dac | author 2017-05-09T11:31:16-06:00 | commit 2017-05-09T11:31:16-06:00 | add unicode categories Zl and Zp to the non-printable table
+14207d2 | author 2017-02-01T11:35:40+09:00 | commit 2017-02-01T11:35:40+09:00 | reset EastAsianWidth for the tests on CJK
+9e777a8 | author 2017-02-01T11:26:20+09:00 | commit 2017-02-01T11:26:20+09:00 | Merge pull request #11 from joshuarubin/master
+afa37cd | author 2016-11-29T22:05:15-07:00 | commit 2016-11-29T22:18:14-07:00 | use unicode9 widths
+737072b | author 2016-10-12T10:35:12+09:00 | commit 2016-10-12T10:35:12+09:00 | fix build
+31ada26 | author 2016-10-12T09:58:54+09:00 | commit 2016-10-12T09:58:54+09:00 | go report badge
+a2d682d | author 2016-10-12T09:57:45+09:00 | commit 2016-10-12T09:57:45+09:00 | cosmetic change
+709b0f7 | author 2016-10-12T09:56:45+09:00 | commit 2016-10-12T09:56:45+09:00 | small refactoring
+49d6ea3 | author 2016-10-12T09:53:39+09:00 | commit 2016-10-12T09:53:39+09:00 | fix detection of locale
+3330078 | author 2016-10-12T09:49:33+09:00 | commit 2016-10-12T09:49:33+09:00 | fix godoc
+6e85d54 | author 2016-10-12T09:48:50+09:00 | commit 2016-10-12T09:48:50+09:00 | add LICENSE
+a561820 | author 2016-10-11T16:30:24+09:00 | commit 2016-10-11T16:30:24+09:00 | fix tests
+d68bb45 | author 2016-10-11T16:22:13+09:00 | commit 2016-10-11T16:28:43+09:00 | godoc
+69aefff | author 2016-10-11T13:25:39+09:00 | commit 2016-10-11T13:25:39+09:00 | godoc
+d6bea18 | author 2016-03-15T13:07:12+09:00 | commit 2016-03-15T13:07:12+09:00 | Remove gocov
+d037b52 | author 2016-02-16T20:09:16+09:00 | commit 2016-02-16T20:09:16+09:00 | godoc badge
+e882a96 | author 2016-01-09T20:42:48+09:00 | commit 2016-01-09T20:42:48+09:00 | not passing
+3f1076f | author 2016-01-09T20:38:01+09:00 | commit 2016-01-09T20:38:01+09:00 | add tests
+91fb5e3 | author 2016-01-09T20:37:02+09:00 | commit 2016-01-09T20:37:02+09:00 | add test
+7ebe16d | author 2016-01-09T12:51:23+09:00 | commit 2016-01-09T12:51:23+09:00 | add test
+98f764c | author 2016-01-09T12:46:24+09:00 | commit 2016-01-09T12:46:24+09:00 | Merge pull request #8 from schachmat/master
+b4f2c9a | author 2016-01-09T04:40:59+01:00 | commit 2016-01-09T04:40:59+01:00 | don't truncate when input already fits
+d96d1bd | author 2015-11-18T16:21:59+09:00 | commit 2015-11-18T16:21:59+09:00 | Add FillLeft/FillRight
+12e0ff7 | author 2015-08-23T21:19:46+09:00 | commit 2015-08-23T21:19:46+09:00 | Merge pull request #7 from kurehajime/master
+8acf382 | author 2015-08-23T20:33:20+09:00 | commit 2015-08-23T20:33:20+09:00 | fix runewidth.Wrap
+f8745d8 | author 2015-08-23T18:55:37+09:00 | commit 2015-08-23T18:55:37+09:00 | fix runewidth.Wrap
+880bb18 | author 2015-08-20T17:17:53+09:00 | commit 2015-08-20T17:17:53+09:00 | Add Wrap
+5890272 | author 2015-05-27T19:19:16+09:00 | commit 2015-05-27T19:19:16+09:00 | miss. fixed table
+4059947 | author 2015-05-27T19:18:30+09:00 | commit 2015-05-27T19:18:30+09:00 | Add IsNeutralWidth()
+58a0da4 | author 2015-03-17T12:28:56+09:00 | commit 2015-03-17T12:29:34+09:00 | Use GetConsoleCP instead of GetACP
+c718ccb | author 2015-02-16T11:40:47+09:00 | commit 2015-02-16T11:40:47+09:00 | Merge pull request #6 from shurcooL/master
+ffb40a6 | author 2015-02-15T17:16:06-08:00 | commit 2015-02-15T17:16:06-08:00 | Restore ability to compile to JavaScript.
+8adae32 | author 2015-01-13T18:00:47+09:00 | commit 2015-01-13T18:00:47+09:00 | Fix travis.yml
+24143f6 | author 2015-01-13T14:14:57+09:00 | commit 2015-01-13T14:14:57+09:00 | go fmt
+63c378b | author 2014-10-07T09:43:55+09:00 | commit 2014-10-07T09:43:55+09:00 | s/CurrentCondition/DefaultCondition/g
+947fdd9 | author 2014-10-07T09:42:38+09:00 | commit 2014-10-07T09:42:38+09:00 | Export CurrentCondition to modify locale condition
+e924e65 | author 2014-09-22T11:04:35+09:00 | commit 2014-09-22T11:04:35+09:00 | Fix Truncate
+36f63b8 | author 2014-07-15T17:06:10+09:00 | commit 2014-07-15T17:06:10+09:00 | Don't allocate memory
+d70c973 | author 2014-06-23T15:52:26+09:00 | commit 2014-06-23T15:52:26+09:00 | Ooops
+45107b1 | author 2014-06-23T15:50:20+09:00 | commit 2014-06-23T15:50:20+09:00 | Don't use strings.IndexByte. It is't provided before go13
+4dc7eb8 | author 2014-06-23T12:11:49+09:00 | commit 2014-06-23T12:11:49+09:00 | gofmt
+1416a87 | author 2014-06-23T12:02:46+09:00 | commit 2014-06-23T12:02:46+09:00 | s/zn/zh/
+fafcb4d | author 2014-06-23T10:31:06+09:00 | commit 2014-06-23T10:31:06+09:00 | Fix UTF-8
+98e4d08 | author 2014-06-23T10:18:51+09:00 | commit 2014-06-23T10:18:51+09:00 | Fix test
+341b62b | author 2014-06-23T10:17:27+09:00 | commit 2014-06-23T10:17:27+09:00 | Fix charset handle
+e620304 | author 2014-06-23T10:15:12+09:00 | commit 2014-06-23T10:15:12+09:00 | Fix build
+94dfa59 | author 2014-06-23T10:12:26+09:00 | commit 2014-06-23T10:12:26+09:00 | Add IsEastAsian()
+9387e6a | author 2014-06-23T10:11:36+09:00 | commit 2014-06-23T10:11:36+09:00 | Handle EN widths
+39104c7 | author 2014-02-13T18:42:16+09:00 | commit 2014-02-13T18:42:16+09:00 | update travis.yml
+2374e98 | author 2014-02-12T21:56:23+09:00 | commit 2014-02-12T21:56:23+09:00 | update
+7ce342f | author 2013-11-12T11:40:53+09:00 | commit 2013-11-12T11:40:53+09:00 | Don't add tail if no needed.
+b20a9e1 | author 2013-11-12T11:38:26+09:00 | commit 2013-11-12T11:38:26+09:00 | Avoid index panic
+2f0ed04 | author 2013-11-12T10:22:40+09:00 | commit 2013-11-12T10:22:40+09:00 | Add Truncate
+ed78659 | author 2013-09-12T22:34:09+09:00 | commit 2013-09-12T22:34:09+09:00 | Badge
+ce86f93 | author 2013-09-03T22:16:26+09:00 | commit 2013-09-03T22:16:26+09:00 | Badge
+4f1383c | author 2013-09-03T22:13:57+09:00 | commit 2013-09-03T22:13:57+09:00 | Add tests
+b7c5aa5 | author 2013-09-03T22:13:54+09:00 | commit 2013-09-03T22:13:54+09:00 | Don't pass
+3cb152d | author 2013-09-03T22:05:09+09:00 | commit 2013-09-03T22:05:09+09:00 | Fixes test
+757267e | author 2013-09-03T22:03:48+09:00 | commit 2013-09-03T22:03:48+09:00 | rename
+c759665 | author 2013-09-03T22:03:37+09:00 | commit 2013-09-03T22:03:37+09:00 | Update README
+8edd080 | author 2013-09-03T21:55:40+09:00 | commit 2013-09-03T21:57:11+09:00 | Add travis.yml
+6cf9b0c | author 2013-07-20T21:35:35+09:00 | commit 2013-07-20T21:35:35+09:00 | Create README.md
+ed005bd | author 2013-06-21T13:58:10+09:00 | commit 2013-06-21T13:58:10+09:00 | First import

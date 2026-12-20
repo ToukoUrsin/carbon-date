@@ -1,0 +1,82 @@
+0cef7f1 | author 2018-07-04T11:08:51-04:00 | commit 2026-12-16T10:10:03+00:00 | 7.0.0
+0a5c2fd | author 2018-06-15T19:09:42-04:00 | commit 2026-12-16T10:10:03+00:00 | use quotes
+6c5596c | author 2018-06-15T19:04:20-04:00 | commit 2026-12-16T10:10:02+00:00 | run verb to generate readme
+4d873ff | author 2018-06-15T19:04:04-04:00 | commit 2026-12-16T10:10:02+00:00 | refactor
+8588137 | author 2018-06-15T19:03:48-04:00 | commit 2026-12-16T10:10:02+00:00 | run update
+11fff80 | author 2018-06-15T17:41:29-04:00 | commit 2026-12-16T10:10:02+00:00 | rename
+58bb639 | author 2018-03-31T13:02:34-04:00 | commit 2026-12-16T10:10:02+00:00 | 6.0.0
+d267b8d | author 2018-03-31T13:02:29-04:00 | commit 2026-12-16T10:10:02+00:00 | lint, update readme
+4d4940d | author 2018-03-30T06:00:34-04:00 | commit 2026-12-16T10:10:02+00:00 | Merge pull request #14 from benaadams/faster-string-number
+f4d9079 | author 2018-03-30T03:56:47+01:00 | commit 2026-12-16T10:10:02+00:00 | Faster string checking
+20f9293 | author 2018-01-28T22:06:37-05:00 | commit 2026-12-16T10:10:02+00:00 | 5.0.0
+d6e655b | author 2018-01-28T22:03:09-05:00 | commit 2026-12-16T10:10:02+00:00 | run verb to generate readme
+58fa062 | author 2018-01-28T22:01:16-05:00 | commit 2026-12-16T10:10:02+00:00 | minor optimization
+906af37 | author 2018-01-28T22:00:00-05:00 | commit 2026-12-16T10:10:02+00:00 | run update
+518fadd | author 2017-10-17T01:43:51-04:00 | commit 2026-12-16T10:10:02+00:00 | 4.0.0
+3a8aa59 | author 2017-10-17T01:43:26-04:00 | commit 2026-12-16T10:10:02+00:00 | run verb to generate readme documentation
+a7d1ba4 | author 2017-10-17T01:41:08-04:00 | commit 2026-12-16T10:10:02+00:00 | run `update` and `lint-deps`
+a928a73 | author 2017-10-17T01:39:02-04:00 | commit 2026-12-16T10:10:02+00:00 | Merge pull request #8 from realityking/master
+ebbce36 | author 2017-10-17T00:45:11+02:00 | commit 2026-12-16T10:10:02+00:00 | Remove dependency on kind-of
+be3cc2b | author 2016-09-10T20:51:26-04:00 | commit 2026-12-16T10:10:02+00:00 | 3.0.0
+9b45af8 | author 2016-09-10T20:51:17-04:00 | commit 2026-12-16T10:10:02+00:00 | generate docs
+3712ad6 | author 2016-09-10T20:50:56-04:00 | commit 2026-12-16T10:10:02+00:00 | run update
+84a822a | author 2016-09-10T19:13:17-04:00 | commit 2026-12-16T10:10:01+00:00 | Merge pull request #6 from tunnckoCore/master
+0254a94 | author 2016-09-01T22:59:13+03:00 | commit 2026-12-16T10:10:01+00:00 | update/sync: benchmark/fixtures/all.js with these in test.js
+c4dbe90 | author 2016-09-01T22:40:43+03:00 | commit 2026-12-16T10:10:01+00:00 | update as per https://github.com/jonschlinkert/is-number/pull/6#issuecomment-244160575
+35fc8dc | author 2016-09-01T20:17:23+03:00 | commit 2026-12-16T10:10:01+00:00 | fixes #3 and add tests for it, micro optimization
+db22902 | author 2016-09-01T19:26:38+03:00 | commit 2026-12-16T10:10:01+00:00 | update `benchmarked`, run benchmarks over all fixtures, not only over `all.js`
+4a11a29 | author 2015-11-22T08:57:12-05:00 | commit 2026-12-16T10:10:01+00:00 | 2.1.0
+2b2291a | author 2015-11-22T08:57:00-05:00 | commit 2026-12-16T10:10:01+00:00 | generate readme
+ea060a1 | author 2015-11-22T08:56:14-05:00 | commit 2026-12-16T10:10:01+00:00 | lint
+6f645b8 | author 2015-05-03T14:39:24-04:00 | commit 2026-12-16T10:10:01+00:00 | Merge pull request #2 from tunnckoCore/master
+1a070bc | author 2015-05-03T18:41:18+03:00 | commit 2026-12-16T10:10:01+00:00 | add few more tests
+8eb86f2 | author 2015-05-03T01:59:29-04:00 | commit 2026-12-16T10:10:01+00:00 | 2.0.2
+052afb0 | author 2015-05-03T01:59:22-04:00 | commit 2026-12-16T10:10:01+00:00 | 30% faster :) https://github.com/jonschlinkert/is-number/issues/1#issuecomment-98437648
+caf19db | author 2015-05-03T01:59:08-04:00 | commit 2026-12-16T10:10:01+00:00 | assign `n` to a variable. see https://github.com/jonschlinkert/is-number/issues/1#issuecomment-98437648
+60c3886 | author 2015-05-03T00:26:51-04:00 | commit 2026-12-16T10:10:01+00:00 | 2.0.1
+64ab0aa | author 2015-05-03T00:26:45-04:00 | commit 2026-12-16T10:10:01+00:00 | generate readme
+fa8a136 | author 2015-05-03T00:26:25-04:00 | commit 2026-12-16T10:10:01+00:00 | update benchmarks
+b59d829 | author 2015-05-03T00:26:19-04:00 | commit 2026-12-16T10:10:01+00:00 | fix for booleans and date objects
+61206a4 | author 2015-05-02T04:55:50-04:00 | commit 2026-12-16T10:10:01+00:00 | adds a number of tests
+61cf3fc | author 2015-05-02T04:11:11-04:00 | commit 2026-12-16T10:10:01+00:00 | 2.0.0
+3d41082 | author 2015-05-02T04:11:06-04:00 | commit 2026-12-16T10:10:01+00:00 | lint
+6e18153 | author 2015-05-02T04:09:03-04:00 | commit 2026-12-16T10:10:00+00:00 | generate readme
+0fe721a | author 2015-05-02T04:08:49-04:00 | commit 2026-12-16T10:10:00+00:00 | update benchmarks
+64948d0 | author 2015-05-02T04:08:41-04:00 | commit 2026-12-16T10:10:00+00:00 | faster implementation
+ab187a1 | author 2015-05-02T03:52:09-04:00 | commit 2026-12-16T10:10:00+00:00 | adds tests per https://github.com/jonschlinkert/is-number/issues/1
+9853c77 | author 2015-05-02T03:51:24-04:00 | commit 2026-12-16T10:10:00+00:00 | update benchmarks
+86d78cb | author 2015-05-02T03:51:07-04:00 | commit 2026-12-16T10:10:00+00:00 | use parseFloat. see https://github.com/jonschlinkert/is-number/issues/1#issuecomment-91100035
+818cc9e | author 2015-03-05T13:57:42-05:00 | commit 2026-12-16T10:10:00+00:00 | mocha
+7cea976 | author 2015-03-05T13:37:33-05:00 | commit 2026-12-16T10:10:00+00:00 | update
+7654d8c | author 2015-01-24T05:31:37-05:00 | commit 2026-12-16T10:10:00+00:00 | 1.1.0
+20c4e0a | author 2015-01-24T05:31:29-05:00 | commit 2026-12-16T10:10:00+00:00 | update tests for arrays
+0dcc7d0 | author 2015-01-24T05:31:19-05:00 | commit 2026-12-16T10:10:00+00:00 | build readme
+26ef8a1 | author 2015-01-24T05:31:12-05:00 | commit 2026-12-16T10:10:00+00:00 | add better array checking
+5659134 | author 2015-01-24T05:30:41-05:00 | commit 2026-12-16T10:10:00+00:00 | add isArray benchmark
+88f4303 | author 2015-01-24T05:13:54-05:00 | commit 2026-12-16T10:10:00+00:00 | 1.0.0
+a02b354 | author 2015-01-24T05:13:49-05:00 | commit 2026-12-16T10:10:00+00:00 | update copyrights
+b298571 | author 2015-01-24T05:13:08-05:00 | commit 2026-12-16T10:10:00+00:00 | rename verbfile
+ff726ea | author 2015-01-24T05:12:52-05:00 | commit 2026-12-16T10:10:00+00:00 | benchmarks
+a1e945b | author 2014-09-21T23:40:33-04:00 | commit 2026-12-16T10:10:00+00:00 | run verb
+d1ee21d | author 2014-09-21T22:42:26-04:00 | commit 2026-12-16T10:10:00+00:00 | start over
+0479ffc | author 2014-09-18T15:11:23-04:00 | commit 2026-12-16T10:10:00+00:00 | first commit
+9963f78 | author 2014-08-29T10:05:21-04:00 | commit 2026-12-16T10:01:40+00:00 | bump version
+97ed060 | author 2014-08-03T12:00:34-04:00 | commit 2026-12-16T10:01:35+00:00 | add license
+2878f9e | author 2014-07-27T14:33:36-04:00 | commit 2026-12-16T10:01:30+00:00 | update README
+54f3ee5 | author 2014-07-10T15:36:36-04:00 | commit 2026-12-16T10:01:25+00:00 | small fixes
+fd4f2cd | author 2014-06-19T10:00:31-04:00 | commit 2026-12-16T10:01:20+00:00 | add example
+cc46092 | author 2014-06-10T16:53:18-04:00 | commit 2026-12-16T10:01:15+00:00 | add docs
+585f837 | author 2014-04-15T15:37:18-04:00 | commit 2026-12-16T10:01:10+00:00 | initial commit
+072d10d | author 2014-03-21T11:24:37-04:00 | commit 2026-12-16T10:01:05+00:00 | refactor
+b70e02e | author 2014-02-26T15:05:55-04:00 | commit 2026-12-16T10:01:00+00:00 | initial commit
+d8212e1 | author 2014-02-10T20:27:44-04:00 | commit 2026-12-16T10:00:55+00:00 | first working version
+533150b | author 2014-01-15T12:30:59-04:00 | commit 2026-12-16T10:00:50+00:00 | initial commit
+454875b | author 2014-01-08T17:10:34-04:00 | commit 2026-12-16T10:00:45+00:00 | update README
+9f29cf0 | author 2014-01-05T12:12:37-04:00 | commit 2026-12-16T10:00:40+00:00 | fix tests
+a62f80b | author 2013-12-10T11:15:42-04:00 | commit 2026-12-16T10:00:35+00:00 | rename helpers
+d065443 | author 2013-11-15T08:03:58-04:00 | commit 2026-12-16T10:00:30+00:00 | rename helpers
+de4f756 | author 2013-11-01T19:07:46-04:00 | commit 2026-12-16T10:00:25+00:00 | fix tests
+08a02ea | author 2013-10-13T13:52:11-04:00 | commit 2026-12-16T10:00:20+00:00 | tidy up
+d487954 | author 2013-10-11T14:03:35-04:00 | commit 2026-12-16T10:00:15+00:00 | cleanup
+9cc77ea | author 2013-10-02T12:10:29-04:00 | commit 2026-12-16T10:00:10+00:00 | rename helpers
+cd25a9d | author 2013-10-01T07:33:44-04:00 | commit 2026-12-16T10:00:05+00:00 | Initial commit

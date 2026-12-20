@@ -1,0 +1,300 @@
+2f04b9b | author 2026-12-14T06:10:26+00:00 | commit 2026-12-14T06:10:26+00:00 | chore(release): commonjs v29.1.2
+3eacfe3 | author 2026-12-14T14:09:07+08:00 | commit 2026-12-14T07:09:07+01:00 | fix(commonjs): preserve resolved import attributes for static requires (#2080)
+f42a1b1 | author 2026-12-10T14:52:46+00:00 | commit 2026-12-10T14:52:53+00:00 | chore(release): pluginutils v5.6.1
+c099022 | author 2026-12-10T14:49:14+00:00 | commit 2026-12-10T14:49:14+00:00 | chore(release): commonjs v29.1.1
+2cc8488 | author 2026-12-10T20:17:53+05:30 | commit 2026-12-10T15:47:53+01:00 | chore(commonjs,pluginutils): upgrade `picomatch` to v4.0.4 (#1989)
+3f4ad71 | author 2026-12-10T12:23:00+00:00 | commit 2026-12-10T12:23:00+00:00 | chore(release): merge origin/master
+ff19741 | author 2026-12-10T12:22:52+00:00 | commit 2026-12-10T12:22:52+00:00 | chore(release): babel v7.2.1
+89f74f7 | author 2026-12-10T12:17:47+00:00 | commit 2026-12-10T12:17:47+00:00 | chore(release): merge origin/master
+19bbf94 | author 2026-12-10T12:17:39+00:00 | commit 2026-12-10T12:17:47+00:00 | chore(release): typescript v12.4.0
+48ebadd | author 2026-12-10T13:17:34+01:00 | commit 2026-12-10T13:17:34+01:00 | fix(babel): support modules imported with attributes in Rollup 5 (#2075)
+6cca28f | author 2026-12-10T13:15:30+01:00 | commit 2026-12-10T13:15:30+01:00 | feat(typescript): support modules imported with import attributes in Rollup 5 (#2074)
+cbe48cd | author 2026-12-10T11:00:01+00:00 | commit 2026-12-10T11:00:01+00:00 | chore(release): swc v0.5.0
+1975330 | author 2026-12-10T11:58:47+01:00 | commit 2026-12-10T11:58:47+01:00 | feat(swc): support modules imported with import attributes in Rollup 5 (#2073)
+fb77f02 | author 2026-12-10T10:53:58+00:00 | commit 2026-12-10T10:53:58+00:00 | chore(release): sucrase v5.2.0
+5bf0780 | author 2026-12-10T11:52:45+01:00 | commit 2026-12-10T11:52:45+01:00 | feat(sucrase): support modules imported with import attributes in Rollup 5 (#2072)
+f3cd9c5 | author 2026-12-10T10:41:49+00:00 | commit 2026-12-10T10:41:49+00:00 | chore(release): strip v3.1.0
+ff2ddc6 | author 2026-12-10T11:40:18+01:00 | commit 2026-12-10T11:40:18+01:00 | feat(strip): support modules imported with import attributes in Rollup 5 (#2071)
+1acac26 | author 2026-12-10T10:05:44+00:00 | commit 2026-12-10T10:05:44+00:00 | chore(release): legacy v3.1.0
+47e9261 | author 2026-12-10T11:04:28+01:00 | commit 2026-12-10T11:04:28+01:00 | feat(legacy): support modules imported with import attributes in Rollup 5 (#2068)
+e92a30d | author 2026-12-10T09:30:37+00:00 | commit 2026-12-10T09:30:37+00:00 | chore(release): merge origin/master
+61c54bd | author 2026-12-10T09:30:28+00:00 | commit 2026-12-10T09:30:37+00:00 | chore(release): inject v5.1.0
+a0894dc | author 2026-12-10T09:27:15+00:00 | commit 2026-12-10T09:27:15+00:00 | chore(release): merge origin/master
+8dd0e9c | author 2026-12-10T09:27:07+00:00 | commit 2026-12-10T09:27:14+00:00 | chore(release): eslint v9.3.0
+d420b39 | author 2026-12-10T10:26:30+01:00 | commit 2026-12-10T10:26:30+01:00 | feat(inject): support modules imported with import attributes in Rollup 5 (#2067)
+127e9c8 | author 2026-12-10T10:21:29+01:00 | commit 2026-12-10T10:21:29+01:00 | feat(eslint): support modules imported with import attributes in Rollup 5 (#2066)
+00e384b | author 2026-12-10T09:19:17+00:00 | commit 2026-12-10T09:19:25+00:00 | chore(release): dynamic-import-vars v2.2.0
+b8b543e | author 2026-12-10T10:17:42+01:00 | commit 2026-12-10T10:17:42+01:00 | feat(dynamic-import-vars): support modules imported with import attributes in Rollup 5 (#2065)
+c0f3800 | author 2026-12-10T09:02:33+00:00 | commit 2026-12-10T09:02:33+00:00 | chore(release): data-uri v1.1.0
+1e76978 | author 2026-12-10T10:01:01+01:00 | commit 2026-12-10T10:01:01+01:00 | feat(data-uri): support modules imported with import attributes in Rollup 5 (#2064)
+e305eec | author 2026-12-10T08:37:09+00:00 | commit 2026-12-10T08:37:09+00:00 | chore(release): buble v1.1.0
+5801769 | author 2026-12-10T09:36:04+01:00 | commit 2026-12-10T09:36:04+01:00 | feat(buble): support modules imported with import attributes in Rollup 5 (#2063)
+24f3b7e | author 2026-12-10T07:50:37+00:00 | commit 2026-12-10T07:50:37+00:00 | chore(release): replace v6.1.0
+7e76c75 | author 2026-12-10T08:41:54+01:00 | commit 2026-12-10T08:41:54+01:00 | feat(replace): support modules imported with import attributes in Rollup 5 (#2070)
+9cf4cc4 | author 2026-12-10T05:15:01+00:00 | commit 2026-12-10T05:15:08+00:00 | chore(release): node-resolve v16.1.0
+8596778 | author 2026-12-09T19:23:23+01:00 | commit 2026-12-09T19:23:23+01:00 | feat(node-resolve): support modules imported with import attributes in Rollup 5 (#2069)
+6359443 | author 2026-12-04T13:02:18+00:00 | commit 2026-12-04T13:02:25+00:00 | chore(release): commonjs v29.1.0
+9fec772 | author 2026-12-04T21:00:31+08:00 | commit 2026-12-04T14:00:31+01:00 | feat(commonjs): support Rollup 5 and import attributes (#2057)
+921e8b4 | author 2026-12-04T12:53:51+00:00 | commit 2026-12-04T12:53:58+00:00 | chore(release): url v8.1.0
+9e3e7af | author 2026-12-04T20:51:46+08:00 | commit 2026-12-04T13:51:46+01:00 | feat(url): support files imported with import attributes in Rollup 5 (#2056)
+5f0cb38 | author 2026-12-04T12:50:20+00:00 | commit 2026-12-04T12:50:20+00:00 | chore(release): graphql v3.1.0
+0d155f3 | author 2026-12-04T20:49:00+08:00 | commit 2026-12-04T13:49:00+01:00 | feat(graphql): support graphql files imported with import attributes in Rollup 5 (#2055)
+8004ff9 | author 2026-12-04T12:46:56+00:00 | commit 2026-12-04T12:47:03+00:00 | chore(release): virtual v3.1.0
+925ea78 | author 2026-12-04T20:45:46+08:00 | commit 2026-12-04T13:45:46+01:00 | feat(virtual): support virtual modules imported with import attributes in Rollup 5 (#2054)
+7f48f92 | author 2026-12-04T12:39:34+00:00 | commit 2026-12-04T12:39:34+00:00 | chore(release): image v3.1.0
+166cfa9 | author 2026-12-04T20:37:37+08:00 | commit 2026-12-04T13:37:37+01:00 | feat(image): support images imported with import attributes in Rollup 5 (#2052)
+b18c41c | author 2026-12-04T12:35:56+00:00 | commit 2026-12-04T12:35:56+00:00 | chore(release): yaml v5.1.0
+0490cf7 | author 2026-12-04T20:33:11+08:00 | commit 2026-12-04T13:33:11+01:00 | feat(yaml): support yaml files imported with import attributes in Rollup 5 (#2051)
+ec8bc6f | author 2026-12-04T12:29:00+00:00 | commit 2026-12-04T12:29:00+00:00 | chore(release): merge origin/master
+abf0ac1 | author 2026-12-04T12:28:52+00:00 | commit 2026-12-04T12:28:59+00:00 | chore(release): dsv v4.1.0
+075306e | author 2026-12-04T12:24:34+00:00 | commit 2026-12-04T12:24:34+00:00 | chore(release): merge origin/master
+3b35886 | author 2026-12-04T12:24:25+00:00 | commit 2026-12-04T12:24:25+00:00 | chore(release): wasm v6.3.0
+a752752 | author 2026-12-04T20:23:07+08:00 | commit 2026-12-04T13:23:07+01:00 | feat(dsv): support dsv files imported with import attributes in Rollup 5 (#2050)
+01f904e | author 2026-12-04T13:21:39+01:00 | commit 2026-12-04T13:21:39+01:00 | feat(wasm): support rollup 5 (#2047)
+92c0634 | author 2026-12-04T12:17:02+00:00 | commit 2026-12-04T12:17:02+00:00 | chore(release): html v2.1.0
+ac0c00f | author 2026-12-04T13:16:01+01:00 | commit 2026-12-04T13:16:01+01:00 | feat(html): support rollup 5 (#2038)
+bc11237 | author 2026-12-04T12:13:28+00:00 | commit 2026-12-04T12:13:37+00:00 | chore(release): json v6.2.0
+f303b50 | author 2026-12-04T20:12:13+08:00 | commit 2026-12-04T13:12:13+01:00 | feat(json): add Rollup 5 compatibility (#2017)
+fff4d96 | author 2026-12-04T12:03:55+01:00 | commit 2026-12-04T12:15:50+01:00 | chore(repo): confirm published releases without trusting the first registry read
+4457eb5 | author 2026-12-04T11:03:47+00:00 | commit 2026-12-04T11:03:53+00:00 | chore(release): terser v1.1.0
+860a8c2 | author 2026-12-04T11:03:37+00:00 | commit 2026-12-04T11:03:44+00:00 | chore(release): run v3.2.0
+d1f8ef3 | author 2026-12-04T11:03:27+00:00 | commit 2026-12-04T11:03:34+00:00 | chore(release): multi-entry v7.2.0
+e041bc6 | author 2026-12-04T11:03:17+00:00 | commit 2026-12-04T11:03:24+00:00 | chore(release): esm-shim v0.2.0
+fd523ae | author 2026-12-04T11:03:06+00:00 | commit 2026-12-04T11:03:06+00:00 | chore(release): auto-install v3.1.0
+a84becb | author 2026-12-04T10:57:12+00:00 | commit 2026-12-04T10:57:19+00:00 | chore(release): beep v1.1.0
+f30ee4c | author 2026-12-04T11:26:44+01:00 | commit 2026-12-04T11:26:44+01:00 | chore(repo): give the release workflow the history versioner reads
+74e78dc | author 2026-12-04T10:33:52+01:00 | commit 2026-12-04T11:08:35+01:00 | chore(repo): release packages one by one and push each commit with its tag
+5de08dd | author 2026-12-04T10:33:51+01:00 | commit 2026-12-04T10:33:51+01:00 | chore(repo): restore the v6.1.0 entry in the alias changelog
+0349367 | author 2026-12-04T07:58:57+00:00 | commit 2026-12-04T07:58:57+00:00 | chore(release): alias v6.1.0
+32f5772 | author 2026-12-04T08:57:35+01:00 | commit 2026-12-04T08:57:35+01:00 | feat(alias,auto-install,beep,esm-shim,multi-entry,run,terser): support rollup 5 (#2037)
+84afb32 | author 2026-12-03T08:11:02+00:00 | commit 2026-12-03T08:11:15+00:00 | chore(release): pluginutils v5.6.0
+df6b593 | author 2026-12-03T08:11:02+00:00 | commit 2026-12-03T08:11:02+00:00 | chore(release): pluginutils v5.6.0
+a9d457d | author 2026-12-03T09:09:41+01:00 | commit 2026-12-03T09:09:41+01:00 | feat(pluginutils): strip import attributes in createFilter and add stripAttributes (#2062)
+d68bc07 | author 2026-12-03T07:11:50+01:00 | commit 2026-12-03T07:11:50+01:00 | test(repo): test all packages against their earliest supported rollup versions (#2035)
+84e8314 | author 2026-12-03T06:17:39+01:00 | commit 2026-12-03T06:17:39+01:00 | chore(repo): test on node 22 and 26 (#2058)
+03c1a8c | author 2026-11-28T05:51:01+00:00 | commit 2026-11-28T05:51:15+00:00 | chore(release): babel v7.2.0
+dc519e2 | author 2026-11-28T05:51:01+00:00 | commit 2026-11-28T05:51:01+00:00 | chore(release): babel v7.2.0
+7f6ae2e | author 2026-11-28T06:49:36+01:00 | commit 2026-11-28T06:49:36+01:00 | feat(babel): support rollup 5 (#2039)
+b09437a | author 2026-10-21T19:49:45+00:00 | commit 2026-10-21T19:50:00+00:00 | chore(release): terser v1.0.2
+349fad6 | author 2026-10-21T19:49:45+00:00 | commit 2026-10-21T19:49:45+00:00 | chore(release): terser v1.0.2
+ab5e155 | author 2026-10-21T16:48:11-03:00 | commit 2026-10-21T15:48:11-04:00 | chore(terser): update terser to ^5.49.2 (#2019)
+3ba11c3 | author 2026-10-21T19:30:13+00:00 | commit 2026-10-21T19:30:29+00:00 | chore(release): pluginutils v5.5.1
+69391ba | author 2026-10-21T19:30:13+00:00 | commit 2026-10-21T19:30:13+00:00 | chore(release): pluginutils v5.5.1
+05bac38 | author 2026-10-21T20:28:56+01:00 | commit 2026-10-21T15:28:56-04:00 | perf(pluginutils): compile createFilter patterns once (#2026)
+95f1d23 | author 2026-10-21T19:06:55+00:00 | commit 2026-10-21T19:07:09+00:00 | chore(release): typescript v12.3.1
+7d2f6e4 | author 2026-10-21T19:06:55+00:00 | commit 2026-10-21T19:06:55+00:00 | chore(release): typescript v12.3.1
+79dce0e | author 2026-10-21T20:04:51+01:00 | commit 2026-10-21T15:04:51-04:00 | fix(typescript): clear the pending program update when a build closes the watch program (#2025)
+89bc3fd | author 2026-10-21T18:59:40+00:00 | commit 2026-10-21T19:00:02+00:00 | chore(release): virtual v3.0.3
+9ffd74d | author 2026-10-21T18:59:40+00:00 | commit 2026-10-21T18:59:40+00:00 | chore(release): virtual v3.0.3
+4974430 | author 2026-10-22T02:54:48+08:00 | commit 2026-10-21T14:54:48-04:00 | fix(virtual): support default imports with Node16 and NodeNext (#2028)
+c558dd6 | author 2026-10-21T18:52:41+00:00 | commit 2026-10-21T18:52:41+00:00 | chore(release): pluginutils v5.5.0
+a675c4b | author 2026-10-22T02:51:38+08:00 | commit 2026-10-21T14:51:38-04:00 | feat(pluginutils): add staticBlock(es2022) support (#2000)
+8b8864d | author 2026-10-21T16:00:10+00:00 | commit 2026-10-21T16:00:10+00:00 | chore(release): terser v1.0.1
+0177e76 | author 2026-10-21T12:58:43-03:00 | commit 2026-10-21T11:58:43-04:00 | fix(terser): share nameCache between chunks by serializing minify tasks (#2020)
+4a88809 | author 2026-10-21T15:39:47+00:00 | commit 2026-10-21T15:40:06+00:00 | chore(release): alias v6.0.1
+94027e5 | author 2026-10-21T15:39:47+00:00 | commit 2026-10-21T15:39:47+00:00 | chore(release): alias v6.0.1
+3417670 | author 2026-10-21T11:18:54-04:00 | commit 2026-10-21T11:18:54-04:00 | chore(alias): bump release
+4ec766c | author 2026-10-21T15:17:31+00:00 | commit 2026-10-21T15:17:31+00:00 | chore(release): yaml v5.0.1
+213c1b1 | author 2026-10-21T20:46:27+05:30 | commit 2026-10-21T11:16:27-04:00 | fix(yaml): preserve numeric mapping keys (#2030)
+54619de | author 2026-10-21T11:12:50-04:00 | commit 2026-10-21T11:14:58-04:00 | chore(repo): use OIDC-only npm publishing (#2033)
+f2ef927 | author 2026-10-21T21:50:52+08:00 | commit 2026-10-21T09:50:52-04:00 | fix(alias): insert string alias replacements literally (#2029)
+639f456 | author 2026-05-29T15:48:26+00:00 | commit 2026-05-29T15:48:45+00:00 | chore(release): dsv v4.0.0
+1c5f9a1 | author 2026-05-29T15:48:26+00:00 | commit 2026-05-29T15:48:26+00:00 | chore(release): dsv v4.0.0
+61ec78c | author 2026-05-30T00:46:38+09:00 | commit 2026-05-29T11:46:38-04:00 | perf(dsv)!: use hook filters (#1994)
+a15ee9a | author 2026-05-29T15:42:37+00:00 | commit 2026-05-29T15:42:49+00:00 | chore(release): graphql v3.0.0
+c5a9a7d | author 2026-05-29T15:42:37+00:00 | commit 2026-05-29T15:42:37+00:00 | chore(release): graphql v3.0.0
+a22d101 | author 2026-05-30T00:40:46+09:00 | commit 2026-05-29T11:40:46-04:00 | perf(graphql)!: use hook filters (#1995)
+7eb9832 | author 2026-05-29T15:33:50+00:00 | commit 2026-05-29T15:33:50+00:00 | chore(release): yaml v5.0.0
+28d21bf | author 2026-05-30T00:32:04+09:00 | commit 2026-05-29T11:32:04-04:00 | perf(yaml)!: use hook filters (#1996)
+64b6002 | author 2026-05-29T11:05:55-04:00 | commit 2026-05-29T11:05:55-04:00 | chore(repo): repair bad CHANGELOG merges
+274cf02 | author 2026-05-29T14:55:27+00:00 | commit 2026-05-29T14:55:27+00:00 | chore(release): swc v0.4.1
+54a9017 | author 2026-05-29T09:53:35-05:00 | commit 2026-05-29T10:53:35-04:00 | fix(swc): fix typings to match actual exports (#1985)
+0abd95b | author 2026-05-29T14:15:15+00:00 | commit 2026-05-29T14:15:15+00:00 | chore(release): babel v7.1.0
+5b13af9 | author 2026-05-29T15:13:26+01:00 | commit 2026-05-29T10:13:26-04:00 | feat(babel): add parallel processing via worker threads (#1956)
+1e4025b | author 2026-05-29T13:49:06+00:00 | commit 2026-05-29T13:49:06+00:00 | chore(release): commonjs v29.0.3
+08a5b17 | author 2026-05-29T15:47:13+02:00 | commit 2026-05-29T09:47:13-04:00 | fix(commonjs): make #1868 es5-compatible (#1981)
+b54225e | author 2026-05-29T13:28:06+00:00 | commit 2026-05-29T13:28:06+00:00 | chore(release): pluginutils v5.4.0
+1d7199a | author 2026-05-29T22:26:10+09:00 | commit 2026-05-29T09:26:10-04:00 | feat(pluginutils): named exports for reserved-word keys + fix duplicate default export in dataToEsm (#2002)
+5cc7fc5 | author 2026-03-12T10:49:55-05:00 | commit 2026-03-12T11:49:55-04:00 | chore(repo): Update terser Node version requirement in readme to v20.0.0 (#1982)
+5800bf3 | author 2026-03-07T22:37:25-05:00 | commit 2026-03-07T22:37:25-05:00 | chore(repo): test migration to vitest. phase 4 (#1978)
+1cfa530 | author 2026-03-06T22:55:42-05:00 | commit 2026-03-06T22:55:42-05:00 | chore(repo): test migration to vitest. phase 3 (#1977)
+2de0d62 | author 2026-03-06T16:19:18+00:00 | commit 2026-03-06T16:19:18+00:00 | chore(release): commonjs v29.0.2
+ab65325 | author 2026-03-06T08:17:26-08:00 | commit 2026-03-06T11:17:26-05:00 | fix(commonjs): conditional exports (#1952)
+16b7339 | author 2026-03-05T23:08:11-05:00 | commit 2026-03-05T23:08:11-05:00 | chore(repo): test migration to vitest. phase 2 (#1976)
+796cd55 | author 2026-03-05T19:46:46-05:00 | commit 2026-03-05T19:46:46-05:00 | chore(repo): test migration to vitest. phase 1 (#1975)
+8a6e5a9 | author 2026-03-05T01:30:23+00:00 | commit 2026-03-05T01:30:24+00:00 | chore(release): babel v7.0.0
+7d22981 | author 2026-03-05T10:29:35+09:00 | commit 2026-03-04T20:29:35-05:00 | chore(repo): add `rollup-plugin` keyword in package.json (#1955)
+3b4e6da | author 2026-03-05T01:28:27+00:00 | commit 2026-03-04T20:28:27-05:00 | feat(babel)!: improve filtering capability & performance (#1954)
+a79ae55 | author 2026-03-05T01:08:31+00:00 | commit 2026-03-05T01:08:44+00:00 | chore(release): commonjs v29.0.1
+bb41cfd | author 2026-03-05T01:08:31+00:00 | commit 2026-03-05T01:08:31+00:00 | chore(release): commonjs v29.0.1
+14ae186 | author 2026-03-05T09:06:41+08:00 | commit 2026-03-04T20:06:41-05:00 | fix(commonjs): correctly replaces shorthand "global" property in object (#1957)
+6045251 | author 2026-03-05T00:43:14+00:00 | commit 2026-03-05T00:43:14+00:00 | chore(release): sucrase v5.1.0
+12386a0 | author 2026-03-04T21:41:25-03:00 | commit 2026-03-04T19:41:25-05:00 | feat(sucrase): add support for jsxRuntime and other missing Sucrase options (#1961)
+f341e0b | author 2026-03-05T00:38:01+00:00 | commit 2026-03-05T00:38:12+00:00 | chore(release): terser v1.0.0
+c90438a | author 2026-03-05T00:38:01+00:00 | commit 2026-03-05T00:38:01+00:00 | chore(release): terser v1.0.0
+e058d15 | author 2026-03-05T01:25:03+01:00 | commit 2026-03-04T19:35:52-05:00 | chore(terser)!: upgrade serialize-javascript to v7 and node to v20 (#1968)
+7d16103 | author 2026-02-15T22:09:54-05:00 | commit 2026-02-15T22:57:51-05:00 | chore(repo): setup for oidc
+c8e78c8 | author 2025-10-30T12:37:42+00:00 | commit 2025-10-30T12:37:42+00:00 | chore(release): commonjs v29.0.0
+d2b14ed | author 2025-10-30T21:35:57+09:00 | commit 2025-10-30T08:35:57-04:00 | feat(commonjs)!: revert #1909 and add `requireNodeBuiltins` option (#1937)
+4dfad64 | author 2025-10-29T13:21:59+00:00 | commit 2025-10-29T13:21:59+00:00 | chore(release): replace v6.0.3
+2c999d5 | author 2025-10-29T13:20:12+00:00 | commit 2025-10-29T09:20:12-04:00 | fix(replace): update delimiters to respect valid js identifier chars (#1938)
+2c8b0e1 | author 2025-10-28T22:08:37-04:00 | commit 2025-10-28T22:08:37-04:00 | chore(repo): add ESM-only upgrade playbook (#1934)
+18a4e38 | author 2025-10-28T17:34:57+00:00 | commit 2025-10-28T17:34:57+00:00 | chore(release): alias v6.0.0
+4656bc2 | author 2025-10-28T13:33:12-04:00 | commit 2025-10-28T13:33:12-04:00 | feat(alias)!: ESM only. Update Node and Rollup minimum versions (#1926)
+7ebe5eb | author 2025-10-28T01:10:54+00:00 | commit 2025-10-28T01:10:54+00:00 | chore(release): eslint v9.2.0
+1564275 | author 2025-10-28T02:09:12+01:00 | commit 2025-10-27T21:09:12-04:00 | feat(eslint): add support for ESLint v9 (#1905)
+b079b59 | author 2025-10-24T13:40:52+00:00 | commit 2025-10-24T13:40:52+00:00 | chore(release): commonjs v28.0.9
+0881496 | author 2025-10-24T14:39:05+01:00 | commit 2025-10-24T09:39:05-04:00 | fix(commonjs): handle `node:` builtins with `strictRequires: auto` (#1930)
+46ba661 | author 2025-10-23T22:55:41-04:00 | commit 2025-10-23T22:55:41-04:00 | chore(repo): run validate/windows only on PRs to avoid duplicate CI (#1928)
+973054d | author 2025-10-23T13:29:59+00:00 | commit 2025-10-23T13:29:59+00:00 | chore(release): typescript v12.3.0
+b6f027b | author 2025-10-23T09:27:26-04:00 | commit 2025-10-23T09:27:26-04:00 | feat(typescript): expose latest Program to transformers in watch mode (#1923)
+a9cdbb5 | author 2025-10-22T18:02:13+00:00 | commit 2025-10-22T18:02:13+00:00 | chore(release): typescript v12.2.0
+89fa680 | author 2025-10-22T13:59:40-04:00 | commit 2025-10-22T13:59:40-04:00 | feat(typescript): process .js when allowJs is enabled (#1920)
+8851ea4 | author 2025-10-18T13:40:47+00:00 | commit 2025-10-18T13:40:47+00:00 | chore(release): multi-entry v7.1.0
+635df63 | author 2025-10-18T15:39:08+02:00 | commit 2025-10-18T09:39:08-04:00 | feat(multi-entry): support watch mode (#1883)
+232dcf8 | author 2025-10-16T01:59:49+00:00 | commit 2025-10-16T01:59:49+00:00 | chore(release): commonjs v28.0.8
+5a6175b | author 2025-10-15T21:58:07-04:00 | commit 2025-10-15T21:58:07-04:00 | fix(commonjs): guard moduleSideEffects for wrapped externals (#1914)
+1935e9e | author 2025-10-14T15:06:54+00:00 | commit 2025-10-14T15:06:54+00:00 | chore(release): commonjs v28.0.7
+e80d4b2 | author 2025-10-14T11:05:10-04:00 | commit 2025-10-14T11:05:10-04:00 | fix(commonjs): avoid hoisting dynamically required node: builtins under strictRequires (#1909)
+9cb89b3 | author 2025-10-14T11:04:26-04:00 | commit 2025-10-14T11:04:26-04:00 | chore(repo): add PR authoring instructions for charlie (#1911)
+648fef6 | author 2025-10-13T01:19:52+00:00 | commit 2025-10-13T01:19:52+00:00 | chore(release): babel v6.1.0
+dc3d0e7 | author 2025-10-12T21:18:12-04:00 | commit 2025-10-12T21:18:12-04:00 | feat(babel): allow excluding manual chunks when transforming generated code (#1906)
+764910a | author 2025-10-13T00:33:03+00:00 | commit 2025-10-13T00:33:03+00:00 | chore(release): node-resolve v16.0.3
+3569720 | author 2025-10-12T20:31:20-04:00 | commit 2025-10-12T20:31:20-04:00 | fix(node-resolve): resolve bare targets of package "imports" using export maps; avoid fileURLToPath(null) (#1908)
+c3dcdc0 | author 2025-10-04T16:43:55+00:00 | commit 2025-10-04T16:43:56+00:00 | chore(release): multi-entry v7.0.0
+516ed1d | author 2025-10-04T16:42:25+00:00 | commit 2025-10-04T16:42:26+00:00 | chore(release): node-resolve v16.0.2
+33cd373 | author 2025-10-04T18:42:21+02:00 | commit 2025-10-04T12:42:21-04:00 | feat(multi-entry)!: ensure deterministic order (#1879)
+7ad5057 | author 2025-10-04T10:40:40-06:00 | commit 2025-10-04T12:40:40-04:00 | fix(node-resolve): error thrown with empty entry (#1893)
+e2e33ce | author 2025-10-04T16:34:16+00:00 | commit 2025-10-04T16:34:16+00:00 | chore(release): eslint v9.1.0
+e575d79 | author 2025-10-04T18:32:31+02:00 | commit 2025-10-04T12:32:31-04:00 | feat(eslint): add support for flat configs (#1898)
+ca47809 | author 2025-09-04T13:39:20+00:00 | commit 2025-09-04T13:39:20+00:00 | chore(release): pluginutils v5.3.0
+917d710 | author 2025-09-04T21:37:35+08:00 | commit 2025-09-04T09:37:35-04:00 | feat(pluginutils): add `suffixRegex` & support multiple string (#1886)
+0862902 | author 2025-09-04T21:35:52+08:00 | commit 2025-09-04T09:35:52-04:00 | chore(repo): update commonjs comment to clarify top-level `this` rewrite (#1888)
+ad58c8d | author 2025-06-28T12:43:31+00:00 | commit 2025-06-28T12:43:31+00:00 | chore(release): typescript v12.1.4
+a569848 | author 2025-06-28T14:41:16+02:00 | commit 2025-06-28T07:41:16-05:00 | fix(typescript): revert #1653 (#1880)
+a209058 | author 2025-06-17T14:12:44+00:00 | commit 2025-06-17T14:12:44+00:00 | chore(release): typescript v12.1.3
+40a38b1 | author 2025-06-17T16:10:27+02:00 | commit 2025-06-17T10:10:27-04:00 | fix(typescript): fixes #1652 compile when source exists anywhere in the working directory (#1653)
+a0b954e | author 2025-06-17T13:26:48+00:00 | commit 2025-06-17T13:26:48+00:00 | chore(release): pluginutils v5.2.0
+dae1bd3 | author 2025-06-17T22:24:57+09:00 | commit 2025-06-17T09:24:57-04:00 | feat(pluginutils): add `exactRegex` and `prefixRegex` (#1865)
+a433ac9 | author 2025-06-17T13:23:06+00:00 | commit 2025-06-17T13:23:06+00:00 | chore(release): commonjs v28.0.6
+7b9d40d | author 2025-06-17T15:21:25+02:00 | commit 2025-06-17T09:21:25-04:00 | fix(commonjs): fix crash with invalidated proxy modules (#1876)
+cb1b08d | author 2025-06-14T10:38:33+00:00 | commit 2025-06-14T10:38:33+00:00 | chore(release): commonjs v28.0.5
+ff4c928 | author 2025-06-14T16:06:53+05:30 | commit 2025-06-14T12:36:53+02:00 | fix(commonjs): crawl dynamicRequireRoot outside cwd (#1859)
+bb54901 | author 2025-06-14T10:36:00+00:00 | commit 2025-06-14T10:36:00+00:00 | chore(release): commonjs v28.0.4
+ad141c1 | author 2025-06-14T03:34:24-07:00 | commit 2025-06-14T12:34:24+02:00 | fix(commonjs): try/catch instanceof in getAugmentedNamespace (#1868)
+e1a5ef9 | author 2025-03-11T20:25:13+00:00 | commit 2025-03-11T20:25:13+00:00 | chore(release): node-resolve v16.0.1
+d455fff | author 2025-03-12T04:23:37+08:00 | commit 2025-03-11T16:23:37-04:00 | fix(node-resolve): add `ignoreSideEffectsForRoot` to exported interface (#1841)
+8b5fb98 | author 2025-03-06T15:02:20+00:00 | commit 2025-03-06T15:02:20+00:00 | chore(release): commonjs v28.0.3
+f873993 | author 2025-03-06T08:00:41-07:00 | commit 2025-03-06T10:00:41-05:00 | fix(commonjs): fix error when bundle contains require() of module with falsy `__esModule` export (#1850)
+0293e8f | author 2025-02-27T15:53:26+00:00 | commit 2025-02-27T15:53:26+00:00 | chore(release): esm-shim v0.1.8
+f23312a | author 2025-02-27T23:51:57+08:00 | commit 2025-02-27T10:51:57-05:00 | fix(esm-shim): use `mlly` to find index to append shim (#1844)
+9495177 | author 2025-02-05T09:54:45-05:00 | commit 2025-02-05T09:54:45-05:00 | chore(repo): remove corepack from workflows
+5bfb8a0 | author 2025-01-23T23:23:32+00:00 | commit 2025-01-23T23:23:32+00:00 | chore(release): html v2.0.0
+835afdb | author 2025-01-23T18:22:01-05:00 | commit 2025-01-23T17:22:01-06:00 | fix(html)!: output only entry chunks by default, not assets or nonentry chunks (#1835)
+d64f8d6 | author 2024-12-15T16:21:39+00:00 | commit 2024-12-15T16:21:39+00:00 | chore(release): node-resolve v16.0.0
+ebd0969 | author 2024-12-15T08:20:00-08:00 | commit 2024-12-15T11:20:00-05:00 | feat(node-resolve)!: set development or production condition (#1823)
+d32bcf6 | author 2024-12-15T16:16:45+00:00 | commit 2024-12-15T16:16:45+00:00 | chore(release): pluginutils v5.1.4
+f89ca92 | author 2024-12-15T16:16:34+00:00 | commit 2024-12-15T16:16:34+00:00 | chore(release): node-resolve v15.3.1
+4cfc1c3 | author 2024-12-16T00:14:50+08:00 | commit 2024-12-15T11:14:50-05:00 | refactor(pluginutils,node-resolve): replace `test` with `includes` (#1787)
+3952b73 | author 2024-12-15T16:12:27+00:00 | commit 2024-12-15T16:12:27+00:00 | chore(release): typescript v12.1.2
+e58d29c | author 2024-12-15T11:10:17-05:00 | commit 2024-12-15T11:10:17-05:00 | fix(typescript): path validation issue in validatePaths function (#1800)
+118d463 | author 2024-12-15T16:06:27+00:00 | commit 2024-12-15T16:06:27+00:00 | chore(release): replace v6.0.2
+9c0efb0 | author 2024-12-15T08:05:00-08:00 | commit 2024-12-15T11:05:00-05:00 | fix(replace): add missing types for `objectGuards` option (#1818)
+97e17ce | author 2024-12-15T16:03:50+00:00 | commit 2024-12-15T16:03:50+00:00 | chore(release): commonjs v28.0.2
+3efaf75 | author 2024-12-16T01:02:20+09:00 | commit 2024-12-15T11:02:20-05:00 | docs(commonjs): `output.exports` recommendation also applies to IIFE (#1810)
+75b9ca1 | author 2024-12-15T15:58:47+00:00 | commit 2024-12-15T15:58:47+00:00 | chore(release): html v1.1.0
+a0ff1a5 | author 2024-12-15T15:57:19+00:00 | commit 2024-12-15T10:57:19-05:00 | feat(html): implement scripts on head tag (#1816)
+8670bdb | author 2024-12-15T15:44:11+00:00 | commit 2024-12-15T15:44:11+00:00 | chore(release): html v1.0.5
+3165a25 | author 2024-12-15T15:42:42+00:00 | commit 2024-12-15T10:42:42-05:00 | fix(html): types for plugin (#1264)
+92daef0 | author 2024-10-23T15:05:06+00:00 | commit 2024-10-23T15:05:06+00:00 | chore(release): pluginutils v5.1.3
+0179b6c | author 2024-10-24T00:03:25+09:00 | commit 2024-10-23T11:03:25-04:00 | fix(pluginutils): upgrade picomatch (#1796)
+2f943d5 | author 2024-10-21T11:43:24+00:00 | commit 2024-10-21T11:43:24+00:00 | chore(release): dynamic-import-vars v2.1.5
+25aa1fa | author 2024-10-21T07:41:53-04:00 | commit 2024-10-21T07:41:53-04:00 | chore(dynamic-import-vars): revert 2.1.4 changes (#1799)
+0f45234 | author 2024-10-16T02:35:14+00:00 | commit 2024-10-16T02:35:14+00:00 | chore(release): commonjs v28.0.1
+dd1deee | author 2024-10-15T19:33:38-07:00 | commit 2024-10-15T22:33:38-04:00 | chore(commonjs): upgrade picomatch (#1775)
+c358dae | author 2024-10-16T02:27:58+00:00 | commit 2024-10-16T02:27:58+00:00 | chore(release): typescript v12.1.1
+cc55c44 | author 2024-10-15T21:25:42-05:00 | commit 2024-10-15T22:25:42-04:00 | fix(typescript): allow for files to be nested in folders within outDir (#1783)
+4799541 | author 2024-10-16T02:11:17+00:00 | commit 2024-10-16T02:11:17+00:00 | chore(release): dynamic-import-vars v2.1.4
+30abc59 | author 2024-10-15T19:09:45-07:00 | commit 2024-10-15T22:09:45-04:00 | chore(dynamic-import-vars): switch to tinyglobby for fewer dependencies (#1780)
+4a2358a | author 2024-09-23T19:17:39+00:00 | commit 2024-09-23T19:17:39+00:00 | chore(release): pluginutils v5.1.2
+87891d5 | author 2024-09-24T03:15:57+08:00 | commit 2024-09-23T15:15:57-04:00 | fix(pluginutils): optimize `createFilter` and `normalizePath` (#1750)
+a8e326d | author 2024-09-23T17:36:09+00:00 | commit 2024-09-23T17:36:09+00:00 | chore(release): node-resolve v15.3.0
+032055b | author 2024-09-24T01:34:32+08:00 | commit 2024-09-23T13:34:32-04:00 | feat(node-resolve): allow preferBuiltins to be a function (#1694)
+0af45c2 | author 2024-09-23T16:30:08+00:00 | commit 2024-09-23T16:30:08+00:00 | chore(release): commonjs v28.0.0
+c2a05eb | author 2024-09-23T09:28:32-07:00 | commit 2024-09-23T12:28:32-04:00 | chore(commonjs): switch to fdir for fewer dependencies (#1741)
+05af988 | author 2024-09-23T09:06:46-07:00 | commit 2024-09-23T12:06:46-04:00 | chore(repo): upgrade to pnpm 9 (#1740)
+b6fa3b1 | author 2024-09-23T15:58:12+00:00 | commit 2024-09-23T12:00:36-04:00 | chore(release): commonjs v27.0.0
+8f02987 | author 2024-09-23T16:56:42+01:00 | commit 2024-09-23T11:56:42-04:00 | feat(commonjs)!: default strictRequires to true (#1639)
+274b72c | author 2024-09-23T16:04:59+01:00 | commit 2024-09-23T11:54:28-04:00 | chore(repo): cherry-pick. commonjs. replace top-level this with exports name (#1618)
+e2a7195 | author 2024-09-23T15:50:12+00:00 | commit 2024-09-23T15:50:12+00:00 | chore(release): commonjs v26.0.3
+e98927b | author 2024-09-23T11:48:31-04:00 | commit 2024-09-23T11:48:31-04:00 | chore(commonjs): revert #1618
+5e977e2 | author 2024-09-23T15:34:02+00:00 | commit 2024-09-23T15:34:02+00:00 | chore(release): dsv v3.0.5
+8c24fb6 | author 2024-09-23T23:32:34+08:00 | commit 2024-09-23T11:32:34-04:00 | fix(dsv): strip bom from csv/tsv files if necessary (#1745)
+a100887 | author 2024-09-23T15:25:55+00:00 | commit 2024-09-23T15:25:55+00:00 | chore(release): replace v6.0.1
+0a31668 | author 2024-09-24T01:24:26+10:00 | commit 2024-09-23T11:24:26-04:00 | fix(replace): The `preventAssignment` option is treated as a value to replace (#1768)
+d823443 | author 2024-09-23T15:15:55+00:00 | commit 2024-09-23T15:15:55+00:00 | chore(release): replace v6.0.0
+8c213e0 | author 2024-09-23T23:14:17+08:00 | commit 2024-09-23T11:14:17-04:00 | fix(replace)!: objectGuards doesn't take effects (#1764)
+1e73857 | author 2024-09-23T15:06:33+00:00 | commit 2024-09-23T15:06:33+00:00 | chore(release): commonjs v26.0.2
+2fdd077 | author 2024-09-23T16:04:59+01:00 | commit 2024-09-23T11:04:59-04:00 | fix(commonjs): replace top-level this with exports name (#1618)
+28b9701 | author 2024-09-22T23:47:27+00:00 | commit 2024-09-22T23:47:27+00:00 | chore(release): typescript v12.1.0
+2c09b57 | author 2024-09-23T01:45:13+02:00 | commit 2024-09-22T19:45:13-04:00 | feat(typescript): add transformers factory. (#1668)
+5afda37 | author 2024-09-22T23:42:48+00:00 | commit 2024-09-22T23:42:48+00:00 | chore(release): typescript v12.0.0
+a85b649 | author 2024-09-23T07:40:41+08:00 | commit 2024-09-22T19:40:41-04:00 | fix(typescript)!: correctly resolve filenames of declaration files for `output.file` (#1728)
+62fac85 | author 2024-09-22T23:39:14+00:00 | commit 2024-09-22T23:39:14+00:00 | chore(release): dynamic-import-vars v2.1.3
+34abd4f | author 2024-09-23T00:37:45+01:00 | commit 2024-09-22T19:37:45-04:00 | fix(dynamic-import-vars): simplify regex (#1751)
+0bcd393 | author 2024-09-22T23:30:10+00:00 | commit 2024-09-22T23:30:10+00:00 | chore(release): html v1.0.4
+d9141bf | author 2024-09-23T01:28:40+02:00 | commit 2024-09-22T19:28:40-04:00 | fix(html): template function first arg is always provided (#1718)
+6d4bb6b | author 2024-09-22T23:09:59+00:00 | commit 2024-09-22T23:09:59+00:00 | chore(release): node-resolve v15.2.4
+190aa21 | author 2024-09-23T06:08:24+07:00 | commit 2024-09-22T19:08:24-04:00 | chore(node-resolve): remove is-builtin-module (#1735)
+1b2ce15 | author 2024-09-22T23:04:46+00:00 | commit 2024-09-22T23:04:46+00:00 | chore(release): graphql v2.0.5
+1a734fc | author 2024-09-22T15:03:18-08:00 | commit 2024-09-22T19:03:18-04:00 | fix(graphql): handle parentheses in fragment import file paths. (#1746)
+68e50ca | author 2024-09-22T22:55:31+00:00 | commit 2024-09-22T22:55:31+00:00 | chore(release): pluginutils v5.1.1
+184d81a | author 2024-09-22T23:53:50+01:00 | commit 2024-09-22T18:53:50-04:00 | fix(pluginutils): improve regex performance (#1753)
+369a768 | author 2024-09-22T21:19:36+00:00 | commit 2024-09-22T21:19:36+00:00 | chore(release): alias v5.1.1
+3275e1d | author 2024-09-22T22:18:05+01:00 | commit 2024-09-22T17:18:05-04:00 | fix(alias): remove unused slash dependency (#1763)
+28789ea | author 2024-09-22T23:10:36+02:00 | commit 2024-09-22T17:10:36-04:00 | chore(repo): remove unused repo devDependencies (#1766)
+f864ffa | author 2024-09-06T04:56:02+00:00 | commit 2024-09-06T04:56:02+00:00 | chore(release): swc v0.4.0
+5c04057 | author 2024-09-06T06:54:32+02:00 | commit 2024-09-06T06:54:32+02:00 | feat(swc): sets filename property, so to make additional swc features… (#1761)
+8550c4b | author 2024-06-05T16:41:46+00:00 | commit 2024-06-05T16:41:46+00:00 | chore(release): commonjs v26.0.1
+04a15b5 | author 2024-06-05T12:39:49-04:00 | commit 2024-06-05T12:39:49-04:00 | fix(commonjs): correct import of glob
+b3149b0 | author 2024-06-05T15:16:43+00:00 | commit 2024-06-05T15:16:43+00:00 | chore(release): commonjs v26.0.0
+2447548 | author 2024-06-05T23:15:15+08:00 | commit 2024-06-05T11:15:15-04:00 | chore(commonjs)!: bump glob's version (#1695)
+7278248 | author 2024-06-05T15:06:34+00:00 | commit 2024-06-05T15:06:34+00:00 | chore(release): replace v5.0.7
+de709c2 | author 2024-06-05T16:05:05+01:00 | commit 2024-06-05T11:05:05-04:00 | fix(replace): add missing sourceMap documentation (#1698)
+406e6f7 | author 2024-06-05T15:00:30+00:00 | commit 2024-06-05T15:00:30+00:00 | chore(release): run v3.1.0
+03a167b | author 2024-06-05T07:59:03-07:00 | commit 2024-06-05T10:59:03-04:00 | feat(run): add `input` option (#1699)
+3c28d2c | author 2024-06-05T02:02:25+00:00 | commit 2024-06-05T02:02:25+00:00 | chore(release): swc v0.3.1
+c021b11 | author 2024-06-05T09:00:52+07:00 | commit 2024-06-04T22:00:52-04:00 | docs(swc): add @swc/core to install step (#1666)
+e13eaa0 | author 2024-06-05T01:57:24+00:00 | commit 2024-06-05T01:57:24+00:00 | chore(release): esm-shim v0.1.7
+b778ba0 | author 2024-06-05T03:55:57+02:00 | commit 2024-06-04T21:55:57-04:00 | fix(esm-shim): missing exports in types (#1670)
+e35d881 | author 2024-06-05T01:38:25+00:00 | commit 2024-06-05T01:38:25+00:00 | chore(release): replace v5.0.6
+ee8b432 | author 2024-06-05T03:36:58+02:00 | commit 2024-06-04T21:36:58-04:00 | fix(replace): ternary operator replacement (#1712)
+3b0a717 | author 2024-06-05T03:36:13+02:00 | commit 2024-06-04T21:36:13-04:00 | chore(repo): fix incorrect import path in virtual plugin (#1702)
+c25ef11 | author 2024-06-05T09:32:05+08:00 | commit 2024-06-04T21:32:05-04:00 | chore(repo): use `pnpm exec` to speed up husky hook (#1727)
+0090e72 | author 2024-05-22T17:15:08+00:00 | commit 2024-05-22T17:15:21+00:00 | chore(release): commonjs v25.0.8
+8949965 | author 2024-05-22T17:15:08+00:00 | commit 2024-05-22T17:15:08+00:00 | chore(release): commonjs v25.0.8
+0bb872b | author 2024-05-23T01:13:36+08:00 | commit 2024-05-22T19:13:36+02:00 | fix(commonjs): preserve the class body property keys even if they are special keywords (#1688)
+9e7f576 | author 2024-04-05T04:51:45+00:00 | commit 2024-04-05T04:51:45+00:00 | chore(release): esm-shim v0.1.6
+1795863 | author 2024-04-05T12:50:15+08:00 | commit 2024-04-05T06:50:15+02:00 | fix(esm-shim): do not insert shims at `import` literal (#1696)
+2a19079 | author 2024-01-09T17:08:39+00:00 | commit 2024-01-09T17:08:39+00:00 | chore(release): typescript v11.1.6
+db2cf23 | author 2024-01-09T18:06:19+01:00 | commit 2024-01-09T12:06:19-05:00 | fix(typescript): Ensure rollup 4 compatibility (#1658)
+46df762 | author 2023-12-27T16:59:15+01:00 | commit 2023-12-27T10:59:15-05:00 | chore(repo): consistent plugin names in docs (#1657)
+33174f9 | author 2023-12-12T15:33:31+00:00 | commit 2023-12-12T15:33:31+00:00 | chore(release): json v6.1.0
+7f59e56 | author 2023-12-13T00:31:49+09:00 | commit 2023-12-12T10:31:49-05:00 | feat(json): add `includeArbitraryNames` option (#1641)
+d49bbe8 | author 2023-11-28T10:48:33-05:00 | commit 2023-11-28T10:48:33-05:00 | chore(repo): fix scope regex for package release
+02f9724 | author 2023-11-28T10:44:42-05:00 | commit 2023-11-28T10:44:42-05:00 | chore(release): pluginutils v5.1.0
+3c53a29 | author 2023-11-28T23:57:45+09:00 | commit 2023-11-28T09:57:45-05:00 | feat(pluginutils): add `includeArbitraryNames: true` to `dataToEsm` (#1635)
+7af1e21 | author 2023-11-28T14:41:18+00:00 | commit 2023-11-28T14:41:18+00:00 | chore(release): dynamic-import-vars v2.1.2
+bacfedb | author 2023-11-28T15:39:36+01:00 | commit 2023-11-28T09:39:36-05:00 | fix(dynamic-import-vars): Allow a "no files found" error to be emitted as warning (#1625)
+b17e0c7 | author 2023-11-25T22:56:37+08:00 | commit 2023-11-25T09:56:37-05:00 | doc(pluginutils): correct the return type of createFilter (#1633)
+30cd187 | author 2023-11-25T14:56:05+00:00 | commit 2023-11-25T14:56:05+00:00 | chore(release): alias v5.1.0
+018f1b0 | author 2023-11-25T23:54:22+09:00 | commit 2023-11-25T09:54:22-05:00 | feat(alias): add warning to avoid unintended duplicate modules (#1634)
+73ef021 | author 2023-11-25T14:48:16+00:00 | commit 2023-11-25T14:48:16+00:00 | chore(release): dynamic-import-vars v2.1.1
+944e7d3 | author 2023-11-25T23:46:44+09:00 | commit 2023-11-25T09:46:44-05:00 | fix(dynamic-import-vars): escape special glob characters (#1636)
+2c58b01 | author 2023-11-09T20:08:22+00:00 | commit 2023-11-09T20:08:22+00:00 | chore(release): swc v0.3.0
+a4c7679 | author 2023-11-09T21:06:43+01:00 | commit 2023-11-09T21:06:43+01:00 | feat(swc): allow passing `env` property as option (#1624)
+8ef1181 | author 2023-11-05T20:59:51+00:00 | commit 2023-11-05T20:59:51+00:00 | chore(release): esm-shim v0.1.5
+a72d786 | author 2023-11-05T21:57:28+01:00 | commit 2023-11-05T15:57:28-05:00 | refactor(esm-shim): use prefix for build in module imports (#1622)
+23c5ca7 | author 2023-10-29T22:19:46-04:00 | commit 2023-10-29T22:19:46-04:00 | chore(repo): pr title check should use valid regex
+2c18eeb | author 2023-10-29T18:29:39+00:00 | commit 2023-10-29T18:29:39+00:00 | chore(release): replace v5.0.5
+047d21c | author 2023-10-30T02:26:52+08:00 | commit 2023-10-29T14:26:52-04:00 | fix(replace): prevent variable before colons from being replaced when preventAssigment is true (#1609)

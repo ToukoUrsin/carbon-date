@@ -55,10 +55,11 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
   const amberLine = s.typed_clock && !s.one_sitting ? <>{n(s.typed_clock.commits)} commits on {n(s.typed_clock.days)} different days all show the same time to the second, {s.typed_clock.time}. A clock does not repeat like that; typed dates do.</> : s.tool_signature ? <>The commit messages match {s.tool_signature.tool}, a public tool for drawing contribution graphs.</>
     : s.one_sitting ? <>{n(s.one_sitting.commits)} commits showing dates across {n(s.one_sitting.author_span_days)} days were all recorded within one hour on {day(Date.parse(s.one_sitting.committed_from) / 1000)}.</>
     : s.block_shift ? <>{n(s.block_shift.commits)} commits were each recorded about {n(s.block_shift.days)} days after the date they show.</>
+    : s.future ? <>{plural(s.future.commits, 'commit is', 'commits are')} dated as late as {day(Date.parse(s.future.latest) / 1000)}, a day no clock has reached yet. Dates like that are typed in.</>
     : s.pre_1980 ? <>{plural(s.pre_1980.commits, 'commit is', 'commits are')} dated {day(Date.parse(s.pre_1980.earliest) / 1000)}, before any version control in use today existed. Dates like that are typed in.</> : null
   const fewBad = s.level === 'amber' && s.impossible > 0
   const verdict = fewBad ? <>{plural(s.impossible, 'commit was', 'commits were')} recorded before something inside {s.impossible === 1 ? 'it' : 'them'} existed.</>
-    : s.level === 'amber' ? (s.pre_1980 && !amberLineCore(s) ? <>This history shows dates no computer recorded.</> : <>This history was recorded in one go, long after the dates it shows.</>) : s.level === 'red'
+    : s.level === 'amber' ? ((s.pre_1980 || s.future) && !amberLineCore(s) ? <>This history shows dates no computer recorded.</> : <>This history was recorded in one go, long after the dates it shows.</>) : s.level === 'red'
     ? <>{plural(s.impossible, 'commit was', 'commits were')} recorded before something inside {s.impossible === 1 ? 'it' : 'them'} existed.</>
     : s.level === 'grey' ? <>Nothing in this repository can be dated.</>
     : s.partial ? <>No impossible dates in the part we checked.</> : <>Every datable commit is consistent with its contents.</>
@@ -98,6 +99,7 @@ function Body({ rep, candidate }: { rep: Report; candidate: boolean }) {
           {(s.level === 'red' || fewBad) && <li>Two honest causes exist: a computer with a wrong clock, or a history the owner rewrote later (squashed or reordered) while keeping the old dates. In our tests that happened to 2 of 30 real projects, with one and two such commits; every faked history had three or more. Ask which it was.</li>}
           {s.level === 'amber' && !fewBad && <li>Moving a repository from another host, squashing or rebuilding your own history, or restoring old code from a backup also records many dated commits at once. Ask which it was.</li>}
           {s.rebased_notes > 0 && <li><b>{plural(s.rebased_notes, 'commit has', 'commits have')} an old author date but a later commit date that fits the contents.</b> That is what rebasing or cherry-picking does, so {s.rebased_notes === 1 ? 'it is' : 'they are'} not counted.</li>}
+          {s.import_markers ? <li><b>{n(s.import_markers)} commit messages carry Subversion or CVS import markers.</b> An import records old dates at once by design, so timing alone is not asked about here.</li> : null}
           {s.capped && <li><b>Only the newest {n(s.capped)} commits were checked.</b> Older commits in this history were not, so a finding there would not show here.</li>}
           {s.commits - s.datable > 0 && <li><b>{n(s.commits - s.datable)} of {n(s.commits)} commits contain no package lock files or tool versions</b>, so package publish dates cannot date them. That is common and says nothing bad about the author.</li>}
           {(s.level === 'green' || s.level === 'grey') && <li>Carbon Date checks whether dates are possible. It does not check whether the person in your interview wrote this code.</li>}

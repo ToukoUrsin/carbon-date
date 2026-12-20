@@ -1,0 +1,18 @@
+e4d82fd | author 2022-08-30T11:51:50-04:00 | commit 2022-08-30T11:52:39-04:00 | Add example usage to the README (#9)
+f2d0e24 | author 2017-10-09T18:37:41-04:00 | commit 2017-10-09T18:52:08-04:00 | Reject out of range code points (fixes #3)
+ce3f8ac | author 2017-10-08T16:41:12-04:00 | commit 2017-10-08T16:42:25-04:00 | Fix overflow bug (thanks to Impossibly Stupid)
+da86c30 | author 2017-10-08T13:12:37-04:00 | commit 2017-10-08T13:12:37-04:00 | Add simple decoder to the benchmarks
+2198501 | author 2017-10-08T12:43:48-04:00 | commit 2017-10-08T12:44:18-04:00 | Prefer a faster variant of Hoehrmann's DFA decoder (#1)
+3c74988 | author 2017-10-06T19:30:29-04:00 | commit 2017-10-06T19:30:29-04:00 | Add link to article
+37798df | author 2017-10-06T17:40:18-04:00 | commit 2017-10-06T17:40:18-04:00 | Fix formatting
+49caeee | author 2017-10-06T13:58:15-04:00 | commit 2017-10-06T13:58:15-04:00 | Adjust some comments again
+03f35f2 | author 2017-10-06T11:31:29-04:00 | commit 2017-10-06T11:31:29-04:00 | Eliminate a shift
+15924e1 | author 2017-10-06T11:28:26-04:00 | commit 2017-10-06T11:28:26-04:00 | Tweak types and the order that things are computed
+0b4b374 | author 2017-10-06T10:17:12-04:00 | commit 2017-10-06T10:17:12-04:00 | Tweak decoder types a bit
+dca0eda | author 2017-10-06T10:12:05-04:00 | commit 2017-10-06T10:12:05-04:00 | Pass the recovery tests
+6c3750f | author 2017-10-06T10:11:57-04:00 | commit 2017-10-06T10:11:57-04:00 | Tweak benchmark parameters
+ec43971 | author 2017-10-06T10:04:39-04:00 | commit 2017-10-06T10:04:39-04:00 | Expand unit tests
+79fb5c8 | author 2017-10-05T23:36:13-04:00 | commit 2017-10-05T23:36:13-04:00 | Add some comments
+fa01ab9 | author 2017-10-05T23:31:03-04:00 | commit 2017-10-05T23:31:03-04:00 | More consistent error checking
+b1c933e | author 2017-10-05T23:27:48-04:00 | commit 2017-10-05T23:27:48-04:00 | Rename other decoder
+a4db222 | author 2017-10-05T23:07:01-04:00 | commit 2017-10-05T23:07:01-04:00 | Initial working code
