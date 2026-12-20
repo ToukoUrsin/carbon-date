@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Baseline B3: one plain model call per history. The model gets the git log (up to 300 commits: short hash, author date,
-commit date, subject) and is asked whether the dates were faked. Run with an API key:
+commit date, subject) and is asked whether the dates were faked. Run with ANTHROPIC_BASE_URL and ANTHROPIC_API_KEY set:
   python3 eval/llm_baseline.py LOGS_DIR OUT.json [model]"""
 import json, os, sys, urllib.request, time, glob
 logs, out = sys.argv[1], sys.argv[2]
