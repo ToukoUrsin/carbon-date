@@ -1,6 +1,6 @@
 # Carbon Date — submission text (Hack the Halls, "Prove the Candidate Is Real")
 
-**Tagline:** Is this GitHub history as old as it looks? Check a candidate's repositories against dates nobody can change.
+**Tagline:** Is this GitHub history as old as it looks? Check repositories against dates nobody can change.
 
 **Challenge area:** Resume and profile authenticity.
 
