@@ -2,7 +2,7 @@
 
 **Is this GitHub history as old as it looks?** Carbon Date checks every commit of a public repository against clocks its author cannot set, and shows each commit that was recorded before something inside it existed, with the public record that proves it.
 
-Live: **https://hk-hackthehalls.fly.dev** · Challenge area: **Resume and profile authenticity** ("flag fabricated work history by checking claims against legitimate public records, commits and publications") · Hack the Halls (DevSpot), "Prove the Candidate Is Real".
+Live: **https://hk-hackthehalls.fly.dev** · Film (1:44): **https://youtu.be/b4wIVE6_P4c** · Challenge area: **Resume and profile authenticity** ("flag fabricated work history by checking claims against legitimate public records, commits and publications") · Hack the Halls (DevSpot), "Prove the Candidate Is Real".
 
 ## What it finds
 

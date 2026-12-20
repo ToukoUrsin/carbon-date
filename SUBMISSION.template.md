@@ -23,3 +23,5 @@ Privacy: public repositories and registries only; no AI model, camera, voice, ID
 Testing, error rates and tools: README. Built during the hackathon by AI agents (Claude) run by Touko Ursin.
 
 Repo: https://github.com/ToukoUrsin/carbon-date
+
+Video: https://youtu.be/b4wIVE6_P4c
